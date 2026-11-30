@@ -361,7 +361,7 @@ const lectureData = [
         "why": "A71."
       },
       {
-        "q": "Je u garáže popsané v A76 povinná dokumentace pro provádění stavby?",
+        "q": "Je u jednoduché garáže do 5 m výšky s jedním nadzemním podlažím, podsklepené nejvýše do hloubky 3 m, popsané v A76, povinná dokumentace pro provádění stavby?",
         "a": [
           "Ne.",
           "Ano, vždy.",
