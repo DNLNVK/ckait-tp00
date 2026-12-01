@@ -3288,7 +3288,8 @@ const lectureData = [
         "paragraphs": [
           "Pro autorizovaného inženýra stanoví zkušební podklad minimálně tři roky praxe při odpovídajícím magisterském vzdělání, pět let při bakalářském nebo jiném příbuzném vzdělání. U autorizovaného technika jde o tři roky při požadovaném vysokoškolském vzdělání a pět let při požadovaném středoškolském vzdělání.",
           "Tyto lhůty nelze oddělit od požadavků na vzdělání. Příslušná Komora může v odůvodněném případě uznat příbuzné vzdělání a ve výjimečných případech povolit výjimku z předepsaného vzdělání na základě doložené úspěšné odborné činnosti. Není na ni automatický nárok.",
-          "Komora stanovuje požadovaný obor školy, obsah praxe a zkoušky pro jednotlivé obory. Uchazeč dokládá skutečně vykonávané odborné činnosti, nikoli jen název pracovní pozice. O uznání dokladů rozhoduje Komora."
+          "Komora stanovuje požadovaný obor školy, obsah praxe a zkoušky pro jednotlivé obory. Uchazeč dokládá skutečně vykonávané odborné činnosti, nikoli jen název pracovní pozice. O uznání dokladů rozhoduje Komora.",
+          "Pozor na rozdíl mezi délkou praxe a kvalifikací: § 8 odst. 2 písm. b) u inženýra standardně požaduje bakalářský program s nejméně čtyřletou standardní dobou studia nebo magisterský program. Pět let praxe samo o sobě nezaručuje uznání libovolného bakalářského programu. U technika zákon připouští i vyšší odborné vzdělání obdobného směru; konkrétní požadavky si ověř u Komory."
         ],
         "example": "Absolvent požadované stavební střední školy má pět let odborné praxe v odpovídajícím oboru. Splňuje uvedené časové minimum pro technika, pokud je praxe uznána; stále musí splnit ostatní podmínky autorizace. Samotné uplynutí pěti let z něj autorizovanou osobu neudělá.",
         "key": "Technik: VŠ 3 roky, SŠ 5 let. Inženýr: magistr 3 roky, bakalář nebo jiné uznané příbuzné vzdělání 5 let.",
@@ -3526,7 +3527,7 @@ const lectureData = [
         "paragraphs": [
           "Podle § 18 odst. 1 písm. i) a § 19 písm. e) mají autorizovaný inženýr i autorizovaný technik oprávnění odborně vést provádění stavby nebo její změny jako stavbyvedoucí. Platí to v rozsahu jejich oboru či specializace.",
           "U oboru pozemní stavby tedy technik není omezen jen na jednoduché stavby z důvodu samotného druhu autorizace. Stále musí respektovat hranice oboru, zvláštní předpisy a skutečné odborné schopnosti. Autorizace neznamená neomezené oprávnění pro dopravní, vodohospodářské nebo jiné nesouvisející stavby.",
-          "Podle § 13 odst. 2 mohou inženýr i technik působící v realizaci používat označení autorizovaný stavitel. Není to automaticky vyšší stupeň oprávnění. Rozsah konkrétní autorizace se ověřuje v seznamu Komory."
+          "Podle § 13 odst. 1 mohou inženýr i technik působící v realizaci používat označení autorizovaný stavitel. Není to automaticky vyšší stupeň oprávnění. Rozsah konkrétní autorizace se ověřuje v seznamu Komory."
         ],
         "example": "Firma realizuje vícepodlažní administrativní budovu. Autorizovaný technik pozemních staveb může v rozsahu své autorizace odborně vést její provádění; počet podlaží sám o sobě nezakládá nutnost autorizovaného inženýra. Pro zvláštní odborné činnosti mimo jeho obor se zajistí příslušná spolupráce.",
         "key": "Stavbyvedení: AT a AI mají v rozsahu svého oboru stejný rozsah oprávnění.",
@@ -3709,12 +3710,12 @@ const lectureData = [
         "title": "Papírové a elektronické autorizační razítko",
         "intro": "Označení odborného dokumentu má umožnit určit, kdo za příslušný odborný výstup odpovídá.",
         "paragraphs": [
-          "U listinného dokumentu se v zákonem stanoveném režimu používá vlastnoruční podpis a otisk autorizačního razítka. Elektronická varianta využívá elektronické autorizační razítko s kvalifikovaným elektronickým podpisem a dalšími zákonnými náležitostmi. Obrázek razítka vložený do PDF sám o sobě elektronické autorizační razítko nenahrazuje.",
+          "Listinný dokument se označuje vlastnoručním podpisem a autorizačním razítkem s předepsanými údaji. Elektronické autorizační razítko podle § 13 odst. 3 písm. b) obsahuje kvalifikovaný elektronický podpis s předepsanými identifikačními údaji a musí být opatřeno kvalifikovaným elektronickým časovým razítkem. Obrázek razítka vložený do PDF sám o sobě elektronické autorizační razítko nenahrazuje.",
           "Výlučné oprávnění k dodávání a odjímání autorizačních razítek náleží Komorám. Nejde o razítko společnosti ani razítko, které lze libovolně předat kolegovi. Odborná odpovědnost je osobní.",
           "Dokumenty řádně označené podle § 13 mají pro úřední účely povahu veřejné listiny. To ovšem není záruka, že dokumentace je bezchybná, ani náhrada rozhodnutí stavebního úřadu."
         ],
         "example": "Projektant exportuje výkres do PDF a vloží do něj naskenovaný otisk razítka a podpisu. Takový obrázek není sám o sobě kvalifikovaným elektronickým podpisem ani zákonným elektronickým autorizačním razítkem. Pro řádné elektronické označení musí použít odpovídající postup.",
-        "key": "Listina: podpis a razítko. Elektronický dokument: zákonné elektronické autorizační razítko; pouhý obrázek nestačí.",
+        "key": "Listina: podpis a razítko. Elektronický dokument: kvalifikovaný podpis s předepsanými údaji a kvalifikované časové razítko.",
         "ids": [
           "C17",
           "C18",
@@ -3728,7 +3729,7 @@ const lectureData = [
             "Ano, pokud je v názvu PDF číslo autorizace."
           ],
           "correct": 0,
-          "why": "§ 13 stanoví požadavky na elektronické označení odborného dokumentu."
+          "why": "§ 13 odst. 3 písm. b) vyžaduje kvalifikovaný podpis s předepsanými údaji i kvalifikované elektronické časové razítko."
         }
       },
       {
@@ -3820,7 +3821,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Zákon rozlišuje listinné a elektronické označení dokumentů. Právní opora: § 13 odst. 3 autorizačního zákona."
+        "why": "Zákon rozlišuje listinné a elektronické označení dokumentů. Právní opora: § 13 odst. 3 autorizačního zákona. Úplné zákonné požadavky elektronické varianty zahrnují též kvalifikované elektronické časové razítko."
       },
       {
         "id": "C18",
@@ -3877,7 +3878,8 @@ const lectureData = [
         "paragraphs": [
           "Podle § 15 vykonávají projektovou činnost a související odborné služby nezávisle, vlastním jménem, na vlastní odpovědnost a za odměnu. Nesmí vykonávat činnosti nebo zaměstnání ohrožující nezávislost jejich postavení.",
           "Při společném výkonu povolání upravují vzájemné vztahy písemnou smlouvou. Společný výkon neodstraňuje osobní odpovědnost jednotlivých autorizovaných osob.",
-          "Autorizovaný technik nemá samostatné zákonné označení svobodný technik podle tohoto ustanovení. Je nutné rozlišovat formy výkonu činnosti podle § 14 a následujících ustanovení od samotného druhu autorizace."
+          "Autorizovaný technik nemá samostatné zákonné označení svobodný technik podle tohoto ustanovení. Je nutné rozlišovat formy výkonu činnosti podle § 14 a následujících ustanovení od samotného druhu autorizace.",
+          "Podle § 14 odst. 2 je nutné Komoře bez zbytečného prodlení oznámit způsob výkonu činnosti a jeho změny. Zaměstnání a samostatnou živnost lze za zákonných podmínek kombinovat."
         ],
         "example": "Dva svobodní inženýři se dohodnou na společném poskytování projektových služeb. Vzájemné vztahy upraví písemnou smlouvou. Každý nadále respektuje odborný rozsah oprávnění a pravidla odpovědnosti.",
         "key": "Nezávislost, vlastní odpovědnost a při společném výkonu písemná smlouva.",
