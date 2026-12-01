@@ -1,0 +1,137 @@
+{
+  "K1": [
+    "část zemského povrchu vymezená pouze oplocením",
+    "výhradně zastavěná část území",
+    "každá plocha stejného druhu využití bez ohledu na hranice"
+  ],
+  "K2": [
+    "jakákoli podzemní stavba",
+    "každý výrobek plnící funkci stavby bez ohledu na základ",
+    "nezastřešená zpevněná plocha"
+  ],
+  "K3": [
+    "není nikdy",
+    "je pouze tehdy, má-li přiděleno číslo popisné",
+    "je pouze u staveb ve vlastnictví obce"
+  ],
+  "K4": [
+    "výhradně pozemky bez staveb a jednotek",
+    "veškeré movité věci umístěné na pozemku",
+    "pouze budovy s číslem popisným a žádná další práva"
+  ],
+  "K5": [
+    "nejsou",
+    "jsou jen u pozemků ve vlastnictví státu",
+    "jsou jen u budov s číslem popisným"
+  ],
+  "K6": [
+    "výhradně listinné",
+    "výhradně elektronické",
+    "ústního prohlášení bez písemnosti"
+  ],
+  "K7": [
+    "k okamžiku podpisu smlouvy",
+    "k okamžiku vydání rozhodnutí o povolení vkladu",
+    "k okamžiku doručení rozhodnutí poslednímu účastníkovi"
+  ],
+  "K8": [
+    "výhradně osoba podávající návrh",
+    "výhradně dosavadní vlastník nemovitosti",
+    "výhradně katastrální úřad"
+  ],
+  "K9": [
+    "5 dnů ode dne odeslání informace o vyznačení plomby",
+    "10 dnů ode dne odeslání informace o vyznačení plomby",
+    "30 dnů ode dne odeslání informace o vyznačení plomby"
+  ],
+  "K10": [
+    "je přípustné běžné odvolání",
+    "je přípustný rozklad",
+    "je přípustná obnova řízení na návrh každého účastníka"
+  ],
+  "K11": [
+    "není přípustný žádný prostředek soudní ochrany",
+    "je přípustné odvolání k obecnímu úřadu do 15 dnů",
+    "je přípustná žaloba ve lhůtě 90 dnů od doručení rozhodnutí"
+  ],
+  "K12": [
+    "listina, která sama převádí vlastnické právo",
+    "doklad o kolaudaci stavby",
+    "rozpočtový podklad určující cenu zeměměřických prací"
+  ],
+  "K13": [
+    "vždy, i při zápisu bez jakékoli změny geometrického určení",
+    "pouze při zápisu změny vlastníka bez změny hranic",
+    "pouze pokud se zapisuje nová výše kupní ceny"
+  ],
+  "K14": [
+    "všechna vlastnická práva bez výjimky",
+    "výhradně informace o dosažených kupních cenách",
+    "pouze geometrické změny parcel"
+  ],
+  "K15": [
+    "je zápis, kterým se vždy převádí vlastnické právo",
+    "je geometrické rozdělení parcely",
+    "je forma stavebního povolení"
+  ],
+  "K16": [
+    "výhradně novým mapováním",
+    "výhradně změnou vlastníků všech parcel",
+    "výhradně vydáním územního plánu"
+  ],
+  "K17": [
+    "kupní cena, datum převodu a jméno kupujícího",
+    "pouze výměra parcely",
+    "pouze druh pozemku a evidovaná cena"
+  ],
+  "K18": [
+    "je neveřejný",
+    "je přístupný výhradně vlastníkům nemovitostí",
+    "je přístupný výhradně katastrálním úřadům"
+  ],
+  "K19": [
+    "parcelní čísla a druhy pozemků",
+    "výměry evidovaných parcel a názvy katastrálních území",
+    "údaje o poloze a hranicích parcel v katastrální mapě"
+  ],
+  "K20": [
+    "lze poskytnout komukoli anonymně bez ověření totožnosti",
+    "lze poskytnout výhradně stavebnímu úřadu",
+    "nelze poskytnout ani osobě, která prokáže totožnost"
+  ],
+  "K21": [
+    "pouze vlastník nemovitosti, jejíž údaje žádá",
+    "pouze autorizovaný zeměměřický inženýr",
+    "pouze orgán veřejné moci"
+  ],
+  "K22": [
+    "jakákoli osoba bez odborného vzdělání",
+    "výhradně osoby s vysokoškolským vzděláním v právu",
+    "výhradně stavební podnikatelé bez ohledu na vzdělání"
+  ],
+  "K23": [
+    "vstupovat do všech staveb bez souhlasu vlastníka",
+    "vstupovat na pozemky bez předchozího oznámení bez ohledu na okolnosti",
+    "vstupovat pouze na vlastní pozemky"
+  ],
+  "K24": [
+    "pouze o cenový rozpočet zeměměřických prací",
+    "pouze o architektonickou vizualizaci stavby",
+    "pouze o seznam dodavatelů stavby"
+  ],
+  "K25": [
+    "výhradně stavebním úřadem",
+    "výhradně vlastníkem dotčeného pozemku",
+    "výhradně projektantem stavby"
+  ],
+  "K26": [
+    "kdo je členem ČKAIT bez zeměměřické autorizace",
+    "kdo absolvoval kurz práce s mapou",
+    "kdo vlastní geodetický přístroj bez ohledu na kvalifikaci"
+  ],
+  "K27": [
+    "projektové dokumentace nosných konstrukcí",
+    "rozpočtů veřejných stavebních zakázek",
+    "požárně bezpečnostního řešení staveb"
+  ]
+}
