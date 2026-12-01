@@ -7882,5 +7882,1704 @@ const lectureData = [
         "why": "Princip: CCZ = národní režim; CE = příslušný evropský režim; kontrola trhu ≠ přejímka na stavbě. Právní opora: § 2 odst. 4 nařízení vlády č. 163/2002 Sb.."
       }
     ]
+  },
+  {
+    "code": "I1",
+    "title": "Organizace BOZP a odpovědnost zaměstnavatele",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 16,
+    "topic": "I",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákoník práce 262/2006 Sb.; zákon 309/2006 Sb.; NV 591/2006 Sb., 362/2005 Sb., 361/2007 Sb.; zákon 250/2021 Sb. a NV 190–194/2022 Sb. Výklad není návodem k provádění rizikových prací. Číselné hodnoty platí v kontextu uvedeného předpisu; bezpečnost konkrétní práce posuzuj samostatně.",
+    "blocks": [
+      {
+        "title": "Společné pracoviště, koordinátor a úrazy",
+        "intro": "Na stavbě se rizika jednotlivých firem vzájemně ovlivňují. Odpovědnost nelze omezit jen na vlastní pracovníky.",
+        "paragraphs": [
+          "Zaměstnavatel zajišťuje BOZP všech fyzických osob, které se s jeho vědomím zdržují na pracovišti. Při souběhu více zaměstnavatelů si písemně předávají informace o rizicích a spolupracují. Koordinátorovi BOZP poskytuje zhotovitel součinnost po celou dobu zapojení, nikoli pouze na začátku stavby.",
+          "Podle § 105 zákoníku práce se evidují všechny pracovní úrazy v knize úrazů. Záznam a dokumentace se vyhotovují u úrazu s pracovní neschopností delší než tři kalendářní dny nebo úmrtím. Od 1. 1. 2026 platí pro evidenci a hlášení NV 322/2025 Sb.; konkrétní ohlašovací povinnosti a lhůty se ověřují podle druhu úrazu.",
+          "Nezajištění bezpečnosti osob či neposkytnutí povinné součinnosti koordinátorovi může být přestupkem. Odpovědnost koordinátora nenahrazuje odpovědnost zhotovitelů."
+        ],
+        "example": "Na jednom pracovišti probíhá montáž konstrukce a současně práce jiné firmy. Zhotovitelé musí sladit pohyb osob, předat si písemně rizika a řešit vzájemné ohrožení. Samotné proškolení vlastních pracovníků nestačí.",
+        "key": "Společné pracoviště = písemná výměna rizik a spolupráce; všechny úrazy evidovat, záznam dle zákonného prahu.",
+        "ids": [
+          "I1",
+          "I2",
+          "I3",
+          "I6",
+          "I30",
+          "I31"
+        ],
+        "check": {
+          "q": "Musí se dva zaměstnavatelé na společném pracovišti písemně informovat o rizicích?",
+          "a": [
+            "Ano.",
+            "Ne, postačí ústní dohoda.",
+            "Ne, řeší to výhradně investor."
+          ],
+          "correct": 0,
+          "why": "§ 101 zákoníku práce upravuje spolupráci zaměstnavatelů."
+        }
+      },
+      {
+        "title": "Bezpečná organizace staveniště",
+        "intro": "Pracoviště se mění během dne i v průběhu stavby. Bezpečnost je průběžná úloha, ne jednorázový protokol.",
+        "paragraphs": [
+          "Podklad uvádí minimální podchodnou výšku pod vystupujícími prvky 2,1 m, oplocení staveniště v zastavěném území nejméně 1,8 m a ruční stohování pytlovaných sypkých materiálů do 1,5 m. Jde o konkrétní situace z předpisů, nikoli univerzální rozměry všech konstrukcí.",
+          "Při změně počasí, geologických či provozních podmínek se přizpůsobí technologické postupy a pracovníci se s nimi neprodleně seznámí. Odborné prohlídky probíhají v intervalech dle dokumentace a po změně polohy či události ohrožující stabilitu. Osamocená práce v rizikových místech vyžaduje pravidla dorozumívání a účinný dohled pro včasnou pomoc; někde je osamocená práce zakázána.",
+          "Lakýrnické práce jsou v podkladu příkladem velmi nečisté práce. Kategorizace znečištění je důležitá pro hygienické zázemí; skutečná expozice se posuzuje samostatně."
+        ],
+        "example": "Silný déšť změní stav podloží a přístupových cest. Zhotovitel znovu posoudí bezpečnost, upraví postup a informuje pracovníky před obnovením dotčených činností.",
+        "key": "2,1 m podchod; 1,8 m oplocení; 1,5 m ruční stohování pytlů; změna podmínek vyžaduje reakci.",
+        "ids": [
+          "I5",
+          "I7",
+          "I8",
+          "I9",
+          "I10",
+          "I11",
+          "I12"
+        ],
+        "check": {
+          "q": "Stačí po mimořádné události pokračovat podle původního postupu bez ověření stability?",
+          "a": [
+            "Ne, musí se posoudit změněné podmínky.",
+            "Ano, pokud je harmonogram napjatý.",
+            "Ano, pokud se nic nezřítilo."
+          ],
+          "correct": 0,
+          "why": "Předpis vyžaduje odborné prohlídky a reakci na změny."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "I1",
+        "q": "Zaměstnavatel…",
+        "a": [
+          "je povinen zajišťovat bezpečnost a ochranu zdraví při práci všech osob, které se s jeho vědomím zdržují na jeho pracovišti",
+          "zajišťuje BOZP jen pro vlastní zaměstnance bez ohledu na ostatní osoby",
+          "zajišťuje BOZP pouze během kontrol inspekce práce",
+          "přenáší odpovědnost za BOZP výhradně na přítomné osoby"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Společné pracoviště = písemná výměna rizik a spolupráce; všechny úrazy evidovat, záznam dle zákonného prahu. Právní opora: § 101 odst. 5 zákoníku práce."
+      },
+      {
+        "id": "I2",
+        "q": "Zaměstnavatelé…",
+        "a": [
+          "jsou povinni vzájemně se písemně informovat o rizicích a vzájemně spolupracovat při zajišťování bezpečnosti a ochrany zdraví při práci, plní-li na jednom pracovišti úkoly zaměstnanci dvou a více zaměstnavatelů",
+          "se nemusí vzájemně informovat o rizicích, pokud mají různé zakázky",
+          "spolupracují jen na základě dobrovolné ústní dohody",
+          "informují o rizicích pouze své vlastní zaměstnance, nikoli ostatní zaměstnavatele na pracovišti"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Společné pracoviště = písemná výměna rizik a spolupráce; všechny úrazy evidovat, záznam dle zákonného prahu. Právní opora: § 101 odst. 3 zákoníku práce."
+      },
+      {
+        "id": "I3",
+        "q": "U kterých pracovních úrazů vyhotovuje zaměstnavatel podle studijního podkladu záznam a vede dokumentaci?",
+        "a": [
+          "U úrazů s pracovní neschopností delší než tři kalendářní dny nebo s následkem smrti.",
+          "Jen u úrazů s neschopností delší než 30 dnů.",
+          "Jen u nesmrtelných úrazů.",
+          "Jen na žádost zaměstnance."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Společné pracoviště = písemná výměna rizik a spolupráce; všechny úrazy evidovat, záznam dle zákonného prahu. Právní opora: § 105 odst. 3 zákoníku práce."
+      },
+      {
+        "id": "I6",
+        "q": "Zhotovitel je povinen…",
+        "a": [
+          "poskytovat koordinátorovi součinnost potřebnou pro plnění jeho úkolů po celou dobu svého zapojení do přípravy a realizace stavby.",
+          "poskytnout součinnost koordinátorovi pouze před zahájením stavby",
+          "poskytovat součinnost pouze na závěr stavby",
+          "poskytovat součinnost výhradně při pracovním úrazu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Společné pracoviště = písemná výměna rizik a spolupráce; všechny úrazy evidovat, záznam dle zákonného prahu. Právní opora: § 16 zákona č. 309/2006 Sb.."
+      },
+      {
+        "id": "I30",
+        "q": "Fyzická osoba se dopustí přestupku na úseku bezpečnosti práce tím, že nezajistí s ohledem na možné ohrožení života nebo zdraví bezpečnost…",
+        "a": [
+          "fyzických osob zdržujících se s jejím vědomím na jejích pracovištích",
+          "pouze fyzických osob v pracovním poměru k ní, bez ohledu na ostatní osoby",
+          "výhradně osob zdržujících se mimo pracoviště",
+          "pouze zaměstnanců kontrolního orgánu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Společné pracoviště = písemná výměna rizik a spolupráce; všechny úrazy evidovat, záznam dle zákonného prahu. Právní opora: §17 zákona č. 251/2005 Sb.."
+      },
+      {
+        "id": "I31",
+        "q": "Fyzická osoba se dopustí přestupku na úseku bezpečnosti práce tím, že…",
+        "a": [
+          "neplní povinnost zhotovitele poskytovat koordinátorovi bezpečnosti a ochrany zdraví při práci na staveništi součinnost, ačkoli k tomu má povinnost podle zákona o zajištění dalších podmínek bezpečnosti a ochrany zdraví při práci",
+          "poskytuje koordinátorovi zákonem požadovanou součinnost",
+          "splní všechny zákonné povinnosti zhotovitele",
+          "předá koordinátorovi požadované podklady včas a v potřebném rozsahu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Společné pracoviště = písemná výměna rizik a spolupráce; všechny úrazy evidovat, záznam dle zákonného prahu. Právní opora: §17 zákona č. 251/2005 Sb.."
+      },
+      {
+        "id": "I5",
+        "q": "Který z uvedených druhů práce je v předpisu uveden jako příklad velmi nečisté práce?",
+        "a": [
+          "Práce lakýrníků.",
+          "pracovníci provádějící výhradně administrativní práce v kanceláři",
+          "telefonní operátoři v čistém prostředí",
+          "pracovníci knihovny při běžné výpůjční činnosti"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: 2,1 m podchod; 1,8 m oplocení; 1,5 m ruční stohování pytlů; změna podmínek vyžaduje reakci. Právní opora: příloha č. 4 nařízení vlády č. 390/2021 Sb.."
+      },
+      {
+        "id": "I7",
+        "q": "Pod vystupujícími konstrukčními prvky nad komunikacemi, zejména pod zavěšeným vedením, kabelovými lávkami, svítidly apod., musí být ve všech prostorech, kde se zdržují nebo procházejí osoby, dodržena alespoň minimální podchodná výška od podlahy…",
+        "a": [
+          "2,1 m",
+          "1,8 m",
+          "2,0 m",
+          "2,5 m"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: 2,1 m podchod; 1,8 m oplocení; 1,5 m ruční stohování pytlů; změna podmínek vyžaduje reakci. Právní opora: příloha nařízení vlády č. 101/2005 Sb.."
+      },
+      {
+        "id": "I8",
+        "q": "Staveniště v zastavěném území obce nebo organizace musí být z důvodu zajištění ochrany stavby, zařízení a osob souvisle oploceno do výšky nejméně…",
+        "a": [
+          "1,8 m",
+          "1,2 m",
+          "1,5 m",
+          "2,5 m"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: 2,1 m podchod; 1,8 m oplocení; 1,5 m ruční stohování pytlů; změna podmínek vyžaduje reakci. Právní opora: příloha č. 1 nařízení vlády č. 591/2006 Sb."
+      },
+      {
+        "id": "I9",
+        "q": "Dojde-li v průběhu prací ke změně povětrnostní situace nebo geologických, hydrogeologických, popř. provozních podmínek, které by mohly nepříznivě ovlivnit bezpečnost práce zejména při používání a provozu strojů, zajistí zhotovitel bez zbytečného odkladu…",
+        "a": [
+          "provedení nezbytné změny technologických postupů tak, aby byla zajištěna bezpečnost práce a ochrana zdraví fyzických osob a se změnou technologických postupů neprodleně seznámí příslušné fyzické osoby",
+          "pokračování podle původních postupů bez ohledu na změnu rizik",
+          "pouze dodatečný zápis po dokončení prací",
+          "pouze změnu harmonogramu bez přehodnocení bezpečnosti"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: 2,1 m podchod; 1,8 m oplocení; 1,5 m ruční stohování pytlů; změna podmínek vyžaduje reakci. Právní opora: příloha č. 1 nařízení vlády č. 591/2006 Sb.."
+      },
+      {
+        "id": "I10",
+        "q": "Zhotovitel zajišťuje provádění odborných prohlídek pracoviště…",
+        "a": [
+          "způsobem a v intervalech stanovených v průvodní dokumentaci, vždy však po změně polohy a po mimořádných událostech, které mohly ovlivnit jeho stabilitu a pevnost",
+          "jen před prvním použitím pracoviště",
+          "výhradně jednou za kalendářní rok",
+          "pouze na žádost pracovníků po dokončení stavby"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: 2,1 m podchod; 1,8 m oplocení; 1,5 m ruční stohování pytlů; změna podmínek vyžaduje reakci. Právní opora: příloha č. 1 nařízení vlády č. 591/2006 Sb.."
+      },
+      {
+        "id": "I11",
+        "q": "Sypké materiály v pytlích se mohou ručně skladovat do výšky…",
+        "a": [
+          "1,5 m",
+          "1,0 m",
+          "2,0 m",
+          "3,0 m"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: 2,1 m podchod; 1,8 m oplocení; 1,5 m ruční stohování pytlů; změna podmínek vyžaduje reakci. Právní opora: příloha č. 3 nařízení vlády č. 591/2006 Sb.."
+      },
+      {
+        "id": "I12",
+        "q": "V místech s nebezpečím výbuchu, zasypání, otravy, utonutí, pádu z výšky nebo do hloubky zajišťuje zhotovitel, aby fyzické osoby pracující na takovém pracovišti osamoceně byly seznámeny s pravidly dorozumívání pro případ nehody, a stanoví účinnou formu dohledu…",
+        "a": [
+          "pro potřebu včasného poskytnutí první pomoci",
+          "pouze pro kontrolu docházky",
+          "výhradně pro výpočet výkonové odměny",
+          "pouze pro evidenci spotřeby materiálu"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: 2,1 m podchod; 1,8 m oplocení; 1,5 m ruční stohování pytlů; změna podmínek vyžaduje reakci. Právní opora: příloha č. 1 nařízení vlády č. 591/2006 Sb.."
+      }
+    ]
+  },
+  {
+    "code": "I2",
+    "title": "Výkopy, pády a bezpečnost konstrukcí",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 24,
+    "topic": "I",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákoník práce 262/2006 Sb.; zákon 309/2006 Sb.; NV 591/2006 Sb., 362/2005 Sb., 361/2007 Sb.; zákon 250/2021 Sb. a NV 190–194/2022 Sb. Výklad není návodem k provádění rizikových prací. Číselné hodnoty platí v kontextu uvedeného předpisu; bezpečnost konkrétní práce posuzuj samostatně.",
+    "blocks": [
+      {
+        "title": "Výkopy a rozdíly výšek",
+        "intro": "Číselné hranice pomáhají rozpoznat povinnost, ale nenahrazují vyhodnocení nebezpečí sesuvu.",
+        "paragraphs": [
+          "U ručně kopaných svislých výkopů se pažení vyžaduje při hloubce větší než 1,3 m v zastavěném a větší než 1,5 m v nezastavěném území. Nestabilní, podmáčené nebo otřesy namáhané zeminy mohou vyžadovat zabezpečení i při menších hloubkách. Strojně hloubené výkopy mají samostatná pravidla. Na odlehlém pracovišti bez dohledu nelze od hloubky 1,3 m pracovat osamoceně.",
+          "Komunikace pro ruční přepravu zeminy kolečkem má podle podkladu maximální sklon 1:5 (20 %), dostatečnou šířku, únosnost a nekluzký povrch. U vymezených pracovišť, mostů, schodišť a ramp se zábradlí vyžaduje při rozdílu úrovní nad 0,5 m, není-li bezpečnost řešena jinak.",
+          "Zákonná hranice nezaručuje bezpečnost pod ní. Zohledňují se okolní zatížení, druh zeminy, voda, sítě a další podmínky."
+        ],
+        "example": "Ruční výkop v zastavěném území má hloubku 1,4 m. Překračuje hranici 1,3 m; současně se musí posoudit všechny další bezpečnostní podmínky, nikoli jen hloubka.",
+        "key": "Ruční svislé výkopy: nad 1,3/1,5 m; osamoceně bez dohledu na odlehlém pracovišti od 1,3 m ne.",
+        "ids": [
+          "I13",
+          "I14",
+          "I15",
+          "I16",
+          "I17"
+        ],
+        "check": {
+          "q": "Je výkop hluboký 1 m vždy bezpečný bez jakéhokoli zajištění?",
+          "a": [
+            "Ne, podmínky zeminy a okolí mohou vyžadovat ochranu i dříve.",
+            "Ano, do 1,3 m je vždy bezpečný.",
+            "Ano, pokud je ruční."
+          ],
+          "correct": 0,
+          "why": "Hranice nejsou univerzálním potvrzením bezpečnosti."
+        }
+      },
+      {
+        "title": "Ochrana proti pádu",
+        "intro": "Pád se nejlépe řeší zamezením přístupu k nebezpečnému okraji, nikoli pouze osobním zachycením.",
+        "paragraphs": [
+          "NV 362/2005 Sb. stanoví ochranu při libovolné výšce nad vodou či nebezpečnými látkami a obecně při výšce nebo hloubce nad 1,5 m, není-li stanoveno jinak. Nechráněné otvory ve stěnách se za podmínek předpisu zabezpečují při pádu do hloubky nad 1,5 m; výjimky zahrnují dolní okraj výše než 1,1 m nebo otvor současně užší než 0,30 m a nižší než 0,75 m.",
+          "Horní tyč zábradlí má v uvedeném režimu alespoň 1,1 m, pokud zvláštní předpis neurčuje jinak. Na souvislé ploše se sklonem nejvýše 10° lze za stanovených podmínek použít vymezení vhodnou zábranou alespoň 1,5 m od okraje. Nejde o univerzální náhradu ochranného zábradlí.",
+          "Kolektivní ochrana má přednost před osobní: chrání více osob a méně závisí na jejich jednotlivém jednání. Způsob ochrany určuje odborné posouzení rizik."
+        ],
+        "example": "Na střeše s nízkým sklonem je třeba určit bezpečný pracovní prostor. Nelze automaticky zvolit pouhou pásku ve vzdálenosti 1,5 m; musí být splněny požadavky na vhodnou ochranu a konkrétní pracovní postup.",
+        "key": "Přednost kolektivní ochrany; hranice 1,5 m není výjimkou nad vodou a nebezpečnými látkami.",
+        "ids": [
+          "I18",
+          "I21",
+          "I22",
+          "I23",
+          "I24"
+        ],
+        "check": {
+          "q": "Která ochrana proti pádu má podle předpisu přednost?",
+          "a": [
+            "Kolektivní.",
+            "Vždy osobní bez posouzení kolektivní.",
+            "Pouze výstražný nápis."
+          ],
+          "correct": 0,
+          "why": "§ 3 NV 362/2005 Sb. upřednostňuje kolektivní ochranu."
+        }
+      },
+      {
+        "title": "Bednění a bourací práce",
+        "intro": "Dočasná konstrukce může být stejně důležitá jako definitivní nosná konstrukce. Odbedňování a bourání mění přenos zatížení.",
+        "paragraphs": [
+          "Únosnost bednění a podpěrných konstrukcí se dokládá statickým výpočtem v dodavatelské dokumentaci, mimo prvky bez konstrukčního rizika. Před uvolněním podpěr musí být ověřeno, zda má konstrukce požadovanou únosnost a zda postup odpovídá dokumentaci.",
+          "Otázka I20 připouští použití žebříku při vymezeném odbedňování do výšky konstrukce 3 m nad pracovní podlahou, pouze pokud se neodstraňují nosné části a stabilita žebříku nezávisí na demontovaných prvcích. Jde o úzce vymezenou podmínku, nikoli obecné povolení práce ze žebříku.",
+          "Při bourání se zajišťuje stabilita okolních staveb. Ručně lze odstraňovat konstrukční prvky jen nejsou-li zatíženy; skutečný postup vychází z průzkumu, odborné dokumentace a zajištění."
+        ],
+        "example": "Při plánování demolice se zjistí, že sousední konstrukce využívá společný nosný prvek. Práce se nesmí provést pouze podle pořadí vyklizení místností; odborně se posoudí stabilita a odpovídající zajištění.",
+        "key": "Statika dočasných konstrukcí, kontrolované odbednění a stabilita okolí jsou samostatné povinnosti.",
+        "ids": [
+          "I19",
+          "I20",
+          "I25",
+          "I26"
+        ],
+        "check": {
+          "q": "Lze ručně odstranit zatížený nosný prvek pouze proto, že je malý?",
+          "a": [
+            "Ne.",
+            "Ano.",
+            "Ano, pokud se pracuje rychle."
+          ],
+          "correct": 0,
+          "why": "Podklad požaduje, aby ručně odstraňované prvky nebyly zatíženy."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "I13",
+        "q": "Zábradlí, není-li bezpečnost osob zajištěna jiným způsobem, například parapety, zdivem nebo jinou konstrukcí, musí být zřízena na volných okrajích mostů, lávek, ochozů, galerií, na schodištích a vyrovnávacích rampách a u pracovišť a komunikací o nestejné úrovni, je-li rozdíl úrovní vyšší než…",
+        "a": [
+          "0,5 m",
+          "0,3 m",
+          "1,0 m",
+          "1,5 m"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Ruční svislé výkopy: nad 1,3/1,5 m; osamoceně bez dohledu na odlehlém pracovišti od 1,3 m ne. Právní opora: příloha nařízení vlády č. 101/2005 Sb.."
+      },
+      {
+        "id": "I14",
+        "q": "Od jaké hloubky nesmí pracovník na odlehlém pracovišti provádět výkopové práce osamoceně?",
+        "a": [
+          "1,3 m",
+          "0,5 m",
+          "1,5 m",
+          "2,0 m"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Ruční svislé výkopy: nad 1,3/1,5 m; osamoceně bez dohledu na odlehlém pracovišti od 1,3 m ne. Právní opora: příloha č. 3 nařízení vlády č. 591/2006 Sb.."
+      },
+      {
+        "id": "I15",
+        "q": "Svislé stěny (boky) ručních výkopů musí být v zastavěném území zajištěny pažením při hloubce větší než…",
+        "a": [
+          "1,3 m",
+          "1,0 m",
+          "1,5 m",
+          "2,0 m"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Ruční svislé výkopy: nad 1,3/1,5 m; osamoceně bez dohledu na odlehlém pracovišti od 1,3 m ne. Právní opora: příloha č. 3 nařízení vlády č. 591/2006 Sb.."
+      },
+      {
+        "id": "I16",
+        "q": "Svislé stěny (boky) ručních výkopů musí být v nezastavěném území zajištěny pažením při hloubce větší než…",
+        "a": [
+          "1,5 m",
+          "1,0 m",
+          "1,3 m",
+          "2,0 m"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Ruční svislé výkopy: nad 1,3/1,5 m; osamoceně bez dohledu na odlehlém pracovišti od 1,3 m ne. Právní opora: příloha č. 3 nařízení vlády č. 591/2006 Sb.."
+      },
+      {
+        "id": "I17",
+        "q": "Pro přepravu zeminy kolečkem musí být zřízena dostatečně široká a únosná komunikace bez prudkých přechodů; její povrch nesmí být kluzký a podle okolností musí být zpevněn a musí být ve sklonu nejvýše…",
+        "a": [
+          "1:5",
+          "1:2",
+          "1:3",
+          "1:4"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Ruční svislé výkopy: nad 1,3/1,5 m; osamoceně bez dohledu na odlehlém pracovišti od 1,3 m ne. Právní opora: příloha č. 3 nařízení vlády č. 591/2006 Sb.."
+      },
+      {
+        "id": "I18",
+        "q": "Nechráněné otvory ve stěnách, s výjimkou otvorů, jejichž dolní okraj leží výše než 1,1 m nad podlahou, nebo otvorů o šířce menší než 0,30 m a výšce menší než 0,75 m, musí být zabezpečeny proti vypadnutí osob, pokud by mohlo dojít k pádu do hloubky větší než…",
+        "a": [
+          "1,5 m",
+          "0,5 m",
+          "1,0 m",
+          "2,5 m"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Přednost kolektivní ochrany; hranice 1,5 m není výjimkou nad vodou a nebezpečnými látkami. Právní opora: příloha nařízení vlády č. 101/2005 Sb.."
+      },
+      {
+        "id": "I21",
+        "q": "Pokud nařízení vlády č. 362/2005 Sb., o bližších požadavcích na bezpečnost a ochranu zdraví při práci na pracovištích s nebezpečím pádu z výšky nebo do hloubky, nestanoví jinak, musí být zabezpečení proti pádu osob provedeno na pracovištích a přístupových komunikacích v libovolné výšce nad vodou nebo nad látkami ohrožujícími v případě pádu život nebo zdraví osob například popálením, poleptáním, akutní otravou, zadušením a na všech ostatních pracovištích a přístupových komunikacích, pokud leží ve výšce nad okolní úrovní, případně pokud pod nimi volná hloubka přesahuje…",
+        "a": [
+          "1,5 m",
+          "0,5 m",
+          "1,0 m",
+          "2,0 m"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Přednost kolektivní ochrany; hranice 1,5 m není výjimkou nad vodou a nebezpečnými látkami. Právní opora: § 3 odst. 1 nařízení vlády č. 362/2005 Sb.."
+      },
+      {
+        "id": "I22",
+        "q": "Pokud zvláštní předpis nestanoví jinak, považuje se za dostatečnou výška horní tyče (madla) zábradlí…",
+        "a": [
+          "1,1 m",
+          "0,8 m",
+          "0,9 m",
+          "1,3 m"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Přednost kolektivní ochrany; hranice 1,5 m není výjimkou nad vodou a nebezpečnými látkami. Právní opora: příloha nařízení vlády č. 362/2005 Sb.."
+      },
+      {
+        "id": "I23",
+        "q": "Pokud nařízení vlády č. 362/2005 Sb., o bližších požadavcích na bezpečnost a ochranu zdraví při práci na pracovištích s nebezpečím pádu z výšky nebo do hloubky, nestanoví jinak, není nutné provádět ochranu proti pádu na souvislé ploše, jejíž sklon od vodorovné roviny nepřesahuje 10 stupňů, pokud pracoviště, popř. přístupová komunikace, jsou vymezeny vhodnou ochranou proti pádu, například zábranou umístěnou ve vzdálenosti od okraje…",
+        "a": [
+          "nejméně 1,5 m",
+          "nejméně 0,5 m",
+          "nejméně 1,0 m",
+          "nejméně 2,5 m"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Přednost kolektivní ochrany; hranice 1,5 m není výjimkou nad vodou a nebezpečnými látkami. Právní opora: § 3 odst. 3 nařízení vlády č. 362/2005 Sb.."
+      },
+      {
+        "id": "I24",
+        "q": "Ochranu proti pádu zajišťuje zaměstnavatel přednostně pomocí…",
+        "a": [
+          "prostředků kolektivní ochrany",
+          "výhradně osobních ochranných prostředků bez posouzení kolektivní ochrany",
+          "pouze výstražných tabulek",
+          "výhradně ústního poučení"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Přednost kolektivní ochrany; hranice 1,5 m není výjimkou nad vodou a nebezpečnými látkami. Právní opora: § 3 nařízení vlády č. 362/2005 Sb.."
+      },
+      {
+        "id": "I19",
+        "q": "Únosnost podpěrných konstrukcí a bednění musí být doložena…",
+        "a": [
+          "statickým výpočtem v dodavatelské dokumentaci s výjimkou prvků bez konstrukčního rizika",
+          "pouze vizuálním odhadem montážníka",
+          "výhradně cenou použitého bednění",
+          "pouze fotografií sestavené konstrukce"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Princip: Statika dočasných konstrukcí, kontrolované odbednění a stabilita okolí jsou samostatné povinnosti. Právní opora: příloha č. 3 nařízení vlády č. 591/2006 Sb.."
+      },
+      {
+        "id": "I20",
+        "q": "Při odbedňovacích pracích, kdy se neuvolňují nebo neodstraňují nosné části bednění a stabilita žebříku není závislá na demontovaných částech bednění a podpěr, lze použít pouze žebříku do výše odbedňovací konstrukce nad pracovní podlahou…",
+        "a": [
+          "3 m",
+          "2 m",
+          "4 m",
+          "5 m"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Princip: Statika dočasných konstrukcí, kontrolované odbednění a stabilita okolí jsou samostatné povinnosti. Právní opora: příloha č. 3 nařízení vlády č. 591/2006 Sb.."
+      },
+      {
+        "id": "I25",
+        "q": "Zhotovitel zajistí,…",
+        "a": [
+          "aby při provádění bouracích prací bylo provedeno statické zajištění okolních staveb tak, aby nebyla ohrožena jejich stabilita",
+          "aby se stabilita okolních staveb řešila až po demolici",
+          "aby se posuzovala pouze demolovaná stavba bez ohledu na okolní stavby",
+          "aby se ochrana sousedních staveb nechala výhradně na jejich vlastníkovi"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Princip: Statika dočasných konstrukcí, kontrolované odbednění a stabilita okolí jsou samostatné povinnosti. Právní opora: příloha č. 3 nařízení vlády č. 591/2006 Sb.."
+      },
+      {
+        "id": "I26",
+        "q": "Konstrukční prvky mohou být při ručním bourání odstraněny jen tehdy,…",
+        "a": [
+          "nejsou-li zatíženy",
+          "jsou-li plně zatíženy",
+          "pokud jejich únosnost ještě nebyla posouzena",
+          "bez ohledu na zatížení"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Princip: Statika dočasných konstrukcí, kontrolované odbednění a stabilita okolí jsou samostatné povinnosti. Právní opora: příloha č. 3 nařízení vlády č. 591/2006 Sb.."
+      }
+    ]
+  },
+  {
+    "code": "I3",
+    "title": "Hygiena práce a vyhrazená technická zařízení",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 24,
+    "topic": "I",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákoník práce 262/2006 Sb.; zákon 309/2006 Sb.; NV 591/2006 Sb., 362/2005 Sb., 361/2007 Sb.; zákon 250/2021 Sb. a NV 190–194/2022 Sb. Výklad není návodem k provádění rizikových prací. Číselné hodnoty platí v kontextu uvedeného předpisu; bezpečnost konkrétní práce posuzuj samostatně.",
+    "blocks": [
+      {
+        "title": "Větrání, chlad a chemická expozice",
+        "intro": "Ochrana zdraví zahrnuje i působení látek, teploty a prostředí. Číselné požadavky mají vždy konkrétní kontext.",
+        "paragraphs": [
+          "Podklad uvádí při lepení vymezených plastových, pryžových, korkových a obdobných krytin intenzivní nepřerušované větrání během lepení a nejméně 24 hodin po něm kvůli nebezpečí výbušné atmosféry. Další podmínky závisí na použitých látkách a pracovním prostředí.",
+          "Ochranný nápoj proti chladu se poskytuje v uvedených podmínkách při korigované nebo rozhodné teplotě nižší než 4 °C. Nejde o obecnou hranici bezpečnosti práce v chladu.",
+          "V případě mimořádné expozice chemické látce, kdy dostupná technická opatření nepostačují, uvádí podklad jako přijatelnou míru snížení 1/3 nejvyšší přípustné koncentrace pro chemickou látku nebo směs. To není univerzální limit pro všechny látky ani návod k zásahu."
+        ],
+        "example": "Při aplikaci krytiny se zohlední bezpečnostní list, větrání a riziko výbušné atmosféry. Samotné ukončení lepení neznamená ukončení opatření.",
+        "key": "24 h větrání v uvedeném režimu; pod 4 °C ochranný nápoj; 1/3 NPK v konkrétní mimořádné situaci.",
+        "ids": [
+          "I27",
+          "I28",
+          "I29"
+        ],
+        "check": {
+          "q": "Končí požadavek na větrání uvedený v I27 okamžikem ukončení lepení?",
+          "a": [
+            "Ne, trvá ještě nejméně 24 hodin.",
+            "Ano.",
+            "Ano, pokud je podlaha suchá."
+          ],
+          "correct": 0,
+          "why": "Podklad stanoví také dobu po ukončení prací."
+        }
+      },
+      {
+        "title": "Správa, revize a havárie VTZ",
+        "intro": "Vyhrazená technická zařízení (VTZ) mají zvýšené riziko kvůli svému charakteru nebo akumulované energii.",
+        "paragraphs": [
+          "Zákon 250/2021 Sb. rozlišuje tlaková, zdvihací, elektrická a plynová VTZ. Státní správu vykonává MPSV, SÚIP a oblastní inspektoráty práce; pověřenou organizací je Technická inspekce ČR (TIČR). Nezaměňuj kontrolní orgán a odbornou pověřenou organizaci.",
+          "Revize je odborné posouzení technické a provozní bezpečnosti prohlídkou, zkouškou nebo měřením, případně posouzením dokumentace a obsluhy; provádí ji revizní technik. Nejde pouze o vizuální kontrolu nebo evidenci zařízení.",
+          "Provozovatel má bez zbytečného odkladu ohlásit oblastnímu inspektorátu havárii související s VTZ, při níž majetková škoda zjevně přesahuje 5 mil. Kč. Další povinnosti při ohrožení osob či pracovních úrazech se posuzují odděleně."
+        ],
+        "example": "Při přejímce zařízení se ověří jeho právní zařazení a požadované doklady o bezpečnosti. Pouhé potvrzení dodavatele o montáži nemusí nahradit požadovanou revizi.",
+        "key": "VTZ: tlaková, zdvihací, elektrická, plynová; revize odborně ověřuje bezpečnost.",
+        "ids": [
+          "I32",
+          "I33",
+          "I34",
+          "I35",
+          "I36"
+        ],
+        "check": {
+          "q": "Kdo je pověřenou organizací podle podkladu?",
+          "a": [
+            "Technická inspekce ČR.",
+            "ČKAIT.",
+            "Katastrální úřad."
+          ],
+          "correct": 0,
+          "why": "TIČR plní úkoly pověřené organizace."
+        }
+      },
+      {
+        "title": "Druhy VTZ a hranice klasifikace",
+        "intro": "Klasifikace závisí na druhu zařízení, jeho parametrech a zákonných výjimkách.",
+        "paragraphs": [
+          "Vedoucí elektrotechnik může v zákonném rozsahu projektovat vyhrazená elektrická zařízení, která nejsou předmětem autorizace podle autorizačního zákona. Elektrická VTZ zahrnují vymezené instalace, zařízení pro výrobu, rozvod a odběr elektřiny a ochranu před atmosférickou či statickou elektřinou. Odpovědnou osobu pro provoz plynového VTZ určuje provozovatel a zajišťuje seznámení s předpisy.",
+          "U tlakových zařízení je v podkladu významná hranice nejvyššího pracovního tlaku nad 0,5 bar, ale záleží také na látce, teplotě a dalších parametrech. Není správné klasifikovat všechna zařízení jen podle tlaku.",
+          "Mezi zdvihací zařízení I. třídy patří podle podkladu motorické jeřáby a zdvihadla od 3 200 kg, ruční od 5 000 kg, stavební výtahy pro osoby a náklad a vymezené regálové zakladače. Seznam a výjimky se ověřují v NV 193/2022 Sb."
+        ],
+        "example": "Při pořizování stavebního výtahu pro osoby a náklad se neposuzuje pouze jeho nosnost. Samotný druh zařízení je relevantní pro klasifikaci a následné požadavky na provoz.",
+        "key": "Elektrická, plynová, tlaková a zdvihací zařízení mají vlastní prováděcí předpisy; 3 200/5 000 kg je hranice pro uvedená zdvihadla I. třídy.",
+        "ids": [
+          "I37",
+          "I38",
+          "I39",
+          "I40",
+          "I41"
+        ],
+        "check": {
+          "q": "Je každá tlaková nádoba automaticky VTZ pouze kvůli názvu zařízení?",
+          "a": [
+            "Ne, posuzují se zákonné parametry a výjimky.",
+            "Ano.",
+            "Ano, i bez přetlaku."
+          ],
+          "correct": 0,
+          "why": "Klasifikace vyžaduje splnění definice v příslušném předpisu."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "I27",
+        "q": "Při lepení krytin z plastových, pryžových, korkových a obdobných materiálů je třeba zajistit intenzivní nepřerušované větrání vymezeného pracoviště k předcházení vzniku výbušné atmosféry, a to po celou dobu lepení a po jeho ukončení nejméně…",
+        "a": [
+          "24 hodin",
+          "6 hodin",
+          "12 hodin",
+          "48 hodin"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: 24 h větrání v uvedeném režimu; pod 4 °C ochranný nápoj; 1/3 NPK v konkrétní mimořádné situaci. Právní opora: příloha č. 3 nařízení vlády č. 591/2006 Sb.."
+      },
+      {
+        "id": "I28",
+        "q": "Ochranný nápoj chránící před zátěží chladem se poskytuje při práci na nevenkovním pracovišti, na němž musí být udržována operativní nebo výsledná teplota jako technologický požadavek, nebo na venkovním pracovišti, na němž je korigovaná teplota vzduchu, pokud je tato teplota nižší než…",
+        "a": [
+          "4 °C",
+          "0 °C",
+          "8 °C",
+          "12 °C"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: 24 h větrání v uvedeném režimu; pod 4 °C ochranný nápoj; 1/3 NPK v konkrétní mimořádné situaci. Právní opora: § 8 nařízení vlády č. 361/2007 Sb.."
+      },
+      {
+        "id": "I29",
+        "q": "Přijatelnou mírou snížení expozice chemické látce nebo prachu, pokud v případě mimořádné události nepostačují dostupná technická opatření k omezení nadměrné expozice zaměstnance chemické látce nebo prachu na přijatelnou míru, jde-li o chemickou látku nebo směs, se rozumí…",
+        "a": [
+          "1/3 její nejvyšší přípustné koncentrace",
+          "1/2 její nejvyšší přípustné koncentrace",
+          "celé její nejvyšší přípustné koncentrace",
+          "dvojnásobek její nejvyšší přípustné koncentrace"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: 24 h větrání v uvedeném režimu; pod 4 °C ochranný nápoj; 1/3 NPK v konkrétní mimořádné situaci. Právní opora: § 12 nařízení vlády č. 361/2007 Sb.."
+      },
+      {
+        "id": "I32",
+        "q": "Státní správu v oblasti bezpečnosti provozu vyhrazených technických zařízení vykonávají…",
+        "a": [
+          "Ministerstvo práce a sociálních věcí, Státní úřad inspekce práce a oblastní inspektoráty práce.",
+          "Ministerstvo financí a celní úřady",
+          "Ministerstvo dopravy a katastrální úřady",
+          "výhradně obecní stavební úřady"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: VTZ: tlaková, zdvihací, elektrická, plynová; revize odborně ověřuje bezpečnost. Právní opora: § 4 zákona č. 250/2021 Sb.."
+      },
+      {
+        "id": "I33",
+        "q": "Kdo je pověřenou organizací k plnění úkolů v oblasti bezpečnosti provozu vyhrazených technických zařízení?",
+        "a": [
+          "Technická inspekce ČR",
+          "Česká obchodní inspekce",
+          "Česká komora autorizovaných inženýrů a techniků",
+          "Český statistický úřad"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: VTZ: tlaková, zdvihací, elektrická, plynová; revize odborně ověřuje bezpečnost. Právní opora: § 24 odst. 3 zákona č. 250/2021 Sb.."
+      },
+      {
+        "id": "I34",
+        "q": "Vyhrazeným technickým zařízením podle zákona č. 250/2021 Sb. se rozumí…",
+        "a": [
+          "tlakové, zdvihací, elektrické nebo plynové zařízení, které při provozu svým charakterem nebo akumulovanou energií, v důsledku nesprávného použití, výskytem provozních rizik vyvolávajících nebezpečné situace nebo nedodržením podmínek bezpečného provozu představuje závažné riziko ohrožení života, zdraví a bezpečnosti fyzických osob.",
+          "jakékoli ruční nářadí bez ohledu na jeho rizika",
+          "pouze zařízení určené k administrativní práci",
+          "každý stavební výrobek bez ohledu na charakter provozu"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: VTZ: tlaková, zdvihací, elektrická, plynová; revize odborně ověřuje bezpečnost. Právní opora: § 2, odst. 1 písm. a) zákona č. 250/2021 Sb.."
+      },
+      {
+        "id": "I35",
+        "q": "Revizí se podle zákona č. 250/2021 Sb. rozumí…",
+        "a": [
+          "posouzení provozní a technické bezpečnosti vyhrazeného technického zařízení uváděného do provozu nebo již provozovaného, při kterém se prohlídkou, zkouškou nebo měřením ověřuje, zda zařízení odpovídá právním a ostatním předpisům k zajištění bezpečnosti a ochrany zdraví při práci, popřípadě posouzení technické dokumentace a odborné způsobilosti obsluhy a provádí ji revizní technik",
+          "pouhé vizuální posouzení vzhledu zařízení jeho vlastníkem",
+          "výhradně stanovení pořizovací ceny zařízení",
+          "pouze evidence výrobního čísla bez ověření bezpečnosti"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: VTZ: tlaková, zdvihací, elektrická, plynová; revize odborně ověřuje bezpečnost. Právní opora: § 2, odst. 1 písm. b) a c) zákona č. 250/2021 Sb.."
+      },
+      {
+        "id": "I36",
+        "q": "Provozovatel je povinen bez zbytečného odkladu ohlásit oblastnímu inspektorátu havárii, která vznikla v souvislosti s provozem vyhrazených technických zařízení, nebo kdy jsou příčinou vzniku této události vyhrazená technická zařízení a v jejímž důsledku došlo ke škodě na majetku zjevně přesahující částku…",
+        "a": [
+          "5 000 000 Kč",
+          "500 000 Kč",
+          "1 000 000 Kč",
+          "10 000 000 Kč"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: VTZ: tlaková, zdvihací, elektrická, plynová; revize odborně ověřuje bezpečnost. Právní opora: § 22 zákona č. 250/2021 Sb.."
+      },
+      {
+        "id": "I37",
+        "q": "Kdo může projektovat vyhrazená elektrická zařízení, která nejsou předmětem autorizace podle autorizačního zákona?",
+        "a": [
+          "Vedoucí elektrotechnik",
+          "každý zaměstnanec bez elektrotechnické kvalifikace",
+          "pouze administrativní pracovník",
+          "každý majitel elektrického zařízení bez další způsobilosti"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Princip: Elektrická, plynová, tlaková a zdvihací zařízení mají vlastní prováděcí předpisy; 3 200/5 000 kg je hranice pro uvedená zdvihadla I. třídy. Právní opora: § 7 nařízení vlády č. 194/2022 Sb.."
+      },
+      {
+        "id": "I38",
+        "q": "Za vyhrazená technická elektrická zařízení se považují…",
+        "a": [
+          "elektrická zařízení pro výrobu, přeměnu, přenos, rozvod, distribuci a odběr elektrické energie a elektrické instalace staveb a technologií, zařízení určená k ochraně před účinky atmosférické a statické elektřiny",
+          "výhradně elektrické spotřebiče bez ohledu na druh a zákonné výjimky",
+          "výhradně zařízení mechanické ochrany bez elektrických částí",
+          "pouze plynové kotle bez jakéhokoli elektrického zařízení"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Princip: Elektrická, plynová, tlaková a zdvihací zařízení mají vlastní prováděcí předpisy; 3 200/5 000 kg je hranice pro uvedená zdvihadla I. třídy. Právní opora: § 3 odst. 1 nařízení vlády č. 190/2022 Sb.."
+      },
+      {
+        "id": "I39",
+        "q": "Osobu odpovědnou za provoz vyhrazeného technického plynového zařízení určí…",
+        "a": [
+          "provozovatel tohoto plynového zařízení, který odpovídá za její seznámení s požadavky právních a ostatních předpisů k zajištění bezpečnosti a ochrany zdraví při práci pro příslušné zařízení",
+          "výhradně dodavatel plynu bez ohledu na provozovatele",
+          "výhradně výrobce zařízení",
+          "výhradně vlastník sousedního objektu"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Princip: Elektrická, plynová, tlaková a zdvihací zařízení mají vlastní prováděcí předpisy; 3 200/5 000 kg je hranice pro uvedená zdvihadla I. třídy. Právní opora: § 15 nařízení vlády č. 191/2022 Sb.."
+      },
+      {
+        "id": "I40",
+        "q": "Za vyhrazená technická tlaková zařízení se považují…",
+        "a": [
+          "tlakové nádoby a kotle s nejvyšším pracovním tlakem vyšším než 0,5 bar, a to parní a kapalinové kotle, jejichž nejvyšší pracovní tlak přesahuje 0,5 bar a teplota pracovní tekutiny převyšuje při tomto tlaku bod varu pracovní tekutiny, tlakové nádoby, jejichž nejvyšší pracovní tlak přesahuje 0,5 bar a které obsahují plyny, páry nebo žíravé, toxické a výbušné kapaliny skupiny 1 o jakékoliv teplotě nebo jakékoliv kapaliny o teplotě převyšující jejich bod varu při tlaku 0,5 bar; za tlakovou nádobu jsou považovány též vyvíječe páry typu pára/pára a typu horká voda/pára a vyvíječe páry bez nebezpečí přehřátí, nádoby na plyny sloužící k dopravě plynů, jejichž kritická teplota je nižší než + 50 °C nebo u nichž při teplotě + 50 °C je absolutní tlak par vyšší než 3 bar od zdroje na místo spotřeby",
+          "všechny nádoby bez ohledu na pracovní tlak a obsah",
+          "pouze nádoby bez přetlaku",
+          "pouze kotle s nejvyšším pracovním tlakem do 0,5 bar"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Princip: Elektrická, plynová, tlaková a zdvihací zařízení mají vlastní prováděcí předpisy; 3 200/5 000 kg je hranice pro uvedená zdvihadla I. třídy. Právní opora: § 4 odst. 1 nařízení vlády č. 192/2022 Sb.."
+      },
+      {
+        "id": "I41",
+        "q": "Které z uvedených zdvihacích zařízení patří podle podkladu do I. třídy?",
+        "a": [
+          "jeřáby a zdvihadla včetně kladkostrojů s motorickým pohonem o nosnosti od 3 200 kg a jeřáby a zdvihadla včetně kladkostrojů s ručním pohonem o nosnosti od 5 000 kg, včetně trvale instalovaného zařízení pro uchopení a zavěšení břemene, stavební výtahy pro přepravu osob a nákladu, regálové zakladače se svisle pohyblivými stanovišti obsluhy a jejich přesuvny",
+          "Pouze ruční kladkostroje o nosnosti od 500 kg.",
+          "Všechny motorické kladkostroje od 1 000 kg bez ohledu na další podmínky.",
+          "Výhradně ruční jeřáby bez ohledu na nosnost."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Princip: Elektrická, plynová, tlaková a zdvihací zařízení mají vlastní prováděcí předpisy; 3 200/5 000 kg je hranice pro uvedená zdvihadla I. třídy. Právní opora: § 4 nařízení vlády č. 193/2022 Sb.."
+      }
+    ]
+  },
+  {
+    "code": "J1",
+    "title": "Principy požární bezpečnosti a požární úseky",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 16,
+    "topic": "J",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákon 133/1985 Sb.; vyhlášky 23/2008 Sb., 246/2001 Sb., 460/2021 Sb.; normové otázky podle podkladu ČKAIT, nikoli nezávisle ověřené úplné texty ČSN. Číselné hodnoty platí v kontextu uvedeného předpisu; bezpečnost konkrétní práce posuzuj samostatně.",
+    "blocks": [
+      {
+        "title": "Požární riziko, úseky a ochrana okolí",
+        "intro": "Požární bezpečnost je soubor opatření, který omezuje následky požáru. Neznamená jistotu, že požár nikdy nevznikne.",
+        "paragraphs": [
+          "Podle zkušebního podkladu je požární bezpečnost schopnost stavby bránit ztrátám na životech, zdraví a majetku při požáru. Požární nebezpečí je pravděpodobnost vzniku požáru nebo výbuchu s následným požárem. Objekt se dělí na požární úseky, jejichž požární bezpečnost se charakterizuje stupněm požární bezpečnosti (SPB).",
+          "Požární úsek je oddělený prostor, u něhož se posuzuje šíření požáru a požadavky na konstrukce. Návrh zahrnuje nosné a dělicí konstrukce, technologie, evakuaci osob a zvířat a požárně nebezpečný prostor. Omezení šíření požáru na sousední objekty je základní požadavek.",
+          "Rozhodnutí o dělení na úseky, SPB a požadavcích musí vycházet z konkrétního požárně bezpečnostního řešení (PBŘ). Jednoduchá výměra podlaží sama neumožňuje stanovit požární bezpečnost."
+        ],
+        "example": "Objekt obsahuje administrativní část a sklad. Rozdílné využití a požární podmínky mohou vést k oddělení do požárních úseků; konkrétní řešení určí odborný návrh.",
+        "key": "Požární nebezpečí = pravděpodobnost; požární bezpečnost = omezení následků; SPB se vztahuje k požárním úsekům.",
+        "ids": [
+          "J1",
+          "J3",
+          "J5",
+          "J19",
+          "J20",
+          "J23"
+        ],
+        "check": {
+          "q": "Charakterizuje požární bezpečnost objektu pouze počet nadzemních podlaží?",
+          "a": [
+            "Ne, podklad uvádí SPB jednotlivých požárních úseků.",
+            "Ano.",
+            "Ano, bez ohledu na využití."
+          ],
+          "correct": 0,
+          "why": "ČSN 73 0802 podle studijního podkladu pracuje s požárními úseky."
+        }
+      },
+      {
+        "title": "Požární odolnost, reakce na oheň a odstupy",
+        "intro": "Požární odolnost konstrukce není totéž co reakce materiálu na oheň. Rozlišuj také požární odstup od běžného stavebního odstupu.",
+        "paragraphs": [
+          "Požární odolnost vyjadřuje čas zachování požadované funkce konstrukce při požáru (například R únosnost, E celistvost, I izolace). U staveb se 3 a více NP a u uvedených zdravotnických či sociálních zařízení stanoví vyhláška minimálně 30 minut pro požárně dělicí a nosné konstrukce, pokud normy nevyžadují více.",
+          "Reakce na oheň hodnotí příspěvek výrobku k rozvoji požáru: nášlapná vrstva CHÚC nejméně Cfl-s1, výrobky systému ochrany před bleskem nejméně A2. Střešní plášť v požárně nebezpečném prostoru má podle podkladu klasifikaci BROOF(t3) pro požadovaný sklon. Tyto klasifikace se navzájem nenahrazují.",
+          "Pro požárně nebezpečný prostor se porovnává odstupová a bezpečnostní vzdálenost; použije se větší. Posuzují se i vybrané venkovní sklady a technologie. Jednotlivá garáž či přístřešek může být součástí požárního úseku RD či rekreační stavby při ploše úseku nejvýše 600 m² a splnění dalších podmínek.",
+          "Nosná konstrukce střechy nad shromažďovacím prostorem do 2 500 osob a konstrukce zajišťující stabilitu mají dle podkladu odolnost dvojnásobku předpokládané doby evakuace, nejméně 15 minut."
+        ],
+        "example": "Při předpokládané době evakuace 12 minut vychází z uvedeného pravidla 24 minut. Skutečná požadovaná klasifikace a případný vyšší požadavek se určí v PBŘ. Výsledek neznamená, že libovolná konstrukce s údajem 24 minut vyhoví.",
+        "key": "Odolnost = čas/funkce, reakce = chování výrobku, odstup = větší rozhodná vzdálenost.",
+        "ids": [
+          "J10",
+          "J11",
+          "J13",
+          "J14",
+          "J16",
+          "J21",
+          "J26",
+          "J31",
+          "J33"
+        ],
+        "check": {
+          "q": "Je údaj Cfl-s1 časovou požární odolností podlahové konstrukce?",
+          "a": [
+            "Ne, jde o třídu reakce na oheň podlahové krytiny.",
+            "Ano, 30 minut.",
+            "Ano, 60 minut."
+          ],
+          "correct": 0,
+          "why": "Reakce na oheň a požární odolnost jsou různé klasifikace."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "J1",
+        "q": "Pod pojmem požární bezpečnost staveb pro účely ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty, se rozumí…",
+        "a": [
+          "schopnost stavebních objektů bránit v případě požáru ztrátám na životech a zdraví osob, popř. zvířat a ztrátám majetku",
+          "schopnost objektu zabránit vzniku všech požárů za všech okolností",
+          "výhradně schopnost ochránit nosné konstrukce bez ohledu na životy osob",
+          "pouze schopnost zajistit ekonomický provoz stavby"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Požární nebezpečí = pravděpodobnost; požární bezpečnost = omezení následků; SPB se vztahuje k požárním úsekům. Právní opora: čl. 3.1 ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty."
+      },
+      {
+        "id": "J3",
+        "q": "Požární bezpečnost stavebního objektu je podle ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty charakterizována…",
+        "a": [
+          "stupněm požární bezpečnosti jednotlivých požárních úseků, na které je stavební objekt rozdělen",
+          "pouze počtem podlaží objektu",
+          "pouze třídou reakce na oheň nejpoužívanějšího materiálu",
+          "výhradně vzdáleností objektu od hasičské stanice"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Požární nebezpečí = pravděpodobnost; požární bezpečnost = omezení následků; SPB se vztahuje k požárním úsekům. Právní opora: čl. 7.1 ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty."
+      },
+      {
+        "id": "J5",
+        "q": "Musí být stavba podle nařízení Evropského parlamentu a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS, navržena a postavena takovým způsobem, aby v případě požáru bylo omezeno šíření požáru na sousední stavby?",
+        "a": [
+          "musí",
+          "nemusí",
+          "musí pouze při požáru uvnitř sousední stavby",
+          "nemusí, pokud jsou sousední stavby jiného vlastníka"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Požární nebezpečí = pravděpodobnost; požární bezpečnost = omezení následků; SPB se vztahuje k požárním úsekům. Právní opora: příloha 1, bod 2c) k nařízení Evropského parlamentu a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS\"."
+      },
+      {
+        "id": "J19",
+        "q": "Stavba musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, umístěna a navržena tak, aby podle druhu splňovala technické podmínky požární ochrany, například na…",
+        "a": [
+          "odstupové vzdálenosti a požárně nebezpečný prostor, stanovené v českých technických normách uvedených v příloze č. 1 části 1, pokud zvláštní právní předpis nestanoví jinak",
+          "výhradně barevné provedení fasády",
+          "pouze cenu pozemku",
+          "pouze počet parkovacích stání bez ohledu na požární bezpečnost"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Požární nebezpečí = pravděpodobnost; požární bezpečnost = omezení následků; SPB se vztahuje k požárním úsekům. Právní opora: § 2 odst. 1 písm. a) vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      },
+      {
+        "id": "J20",
+        "q": "Při navrhování stavby musí být ve smyslu vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, podle druhu stavby dále splněny technické podmínky požární ochrany na…",
+        "a": [
+          "stavební konstrukce, technologická zařízení, evakuaci osob a zvířat, stanovené v českých technických normách uvedených v příloze č. 1 části 1, pokud zvláštní právní předpis nestanoví jinak",
+          "výhradně estetické řešení fasády",
+          "pouze termín dokončení stavby",
+          "výhradně způsob financování evakuace bez technických podmínek"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Požární nebezpečí = pravděpodobnost; požární bezpečnost = omezení následků; SPB se vztahuje k požárním úsekům. Právní opora: § 2 odst. 2 písm. a) a b) vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      },
+      {
+        "id": "J23",
+        "q": "Pro účely vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci), je požární nebezpečí definováno jako…",
+        "a": [
+          "pravděpodobnost vzniku požáru nebo výbuchu s následným požárem",
+          "počet hasicích přístrojů v objektu",
+          "výhradně výše škody po již vzniklém požáru",
+          "pouze doba příjezdu hasičů"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Požární nebezpečí = pravděpodobnost; požární bezpečnost = omezení následků; SPB se vztahuje k požárním úsekům. Právní opora: § 1 písm. h) vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)."
+      },
+      {
+        "id": "J10",
+        "q": "Požárně dělicí a nosná stavební konstrukce u stavby se 3 a více nadzemními podlažími musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, navržena s požární odolností…",
+        "a": [
+          "nejméně 30 minut, nestanoví-li české technické normy zde uvedené požární odolnost vyšší",
+          "nejméně 15 minut, bez ohledu na případné vyšší normové požadavky",
+          "nejméně 20 minut, pokud zvláštní norma nestanoví jinak",
+          "nejméně 10 minut"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Odolnost = čas/funkce, reakce = chování výrobku, odstup = větší rozhodná vzdálenost. Právní opora: § 5 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      },
+      {
+        "id": "J11",
+        "q": "Nášlapná vrstva podlahy v chráněné únikové cestě musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, navržena z hmot třídy reakce na oheň…",
+        "a": [
+          "nejméně Cfl-s1",
+          "nejméně Dfl-s1",
+          "nejméně Efl",
+          "nejméně Ffl"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Odolnost = čas/funkce, reakce = chování výrobku, odstup = větší rozhodná vzdálenost. Právní opora: § 10 odst. 3 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      },
+      {
+        "id": "J13",
+        "q": "Odstupová vzdálenost se podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, musí porovnat s bezpečnostní vzdáleností. Pro vymezení požárně nebezpečného prostoru se použije…",
+        "a": [
+          "větší z těchto vzdáleností",
+          "menší z těchto vzdáleností",
+          "aritmetický průměr vzdáleností",
+          "vždy pouze odstupová vzdálenost bez porovnání"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Odolnost = čas/funkce, reakce = chování výrobku, odstup = větší rozhodná vzdálenost. Právní opora: § 11 odst. 3 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      },
+      {
+        "id": "J14",
+        "q": "Jaká největší plocha požárního úseku rodinného domu nebo stavby pro rodinnou rekreaci umožňuje podle uvedeného předpisu začlenit jednotlivou garáž či přístřešek pro vozidla do tohoto požárního úseku?",
+        "a": [
+          "600 m²",
+          "300 m²",
+          "1 200 m²",
+          "Bez omezení plochy."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Odolnost = čas/funkce, reakce = chování výrobku, odstup = větší rozhodná vzdálenost. Právní opora: § 15 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      },
+      {
+        "id": "J16",
+        "q": "Požárně nebezpečný prostor musí být vymezen podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, rovněž u…",
+        "a": [
+          "volného skladu hořlavých látek, technologického zařízení, klece na skladování tlakových láhví, a výrobků a zařízení, které jsou považovány za stavbu podle zvláštního právního předpisu",
+          "pouze obytných místností bez ohledu na druh stavby",
+          "výhradně podzemních komunikací",
+          "pouze pozemků bez staveb a zařízení"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Odolnost = čas/funkce, reakce = chování výrobku, odstup = větší rozhodná vzdálenost. Právní opora: § 11 odst. 4 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      },
+      {
+        "id": "J21",
+        "q": "Střešní plášť, který se nachází v požárně nebezpečném prostoru, musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, navržen s klasifikací…",
+        "a": [
+          "BROOF (t3) pro požadovaný sklon",
+          "BROOF (t1) bez ohledu na požadavek t3",
+          "CROOF (t3)",
+          "FROOF (t3)"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Odolnost = čas/funkce, reakce = chování výrobku, odstup = větší rozhodná vzdálenost. Právní opora: § 7 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      },
+      {
+        "id": "J26",
+        "q": "Zařízení tvořící systém ochrany stavby a jejího uživatele před bleskem nebo jinými atmosférickými elektrickými výboji musí být navrženo z výrobků…",
+        "a": [
+          "třídy reakce na oheň nejméně A2",
+          "třídy reakce na oheň nejméně B",
+          "třídy reakce na oheň nejméně D",
+          "třídy reakce na oheň nejméně E"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Odolnost = čas/funkce, reakce = chování výrobku, odstup = větší rozhodná vzdálenost. Právní opora: § 9 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      },
+      {
+        "id": "J31",
+        "q": "Požárně dělicí a nosná stavební konstrukce stavby zdravotnického zařízení a zařízení sociální péče musí být navržena…",
+        "a": [
+          "s požární odolností 30 minut, nestanoví-li česká technická norma požární odolnost vyšší",
+          "s požární odolností 15 minut",
+          "s požární odolností 20 minut",
+          "bez požadavku na požární odolnost"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Odolnost = čas/funkce, reakce = chování výrobku, odstup = větší rozhodná vzdálenost. Právní opora: § 18 odst. 3 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      },
+      {
+        "id": "J33",
+        "q": "Nosná konstrukce střechy nad shromažďovacím prostorem (sloužícím maximálně pro 2500 osob) a nosná konstrukce zajišťující stabilitu stavby musí být navržena…",
+        "a": [
+          "s požární odolností odpovídající dvojnásobné hodnotě předpokládané doby evakuace osob, nejméně však 15 minut",
+          "s požární odolností odpovídající polovině předpokládané doby evakuace",
+          "minimálně 5 minut bez ohledu na dobu evakuace",
+          "s požární odolností rovnou době evakuace bez dalšího bezpečnostního požadavku"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Odolnost = čas/funkce, reakce = chování výrobku, odstup = větší rozhodná vzdálenost. Právní opora: § 19 odst. 8 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      }
+    ]
+  },
+  {
+    "code": "J2",
+    "title": "Evakuace a shromažďovací prostory",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 16,
+    "topic": "J",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákon 133/1985 Sb.; vyhlášky 23/2008 Sb., 246/2001 Sb., 460/2021 Sb.; normové otázky podle podkladu ČKAIT, nikoli nezávisle ověřené úplné texty ČSN. Číselné hodnoty platí v kontextu uvedeného předpisu; bezpečnost konkrétní práce posuzuj samostatně.",
+    "blocks": [
+      {
+        "title": "Únikové cesty a jejich ochrana",
+        "intro": "Úniková cesta musí umožnit bezpečnou evakuaci. Její průchodnost se posuzuje i za požáru.",
+        "paragraphs": [
+          "Podle ČSN 73 0802 v podkladu je úniková cesta komunikací umožňující bezpečnou evakuaci na volné prostranství a případně přístup požárních jednotek. Rozlišují se nechráněné a chráněné únikové cesty. Chráněná úniková cesta je trvale volný komunikační prostor chráněný proti účinkům požáru; typy A, B a C mají rozdílné normové podmínky.",
+          "Základní jednotkou šířky je únikový pruh 550 mm. Počet pruhů a skutečná potřebná šířka závisejí na výpočtu a normových pravidlech, nikoli prostém použití jednoho pruhu. CHÚC a částečně chráněná cesta nahrazující CHÚC musí mít podle vyhlášky nouzové osvětlení.",
+          "Provozní skladování na únikové cestě může omezit evakuaci a porušit požadavky PBŘ. Cesta musí být průchodná po celou dobu užívání."
+        ],
+        "example": "Na chodbě se dočasně ukládá vybavení. I když na výkrese je šířka dostatečná, skutečně volný průchod se zmenšuje. Kontroluje se provozní stav, nejen projekt.",
+        "key": "Únikový pruh 550 mm; CHÚC A/B/C; skutečná průchodnost a nouzové osvětlení.",
+        "ids": [
+          "J4",
+          "J8",
+          "J28",
+          "J37",
+          "J38",
+          "J39"
+        ],
+        "check": {
+          "q": "Je 550 mm univerzální postačující šířka všech únikových cest?",
+          "a": [
+            "Ne, je to základní jednotka, celková šířka se posuzuje.",
+            "Ano.",
+            "Ano, pokud je objekt malý."
+          ],
+          "correct": 0,
+          "why": "Normové dimenzování závisí na evakuovaných osobách a dalších podmínkách."
+        }
+      },
+      {
+        "title": "Prostory s velkým počtem osob a školské stavby",
+        "intro": "Kapacita a schopnost samostatného úniku mění požární požadavky. Rozhoduje i hustota osob.",
+        "paragraphs": [
+          "Shromažďovací prostor podle ČSN 73 0831 překračuje normové hranice počtu a hustoty osob. U vnitřních shromažďovacích prostorů se vyžaduje nouzové osvětlení požárních úseků i navazujících cest; povrchové úpravy stěn, stropů a podhledů mají nejméně B-s1-d0 a splňují požadavek šíření plamene podle příslušné normy.",
+          "Ve vyjmenovaných školských stavbách a prostorech dětských skupin nesmějí být na únikové cestě kývavé nebo turniketové dveře. Podmínka je vázána na konkrétní druh stavby.",
+          "U prostorů VP2 a VP3 je podle podkladu vyžadován evakuační výtah, kromě případů úniku z podlaží na volné prostranství po rovině nebo rampě. Běžný osobní výtah nelze automaticky považovat za evakuační."
+        ],
+        "example": "Víceúčelový sál má proměnlivou kapacitu. Při posuzování se zohlední nejvyšší předpokládaný počet osob a hustota, nikoli pouze počet aktuálně umístěných židlí.",
+        "key": "Shromažďovací prostor: počet i hustota; VP2/VP3 evakuační výtah s uvedenou výjimkou.",
+        "ids": [
+          "J6",
+          "J17",
+          "J18",
+          "J22",
+          "J34"
+        ],
+        "check": {
+          "q": "Stačí běžný výtah bez ověřené evakuační funkce místo požadovaného evakuačního výtahu?",
+          "a": [
+            "Ne.",
+            "Ano.",
+            "Ano, pokud je velký."
+          ],
+          "correct": 0,
+          "why": "Evakuační výtah má specifické požadavky."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "J4",
+        "q": "Základní jednotkou šířky únikových cest podle ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty je…",
+        "a": [
+          "únikový pruh o průchozí šířce 550 mm (měří se podle ČSN 73 4130 - Schodiště a šikmé rampy – Základní požadavky)",
+          "450 mm",
+          "600 mm",
+          "900 mm"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Únikový pruh 550 mm; CHÚC A/B/C; skutečná průchodnost a nouzové osvětlení. Právní opora: čl. 9.11.2 ČSN 73 0802 Požární bezpečnost staveb – nevýrobní objekty."
+      },
+      {
+        "id": "J8",
+        "q": "Únikovou cestou se ve smyslu ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty rozumí…",
+        "a": [
+          "komunikace v objektu nebo na objektu umožňující bezpečnou evakuaci osob z objektu ohroženého požárem nebo z jeho části na volné prostranství, popř. přístup požárních jednotek do prostorů napadených požárem",
+          "výhradně příjezdová komunikace pro vozidla mimo objekt",
+          "pouze nejkratší chodba bez posouzení bezpečnosti evakuace",
+          "libovolná komunikace bez ohledu na to, kam vede"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Únikový pruh 550 mm; CHÚC A/B/C; skutečná průchodnost a nouzové osvětlení. Právní opora: čl. 3.22 ČSN 73 0802 Požární bezpečnost staveb – nevýrobní objekty."
+      },
+      {
+        "id": "J28",
+        "q": "Nouzovým osvětlením musí být vybavena…",
+        "a": [
+          "chráněná úniková cesta a částečně chráněná úniková cesta, pokud nahrazuje chráněnou únikovou cestu",
+          "výhradně nechráněná úniková cesta bez ohledu na ostatní požadavky",
+          "pouze příjezdová komunikace k objektu",
+          "výhradně venkovní parkoviště"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Únikový pruh 550 mm; CHÚC A/B/C; skutečná průchodnost a nouzové osvětlení. Právní opora: § 10 odst. 1 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      },
+      {
+        "id": "J37",
+        "q": "Podle stupně ochrany, kterou únikové cesty poskytují unikajícím osobám, se ve smyslu ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty rozlišují únikové cesty na…",
+        "a": [
+          "nechráněné a chráněné",
+          "vnitřní a vnější bez ohledu na stupeň ochrany",
+          "osobní a nákladní",
+          "krátké a dlouhé podle délky"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Únikový pruh 550 mm; CHÚC A/B/C; skutečná průchodnost a nouzové osvětlení. Právní opora: čl. 9.1.1 ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty."
+      },
+      {
+        "id": "J38",
+        "q": "Chráněnou únikovou cestou se ve smyslu ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty rozumí…",
+        "a": [
+          "trvale volný komunikační prostor, vedoucí k východu na volné prostranství, chráněný proti účinkům požáru",
+          "každá chodba s dveřmi bez požární ochrany",
+          "pouze prostor před vstupem do objektu",
+          "libovolný schodišťový prostor bez ochrany proti účinkům požáru"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Únikový pruh 550 mm; CHÚC A/B/C; skutečná průchodnost a nouzové osvětlení. Právní opora: čl. 3.24 ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty."
+      },
+      {
+        "id": "J39",
+        "q": "Chráněné únikové cesty se podle ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty typově člení na…",
+        "a": [
+          "chráněné únikové cesty typu A, B a C",
+          "typy 1, 2 a 3",
+          "typy A, B, C a D",
+          "typy X a Y"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Únikový pruh 550 mm; CHÚC A/B/C; skutečná průchodnost a nouzové osvětlení. Právní opora: čl. 9.4.1 ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty."
+      },
+      {
+        "id": "J6",
+        "q": "Jako shromažďovací prostor se ve smyslu ČSN 73 0831 - Požární bezpečnost staveb – shromažďovací prostory posuzuje každý prostor,…",
+        "a": [
+          "určený pro shromáždění většího počtu osob, ve kterém počet a hustota osob převyšují mezní normové hodnoty",
+          "určený pro každé shromáždění nejméně dvou osob bez ohledu na hustotu",
+          "výhradně prostor bez stálého pobytu osob",
+          "určený k uskladnění materiálů bez shromažďování osob"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Shromažďovací prostor: počet i hustota; VP2/VP3 evakuační výtah s uvedenou výjimkou. Právní opora: čl. 3.1 ČSN 73 0831 Požární bezpečnost staveb – shromažďovací prostory."
+      },
+      {
+        "id": "J17",
+        "q": "Požární úseky stavby s vnitřním shromažďovacím prostorem a navazující únikové cesty musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, vybaveny…",
+        "a": [
+          "nouzovým osvětlením",
+          "pouze běžným osvětlením bez nouzové funkce",
+          "výhradně venkovním osvětlením fasády",
+          "pouze zásuvkami pro přenosná svítidla"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Shromažďovací prostor: počet i hustota; VP2/VP3 evakuační výtah s uvedenou výjimkou. Právní opora: § 19 odst. 6 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      },
+      {
+        "id": "J18",
+        "q": "Na povrchovou stavební úpravu stěny, stropu a podhledu vnitřního shromažďovacího prostoru musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, použity stavební výrobky třídy reakce na oheň…",
+        "a": [
+          "nejméně B-s1-d0, které splňují požadavek na šíření plamene podle české technické normy uvedené v příloze č. 1 části 11 bodu 2",
+          "nejméně C-s1-d0",
+          "nejméně D-s2-d2",
+          "nejméně E"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Shromažďovací prostor: počet i hustota; VP2/VP3 evakuační výtah s uvedenou výjimkou. Právní opora: § 19 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      },
+      {
+        "id": "J22",
+        "q": "Ve stavbě mateřské školy, základní školy, základní nebo střední školy určené pro žáky nebo děti se zdravotním postižením a ve stavbě, ve které jsou prostory určené pro poskytování služby péče o dítě v dětské skupině, nesmí být na únikové cestě v souladu s vyhláškou č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, použity:",
+        "a": [
+          "kývavé nebo turniketové dveře",
+          "všechny běžné otočné dveře bez výjimky",
+          "veškeré dveře otevírané ve směru úniku",
+          "všechny dveře vybavené panikovým kováním"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Shromažďovací prostor: počet i hustota; VP2/VP3 evakuační výtah s uvedenou výjimkou. Právní opora: § 23 odst. 4 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      },
+      {
+        "id": "J34",
+        "q": "Ve stavbě s vnitřním shromažďovacím prostorem druhu VP2 a VP3 podle české technické normy ČSN 73 0831 - Požární bezpečnost staveb – shromažďovací prostory musí být…",
+        "a": [
+          "zřízen evakuační výtah, kromě případů, kde je z podlaží shromažďovacího prostoru umožněn únik na volné prostranství po rovině nebo rampě",
+          "výhradně běžný nákladní výtah bez evakuační funkce",
+          "vždy pouze eskalátor",
+          "žádný evakuační výtah bez ohledu na způsob úniku"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Shromažďovací prostor: počet i hustota; VP2/VP3 evakuační výtah s uvedenou výjimkou. Právní opora: § 19 odst. 9 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      }
+    ]
+  },
+  {
+    "code": "J3",
+    "title": "Požární zařízení a zvláštní provozy",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 16,
+    "topic": "J",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákon 133/1985 Sb.; vyhlášky 23/2008 Sb., 246/2001 Sb., 460/2021 Sb.; normové otázky podle podkladu ČKAIT, nikoli nezávisle ověřené úplné texty ČSN. Číselné hodnoty platí v kontextu uvedeného předpisu; bezpečnost konkrétní práce posuzuj samostatně.",
+    "blocks": [
+      {
+        "title": "Detekce, signalizace a koordinace požárních zařízení",
+        "intro": "Jednotlivá požárně bezpečnostní zařízení musí fungovat i ve vzájemné součinnosti.",
+        "paragraphs": [
+          "Rodinný dům a každý byt v RD a bytovém domě musí mít autonomní detekci a signalizaci podle přílohy 5 vyhlášky 23/2008 Sb. Nezaměňuj samostatný hlásič s kompletním systémem elektrické požární signalizace.",
+          "Návrh požárně bezpečnostních zařízení je součástí PBŘ; koordinaci dvou a více vzájemně se ovlivňujících zařízení zajišťuje zpracovatel PBŘ. Typickými vazbami jsou signalizace, odvod kouře a požární uzávěry; funkce se ověřují jako celek.",
+          "U ubytovacích zařízení nad 75 osob podklad vyžaduje domácí rozhlas s nuceným poslechem. U zařízení se 3 a více NP a kapacitou nejméně 20 osob se navrhují hadicové systémy na každém podlaží v určených místech, nejvýše 25 m od sebe."
+        ],
+        "example": "Při změně typu požárních dveří se ověří návaznost na signalizaci a funkci únikové cesty. Nestačí rozhodnutí dodavatele jednoho zařízení bez koordinace PBŘ.",
+        "key": "Autonomní detekce v bytech; koordinuje zpracovatel PBŘ; ubytování nad 75 osob rozhlas, 3 NP/20 osob hadicové systémy.",
+        "ids": [
+          "J15",
+          "J24",
+          "J25",
+          "J29",
+          "J30"
+        ],
+        "check": {
+          "q": "Kdo zajišťuje koordinaci funkcí vzájemně se ovlivňujících PBZ při projektování?",
+          "a": [
+            "Zpracovatel PBŘ.",
+            "Libovolný dodavatel jednoho zařízení.",
+            "Vlastník sousední stavby."
+          ],
+          "correct": 0,
+          "why": "§ 5 odst. 2 vyhlášky 246/2001 Sb."
+        }
+      },
+      {
+        "title": "Zvláštní požadavky podle provozu",
+        "intro": "Různé druhy objektů vytvářejí různá rizika, proto mají některé vlastní technické podmínky.",
+        "paragraphs": [
+          "U stavby výšky 45 m a více je nízkotlaká plynová kotelna podle podkladu na střeše nebo v posledním NP, s plynovým rozvodem vně obvodové konstrukce. Servis vozidel na plynná paliva vyžaduje detektory úniku plynu a účinné větrání.",
+          "Dřevěná vyhlídková věž bez obvodových stěn má podle uvedeného pravidla výšku nejvýše 30 m a nechráněnou únikovou cestu. Jiné typy věží či odlišné konfigurace se posuzují podle vlastního režimu.",
+          "Požární úsek garáže se zakladačovým systémem, kde nejsou splněny podmínky rychlého účinného zásahu, vyžaduje stabilní hasicí zařízení alespoň s jednoduchým zásobováním vodou podle příslušné normy."
+        ],
+        "example": "Při změně běžné opravny vozidel na provoz zahrnující vozidla na plynná paliva se znovu prověří požadavky na detekci, větrání a požární řešení.",
+        "key": "Změna provozu může změnit požární požadavky; nelze je odvozovat pouze z původního účelu objektu.",
+        "ids": [
+          "J27",
+          "J32",
+          "J35",
+          "J36"
+        ],
+        "check": {
+          "q": "Stačí u opravny plynových vozidel podle podkladu pouze přenosný hasicí přístroj místo detekce a větrání?",
+          "a": [
+            "Ne.",
+            "Ano.",
+            "Ano, pokud má servis málo pracovníků."
+          ],
+          "correct": 0,
+          "why": "Vyhláška vyžaduje detektory a účinné větrání."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "J15",
+        "q": "Rodinný dům a každý byt v rodinném a bytovém domě musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, vybaven…",
+        "a": [
+          "zařízením autonomní detekce a signalizace uvedeným v příloze č. 5",
+          "výhradně ručním hlásičem napojeným na pult centrální ochrany",
+          "pouze běžným zvonkem",
+          "výhradně detektorem oxidu uhličitého bez požární signalizace"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Autonomní detekce v bytech; koordinuje zpracovatel PBŘ; ubytování nad 75 osob rozhlas, 3 NP/20 osob hadicové systémy. Právní opora: § 15 odst. 5 a § 16 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      },
+      {
+        "id": "J24",
+        "q": "Při projektování požárně bezpečnostních zařízení se ve smyslu vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci), postupuje…",
+        "a": [
+          "Podle normativních požadavků, návrhy požárně bezpečnostních zařízení jsou nedílnou součástí požárně bezpečnostního řešení stavby.",
+          "pouze podle pokynů dodavatele bez normativních požadavků",
+          "bez začlenění návrhu zařízení do požárně bezpečnostního řešení",
+          "výhradně podle rozpočtu stavby"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Autonomní detekce v bytech; koordinuje zpracovatel PBŘ; ubytování nad 75 osob rozhlas, 3 NP/20 osob hadicové systémy. Právní opora: § 5 odst. 1 vyhlášky č. 246/2001 Sb.., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)."
+      },
+      {
+        "id": "J25",
+        "q": "Podle vyhlášky o požární prevenci č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci), zabezpečuje při projektování dvou a více vzájemně se ovlivňujících požárně bezpečnostních zařízení koordinaci funkcí těchto zařízení…",
+        "a": [
+          "zpracovatel požárně bezpečnostního řešení stavby",
+          "výhradně výrobce jednoho zařízení bez koordinace ostatních",
+          "výhradně stavební úřad",
+          "výhradně vlastník sousedního objektu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Autonomní detekce v bytech; koordinuje zpracovatel PBŘ; ubytování nad 75 osob rozhlas, 3 NP/20 osob hadicové systémy. Právní opora: § 5 odst. 2 vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)."
+      },
+      {
+        "id": "J29",
+        "q": "Stavba ubytovacího zařízení s projektovanou kapacitou nad 75 ubytovaných osob musí být vybavena…",
+        "a": [
+          "domácím rozhlasem s nuceným poslechem",
+          "pouze běžným domovním zvonkem",
+          "výhradně ruční megafonovou soupravou bez rozhlasu",
+          "pouze signalizací v recepci bez možnosti vyrozumět ubytované"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Autonomní detekce v bytech; koordinuje zpracovatel PBŘ; ubytování nad 75 osob rozhlas, 3 NP/20 osob hadicové systémy. Právní opora: § 17 odst. 5 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      },
+      {
+        "id": "J30",
+        "q": "Ve stavbě ubytovacího zařízení s třemi a více nadzemními podlažími sloužící pro ubytování s projektovanou kapacitou 20 a více osob musí být na každém podlaží navrženy…",
+        "a": [
+          "hadicové systémy pro prvotní zásah, a to v blízkosti přístupů ke schodištím nebo k východům, na únikových cestách a v místech s nebezpečím vzniku požáru, ve vzdálenosti nejvýše 25 m od sebe",
+          "výhradně jeden hadicový systém v přízemí",
+          "hadicové systémy ve vzdálenosti nejvýše 50 m od sebe",
+          "hadicové systémy pouze v nejvyšším podlaží"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Autonomní detekce v bytech; koordinuje zpracovatel PBŘ; ubytování nad 75 osob rozhlas, 3 NP/20 osob hadicové systémy. Právní opora: § 17 odst. 9 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      },
+      {
+        "id": "J27",
+        "q": "Ve stavbě s výškou 45 m a větší musí být nízkotlaká plynová kotelna umístěna…",
+        "a": [
+          "na střeše nebo v posledním nadzemním podlaží a s plynovými rozvody vně obvodové konstrukce",
+          "výhradně v nejnižším podzemním podlaží",
+          "v libovolném podlaží bez dalších požadavků",
+          "výhradně v přízemí s plynovým rozvodem v chráněné únikové cestě"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Změna provozu může změnit požární požadavky; nelze je odvozovat pouze z původního účelu objektu. Právní opora: § 9 odst. 3 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      },
+      {
+        "id": "J32",
+        "q": "Servis nebo opravna sloužící i pro vozidla s pohonem na plynná paliva musí být vybaveny…",
+        "a": [
+          "detektory úniku plynu a účinným větráním",
+          "pouze teplotním čidlem bez detekce plynu a větrání",
+          "výhradně hasicím přístrojem bez detekce a větrání",
+          "pouze běžným osvětlením bez detekce plynu"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Změna provozu může změnit požární požadavky; nelze je odvozovat pouze z původního účelu objektu. Právní opora: § 22 odst. 3 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      },
+      {
+        "id": "J35",
+        "q": "Dřevěná vyhlídková věž bez obvodových stěn musí být navržena…",
+        "a": [
+          "s výškou nejvíce 30 m a s nechráněnou únikovou cestou",
+          "s výškou nejvýše 15 m a s chráněnou únikovou cestou",
+          "s výškou nejvýše 60 m a bez únikové cesty",
+          "bez omezení výšky a bez požadavku na únikovou cestu"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Změna provozu může změnit požární požadavky; nelze je odvozovat pouze z původního účelu objektu. Právní opora: § 20 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      },
+      {
+        "id": "J36",
+        "q": "Požární úsek garáže se zakladačovým systémem, který nesplňuje podmínky pro rychlý a účinný zásah jednotky požární ochrany, musí být vybaven…",
+        "a": [
+          "stabilním hasicím zařízením alespoň s jednoduchým zásobováním vodou podle české technické normy uvedené v příloze č. 1 části 12",
+          "pouze přenosným hasicím přístrojem bez stabilního zařízení",
+          "výhradně běžným osvětlením",
+          "pouze výstražnou tabulkou bez stabilního hasicího zařízení"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Změna provozu může změnit požární požadavky; nelze je odvozovat pouze z původního účelu objektu. Právní opora: § 21 odst. 4 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+      }
+    ]
+  },
+  {
+    "code": "J4",
+    "title": "Požárně bezpečnostní řešení a státní dozor",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 16,
+    "topic": "J",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákon 133/1985 Sb.; vyhlášky 23/2008 Sb., 246/2001 Sb., 460/2021 Sb.; normové otázky podle podkladu ČKAIT, nikoli nezávisle ověřené úplné texty ČSN. Číselné hodnoty platí v kontextu uvedeného předpisu; bezpečnost konkrétní práce posuzuj samostatně.",
+    "blocks": [
+      {
+        "title": "PBŘ, normativní požadavky a kategorie staveb",
+        "intro": "Kategorie stavby podle požární ochrany není totéž co kategorie staveb podle stavebního zákona.",
+        "paragraphs": [
+          "Obsah a rozsah PBŘ stanoví § 41 vyhlášky 246/2001 Sb. Normativní požadavek je konkrétní technický požadavek normy, jehož dodržení splňuje daný požadavek vyhlášky; není-li ČSN, uplatní se vymezená veřejně dostupná uznávaná specifikace. Změny staveb se dle podkladu posuzují podle ČSN 73 0834.",
+          "Kategorie 0 nepředstavuje zvláštní nebezpečí, I mírné, II vyšší a III vysoké. PBŘ se zpracovává pro I–III. Státní požární dozor podle § 31 odst. 1 písm. b) a c) se nevykonává u 0 a I; neznamená to zrušení všech povinností požární ochrany.",
+          "Kritéria kategorizace stanoví vyhláška 460/2021 Sb. Závisí na druhu, parametrech a využití stavby. Kategorie podle požárního zákona není automaticky odvozena z označení jednoduchá či drobná stavba."
+        ],
+        "example": "Stavba kategorie I nepotřebuje výkon uvedeného rozsahu státního požárního dozoru, ale PBŘ se pro ni zpracovává. Právě zde je důležité nezaměnit dvě rozdílné povinnosti.",
+        "key": "PBŘ I–III; dozor v uvedeném rozsahu II–III; kategorie 0–III podle požárních předpisů.",
+        "ids": [
+          "J9",
+          "J12",
+          "J40",
+          "J41",
+          "J42",
+          "J43",
+          "J46"
+        ],
+        "check": {
+          "q": "Vyžaduje stavba kategorie I požárně bezpečnostní řešení?",
+          "a": [
+            "Ano.",
+            "Ne, protože se nevykonává uvedený rozsah dozoru.",
+            "Ne, pokud je soukromá."
+          ],
+          "correct": 0,
+          "why": "§ 40 odst. 2 zákona o požární ochraně."
+        }
+      },
+      {
+        "title": "Příslušné orgány a posuzování celé stavby",
+        "intro": "Při kategorizaci se hodnotí skutečný způsob využití, nikoli pouze jednotlivá místnost.",
+        "paragraphs": [
+          "Stavba se kategorizuje jako celek, každá jednotlivá stavba. Třída využití posuzuje podmínky objektové evakuace včetně spánku, veřejnosti a osob vyžadujících asistenci; nejvyšší je pátá třída. U stavby, která není budovou, se pro vymezený účel posuzuje výška nadzemní části s předpokládaným pobytem osob nebo vedením zásahu.",
+          "Ministerstvo vnitra vykonává vymezený státní požární dozor u staveb na území dvou či více krajů nebo u vyhrazených případů. Nadřízeným orgánem pro přezkum závazného stanoviska krajského HZS je u kategorie II ředitel krajského HZS, u III MV – generální ředitelství HZS ČR.",
+          "Příslušnost orgánu a zpracování PBŘ jsou odlišné otázky. Při změně využití je třeba ověřit, zda se nemění kategorizace a požadavky na evakuaci."
+        ],
+        "example": "Budova začne sloužit osobám, jejichž evakuace vyžaduje asistenci. Změna provozu může ovlivnit třídu využití i kategorii; nelze použít původní posouzení bez ověření.",
+        "key": "Kategorie se určuje pro celou jednotlivou stavbu; třídy využití 1–5; u přezkumu stanoviska rozliš II a III.",
+        "ids": [
+          "J7",
+          "J44",
+          "J45",
+          "J47",
+          "J48",
+          "J49",
+          "J50"
+        ],
+        "check": {
+          "q": "Kategorizuje se stavba podle vyhlášky 460/2021 Sb. pouze po požárních úsecích?",
+          "a": [
+            "Ne, každá jednotlivá stavba jako celek.",
+            "Ano.",
+            "Ano, pokud má více podlaží."
+          ],
+          "correct": 0,
+          "why": "§ 3 odst. 1 stanoví kategorizaci celku."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "J9",
+        "q": "Při změně dokončené stavby, změně v užívání stavby nebo při udržovacích pracích se podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, postupuje…",
+        "a": [
+          "podle ČSN 73 0834 Požární bezpečnost staveb – změny staveb",
+          "výhradně podle normy pro akustiku budov",
+          "výhradně podle normy pro zakládání staveb",
+          "pouze podle normy ČSN 73 4130"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: PBŘ I–III; dozor v uvedeném rozsahu II–III; kategorie 0–III podle požárních předpisů. Právní opora: § 31 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, ve znění pozdějších předpisů, ČSN 73 0834 Požární bezpečnost staveb – Změny staveb."
+      },
+      {
+        "id": "J12",
+        "q": "Normativním požadavkem se podle vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci), rozumí…",
+        "a": [
+          "konkrétní technický požadavek obsažený v české technické normě, jehož dodržením se považuje požadavek příslušného ustanovení vyhlášky za splněný; neexistuje-li pro příslušnou oblast platná česká technická norma, považuje se za normativní požadavek konkrétní technická specifikace obsažená ve veřejně dostupném uznávaném normativním dokumentu",
+          "libovolné doporučení dodavatele bez vazby na předpis",
+          "každý požadavek uvedený v cenové nabídce",
+          "výhradně pokyn stavebníka bez vztahu k technické normě"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: PBŘ I–III; dozor v uvedeném rozsahu II–III; kategorie 0–III podle požárních předpisů. Právní opora: § 1 písm. f) vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)."
+      },
+      {
+        "id": "J40",
+        "q": "Obsah a rozsah požárně bezpečnostního řešení stanoví…",
+        "a": [
+          "§ 41 vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)",
+          "§ 52 katastrálního zákona",
+          "§ 6 občanského zákoníku",
+          "příloha č. 2 živnostenského zákona"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: PBŘ I–III; dozor v uvedeném rozsahu II–III; kategorie 0–III podle požárních předpisů. Právní opora: § 41 vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)."
+      },
+      {
+        "id": "J41",
+        "q": "U staveb kterých kategorií se nevykonává státní požární dozor v rozsahu § 31 odst. 1 písm. b) a c) zákona o požární ochraně?",
+        "a": [
+          "Kategorie 0 a I.",
+          "Kategorie II a III.",
+          "Pouze kategorie III.",
+          "Všechny kategorie."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: PBŘ I–III; dozor v uvedeném rozsahu II–III; kategorie 0–III podle požárních předpisů. Právní opora: § 40 odst. 1 zákona č. 133/1985 Sb., o požární ochraně."
+      },
+      {
+        "id": "J42",
+        "q": "Požárně bezpečnostní řešení se zpracovává pro stavby…",
+        "a": [
+          "kategorie I, II a III",
+          "pouze kategorie 0",
+          "pouze kategorie III",
+          "všechny stavby včetně kategorie 0 bez výjimky"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: PBŘ I–III; dozor v uvedeném rozsahu II–III; kategorie 0–III podle požárních předpisů. Právní opora: § 40 odst. 2 zákona č. 133/1985 Sb., o požární ochraně."
+      },
+      {
+        "id": "J43",
+        "q": "Z hlediska požární bezpečnosti a ochrany obyvatelstva se stavba člení na…",
+        "a": [
+          "stavbu kategorie 0 – nepředstavující zvláštní nebezpečí, stavbu kategorie I – představující mírné nebezpečí, stavbu kategorie II – představující vyšší nebezpečí a stavbu kategorie III – představující vysoké nebezpečí",
+          "stavby pouze kategorie A a B",
+          "stavby pouze drobné a vyhrazené podle stavebního zákona",
+          "stavby pouze kategorie 0 a I"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: PBŘ I–III; dozor v uvedeném rozsahu II–III; kategorie 0–III podle požárních předpisů. Právní opora: § 39 odst. 1 zákona č. 133/1985 Sb., o požární ochraně."
+      },
+      {
+        "id": "J46",
+        "q": "Kritéria a charakteristiku stavby pro její zařazení do kategorie z hlediska požární bezpečnosti a ochrany obyvatelstva stanoví…",
+        "a": [
+          "vyhláška č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva",
+          "vyhláška č. 146/2024 Sb. o požadavcích na výstavbu",
+          "zákon č. 256/2013 Sb. o katastru nemovitostí",
+          "vyhláška č. 131/2024 Sb. o dokumentaci staveb"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: PBŘ I–III; dozor v uvedeném rozsahu II–III; kategorie 0–III podle požárních předpisů. Právní opora: Vyhláška č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva."
+      },
+      {
+        "id": "J7",
+        "q": "Ministerstvo vnitra vykonává státní požární dozor podle § 31 odst. 1 písm. b) a c) zákona č. 133/1985 Sb., o požární ochraně u staveb…",
+        "a": [
+          "které se mají uskutečnit na území dvou nebo více krajů, nebo u staveb, které si vyhradí",
+          "výhradně u staveb drobných",
+          "u všech staveb bez ohledu na jejich územní působnost a vyhrazení",
+          "pouze u staveb v soukromém vlastnictví"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Kategorie se určuje pro celou jednotlivou stavbu; třídy využití 1–5; u přezkumu stanoviska rozliš II a III. Právní opora: § 32 a), b) zákona č. 133/1985 Sb., o požární ochraně."
+      },
+      {
+        "id": "J44",
+        "q": "Nadřízeným správním orgánem příslušným ke zrušení, potvrzení nebo změně závazného stanoviska na úseku požární ochrany vydaného hasičským záchranným sborem kraje je u stavby kategorie II…",
+        "a": [
+          "ředitel hasičského záchranného sboru kraje",
+          "Ministerstvo financí",
+          "katastrální úřad",
+          "Ministerstvo vnitra – generální ředitelství HZS ČR jako orgán příslušný pro každou kategorii bez rozdílu"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Kategorie se určuje pro celou jednotlivou stavbu; třídy využití 1–5; u přezkumu stanoviska rozliš II a III. Právní opora: § 31 odst. 6 písm. a) zákona č. 133/1985 Sb., o požární ochraně."
+      },
+      {
+        "id": "J45",
+        "q": "Nadřízeným správním orgánem příslušným ke zrušení, potvrzení nebo změně závazného stanoviska na úseku požární ochrany vydaného hasičským záchranným sborem kraje je u stavby kategorie III…",
+        "a": [
+          "Ministerstvo vnitra – generální ředitelství hasičského záchranného sboru České republiky",
+          "ředitel hasičského záchranného sboru kraje",
+          "katastrální úřad",
+          "Ministerstvo dopravy"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Kategorie se určuje pro celou jednotlivou stavbu; třídy využití 1–5; u přezkumu stanoviska rozliš II a III. Právní opora: § 31 odst. 6 písm. b) zákona č. 133/1985 Sb., o požární ochraně."
+      },
+      {
+        "id": "J47",
+        "q": "Třídou využití se pro potřeby kategorizace staveb z hlediska požární bezpečnosti a ochrany obyvatelstva rozumí…",
+        "a": [
+          "kritérium, podle kterého se hodnotí stavba na základě podmínek objektové evakuace, a to s ohledem na využití stavby nebo její části pro spánek osob, pro veřejnost, nebo pro užívání osobami, jejichž evakuace při požáru je podmíněna asistencí dalších osob",
+          "kritérium podle ceny pozemku",
+          "kritérium podle použitého druhu základů",
+          "kritérium výhradně podle počtu parkovacích míst"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Kategorie se určuje pro celou jednotlivou stavbu; třídy využití 1–5; u přezkumu stanoviska rozliš II a III. Právní opora: § 2 písm. e) vyhlášky č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva."
+      },
+      {
+        "id": "J48",
+        "q": "Výškou stavby u stavby, která není budovou podle vyhlášky č. 460/2021 Sb., o kategorizaci staveb, z hlediska požární bezpečnosti a ochrany obyvatelstva je:",
+        "a": [
+          "výška nadzemní části stavby, ve které se předpokládá pobyt osob nebo vedení požárního zásahu",
+          "hloubka základové spáry pod terénem",
+          "výhradně výška nejvyššího technického stožáru bez souvislosti s pobytem či zásahem",
+          "pouze výška nejnižšího podzemního podlaží"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Kategorie se určuje pro celou jednotlivou stavbu; třídy využití 1–5; u přezkumu stanoviska rozliš II a III. Právní opora: § 2 písm. d) vyhlášky č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva."
+      },
+      {
+        "id": "J49",
+        "q": "Nejvyšší třídou využití podle vyhlášky č. 460/2021 Sb., o kategorizaci staveb, z hlediska požární bezpečnosti a ochrany obyvatelstva je…",
+        "a": [
+          "pátá třída využití",
+          "třetí třída využití",
+          "čtvrtá třída využití",
+          "šestá třída využití"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Kategorie se určuje pro celou jednotlivou stavbu; třídy využití 1–5; u přezkumu stanoviska rozliš II a III. Právní opora: § 5 odst. 4 vyhlášky č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva."
+      },
+      {
+        "id": "J50",
+        "q": "Stavba je podle vyhlášky č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva zařazena do příslušné kategorie:",
+        "a": [
+          "vždycky jako celek, každá jednotlivá stavba",
+          "výhradně po jednotlivých požárních úsecích",
+          "vždy podle nejmenší místnosti stavby",
+          "pouze podle nejnižšího podlaží"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Kategorie se určuje pro celou jednotlivou stavbu; třídy využití 1–5; u přezkumu stanoviska rozliš II a III. Právní opora: § 3 odst. 1 vyhlášky č. 460/2021 Sb., o kategorizaci staveb z hlediska."
+      }
+    ]
   }
 ];
