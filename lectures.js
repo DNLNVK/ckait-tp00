@@ -4054,5 +4054,1121 @@ const lectureData = [
         "why": "Odejmutí má i nedisciplinární důvody, například písemné vzdání se. Právní opora: § 10 odst. 2 autorizačního zákona."
       }
     ]
+  },
+  {
+    "code": "D1",
+    "title": "Smlouvy, zastupování a závazky",
+    "subtitle": "Jak vznikají a mění se právní vztahy na stavbě",
+    "minutes": 30,
+    "topic": "D",
+    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonům č. 89/2012 Sb., 40/2009 Sb. a 418/2011 Sb. Právní texty: https://e-sbirka.gov.cz/sb/2012/89 ; https://e-sbirka.gov.cz/sb/2009/40 ; https://e-sbirka.gov.cz/sb/2011/418 . U zjednodušených odpovědí ČKAIT jsou v komentáři uvedeny podstatné výjimky.",
+    "blocks": [
+      {
+        "title": "Forma smlouvy a následky jejího nedodržení",
+        "intro": "Stavební zakázka není pouze technické zadání. Smlouva určuje, kdo co provede, za jakou cenu, v jaké lhůtě a za jakých podmínek.",
+        "paragraphs": [
+          "Smlouva o dílo obecně nemusí mít ze zákona písemnou formu, pokud ji nevyžaduje zvláštní předpis či dohoda stran. Převod věcného práva k nemovitosti naopak vyžaduje písemné právní jednání (§ 560). U stavební zakázky je písemná smlouva prakticky zásadní pro dokazování rozsahu prací, ceny a změn.",
+          "Jestliže si strany písemnou formu sjednaly a nedodržely ji, § 582 odst. 1 stanoví obecný následek neplatnosti s možností dodatečného zhojení. Důležitý doplněk k otázce D2: podle odst. 2 lze neplatnost pro nedodržení smluvené formy namítnout jen tehdy, nebylo-li již plněno. Neplatnost tedy není možné mechanicky vyvozovat bez znalosti skutečného průběhu.",
+          "V praxi zaznamenej nejen samotnou smlouvu, ale také oprávnění jednajících osob, rozsah objednávky a sjednaný postup změn. Zápis ve stavebním deníku může dokládat skutečnost, sám však nemusí být platnou objednávkou víceprací."
+        ],
+        "example": "Objednatel a zhotovitel se dohodli, že smlouvu uzavřou písemně, ale zatím ji nepodepsali ani nezačali plnit. Je třeba sjednanou formu dodržet nebo nedostatek zhojit. Pokud už bylo plněno, situaci je nutné posoudit i podle § 582 odst. 2.",
+        "key": "Sjednaná forma je významná; u již poskytnutého plnění zohledni § 582 odst. 2.",
+        "ids": [
+          "D1",
+          "D2"
+        ],
+        "check": {
+          "q": "Vyžaduje každá smlouva o dílo ze zákona písemnou formu?",
+          "a": [
+            "Ne, obecně nikoli; může ji však vyžadovat dohoda nebo zvláštní pravidlo.",
+            "Ano, bez výjimky.",
+            "Ne, a písemnou formu nelze ani sjednat."
+          ],
+          "correct": 0,
+          "why": "§ 560 a § 582 řeší odlišné otázky: zákonnou formu a následek jejího nedodržení."
+        },
+        "sourceNotes": [
+          "D2: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu."
+        ]
+      },
+      {
+        "title": "Kdo může za koho jednat",
+        "intro": "Podpis je užitečný pouze tehdy, pokud víme, kdo podepsal a zda k tomu měl oprávnění.",
+        "paragraphs": [
+          "Při zastupování je třeba zjistit rozsah zmocnění. Podle § 441 musí být plná moc písemná zejména tehdy, není-li omezena jen na určité právní jednání. Vyžaduje-li zastoupené jednání zvláštní formu, platí pravidla pro formu plné moci včetně zvláštní úpravy veřejné listiny.",
+          "Kdo podepisuje za právnickou osobu, připojuje svůj podpis k jejímu názvu, případně uvádí funkci nebo pracovní zařazení. Samotné firemní razítko neprokazuje, že osoba může sjednat konkrétní smluvní změnu.",
+          "Obchodní firma je jméno, pod kterým je podnikatel zapsán do obchodního rejstříku. Není to obecné označení každé společnosti, značka výrobku ani IČO. Při smluvním jednání je třeba správně identifikovat stranu a oprávnění jejího zástupce."
+        ],
+        "example": "Technik investora podepíše záznam o zjištěném množství prací. To ještě neznamená, že je oprávněn objednat práce za další statisíce korun. Zhotovitel musí ověřit, zda mu takové oprávnění vyplývá ze smlouvy, plné moci nebo jiného právního titulu.",
+        "key": "Identita osoby, její podpis a rozsah zastoupení jsou tři samostatné otázky.",
+        "ids": [
+          "D3",
+          "D4",
+          "D6"
+        ],
+        "check": {
+          "q": "Prokazuje pouhé firemní razítko, že osoba smí schválit změnu ceny smlouvy?",
+          "a": [
+            "Ne, je nutné ověřit její oprávnění jednat.",
+            "Ano, každé firemní razítko opravňuje ke změně smlouvy.",
+            "Ano, pokud je osoba zaměstnancem."
+          ],
+          "correct": 0,
+          "why": "Rozsah zastoupení nelze odvodit jen z razítka."
+        },
+        "sourceNotes": []
+      },
+      {
+        "title": "Promlčení, postoupení a smlouva budoucí",
+        "intro": "Právní nárok může trvat, ale jeho vymahatelnost se může časem změnit. Závazek může také změnit svého věřitele.",
+        "paragraphs": [
+          "Obecná promlčecí lhůta podle § 629 je tři roky. Promlčení zpravidla nezpůsobuje automatický zánik dluhu; pokud dlužník namítne promlčení, soud promlčené právo nepřizná. Počátek a případné zvláštní lhůty závisí na druhu práva.",
+          "Postoupením pohledávky se mění věřitel. Při úplatném postoupení odpovídá postupitel za existenci pohledávky a ručí za dobytnost v zákonném rozsahu; § 1885 obsahuje také omezení a výjimky, například podle znalosti postupníka. Není to automatické odpuštění dluhu.",
+          "Smlouva o smlouvě budoucí zavazuje k pozdějšímu uzavření smlouvy. Jestliže oprávněná strana nevyzve zavázanou stranu včas, povinnost uzavřít budoucí smlouvu zaniká. Naproti tomu příkazní smlouva, například pro zastupování investora, řeší obstarání záležitosti; závazek podle § 2441 zaniká i smrtí nebo zánikem strany bez právního nástupce, se zákonnými pravidly pro nezbytné úkony."
+        ],
+        "example": "Zhotovitel postoupí za úplatu pohledávku za provedené práce jiné společnosti. Objednatelův dluh se tím sám o sobě nemaže, mění se věřitel. U smlouvy budoucí je naopak zásadní včasná výzva k uzavření budoucí smlouvy.",
+        "key": "Promlčení ≠ zánik dluhu; postoupení ≠ zánik pohledávky; smlouva budoucí vyžaduje včasnou výzvu.",
+        "ids": [
+          "D5",
+          "D7",
+          "D8",
+          "D9"
+        ],
+        "check": {
+          "q": "Jaká je obecná promlčecí lhůta podle občanského zákoníku?",
+          "a": [
+            "Tři roky.",
+            "Pět let ve všech případech.",
+            "Deset let ve všech případech."
+          ],
+          "correct": 0,
+          "why": "§ 629 odst. 1 stanoví tři roky, zvláštní pravidla mohou být odlišná."
+        },
+        "sourceNotes": []
+      }
+    ],
+    "exam": [
+      {
+        "id": "D1",
+        "q": "Zákon č. 89/2012 Sb., občanský zákoník, předepisuje písemnou formu…",
+        "a": [
+          "pro smlouvu o převodu nemovitosti",
+          "pro každou drobnou koupi v obchodě",
+          "pro každou smlouvu o dílo bez výjimky",
+          "pro každou ústní objednávku služby"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Písemná forma se vyžaduje u převodu věcného práva k nemovitosti. Právní opora: § 560 občanského zákoníku."
+      },
+      {
+        "id": "D2",
+        "q": "Jaký je podle § 582 odst. 1 občanského zákoníku obecný následek nedodržení sjednané písemné formy smlouvy o dílo (s výhradou pravidla odst. 2 pro již poskytnuté plnění)?",
+        "a": [
+          "Neplatnost, pokud strany vadu formy dodatečně nezhojí.",
+          "Vždy platná bez ohledu na sjednanou formu.",
+          "Neplatnost, kterou nelze nikdy zhojit.",
+          "Automatická změna na pracovní smlouvu."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Vadu sjednané formy lze zhojit; u již poskytnutého plnění platí omezení námitky neplatnosti. Právní opora: § 582 občanského zákoníku."
+      },
+      {
+        "id": "D3",
+        "q": "Podle zákona č. 89/2012 Sb., občanský zákoník, musí být plná moc udělena písemně…",
+        "a": [
+          "tehdy, jestliže právní jednání, k němuž je zmocněnec zmocněn, vyžaduje písemnou formu, nebo jde-li o plnou moc udělenou k většímu počtu právních jednání",
+          "výhradně při zastupování před stavebním úřadem",
+          "nikdy, ústní forma vždy postačuje",
+          "vždy i pro jediné jednání nevyžadující písemnou formu"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Plná moc má pravidla formy podle rozsahu a druhu právního jednání. Právní opora: § 441 občanského zákoníku."
+      },
+      {
+        "id": "D4",
+        "q": "Ten, kdo podepisuje za právnickou osobu,…",
+        "a": [
+          "připojí k názvu právnické osoby svůj podpis, popřípadě i údaj o své funkci nebo o svém pracovním zařazení",
+          "podepíše pouze název právnické osoby bez vlastního podpisu",
+          "použije pouze razítko bez svého podpisu",
+          "podepíše vždy jméno libovolného jiného zaměstnance"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Za právnickou osobu se podepisuje konkrétní jednající člověk. Právní opora: § 161 občanského zákoníku."
+      },
+      {
+        "id": "D6",
+        "q": "Obchodní firmou podle zákona č. 89/2012 Sb., občanský zákoník, je…",
+        "a": [
+          "jméno, pod kterým je podnikatel zapsán do obchodního rejstříku",
+          "každá ochranná známka podnikatele",
+          "číslo jeho živnostenského oprávnění",
+          "adresa provozovny"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Obchodní firma je rejstříkové jméno podnikatele. Právní opora: § 423 občanského zákoníku."
+      },
+      {
+        "id": "D5",
+        "q": "Jaká je obecná promlčecí lhůta podle občanského zákoníku?",
+        "a": [
+          "tříletá",
+          "jednoletá",
+          "pětiletá",
+          "desetiletá"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Obecná lhůta je tříletá; promlčení není automatický zánik dluhu. Právní opora: § 629 občanského zákoníku."
+      },
+      {
+        "id": "D7",
+        "q": "Při postoupení pohledávky za úplatu…",
+        "a": [
+          "odpovídá postupitel postupníkovi za to, že pohledávka existuje a ručí za její dobytnost",
+          "postupitel nikdy neodpovídá za existenci pohledávky",
+          "postupník ručí postupiteli za existenci pohledávky",
+          "pohledávka vždy automaticky zaniká"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Úplatné postoupení zakládá odpovědnost a ručení v rozsahu § 1885. Právní opora: § 1885 občanského zákoníku."
+      },
+      {
+        "id": "D8",
+        "q": "Je-li uzavřena smlouva o smlouvě budoucí (např. na budoucí koupi nemovitosti) a oprávněná strana nevyzve zavázanou stranu k uzavření budoucí smlouvy ve sjednané nebo zákonem stanovené lhůtě…",
+        "a": [
+          "povinnost uzavřít budoucí smlouvu zaniká",
+          "povinnost uzavřít budoucí smlouvu trvá neomezeně",
+          "budoucí smlouva vzniká automaticky",
+          "oprávněná strana se automaticky stává vlastníkem nemovitosti"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Bez včasné výzvy zaniká povinnost uzavřít budoucí smlouvu. Právní opora: § 1788 občanského zákoníku."
+      },
+      {
+        "id": "D9",
+        "q": "Závazek z příkazní smlouvy (např. k zajištění investorské či inženýrské činnosti) zaniká…",
+        "a": [
+          "smrtí příkazce i smrtí příkazníka nebo zánikem příkazce nebo příkazníka bez právního nástupce",
+          "pouze změnou bydliště příkazce",
+          "pouze změnou výše odměny",
+          "nikdy smrtí žádného z účastníků"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Příkazní závazek má zvláštní důvody zániku. Právní opora: § 2441 občanského zákoníku."
+      }
+    ]
+  },
+  {
+    "code": "D2",
+    "title": "Cena díla, vícepráce a průběh realizace",
+    "subtitle": "Jak řešit změny ceny, nevhodné pokyny a předání",
+    "minutes": 35,
+    "topic": "D",
+    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonům č. 89/2012 Sb., 40/2009 Sb. a 418/2011 Sb. Právní texty: https://e-sbirka.gov.cz/sb/2012/89 ; https://e-sbirka.gov.cz/sb/2009/40 ; https://e-sbirka.gov.cz/sb/2011/418 . U zjednodušených odpovědí ČKAIT jsou v komentáři uvedeny podstatné výjimky.",
+    "blocks": [
+      {
+        "title": "Cena, splatnost a nebezpečí škody",
+        "intro": "Rozlišuj vznik nároku na cenu, splatnost faktury, vlastnictví stavby a riziko jejího poškození. Nejde o jeden okamžik.",
+        "paragraphs": [
+          "U smlouvy o dílo se cena platí podle sjednaných podmínek; § 2610 váže vznik práva na zaplacení zpravidla na provedení díla. Smlouva může stanovit zálohy nebo dílčí fakturaci. Základní třicetidenní splatnost podle § 1963 se týká vymezených obchodních vztahů, nikoli všech smluv bez výjimky. Jiná splatnost je možná v zákonných mezích; pro veřejného zadavatele platí přísnější podmínky, maximálně 60 dnů, je-li prodloužení výslovně ujednáno a odůvodněno povahou závazku.",
+          "Zhotovitel nese podle § 2624 nebezpečí škody nebo zničení stavby do předání, ledaže by ke škodě došlo i jinak. Přírodní událost proto není automatickou výjimkou; musí se posoudit konkrétní okolnosti.",
+          "Vlastnictví stavby se posuzuje odděleně: běžná trvalá stavba na pozemku objednatele je zásadně součástí tohoto pozemku, i když ještě nebyla předána a cena není zcela uhrazena."
+        ],
+        "example": "Objednatel vlastní pozemek s rozestavěnou budovou. Před předáním dojde ke krádeži zabudovaných prvků. Samotné vlastnictví pozemku neznamená, že riziko škody automaticky přešlo na objednatele. Posuzuje se § 2624, smlouva a konkrétní okolnosti.",
+        "key": "Vlastnictví, předání, riziko a splatnost jsou samostatné právní otázky.",
+        "ids": [
+          "D12",
+          "D13",
+          "D14"
+        ],
+        "check": {
+          "q": "Je třicetidenní splatnost nepřekročitelná u každé smlouvy o dílo?",
+          "a": [
+            "Ne, § 1963 upravuje konkrétní vztahy a připouští jiné ujednání za zákonných podmínek.",
+            "Ano, bez výjimky.",
+            "Ne, faktury nemusí mít nikdy splatnost."
+          ],
+          "correct": 0,
+          "why": "Otázka D13 je zjednodušená; základní lhůtu nezaměňuj s absolutním maximem."
+        },
+        "sourceNotes": [
+          "D13: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu."
+        ]
+      },
+      {
+        "title": "Pevný rozpočet, změna rozsahu a změna okolností",
+        "intro": "Při vícepracích je klíčové odlišit změnu objednaného rozsahu od pouhého překročení vlastní kalkulace zhotovitele.",
+        "paragraphs": [
+          "Při pevné ceně či závazném úplném rozpočtu nelze podle § 2620 a 2621 běžně požadovat změnu ceny jen kvůli vyšší pracnosti nebo nákladům. Jiný režim může platit u rozpočtu s výhradou neúplnosti či nezávaznosti podle § 2622; zhotovitel musí splnit podmínky včetně včasného oznámení potřeby zvýšení ceny.",
+          "Skutečná změna objednaného rozsahu je jiná situace. Pokud investor požaduje novou konstrukci, je třeba doložit původní a změněný rozsah, ocenění, termínový dopad a souhlas oprávněné osoby podle smlouvy. Neznamená to automatický nárok na každou práci označenou jako vícepráce.",
+          "§ 1765 umožňuje za přísných podmínek žádat obnovení jednání při zvlášť hrubém nepoměru následkem změny okolností; mimo jiné musí jít o změnu, kterou nebylo rozumné předpokládat ani ovlivnit, a strana nesmí nést riziko změny. Povinnost plnit sama nezaniká. § 2620 odst. 2 obsahuje zvláštní možnost soudního zásahu při zcela mimořádné nepředvídatelné okolnosti podstatně ztěžující dokončení díla, nikoli právo jednostranně přepsat cenu."
+        ],
+        "example": "Pevná cena je 2 000 000 Kč. Zhotovitel chybně odhadne množství práce a jeho náklady vzrostou o 100 000 Kč. To samo nezakládá nárok na zvýšení ceny. Pokud investor nově objedná konstrukci za dalších 100 000 Kč, posuzuje se samostatná změna rozsahu a její smluvní schválení.",
+        "key": "Více nákladů ≠ vícepráce. Nový rozsah vyžaduje řádný smluvní postup.",
+        "ids": [
+          "D10",
+          "D19"
+        ],
+        "check": {
+          "q": "Zhotovitel podcenil cenu práce u pevného rozpočtu, rozsah díla se nezměnil. Smí jen z tohoto důvodu jednostranně zvýšit cenu?",
+          "a": [
+            "Ne.",
+            "Ano, pokud zvýšení činí méně než 10 %.",
+            "Ano, pokud změnu zapíše do deníku."
+          ],
+          "correct": 0,
+          "why": "Pevný rozpočet nelze měnit pouze kvůli vyšším vlastním nákladům."
+        },
+        "table": {
+          "headers": [
+            "Situace",
+            "Co se řeší"
+          ],
+          "rows": [
+            [
+              "Vyšší vlastní náklady",
+              "Zásadně riziko zhotovitele při pevné ceně"
+            ],
+            [
+              "Nový objednaný rozsah",
+              "Smluvní změna, cena a termín"
+            ],
+            [
+              "Neúplný či nezávazný rozpočet",
+              "Podmínky § 2622, včasné oznámení"
+            ],
+            [
+              "Mimořádná změna okolností",
+              "§ 1765 nebo zvláštní soudní režim § 2620 odst. 2"
+            ]
+          ],
+          "caption": "Modelové rozlišení; rozhoduje konkrétní smlouva a zákonné podmínky."
+        },
+        "sourceNotes": [
+          "D19: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu."
+        ]
+      },
+      {
+        "title": "Vadná dokumentace a nevhodný pokyn",
+        "intro": "Zhotovitel není pouhým vykonavatelem příkazů. Jako odborník musí rozpoznat zjistitelné nevhodnosti a správně na ně reagovat.",
+        "paragraphs": [
+          "Podle § 2594 musí bez zbytečného odkladu upozornit na nevhodnou věc či pokyn objednatele, pokud nevhodnost mohl zjistit při potřebné péči. Upozornění je vhodné prokazatelně zaznamenat, popsat problém, dotčené práce a potřebné rozhodnutí.",
+          "Překáží-li nevhodnost řádnému provádění, zhotovitel práce v nezbytném rozsahu přeruší do výměny věci nebo změny příkazu. Trvá-li objednatel na původním pokynu, zhotovitel má právo požadovat jeho písemné potvrzení. Lhůta se prodlužuje o dobu vyvolanou přerušením. Písemné potvrzení ale nelegalizuje nebezpečný či protiprávní postup.",
+          "Pokud objednatel i po upozornění trvá na zřejmě nevhodném pokynu nebo věci, může zhotovitel podle § 2595 odstoupit. Vedle smluvních práv zůstávají povinnosti bezpečnosti a odborného vedení."
+        ],
+        "example": "Ve výkresu nosné konstrukce zjistí odborně způsobilá osoba zjevný nesoulad. Zhotovitel upozorní objednatele a vyžádá odborné vyřešení, dotčené práce v nezbytném rozsahu přeruší a pokračuje až po bezpečném a právně správném vyřešení. Nestačí pokyn investora, aby se chyba ignorovala.",
+        "key": "Zjistit → upozornit → potřebný rozsah prací přerušit → vyřešit; při trvání na zřejmě nevhodném pokynu může nastat odstoupení.",
+        "ids": [
+          "D15",
+          "D16",
+          "D17"
+        ],
+        "check": {
+          "q": "Musí zhotovitel pokračovat v dotčené práci, pokud zjistitelná nevhodnost dokumentace brání řádnému provedení?",
+          "a": [
+            "Ne, práce v nezbytném rozsahu přeruší a upozorní objednatele.",
+            "Ano, projekt je vždy závazný bez ohledu na riziko.",
+            "Ano, pokud to investor požaduje ústně."
+          ],
+          "correct": 0,
+          "why": "§ 2594 upravuje upozornění a přerušení, § 2595 odstoupení."
+        },
+        "sourceNotes": [
+          "D16: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu."
+        ]
+      },
+      {
+        "title": "Předání stavby a odstoupení od smlouvy",
+        "intro": "Převzetí neznamená, že všechny vady zmizely nebo že objednatel ztratil práva z vad.",
+        "paragraphs": [
+          "§ 2628 brání odmítnutí převzetí pouze pro ojedinělé drobné vady, které samy ani společně nebrání funkčnímu nebo estetickému užívání a ani je podstatně neomezují. Závady se zaznamenají a řeší podle smlouvy a práv z vadného plnění.",
+          "Rozlišuj předání stavby a kolaudaci. První je smluvní vztah mezi stranami, druhá veřejnoprávní režim užívání. Dokončení či převzetí nemusí automaticky umožnit užívání bez potřebného rozhodnutí.",
+          "Při podstatném porušení smlouvy může druhá strana podle § 2002 bez zbytečného odkladu odstoupit. Zda je porušení podstatné, závisí na smlouvě a zákonných kritériích; ne každé zpoždění nebo drobný nedostatek tento režim zakládá."
+        ],
+        "example": "Při předání jsou zjištěny dvě malé kosmetické vady, které nijak nebrání funkčnímu ani estetickému užívání a ani je podstatně neomezují. Objednatel je uvede do protokolu, ale pouze kvůli nim nemůže odmítnout převzetí. Závažný nedostatek ohrožující užívání by vyžadoval jiné posouzení.",
+        "key": "Převzetí s drobnými vadami je možné a za podmínek § 2628 nelze převzetí jen kvůli nim odmítnout.",
+        "ids": [
+          "D18",
+          "D21"
+        ],
+        "check": {
+          "q": "Zanikají převzetím stavby automaticky práva objednatele z řádně vytknutých vad?",
+          "a": [
+            "Ne, převzetí a vypořádání vad jsou rozdílné otázky.",
+            "Ano, bez výjimky.",
+            "Ano, pokud vady nejsou uvedeny v kolaudačním rozhodnutí."
+          ],
+          "correct": 0,
+          "why": "Převzetí může proběhnout s výhradami; samo o sobě neřeší všechny nároky."
+        },
+        "sourceNotes": [
+          "D18: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu."
+        ]
+      }
+    ],
+    "exam": [
+      {
+        "id": "D12",
+        "q": "Stavba budovaná podle smlouvy o dílo na pozemku ve vlastnictví objednatele…",
+        "a": [
+          "se stává součástí pozemku objednatele, a tak jeho vlastnictvím",
+          "zůstává vždy vlastnictvím zhotovitele",
+          "stává se automaticky samostatnou věcí ve vlastnictví státu",
+          "stává se vlastnictvím vlastníka sousedního pozemku"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Stavba je zásadně součástí pozemku objednatele; vlastnictví a předání nejsou totéž. Právní opora: § 498 a 1083 občanského zákoníku."
+      },
+      {
+        "id": "D13",
+        "q": "Jaká je základní zákonná lhůta splatnosti ceny zboží nebo služby ve vztahu mezi podnikateli podle § 1963 odst. 1, pokud nebyla sjednána jiná přípustná splatnost?",
+        "a": [
+          "30 dnů od rozhodného okamžiku podle § 1963 odst. 1 (např. doručení faktury).",
+          "Vždy 7 dnů od podpisu smlouvy.",
+          "Vždy 60 dnů od zahájení prací.",
+          "Jeden rok od dokončení díla."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Třicet dnů je základní režim § 1963, nikoli univerzální maximální splatnost. Právní opora: § 1963 občanského zákoníku."
+      },
+      {
+        "id": "D14",
+        "q": "Zhotovitel stavby nese nebezpečí škody (např. pro případ krádeží) nebo zničení stavby…",
+        "a": [
+          "až do předání stavby objednateli, ledaže by ke škodě došlo i jinak (např. vichřicí či povodní)",
+          "pouze do zahájení prací",
+          "pouze do dokončení hrubé stavby",
+          "vždy po dobu deset let po předání"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Nebezpečí škody na stavbě nese zhotovitel do předání s uvedenou zákonnou výjimkou. Právní opora: § 2624 občanského zákoníku."
+      },
+      {
+        "id": "D10",
+        "q": "Dojde-li po uzavření smlouvy ke změně okolností tak podstatné, že změna založí zvlášť hrubý nepoměr v právech a povinnostech stran, pro který jedna z nich bude znevýhodněna…",
+        "a": [
+          "může se strana dotčená takovou změnou (znevýhodněná strana) domáhat po druhé straně, aby jednání o smlouvě byla obnovena",
+          "smlouva vždy automaticky zaniká",
+          "znevýhodněná strana vždy sama jednostranně určí novou cenu",
+          "není nikdy možné požadovat nové jednání o smlouvě"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Obnovení jednání při změně okolností neznamená jednostranné navýšení ceny. Právní opora: § 1765 občanského zákoníku."
+      },
+      {
+        "id": "D19",
+        "q": "Může zhotovitel jednostranně požadovat zvýšení sjednané ceny podle závazného úplného rozpočtu jen proto, že dílo vyžaduje vyšší náklady, než předpokládal?",
+        "a": [
+          "Ne, pouhé překročení předpokládaných nákladů k tomu nestačí.",
+          "Ano, vždy při růstu ceny materiálu.",
+          "Ano, pokud navýšení nepřesáhne 10 %.",
+          "Ano, pokud cenu změní zápisem v deníku."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Vyšší náklady samy nezakládají nárok na změnu pevné ceny. Právní opora: § 2620 až 2622 občanského zákoníku."
+      },
+      {
+        "id": "D15",
+        "q": "Je zhotovitel stavby povinen upozornit objednatele na vady projektové dokumentace nebo na nevhodný pokyn objednatele?",
+        "a": [
+          "zhotovitel je povinen objednatele bez zbytečného odkladu (nejlépe písemně) upozornit na nevhodnost dokumentace či pokynu; to neplatí, pokud zhotovitel nemohl nevhodnost zjistit ani při vynaložení potřebné péče",
+          "není povinen upozornit na žádnou vadu dokumentace",
+          "upozorní pouze po dokončení díla",
+          "upozorní jen tehdy, když objednatel výslovně požádá"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Zhotovitel upozorňuje na nevhodnost zjistitelnou při potřebné péči. Právní opora: § 2594 občanského zákoníku."
+      },
+      {
+        "id": "D16",
+        "q": "Jak má zhotovitel podle § 2594 odst. 2 postupovat, pokud nevhodná věc nebo příkaz překáží řádnému provádění díla?",
+        "a": [
+          "Přeruší práce v nezbytném rozsahu do výměny věci nebo změny příkazu; lhůta se prodlužuje o dobu vyvolanou přerušením.",
+          "Musí pokračovat bez ohledu na překážku.",
+          "Nesmí práce přerušit bez soudního rozhodnutí.",
+          "Musí ihned odstoupit od smlouvy bez možnosti nápravy."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Při překážce řádného provádění přeruší práce v nezbytném rozsahu. Právní opora: § 2594 občanského zákoníku."
+      },
+      {
+        "id": "D17",
+        "q": "Trvá-li objednatel na provedení díla podle zřejmě nevhodného příkazu nebo s použitím zřejmě nevhodné věci (např. vadné projektové dokumentace) i po upozornění zhotovitele…",
+        "a": [
+          "zhotovitel může od smlouvy odstoupit",
+          "musí pokračovat bez možnosti odstoupit",
+          "musí vždy bezplatně přepracovat cizí dokumentaci",
+          "nesmí na nevhodný příkaz upozorňovat"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Při trvání na zřejmě nevhodném pokynu může odstoupit. Právní opora: § 2595 občanského zákoníku."
+      },
+      {
+        "id": "D18",
+        "q": "Může objednatel odmítnout převzetí stavby jen kvůli ojedinělým drobným vadám, které jednotlivě ani společně nebrání funkčnímu či estetickému užívání a ani je podstatně neomezují?",
+        "a": [
+          "Ne, tyto vady samy o sobě nejsou důvodem k odmítnutí.",
+          "Ano, každá jednotlivá drobná vada umožňuje odmítnutí.",
+          "Ano, smlouva vždy zaniká.",
+          "Ano, i kdyby vady neměly žádný vliv na užívání."
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Ojedinělé drobné vady v zákonném rozsahu neumožňují odmítnout převzetí. Právní opora: § 2628 a 2630 občanského zákoníku."
+      },
+      {
+        "id": "D21",
+        "q": "Poruší-li smluvní strana smlouvu podstatným způsobem…",
+        "a": [
+          "je druhá strana oprávněna od smlouvy bez zbytečného odkladu odstoupit",
+          "druhá strana nesmí nikdy odstoupit",
+          "smlouva musí bez výjimky pokračovat",
+          "druhá strana může pouze požádat stavební úřad o zrušení smlouvy"
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Podstatné porušení umožňuje odstoupení bez zbytečného odkladu. Právní opora: § 2001 až 2005 občanského zákoníku."
+      }
+    ]
+  },
+  {
+    "code": "D3",
+    "title": "Vady, záruka a náhrada škody",
+    "subtitle": "Odpovědnost zhotovitele, projektanta a dalších účastníků",
+    "minutes": 35,
+    "topic": "D",
+    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonům č. 89/2012 Sb., 40/2009 Sb. a 418/2011 Sb. Právní texty: https://e-sbirka.gov.cz/sb/2012/89 ; https://e-sbirka.gov.cz/sb/2009/40 ; https://e-sbirka.gov.cz/sb/2011/418 . U zjednodušených odpovědí ČKAIT jsou v komentáři uvedeny podstatné výjimky.",
+    "blocks": [
+      {
+        "title": "Práva z vadného plnění nejsou záruka",
+        "intro": "V praxi se často zaměňují dvě různé věci: odpovědnost za vadné provedení a smluvní záruka za jakost.",
+        "paragraphs": [
+          "Dílo má vadu, pokud neodpovídá smlouvě. Práva z vadného plnění vznikají na základě zákona, aniž by byla sjednána zvláštní záruka. Záruka za jakost je samostatný závazek týkající se vlastností díla po určitou dobu; může být sjednána nebo poskytnuta záručním prohlášením.",
+          "U skryté vady stavby § 2629 obecně požaduje vytknutí bez zbytečného odkladu od okamžiku, kdy ji objednatel mohl při dostatečné péči zjistit, nejpozději do pěti let od převzetí. Opožděné vytknutí soud zohlední na námitku druhé strany. Existují zvláštní výjimky a možnost odlišného režimu v zákonných mezích.",
+          "U spotřebitele platí podle § 2629 odst. 3 domněnka, že stavba byla vadná už při převzetí, projeví-li se vada do dvou let, pokud to povaha vady nevylučuje. Nejde o dvouletou záruku. Práva se posuzují i podle původu vady, smlouvy a času jejího zjištění."
+        ],
+        "example": "Stavba byla převzata v lednu 2026. V březnu 2028 se zjistí skrytá vada hydroizolace. Objednatel ji má vytknout bez zbytečného odkladu, ne čekat do ledna 2031. Pětiletá nejzazší lhůta sama o sobě není pětiletou zárukou.",
+        "key": "Vada = nesoulad se smlouvou; záruka = zvláštní závazek; pět let = obecná nejzazší lhůta pro skryté vady stavby.",
+        "ids": [
+          "D20",
+          "D23"
+        ],
+        "check": {
+          "q": "Znamená pětiletá lhůta podle § 2629 automatickou pětiletou záruku na každou stavbu?",
+          "a": [
+            "Ne, jde o pravidlo pro vytknutí skryté vady.",
+            "Ano, vždy.",
+            "Ano, ale jen pokud je objednatel podnikatel."
+          ],
+          "correct": 0,
+          "why": "Záruka za jakost a zákonná práva z vad jsou rozdílné."
+        },
+        "table": {
+          "headers": [
+            "Institut",
+            "Význam"
+          ],
+          "rows": [
+            [
+              "Vadné plnění",
+              "Dílo neodpovídá smlouvě"
+            ],
+            [
+              "Záruka za jakost",
+              "Samostatný závazek poskytovatele záruky"
+            ],
+            [
+              "5 let u skrytých vad stavby",
+              "Obecná nejzazší lhůta k vytknutí od převzetí"
+            ],
+            [
+              "2 roky u spotřebitele",
+              "Domněnka existence vady při převzetí, ne automatická záruka"
+            ]
+          ],
+          "caption": "Rozlišení lhůt a nároků podle občanského zákoníku."
+        },
+        "sourceNotes": [
+          "D23: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu."
+        ]
+      },
+      {
+        "title": "Subdodavatel, projektant a dozor",
+        "intro": "Zhotovitel se nemůže automaticky zbavit odpovědnosti poukazem na to, že část díla dodával někdo jiný.",
+        "paragraphs": [
+          "Podle § 1935 odpovídá dlužník při plnění pomocí jiné osoby tak, jako by plnil sám. Generální zhotovitel tedy vůči objednateli zásadně odpovídá i za vadné práce svých subdodavatelů.",
+          "§ 2630 rozšiřuje okruh osob zavázaných společně a nerozdílně se zhotovitelem vzhledem k tomu, co samy dodaly. Subdodavatel se může zprostit odpovědnosti, pokud prokáže výlučné rozhodnutí zhotovitele či dozoru jako příčinu; dodavatel dokumentace, pokud prokáže, že vada není způsobena chybou dokumentace; dozor, pokud prokáže, že vada není způsobena selháním dozoru. Nejde o automatickou odpovědnost každého účastníka za každou vadu.",
+          "Zhotovitel se podle odst. 2 zprostí povinnosti z vady, prokáže-li, že ji způsobila výlučně chyba dokumentace dodané osobou zvolenou objednatelem nebo výlučně selhání dozoru zvoleného objednatelem. To nezbavuje významu povinnost upozornit na rozpoznatelnou nevhodnost podle § 2594."
+        ],
+        "example": "Subdodavatel provede vadně část střechy. Objednatel má vztah s generálním zhotovitelem; ten nemůže reklamaci automaticky odmítnout jen kvůli subdodávce. Podle okolností může být zavázán i subdodavatel. Následné vypořádání mezi firmami je samostatná záležitost.",
+        "key": "Subdodávka sama nezbavuje zhotovitele odpovědnosti; § 2630 vymezuje další osoby a podmínky zproštění.",
+        "ids": [
+          "D22",
+          "D25",
+          "D26"
+        ],
+        "check": {
+          "q": "Stačí generálnímu zhotoviteli k odmítnutí reklamace říci, že vadnou práci provedl subdodavatel?",
+          "a": [
+            "Ne, vůči objednateli zásadně odpovídá jako za vlastní plnění.",
+            "Ano, vždy odpovídá pouze subdodavatel.",
+            "Ano, pokud je subdodavatel samostatná firma."
+          ],
+          "correct": 0,
+          "why": "§ 1935 upravuje odpovědnost za plnění pomocí jiné osoby."
+        },
+        "sourceNotes": [
+          "D25: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu."
+        ]
+      },
+      {
+        "title": "Škoda způsobená odbornou chybou nebo stavebními pracemi",
+        "intro": "Vada díla a škoda nejsou totožné. Vadná izolace je vada; poškození zařízení vodou může být její majetkový následek.",
+        "paragraphs": [
+          "§ 2950 upravuje povinnost odborníka nahradit škodu způsobenou neúplnou či nesprávnou informací nebo škodlivou radou za odměnu. V otázce D24 se toto pravidlo vztahuje na nesprávnou projektovou dokumentaci. Je nutné prokázat příslušné předpoklady, škodu a příčinnou souvislost, nikoli automaticky zavinění.",
+          "§ 2926 řeší škodu na nemovité věci způsobenou prováděním nebo zajišťováním prací i tehdy, byly-li práce oprávněné. Odpovědnost tak může vzniknout při poškození sousedního objektu i bez porušení konkrétní právní povinnosti.",
+          "§ 2924 upravuje škodu z provozní činnosti a možnost zproštění, pokud provozovatel prokáže veškerou rozumně požadovatelnou péči. Otázka D28 používá tento režim u poškození vodovodu; při reálném případu je nutné posoudit i možné jiné či zvláštní právní základy, povahu poškozené věci a okolnosti."
+        ],
+        "example": "Při výstavbě vznikne na sousedním domě prokazatelné poškození přímo v důsledku provádění prací. Samotný soulad postupu s povolením nevylučuje náhradu podle § 2926. Dokumentace původního stavu, záznamy o pracích a odborné posouzení pomáhají určit příčinu i rozsah škody.",
+        "key": "U náhrady škody vždy zkoumej právní základ, vznik škody a příčinnou souvislost; podmínky zproštění se liší.",
+        "ids": [
+          "D24",
+          "D27",
+          "D28"
+        ],
+        "check": {
+          "q": "Vylučuje stavební povolení samo o sobě povinnost nahradit škodu na sousední nemovitosti způsobenou pracemi?",
+          "a": [
+            "Ne.",
+            "Ano, povolení vždy vylučuje náhradu.",
+            "Ano, pokud soused nebyl účastníkem řízení."
+          ],
+          "correct": 0,
+          "why": "§ 2926 zahrnuje i škodu způsobenou oprávněně prováděnými pracemi."
+        },
+        "sourceNotes": []
+      }
+    ],
+    "exam": [
+      {
+        "id": "D20",
+        "q": "Občanský zákoník u smlouvy o dílo…",
+        "a": [
+          "nestanoví žádnou záruku ze zákona a je ji proto třeba sjednat ve smlouvě; záruku může též jednostranně písemně prohlásit zhotovitel (záruční prohlášení)",
+          "stanoví automatickou pětiletou záruku u každého díla",
+          "stanoví povinnou desetiletou záruku u všech staveb",
+          "zakazuje sjednání smluvní záruky"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Zákonná práva z vad nejsou totéž co sjednaná záruka. Právní opora: § 2615 až 2619 občanského zákoníku."
+      },
+      {
+        "id": "D23",
+        "q": "Jaká je obecná nejzazší lhůta pro vytknutí skryté vady stavby podle § 2629 odst. 1 občanského zákoníku, není-li dána zvláštní výjimka?",
+        "a": [
+          "Pět let od převzetí stavby; vadu je však nutné vytknout bez zbytečného odkladu po jejím zjistění při dostatečné péči.",
+          "Pět let od zjištění vady bez ohledu na převzetí.",
+          "Dva roky od převzetí každé stavby bez výjimky.",
+          "Deset let od kolaudace."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Skrytou vadu je nutné vytknout bez zbytečného odkladu; obecná nejzazší lhůta je pět let od převzetí. Právní opora: § 2629 a 2630 občanského zákoníku."
+      },
+      {
+        "id": "D22",
+        "q": "Zhotovitel stavby odpovídá za vady stavby způsobené jeho subdodavateli…",
+        "a": [
+          "vždy",
+          "nikdy",
+          "pouze pokud subdodavatel není podnikatelem",
+          "pouze pokud objednatel s využitím subdodavatele nesouhlasil"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Zhotovitel odpovídá za plnění prostřednictvím subdodavatele jako za vlastní. Právní opora: § 1935 občanského zákoníku."
+      },
+      {
+        "id": "D25",
+        "q": "Kdo může být podle § 2630 odst. 1 vedle zhotovitele společně a nerozdílně zavázán z vadného plnění vzhledem k tomu, co sám dodal?",
+        "a": [
+          "Subdodavatel, dodavatel stavební dokumentace a osoba provádějící dozor, pokud se nezprostí odpovědnosti za zákonných podmínek.",
+          "Výhradně vlastník sousedního pozemku.",
+          "Pouze stavební úřad, který stavbu povolil.",
+          "Vždy výhradně objednatel."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Další osoby mohou být společně zavázány v rozsahu dodaného plnění a za podmínek § 2630. Právní opora: § 2630 občanského zákoníku."
+      },
+      {
+        "id": "D26",
+        "q": "Zhotovitel se zprostí povinnosti z vady stavby,…",
+        "a": [
+          "pokud prokáže, že vadu způsobila jen chyba ve stavební dokumentaci dodané osobou, kterou si objednatel zvolil, nebo jen selhání dozoru nad stavbou vykonávaného osobou, kterou si objednatel zvolil",
+          "pokud se na stavbě podílel jakýkoli subdodavatel",
+          "pokud objednatel uhradil cenu díla",
+          "pokud tvrdí, že dokumentaci nečetl, bez dalšího dokazování"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Výlučná příčina v dokumentaci nebo dozoru zvoleném objednatelem může založit zproštění. Právní opora: § 2630 občanského zákoníku."
+      },
+      {
+        "id": "D24",
+        "q": "Je projektant povinen nahradit škodu způsobenou nesprávnou nebo neúplnou projektovou dokumentací?",
+        "a": [
+          "projektant jako osoba, která je odborníkem ve svém oboru a k této odbornosti se hlásí, je povinen nahradit škodu způsobenou nesprávnou nebo neúplnou projektovou dokumentací, kterou za odměnu zpracoval; jeho povinnost k náhradě škody vzniká bez ohledu na zavinění (je to odpovědnost objektivní)",
+          "projektant nikdy neodpovídá za škodu způsobenou vlastní dokumentací",
+          "projektant odpovídá jen tehdy, když úmyslně způsobil škodu",
+          "projektant odpovídá pouze do okamžiku předání dokumentace bez ohledu na vznik škody"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Odborník může odpovídat za škodu způsobenou nesprávnou odbornou informací za odměnu. Právní opora: § 2950 občanského zákoníku."
+      },
+      {
+        "id": "D27",
+        "q": "Pokud dojde při realizaci stavby k poškození sousedního domu, má majitel nárok na náhradu škody?",
+        "a": [
+          "Majitel sousedního domu má nárok na náhradu škody i v případě, kdy zhotovitel postupoval přesně tak, jak měl (tj. kdy neporušil žádnou právní povinnost)",
+          "majitel má nárok jen při úmyslném poškození",
+          "majitel nemá nárok, pokud zhotovitel neporušil právní povinnost",
+          "majitel má nárok pouze na opravu, nikdy na náhradu škody"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Oprávněnost prací sama nevylučuje náhradu podle § 2926. Právní opora: § 2926 občanského zákoníku."
+      },
+      {
+        "id": "D28",
+        "q": "Pokud zhotovitel při výkopových pracích poškodí vodovodní potrubí, zhotovitel…",
+        "a": [
+          "je povinen nahradit škodu. Povinnosti k náhradě škody se však zprostí, prokáže-li, že vynaložil veškerou péči, kterou lze rozumně požadovat, aby ke škodě nedošlo",
+          "neodpovídá za škodu za žádných okolností",
+          "odpovídá vždy bez možnosti zprostit se povinnosti",
+          "odpovídá pouze tehdy, když jednal úmyslně"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "V režimu § 2924 je možná obrana prokázáním veškeré rozumně požadovatelné péče. Právní opora: § 2924 občanského zákoníku."
+      }
+    ]
+  },
+  {
+    "code": "D4",
+    "title": "Nemovitosti, hranice a práva k pozemkům",
+    "subtitle": "Vlastnictví, služebnosti, právo stavby a sousedské vztahy",
+    "minutes": 30,
+    "topic": "D",
+    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonům č. 89/2012 Sb., 40/2009 Sb. a 418/2011 Sb. Právní texty: https://e-sbirka.gov.cz/sb/2012/89 ; https://e-sbirka.gov.cz/sb/2009/40 ; https://e-sbirka.gov.cz/sb/2011/418 . U zjednodušených odpovědí ČKAIT jsou v komentáři uvedeny podstatné výjimky.",
+    "blocks": [
+      {
+        "title": "Vlastnictví a právo stavby",
+        "intro": "Stavební povolení řeší veřejnoprávní přípustnost záměru. Vlastnictví a oprávnění stavět na cizím pozemku řeší soukromé právo.",
+        "paragraphs": [
+          "Při smluvním převodu nemovitosti zapsané ve veřejném seznamu se vlastnictví nabývá zápisem (§ 1105). Samotná kupní smlouva ani úhrada kupní ceny vlastnictví v tomto režimu nepřevádí. Obdobně vzniká zástavní právo k evidované věci zápisem podle § 1316.",
+          "Zásada, že stavba je součástí pozemku, se uplatní u běžné trvalé stavby, s výjimkami stanovenými zákonem. Stavba na cizím pozemku zásadně připadá vlastníkovi pozemku. Dohoda sama nemůže libovolně vytvořit výjimku z věcněprávního režimu; důležitý je například institut práva stavby.",
+          "Právo stavby je věcné právo mít stavbu na povrchu nebo pod povrchem cizího pozemku. Je samo nemovitou věcí a stavba odpovídající právu stavby je jeho součástí. Nezaměňuj je se stavebním povolením. Liniové stavby, například vodovody a energetická vedení, podle § 509 nejsou součástí pozemku."
+        ],
+        "example": "Investor chce vybudovat trvalou budovu na cizím pozemku. Nestačí, že získá povolení a zaplatí výstavbu. Musí právně vyřešit vztah k pozemku, například řádně zřízeným právem stavby. Vedení vodovodu přes více pozemků se naproti tomu nestává automaticky součástí každého z nich.",
+        "key": "Povolení ≠ vlastnictví. Stavba zásadně následuje pozemek; liniové stavby a právo stavby mají zvláštní režim.",
+        "ids": [
+          "D11",
+          "D32",
+          "D33",
+          "D35",
+          "D36"
+        ],
+        "check": {
+          "q": "Je právo stavby totéž co stavební povolení?",
+          "a": [
+            "Ne, jde o věcné právo k cizímu pozemku.",
+            "Ano, jde pouze o jiný název povolení.",
+            "Ano, vzniká automaticky vydáním kolaudace."
+          ],
+          "correct": 0,
+          "why": "§ 1240 upravuje soukromé věcné právo."
+        },
+        "sourceNotes": [
+          "D35: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu."
+        ]
+      },
+      {
+        "title": "Sousedská práva, rozhrady a služebnosti",
+        "intro": "Vlastník nemusí mít neomezené možnosti nakládat s pozemkem bez ohledu na okolí. Důležité jsou také právní vztahy k sousedním pozemkům.",
+        "paragraphs": [
+          "§ 1020 umožňuje vlastníkovi s rozumným důvodem požadovat, aby se soused zdržel stavby v těsné blízkosti společné hranice. Nejde o automatické právo veta u jakékoli stavby. Musí být posouzen důvod a konkrétní vztah k hranici.",
+          "U plotů, zdí, mezí a jiných rozhrad mezi sousedními pozemky platí podle § 1024 vyvratitelná domněnka společného vlastnictví. Skutečné právní poměry mohou prokázat opak; pouhá údržba plotu sama nerozhoduje.",
+          "Služebnost zavazuje vlastníka něco trpět nebo se něčeho zdržet. Může být spojena s panujícím pozemkem nebo určitou osobou. Smluvní služebnost k evidované nemovitosti vzniká zápisem podle § 1262; zákon zná i další způsoby vzniku. Osobní služebnost zpravidla zaniká smrtí oprávněného, s případnými zákonnými výjimkami."
+        ],
+        "example": "Příjezd k pozemku vede přes sousední parcelu. Ústní svolení současného vlastníka nemusí zajistit trvalé právo při jeho změně. Pokud má být právo cesty věcněprávně zajištěno, řeší se odpovídající služebnost a zápis. Samostatně se posuzuje veřejnoprávní dopravní napojení.",
+        "key": "Služebnost je věcné právo; rozhrady mají vyvratitelnou domněnku; soused nemá automatické právo veta.",
+        "ids": [
+          "D30",
+          "D31",
+          "D34"
+        ],
+        "check": {
+          "q": "Je domněnka společného vlastnictví plotu mezi sousedními pozemky nevyvratitelná?",
+          "a": [
+            "Ne, lze prokázat odlišný právní stav.",
+            "Ano, každý plot je vždy společný.",
+            "Ano, pokud je starší než deset let."
+          ],
+          "correct": 0,
+          "why": "§ 1024 stanoví domněnku, nikoli nezměnitelné pravidlo."
+        },
+        "sourceNotes": [
+          "D34: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu."
+        ]
+      },
+      {
+        "title": "Vydržení a přestavek",
+        "intro": "Dlouhodobá držba a malý přesah stavby mohou za přesných podmínek ovlivnit vlastnictví. Nejde o zkratku k legalizaci libovolného záboru.",
+        "paragraphs": [
+          "Řádné vydržení nemovité věci vyžaduje zpravidla desetiletou kvalifikovanou držbu, mimo jiné řádný právní důvod a další zákonné předpoklady. Mimořádné vydržení podle § 1095 vyžaduje dvojnásobnou dobu, tedy dvacet let; nevyžaduje prokázání právního důvodu, nesmí se však prokázat nepoctivý úmysl. Samotné užívání cizího pozemku deset či dvacet let nestačí.",
+          "Přestavek podle § 1087 nastává, pokud trvalá stavba zřízená na vlastním pozemku zasahuje malou částí na malou část cizího pozemku a zřizovatel jednal v dobré víře. Zastavěná část cizího pozemku se stává jeho vlastnictvím; původnímu vlastníkovi náleží obvyklá cena nabyté části.",
+          "Úmyslné překročení hranice nelze automaticky omlouvat přestavkem. Před zahájením stavby je důležité ověřit hranice a řádně vytyčit stavbu; při zjištěném přesahu se řeší konkrétní právní a geodetické okolnosti."
+        ],
+        "example": "U trvalé budovy zřízené na vlastním pozemku je dodatečně zjištěn malý přesah rohu na malou část sousední parcely. Pokud stavebník prokazatelně jednal v dobré víře a jsou splněny další podmínky § 1087, může jít o přestavek s náhradou obvyklé ceny dotčené části. Samotný malý rozměr přesahu nestačí.",
+        "key": "Vydržení: 10/20 let a další podmínky. Přestavek: malý přesah, dobrá víra a náhrada.",
+        "ids": [
+          "D37",
+          "D38"
+        ],
+        "check": {
+          "q": "Stačí k přestavku samotná malá plocha přesahu, pokud stavebník vědomě překročil hranici?",
+          "a": [
+            "Ne, vyžaduje se dobrá víra.",
+            "Ano, velikost je jediným kritériem.",
+            "Ano, pokud má stavební povolení."
+          ],
+          "correct": 0,
+          "why": "§ 1087 vylučuje použití při nedostatku dobré víry."
+        },
+        "sourceNotes": []
+      },
+      {
+        "title": "Použití projektové dokumentace",
+        "intro": "Zaplacením projektu se automaticky nezískává neomezené právo jej využívat pro jakýkoli účel.",
+        "paragraphs": [
+          "Pokud je výsledek chráněn právem duševního vlastnictví, § 2634 spojuje rozsah jeho užití s účelem vyplývajícím ze smlouvy. Ne každý technický podklad je automaticky autorským dílem; záleží na splnění zákonných znaků ochrany.",
+          "Pro praktické použití je významné, zda smlouva počítá s jednou realizací, opakováním projektu, změnami, předáním třetím osobám nebo dalšími způsoby užití. Rozsah licence a případné další oprávnění se posuzují podle smlouvy i autorského práva.",
+          "Odborná odpovědnost za následnou změnu dokumentace je samostatnou otázkou. Původní autorizační označení nelze automaticky vztáhnout na úpravy, které původní zpracovatel neprovedl ani neschválil."
+        ],
+        "example": "Investor objedná chráněný projekt pro jednu konkrétní stavbu a následně ho chce použít pro další projekt na jiném pozemku. Musí ověřit, zda takové použití pokrývá smluvený účel či licence, nikoli se spoléhat jen na zaplacenou fakturu.",
+        "key": "U chráněné dokumentace rozhoduje účel smlouvy a rozsah oprávnění k užití.",
+        "ids": [
+          "D29"
+        ],
+        "check": {
+          "q": "Dává zaplacení chráněné projektové dokumentace automaticky neomezené právo k jejímu dalšímu prodeji?",
+          "a": [
+            "Ne, rozhoduje rozsah smluvního oprávnění a právní režim ochrany.",
+            "Ano, bez výjimky.",
+            "Ano, pokud má objednatel tištěnou kopii."
+          ],
+          "correct": 0,
+          "why": "§ 2634 vychází z účelu smlouvy."
+        },
+        "sourceNotes": []
+      }
+    ],
+    "exam": [
+      {
+        "id": "D11",
+        "q": "Vlastnictví k nemovité věci zapsané do katastru nemovitostí se nabývá…",
+        "a": [
+          "zápisem do katastru nemovitostí",
+          "pouze podpisem kupní smlouvy",
+          "samotným zaplacením kupní ceny",
+          "převzetím klíčů bez zápisu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Při smluvním převodu se vlastnictví evidované nemovitosti nabývá zápisem. Právní opora: § 1105 občanského zákoníku."
+      },
+      {
+        "id": "D32",
+        "q": "Liniové stavby, zejména vodovody, kanalizace nebo energetická či jiná vedení…",
+        "a": [
+          "jsou samostatnou věcí a nejsou součástí pozemku",
+          "jsou vždy součástí všech pozemků, kterými procházejí",
+          "jsou vždy vlastnictvím vlastníka prvního pozemku",
+          "nejsou samostatnou věcí a nelze je samostatně vlastnit"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Liniové stavby nejsou součástí pozemku. Právní opora: § 509 občanského zákoníku."
+      },
+      {
+        "id": "D33",
+        "q": "Zástavní právo ke stavbě, která je součástí pozemku zapsaného v katastru nemovitostí, vzniká…",
+        "a": [
+          "zápisem do katastru nemovitostí",
+          "podpisem jakékoli ústní dohody",
+          "samotným předáním klíčů",
+          "automaticky zahájením stavebních prací"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Zástavní právo k evidované nemovitosti vzniká zápisem. Právní opora: § 1316 občanského zákoníku."
+      },
+      {
+        "id": "D35",
+        "q": "Komu podle obecného pravidla § 1084 náleží trvalá stavba zřízená na cizím pozemku po 1. 1. 2014, nejde-li o zákonnou výjimku ani právo stavby?",
+        "a": [
+          "Vlastníkovi pozemku, jehož je stavba součástí.",
+          "Vždy stavebníkovi jako samostatná věc.",
+          "Automaticky obci.",
+          "Nikomu až do kolaudace."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Běžná trvalá stavba je zásadně součástí pozemku vlastníka, s výjimkami. Právní opora: § 506, 1084 občanského zákoníku."
+      },
+      {
+        "id": "D36",
+        "q": "Právo stavby…",
+        "a": [
+          "představuje věcné právo stavebníka mít na povrchu nebo pod povrchem pozemku jiného vlastníka stavbu",
+          "je pouhým stavebním povolením bez věcněprávního účinku",
+          "je smlouvou o dodávce stavebního materiálu",
+          "je právem vydat kolaudační rozhodnutí"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Právo stavby je věcné právo mít stavbu na cizím pozemku. Právní opora: § 1240 občanského zákoníku."
+      },
+      {
+        "id": "D30",
+        "q": "Může vlastník pozemku požadovat, aby se soused zdržel zřizování stavby na sousedním pozemku?",
+        "a": [
+          "může, má-li proto rozumný důvod a stavba má být zřízena v těsné blízkosti společné hranice pozemků",
+          "nemůže nikdy",
+          "může kdykoli bez jakéhokoli rozumného důvodu",
+          "může pouze tehdy, je-li vlastníkem obou pozemků"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Rozumný důvod a těsná blízkost hranice jsou podmínkami § 1020. Právní opora: § 1020 občanského zákoníku."
+      },
+      {
+        "id": "D31",
+        "q": "Jaká domněnka platí pro ploty, zdi, meze a jiné rozhrady mezi sousedními pozemky?",
+        "a": [
+          "Má se za to, že jsou společné.",
+          "Vždy náleží obci.",
+          "Vždy náleží vlastníkovi severnějšího pozemku.",
+          "Vždy náleží tomu, kdo je naposledy natřel."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Společné rozhrady jsou vyvratitelnou domněnkou. Právní opora: § 1024 až 1028 občanského zákoníku."
+      },
+      {
+        "id": "D34",
+        "q": "Jak typicky vzniká smluvně zřízená služebnost k nemovitosti evidované v katastru?",
+        "a": [
+          "Zápisem do katastru; může být zřízena ve prospěch pozemku nebo osoby.",
+          "Pouze ústní dohodou bez zápisu.",
+          "Výhradně stavebním povolením.",
+          "Samotným převzetím klíčů."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Smluvní služebnost k evidované nemovitosti vzniká zápisem. Právní opora: § 1257, 1265 a 1302 občanského zákoníku."
+      },
+      {
+        "id": "D37",
+        "q": "Pokud osoba v dobré víře užívá cizí pozemek jako vlastní, může za určitých podmínek cizí pozemek vydržet (tj. stát se jeho vlastníkem) po uplynutí vydržecí doby…",
+        "a": [
+          "10 let pro řádné vydržení a 20 let pro mimořádné vydržení",
+          "3 roky pro řádné a 6 let pro mimořádné vydržení",
+          "5 let pro řádné a 10 let pro mimořádné vydržení",
+          "15 let pro řádné a 30 let pro mimořádné vydržení"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Řádné vydržení nemovitosti má desetiletou, mimořádné dvacetiletou dobu, s dalšími předpoklady. Právní opora: § 1089, 1091 a 1095 občanského zákoníku."
+      },
+      {
+        "id": "D38",
+        "q": "Pokud trvalá stavba zasahuje malou částí na malou část cizího pozemku (jde o tzv. přestavek)…",
+        "a": [
+          "zřizovatel stavby se stane vlastníkem části cizího pozemku zastavěného přestavkem, pokud je zřizovatel stavby v dobré víře",
+          "zřizovatel automaticky získá celý sousední pozemek",
+          "zřizovatel nikdy nezíská ani zastavěnou část pozemku",
+          "zřizovatel získá zastavěnou část bez ohledu na dobrou víru"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Přestavek vyžaduje malý přesah a dobrou víru. Právní opora: § 1087 občanského zákoníku."
+      },
+      {
+        "id": "D29",
+        "q": "Objednatel projektové dokumentace, která je pro zhotovitele chráněna právem průmyslového nebo jiného duševního vlastnictví, může užívat projektovou dokumentaci…",
+        "a": [
+          "jen k účelu vyplývajícímu ze smlouvy",
+          "k libovolnému účelu bez ohledu na smlouvu",
+          "pouze k soukromé archivaci bez možnosti výstavby",
+          "k neomezenému dalšímu prodeji bez ohledu na sjednaná práva"
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Chráněnou dokumentaci lze užívat v rozsahu účelu smlouvy. Právní opora: § 2631 až 2634 občanského zákoníku."
+      }
+    ]
+  },
+  {
+    "code": "D5",
+    "title": "Trestní odpovědnost ve výstavbě",
+    "subtitle": "Úmysl, nedbalost a odpovědnost osob i firem",
+    "minutes": 20,
+    "topic": "D",
+    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonům č. 89/2012 Sb., 40/2009 Sb. a 418/2011 Sb. Právní texty: https://e-sbirka.gov.cz/sb/2012/89 ; https://e-sbirka.gov.cz/sb/2009/40 ; https://e-sbirka.gov.cz/sb/2011/418 . U zjednodušených odpovědí ČKAIT jsou v komentáři uvedeny podstatné výjimky.",
+    "blocks": [
+      {
+        "title": "Trestný čin a druhy zavinění",
+        "intro": "Ne každé odborné pochybení je trestným činem. Trestní odpovědnost má vlastní zákonné předpoklady.",
+        "paragraphs": [
+          "Trestným činem je protiprávní čin označený trestním zákoníkem za trestný, který naplňuje zákonné znaky. Porušení smlouvy může zakládat soukromoprávní odpovědnost, ale samo automaticky nenaplňuje trestný čin.",
+          "Základním pravidlem § 13 odst. 2 je úmyslné zavinění, pokud zákon výslovně nestanoví, že postačí nedbalost. U vědomé nedbalosti pachatel ví o možnosti následku, ale bez přiměřených důvodů spoléhá, že nenastane. U nevědomé nedbalosti riziko nezná, ačkoli je vzhledem k okolnostem a osobním poměrům znát měl a mohl. Pozor: zákon používá spojku A, nikoli NEBO, jak je uvedeno ve zjednodušené odpovědi D41.",
+          "Při posuzování odborných osob je relevantní jejich funkce, znalosti, skutečné povinnosti a možnost riziko rozpoznat. Samotná pracovní funkce ale neznamená automatickou trestní odpovědnost."
+        ],
+        "example": "Odpovědný pracovník obdrží odborné upozornění na bezpečnostní závadu, ale bez odpovídajícího ověření spoléhá, že se nic nestane. Podle okolností může takové jednání vykazovat znaky vědomé nedbalosti. Zda byl spáchán trestný čin, vyžaduje posouzení všech jeho znaků.",
+        "key": "Úmysl je obecné pravidlo; nedbalost postačí jen tam, kde to zákon stanoví. Nevědomá nedbalost: vědět měl A mohl.",
+        "ids": [
+          "D39",
+          "D40",
+          "D41"
+        ],
+        "check": {
+          "q": "Které tvrzení správně rozlišuje nevědomou nedbalost?",
+          "a": [
+            "Osoba riziko neznala, ale vzhledem k okolnostem a osobním poměrům je znát měla a mohla.",
+            "Každý škodlivý následek je automaticky trestným činem.",
+            "Osoba riziko nemohla ani neměla znát."
+          ],
+          "correct": 0,
+          "why": "§ 16 odst. 1 písm. b) vyžaduje souběh povinnosti a možnosti vědět."
+        },
+        "sourceNotes": [
+          "D41: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu."
+        ]
+      },
+      {
+        "title": "Odpovědnost při závažné stavební havárii",
+        "intro": "Závažné následky stavebního pochybení mohou vyvolat několik samostatných řízení.",
+        "paragraphs": [
+          "Pokud dojde v důsledku vady dokumentace a dalších odborných pochybení ke stavební havárii, mohou být podle okolností zkoumány trestné činy usmrcení z nedbalosti (§ 143) nebo obecného ohrožení z nedbalosti (§ 273). Je nutné prokázat konkrétní jednání či opomenutí, příslušné zavinění, zákonné znaky a příčinnou souvislost. Nejde o automatické odsouzení každého účastníka stavby.",
+          "Poškození mohou za zákonných podmínek uplatňovat náhradu majetkové škody či nemajetkové újmy v trestním nebo občanskoprávním řízení. Vedle toho mohou být řešeny profesní a správní povinnosti.",
+          "Trestní odpovědnost může dopadnout i na právnickou osobu podle zákona č. 418/2011 Sb., pokud jsou splněny podmínky přičitatelnosti podle § 8 a další zákonné předpoklady. Odpovědnost firmy ani odpovědnost jednotlivce se automaticky nevylučují. Důležitý je reálný výkon prevence a kontroly, nikoli pouze formální dokumentace."
+        ],
+        "example": "Při hypotetické stavební havárii se zkoumá, zda projektant splnil své odborné povinnosti, zda zhotovitel mohl zjistit závadu, zda odpovědné osoby reagovaly na upozornění a jaké byly příčiny následku. Každá osoba se posuzuje samostatně, stejně jako případná přičitatelnost jednání firmě.",
+        "key": "Trestní odpovědnost se prokazuje individuálně; může existovat vedle náhrady škody i odpovědnosti firmy.",
+        "ids": [
+          "D42",
+          "D43"
+        ],
+        "check": {
+          "q": "Vylučuje možné trestní stíhání odpovědné fyzické osoby současné posouzení trestní odpovědnosti firmy?",
+          "a": [
+            "Ne, při splnění zákonných podmínek mohou být odpovědné obě.",
+            "Ano, stíhat lze vždy jen jednu z nich.",
+            "Ano, firmy trestní odpovědnost nemají."
+          ],
+          "correct": 0,
+          "why": "Zákon č. 418/2011 Sb. upravuje samostatnou odpovědnost právnických osob."
+        },
+        "sourceNotes": []
+      }
+    ],
+    "exam": [
+      {
+        "id": "D39",
+        "q": "Trestným činem je…",
+        "a": [
+          "protiprávní čin, který zákon č. 40/2009 Sb., trestní zákoník, označuje za trestný a který vykazuje znaky uvedené v trestním zákoníku",
+          "každé porušení jakékoli smlouvy",
+          "každé jednání považované za nevhodné bez ohledu na zákon",
+          "jakýkoli přestupek bez dalších podmínek"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Trestný čin musí naplnit zákonné znaky. Právní opora: §13 odst. 1 trestního zákoníku."
+      },
+      {
+        "id": "D40",
+        "q": "Trestní odpovědnost za spáchaný trestný čin podle zákona č. 40/2009 Sb., trestní zákoník, nastává tehdy,…",
+        "a": [
+          "byl-li spáchán úmyslně, nebo jestliže trestní zákoník výslovně stanoví, že postačí zavinění z nedbalosti",
+          "pouze pokud pachatel jednal z nedbalosti",
+          "vždy bez ohledu na zavinění",
+          "pouze úmyslně, nedbalost nikdy nestačí"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Nedbalost postačuje jen tam, kde to trestní zákoník výslovně stanoví. Právní opora: § 13 odst. 2 trestního zákoníku."
+      },
+      {
+        "id": "D41",
+        "q": "Kdy jde podle § 16 odst. 1 trestního zákoníku o nedbalost?",
+        "a": [
+          "Pachatel riziko znal a bez přiměřených důvodů spoléhal, že následek nenastane, nebo riziko neznal, ač je vzhledem k okolnostem a osobním poměrům znát měl a mohl.",
+          "Pachatel vždy chtěl způsobit následek.",
+          "Pachatel riziko nemohl ani neměl předvídat.",
+          "Každý škodlivý následek bez ohledu na zavinění."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Vědomá a nevědomá nedbalost mají odlišné znaky; u nevědomé musí osoba vědět mít i moci. Právní opora: § 16 odst. 1 trestního zákoníku."
+      },
+      {
+        "id": "D42",
+        "q": "Pokud při zřícení nosné konstrukce mostu přijde o život několik lidí, přičemž se zjistí, že příčinou pádu mostu byly vady projektové dokumentace, které by zhotovitel jako odborník měl odhalit (avšak neodhalil)…",
+        "a": [
+          "proti odpovědným osobám může být vedeno trestní stíhání pro spáchání trestného činu obecného ohrožení z nedbalosti nebo usmrcení z nedbalosti. Poškozené osoby (např. pozůstalí) mohou požadovat náhradu škody v rámci trestního nebo občanskoprávního řízení",
+          "trestní stíhání je vyloučeno, pokud existovalo stavební povolení",
+          "odpovědnost může být řešena výhradně jako smluvní spor bez trestní roviny",
+          "pozůstalí nemohou za žádných okolností požadovat náhradu škody"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Trestní odpovědnost je možná při splnění všech znaků; náhradu újmy lze řešit samostatně. Právní opora: § 143 odst. 2 a 273 trestního zákoníku."
+      },
+      {
+        "id": "D43",
+        "q": "Pokud kvůli vadné projektové dokumentace dojde ke zřícení mostu, přičemž přijde o život několik lidí,…",
+        "a": [
+          "trestní stíhání může být vedeno nejen vůči odpovědným osobám (např. projektant, zhotovitel, subdodavatel), ale také proti právnickým osobám (např. projekční kancelář, stavební společnost)",
+          "trestní odpovědnost právnických osob je vždy vyloučena",
+          "trestně odpovědný může být výhradně investor, nikdo jiný",
+          "trestní řízení lze vést výhradně vůči právnickým osobám"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Právnická osoba může být trestně odpovědná při splnění zákonných podmínek včetně přičitatelnosti. Právní opora: § 1 a násl. zákona č. 418/2011 Sb., o trestní odpovědnosti právnických osob a řízení proti nim."
+      }
+    ]
   }
 ];
