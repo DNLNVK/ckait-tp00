@@ -10890,5 +10890,1172 @@ const lectureData = [
         "why": "Princip: Podzemní dílo: právní zařazení, odborné oprávnění, průzkum, riziková analýza a průběžná dokumentace. Právní opora: § 17 odst. 1 a 3 vyhlášky ČBÚ č. 55/1996 Sb.."
       }
     ]
+  },
+  {
+    "code": "O1",
+    "title": "Elektrizační soustava a ochrana vedení",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 16,
+    "topic": "O",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákony 458/2000 Sb., 416/2009 Sb.; upozornění k novému zákonu o kritické infrastruktuře 266/2025 Sb. (https://e-sbirka.gov.cz/sb/2025/266). Výklad vychází ze zkušebního podkladu; před konkrétní aplikací ověř aktuální předpis.",
+    "blocks": [
+      {
+        "title": "Výroba, přenos, distribuce a odběr",
+        "intro": "Cesta elektřiny od zdroje ke spotřebiči má několik funkčních částí; každá má vlastní zákonné vymezení.",
+        "paragraphs": [
+          "Elektrizační soustava ČR zahrnuje vzájemně propojená zařízení pro výrobu, přenos, transformaci a distribuci elektřiny. Výrobna přeměňuje jinou formu energie na elektřinu. Přenosová soustava zahrnuje vedení a zařízení 400 kV, 220 kV a vybraná zařízení 110 kV.",
+          "Distribuční soustava zahrnuje mimo jiné ostatní zařízení 110 kV a vedení od 0,4/0,23 kV do 35 kV ve vymezeném území. Napěťová hladina 110 kV tedy sama nerozhoduje, zda jde o přenos nebo distribuci.",
+          "Elektrická přípojka připojuje odběrné elektrické zařízení; odběrné místo je místo připojení k soustavě, kde je instalováno zařízení jednoho zákazníka a dochází ke spotřebě. Rozhraní, vlastnictví i měření se posuzují podle zákona a konkrétních podmínek připojení."
+        ],
+        "example": "Nový objekt se připojí k distribuční síti nízkého napětí. Projekt řeší potřebný příkon, přípojku a návaznou instalaci zákazníka. Samotná vnitřní instalace budovy není přenosovou soustavou.",
+        "key": "Přenos: 400/220 kV a vybrané 110 kV; distribuce: ostatní 110 kV a nižší uvedené hladiny.",
+        "ids": [
+          "O1",
+          "O2",
+          "O3",
+          "O4",
+          "O5",
+          "O6"
+        ],
+        "check": {
+          "q": "Patří každé zařízení 110 kV automaticky do přenosové soustavy?",
+          "a": [
+            "Ne, některá patří do distribuce.",
+            "Ano, všechna.",
+            "Ne, všechna patří do distribuce."
+          ],
+          "correct": 0,
+          "why": "Vybraná zařízení 110 kV patří do přenosové soustavy, ostatní do distribuce."
+        }
+      },
+      {
+        "title": "Ochranné pásmo, přeložka a souběh",
+        "intro": "Při navrhování stavby se vedle polohy sítí ověřuje také právní rozsah jejich ochrany.",
+        "paragraphs": [
+          "Ochranné pásmo elektrizační soustavy slouží ke spolehlivému provozu zařízení a ochraně života, zdraví a majetku. Rozměr závisí na druhu zařízení, napětí a právním režimu; nelze použít jednu vzdálenost pro všechna elektrická vedení.",
+          "Přeložka znamená dílčí změnu trasy vedení nebo přemístění některého prvku přenosové či distribuční soustavy. Změnu provádí příslušný provozovatel podle zákona, nejde o běžnou úpravu soukromé instalace.",
+          "Souběhem je podle podkladu stav, kdy ochranné pásmo jednoho zařízení zasahuje do ochranného nebo bezpečnostního pásma druhého. Koordinace se proto netýká pouze přímého křížení os vedení."
+        ],
+        "example": "Půdorysy dvou sítí se fyzicky nekříží, ale jejich ochranná pásma se překrývají. Projektant musí posoudit souběh a podmínky obou provozovatelů, nikoli jen vzdálenost mezi osami.",
+        "key": "Přeložka = změna trasy či prvku; souběh = překryv ochranných nebo bezpečnostních pásem.",
+        "ids": [
+          "O7",
+          "O8",
+          "O9"
+        ],
+        "check": {
+          "q": "Může nastat souběh, i když se samotná vedení nekříží?",
+          "a": [
+            "Ano, pokud se překrývají jejich pásma.",
+            "Ne, musí se dotýkat vodiče.",
+            "Ne, pokud mají odlišného vlastníka."
+          ],
+          "correct": 0,
+          "why": "Rozhoduje vztah pásem."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "O1",
+        "q": "Co je elektrizační soustava ČR?",
+        "a": [
+          "vzájemně propojený soubor zařízení pro výrobu, přenos, transformaci a distribuci elektřiny, a to na území České republiky",
+          "pouze výrobny elektřiny bez sítí",
+          "výhradně soubor zařízení pro distribuci plynu",
+          "pouze jednotlivá domácí elektrická instalace"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Přenos: 400/220 kV a vybrané 110 kV; distribuce: ostatní 110 kV a nižší uvedené hladiny. Právní opora: §2 odst. 2, písm. a) bod 4 zákona č. 458/2000 Sb.."
+      },
+      {
+        "id": "O2",
+        "q": "Co je přenosová soustava?",
+        "a": [
+          "vzájemně propojený soubor vedení a zařízení 400 kV, 220 kV a vybraných vedení a zařízení 110 kV",
+          "výhradně síť nízkého napětí 230 V v budovách",
+          "soubor tepelných rozvodů a předávacích stanic",
+          "výhradně přípojky nízkého napětí zákazníků"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Přenos: 400/220 kV a vybrané 110 kV; distribuce: ostatní 110 kV a nižší uvedené hladiny. Právní opora: §2 odst. 2, písm. a) bod 10 zákona č. 458/2000 Sb.."
+      },
+      {
+        "id": "O3",
+        "q": "Co je distribuční soustava v elektroenergetice?",
+        "a": [
+          "vzájemně propojený soubor vedení a zařízení o napětí 110 kV (s výjimkou těch, která jsou součástí přenosové soustavy), a vedení a zařízení o napětí v rozsahu 0,4/0,23 kV až 35 kV provozovaný na vymezeném území ČR",
+          "výhradně vedení 400 kV a 220 kV přenosové soustavy",
+          "pouze vnitřní instalace jednoho zákazníka",
+          "výhradně zařízení pro distribuci plynu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Přenos: 400/220 kV a vybrané 110 kV; distribuce: ostatní 110 kV a nižší uvedené hladiny. Právní opora: §2 odst. 2, písm. a) bod 1 zákona č. 458/2000 Sb.."
+      },
+      {
+        "id": "O4",
+        "q": "Co je odběrné místo v elektroenergetice?",
+        "a": [
+          "místo, které je připojeno k přenosové nebo k distribuční soustavě a kde je instalováno odběrné elektrické zařízení jednoho zákazníka, v němž dochází ke spotřebě elektřiny",
+          "každé místo výroby elektřiny bez připojení zákazníka",
+          "výhradně sídlo dodavatele elektřiny",
+          "každý stožár vedení bez odběrného zařízení"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Přenos: 400/220 kV a vybrané 110 kV; distribuce: ostatní 110 kV a nižší uvedené hladiny. Právní opora: §2 odst. 2, písm. a) bod 6 zákona č. 458/2000 Sb.."
+      },
+      {
+        "id": "O5",
+        "q": "K čemu je určena elektrická přípojka?",
+        "a": [
+          "k připojení odběrného elektrického zařízení",
+          "výhradně k ukládání elektřiny",
+          "výhradně k výrobě elektřiny",
+          "k připojení odběrného plynového zařízení"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Přenos: 400/220 kV a vybrané 110 kV; distribuce: ostatní 110 kV a nižší uvedené hladiny. Právní opora: §2 odst. 2, písm. a) bod 2 zákona č. 458/2000 Sb.."
+      },
+      {
+        "id": "O6",
+        "q": "Co je to výrobna elektřiny?",
+        "a": [
+          "energetické zařízení pro přeměnu různých forem energie na elektřinu",
+          "zařízení výhradně pro spotřebu elektřiny",
+          "zařízení výhradně pro přepravu plynu",
+          "každá elektrická přípojka bez výroby energie"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Přenos: 400/220 kV a vybrané 110 kV; distribuce: ostatní 110 kV a nižší uvedené hladiny. Právní opora: §2 odst. 2, písm. a) bod 18 zákona č. 458/2000 Sb.."
+      },
+      {
+        "id": "O7",
+        "q": "Jaký je účel ochranného pásma elektrizační soustavy?",
+        "a": [
+          "zajištění spolehlivého provozu zařízení elektrizační soustavy a k ochraně života, zdraví a majetku osob",
+          "pouze zvýšení ceny dotčených pozemků",
+          "výhradně vymezení vlastnictví nemovitostí",
+          "pouze stanovení fakturační ceny elektřiny"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Přeložka = změna trasy či prvku; souběh = překryv ochranných nebo bezpečnostních pásem. Právní opora: §46 odst. 1 zákona č. 458/2000 Sb.."
+      },
+      {
+        "id": "O8",
+        "q": "Co označujeme pojmem přeložka zařízení (přenosové nebo distribuční soustavy) v elektroenergetice?",
+        "a": [
+          "dílčí změna trasy vedení nebo přemístění některých prvků tohoto zařízení",
+          "pouhá změna dodavatele elektřiny",
+          "pouze změna tarifu zákazníka",
+          "výhradně navýšení sjednané spotřeby bez fyzické změny zařízení"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Přeložka = změna trasy či prvku; souběh = překryv ochranných nebo bezpečnostních pásem. Právní opora: §47 odst. 1 zákona č. 458/2000 Sb.."
+      },
+      {
+        "id": "O9",
+        "q": "Co znamená souběh jednotlivých zařízení technické infrastruktury ve smyslu jejich ochranných pásem?",
+        "a": [
+          "když jedno zařízení zasahuje svým ochranným pásmem do ochranného (popř. bezpečnostního) pásma druhého zařízení",
+          "když jsou zařízení vždy v různých ochranných pásmech bez překryvu",
+          "když mají oba provozovatelé stejné sídlo",
+          "když mají zařízení stejnou pořizovací cenu"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Přeložka = změna trasy či prvku; souběh = překryv ochranných nebo bezpečnostních pásem. Právní opora: §48 odst. 1 zákona č. 458/2000 Sb.."
+      }
+    ]
+  },
+  {
+    "code": "O2",
+    "title": "Plynárenská soustava a bezpečnostní pásma",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 16,
+    "topic": "O",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákony 458/2000 Sb., 416/2009 Sb.; upozornění k novému zákonu o kritické infrastruktuře 266/2025 Sb. (https://e-sbirka.gov.cz/sb/2025/266). Výklad vychází ze zkušebního podkladu; před konkrétní aplikací ověř aktuální předpis.",
+    "blocks": [
+      {
+        "title": "Přeprava plynu a hranice odběrného zařízení",
+        "intro": "U plynu je důležité určit hranici mezi distribučním vedením, přípojkou a odběrným zařízením.",
+        "paragraphs": [
+          "Plynárenská soustava zahrnuje výrobu, přepravu, distribuci a uskladnění. Přepravní soustava propojuje vysokotlaká vedení a kompresní stanice se zahraničními soustavami. Distribuční soustava zahrnuje vymezené vysokotlaké, středotlaké a nízkotlaké plynovody a další zařízení podle zákona.",
+          "Výrobna plynu je zařízení pro výrobu či těžbu plynu nebo LNG terminál. Plynovodní přípojka podle podkladu začíná odbočením z distribučního plynovodu a končí před hlavním uzávěrem plynu (HUP). Odběrné plynové zařízení začíná HUP včetně zařízení pro konečné využití; měřicí zařízení do této definice nepatří.",
+          "Odběrné místo je místo instalace zařízení jednoho zákazníka, kam se uskutečňuje měřená dodávka. Určení hranice pomáhá rozlišit provozní odpovědnost a potřebné odborné úkony; právní vlastnictví konkrétního prvku se ověřuje samostatně."
+        ],
+        "example": "U budovy je plynovodní přípojka ukončena před HUP. Pro výukové určení hranice je HUP již součástí odběrného zařízení, nikoli přípojky. Praktické práce na plynu vyžadují odbornou způsobilost a souhlas příslušných osob.",
+        "key": "Přípojka končí před HUP, odběrné zařízení začíná HUP; měřidlo je zvlášť.",
+        "ids": [
+          "O10",
+          "O11",
+          "O12",
+          "O13",
+          "O14",
+          "O15",
+          "O16"
+        ],
+        "check": {
+          "q": "Patří hlavní uzávěr plynu podle uvedené definice k odběrnému plynovému zařízení?",
+          "a": [
+            "Ano.",
+            "Ne, vždy k přípojce.",
+            "Ne, je totožný s plynoměrem."
+          ],
+          "correct": 0,
+          "why": "§ 2 energetického zákona rozlišuje přípojku a odběrné zařízení."
+        }
+      },
+      {
+        "title": "Ochranné a bezpečnostní pásmo plynu",
+        "intro": "Oba druhy pásem chrání odlišným způsobem a mohou platit souběžně.",
+        "paragraphs": [
+          "Ochranné pásmo plynárenského zařízení zabezpečuje jeho bezpečný a spolehlivý provoz. Bezpečnostní pásmo omezuje následky případné havárie a chrání život, zdraví, bezpečnost a majetek osob.",
+          "Rozměry a omezení se stanovují podle konkrétního zařízení a příslušného právního režimu. Při výstavbě je třeba zjistit obě pásma, nikoli pouze zakreslit trasu plynovodu.",
+          "Souhlas s jedním druhem činnosti nepředstavuje automatické povolení libovolného zásahu. Před zahájením prací se zajistí podmínky provozovatele a odborné vytyčení."
+        ],
+        "example": "Navržený objekt neleží přímo nad plynovodem, ale může ležet v bezpečnostním pásmu. Posuzuje se proto jak provoz zařízení, tak ochrana osob před následky havárie.",
+        "key": "Ochranné pásmo chrání provoz; bezpečnostní pásmo omezuje následky havárie.",
+        "ids": [
+          "O17",
+          "O18"
+        ],
+        "check": {
+          "q": "Je účel ochranného a bezpečnostního pásma totožný?",
+          "a": [
+            "Ne, mají odlišné zákonné účely.",
+            "Ano, jsou to synonyma.",
+            "Ano, rozlišuje je jen název výkresu."
+          ],
+          "correct": 0,
+          "why": "§ 68 a § 69 energetického zákona rozlišují jejich účel."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "O10",
+        "q": "Co je plynárenská soustava?",
+        "a": [
+          "vzájemně propojený soubor zařízení pro výrobu, přepravu, distribuci a uskladnění plynu",
+          "výhradně zařízení k výrobě elektřiny",
+          "pouze odběrná plynová zařízení v jednom bytě",
+          "pouze dálkové vytápění bez zařízení pro plyn"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Přípojka končí před HUP, odběrné zařízení začíná HUP; měřidlo je zvlášť. Právní opora: §2 odst. 2, písm. b) bod 7 zákona č. 458/2000 Sb.."
+      },
+      {
+        "id": "O11",
+        "q": "Co je přepravní soustava?",
+        "a": [
+          "vzájemně propojený soubor vysokotlakých plynovodů a kompresních stanic a souvisejících technologických objektů, propojený s plynárenskými soustavami v zahraničí",
+          "výhradně nízkotlaké domovní rozvody",
+          "pouze odběrná zařízení zákazníků",
+          "výhradně soubor elektrických vedení vysokého napětí"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Přípojka končí před HUP, odběrné zařízení začíná HUP; měřidlo je zvlášť. Právní opora: §2 odst. 2, písm. b) bod 14 zákona č. 458/2000 Sb.."
+      },
+      {
+        "id": "O12",
+        "q": "Co je distribuční soustava v plynárenství?",
+        "a": [
+          "vzájemně propojený soubor vysokotlakých, středotlakých a nízkotlakých plynovodů, plynovodních přípojek a těžebních plynovodů, který není přímo propojen s kompresními stanicemi",
+          "výhradně soustava přímo propojená s kompresními stanicemi pro mezinárodní přepravu",
+          "pouze jeden spotřebič v bytě",
+          "výhradně soustava zásobování tepelnou energií"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Přípojka končí před HUP, odběrné zařízení začíná HUP; měřidlo je zvlášť. Právní opora: §2 odst. 2, písm. b) bod 1 zákona č. 458/2000 Sb.."
+      },
+      {
+        "id": "O13",
+        "q": "Co je odběrné místo v plynárenství?",
+        "a": [
+          "místo, kde je instalováno odběrné plynové zařízení jednoho zákazníka, do něhož se uskutečňuje dodávka plynu měřená měřicím zařízením",
+          "místo výroby elektřiny bez odběru plynu",
+          "výhradně sídlo obchodníka s plynem",
+          "libovolné místo plynovodu bez odběrného zařízení zákazníka"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Přípojka končí před HUP, odběrné zařízení začíná HUP; měřidlo je zvlášť. Právní opora: §2 odst. 2, písm. b) bod 4 zákona č. 458/2000 Sb.."
+      },
+      {
+        "id": "O14",
+        "q": "Co je odběrné plynové zařízení?",
+        "a": [
+          "veškerá zařízení počínaje hlavním uzávěrem plynu včetně zařízení pro konečné využití plynu; není jím měřicí zařízení",
+          "pouze plynovodní přípojka před hlavním uzávěrem",
+          "výhradně měřicí zařízení",
+          "výhradně hlavní plynovod přepravní soustavy"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Přípojka končí před HUP, odběrné zařízení začíná HUP; měřidlo je zvlášť. Právní opora: §2 odst. 2, písm. b) bod 5 zákona č. 458/2000 Sb.."
+      },
+      {
+        "id": "O15",
+        "q": "Co je výrobna plynu?",
+        "a": [
+          "zařízení na výrobu, těžbu plynu nebo terminál zkapalněného zemního plynu",
+          "výhradně elektrická rozvodna",
+          "každý běžný plynový spotřebič bez výroby plynu",
+          "výhradně tepelná přípojka"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Přípojka končí před HUP, odběrné zařízení začíná HUP; měřidlo je zvlášť. Právní opora: §2 odst. 2, písm. b) bod 26 zákona č. 458/2000 Sb.."
+      },
+      {
+        "id": "O16",
+        "q": "Co je plynovodní přípojka?",
+        "a": [
+          "plynovodní zařízení, začínající odbočením z plynovodu distribuční soustavy a ukončené před hlavním uzávěrem plynu",
+          "veškeré zařízení za hlavním uzávěrem plynu včetně spotřebičů",
+          "výhradně měřicí zařízení",
+          "pouze mezinárodní vysokotlaký plynovod"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Přípojka končí před HUP, odběrné zařízení začíná HUP; měřidlo je zvlášť. Právní opora: §2 odst. 2, písm. b) bod 11 zákona č. 458/2000 Sb.."
+      },
+      {
+        "id": "O17",
+        "q": "Jaký je účel ochranného pásma plynárenských zařízení?",
+        "a": [
+          "zajištění bezpečného a spolehlivého provozu plynárenských zařízení",
+          "pouze výběr poplatku za připojení",
+          "výhradně stanovení kupní ceny plynu",
+          "pouze evidence vlastnických vztahů bez ohledu na provozní bezpečnost"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Ochranné pásmo chrání provoz; bezpečnostní pásmo omezuje následky havárie. Právní opora: §68 odst. 1 zákona č. 458/2000 Sb.."
+      },
+      {
+        "id": "O18",
+        "q": "Jaký je účel bezpečnostního pásma plynových zařízení?",
+        "a": [
+          "zamezení nebo zmírnění účinků případných havárií plynových zařízení a k ochraně života, zdraví, bezpečnosti a majetku osob",
+          "pouze stanovení ceny připojení",
+          "výhradně zajištění přesného odečtu spotřeby",
+          "pouze vymezení hranic fakturačního území dodavatele"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Ochranné pásmo chrání provoz; bezpečnostní pásmo omezuje následky havárie. Právní opora: §69 odst. 1 zákona č. 458/2000 Sb.."
+      }
+    ]
+  },
+  {
+    "code": "O3",
+    "title": "Tepelná energie a významná infrastruktura",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 16,
+    "topic": "O",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákony 458/2000 Sb., 416/2009 Sb.; upozornění k novému zákonu o kritické infrastruktuře 266/2025 Sb. (https://e-sbirka.gov.cz/sb/2025/266). Výklad vychází ze zkušebního podkladu; před konkrétní aplikací ověř aktuální předpis.",
+    "blocks": [
+      {
+        "title": "Soustava zásobování teplem",
+        "intro": "Centrální zásobování teplem lze pochopit jako řetězec zdroje, rozvodu, předání a spotřeby.",
+        "paragraphs": [
+          "Soustava zásobování tepelnou energií zahrnuje propojené zdroje a rozvodné zařízení pro vytápění, chlazení, teplou vodu či technologické účely. Rozvodné tepelné zařízení tvoří sítě, předávací stanice a přípojky.",
+          "Tepelná přípojka podle podkladu umožňuje dodávku pouze jednomu objektu. Odběrné místo je bod přechodu vlastnictví tepelné energie od dodavatele k odběrateli; odběrné tepelné zařízení energii odebírá a spotřebovává v objektu nebo jeho části.",
+          "Ochranné pásmo zařízení výroby a rozvodu tepla slouží ke spolehlivému provozu a ochraně osob a majetku. Při koordinaci výstavby se zohledňuje přístup k síti, opravy a podmínky provozovatele."
+        ],
+        "example": "Dva domy jsou zásobovány ze společné tepelné sítě. Úsek sloužící oběma není podle této definice přípojkou pouze jednoho objektu; jednotlivé odbočky a odběrná místa se identifikují podle skutečného uspořádání.",
+        "key": "Zdroj + rozvod = soustava; tepelná přípojka pro jeden objekt; odběrné místo je bod předání.",
+        "ids": [
+          "O19",
+          "O20",
+          "O21",
+          "O22",
+          "O23",
+          "O24"
+        ],
+        "check": {
+          "q": "Je tepelná přípojka podle podkladu určena k dodávce pro více nezávislých objektů?",
+          "a": [
+            "Ne, pro jeden objekt.",
+            "Ano, vždy pro celou obec.",
+            "Ano, nejméně pro dva."
+          ],
+          "correct": 0,
+          "why": "§ 2 vymezuje přípojku pro jeden objekt."
+        }
+      },
+      {
+        "title": "Energetická bezpečnost a kritická infrastruktura",
+        "intro": "Ne každá energetická stavba je automaticky kritickou infrastrukturou. Rozhoduje její zákonné zařazení a význam.",
+        "paragraphs": [
+          "Zákon č. 416/2009 Sb. zahrnuje do energetické infrastruktury vymezené stavby a zařízení elektrizačních, plynárenských a tepelných soustav, energetické bezpečnosti, ropovodů, produktovodů a určených čerpacích či dobíjecích zařízení v zákonném rozsahu. Stavba pro energetickou bezpečnost má specifický vztah k energetickému jadernému zařízení a jeho výstavbě či provozu.",
+          "Otázka O27 používá starší definici kritické infrastruktury z krizového zákona: prvek nebo systém, jehož narušení závažně zasahuje bezpečnost státu, základní potřeby, zdraví či ekonomiku. Od 19. 8. 2025 platí zákon 266/2025 Sb.; jeho § 2 odst. 1 písm. c) vymezuje kritickou infrastrukturu jako aktivum, zařízení, vybavení, síť, systém nebo jejich část nezbytnou pro poskytování základní služby.",
+          "Podmínky zařazení subjektu a přechodná pravidla se ověřují v aktuálním právním režimu. Pro zkoušku je důležité rozlišit historickou formulaci podkladu a nynější právní definici."
+        ],
+        "example": "Při úvaze o významu energetického zařízení se nezjišťuje pouze jeho velikost. Posuzuje se zákonné zařazení a vazba na základní službu; samotné označení investora za významného dodavatele nestačí.",
+        "key": "O27 je historicky formulovaná otázka; aktuální definice kritické infrastruktury je v zákoně 266/2025 Sb.",
+        "ids": [
+          "O25",
+          "O26",
+          "O27"
+        ],
+        "check": {
+          "q": "Který zákon obsahuje novou definici kritické infrastruktury účinnou od 19. 8. 2025?",
+          "a": [
+            "266/2025 Sb.",
+            "Katastrální zákon.",
+            "Zákon o odpadech."
+          ],
+          "correct": 0,
+          "why": "Nová úprava je samostatným zákonem o kritické infrastruktuře."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "O19",
+        "q": "Čím je tvořena soustava zásobování tepelnou energií?",
+        "a": [
+          "vzájemně propojeným zdrojem nebo zdroji tepelné energie a rozvodným tepelným zařízením sloužící pro dodávky tepelné energie pro vytápění, chlazení, ohřev teplé vody a technologické procesy",
+          "výhradně jednotlivými elektrickými spotřebiči bez tepelného rozvodu",
+          "pouze rozvodnou sítí bez zdroje tepla",
+          "výhradně soustavou vodovodních řadů pitné vody"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Zdroj + rozvod = soustava; tepelná přípojka pro jeden objekt; odběrné místo je bod předání. Právní opora: §2 odst. 2, písm. c) bod 14 zákona č. 458/2000 Sb.."
+      },
+      {
+        "id": "O20",
+        "q": "Co je rozvodné tepelné zařízení?",
+        "a": [
+          "zařízení pro dopravu tepelné energie tvořené tepelnými sítěmi, předávacími stanicemi a tepelnými přípojkami",
+          "výhradně výrobna elektřiny",
+          "pouze tepelné zařízení uvnitř jednoho spotřebiče",
+          "výhradně plynárenská přepravní soustava"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Zdroj + rozvod = soustava; tepelná přípojka pro jeden objekt; odběrné místo je bod předání. Právní opora: §2 odst. 2, písm. c) bod 11 zákona č. 458/2000 Sb.."
+      },
+      {
+        "id": "O21",
+        "q": "Co je odběrné místo při dodávce tepelné energie?",
+        "a": [
+          "místo, v němž přechází tepelná energie z vlastnictví dodavatele tepelné energie do vlastnictví odběratele tepelné energie",
+          "výhradně místo výroby tepla bez předání odběrateli",
+          "výhradně sídlo správce tepelné sítě",
+          "libovolné místo tepelné sítě bez vztahu k předání energie"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Zdroj + rozvod = soustava; tepelná přípojka pro jeden objekt; odběrné místo je bod předání. Právní opora: §2 odst. 2, písm. c) bod 7 zákona č. 458/2000 Sb.."
+      },
+      {
+        "id": "O22",
+        "q": "Co je odběrné tepelné zařízení?",
+        "a": [
+          "zařízení, připojená ke zdroji tepelné energie nebo k rozvodnému tepelnému zařízení a určené pro odběr tepelné energie a spotřebu tepelné energie v objektu nebo jeho části",
+          "výhradně zařízení k výrobě elektřiny bez odběru tepla",
+          "pouze plynovod před hlavním uzávěrem",
+          "výhradně zařízení sloužící k dodávce pitné vody"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Zdroj + rozvod = soustava; tepelná přípojka pro jeden objekt; odběrné místo je bod předání. Právní opora: §2 odst. 2, písm. c) bod 8 zákona č. 458/2000 Sb.."
+      },
+      {
+        "id": "O23",
+        "q": "Co je tepelná přípojka?",
+        "a": [
+          "část tepelné sítě, která umožňuje dodávku tepelné energie pouze pro jeden objekt",
+          "část sítě určená výhradně k zásobování všech objektů celé obce",
+          "výhradně elektrická přípojka",
+          "část plynovodu pro dodávku plynu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Zdroj + rozvod = soustava; tepelná přípojka pro jeden objekt; odběrné místo je bod předání. Právní opora: §2 odst. 2, písm. c) bod 15 zákona č. 458/2000 Sb.."
+      },
+      {
+        "id": "O24",
+        "q": "Jaký je účel ochranného pásma zařízení na výrobu či rozvod tepelné energie?",
+        "a": [
+          "zajištění spolehlivého provozu zařízení pro výrobu či rozvod tepelné energie a ochraně života, zdraví, bezpečnosti a majetku osob",
+          "pouze stanovení ceny dodávaného tepla",
+          "výhradně evidence vlastnických práv",
+          "pouze zvýšení hustoty okolní zástavby bez ochrany provozu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Zdroj + rozvod = soustava; tepelná přípojka pro jeden objekt; odběrné místo je bod předání. Právní opora: §87 odst. 1 zákona č. 458/2000 Sb.."
+      },
+      {
+        "id": "O25",
+        "q": "Co se rozumí pod pojmem energetická infrastruktura?",
+        "a": [
+          "stavby a zařízení elektrizační soustavy, plynárenské soustavy, soustavy zásobování tepelnou energií, stavby pro energetickou bezpečnost nebo stavby a zařízení ropovodů a produktovodů zřizované a provozované ve veřejném zájmu, dobíjecí stanice, vodíkové čerpací stanice nebo čerpací stanice na zkapalněný metan a stavby související s těmito stavbami a zařízeními",
+          "pouze domácí elektroinstalace jednoho bytu",
+          "výhradně výroba stavebních materiálů",
+          "pouze pozemní komunikace bez energetických zařízení"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: O27 je historicky formulovaná otázka; aktuální definice kritické infrastruktury je v zákoně 266/2025 Sb. Právní opora: § 1 odst. 4 zákona č. 416/2009 Sb.."
+      },
+      {
+        "id": "O26",
+        "q": "Stavbou pro energetickou bezpečnost je označována stavba:",
+        "a": [
+          "stavba v areálu jaderného zařízení, jehož součástí je jaderný reaktor, využívaný pro energetické účely; nebo stavba (uvnitř i vně areálu jaderného zařízení) související s výstavbou, uváděním do provozu, provozem, prováděním změn nebo údržbou stavby s jaderným reaktorem",
+          "každá stavba s běžnou zásuvkou",
+          "výhradně rodinný dům s fotovoltaickým panelem",
+          "každá soukromá garáž bez vazby na jaderné zařízení"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: O27 je historicky formulovaná otázka; aktuální definice kritické infrastruktury je v zákoně 266/2025 Sb. Právní opora: § 1 odst. 5 zákona č. 416/2009 Sb.."
+      },
+      {
+        "id": "O27",
+        "q": "Jak kritickou infrastrukturu vymezoval krizový zákon podle starší formulace otázky O27 v podkladu ČKAIT?",
+        "a": [
+          "prvek, popř. systém prvků, jehož narušení funkce by mělo závažný dopad na bezpečnost státu, zabezpečení základních životních potřeb obyvatelstva, zdraví osob nebo ekonomiku státu",
+          "Každá infrastruktura bez ohledu na dopady jejího narušení.",
+          "Výhradně soukromé zařízení bez významu pro základní potřeby.",
+          "Pouze kulturní památky."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: O27 je historicky formulovaná otázka; aktuální definice kritické infrastruktury je v zákoně 266/2025 Sb. Právní opora: § 2 písm. g) zákona č. 240/2000 Sb.."
+      }
+    ]
+  },
+  {
+    "code": "P1",
+    "title": "Sítě elektronických komunikací a ochrana vedení",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 16,
+    "topic": "P",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákony 127/2005 Sb., 194/2017 Sb. a 416/2009 Sb.; nařízení EU 2024/1309, https://ctu.gov.cz/gia-prehled. Výklad vychází ze zkušebního podkladu; před konkrétní aplikací ověř aktuální předpis.",
+    "blocks": [
+      {
+        "title": "Veřejné sítě, vedení a přípojky",
+        "intro": "Elektronická komunikační síť není jen kabel. Zahrnuje zařízení a funkční propojení pro poskytování služeb.",
+        "paragraphs": [
+          "Zajišťování sítě zahrnuje zřízení, provozování a dohled nebo zpřístupnění. Veřejná komunikační síť slouží zcela nebo převážně veřejně dostupným službám. Zajišťování veřejné sítě, veřejně dostupných služeb a zavádění vysokorychlostních sítí se podle podkladu uskutečňuje ve veřejném zájmu.",
+          "Nadzemní vedení zahrnuje vymezené drátové, kabelové či bezdrátové vedení a související zařízení nad zemí uvnitř i vně budov. Podzemní vedení zahrnuje kabely a soubory pod povrchem a také související kabelové rozvaděče nad terénem.",
+          "Přípojka podle zákona 194/2017 Sb. umožňuje připojení koncového bodu vstupu do budovy nebo na pozemek s koncovým bodem. Fyzickou trasu je třeba koordinovat s konstrukcemi a ostatními sítěmi."
+        ],
+        "example": "U nové budovy se připraví vstup komunikačního vedení a návaznost na vnitřní infrastrukturu. Nestačí zakreslit neurčité místo pro internet bez řešení skutečného připojení.",
+        "key": "Veřejná síť slouží veřejným službám; nadzemní a podzemní vedení mají zákonné definice; přípojka propojuje koncové body.",
+        "ids": [
+          "P1",
+          "P4",
+          "P5",
+          "P11",
+          "P12",
+          "P17"
+        ],
+        "check": {
+          "q": "Může být nadzemní rozvaděč podle definice součástí podzemního komunikačního vedení?",
+          "a": [
+            "Ano, zákonná definice jej zahrnuje.",
+            "Ne, vždy jde o samostatnou nadzemní síť.",
+            "Ne, pokud je kovový."
+          ],
+          "correct": 0,
+          "why": "Podzemní vedení zahrnuje také vymezené rozvaděče nad terénem."
+        }
+      },
+      {
+        "title": "Ochranná pásma a právní vztahy k pozemku",
+        "intro": "Kabel bývá skrytý v terénu, jeho ochranné pásmo však omezuje některé práce a musí být zohledněno.",
+        "paragraphs": [
+          "Ochranné pásmo podzemního vedení podle podkladu vzniká právní mocí povolení záměru nebo uvedením sítě či zařízení do užívání v příslušném režimu. Je široké 0,5 m po stranách krajního vedení. Při stavebních a zemních pracích v pásmu se provádějí opatření proti poškození.",
+          "Činnosti znemožňující přístup k vedení vyžadují předchozí souhlas vlastníka. Pro umístění sítě na cizí nemovitosti se podle § 104 řeší písemná smlouva o smlouvě budoucí o služebnosti, s dalšími zákonnými možnostmi. Vynucenou překládku hradí stavebník, který ji vyvolal, v zákonném rozsahu.",
+          "Ochranné pásmo není náhradou za vytyčení sítě. Před zemními pracemi se ověřuje aktuální poloha, podmínky správce a další bezpečnostní požadavky."
+        ],
+        "example": "Trasa plánované stavby koliduje s podzemním komunikačním vedením. Nestačí předpokládat, že překládku zaplatí vlastník sítě. Řeší se vyvolaná překládka a právní podmínky s provozovatelem.",
+        "key": "0,5 m po stranách krajního vedení; souhlas při omezení přístupu; vyvolaná překládka na náklady stavebníka v zákonném rozsahu.",
+        "ids": [
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P13"
+        ],
+        "check": {
+          "q": "Je možné bez předchozího souhlasu zablokovat přístup k podzemnímu vedení v jeho ochranném pásmu?",
+          "a": [
+            "Ne.",
+            "Ano, pokud je vedení hluboko.",
+            "Ano, pokud vlastním pozemek."
+          ],
+          "correct": 0,
+          "why": "§ 102 odst. 4 vyžaduje předchozí souhlas vlastníka."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "P1",
+        "q": "Zajišťováním sítě elektronických komunikací se rozumí…",
+        "a": [
+          "zřízení této sítě, její provozování a dohled nad ní nebo její zpřístupnění",
+          "pouze prodej koncových telefonů",
+          "výhradně jednorázová instalace aplikace do mobilu",
+          "pouze využívání sítě koncovým uživatelem"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Veřejná síť slouží veřejným službám; nadzemní a podzemní vedení mají zákonné definice; přípojka propojuje koncové body. Právní opora: § 2 odst. 1 písm. e) zákona č. 127/2005 Sb.."
+      },
+      {
+        "id": "P4",
+        "q": "Co se rozumí veřejnou komunikační sítí?",
+        "a": [
+          "jedná se o síť elektronických komunikací, která slouží zcela nebo převážně k poskytování veřejně dostupných služeb elektronických komunikací",
+          "výhradně síť přístupná jedinému soukromému uživateli",
+          "pouze počítačová síť bez poskytování komunikačních služeb",
+          "jakékoli samostatné koncové zařízení bez sítě"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Veřejná síť slouží veřejným službám; nadzemní a podzemní vedení mají zákonné definice; přípojka propojuje koncové body. Právní opora: § 2 odst. 2 písm. d) zákona č. 127/2005 Sb.."
+      },
+      {
+        "id": "P5",
+        "q": "Které činnosti elektronických komunikací se mj. uskutečňují ve veřejném zájmu?",
+        "a": [
+          "zajišťování veřejné komunikační sítě, poskytování veřejně dostupné služby elektronických komunikací a zavádění vysokorychlostních sítí elektronických komunikací",
+          "výhradně prodej mobilních telefonů",
+          "pouze výroba soukromých počítačů",
+          "výhradně provoz interní sítě bez veřejných služeb"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Veřejná síť slouží veřejným službám; nadzemní a podzemní vedení mají zákonné definice; přípojka propojuje koncové body. Právní opora: § 7 odst. 2 zákona č. 127/2005 Sb.."
+      },
+      {
+        "id": "P11",
+        "q": "Nadzemním komunikačním vedením se rozumí…",
+        "a": [
+          "drátové, kabelové nebo bezdrátové vedení, včetně souvisejícího elektronického komunikačního zařízení, postavené nad zemí, vně nebo uvnitř budov",
+          "výhradně kabely uložené pod zemí",
+          "pouze vodovodní potrubí",
+          "výhradně koncová zařízení uživatelů bez vedení"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Veřejná síť slouží veřejným službám; nadzemní a podzemní vedení mají zákonné definice; přípojka propojuje koncové body. Právní opora: § 104 odst. 9 zákona č. 127/2005 Sb.."
+      },
+      {
+        "id": "P12",
+        "q": "Podzemním komunikačním vedením se rozumí…",
+        "a": [
+          "kabelové vedení, včetně kabelových souborů a zařízení uložených pod povrchem země a kabelových rozvaděčů uložených nad úrovní terénu",
+          "výhradně bezdrátové vedení nad zemí",
+          "výhradně nadzemní vodiče bez kabelových souborů",
+          "pouze kanalizační potrubí"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Veřejná síť slouží veřejným službám; nadzemní a podzemní vedení mají zákonné definice; přípojka propojuje koncové body. Právní opora: § 104 odst. 12 zákona č. 127/2005 Sb.."
+      },
+      {
+        "id": "P17",
+        "q": "Co rozumíme přípojkou elektronických komunikací?",
+        "a": [
+          "jedná se o část sítě elektronických komunikací, která umožňuje připojení koncového bodu vstupu komunikačního vedení do budovy nebo na pozemek s koncovým bodem",
+          "výhradně část vodovodní sítě",
+          "výhradně kabel uvnitř koncového spotřebiče bez připojení k síti",
+          "výhradně zařízení k výrobě elektřiny"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Veřejná síť slouží veřejným službám; nadzemní a podzemní vedení mají zákonné definice; přípojka propojuje koncové body. Právní opora: § 2 písm. i) zákona č. 194/2017 Sb.."
+      },
+      {
+        "id": "P6",
+        "q": "Jaké jsou povinnosti osob, které budou provádět stavební práce v ochranném pásmu veřejné komunikační sítě?",
+        "a": [
+          "provést opatření, aby nedošlo k poškození vedení komunikační sítě. To se týká i provádění hluboké orby na zemědělských pozemcích, zemních prací a terénních úprav",
+          "provádět práce bez zajištění ochrany vedení",
+          "zajistit ochranu pouze při nadzemních pracích",
+          "provést opatření až po poškození vedení"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: 0,5 m po stranách krajního vedení; souhlas při omezení přístupu; vyvolaná překládka na náklady stavebníka v zákonném rozsahu. Právní opora: § 101 odst. 1 zákona č. 127/2005 Sb.."
+      },
+      {
+        "id": "P7",
+        "q": "Kdy vzniká ochranné pásmo podzemního komunikačního vedení?",
+        "a": [
+          "dnem nabytí právní moci rozhodnutí o povolení záměru, nebo uvedením sítě nebo zařízení elektronických komunikací do užívání",
+          "výhradně dnem první fakturace služby",
+          "až po pěti letech od uvedení do užívání",
+          "pouze dnem prodeje pozemku"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: 0,5 m po stranách krajního vedení; souhlas při omezení přístupu; vyvolaná překládka na náklady stavebníka v zákonném rozsahu. Právní opora: § 102 odst. 1 zákona č. 127/2005 Sb.."
+      },
+      {
+        "id": "P8",
+        "q": "Jak široké je ochranné pásmo podzemního vedení elektronických komunikací?",
+        "a": [
+          "0,5 m po stranách krajního vedení.",
+          "0,25 m na každou stranu",
+          "1,0 m na každou stranu",
+          "2,5 m na každou stranu"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: 0,5 m po stranách krajního vedení; souhlas při omezení přístupu; vyvolaná překládka na náklady stavebníka v zákonném rozsahu. Právní opora: § 102 odst. 2 zákona č. 127/2005 Sb.."
+      },
+      {
+        "id": "P9",
+        "q": "Činnosti prováděné v ochranném pásmu podzemního komunikačního vedení, které by znemožňovaly přístup k tomuto vedení, je možné vykonat jen…",
+        "a": [
+          "po předchozím souhlasu vlastníka vedení",
+          "na základě souhlasu libovolného souseda",
+          "bez souhlasu vlastníka vedení",
+          "pouze na základě zápisu do stavebního deníku"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: 0,5 m po stranách krajního vedení; souhlas při omezení přístupu; vyvolaná překládka na náklady stavebníka v zákonném rozsahu. Právní opora: § 102 odst. 4 zákona č. 127/2005 Sb.."
+      },
+      {
+        "id": "P10",
+        "q": "Podnikatel zajišťující výstavbu a provoz podzemního komunikačního vedení sítě elektronických komunikací je povinen…",
+        "a": [
+          "uzavřít s vlastníkem dotčené nemovité věci písemnou smlouvu o smlouvě budoucí o zřízení služebnosti",
+          "uzavřít výhradně ústní dohodu bez služebnosti",
+          "automaticky převzít vlastnictví dotčené nemovité věci",
+          "uzavřít smlouvu pouze s dodavatelem materiálu bez vztahu k vlastníkovi"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: 0,5 m po stranách krajního vedení; souhlas při omezení přístupu; vyvolaná překládka na náklady stavebníka v zákonném rozsahu. Právní opora: § 104 odst. 3 zákona č. 127/2005 Sb.."
+      },
+      {
+        "id": "P13",
+        "q": "Náklady na vynucenou překládku vedení veřejné komunikační sítě elektronických komunikací hradí…",
+        "a": [
+          "stavebník, který překládku vyvolal",
+          "vždy vlastník vedení bez ohledu na příčinu překládky",
+          "vždy obec",
+          "vždy stát"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: 0,5 m po stranách krajního vedení; souhlas při omezení přístupu; vyvolaná překládka na náklady stavebníka v zákonném rozsahu. Právní opora: § 104 odst. 18 zákona č. 127/2005 Sb.."
+      }
+    ]
+  },
+  {
+    "code": "P2",
+    "title": "Sdílení infrastruktury a přípolože",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 16,
+    "topic": "P",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákony 127/2005 Sb., 194/2017 Sb. a 416/2009 Sb.; nařízení EU 2024/1309, https://ctu.gov.cz/gia-prehled. Výklad vychází ze zkušebního podkladu; před konkrétní aplikací ověř aktuální předpis.",
+    "blocks": [
+      {
+        "title": "Přístup k fyzické infrastruktuře a budově",
+        "intro": "Sdílení vhodných tras může omezit opakované výkopy a náklady na budování sítí.",
+        "paragraphs": [
+          "Jednotné informační místo podle zákona 194/2017 Sb. zabezpečuje ČTÚ. Přístup k fyzické infrastruktuře se poskytuje na základě žádosti za spravedlivých, přiměřených a nediskriminačních podmínek, s náklady na straně žadatele a s možností zákonných důvodů odmítnutí.",
+          "Přístupový bod budovy je fyzický bod pro napojení více operátorů na infrastrukturu uvnitř budovy. P21 používá definici s rychlostí alespoň 30 Mb/s z uvedeného národního předpisu; nelze z ní odvodit současný univerzální standard pro všechny nové budovy.",
+          "Nařízení EU 2024/1309 (GIA) přináší vlastní pravidla gigabitové infrastruktury a požadavky na optickou připravenost budov. Příslušné části se použijí od různých dat v letech 2025–2026. Aktuální výklad a výjimky pro konkrétní stavbu ověř podle GIA a ČTÚ."
+        ],
+        "example": "Při návrhu bytového domu se řeší přístupový bod a vhodná vnitřní fyzická infrastruktura. Pro reálný návrh nestačí převzít samotnou hranici 30 Mb/s ze zkouškové otázky.",
+        "key": "ČTÚ = jednotné informační místo podle podkladu; přístup je nediskriminační; GIA mění požadavky na optickou připravenost.",
+        "ids": [
+          "P18",
+          "P19",
+          "P21"
+        ],
+        "check": {
+          "q": "Je 30 Mb/s ze starší definice univerzální současný požadavek na všechny nové budovy?",
+          "a": [
+            "Ne, je třeba ověřit aktuální pravidla GIA a národních předpisů.",
+            "Ano, vždy.",
+            "Ano, vyšší rychlosti jsou zakázány."
+          ],
+          "correct": 0,
+          "why": "Zkušební podklad a aktuální evropská úprava se musí rozlišit."
+        }
+      },
+      {
+        "title": "Přípolož a výjimky z povolování",
+        "intro": "Přípolož je způsob koordinace komunikační infrastruktury s jinou liniovou stavbou, nikoli libovolné přidání kabelu.",
+        "paragraphs": [
+          "Přípolož podle zákona 416/2009 Sb. je podzemní infrastruktura elektronických komunikací přikládaná k vymezené komunikaci, dráze či podzemní infrastruktuře, např. kanalizaci nebo energetickému vedení. Přípojka elektronických komunikací do 100 m podle otázky P24 nevyžaduje povolení záměru, pokud není vyžadováno závazné stanovisko EIA.",
+          "U přípolože je výjimka podle P25 podmíněna tím, že její ochranné pásmo nepřesáhne pásmo stavby, ke které se přikládá, a stavebníci mají dohodu o přípoloži určující práva, povinnosti a vzájemnou polohu. Obě podmínky je třeba splnit.",
+          "Výjimka z konkrétního povolení neznamená neexistenci vlastnických, bezpečnostních nebo jiných povinností. U skutečného záměru se ověří přesné aktuální znění § 2i."
+        ],
+        "example": "Dva investoři plánují společně koordinovat novou podzemní trasu. Ochranné pásmo přípolože zůstane uvnitř pásma hlavní stavby, ale chybí dohoda. Samotná poloha nepostačí pro uvedenou výjimku.",
+        "key": "Přípojka do 100 m s uvedenou výjimkou EIA; přípolož vyžaduje nepřesahující pásmo a dohodu.",
+        "ids": [
+          "P23",
+          "P24",
+          "P25"
+        ],
+        "check": {
+          "q": "Stačí, že ochranné pásmo přípolože nepřekračuje pásmo hlavní stavby, pokud stavebníci neuzavřeli dohodu?",
+          "a": [
+            "Ne, podle podkladu je nutná i dohoda.",
+            "Ano, poloha je jediná podmínka.",
+            "Ano, pokud je kabel optický."
+          ],
+          "correct": 0,
+          "why": "§ 2i odst. 3 stanoví souběžné podmínky."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "P18",
+        "q": "Který orgán zabezpečuje činnost Jednotného informačního místa?",
+        "a": [
+          "Český telekomunikační úřad",
+          "Český statistický úřad",
+          "katastrální úřad",
+          "Česká obchodní inspekce"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: ČTÚ = jednotné informační místo podle podkladu; přístup je nediskriminační; GIA mění požadavky na optickou připravenost. Právní opora: § 3 odst. 1 zákona č. 194/2017 Sb.."
+      },
+      {
+        "id": "P19",
+        "q": "Za jakých podmínek umožní povinná osoba oprávněné osobě přístup k fyzické infrastruktuře podle zákona č. 194/2017 Sb., o opatřeních ke snížení nákladů na zavádění vysokorychlostních sítí elektronických komunikací?",
+        "a": [
+          "za spravedlivých, přiměřených a nediskriminačních podmínek na základě žádosti a na její náklady",
+          "za libovolných diskriminačních podmínek",
+          "výhradně bez žádosti a zdarma",
+          "pouze na základě příbuzenského vztahu mezi osobami"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: ČTÚ = jednotné informační místo podle podkladu; přístup je nediskriminační; GIA mění požadavky na optickou připravenost. Právní opora: § 4 odst. 1 zákona č. 194/2017 Sb.."
+      },
+      {
+        "id": "P21",
+        "q": "Jak je přístupový bod budovy vymezen v otázce P21 podle zákona č. 194/2017 Sb. (nikoli podle nového GIA)?",
+        "a": [
+          "fyzický bod, jehož prostřednictvím je více operátorům současně umožněno připojení k fyzické infrastruktuře uvnitř budovy připravené pro připojení o rychlosti nejméně 30 Mb/s",
+          "výhradně bod určený pro jediného operátora bez sdílení",
+          "pouze elektrická zásuvka bez komunikační infrastruktury",
+          "bod určený výhradně pro připojení o rychlosti nižší než 1 Mb/s"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: ČTÚ = jednotné informační místo podle podkladu; přístup je nediskriminační; GIA mění požadavky na optickou připravenost. Právní opora: § 2 písm. f) zákona č. 194/2017 Sb.."
+      },
+      {
+        "id": "P23",
+        "q": "Přípoloží se pro účely zákona č. 416/2009 Sb., o urychlení strategicky významné infrastruktury, rozumí…",
+        "a": [
+          "podzemní stavba infrastruktury elektronických komunikací, která se přikládá stavbě pozemní komunikace, nebo dráhy, nebo k podzemní stavbě kanalizace, energetického vedení, veřejného osvětlení, produktovodu nebo vedení sítě elektronických komunikací",
+          "samostatná stavba rodinného domu vedle komunikace",
+          "výhradně nadzemní reklamní zařízení",
+          "pouze nová vodovodní přípojka bez infrastruktury elektronických komunikací"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Přípojka do 100 m s uvedenou výjimkou EIA; přípolož vyžaduje nepřesahující pásmo a dohodu. Právní opora: § 1 odst. 12 zákona č. 416/2009 Sb.."
+      },
+      {
+        "id": "P24",
+        "q": "Do jaké délky přípojky elektronických komunikací není podle studijního podkladu třeba povolení záměru, pokud není vyžadováno závazné stanovisko EIA?",
+        "a": [
+          "Do 100 m.",
+          "do 25 m",
+          "do 50 m",
+          "do 250 m"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Přípojka do 100 m s uvedenou výjimkou EIA; přípolož vyžaduje nepřesahující pásmo a dohodu. Právní opora: § 2i odst. 1 zákona č. 416/2009 Sb.."
+      },
+      {
+        "id": "P25",
+        "q": "Kdy stavba přípolože nevyžaduje povolení stavebního úřadu, ani závazné stanovisko nebo rozhodnutí orgánu státní památkové péče?",
+        "a": [
+          "pokud ochranné pásmo přípolože nepřekročí hranici ochranného pásma stavby, v jehož prostoru se přípolož přikládá, a stavebník přípolože a stavebník stavby, ke které se přípolož přikládá, uzavřeli dohodu o přípoloži, v níž sjednali svá práva a povinnosti při provádění stavby a následném provozování obou staveb a určili jejich vzájemnou polohu",
+          "vždy bez ohledu na ochranná pásma a dohodu",
+          "pouze na základě ústního souhlasu souseda",
+          "pokud ochranné pásmo přípolože překročí stávající ochranné pásmo bez jakékoli dohody"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Přípojka do 100 m s uvedenou výjimkou EIA; přípolož vyžaduje nepřesahující pásmo a dohodu. Právní opora: § 2i odst. 3 zákona č. 416/2009 Sb.."
+      }
+    ]
+  },
+  {
+    "code": "R1",
+    "title": "Energetická náročnost budovy, průkaz a audit",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 16,
+    "topic": "R",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákon 406/2000 Sb., vyhláška 264/2020 Sb.; https://e-sbirka.gov.cz/sb/2000/406. Výklad vychází ze zkušebního podkladu; před konkrétní aplikací ověř aktuální předpis.",
+    "blocks": [
+      {
+        "title": "Co vyjadřuje PENB a energetický audit",
+        "intro": "Energetická náročnost je vypočtený parametr užívání budovy. Není totožná s fakturou za energie.",
+        "paragraphs": [
+          "Energetická náročnost zahrnuje vypočtenou potřebu energie spojenou s vytápěním, chlazením, větráním, úpravou vlhkosti, přípravou teplé vody a osvětlením. Posouzení pracuje s předepsanými vstupy a standardizovanými podmínkami; skutečná spotřeba závisí také na chování uživatelů a počasí.",
+          "PENB obsahuje stanovené údaje o energetické náročnosti budovy nebo její ucelené části. Rozlišuj ukazatele dodané energie a neobnovitelné primární energie; jeden údaj o zateplení sám neurčuje výslednou třídu.",
+          "Energetický audit systematicky zkoumá energetické hospodářství, analyzuje spotřeby a identifikuje a kvantifikuje možnosti nákladově efektivních úspor. Nejde pouze o klasifikační štítek budovy."
+        ],
+        "example": "Dvě stavebně shodné budovy mohou mít rozdílné faktury, protože se jinak vytápějí. PENB hodnotí podle stanovené metodiky, zatímco audit může analyzovat skutečné provozní spotřeby a možnosti úspor.",
+        "key": "PENB = výpočtové hodnocení budovy; audit = analýza hospodářství a úspor; faktura není PENB.",
+        "ids": [
+          "R1",
+          "R2",
+          "R3"
+        ],
+        "check": {
+          "q": "Nahrazuje faktura za elektřinu průkaz energetické náročnosti?",
+          "a": [
+            "Ne.",
+            "Ano, pokud je za celý rok.",
+            "Ano, u novostaveb."
+          ],
+          "correct": 0,
+          "why": "PENB má vlastní zákonný obsah a metodiku."
+        }
+      },
+      {
+        "title": "Povinnosti při výstavbě a výjimky",
+        "intro": "Energetické požadavky se řeší už při návrhu a doloží se v příslušné fázi povolování či užívání.",
+        "paragraphs": [
+          "U nové budovy se plní požadavky na energetickou náročnost podle rozhodného znění prováděcího předpisu ke dni právní moci povolení. K žádosti o kolaudační rozhodnutí se podle § 7 odst. 1 dokládá PENB zpracovaný podle skutečného provedení stavby.",
+          "Povinnost opatřit průkaz má v zákonných situacích stavebník, vlastník, SVJ nebo správce, pokud SVJ nevzniklo. Neplatí však bezvýjimečně pro všechny budovy a situace. § 7 odst. 5 stanoví vymezené výjimky z požadavků.",
+          "U kulturních památek a budov v památkových rezervacích nebo zónách lze použít uvedenou výjimku, pokud by splnění požadavků výrazně změnilo jejich charakter či vzhled a tato skutečnost je doložena závazným stanoviskem památkové péče. Samotná poloha v zóně nestačí."
+        ],
+        "example": "Při realizaci novostavby se změní skladba obvodové konstrukce. Pro doložení skutečného provedení musí energetický specialista vyhodnotit relevantní skutečné parametry, ne mechanicky použít původní průkaz s neaktuálními vstupy.",
+        "key": "PENB ke kolaudaci podle skutečného provedení; památková výjimka vyžaduje zákonné podmínky a stanovisko.",
+        "ids": [
+          "R7",
+          "R9",
+          "R10",
+          "R11"
+        ],
+        "check": {
+          "q": "Je každá budova v památkové zóně automaticky osvobozena od energetických požadavků?",
+          "a": [
+            "Ne, je nutné splnit podmínky a doložit závazné stanovisko.",
+            "Ano, vždy.",
+            "Ano, stačí prohlášení vlastníka."
+          ],
+          "correct": 0,
+          "why": "§ 7 odst. 5 vyžaduje konkrétní důvod a doložení."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "R1",
+        "q": "Energetickou náročností budovy je:",
+        "a": [
+          "vypočtené množství energie nutné pro pokrytí potřeby energie spojené s užíváním budovy, zejména na vytápění, chlazení, větrání, úpravu vlhkosti vzduchu, přípravu teplé vody a osvětlení",
+          "výhradně celková cena energií za poslední měsíc",
+          "pouze množství spotřebované vody",
+          "pouze instalovaný příkon jednoho elektrického spotřebiče"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: PENB = výpočtové hodnocení budovy; audit = analýza hospodářství a úspor; faktura není PENB. Právní opora: § 2 odst. 1 písm. f) zákona o hospodaření energií."
+      },
+      {
+        "id": "R2",
+        "q": "Průkazem energetické náročnosti je:",
+        "a": [
+          "dokument, který obsahuje stanovené informace o energetické náročnosti budovy nebo ucelené části budovy",
+          "výhradně faktura dodavatele energie",
+          "pouze dokument o vlastnictví budovy",
+          "výhradně protokol o revizi plynového spotřebiče"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: PENB = výpočtové hodnocení budovy; audit = analýza hospodářství a úspor; faktura není PENB. Právní opora: § 2 odst. 1 písm. m) zákona o hospodaření energií."
+      },
+      {
+        "id": "R3",
+        "q": "Energetickým auditem je:",
+        "a": [
+          "systematická kontrola a analýza spotřeby energie za účelem získání dostatečných znalostí o stávajícím nakládání s energií v energetickém hospodářství, která identifikuje a kvantifikuje možnosti nákladově efektivních úspor energie a podává zprávy o zjištěních",
+          "výhradně kontrola stavební dokumentace bez analýzy energie",
+          "pouze odečet elektroměru bez návrhu úspor",
+          "výhradně stanovení ceny nemovitosti"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: PENB = výpočtové hodnocení budovy; audit = analýza hospodářství a úspor; faktura není PENB. Právní opora: § 2 odst. 1 písm. n) zákona o hospodaření energií."
+      },
+      {
+        "id": "R7",
+        "q": "Jak stavebník dokládá v případě výstavby nové budovy povinnost splnění požadavků na energetickou náročnost budovy?",
+        "a": [
+          "při podání žádosti o vydání kolaudačního rozhodnutí průkazem energetické náročnosti budovy zpracovaným podle skutečného provedení stavby",
+          "pouze ústním prohlášením stavebníka",
+          "výhradně fakturou za elektřinu bez průkazu",
+          "pouze původním průkazem bez zohlednění skutečného provedení stavby"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: PENB ke kolaudaci podle skutečného provedení; památková výjimka vyžaduje zákonné podmínky a stanovisko. Právní opora: § 7 odst.1 zákona o hospodaření energií."
+      },
+      {
+        "id": "R9",
+        "q": "Musí být požadavky na energetickou náročnost budovy splněny vždy a u všech budov?",
+        "a": [
+          "Ne, pokud patří do vybraných budov podle zákona č. 406/2000 Sb., o hospodaření energií",
+          "Ano, u všech budov bez jakékoli výjimky.",
+          "Ne, požadavky nejsou závazné u žádné budovy.",
+          "Ano, pokud je budova v soukromém vlastnictví, bez výjimky."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: PENB ke kolaudaci podle skutečného provedení; památková výjimka vyžaduje zákonné podmínky a stanovisko. Právní opora: § 7 odst. 5 zákona o hospodaření energií."
+      },
+      {
+        "id": "R10",
+        "q": "Musí požadavky na energetickou náročnost budov splňovat budovy, které jsou kulturní památkou, anebo nejsou kulturní památkou, ale nacházejí se v památkové rezervaci nebo památkové zóně?",
+        "a": [
+          "Ne, pokud by to výrazně změnilo jejich charakter nebo vzhled; tuto skutečnost stavebník, vlastník budovy, společenství vlastníků jednotek nebo v případě, že společenství vlastníků jednotek nevzniklo, správce doloží závazným stanoviskem orgánu státní památkové péče",
+          "Ano, vždy bez ohledu na dopad na vzhled nebo charakter.",
+          "Ne, všechny takové budovy jsou automaticky osvobozeny bez doložení.",
+          "Ne, stačí pouze ústní prohlášení vlastníka bez stanoviska."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: PENB ke kolaudaci podle skutečného provedení; památková výjimka vyžaduje zákonné podmínky a stanovisko. Právní opora: § 7 odst. 5, bod b) zákona o hospodaření energií."
+      },
+      {
+        "id": "R11",
+        "q": "Kdo je povinen opatřit průkaz energetické náročnosti budovy?",
+        "a": [
+          "stavebník, vlastník budovy nebo společenství vlastníků jednotek nebo v případě, že společenství vlastníků jednotek nevzniklo, správce",
+          "výhradně dodavatel elektrické energie",
+          "výhradně stavební úřad",
+          "výhradně vlastník sousední stavby"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: PENB ke kolaudaci podle skutečného provedení; památková výjimka vyžaduje zákonné podmínky a stanovisko. Právní opora: § 7a odst. 1 zákona o hospodaření energií."
+      }
+    ]
+  },
+  {
+    "code": "R2",
+    "title": "Energetický specialista a řízení spotřeby",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 8,
+    "topic": "R",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákon 406/2000 Sb., vyhláška 264/2020 Sb.; https://e-sbirka.gov.cz/sb/2000/406. Výklad vychází ze zkušebního podkladu; před konkrétní aplikací ověř aktuální předpis.",
+    "blocks": [
+      {
+        "title": "Oprávnění specialisty a výjimka z auditu",
+        "intro": "Autorizace ve výstavbě a oprávnění energetického specialisty jsou různá osobní odborná oprávnění.",
+        "paragraphs": [
+          "PENB zpracovává energetický specialista s odpovídajícím oprávněním podle zákona 406/2000 Sb. Oprávnění k vybraným činnostem uděluje Ministerstvo průmyslu a obchodu, které také vede seznam energetických specialistů. Ověřuje se rozsah konkrétního oprávnění.",
+          "Zákon stanoví podmínky osvobození od povinného energetického auditu u osob s certifikovaným systémem hospodaření s energií podle harmonizované normy, pokud rozsah systému odpovídá rozsahu auditu a certifikaci provedla akreditovaná osoba. Pouhé používání tabulky spotřeb nepostačuje.",
+          "Systém hospodaření s energií je průběžný proces sledování, vyhodnocování a zlepšování. Audit je systematické posouzení stavu a možností úspor; oba nástroje mají odlišný účel a zákonnou návaznost."
+        ],
+        "example": "Organizace má interní přehled měsíčních spotřeb. To samo nezakládá výjimku z povinného auditu. Pokud má odpovídající certifikovaný systém řízení energie, posoudí se splnění všech podmínek § 9 odst. 5.",
+        "key": "MPO uděluje oprávnění a vede seznam; výjimka z auditu vyžaduje odpovídající certifikovaný systém.",
+        "ids": [
+          "R12",
+          "R13",
+          "R15",
+          "R18"
+        ],
+        "check": {
+          "q": "Může libovolný autorizovaný technik ČKAIT bez oprávnění energetického specialisty zpracovat PENB?",
+          "a": [
+            "Ne, musí mít příslušné oprávnění energetického specialisty.",
+            "Ano, každá autorizace ČKAIT postačuje.",
+            "Ano, pokud použije software."
+          ],
+          "correct": 0,
+          "why": "Oprávnění energetického specialisty upravuje samostatný zákon."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "R12",
+        "q": "Kdo smí vypracovat průkaz energetické náročnosti budovy?",
+        "a": [
+          "energetický specialista",
+          "každá osoba bez odborného oprávnění",
+          "výhradně realitní makléř",
+          "výhradně provozovatel distribuční soustavy"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: MPO uděluje oprávnění a vede seznam; výjimka z auditu vyžaduje odpovídající certifikovaný systém. Právní opora: § 10 odst. 1 zákona o hospodaření energií."
+      },
+      {
+        "id": "R13",
+        "q": "Jsou některé osoby osvobozeny od provedení energetického auditu?",
+        "a": [
+          "ano, mají-li pro své energetické hospodářství zavedený a akreditovanou osobou certifikovaný systém hospodaření s energií podle harmonizované technické normy upravující systém managementu hospodaření s energií, jehož rozsah odpovídá rozsahu energetického auditu",
+          "Ne, osvobození není možné za žádných okolností.",
+          "Ano, každá osoba s běžným energetickým průkazem bez dalších podmínek.",
+          "Ano, pouze na základě vlastního necertifikovaného prohlášení."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: MPO uděluje oprávnění a vede seznam; výjimka z auditu vyžaduje odpovídající certifikovaný systém. Právní opora: § 9 odst. 5 zákona o hospodaření energií."
+      },
+      {
+        "id": "R15",
+        "q": "Jak vznikne oprávnění energetického specialisty k vybraným činnostem podle zákona č. 406/2000 Sb., o hospodaření energií?",
+        "a": [
+          "na základě udělení oprávnění k výkonu činnosti energetického specialisty Ministerstvem průmyslu a obchodu",
+          "automaticky získáním stavební živnosti",
+          "pouze zápisem do katastru nemovitostí",
+          "na základě ústního souhlasu zákazníka"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: MPO uděluje oprávnění a vede seznam; výjimka z auditu vyžaduje odpovídající certifikovaný systém. Právní opora: § 10 odst. 1 zákona o hospodaření energií."
+      },
+      {
+        "id": "R18",
+        "q": "Kdo vede seznam energetických specialistů v souladu se zákonem č. 406/2000 Sb., o hospodaření energií?",
+        "a": [
+          "Ministerstvo průmyslu a obchodu",
+          "Česká obchodní inspekce",
+          "Ministerstvo financí",
+          "katastrální úřad"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: MPO uděluje oprávnění a vede seznam; výjimka z auditu vyžaduje odpovídající certifikovaný systém. Právní opora: § 10c odst. 1 zákona o hospodaření energií."
+      }
+    ]
   }
 ];
