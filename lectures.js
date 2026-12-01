@@ -2280,7 +2280,8 @@ const lectureData = [
         "paragraphs": [
           "Základní odstup podle § 11 odst. 2 je 2 m od hranice pozemku mimo hranici s veřejným prostranstvím. Stavební čára se stanoví podle převládajícího charakteru zástavby. Vzájemný odstup musí zároveň umožnit údržbu a respektovat další požadavky, například požární bezpečnost.",
           "Základní dvoumetrové pravidlo se nepoužije u staveb do 2 m výšky, vyjmenované infrastruktury a zpevněných ploch ani tam, kde je menší odstup obvyklý nebo vyplývá z charakteru území či parcelace. Zákonná výjimka z tohoto pravidla není totéž jako individuálně povolená výjimka podle § 138.",
-          "Při přípustném umístění na hranici se v příslušné stěně nesmějí zřizovat stavební otvory, kromě hranice s veřejným prostranstvím. Je potřeba zabránit odtoku srážek a spadu sněhu na sousední pozemek. Odstup se měří k vnějšímu povrchu stěny, případně balkonu, terasy či lodžie podle § 11 odst. 7."
+          "Při přípustném umístění na hranici se v příslušné stěně nesmějí zřizovat stavební otvory, kromě hranice s veřejným prostranstvím. Je potřeba zabránit odtoku srážek a spadu sněhu na sousední pozemek. Odstup se měří k vnějšímu povrchu stěny, případně balkonu, terasy či lodžie podle § 11 odst. 7.",
+          "§ 95 vyhlášky vyjmenovává ustanovení, u nichž je za podmínek § 138 odst. 1 stavebního zákona možné povolit výjimku. Nejdříve ověř, zda jde o některé z nich; například u odstupu podle § 11 odst. 2 je možnost individuální výjimky výslovně uvedena."
         ],
         "example": "Mezi fasádou domu a hranicí souseda jsou 2,4 m. Balkon vystupuje směrem k sousedovi o 0,7 m; pokud jde o nejbližší výstupek, rozhodný odstup je 1,7 m. Bez použitelné výjimky tím není splněno základní dvoumetrové pravidlo, přestože samotná fasáda je vzdálena více než 2 m.",
         "key": "Odstup posuzuj k rozhodné části stavby a ověř všechny souběžné podmínky.",
@@ -2335,7 +2336,7 @@ const lectureData = [
       },
       {
         "id": "B9",
-        "q": "Parkovací stání musí být navržena a provedena…",
+        "q": "Jaké je základní pravidlo pro umístění parkovacích stání podle § 7 odst. 2 vyhlášky?",
         "a": [
           "jako součást stavby, a to jako provozně neoddělitelná část stavby nebo na pozemku stavby, pokud tomu nebrání omezení vyplývající ze stanovených ochranných opatření podle jiného právního předpisu (např. lázeňského zákona)",
           "výhradně na vzdáleném veřejném parkovišti",
@@ -2520,7 +2521,7 @@ const lectureData = [
         "title": "Denní světlo, proslunění a stínění",
         "intro": "Denní osvětlení a proslunění nejsou synonyma. První se týká přístupu denního světla, druhé přímých slunečních paprsků.",
         "paragraphs": [
-          "Vyhláška stanoví proslunění pobytových místností ve stavbách sociálních služeb a heren mateřských škol v uvedeném rozsahu. Nejde o všeobecnou povinnost proslunit každou místnost každé budovy.",
+          "Vyhláška stanoví proslunění pobytových místností ve stavbách sociálních služeb a heren mateřských škol, s výjimkou zázemí lesní mateřské školy a výdejny lesní mateřské školy. Nejde o všeobecnou povinnost proslunit každou místnost každé budovy.",
           "Při nové výstavbě se řeší i dopad na denní podmínky ve stávající sousední budově. Zkoušková otázka B25 výslovně uvádí výjimku pro pobytovou místnost ve stavbě pro bydlení a byt v podzemním podlaží. U stavební proluky stanoví § 20 odst. 5 samostatné porovnání se souvislou zástavbou.",
           "Příloha 4 vyhlášky konkretizuje odstupový úhel stínění 45°. Názorně lze princip vysvětlit výškovým rozdílem a vodorovnou vzdáleností; skutečné normové posouzení ale vyžaduje správnou geometrii a referenční body podle přílohy."
         ],
@@ -2639,7 +2640,7 @@ const lectureData = [
       },
       {
         "id": "B41",
-        "q": "Světlá výška obytné místnosti nebo pobytové místnosti stavby pro bydlení…",
+        "q": "Jaký je základní požadavek na světlou výšku obytné místnosti stavby pro bydlení mimo podkroví (včetně přípustného snížení)?",
         "a": [
           "musí být minimálně 2,5 m. Světlá výška může být snížena až na 2,2 m, nejvýše nad polovinou podlahové plochy obytné místnosti",
           "musí být vždy minimálně 2,0 m",
@@ -2652,7 +2653,7 @@ const lectureData = [
       },
       {
         "id": "B24",
-        "q": "Pobytové místnosti ve stavbě pro sociální služby a herna mateřské školy…",
+        "q": "Pobytové místnosti ve stavbě pro sociální služby a herna mateřské školy (s výjimkou zázemí lesní mateřské školy a výdejny lesní mateřské školy)…",
         "a": [
           "musí být navrženy a provedeny tak, aby bylo zajištěno jejich proslunění",
           "nemusí splňovat žádný požadavek na proslunění",
@@ -2871,7 +2872,7 @@ const lectureData = [
       },
       {
         "id": "B31",
-        "q": "Kolik procent ubytovacích jednotek musí minimálně splňovat požadavky bytu zvláštního určení pro osoby s těžkým pohybovým postižením ve vymezených ubytovacích zařízeních pro více než 20 osob?",
+        "q": "Kolik procent ubytovacích jednotek musí minimálně splňovat požadavky na byt zvláštního určení pro osoby s těžkým pohybovým postižením v turistickém ubytovacím zařízení pro více než 20 hostů?",
         "a": [
           "5 %",
           "1 %",
@@ -2897,7 +2898,7 @@ const lectureData = [
       },
       {
         "id": "B39",
-        "q": "Pro hlediště a posluchárny, které jsou součástí stavby,…",
+        "q": "Co stanoví vyhláška pro hlediště a posluchárny, které jsou součástí stavby?",
         "a": [
           "vyhláška o požadavcích na výstavbu stanoví minimální počet míst pro osoby na vozíku",
           "vyhláška nestanoví žádná vyhrazená místa pro osoby na vozíku",
