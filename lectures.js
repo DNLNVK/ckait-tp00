@@ -86,7 +86,7 @@ const lectureData = [
         "intro": "Stavební právo se netýká pouze novostaveb. Stejně důležité je rozlišit, co se děje s již existujícím objektem.",
         "paragraphs": [
           "Podle okolností zahrnuje pojem stavba také její část nebo změnu dokončené stavby. Pro pochopení otázky A12 je důležité rozlišit nástavbu a stavební úpravu: nástavbou se stavba zvyšuje, zatímco při stavební úpravě se zachovává vnější půdorysné a výškové ohraničení. Přístavba půdorysně rozšiřuje stavbu a je s ní provozně propojena.",
-          "Změnou dokončené stavby není pouze fyzická stavební činnost. Zkušební otázka A11 zahrnuje také změnu v užívání. Je proto nutné posuzovat jak fyzický zásah do stavby, tak její budoucí funkci."
+          "Změna v užívání podle § 6 odst. 2 zahrnuje například změnu způsobu užívání, provozního zařízení, způsobu výroby či doby trvání dočasné stavby. Změnu funkce je nutné právně posoudit i tehdy, když se fyzicky nic nestaví. Samotné snížení výšky nelze bez posouzení okolností označit za nástavbu: nástavbou se stavba zvyšuje."
         ],
         "example": "Přidání dalšího podlaží je nástavba. Přestavba vnitřních prostor bez změny vnějšího ohraničení může být stavební úpravou. Přeměna provozovny na byt může představovat změnu v užívání.",
         "key": "Nástavba = nahoru. Přístavba = do půdorysu. Stavební úprava = zachované ohraničení.",
@@ -225,10 +225,11 @@ const lectureData = [
         "intro": "Nejdůležitější rozdíl je mezi povolováním záměru a věcnými požadavky na jeho umístění a provedení.",
         "paragraphs": [
           "Drobné stavby ve smyslu zákona nevyžadují povolení. Přesto je třeba respektovat podmínky právních předpisů a požadavky na stavbu. Z absence povolení nelze odvodit, že je možné stavět libovolně.",
-          "Otázka A73 se týká změny dispozice bytu bez zásahu do nosných konstrukcí a bez ovlivnění požární bezpečnosti. V popsaném případě uvádí jako odpověď, že dokumentace pro povolení není nutná. Při skutečné realizaci je nutné ověřit i další podmínky příslušné zákonné položky.",
-          "Podle A66 se povinnost vedení stavebního deníku nebo jednoduchého záznamu vztahuje na stavby vyžadující povolení. To nevylučuje praktickou potřebu dokumentovat průběh prací."
+          "U změny dispozice bytu nestačí ověřit jen nosné konstrukce. Podle přílohy č. 1 odst. 1 písm. e) musí být zároveň zachován vzhled a způsob užívání, práce nesmí negativně ovlivnit požární bezpečnost a nesmí jít o kulturní památku. Teprve při splnění těchto podmínek jde o stavební úpravu v kategorii drobných staveb.",
+          "Podle A66 se povinnost vedení stavebního deníku nebo jednoduchého záznamu vztahuje na stavby vyžadující povolení. To nevylučuje praktickou potřebu dokumentovat průběh prací.",
+          "Další konkrétní příklad z přílohy č. 1: doplňkový zahradní sklad na pozemku rodinného domu může být drobnou stavbou, pokud nepřesáhne 40 m² zastavěné plochy, 5 m výšky, jedno nadzemní podlaží a podsklepení do 3 m, souvisí s bydlením, neslouží podnikání, je nejméně 2 m od hranic pozemků a po jeho umístění zůstane alespoň 50 % plochy pozemku schopné vsakovat dešťovou vodu. Jde o souběžné podmínky, nikoli o výběr jedné z nich. Samostatně se posuzuje soulad s dalšími předpisy a územním plánem."
         ],
-        "example": "Při zamýšlené úpravě bytu si před zahájením ověř, zda se nezasahuje do nosného systému a zda úprava nezmění požární bezpečnost. Nelze rozhodovat jen podle toho, že příčka působí nenápadně.",
+        "example": "Modelový případ: V běžném bytovém domě, který není kulturní památkou, se přesune nenosná vnitřní příčka. Způsob užívání i vzhled domu zůstává stejný; posouzení potvrdilo, že úprava nemá negativní dopad na požární bezpečnost. Taková úprava splňuje uvedené podmínky drobné stavby a nevyžaduje povolení. Pokud by například příčka byla nosná nebo požárně dělicí a úprava narušila její požární funkci, tento závěr už nelze automaticky použít.",
         "key": "Povolení je procesní požadavek; bezpečné a zákonné provedení je jiná otázka.",
         "ids": [
           "A66",
@@ -252,7 +253,8 @@ const lectureData = [
         "paragraphs": [
           "Otázka A71 stanoví, že dokumentaci pro povolení jednoduché stavby rodinného domu zpracovává projektant. Otázka A74 naopak uvádí příklad jednoduché garáže do 5 m výšky s jedním nadzemním podlažím a podsklepením nejvýše do hloubky 3 m, kde může dokumentaci zpracovat i osoba s předepsaným vzděláním a případnou praxí dle zákona.",
           "Rozdíl se projevuje i v dokumentaci pro provádění stavby. A75 uvádí, že pro rodinný dům je potřeba dokumentace pro provádění stavby. U garáže popsané v A76 není povinná. Nemíchej dokumentaci pro povolení a dokumentaci pro provádění: první slouží k posouzení záměru, druhá k podrobnému provedení.",
-          "Při skutečném zařazování garáže je nutné ověřit všechny zákonné podmínky, nikoli pouze vybrané rozměry ze zkušební otázky."
+          "Při skutečném zařazování garáže je nutné ověřit všechny zákonné podmínky, nikoli pouze vybrané rozměry ze zkušební otázky.",
+          "Důležitý detail: garáže jsou z kategorie drobných staveb výslovně vyloučeny (příloha č. 1 odst. 2 písm. c). Nepoužívej tedy na garáž automaticky limit 40 m² platný pro některé jiné doplňkové objekty."
         ],
         "example": "Dva stavebníci plánují garáž a rodinný dům. I když obě stavby patří mezi jednoduché, nelze jim automaticky předepsat stejný rozsah dokumentace ani stejné požadavky na jejího zpracovatele.",
         "key": "Jednoduchá stavba je kategorie, nikoli univerzální výjimka.",
@@ -281,7 +283,7 @@ const lectureData = [
         "paragraphs": [
           "Podle A53 zákon umožňuje u vymezených drobných a jednoduchých staveb svépomoc. Není to univerzální povolení k provádění jakékoli stavby bez odborné osoby.",
           "Stavební podnikatel musí podle A54 zajistit odborné vedení provádění nebo odstraňování stavby stavbyvedoucím. U staveb pro bydlení a jejich změn je podle A30 nutné zajistit stavbyvedoucího; pouhý stavební dozor při nástavbě rodinného domu nestačí.",
-          "Stavební dozor a stavbyvedoucí jsou odlišné role. Při určování povinností je proto třeba vedle kategorie znát i účel stavby a způsob provádění."
+          "Při svépomocném provádění zákonem vymezených staveb se zajišťuje stavební dozor, pokud stavebník není sám odborně způsobilý. U staveb pro bydlení a změn kulturních památek je nutné odborné vedení stavbyvedoucím. Zákon navíc ze svépomoci některé drobné a jednoduché stavby vylučuje (§ 159 odst. 2 a 3). Stavební dozor není totéž co stavbyvedoucí ani technický dozor stavebníka."
         ],
         "example": "Při svépomocném provádění nástavby rodinného domu není možné nahradit požadovaného stavbyvedoucího pouhým stavebním dozorem.",
         "key": "Svépomoc neznamená automaticky bez odborného vedení.",
@@ -305,9 +307,9 @@ const lectureData = [
         "title": "Vyhrazené a ostatní stavby, dokončení a užívání",
         "intro": "Zbývající dvě kategorie mají význam zejména pro určení příslušného úřadu a povinností stavebníka.",
         "paragraphs": [
-          "Vyhrazené stavby jsou výslovně vyjmenovány v příloze č. 3. Podle A70 o nich rozhoduje Dopravní a energetický stavební úřad; A56 se týká povinného dozoru projektanta u vyhrazených staveb.",
+          "Vyhrazené stavby jsou vymezeny přílohou č. 3. Otázka A70 uvádí Dopravní a energetický stavební úřad. U vyhrazených staveb se vždy zajišťuje dozor projektanta (§ 161 odst. 3). Pozor: dozor projektanta může být povinný i u staveb financovaných z veřejných prostředků, za podmínek § 161 odst. 2, nejde-li o výjimku stanovenou tímto ustanovením.",
           "Dokumentace pro provádění stavby není výhradní povinností vyhrazených staveb. A78 ji vyžaduje také u ostatních staveb a u jednoduchých staveb pro bydlení a rodinnou rekreaci.",
-          "Po dokončení následuje otázka užívání. A91 učí, že ne všechny jednoduché stavby potřebují kolaudační rozhodnutí. Zkušební odpověď zdůrazňuje jednoduché stavby pro bydlení a rodinnou rekreaci. V praxi je nutné ověřit konkrétní aktuální zákonné výjimky a příslušné podmínky."
+          "Po dokončení následuje otázka užívání. A91 učí, že ne všechny jednoduché stavby potřebují kolaudační rozhodnutí. Zkušební odpověď zdůrazňuje jednoduché stavby pro bydlení a rodinnou rekreaci. V praxi je nutné ověřit konkrétní aktuální zákonné výjimky a příslušné podmínky. Pokud povolovaná stavba kolaudační rozhodnutí nepotřebuje, její dokončení se stavebnímu úřadu neprodleně oznamuje podle § 230 odst. 3; nejde o stejný postup jako u drobné stavby bez povolení."
         ],
         "example": "Zařazení objektu určuje, na který úřad se obrátit, jaké dokumenty zajistit před zahájením stavby a jak postupovat po dokončení.",
         "key": "Povolení, prováděcí dokumentace a kolaudace jsou tři samostatné otázky.",
