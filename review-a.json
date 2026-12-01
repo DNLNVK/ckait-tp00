@@ -1,0 +1,489 @@
+{
+  "A1": [
+    "výhradně novostavba vyžadující povolení",
+    "pouze stavba a její odstranění",
+    "pouze změna využití nezastavěného území"
+  ],
+  "A2": [
+    "jakýkoli movitý předmět bez ohledu na účel a místo užívání",
+    "výhradně budova s číslem popisným",
+    "pouze stavební dílo pevně spojené se zemí"
+  ],
+  "A3": [
+    "!"
+  ],
+  "A4": [
+    "!"
+  ],
+  "A5": [
+    "trvalé, dočasné, podzemní a nadzemní",
+    "obytné, občanské, průmyslové a zemědělské",
+    "veřejné, soukromé, povolované a kolaudované"
+  ],
+  "A6": [
+    "stavba zhotovená z lehkých materiálů",
+    "stavba, kterou lze přemístit",
+    "stavba s dobou užívání omezenou pouze rozhodnutím vlastníka"
+  ],
+  "A7": [
+    "!"
+  ],
+  "A8": [
+    "jakékoli stavby stejného vlastníka bez vzájemné souvislosti",
+    "všechny stavby evidované v jednom katastrálním území",
+    "výhradně stavební objekty propojené nosnou konstrukcí"
+  ],
+  "A9": [
+    "stavba s největší zastavěnou plochou",
+    "stavba dokončená jako první",
+    "stavba s nejvyšší pořizovací cenou"
+  ],
+  "A10": [
+    "!"
+  ],
+  "A11": [
+    "Ano, změna v užívání mezi změny dokončené stavby nepatří.",
+    "Ano, pokud stavba již byla kolaudována.",
+    "Ne, zahrnuje také každou běžnou údržbu."
+  ],
+  "A12": [
+    "Ano, bez omezení výšky.",
+    "Ano, pokud se nezmění půdorys.",
+    "Ano, pokud se jedná o rodinný dům."
+  ],
+  "A13": [
+    "!"
+  ],
+  "A14": [
+    "jakýkoli pozemek ve vlastnictví stavebníka",
+    "výhradně samostatná parcela již zastavěná budovou",
+    "pozemek, který je vždy totožný s jednou parcelou"
+  ],
+  "A15": [
+    "hranice mezi stavbou a nezastavěnou částí pozemku",
+    "osa pozemní komunikace",
+    "hranice zastavěného území obce"
+  ],
+  "A16": [
+    "hranice mezi soukromým pozemkem a veřejným prostranstvím",
+    "osa ulice",
+    "hranice katastrálního území"
+  ],
+  "A17": [
+    "každý nezastavěný pozemek mimo souvislou zástavbu",
+    "mezera mezi stavbami určená výhradně k zachování zeleně",
+    "prostor uvnitř již dokončené stavby"
+  ],
+  "A18": [
+    "Ano, pokud má střechu.",
+    "Ano, pokud je pevně spojena se zemí.",
+    "Ano, pokud je evidována v katastru."
+  ],
+  "A19": [
+    "Ano, i bez ustoupení třetího podlaží.",
+    "Ano, pokud je třetí podlaží ustoupeno pouze o 0,5 m.",
+    "Ne, rodinný dům třetí nadzemní podlaží mít nikdy nemůže."
+  ],
+  "A20": [
+    "jeden",
+    "dva",
+    "čtyři"
+  ],
+  "A21": [
+    "zajištění příjezdu vozidel bez ohledu na potřeby osob",
+    "pouze možnost vstupu do veřejných budov",
+    "výhradně přizpůsobení stavby osobám na vozíku bez zohlednění dalších skupin"
+  ],
+  "A22": [
+    "6 m²",
+    "12 m²",
+    "16 m²"
+  ],
+  "A23": [
+    "8 m²",
+    "12 m²",
+    "20 m²"
+  ],
+  "A24": [
+    "!"
+  ],
+  "A25": [
+    "!"
+  ],
+  "A26": [
+    "!"
+  ],
+  "A27": [
+    "výhradně osoba, která stavbu vlastní",
+    "výhradně projektant stavby",
+    "pouze stavební podnikatel, i při svépomocné výstavbě"
+  ],
+  "A28": [
+    "kontrola stavebním úřadem v průběhu správního řízení",
+    "dozor projektanta nad souladem s projektovou dokumentací",
+    "kontrola plnění smlouvy investorem bez ohledu na způsob výstavby"
+  ],
+  "A29": [
+    "Ano, vždy.",
+    "Ne, postačí jakékoli základní vzdělání bez praxe.",
+    "Ne, postačí živnostenské oprávnění bez odborného vzdělání."
+  ],
+  "A30": [
+    "Ano, pokud je stavba prováděna svépomocí.",
+    "Ano, pokud je rodinný dům jednoduchou stavbou.",
+    "Ano, pokud nástavba nepřesáhne jedno podlaží."
+  ],
+  "A31": [
+    "každý zaměstnanec stavebního podnikatele",
+    "osoba oprávněná pouze ke zpracování rozpočtu",
+    "osoba pověřená výhradně kontrolou nákladů stavebníka"
+  ],
+  "A32": [
+    "každý absolvent stavební školy bez ohledu na oprávnění",
+    "osoba pověřená výhradně řízením stavebních prací",
+    "jakýkoli vlastník stavby"
+  ],
+  "A33": [
+    "každá osoba vlastnící stavební pozemek",
+    "výhradně autorizovaný projektant",
+    "osoba, která pouze financuje stavbu"
+  ],
+  "A34": [
+    "kontrola výhradně účetních dokladů",
+    "správní kontrola stavebního úřadu",
+    "výhradně kontrola bezpečnosti práce bez vazby na dokumentaci"
+  ],
+  "A35": [
+    "územní rozvojový plán",
+    "zásady územního rozvoje",
+    "územní studie"
+  ],
+  "A36": [
+    "regulační plán",
+    "územní studie",
+    "pasport stavby"
+  ],
+  "A37": [
+    "pouze územní plán a územní studie",
+    "pouze stavební povolení a regulační plán",
+    "pouze územní rozvojový plán a pasport stavby"
+  ],
+  "A38": [
+    "k trvalému zákazu jakékoli údržby všech staveb v obci",
+    "k automatickému odnětí vlastnického práva",
+    "k vydání kolaudačního rozhodnutí bez kontroly"
+  ],
+  "A39": [
+    "výhradně dohoda o převodu vlastnického práva",
+    "pouze jednostranné rozhodnutí stavebního úřadu",
+    "výhradně stanovení ceny za projektovou dokumentaci"
+  ],
+  "A40": [
+    "pouze technické požadavky na nosné konstrukce",
+    "pouze požadavky na vzhled fasád",
+    "pouze požadavky na vymezování pozemků"
+  ],
+  "A41": [
+    "Ano, vždy bez výjimky.",
+    "Ne, nikdy se na změny neuplatňují.",
+    "Uplatní se výhradně na změny stavby ve vlastnictví státu."
+  ],
+  "A42": [
+    "Ano, z libovolného požadavku bez zákonného omezení.",
+    "Ne, výjimky nelze povolit nikdy.",
+    "Ano, pokud s výjimkou souhlasí pouze stavebník."
+  ],
+  "A43": [
+    "všechny obce",
+    "všechny kraje",
+    "pouze hlavní město Praha"
+  ],
+  "A44": [
+    "musí být vždy přesně 2 m",
+    "musí být vždy alespoň 10 m",
+    "musí být shodné u všech kategorií staveb"
+  ],
+  "A45": [
+    "Ano, pokud je stavebník vlastníkem sousedního pozemku.",
+    "Ano, pokud dům nepřesahuje dvě podlaží.",
+    "Ano, pokud se jedná o jednoduchou stavbu."
+  ],
+  "A46": [
+    "!"
+  ],
+  "A47": [
+    "!"
+  ],
+  "A48": [
+    "!"
+  ],
+  "A49": [
+    "Ne, každou dokumentaci musí zpracovat výhradně projektant.",
+    "Ano, postačí libovolné vzdělání bez praxe.",
+    "Ano, postačí vlastnictví pozemku."
+  ],
+  "A50": [
+    "Ne, odstranění stavby nikdy není vybranou činností.",
+    "Ano, bez jakékoli výjimky.",
+    "Ano, ale pouze u drobných staveb."
+  ],
+  "A51": [
+    "Ano, vždy.",
+    "Ano, výhradně u staveb financovaných soukromě.",
+    "Ano, pokud je technický dozor vykonáván za úplatu."
+  ],
+  "A52": [
+    "!"
+  ],
+  "A53": [
+    "Ano, bez výjimky.",
+    "Ne, svépomocí lze provádět libovolnou stavbu.",
+    "Ne, svépomoc je vyhrazena pouze vyhrazeným stavbám."
+  ],
+  "A54": [
+    "Ne, pokud má stavebník dokumentaci.",
+    "Ne, odborné vedení zajišťuje vždy projektant.",
+    "Ne, pokud se stavba nefinancuje z veřejných prostředků."
+  ],
+  "A55": [
+    "Ano, bez jakékoli výjimky.",
+    "Ne, dokumentace pro provádění není povinná u žádné stavby.",
+    "Ne, tuto dokumentaci je nutné zajistit až po dokončení."
+  ],
+  "A56": [
+    "u všech drobných staveb",
+    "výhradně u jednoduchých garáží",
+    "pouze u staveb, které nevyžadují povolení"
+  ],
+  "A57": [
+    "stavební úřad",
+    "katastrální úřad",
+    "vlastník sousedního pozemku"
+  ],
+  "A58": [
+    "!"
+  ],
+  "A59": [
+    "stavební úřad",
+    "zhotovitel stavebních prací bez účasti na návrhu",
+    "dodavatel stavebních výrobků"
+  ],
+  "A60": [
+    "odpovídá vždy bez ohledu na souhlas",
+    "odpovídá, pokud stavba ještě nebyla kolaudována",
+    "odpovídá automaticky u každé stavby pro bydlení"
+  ],
+  "A61": [
+    "Ano, libovolně bez dalšího postupu.",
+    "Ano, pokud s odchylkou souhlasí pouze zhotovitel.",
+    "Ano, pokud změna nezvyšuje náklady."
+  ],
+  "A62": [
+    "projektant, který se nepodílí na provádění stavby",
+    "katastrální úřad",
+    "stavební úřad jako organizátor provozu staveniště"
+  ],
+  "A63": [
+    "pouze dodavateli materiálu",
+    "výhradně vlastníkovi sousedního pozemku",
+    "katastrálnímu úřadu"
+  ],
+  "A64": [
+    "projektant",
+    "stavební úřad",
+    "vlastník sousední stavby"
+  ],
+  "A65": [
+    "Ano, stačí souhlas stavebníka.",
+    "Ano, pokud má osoba stavební živnost.",
+    "Ano, pokud jde o jednoduchou stavbu."
+  ],
+  "A66": [
+    "musí, bez výjimky",
+    "musí, vždy formou plného stavebního deníku",
+    "nemusí u žádné stavby bez ohledu na povolení"
+  ],
+  "A67": [
+    "do kolaudace",
+    "pět let od dokončení",
+    "deset let od vydání povolení"
+  ],
+  "A68": [
+    "pouze obecní a krajské stavební úřady",
+    "pouze Ministerstvo pro místní rozvoj a katastrální úřady",
+    "pouze Ministerstvo dopravy a obecní úřady"
+  ],
+  "A69": [
+    "Ministerstvo financí, Ministerstvo kultury a Ministerstvo zdravotnictví",
+    "Ministerstvo dopravy, Ministerstvo zemědělství a Ministerstvo školství",
+    "výhradně Ministerstvo pro místní rozvoj"
+  ],
+  "A70": [
+    "katastrální úřad",
+    "obecní živnostenský úřad",
+    "výhradně obecní stavební úřad"
+  ],
+  "A71": [
+    "každý absolvent střední stavební školy bez praxe",
+    "každý stavebník",
+    "stavební podnikatel bez ohledu na kvalifikaci k projektování"
+  ],
+  "A72": [
+    "každý vlastník kulturní památky",
+    "každý stavební podnikatel bez projektantského oprávnění",
+    "osoba bez odborného vzdělání se souhlasem vlastníka"
+  ],
+  "A73": [
+    "Ano, vždy i při splnění uvedených podmínek.",
+    "Ano, pouze proto, že se jedná o byt.",
+    "Ne, protože všechny změny nosných konstrukcí jsou bez povolení."
+  ],
+  "A74": [
+    "výhradně projektant",
+    "každá osoba bez odborného vzdělání",
+    "výhradně autorizovaný zeměměřický inženýr"
+  ],
+  "A75": [
+    "Ano, vždy.",
+    "Ano, pokud se jedná o svépomoc.",
+    "Ano, pokud je stavba jednoduchá."
+  ],
+  "A76": [
+    "Ano, u každé garáže bez výjimky.",
+    "Ano, pokud má jedno nadzemní podlaží.",
+    "Ano, protože každá jednoduchá stavba vyžaduje prováděcí dokumentaci."
+  ],
+  "A77": [
+    "!"
+  ],
+  "A78": [
+    "Ano, ostatní stavby ji nepotřebují.",
+    "Ano, jednoduché stavby ji nikdy nepotřebují.",
+    "Ne, musí být zpracována i u všech drobných staveb bez výjimky."
+  ],
+  "A79": [
+    "všechny jednoduché stavby",
+    "všechny stavby prováděné svépomocí",
+    "všechny stavby na pozemku ve vlastnictví stavebníka"
+  ],
+  "A80": [
+    "Ne, výměra nemá žádný význam.",
+    "Ne, postačí výška do 1,5 m bez ohledu na výměru.",
+    "Ano, protože každá terénní úprava vyžaduje povolení."
+  ],
+  "A81": [
+    "pokud jsou všichni vlastníci téže rodiny",
+    "pokud je pozemek větší než 1 000 m²",
+    "pokud dělení navrhl stavební podnikatel"
+  ],
+  "A82": [
+    "umožňuje provést záměr bez dalšího povolení",
+    "umožňuje provést všechny stavební práce po podpisu investora",
+    "nahrazuje povolení záměru vždy u vyhrazených staveb"
+  ],
+  "A83": [
+    "výhradně obecní stavební úřady",
+    "katastrální úřady",
+    "výhradně živnostenské úřady"
+  ],
+  "A84": [
+    "pouze ústním oznámením",
+    "výhradně libovolným neformálním dopisem bez formuláře",
+    "pouze zápisem do stavebního deníku"
+  ],
+  "A85": [
+    "Ano, projektová dokumentace musí být vždy listinná.",
+    "Ano, listinná podoba je jedinou přípustnou formou.",
+    "Ano, elektronická evidence se projektové dokumentace netýká."
+  ],
+  "A86": [
+    "vždy se podává samostatně až po kolaudaci",
+    "vždy se podává samostatně před žádostí o povolení",
+    "žádost o výjimku se nahrazuje souhlasem projektanta"
+  ],
+  "A87": [
+    "vždy pouze jeden rok bez možnosti prodloužení",
+    "vždy deset let bez ohledu na zahájení stavby",
+    "bez časového omezení od právní moci"
+  ],
+  "A88": [
+    "každá změna ceny stavby",
+    "výhradně změna vlastníka stavebního pozemku",
+    "pouze změna termínu dodávky materiálu"
+  ],
+  "A89": [
+    "Ne, stačí souhlas projektanta.",
+    "Ne, změnu lze vždy provést bez povolení.",
+    "Ne, pokud se změna zaznamená pouze do stavebního deníku."
+  ],
+  "A90": [
+    "změna půdorysu a výškového rozsahu bez dalšího posouzení",
+    "každá odchylka bez ohledu na její dopady",
+    "výhradně odchylky měnící účel stavby"
+  ],
+  "A91": [
+    "Ano, všechny bez výjimky.",
+    "Ne, žádná jednoduchá stavba nevyžaduje kolaudaci.",
+    "Ano, pokud jsou financované ze soukromých prostředků."
+  ],
+  "A92": [
+    "výhradně podle norem platných v den podání žádosti o kolaudaci",
+    "výhradně podle norem platných při výběru zhotovitele",
+    "podle norem zvolených libovolně stavebníkem"
+  ],
+  "A93": [
+    "Ano, vždy bez výjimky.",
+    "Ne, nikdy se nesmí provádět.",
+    "Ano, i když ověření skutečného provedení není potřebné."
+  ],
+  "A94": [
+    "Ne, kolaudovat lze vždy jen celý záměr.",
+    "Ano, i pokud část nelze samostatně užívat.",
+    "Ano, bez ohledu na bezpečnost a zdraví."
+  ],
+  "A95": [
+    "ověřit vlastnické vztahy k pozemku",
+    "nahradit projektovou dokumentaci",
+    "stanovit konečnou cenu stavebních prací"
+  ],
+  "A96": [
+    "pokud jde o stavbu v soukromém vlastnictví",
+    "pokud není nutná žádná stavební úprava",
+    "pokud změnu navrhuje vlastník stavby"
+  ],
+  "A97": [
+    "pouze stavbu s číslem popisným",
+    "pouze budovu ve veřejném vlastnictví",
+    "každou drobnou stavbu bez ohledu na azbest"
+  ],
+  "A98": [
+    "Ano, všechny bez výjimky.",
+    "Ne, ani pokud obsahují azbest.",
+    "Ano, pouze pokud jsou zděné."
+  ],
+  "A99": [
+    "Ne, nedokončení v době platnosti povolení nikdy není důvodem.",
+    "Ne, pokud je stavba rozestavěná.",
+    "Ne, pokud bylo vydáno jakékoli povolení."
+  ],
+  "A100": [
+    "Ano, automaticky po dokončení bez žádosti.",
+    "Ne, dodatečné povolení není nikdy možné.",
+    "Ano, stačí zaplatit pokutu bez splnění podmínek."
+  ],
+  "A101": [
+    "Ne, stavbu bez povolení nelze nikdy odstranit nařízením.",
+    "Ano, každou takovou stavbu bez ohledu na zákonnost.",
+    "Ne, pokud je stavebník vlastníkem pozemku."
+  ],
+  "A102": [
+    "výhradně vlastník sousední nemovitosti",
+    "výhradně projektant, nikoli stavebník",
+    "výhradně dodavatel materiálu"
+  ],
+  "A103": [
+    "kdykoli bez existence veřejného zájmu",
+    "pouze na žádost zhotovitele",
+    "výhradně tehdy, když vlastník plánuje prodej stavby"
+  ]
+}
