@@ -5170,5 +5170,1050 @@ const lectureData = [
         "why": "Právnická osoba může být trestně odpovědná při splnění zákonných podmínek včetně přičitatelnosti. Právní opora: § 1 a násl. zákona č. 418/2011 Sb., o trestní odpovědnosti právnických osob a řízení proti nim."
       }
     ]
+  },
+  {
+    "code": "E1",
+    "title": "Druhy zakázek, finanční limity a zadávací řízení",
+    "subtitle": "Od předmětu plnění k volbě zákonného postupu",
+    "minutes": 25,
+    "topic": "E",
+    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonu č. 134/2016 Sb. (https://e-sbirka.gov.cz/sb/2016/134) a vyhlášce č. 169/2016 Sb. (https://www.zakonyprolidi.cz/cs/2016-169).",
+    "blocks": [
+      {
+        "title": "Dvě různá třídění veřejných zakázek",
+        "intro": "Před výběrem dodavatele musí zadavatel vědět, co nakupuje a jakou hodnotu má celé zamýšlené plnění. Jde o dvě různé otázky.",
+        "paragraphs": [
+          "Podle předmětu rozlišujeme dodávky, služby, stavební práce a koncese na služby či stavební práce. Dodávkou může být nákup vybavení, službou samostatná projektová činnost a stavebními pracemi realizace objektu. Pokud se projektování zadává společně se souvisejícími stavebními pracemi, zákon je zahrnuje do zakázky na stavební práce. To je princip často označovaný jako Design & Build.",
+          "Pro účely ZZVZ je stavbou funkční výsledek stavebních či montážních prací, který jako celek může plnit hospodářskou nebo technickou funkci. Definice je účelová: při zadávání je třeba uvažovat o funkčním výsledku, nikoli pouze o jednotlivých položkách rozpočtu.",
+          "Druhým tříděním je předpokládaná hodnota: zakázka malého rozsahu, podlimitní nebo nadlimitní. Zakázka na stavební práce může patřit do kteréhokoli z těchto režimů. Předmět tedy není synonymem finančního režimu."
+        ],
+        "example": "Obec objednává samostatný projekt rekonstrukce budovy, později zadává samotné stavební práce. První zakázka je typicky služba, druhá stavební práce. Pokud by zadala zpracování projektu společně s realizací, šlo by o zakázku na stavební práce se související projektovou činností. Správný finanční režim se určí zvlášť.",
+        "key": "Předmět = co se zadává. Předpokládaná hodnota = finanční režim.",
+        "ids": [
+          "E1",
+          "E2",
+          "E7",
+          "E8"
+        ],
+        "check": {
+          "q": "Je samostatné zpracování projektu automaticky zakázkou na stavební práce?",
+          "a": [
+            "Ne, zpravidla jde o službu; společné zadání se stavebními pracemi má jiný režim.",
+            "Ano, každý výkres je stavební práce.",
+            "Ano, pokud má projektant autorizaci."
+          ],
+          "correct": 0,
+          "why": "§ 14 rozlišuje samostatné služby a související projektové činnosti zadávané se stavebními pracemi."
+        },
+        "sourceNotes": []
+      },
+      {
+        "title": "Předpokládaná hodnota a malé zakázky",
+        "intro": "Finanční limity se posuzují bez DPH. Hranice není nabídková cena konkrétního dodavatele, ale předpokládaná hodnota stanovená zadavatelem.",
+        "paragraphs": [
+          "Podle § 27 jsou limity zakázky malého rozsahu (VZMR) 3 miliony Kč u dodávek a služeb a 9 milionů Kč u stavebních prací, včetně hraniční hodnoty. Tyto částky platí podle podkladu od novely účinné 3. 4. 2025. Starší hodnoty 2 a 6 milionů si s nimi nepleť.",
+          "Předpokládaná hodnota podle § 16 nezahrnuje DPH. Zohledňuje předpokládanou úplatu za plnění a související části podle zákonných pravidel. Nelze účelově rozdělit jeden funkční celek na části, aby se obešel přísnější režim.",
+          "VZMR nemusí zadavatel podle § 31 zadat v zadávacím řízení, ale musí dodržet zákonné zásady podle § 6 odst. 1 až 3; případně i interní nebo dotační pravidla. Nadlimitní hranice se liší podle druhu zakázky a zadavatele a aktualizují se zvláštním předpisem."
+        ],
+        "example": "Předpokládaná hodnota stavebních prací je 8,5 mil. Kč bez DPH. Při sazbě DPH 21 % činí cena s daní 10,285 mil. Kč. Pro limit VZMR je rozhodných 8,5 mil. Kč. Pokud je to celé relevantní plnění a nejsou dány další důvody pro jiný postup, spadá pod hranici 9 mil. Kč.",
+        "key": "3 mil. dodávky/služby, 9 mil. stavební práce; vždy bez DPH.",
+        "ids": [
+          "E3",
+          "E4"
+        ],
+        "check": {
+          "q": "Stavební zakázka má předpokládanou hodnotu přesně 9 mil. Kč bez DPH. Splňuje hodnotový limit VZMR?",
+          "a": [
+            "Ano, hranice je včetně 9 mil. Kč.",
+            "Ne, musí být nižší než 9 mil. Kč.",
+            "Rozhoduje pouze cena včetně DPH."
+          ],
+          "correct": 0,
+          "why": "§ 27 používá hodnotu rovnou nebo nižší než limit."
+        },
+        "table": {
+          "headers": [
+            "Předmět",
+            "Horní limit VZMR bez DPH"
+          ],
+          "rows": [
+            [
+              "Dodávky",
+              "3 000 000 Kč"
+            ],
+            [
+              "Služby",
+              "3 000 000 Kč"
+            ],
+            [
+              "Stavební práce",
+              "9 000 000 Kč"
+            ]
+          ],
+          "caption": "Limity podle § 27 ZZVZ, odpovídající podkladu ČKAIT V4."
+        },
+        "sourceNotes": []
+      },
+      {
+        "title": "Volba zadávacího řízení",
+        "intro": "Finanční režim pomáhá určit, které postupy jsou možné. Ne každý typ řízení lze použít libovolně.",
+        "paragraphs": [
+          "§ 3 vyjmenovává devět druhů řízení: otevřené, užší, jednací s uveřejněním, jednací bez uveřejnění, zjednodušené podlimitní, soutěžní dialog, inovační partnerství, koncesní a řízení ve zjednodušeném režimu. Každé má vlastní pravidla a podmínky použití.",
+          "V otevřeném řízení mohou dodavatelé podat nabídky na základě uveřejněného oznámení. Užší řízení nejprve pracuje se žádostmi o účast a kvalifikací; nabídku podávají vyzvaní účastníci. Jednací řízení bez uveřejnění je výjimečný režim, nikoli obecná cesta k přímé volbě firmy.",
+          "Podle § 52 písm. a) lze zjednodušené podlimitní řízení použít pro podlimitní dodávky a služby a podlimitní stavební práce s předpokládanou hodnotou nejvýše 50 mil. Kč. Částka 50 mil. není obecný nadlimitní práh pro všechny stavební zakázky."
+        ],
+        "example": "Zadavatel připravuje zakázku na stavební práce v hodnotě 32 mil. Kč bez DPH. Pokud jde o podlimitní zakázku a jsou splněny zákonné podmínky, může použít zjednodušené podlimitní řízení. U 51 mil. Kč již tento konkrétní postup podle uvedeného limitu nepřipadá v úvahu; jiné přípustné postupy se posuzují samostatně.",
+        "key": "50 mil. Kč je horní limit zjednodušeného podlimitního řízení pro stavební práce, ne obecný limit všech zakázek.",
+        "ids": [
+          "E5",
+          "E6"
+        ],
+        "check": {
+          "q": "Lze podle § 52 písm. a) použít zjednodušené podlimitní řízení na stavební práce v hodnotě 51 mil. Kč bez DPH?",
+          "a": [
+            "Ne, překračují limit 50 mil. Kč.",
+            "Ano, u každé podlimitní stavební zakázky.",
+            "Ano, pokud je zadavatelem obec."
+          ],
+          "correct": 0,
+          "why": "Podlimitní stavební práce musí splnit i zvláštní hranici 50 mil. Kč."
+        },
+        "sourceNotes": []
+      }
+    ],
+    "exam": [
+      {
+        "id": "E1",
+        "q": "Podle předmětu se veřejné zakázky dělí na…",
+        "a": [
+          "veřejné zakázky na dodávky, veřejné zakázky na služby, veřejné zakázky na stavební práce, koncese na služby a koncese na stavební práce",
+          "zakázky nadlimitní, podlimitní a malého rozsahu",
+          "zakázky otevřené, užší a zjednodušené",
+          "zakázky státní, krajské a obecní"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Předmět zakázky rozlišuje dodávky, služby, práce a koncese. Právní opora: § 2 odst. 2 zákona o zadávání veřejných zakázek."
+      },
+      {
+        "id": "E2",
+        "q": "Podle výše předpokládané hodnoty se veřejné zakázky rozlišují na…",
+        "a": [
+          "nadlimitní veřejné zakázky, podlimitní veřejné zakázky a veřejné zakázky malého rozsahu",
+          "zakázky na dodávky, služby a stavební práce",
+          "zakázky krátkodobé, střednědobé a dlouhodobé",
+          "zakázky otevřené a uzavřené"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Finanční režimy jsou nadlimitní, podlimitní a malého rozsahu. Právní opora: § 25, § 26 a § 27 zákona o zadávání veřejných zakázek."
+      },
+      {
+        "id": "E7",
+        "q": "Veřejnou zakázkou na stavební práce je též veřejná zakázka, jejímž předmětem je…",
+        "a": [
+          "poskytnutí souvisejících projektových činností, pokud jsou zadávány společně se stavebními pracemi",
+          "samostatné projektování bez souvislosti se zadávanými stavebními pracemi",
+          "výhradně dodávka movitého kancelářského vybavení",
+          "pouze provedení administrativních služeb bez vazby na stavbu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Související projektování zadávané společně s pracemi patří do stavební zakázky. Právní opora: § 14 odst. 3 písm. c) zákona o zadávání veřejných zakázek."
+      },
+      {
+        "id": "E8",
+        "q": "Stavbou se pro účely zákona č. 134/2016 Sb., o zadávání veřejných zakázek, rozumí…",
+        "a": [
+          "výsledek stavebních nebo montážních prací vytvářející jednotný celek, který je sám o sobě dostatečný k plnění hospodářské nebo technické funkce",
+          "každý samostatný stavební výrobek bez ohledu na funkci",
+          "výhradně budova s číslem popisným",
+          "pouze výsledek demolice, který neplní žádnou technickou funkci"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Definice stavby v ZZVZ vychází z funkčního výsledku prací. Právní opora: § 14 odst. 4 zákona o zadávání veřejných zakázek."
+      },
+      {
+        "id": "E3",
+        "q": "Jaké jsou nejvyšší předpokládané hodnoty zakázky malého rozsahu podle podkladu ČKAIT (bez DPH)?",
+        "a": [
+          "Dodávky a služby: 3 mil. Kč; stavební práce: 9 mil. Kč.",
+          "Dodávky a služby: 2 mil. Kč; stavební práce: 6 mil. Kč.",
+          "Dodávky a služby: 5 mil. Kč; stavební práce: 20 mil. Kč.",
+          "10 mil. Kč u všech druhů zakázek."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Limit je 3 mil. u služeb a dodávek a 9 mil. u stavebních prací, včetně. Právní opora: § 27 písm. a) a b) zákona o zadávání veřejných zakázek."
+      },
+      {
+        "id": "E4",
+        "q": "Předpokládaná hodnota veřejné zakázky:",
+        "a": [
+          "nezahrnuje DPH",
+          "vždy zahrnuje DPH",
+          "zahrnuje pouze DPH",
+          "stanoví se výhradně z ceny první faktury včetně DPH"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Předpokládaná hodnota se stanoví bez DPH. Právní opora: § 16 odst. 1 zákona o zadávání veřejných zakázek."
+      },
+      {
+        "id": "E5",
+        "q": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek, upravuje tyto druhy zadávacích řízení:",
+        "a": [
+          "otevřené řízení, užší řízení, jednací řízení s uveřejněním, jednací řízení bez uveřejnění, zjednodušené podlimitní řízení, řízení se soutěžním dialogem, řízení o inovačním partnerství, koncesní řízení a řízení pro zadání veřejné zakázky ve zjednodušeném režimu",
+          "pouze otevřené a užší řízení",
+          "pouze otevřené řízení a přímé zadání",
+          "pouze koncesní řízení a soutěž o návrh"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "§ 3 vyjmenovává devět druhů zadávacích řízení. Právní opora: § 3 zákona o zadávání veřejných zakázek."
+      },
+      {
+        "id": "E6",
+        "q": "U kterých podlimitních veřejných zakázek může zadavatel podle podkladu použít zjednodušené podlimitní řízení?",
+        "a": [
+          "U dodávek a služeb a u stavebních prací do 50 mil. Kč včetně.",
+          "U všech stavebních prací do 100 mil. Kč včetně bez dalších omezení.",
+          "Výhradně u stavebních prací malého rozsahu.",
+          "U všech nadlimitních zakázek bez omezení."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Zjednodušené podlimitní řízení má u stavebních prací strop 50 mil. Kč. Právní opora: § 52 písm. a) zákona o zadávání veřejných zakázek."
+      }
+    ]
+  },
+  {
+    "code": "E2",
+    "title": "Dokumentace, soupis prací a hodnocení dodavatelů",
+    "subtitle": "Jak připravit porovnatelné nabídky a vybrat kvalitní plnění",
+    "minutes": 25,
+    "topic": "E",
+    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonu č. 134/2016 Sb. (https://e-sbirka.gov.cz/sb/2016/134) a vyhlášce č. 169/2016 Sb. (https://www.zakonyprolidi.cz/cs/2016-169).",
+    "blocks": [
+      {
+        "title": "Projekt a soupis prací musí tvořit celek",
+        "intro": "Rozpočet nemá nahrazovat projekt a projekt nemá ponechat rozsah prací na odhadu uchazečů. Oba podklady se musí vzájemně doplňovat.",
+        "paragraphs": [
+          "§ 92 stanoví, že technické podmínky se považují za dostatečně podrobné, obsahují-li dokumentaci a soupis prací s výkazem výměr v rozsahu vyhlášky č. 169/2016 Sb. Tyto podklady mohou být částečně či zcela nahrazeny požadavky na výkon nebo funkci. Proto formulace E9 a E11 nesmí vyvolat dojem, že výkaz výměr je bezvýjimečně jedinou možností.",
+          "Dokumentace podle § 2 vyhlášky rozsahem odpovídá příslušné dokumentaci pro provádění stavby, dopravní stavby nebo bouracích prací. Vymezuje konstrukce, materiály, technologii, dispozici, provoz a požadovanou kvalitu tak, aby bylo možné určit předmět zakázky a sestavit položky.",
+          "Soupis prací je strukturovaný seznam předpokládaných prací, dodávek a služeb navazujících na projekt. Výkaz výměr dokládá výpočet množství. U položky je důležité vědět, co její cena zahrnuje, v jaké měrné jednotce se oceňuje a z jakého výkresu množství vychází."
+        ],
+        "example": "Projekt obsahuje nenosnou příčku délky 5 m a výšky 3 m, bez otvorů. Zjednodušená plocha je 15 m². Soupis může obsahovat položku příčky s množstvím 15 m², jsou-li jasné skladba a rozsah položky. Pokud jedna firma počítá pouze zdivo a jiná i povrchové úpravy, nabídky nejsou přímo porovnatelné; proto musí být rozsah jednoznačný.",
+        "key": "Projekt určuje co; soupis popisuje položky; výkaz výměr dokládá kolik.",
+        "ids": [
+          "E9",
+          "E10",
+          "E11",
+          "E12"
+        ],
+        "check": {
+          "q": "Co je účelem výkazu výměr ve vazbě na soupis prací?",
+          "a": [
+            "Doložit výpočet množství položek podle zadávacích podkladů.",
+            "Nahradit všechny technické výkresy bez dalších požadavků.",
+            "Určit seznam uchazečů."
+          ],
+          "correct": 0,
+          "why": "Soupis a výkaz výměr navazují na dokumentaci podle vyhlášky č. 169/2016 Sb."
+        },
+        "table": {
+          "headers": [
+            "Podklad",
+            "Modelový obsah"
+          ],
+          "rows": [
+            [
+              "Výkres",
+              "Příčka délky 5 m, výška 3 m"
+            ],
+            [
+              "Specifikace",
+              "Skladba, jakost a rozsah práce"
+            ],
+            [
+              "Výkaz výměr",
+              "5 × 3 = 15 m²"
+            ],
+            [
+              "Soupis prací",
+              "Položka, měrná jednotka, množství"
+            ]
+          ],
+          "caption": "Zjednodušený model bez otvorů; skutečné měření se řídí pravidly položky."
+        },
+        "sourceNotes": [
+          "E9: formulace zpřesněna; původní otázka ČKAIT zůstává v přehledu zdrojů.",
+          "E11: formulace zpřesněna; původní otázka ČKAIT zůstává v přehledu zdrojů."
+        ]
+      },
+      {
+        "title": "Kvalifikace není hodnocení nabídky",
+        "intro": "Nejdříve se ověřuje schopnost splnit zakázku, potom se porovnávají nabídky podle stanovených kritérií. Tyto dvě úlohy nelze zaměňovat.",
+        "paragraphs": [
+          "V nadlimitním režimu zadavatel požaduje základní způsobilost podle § 74 a profesní způsobilost podle § 77 odst. 1. Další profesní způsobilost, ekonomickou a technickou kvalifikaci může požadovat v zákonném rozsahu. Ekonomická a technická kvalifikace tedy nejsou povinně vyžadovány v každé zakázce.",
+          "Základní způsobilost se týká např. zákonem určených překážek a dluhů. Profesní způsobilost prokazuje např. příslušný zápis a podle požadavků oprávnění k podnikání či odborné způsobilosti. Technická kvalifikace může zahrnovat reference a odborné osoby; ekonomická např. přiměřeně požadovaný obrat.",
+          "Kritéria kvality mohou podle § 116 zahrnovat organizaci, kvalifikaci či zkušenost osob přímo zapojených do plnění, pokud mají významný dopad na jeho kvalitu. U nadlimitních služeb architektů a projektantů nesmí být podle § 114 odst. 3 ekonomická výhodnost stanovena pouze nejnižší nabídkovou cenou. Kritéria musí být předem jasná a související s předmětem zakázky."
+        ],
+        "example": "Zadavatel vybírá projektanta. Nejprve ověřuje povinné doklady a požadovanou zkušenost. Poté hodnotí cenu a předem definovanou kvalitu konkrétního projektového týmu. V modelovém příkladu mají cena a kvalita váhu 60/40; nejde o zákonem předepsaný poměr. Zakázku nelze hodnotit pouze nejnižší cenou, spadá-li do uvedeného režimu služeb projektantů.",
+        "key": "Kvalifikace = způsobilost plnit; hodnocení = porovnání nabídek.",
+        "ids": [
+          "E13",
+          "E14",
+          "E15"
+        ],
+        "check": {
+          "q": "Musí zadavatel u každé nadlimitní zakázky vyžadovat ekonomickou i technickou kvalifikaci?",
+          "a": [
+            "Ne, tyto požadavky stanovuje v zákonném rozsahu; základní a povinná profesní způsobilost se posuzují zvlášť.",
+            "Ano, vždy všechny bez výjimky.",
+            "Ne, kvalifikace nikdy není potřebná."
+          ],
+          "correct": 0,
+          "why": "§ 73 rozlišuje povinné a fakultativní požadavky."
+        },
+        "sourceNotes": [
+          "E13: formulace zpřesněna; původní otázka ČKAIT zůstává v přehledu zdrojů."
+        ]
+      }
+    ],
+    "exam": [
+      {
+        "id": "E9",
+        "q": "Jak lze podle § 92 ZZVZ vymezit technické podmínky zakázky na stavební práce, jejíž součástí není projektování?",
+        "a": [
+          "Dokumentací a soupisem prací s výkazem výměr, případně jejich částečným či úplným nahrazením požadavky na výkon nebo funkci.",
+          "Pouze celkovou cenou bez popisu plnění.",
+          "Výhradně harmonogramem bez technických požadavků.",
+          "Pouze územním plánem."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "§ 92 připouští dokumentaci a soupis i jejich nahrazení funkčními nebo výkonovými požadavky. Právní opora: § 92 odst. 1 a 2 zákona o zadávání veřejných zakázek."
+      },
+      {
+        "id": "E10",
+        "q": "Dokumentace pro zadání stavebních prací (jejichž předmětem není též související projektová činnost) určuje…",
+        "a": [
+          "stavbu v technických, ekonomických a architektonických podrobnostech, které jednoznačně vymezují předmět veřejné zakázky, jeho hmotové, materiálové, stavebně-technické, technologické, dispoziční a provozní vlastnosti, vzhled a jakost, a umožňuje vyhotovit soupis stavebních prací, dodávek a služeb s výkazem výměr",
+          "pouze obchodní podmínky bez vymezení stavby",
+          "pouze termín dokončení bez technických požadavků",
+          "výhradně vzhled fasády bez dalších parametrů plnění"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Dokumentace musí vymezit předmět a umožnit sestavení soupisu. Právní opora: § 2 odst. 2 vyhlášky č. 169/2016 Sb.."
+      },
+      {
+        "id": "E11",
+        "q": "Jakému rozsahu odpovídá dokumentace pro zadání stavebních prací podle § 2 odst. 1 vyhlášky č. 169/2016 Sb., pokud je zvolen tento způsob vymezení?",
+        "a": [
+          "projektové dokumentaci pro provádění stavby nebo projektové dokumentaci pro provádění dopravní stavby nebo dokumentaci bouracích prací, a to podle vyhlášky o dokumentaci staveb nebo vyhlášky o rozsahu a obsahu projektové dokumentace dopravních staveb",
+          "pouze územní studii",
+          "pouze pasport již existující stavby",
+          "výhradně situační výkres bez dalších podrobností"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Při dokumentačním způsobu vymezení se používá rozsah příslušné prováděcí nebo bourací dokumentace. Právní opora: § 2 odst. 1 vyhlášky č. 169/2016 Sb.."
+      },
+      {
+        "id": "E12",
+        "q": "Soupis stavebních prací, dodávek a služeb u veřejné zakázky na stavební práce stanoví…",
+        "a": [
+          "v přímé návaznosti na dokumentaci pro zadání stavebních prací podrobný popis všech předpokládaných stavebních prací, dodávek nebo služeb, které jsou předmětem veřejné zakázky na stavební práce",
+          "pouze seznam potenciálních uchazečů",
+          "pouze celkovou předpokládanou cenu bez položek",
+          "výhradně harmonogram bez popisu prací"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Soupis podrobně popisuje práce, dodávky a služby v návaznosti na dokumentaci. Právní opora: § 3 vyhlášky č. 169/2016 Sb.."
+      },
+      {
+        "id": "E13",
+        "q": "Které druhy způsobilosti a kvalifikace se u nadlimitní zakázky prokazují v rozsahu vyžadovaném zákonem a zadavatelem?",
+        "a": [
+          "Základní a profesní způsobilost a případně požadovaná ekonomická a technická kvalifikace.",
+          "Pouze základní způsobilost bez ohledu na další podmínky.",
+          "Pouze technická kvalifikace.",
+          "Pouze nejnižší nabídková cena."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Povinná základní a profesní způsobilost se liší od dalších požadavků, které zadavatel může stanovit. Právní opora: § 73 odst. 1, odst. 2 a odst. 3 zákona o zadávání veřejných zakázek."
+      },
+      {
+        "id": "E14",
+        "q": "Při hodnocení nabídek u nadlimitních veřejných zakázek na služby architektů a projektantů…",
+        "a": [
+          "nesmí být ekonomická výhodnost stanovena pouze na základě nejnižší nabídkové ceny",
+          "musí být jediným kritériem nejnižší nabídková cena",
+          "smí být hodnocena výhradně nejnižší cena",
+          "nesmí se hodnotit kvalita nabídky"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Nadlimitní služby architektů a projektantů nelze hodnotit pouze nejnižší cenou. Právní opora: § 114 odst. 3 písm. b) zákona o zadávání veřejných zakázek."
+      },
+      {
+        "id": "E15",
+        "q": "Při hodnocení ekonomické výhodnosti nabídek podle kvality mohou být hodnotícím kritériem mj.",
+        "a": [
+          "organizace, kvalifikace nebo zkušenost osob, které se mají přímo podílet na plnění veřejné zakázky, pokud má kvalita těchto osob významný dopad na úroveň plnění",
+          "výhradně barva loga dodavatele",
+          "pouze sídlo dodavatele bez vztahu ke kvalitě plnění",
+          "pouze pořadí doručení nabídek bez ohledu na kvalitu"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Zkušenosti konkrétních osob lze hodnotit, pokud významně ovlivňují kvalitu plnění. Právní opora: § 116 odst. 2 písm. e) zákona o zadávání veřejných zakázek."
+      }
+    ]
+  },
+  {
+    "code": "E3",
+    "title": "Soutěž o návrh a koncese",
+    "subtitle": "Když zadavatel hledá nejlepší řešení nebo přenáší provozní riziko",
+    "minutes": 15,
+    "topic": "E",
+    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonu č. 134/2016 Sb. (https://e-sbirka.gov.cz/sb/2016/134) a vyhlášce č. 169/2016 Sb. (https://www.zakonyprolidi.cz/cs/2016-169).",
+    "blocks": [
+      {
+        "title": "Soutěž o návrh není běžná soutěž na cenu stavby",
+        "intro": "Někdy zadavatel ještě neví, jak má budoucí stavba vypadat. Potřebuje nejprve získat kvalitní návrh.",
+        "paragraphs": [
+          "Soutěž o návrh podle § 143 směřuje k získání plánu nebo projektu, například v architektuře, územním plánování nebo technických službách. Porovnává návrhy podle předem stanovených pravidel, nikoli pouze nabídkové ceny následné stavby.",
+          "Otevřená soutěž umožňuje účast v souladu s uveřejněnými podmínkami. Užší soutěž pracuje s předběžným výběrem účastníků. Zákon upravuje podmínky obou postupů v § 145 a 146.",
+          "Výsledek soutěže nemusí sám o sobě představovat uzavřenou smlouvu na realizaci stavby. Případná navazující zakázka na projektové služby musí respektovat zákonné podmínky a pravidla soutěže."
+        ],
+        "example": "Město chce navrhnout novou knihovnu. V soutěži posuzuje různé dispoziční a urbanistické návrhy, provozní řešení a kvalitu architektury. Tím ještě nevybírá stavební firmu na realizaci knihovny.",
+        "key": "Soutěž o návrh = získání návrhu; otevřená nebo užší.",
+        "ids": [
+          "E16",
+          "E17"
+        ],
+        "check": {
+          "q": "Jaké dva druhy soutěže o návrh rozlišuje ZZVZ?",
+          "a": [
+            "Otevřenou a užší.",
+            "Nadlimitní a malého rozsahu.",
+            "Koncesní a jednací."
+          ],
+          "correct": 0,
+          "why": "§ 145 a 146 upravují otevřenou a užší soutěž."
+        },
+        "sourceNotes": []
+      },
+      {
+        "title": "Koncese a provozní riziko",
+        "intro": "Koncese se pozná podle struktury protiplnění a přenosu skutečného provozního rizika, nikoli podle názvu smlouvy.",
+        "paragraphs": [
+          "U koncese na stavební práce dodavatel provede stavbu a protiplnění spočívá v právu získávat užitky z jejího provozu, případně v tomto právu spolu s platbou. Současně na něj přechází provozní riziko podle § 174.",
+          "Provozní riziko znamená skutečné vystavení nejistotám trhu, kdy návratnost investice nebo nákladů za běžných provozních podmínek není zaručena. Nestačí běžné riziko, že zhotovitel špatně odhadne cenu materiálu při klasické smlouvě o dílo.",
+          "Ne každý dlouhodobý provoz veřejné stavby je koncesí. Je nutné posoudit, kdo nese příslušné provozní riziko, jak vznikají příjmy a jaké záruky poskytuje zadavatel."
+        ],
+        "example": "Dodavatel vybuduje parkovací dům a získá právo po určitou dobu vybírat parkovné. Pokud skutečně nese relevantní provozní riziko poptávky, může jít o koncesi. Jestliže by zadavatel bez ohledu na využití garantoval plnou návratnost a fakticky nepřenesl provozní riziko, samotné právo vybírat parkovné k závěru o koncesi nestačí.",
+        "key": "Koncese = právo čerpat provozní užitky (případně s platbou) + přenos provozního rizika.",
+        "ids": [
+          "E18"
+        ],
+        "check": {
+          "q": "Je každá smlouva na stavbu s následným provozem automaticky koncesí?",
+          "a": [
+            "Ne, musí splňovat i podmínky protiplnění a přenosu provozního rizika.",
+            "Ano, délka provozu je jediným kritériem.",
+            "Ano, pokud dodavatel stavbu také uklízí."
+          ],
+          "correct": 0,
+          "why": "Rozhodující znaky koncese stanoví § 174."
+        },
+        "sourceNotes": []
+      }
+    ],
+    "exam": [
+      {
+        "id": "E16",
+        "q": "Soutěží o návrh se rozumí postup zadavatele…",
+        "a": [
+          "směřující k získání návrhu, kterým je zejména plán nebo projekt v oblasti územního plánování nebo architektonických, stavebních, technických a inspekčních služeb",
+          "směřující výhradně k získání kupní ceny pozemku",
+          "směřující k vydání stavebního povolení",
+          "směřující pouze k výběru nejlevnějšího dodavatele stavebních prací"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Soutěž o návrh směřuje k získání odborného návrhu. Právní opora: § 143 odst. 1 zákona o zadávání veřejných zakázek."
+      },
+      {
+        "id": "E17",
+        "q": "Podle způsobu zadávání se soutěž o návrh člení na…",
+        "a": [
+          "otevřenou soutěž o návrh a užší soutěž o návrh",
+          "nadlimitní, podlimitní a malého rozsahu",
+          "jednací a koncesní",
+          "přímou a zjednodušenou soutěž"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Zákon rozlišuje otevřenou a užší soutěž. Právní opora: § 145 a 146 zákona o zadávání veřejných zakázek."
+      },
+      {
+        "id": "E18",
+        "q": "Za koncesi na stavební práce se považuje…",
+        "a": [
+          "uzavření úplatné smlouvy, kterou zadavatel zadá provedení stavebních prací dodavateli, přičemž protiplnění spočívá v právu na braní užitků vyplývajících z provozování provedené stavby, která je výsledkem poskytnutých stavebních prací, nebo v tomto právu společně s platbou, a to s podmínkou přenosu provozního rizika spojeného s braním užitků vyplývajících z provozování stavby na dodavatele",
+          "běžnou smlouvu s pevnou cenou bez přenosu provozního rizika",
+          "bezúplatnou smlouvu o darování dokončené stavby",
+          "smlouvu výhradně o koupi materiálu bez provedení stavebních prací"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Koncese vyžaduje příslušné protiplnění a přenos provozního rizika. Právní opora: § 174 odst. 2 písm. a) a b) zákona o zadávání veřejných zakázek."
+      }
+    ]
+  },
+  {
+    "code": "F1",
+    "title": "Živnostenské oprávnění a druhy živností",
+    "subtitle": "Podnikání, odborná způsobilost a vznik oprávnění",
+    "minutes": 25,
+    "topic": "F",
+    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonu č. 455/1991 Sb. (https://e-sbirka.gov.cz/sb/1991/455) a nařízení vlády č. 278/2008 Sb. (https://www.zakonyprolidi.cz/cs/2008-278).",
+    "blocks": [
+      {
+        "title": "Co je živnost a jaké podmínky musí podnikatel splnit",
+        "intro": "Ne každá odborná činnost je živností. Pro její správné právní zařazení je nutné posoudit skutečný obsah a způsob výkonu.",
+        "paragraphs": [
+          "Živnost je soustavná samostatná činnost vlastním jménem, na vlastní odpovědnost, za účelem zisku a za zákonných podmínek. Soustavnost neznamená nutně každodenní výkon; důležitý je charakter činnosti. Zaměstnanec pracující jménem zaměstnavatele tím sám živnost neprovozuje.",
+          "Všeobecné podmínky fyzické osoby jsou plná svéprávnost a bezúhonnost. Zákon umožňuje nahradit plnou svéprávnost nezletilého soudním přivolením k souhlasu zákonného zástupce. Zvláštní podmínky znamenají odbornou nebo jinou způsobilost tam, kde ji vyžaduje zákon nebo zvláštní předpis.",
+          "Některé činnosti jsou ze živnostenského režimu zákonem vyňaty (§ 3). Vztah k autorizaci je třeba posuzovat podle skutečné formy výkonu; samotná autorizace neznamená, že je každá činnost automaticky živností, ani že volná živnost nahrazuje autorizaci."
+        ],
+        "example": "Zaměstnanec stavební firmy dostává mzdu za odbornou práci. Pokud začne vedle zaměstnání samostatně nabízet služby vlastním jménem za odměnu, musí ověřit, zda jde o živnost a jaké oprávnění nebo zvláštní podmínky potřebuje. Nelze automaticky využít oprávnění zaměstnavatele.",
+        "key": "Všeobecné podmínky: svéprávnost a bezúhonnost. Zvláštní podmínky: vyžadovaná odborná či jiná způsobilost.",
+        "ids": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "check": {
+          "q": "Vyžaduje živnost volná prokázání zvláštní odborné způsobilosti podle živnostenského zákona?",
+          "a": [
+            "Ne, ale musí být splněny všeobecné podmínky a případné požadavky jiných předpisů.",
+            "Ano, vždy vysokoškolský diplom.",
+            "Ne, ani všeobecné podmínky se nevyžadují."
+          ],
+          "correct": 0,
+          "why": "§ 6 a 7 odlišují všeobecné a zvláštní podmínky."
+        },
+        "sourceNotes": []
+      },
+      {
+        "title": "Ohlašovací a koncesované živnosti",
+        "intro": "Druh živnosti určuje, zda se oprávnění získává ohlášením, nebo rozhodnutím o udělení koncese.",
+        "paragraphs": [
+          "Ohlašovací živnosti se dělí na řemeslné, vázané a volnou. U řemeslných a vázaných se prokazuje odpovídající způsobilost. U volné se odborná ani jiná zvláštní způsobilost podle živnostenského zákona neprokazuje; nadále platí všeobecné podmínky.",
+          "U vázaných živností stanoví požadavky příloha č. 2 nebo jí uvedený zvláštní předpis. Zákon upravuje také možnost prokázat odbornou kvalifikaci uznáním kvalifikace. Každou konkrétní živnost je nutné vyhledat podle jejího názvu a skutečného obsahu, nikoliv pouze podle oboru vzdělání.",
+          "Oprávnění u ohlašovací živnosti vzniká zásadně dnem řádného ohlášení při splnění podmínek; u koncese právní mocí rozhodnutí. Zvláštní pravidla platí např. při zápisu některých osob do rejstříku podle § 10 odst. 5. Oprávnění se prokazuje výpisem ze živnostenského rejstříku, nikoli starým názvem živnostenský list nebo samotným IČO."
+        ],
+        "example": "Zájemce o vázanou stavební živnost předloží doklady požadované přílohou č. 2. Pokud splní podmínky a řádně ji ohlásí, obecně nemusí čekat na rozhodnutí o koncesi. U koncesované živnosti by naopak bylo nutné vyčkat právní moci příslušného rozhodnutí.",
+        "key": "Ohlašovací = řádné ohlášení; koncesovaná = právní moc koncese; doklad = výpis z rejstříku.",
+        "ids": [
+          "F4",
+          "F5",
+          "F15",
+          "F16"
+        ],
+        "check": {
+          "q": "Kterým dokladem se podle § 10 odst. 3 prokazuje živnostenské oprávnění?",
+          "a": [
+            "Výpisem ze živnostenského rejstříku.",
+            "Výpisem z katastru nemovitostí.",
+            "Pouze přiděleným IČO."
+          ],
+          "correct": 0,
+          "why": "Zákon stanoví výpis ze živnostenského rejstříku."
+        },
+        "table": {
+          "headers": [
+            "Druh živnosti",
+            "Základní způsob získání"
+          ],
+          "rows": [
+            [
+              "Řemeslná",
+              "Ohlášení + odborná způsobilost"
+            ],
+            [
+              "Vázaná",
+              "Ohlášení + způsobilost dle přílohy 2"
+            ],
+            [
+              "Volná",
+              "Ohlášení, bez zvláštní způsobilosti podle ŽZ"
+            ],
+            [
+              "Koncesovaná",
+              "Pravomocné rozhodnutí o koncesi"
+            ]
+          ],
+          "caption": "Základní přehled; vždy je třeba splnit ostatní podmínky a případná zvláštní pravidla."
+        },
+        "sourceNotes": []
+      }
+    ],
+    "exam": [
+      {
+        "id": "F1",
+        "q": "Živností je…",
+        "a": [
+          "soustavná činnost provozovaná samostatně, vlastním jménem, na vlastní odpovědnost, za účelem dosažení zisku a za podmínek stanovených živnostenským zákonem",
+          "každá jednorázová soukromá činnost bez podnikatelského účelu",
+          "výhradně činnost vykonávaná v pracovním poměru jménem zaměstnavatele",
+          "každá činnost bez ohledu na podmínky zákona"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Živnost je samostatná soustavná výdělečná činnost v zákonném režimu. Právní opora: § 2 živnostenského zákona."
+      },
+      {
+        "id": "F2",
+        "q": "Všeobecné podmínky provozování živnosti fyzickými osobami jsou…",
+        "a": [
+          "plná svéprávnost, kterou lze nahradit přivolením soudu k souhlasu zákonného zástupce nezletilého k samostatnému provozování podnikatelské činnosti, a bezúhonnost",
+          "vlastnictví nemovitosti a trvalý pracovní poměr",
+          "pouze odborné vzdělání bez požadavku bezúhonnosti",
+          "pouze občanství České republiky"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Všeobecné podmínky jsou svéprávnost a bezúhonnost s uvedenou možností soudního přivolení. Právní opora: § 6 odst. 1 živnostenského zákona."
+      },
+      {
+        "id": "F3",
+        "q": "Zvláštní podmínky provozování živnosti jsou…",
+        "a": [
+          "odborná nebo jiná způsobilost, pokud je živnostenský zákon nebo zvláštní předpisy vyžadují",
+          "pouze plná svéprávnost a bezúhonnost",
+          "vždy vysokoškolské vzdělání bez ohledu na druh živnosti",
+          "vlastnictví provozovny a minimálně pěti zaměstnanců"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Zvláštní způsobilost se vyžaduje podle konkrétní živnosti. Právní opora: § 7 odst. 1 živnostenského zákona."
+      },
+      {
+        "id": "F4",
+        "q": "Živnostenské oprávnění vzniká…",
+        "a": [
+          "dnem ohlášení, pokud nemá ohlášení závady a ohlašovatel splňuje podmínky stanovené živnostenským zákonem, dnem nabytí právní moci rozhodnutí o udělení koncese, případně dnem zápisu do obchodního nebo obdobného rejstříku",
+          "vždy až po uplynutí jednoho roku od ohlášení",
+          "automaticky uzavřením první zakázky bez ohlášení či koncese",
+          "vždy dnem získání identifikačního čísla bez dalších podmínek"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Okamžik vzniku závisí na ohlašovacím či koncesovaném režimu a případných zvláštnostech zápisu. Právní opora: § 10 odst. 1 a 5 živnostenského zákona."
+      },
+      {
+        "id": "F5",
+        "q": "Živnostenské oprávnění se prokazuje…",
+        "a": [
+          "výpisem ze živnostenského rejstříku",
+          "výpisem z katastru nemovitostí",
+          "dokladem o zaplacení daně z příjmů",
+          "výhradně občanským průkazem podnikatele"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Oprávnění se prokazuje výpisem ze živnostenského rejstříku. Právní opora: § 10 odst. 3 živnostenského zákona."
+      },
+      {
+        "id": "F15",
+        "q": "Odborná způsobilost pro vázané živnosti…",
+        "a": [
+          "je stanovena přílohou č. 2 k živnostenskému zákonu nebo je upravena zvláštními právními předpisy uvedenými v této příloze; občan České republiky nebo jiného členského státu Evropské unie může prokázat odbornou způsobilost dokladem o uznání odborné kvalifikace vydaným uznávacím orgánem podle zákona o uznávání odborné kvalifikace",
+          "je vždy totožná s podmínkami živnosti volné",
+          "stanoví se libovolným rozhodnutím zákazníka",
+          "není u žádné vázané živnosti vyžadována"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Odborné předpoklady vázaných živností stanoví příloha 2 nebo odkazované předpisy. Právní opora: § 24 odst. 1 a 2 živnostenského zákona."
+      },
+      {
+        "id": "F16",
+        "q": "Živnost volná je…",
+        "a": [
+          "živnost opravňující k výkonu činností, pro jejichž provozování živnostenský zákon nevyžaduje prokazování odborné ani jiné způsobilosti; k získání živnostenského oprávnění pro živnost volnou musí být splněny všeobecné podmínky podle § 6 odst. 1 živnostenského zákona",
+          "živnost vyžadující vždy výuční list",
+          "živnost, u níž je vždy nutné získat koncesi",
+          "živnost, u níž se nevyžaduje ani splnění všeobecných podmínek"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Volná živnost nevyžaduje zvláštní způsobilost podle živnostenského zákona. Právní opora: § 25 odst. 1 živnostenského zákona."
+      }
+    ]
+  },
+  {
+    "code": "F2",
+    "title": "Odpovědný zástupce a provozovna",
+    "subtitle": "Kdo zajišťuje řádný provoz živnosti a jak je označena",
+    "minutes": 25,
+    "topic": "F",
+    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonu č. 455/1991 Sb. (https://e-sbirka.gov.cz/sb/1991/455) a nařízení vlády č. 278/2008 Sb. (https://www.zakonyprolidi.cz/cs/2008-278).",
+    "blocks": [
+      {
+        "title": "Odpovědný zástupce: role a odpovědnost",
+        "intro": "Odpovědný zástupce je konkrétní člověk, který zajišťuje řádný provoz živnosti. Nejde pouze o propůjčení diplomu nebo formální jméno v rejstříku.",
+        "paragraphs": [
+          "Podle § 11 je odpovědný zástupce fyzická osoba ustanovená podnikatelem, odpovídající mu za řádný provoz živnosti a dodržování živnostenskoprávních předpisů. Je k podnikateli ve smluvním vztahu. Jedna osoba může vykonávat tuto funkci nejvýše pro čtyři podnikatele.",
+          "Zástupce musí splňovat všeobecné i příslušné zvláštní podmínky. Podnikatel zůstává podnikatelem a musí zajistit účast zástupce při provozování živnosti v potřebném rozsahu. Samotné ustanovení zástupce nepřenáší všechny zákonné povinnosti podnikatele na jinou osobu.",
+          "Odpovědný zástupce podle živnostenského zákona není automaticky stavbyvedoucím na každé zakázce. Odborné vedení konkrétní stavby vyžaduje splnění samostatných podmínek stavebního a autorizačního zákona."
+        ],
+        "example": "Jedna odborně způsobilá osoba je odpovědným zástupcem tří společností a jednoho podnikatele-fyzické osoby. Dosáhla zákonného maxima čtyř podnikatelů. Pátého podnikatele nemůže současně zastupovat v této funkci.",
+        "key": "Fyzická osoba, smluvní vztah, potřebná způsobilost, nejvýše čtyři podnikatelé.",
+        "ids": [
+          "F6",
+          "F7",
+          "F11",
+          "F12"
+        ],
+        "check": {
+          "q": "Může jedna osoba současně vykonávat funkci odpovědného zástupce pro pět podnikatelů?",
+          "a": [
+            "Ne, nejvýše pro čtyři.",
+            "Ano, pokud všichni podnikají ve stavebnictví.",
+            "Ano, bez omezení."
+          ],
+          "correct": 0,
+          "why": "§ 11 odst. 1 stanoví maximum čtyř podnikatelů."
+        },
+        "sourceNotes": []
+      },
+      {
+        "title": "Kdy je odpovědný zástupce povinný",
+        "intro": "Zákon rozlišuje fyzického podnikatele a právnickou osobu. Neplatí stejné pravidlo pro každou živnost.",
+        "paragraphs": [
+          "Fyzická osoba musí ustanovit odpovědného zástupce, pokud sama nesplňuje zvláštní podmínky provozování dané živnosti. To nenahrazuje její vlastní všeobecné podmínky. Podnikatel může za zákonných podmínek zástupce ustanovit i dobrovolně.",
+          "Právnická osoba musí ustanovit odpovědného zástupce pro živnosti se zvláštními podmínkami. Česká právnická osoba má přednostně ustanovit způsobilého člena statutárního orgánu; pokud to není možné, může ustanovit jinou osobu splňující podmínky. Právě tato výjimka doplňuje zjednodušenou otázku F10.",
+          "Ustanovení zástupce pro ohlašovací živnost se živnostenskému úřadu oznamuje v zákonné lhůtě; u koncesované živnosti podléhá schválení. Při ukončení funkce musí podnikatel řešit další splnění podmínek; nelze dlouhodobě pokračovat jen s odkazem na původní zástupce."
+        ],
+        "example": "Stavební s.r.o. má dva jednatele, ale žádný nesplňuje zvláštní podmínky vázané živnosti. Firma může ustanovit jinou způsobilou fyzickou osobu, pokud splní podmínky § 11. Nejde o povinnost ustanovit nekvalifikovaného jednatele.",
+        "key": "OSVČ bez zvláštní způsobilosti: zástupce. Právnická osoba u regulované živnosti: zástupce; přednost má způsobilý člen statutárního orgánu.",
+        "ids": [
+          "F8",
+          "F9",
+          "F10"
+        ],
+        "check": {
+          "q": "Co když žádný člen statutárního orgánu české s.r.o. nesplňuje požadavky na odpovědného zástupce?",
+          "a": [
+            "Lze ustanovit jinou způsobilou osobu podle § 11.",
+            "Musí se ustanovit nekvalifikovaný jednatel.",
+            "Zástupce již není nutný."
+          ],
+          "correct": 0,
+          "why": "§ 11 odst. 4 písm. b) připouští jinou způsobilou osobu, není-li přednostní řešení možné."
+        },
+        "sourceNotes": [
+          "F10: formulace zpřesněna; původní otázka ČKAIT zůstává v přehledu zdrojů."
+        ]
+      },
+      {
+        "title": "Provozovna není totéž co sídlo",
+        "intro": "Sídlo identifikuje podnikatele, provozovna označuje místo, v němž se živnost skutečně provozuje.",
+        "paragraphs": [
+          "Provozovnou může být běžný prostor pro podnikání, automat nebo obdobné zařízení poskytující služby či prodávající zboží a mobilní provozovna. Ne každý pozemek, kde podnikatel dočasně pracuje, je automaticky provozovnou; rozhodují konkrétní okolnosti a zákonná definice.",
+          "Podle § 17 odst. 7 musí být provozovna trvale a zvenčí viditelně označena obchodní firmou, názvem nebo jménem a příjmením podnikatele a IČO. U některých provozoven, zejména určených pro spotřebitele, se uplatní další pravidla označení a provozu.",
+          "Oznámení provozovny a splnění živnostenských podmínek neznamená, že prostor je automaticky stavebně způsobilý pro zamýšlený účel. Ověřit je nutné i dovolený způsob užívání stavby a další předpisy."
+        ],
+        "example": "Podnikatel má sídlo v bytě a samostatnou dílnu, kde pravidelně provozuje živnost. Dílna může být provozovnou a musí být odpovídajícím způsobem označena. Pouhé logo bez identifikace podnikatele a IČO základní požadavek nenaplňuje.",
+        "key": "Provozovna = místo výkonu živnosti; základní označení = název/jméno a IČO.",
+        "ids": [
+          "F13",
+          "F14"
+        ],
+        "check": {
+          "q": "Stačí označit provozovnu pouze obchodním logem bez IČO?",
+          "a": [
+            "Ne, zákon požaduje identifikaci podnikatele a IČO.",
+            "Ano, pokud je logo dobře viditelné.",
+            "Ano, pokud je provozovna ve vlastním objektu."
+          ],
+          "correct": 0,
+          "why": "§ 17 odst. 7 stanoví základní identifikační údaje."
+        },
+        "sourceNotes": []
+      }
+    ],
+    "exam": [
+      {
+        "id": "F6",
+        "q": "Odpovědný zástupce je…",
+        "a": [
+          "fyzická osoba ustanovená podnikatelem, kterému odpovídá za řádný provoz živnosti a za dodržování živnostenskoprávních předpisů a je k němu ve smluvním vztahu",
+          "právnická osoba bez smluvního vztahu k podnikateli",
+          "státní úředník, který vede živnostenský rejstřík",
+          "kterýkoli zákazník podnikatele bez pověření"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Odpovědný zástupce je fyzická osoba ve smluvním vztahu s podnikatelem. Právní opora: § 11 odst. 1 živnostenského zákona."
+      },
+      {
+        "id": "F7",
+        "q": "Odpovědný zástupce…",
+        "a": [
+          "musí splňovat všeobecné i zvláštní podmínky provozování živnosti podle § 6 a 7 živnostenského zákona",
+          "nemusí splňovat žádné podmínky, pokud je příbuzným podnikatele",
+          "musí splňovat jen zvláštní podmínky, nikoli všeobecné",
+          "musí pouze vlastnit provozovnu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Musí splnit všeobecné i zvláštní podmínky. Právní opora: § 11 odst. 2 živnostenského zákona."
+      },
+      {
+        "id": "F11",
+        "q": "Vztah mezi podnikatelem a odpovědným zástupcem je…",
+        "a": [
+          "smluvní",
+          "vždy služební",
+          "výhradně rodinný",
+          "výhradně veřejnoprávní bez smlouvy"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Vztah k podnikateli je smluvní. Právní opora: § 11 odst. 1 živnostenského zákona."
+      },
+      {
+        "id": "F12",
+        "q": "Odpovědný zástupce může být ustanoven do funkce…",
+        "a": [
+          "nejvíce pro čtyři podnikatele",
+          "nejvíce pro jednoho podnikatele",
+          "nejvíce pro dva podnikatele",
+          "bez omezení počtu podnikatelů"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Maximum jsou čtyři podnikatelé. Právní opora: § 11 odst. 1 živnostenského zákona."
+      },
+      {
+        "id": "F8",
+        "q": "Odpovědného zástupce je povinen ustanovit…",
+        "a": [
+          "podnikatel, který je fyzickou osobou a nesplňuje zvláštní podmínky provozování živnosti (§ 7)",
+          "každý podnikatel bez ohledu na splnění zvláštních podmínek",
+          "pouze fyzická osoba provozující volnou živnost",
+          "pouze podnikatel zaměstnávající více než sto osob"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Fyzická osoba bez zvláštní způsobilosti musí ustanovit zástupce. Právní opora: § 11 odst. 4 písm. a) živnostenského zákona."
+      },
+      {
+        "id": "F9",
+        "q": "Česká právnická osoba je povinna ustanovit odpovědného zástupce…",
+        "a": [
+          "pro živnosti vyžadující splnění zvláštních podmínek provozování živnosti podle § 7 živnostenského zákona",
+          "pro každou volnou živnost bez výjimky",
+          "výhradně pro činnost, která není živností",
+          "pouze pro provozovny mimo území České republiky"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Právnické osoby jej ustanovují pro živnosti vyžadující zvláštní podmínky. Právní opora: § 11 odst. 4 písm. b) živnostenského zákona."
+      },
+      {
+        "id": "F10",
+        "q": "Koho má česká právnická osoba při povinném ustanovení odpovědného zástupce přednostně ustanovit podle § 11 odst. 4 písm. b)?",
+        "a": [
+          "Člena svého statutárního orgánu splňujícího podmínky; není-li to možné, jinou způsobilou osobu.",
+          "Libovolného člena statutárního orgánu bez odborné způsobilosti.",
+          "Jinou právnickou osobu bez ohledu na kvalifikaci.",
+          "Živnostenský úřad."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Přednost má způsobilý člen statutárního orgánu, případně jiná způsobilá osoba. Právní opora: § 11 odst. 4 písm. b) živnostenského zákona."
+      },
+      {
+        "id": "F13",
+        "q": "Provozovnou se pro účely živnostenského zákona rozumí…",
+        "a": [
+          "prostor, v němž je živnost provozována; za provozovnu se považuje i automat nebo obdobné zařízení sloužící k prodeji zboží nebo poskytování služeb a mobilní provozovna",
+          "výhradně zapsané sídlo bez výkonu živnosti",
+          "pouze vlastní nemovitost podnikatele",
+          "výhradně nepohyblivý obchodní prostor bez automatů"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Provozovna je prostor výkonu živnosti, zákon zahrnuje i automaty a mobilní provozovny. Právní opora: § 17 odst. 1 živnostenského zákona."
+      },
+      {
+        "id": "F14",
+        "q": "Provozovna musí být trvale a zvenčí viditelně označena…",
+        "a": [
+          "obchodní firmou nebo názvem nebo jménem a příjmením podnikatele a jeho identifikačním číslem osoby",
+          "výhradně logem bez identifikace podnikatele",
+          "pouze číslem popisným budovy",
+          "pouze cenou nabízeného zboží"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Základní označení obsahuje identifikaci podnikatele a IČO. Právní opora: § 17 odst. 7 živnostenského zákona."
+      }
+    ]
+  },
+  {
+    "code": "F3",
+    "title": "Stavební živnosti a odborné vedení",
+    "subtitle": "Rozdíly mezi prováděním staveb, projekcí a technickým dozorem",
+    "minutes": 20,
+    "topic": "F",
+    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonu č. 455/1991 Sb. (https://e-sbirka.gov.cz/sb/1991/455) a nařízení vlády č. 278/2008 Sb. (https://www.zakonyprolidi.cz/cs/2008-278).",
+    "blocks": [
+      {
+        "title": "Obsah živnosti při provádění staveb",
+        "intro": "Název živnosti je pouze první orientace. Rozsah oprávnění stanoví její obsahová náplň.",
+        "paragraphs": [
+          "Obsahové náplně jednotlivých živností a oborů živnosti volné stanoví nařízení vlády č. 278/2008 Sb. na základě § 73a. Je proto nutné odlišit předmět podnikání od skutečného druhu nabízené činnosti.",
+          "Vázaná živnost Provádění staveb, jejich změn a odstraňování zahrnuje realizaci a vedení realizace staveb v příslušném rozsahu, včetně souvisejících činností, které jinak spadají do řemeslných či volné živnosti. Nejde o neomezené oprávnění k samostatnému nabízení libovolných nesouvisejících služeb.",
+          "Při provádění specializovaných činností musí být nadále splněny zvláštní požadavky například na vyhrazená technická zařízení, bezpečnost a odborné vedení. Živnostenská způsobilost podnikatele a autorizace fyzické osoby pro vybranou činnost jsou samostatné podmínky. Projektová činnost ve výstavbě má vlastní živnostenský a odborný režim."
+        ],
+        "example": "Firma s vázanou živností na provádění staveb realizuje jako celek rekonstrukci, jejíž součástí jsou zednické práce. Související řemeslné činnosti může vykonávat v rámci obsahové náplně této živnosti. Pro odborné vedení zajišťuje oprávněného stavbyvedoucího a u zvláštních zařízení dodržuje požadovanou kvalifikaci.",
+        "key": "Obsah živnosti určuje NV 278/2008; související práce ano, zvláštní odborné povinnosti zůstávají.",
+        "ids": [
+          "F17",
+          "F18",
+          "F19"
+        ],
+        "check": {
+          "q": "Opravňuje stavební živnost automaticky každého zaměstnance k výkonu funkce stavbyvedoucího?",
+          "a": [
+            "Ne, odborné vedení vyžaduje samostatné příslušné oprávnění.",
+            "Ano, zaměstnání nahrazuje autorizaci.",
+            "Ano, pokud zaměstnanec umí číst výkresy."
+          ],
+          "correct": 0,
+          "why": "Obsah živnosti nenahrazuje požadavky stavebního a autorizačního zákona."
+        },
+        "sourceNotes": []
+      },
+      {
+        "title": "Technický dozor stavebníka a ostatní druhy dozoru",
+        "intro": "Názvy dozorů se v praxi zaměňují. Rozhodující je jejich skutečná funkce a zákonný režim.",
+        "paragraphs": [
+          "Výkon technického dozoru patří podle obsahové náplně do oboru živnosti volné Služby v oblasti administrativní správy a služby organizačně hospodářské povahy. Tím však není řečeno, že každou konkrétní činnost dozoru smí vykonávat kdokoliv bez další kvalifikace.",
+          "U stavby financované z veřejných prostředků, kterou provádí stavební podnikatel jako zhotovitel, stavebník podle § 161 odst. 2 stavebního zákona zajišťuje technický dozor stavebníka fyzickou osobou oprávněnou podle autorizačního zákona. Případná pravidla zakázky mohou stanovovat další přiměřené požadavky.",
+          "Stavební dozor při svépomoci, dozor projektanta a stavbyvedoucí jsou odlišné role. Volná živnost pro technický dozor neopravňuje sama o sobě k projektování nebo odbornému vedení stavby. Vždy nejprve pojmenuj skutečnou činnost, pak ověř živnostenské a zvláštní odborné podmínky."
+        ],
+        "example": "Obec zadává novostavbu financovanou z veřejných prostředků stavebnímu podnikateli. Osoba s volnou živností pro technický dozor, ale bez odpovídající autorizace, nesplní sama o sobě požadavek § 161 odst. 2. Zároveň není technickým dozorem nahrazena funkce stavbyvedoucího zhotovitele.",
+        "key": "Technický dozor je obsahově volná živnost, ale u zákonem vymezených staveb je nutná autorizace.",
+        "ids": [
+          "F20"
+        ],
+        "check": {
+          "q": "Stačí u veřejně financované stavby prováděné stavebním podnikatelem volná živnost bez autorizace k výkonu zákonem požadovaného technického dozoru stavebníka?",
+          "a": [
+            "Ne, § 161 odst. 2 vyžaduje oprávněnou fyzickou osobu podle autorizačního zákona.",
+            "Ano, volná živnost vždy nahrazuje odbornou kvalifikaci.",
+            "Ano, technický dozor je totéž co pomocný pracovník."
+          ],
+          "correct": 0,
+          "why": "Živnostenské zařazení a zvláštní kvalifikace se posuzují odděleně."
+        },
+        "table": {
+          "headers": [
+            "Role",
+            "Co je třeba rozlišit"
+          ],
+          "rows": [
+            [
+              "Stavbyvedoucí",
+              "Odborné vedení, příslušná autorizace"
+            ],
+            [
+              "Stavební dozor",
+              "Odborný dohled při svépomoci, zákonné kvalifikační podmínky"
+            ],
+            [
+              "Dozor projektanta",
+              "Vybraná činnost, příslušné oprávnění"
+            ],
+            [
+              "Technický dozor stavebníka",
+              "Živnostenský režim a případná povinná autorizace dle § 161"
+            ]
+          ],
+          "caption": "Opakování souvislostí s okruhy A a C."
+        },
+        "sourceNotes": [
+          "F20: formulace zpřesněna; původní otázka ČKAIT zůstává v přehledu zdrojů."
+        ]
+      }
+    ],
+    "exam": [
+      {
+        "id": "F17",
+        "q": "Obsahové náplně jednotlivých živností a oborů činností živnosti volné…",
+        "a": [
+          "jsou stanoveny zvláštním právním předpisem",
+          "určuje výhradně každý podnikatel sám",
+          "jsou stanoveny pouze stavebním zákonem",
+          "nejsou stanoveny žádným předpisem"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Obsahové náplně stanoví NV č. 278/2008 Sb. Právní opora: § 73a živnostenského zákona, nařízení vlády č. 278/2008 Sb.."
+      },
+      {
+        "id": "F18",
+        "q": "V rámci živnosti „Provádění staveb, jejich změn a odstraňování“…",
+        "a": [
+          "mohou být vykonány i činnosti související s realizací staveb, které jsou předmětem živností řemeslných, případně živnosti volné",
+          "nesmí být nikdy vykonány související řemeslné činnosti",
+          "lze bez omezení vykonat jakékoli nesouvisející živnosti",
+          "lze provádět pouze projektování bez stavebních prací"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Související řemeslné a volné činnosti lze vykonávat v rámci realizace staveb; zvláštní požadavky zůstávají. Právní opora: nařízení vlády č. 278/2008 Sb.."
+      },
+      {
+        "id": "F19",
+        "q": "Vedení realizace staveb a jejich změn je…",
+        "a": [
+          "obsahem živnosti „Provádění staveb, jejich změn a odstraňování“",
+          "obsahem živnosti „Hostinská činnost“",
+          "obsahem živnosti „Realitní zprostředkování“",
+          "obsahem živnosti „Masérské, rekondiční a regenerační služby“"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Vedení realizace je součástí obsahové náplně vázané stavební živnosti, odborné oprávnění osoby se posuzuje zvlášť. Právní opora: nařízení vlády č. 278/2008 Sb.."
+      },
+      {
+        "id": "F20",
+        "q": "Do kterého oboru volné živnosti patří výkon technického dozoru podle nařízení vlády č. 278/2008 Sb. (bez dotčení zvláštních požadavků na kvalifikaci)?",
+        "a": [
+          "obsahem oboru činnosti „Služby v oblasti administrativní správy a služby organizačně hospodářské povahy“ živnosti volné",
+          "obsahem živnosti „Hostinská činnost“",
+          "obsahem živnosti „Výroba, obchod a služby v oblasti cestovního ruchu“",
+          "obsahem živnosti „Masérské, rekondiční a regenerační služby“"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Technický dozor je obsahově zařazen do uvedeného oboru volné živnosti, nikoli osvobozen od zvláštních kvalifikačních podmínek. Právní opora: nařízení vlády č. 278/2008 Sb.."
+      }
+    ]
   }
 ];
