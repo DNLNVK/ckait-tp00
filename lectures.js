@@ -9581,5 +9581,1314 @@ const lectureData = [
         "why": "Princip: Kategorie se určuje pro celou jednotlivou stavbu; třídy využití 1–5; u přezkumu stanoviska rozliš II a III. Právní opora: § 3 odst. 1 vyhlášky č. 460/2021 Sb., o kategorizaci staveb z hlediska."
       }
     ]
+  },
+  {
+    "code": "K1",
+    "title": "Katastr a evidované nemovitosti",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 16,
+    "topic": "K",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákon č. 256/2013 Sb., občanský zákoník a zákon 200/1994 Sb. Výklad vychází ze zkušebního podkladu; zvláštní podmínky ověř v aktuálním předpisu.",
+    "blocks": [
+      {
+        "title": "Pozemek, budova, parcela a závazné údaje",
+        "intro": "Katastr je veřejný seznam nemovitostí a práv. Jeho definice se nemusí shodovat s pojmy stavebního zákona.",
+        "paragraphs": [
+          "Pozemek je část zemského povrchu vymezená příslušnými hranicemi, parcela je pozemek geometricky a polohově určený, zobrazený v mapě a označený parcelním číslem. Katastrální budova je prostorově soustředěná nadzemní stavba s pevným základem, převážně uzavřená stěnami a střechou.",
+          "Podle občanského zákoníku je stavba zásadně součástí pozemku s výjimkou dočasných staveb a dalších zákonných případů, například práva stavby a liniových staveb. Katastr eviduje parcely, samostatné budovy v zákonném rozsahu, jednotky, právo stavby a další určené nemovitosti. Eviduje také cenové údaje.",
+          "Pro právní jednání jsou závaznými údaji parcelní číslo, geometrické určení nemovitosti, název a geometrické určení katastrálního území. Výměra není v tomto výčtu; sama nenahrazuje geometrické určení."
+        ],
+        "example": "Dvě parcely mají stejné číslo, ale leží v odlišných katastrálních územích. Pro smlouvu je nutné správně určit nemovitost včetně území, ne pouze její výměru a číslo.",
+        "key": "Katastrální definice budovy se liší od stavební; parcelní číslo musí mít vazbu na katastrální území.",
+        "ids": [
+          "K1",
+          "K2",
+          "K3",
+          "K4",
+          "K5",
+          "K17"
+        ],
+        "check": {
+          "q": "Stačí k jednoznačné identifikaci parcely její číslo bez katastrálního území?",
+          "a": [
+            "Ne.",
+            "Ano, čísla jsou v celé ČR jedinečná.",
+            "Ano, pokud známe cenu."
+          ],
+          "correct": 0,
+          "why": "Parcelní čísla se mohou v různých katastrálních územích opakovat."
+        }
+      },
+      {
+        "title": "Vklad, záznam a poznámka",
+        "intro": "Ne každý zápis má stejný právní účinek. Vklad zapisuje vymezená věcná práva, záznam jiná zákonem určená práva a poznámka významné informace.",
+        "paragraphs": [
+          "Listiny pro zápis mohou být listinné nebo elektronické při splnění zákonných náležitostí. Účastníkem vkladového řízení je ten, jehož právo vzniká, mění se, rozšiřuje, zaniká nebo se omezuje.",
+          "Po pravomocném povolení vkladu nastávají právní účinky ke chvíli doručení návrhu katastrálnímu úřadu. Vklad lze povolit nejdříve po 20 dnech od odeslání informace o vyznačení plomby. Proti povolení vkladu zákon nepřipouští uvedené opravné prostředky; proti zamítnutí je možná žaloba podle OSŘ do 30 dnů od doručení.",
+          "Záznamem se podle podkladu zapisují práva odvozená od vlastnického práva v zákonném rozsahu. Poznámka informuje o právně významných skutečnostech týkajících se nemovitosti či oprávněného; sama není obecným způsobem převodu vlastnictví."
+        ],
+        "example": "Návrh na vklad je podán 2. března a vklad je později pravomocně povolen. Účinky se vztáhnou ke chvíli podání, ne až ke dni rozhodnutí. Dvacetidenní ochranná lhůta se počítá od odeslání informace o plombě.",
+        "key": "Vklad: účinky k doručení návrhu; 20 dnů od odeslání informace; žaloba proti zamítnutí do 30 dnů.",
+        "ids": [
+          "K6",
+          "K7",
+          "K8",
+          "K9",
+          "K10",
+          "K11",
+          "K14",
+          "K15"
+        ],
+        "check": {
+          "q": "Od kterého okamžiku nastávají právní účinky pravomocně povoleného vkladu?",
+          "a": [
+            "Od okamžiku doručení návrhu příslušnému katastrálnímu úřadu.",
+            "Od podpisu smlouvy.",
+            "Od kolaudace."
+          ],
+          "correct": 0,
+          "why": "§ 10 katastrálního zákona určuje okamžik právních účinků."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "K1",
+        "q": "Pozemkem podle katastrálního zákona je…",
+        "a": [
+          "část zemského povrchu oddělená od sousedních částí hranicemi uvedenými v katastrálním zákoně",
+          "část zemského povrchu vymezená pouze oplocením",
+          "výhradně zastavěná část území",
+          "každá plocha stejného druhu využití bez ohledu na hranice"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Katastrální definice budovy se liší od stavební; parcelní číslo musí mít vazbu na katastrální území. Právní opora: § 2 písm. a) katastrálního zákona."
+      },
+      {
+        "id": "K2",
+        "q": "Budovou podle katastrálního zákona je…",
+        "a": [
+          "nadzemní stavba spojená se zemí pevným základem, která je prostorově soustředěna a navenek převážně uzavřena obvodovými stěnami a střešní konstrukcí",
+          "jakákoli podzemní stavba",
+          "každý výrobek plnící funkci stavby bez ohledu na základ",
+          "nezastřešená zpevněná plocha"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Katastrální definice budovy se liší od stavební; parcelní číslo musí mít vazbu na katastrální území. Právní opora: § 2 písm. l) katastrálního zákona."
+      },
+      {
+        "id": "K3",
+        "q": "Jaké je obecné pravidlo pro trvalou stavbu na pozemku podle občanského zákoníku, nejde-li o zákonnou výjimku?",
+        "a": [
+          "Je součástí pozemku.",
+          "Nikdy není součástí pozemku.",
+          "Je součástí pozemku jen s číslem popisným.",
+          "Je součástí pozemku pouze u staveb obce."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Katastrální definice budovy se liší od stavební; parcelní číslo musí mít vazbu na katastrální území. Právní opora: § 506 odst. 1 občanského zákoníku."
+      },
+      {
+        "id": "K4",
+        "q": "V katastru nemovitostí se evidují…",
+        "a": [
+          "pozemky v podobě parcel, budovy, kterým se přiděluje číslo popisné nebo evidenční, pokud nejsou součástí pozemku nebo práva stavby, budovy, kterým se číslo popisné ani evidenční nepřiděluje, pokud nejsou součástí pozemku ani práva stavby, jsou hlavní stavbou na pozemku a nejde o drobné stavby, jednotky vymezené podle občanského zákoníku, jednotky vymezené podle zákona o vlastnictví bytů, právo stavby, nemovitosti, o nichž to stanoví jiný právní předpis",
+          "výhradně pozemky bez staveb a jednotek",
+          "veškeré movité věci umístěné na pozemku",
+          "pouze budovy s číslem popisným a žádná další práva"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Katastrální definice budovy se liší od stavební; parcelní číslo musí mít vazbu na katastrální území. Právní opora: § 3 odst. 1 katastrálního zákona."
+      },
+      {
+        "id": "K5",
+        "q": "Cenové údaje obsahem katastru nemovitostí…",
+        "a": [
+          "jsou",
+          "nejsou",
+          "jsou jen u pozemků ve vlastnictví státu",
+          "jsou jen u budov s číslem popisným"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Katastrální definice budovy se liší od stavební; parcelní číslo musí mít vazbu na katastrální území. Právní opora: § 4 odst. 1 písm. c) katastrálního zákona."
+      },
+      {
+        "id": "K17",
+        "q": "Závazné údaje katastru nemovitostí pro právní jednání týkající se nemovitostí vedených v katastru nemovitostí jsou…",
+        "a": [
+          "parcelní číslo, geometrické určení nemovitosti, název a geometrické určení katastrálního území",
+          "kupní cena, datum převodu a jméno kupujícího",
+          "pouze výměra parcely",
+          "pouze druh pozemku a evidovaná cena"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Katastrální definice budovy se liší od stavební; parcelní číslo musí mít vazbu na katastrální území. Právní opora: § 51 katastrálního zákona."
+      },
+      {
+        "id": "K6",
+        "q": "Zápisy práv se do katastru nemovitostí provádějí na základě písemností v podobě…",
+        "a": [
+          "listinné nebo elektronické",
+          "výhradně listinné",
+          "výhradně elektronické",
+          "ústního prohlášení bez písemnosti"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Vklad: účinky k doručení návrhu; 20 dnů od odeslání informace; žaloba proti zamítnutí do 30 dnů. Právní opora: § 7 odst. 1 katastrálního zákona."
+      },
+      {
+        "id": "K7",
+        "q": "Právní účinky zápisu do katastru nemovitostí vznikají na základě pravomocného rozhodnutí o jeho povolení…",
+        "a": [
+          "k okamžiku, kdy návrh na zápis došel příslušnému katastrálnímu úřadu",
+          "k okamžiku podpisu smlouvy",
+          "k okamžiku vydání rozhodnutí o povolení vkladu",
+          "k okamžiku doručení rozhodnutí poslednímu účastníkovi"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Vklad: účinky k doručení návrhu; 20 dnů od odeslání informace; žaloba proti zamítnutí do 30 dnů. Právní opora: § 10 katastrálního zákona."
+      },
+      {
+        "id": "K8",
+        "q": "Účastníkem vkladového řízení je…",
+        "a": [
+          "ten, jehož právo vzniká, mění se nebo se rozšiřuje, a ten, jehož právo zaniká, mění se nebo se omezuje",
+          "výhradně osoba podávající návrh",
+          "výhradně dosavadní vlastník nemovitosti",
+          "výhradně katastrální úřad"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Vklad: účinky k doručení návrhu; 20 dnů od odeslání informace; žaloba proti zamítnutí do 30 dnů. Právní opora: § 13 katastrálního zákona."
+      },
+      {
+        "id": "K9",
+        "q": "Vklad lze povolit nejdříve po uplynutí…",
+        "a": [
+          "20 dnů ode dne odeslání informace o vyznačení plomby",
+          "5 dnů ode dne odeslání informace o vyznačení plomby",
+          "10 dnů ode dne odeslání informace o vyznačení plomby",
+          "30 dnů ode dne odeslání informace o vyznačení plomby"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Vklad: účinky k doručení návrhu; 20 dnů od odeslání informace; žaloba proti zamítnutí do 30 dnů. Právní opora: § 18 odst. 1 katastrálního zákona."
+      },
+      {
+        "id": "K10",
+        "q": "Proti rozhodnutí, kterým se vklad povoluje…",
+        "a": [
+          "není přípustný žádný opravný prostředek, přezkumné řízení, obnova řízení ani žaloba podle ustanovení občanského soudního řádu",
+          "je přípustné běžné odvolání",
+          "je přípustný rozklad",
+          "je přípustná obnova řízení na návrh každého účastníka"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Vklad: účinky k doručení návrhu; 20 dnů od odeslání informace; žaloba proti zamítnutí do 30 dnů. Právní opora: § 18 odst. 4 katastrálního zákona."
+      },
+      {
+        "id": "K11",
+        "q": "Proti rozhodnutí o zamítnutí vkladu…",
+        "a": [
+          "je přípustná žaloba podle ustanovení občanského soudního řádu, která musí být podána ve lhůtě 30 dnů ode dne doručení rozhodnutí",
+          "není přípustný žádný prostředek soudní ochrany",
+          "je přípustné odvolání k obecnímu úřadu do 15 dnů",
+          "je přípustná žaloba ve lhůtě 90 dnů od doručení rozhodnutí"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Vklad: účinky k doručení návrhu; 20 dnů od odeslání informace; žaloba proti zamítnutí do 30 dnů. Právní opora: § 18 odst. 5 katastrálního zákona."
+      },
+      {
+        "id": "K14",
+        "q": "Záznamem se do katastru nemovitostí zapisují…",
+        "a": [
+          "práva odvozená od vlastnického práva",
+          "všechna vlastnická práva bez výjimky",
+          "výhradně informace o dosažených kupních cenách",
+          "pouze geometrické změny parcel"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Vklad: účinky k doručení návrhu; 20 dnů od odeslání informace; žaloba proti zamítnutí do 30 dnů. Právní opora: § 6 katastrálního zákona."
+      },
+      {
+        "id": "K15",
+        "q": "Poznámka…",
+        "a": [
+          "je zápis do katastru nemovitostí, kterým se zapisují významné informace týkající se evidovaných nemovitostí nebo v katastru nemovitostí zapsaných vlastníků a jiných oprávněných",
+          "je zápis, kterým se vždy převádí vlastnické právo",
+          "je geometrické rozdělení parcely",
+          "je forma stavebního povolení"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Vklad: účinky k doručení návrhu; 20 dnů od odeslání informace; žaloba proti zamítnutí do 30 dnů. Právní opora: § 6 katastrálního zákona."
+      }
+    ]
+  },
+  {
+    "code": "K2",
+    "title": "Geometrický plán a přístup k údajům",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 16,
+    "topic": "K",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákon č. 256/2013 Sb., občanský zákoník a zákon 200/1994 Sb. Výklad vychází ze zkušebního podkladu; zvláštní podmínky ověř v aktuálním předpisu.",
+    "blocks": [
+      {
+        "title": "Geometrický plán a obnova operátu",
+        "intro": "Geometrický plán převádí změnu v terénu do jednoznačného technického podkladu pro katastrální zápis.",
+        "paragraphs": [
+          "Geometrický plán je technický podklad pro listiny měnící soubor geodetických a popisných informací. Je neoddělitelnou součástí listiny, pokud je nutné předmět zápisu zobrazit v mapě, zpřesnit jeho určení nebo pokud hranici určil soud.",
+          "Plán sám nepřevádí vlastnické právo a nenahrazuje příslušné povolení dělení pozemků. Odděluj technický podklad, právní listinu a katastrální zápis.",
+          "Obnovu operátu lze provést novým mapováním, přepracováním souboru geodetických informací nebo výsledky pozemkových úprav. Obnova sama neznamená automatický převod vlastnictví."
+        ],
+        "example": "Vlastník chce prodat část parcely. Geometrický plán vymezí oddělovanou část; následně se vyřeší příslušný právní a povolovací postup a zápis. Samotné vyhotovení plánu vlastnictví nepřevede.",
+        "key": "GP je technický podklad, nikoli převodní listina.",
+        "ids": [
+          "K12",
+          "K13",
+          "K16"
+        ],
+        "check": {
+          "q": "Převádí geometrický plán sám o sobě vlastnictví oddělené části parcely?",
+          "a": [
+            "Ne.",
+            "Ano, okamžitě po zaměření.",
+            "Ano, po podpisu geodeta."
+          ],
+          "correct": 0,
+          "why": "K převodu je třeba právní titul a příslušný zápis."
+        }
+      },
+      {
+        "title": "Veřejnost katastru a omezení nahlížení",
+        "intro": "Veřejný seznam neznamená, že všechny jeho údaje lze získat anonymně každým způsobem.",
+        "paragraphs": [
+          "Podle katastrálního zákona je katastr veřejný. Formou nahlížení ale nelze získat celorepublikový přehled vlastnictví, údaje ze sbírky listin ani údaje o dosažených cenách nemovitostí. Tyto údaje mají odlišné režimy poskytování.",
+          "Údaje ze sbírky listin a pozemkové knihy se poskytují osobě, která prokáže totožnost. Dálkový přístup podle podkladu může za úplatu získat každý, kdo požádá o jeho zřízení; konkrétní elektronické služby a identifikační postupy se řídí aktuálními pravidly ČÚZK.",
+          "Rozlišuj právní formu nahlížení od názvu webové aplikace. To, že portál nabízí odkaz na placený nebo ověřený výstup, neznamená, že všechny údaje jsou volně dostupné formou nahlížení."
+        ],
+        "example": "Zájemce zjistí parcelní číslo a polohu v katastrální mapě. Chce-li kopii kupní smlouvy ze sbírky listin, použije příslušný režim poskytování s prokázáním totožnosti.",
+        "key": "Nahlížení nezahrnuje celorepublikový přehled vlastnictví, sbírku listin a dosažené ceny.",
+        "ids": [
+          "K18",
+          "K19",
+          "K20",
+          "K21"
+        ],
+        "check": {
+          "q": "Které z údajů nelze získat formou běžného nahlížení?",
+          "a": [
+            "Údaje ze sbírky listin.",
+            "Parcelní číslo.",
+            "Geometrické určení parcely."
+          ],
+          "correct": 0,
+          "why": "§ 52 odst. 2 vymezuje výjimky."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "K12",
+        "q": "Geometrický plán je…",
+        "a": [
+          "technický podklad pro vyhotovování listin, na základě, kterých má dojít ke změnám v souboru geodetických informací a v souboru popisných informací",
+          "listina, která sama převádí vlastnické právo",
+          "doklad o kolaudaci stavby",
+          "rozpočtový podklad určující cenu zeměměřických prací"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: GP je technický podklad, nikoli převodní listina. Právní opora: § 2 písm. j) katastrálního zákona."
+      },
+      {
+        "id": "K13",
+        "q": "Geometrický plán je neoddělitelnou součástí listiny, podle které má být proveden zápis do katastru nemovitostí,…",
+        "a": [
+          "je-li třeba předmět zápisu zobrazit do katastrální mapy, má-li být zpřesněno jeho geometrické a polohové určení nebo byl-li průběh hranice určen soudem",
+          "vždy, i při zápisu bez jakékoli změny geometrického určení",
+          "pouze při zápisu změny vlastníka bez změny hranic",
+          "pouze pokud se zapisuje nová výše kupní ceny"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: GP je technický podklad, nikoli převodní listina. Právní opora: § 48 odst. 1 katastrálního zákona."
+      },
+      {
+        "id": "K16",
+        "q": "Obnovu katastrálního operátu lze provést…",
+        "a": [
+          "novým mapováním, přepracováním souboru geodetických informací nebo na podkladě výsledků pozemkových úprav",
+          "výhradně novým mapováním",
+          "výhradně změnou vlastníků všech parcel",
+          "výhradně vydáním územního plánu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: GP je technický podklad, nikoli převodní listina. Právní opora: § 40 odst. 1 katastrálního zákona."
+      },
+      {
+        "id": "K18",
+        "q": "Katastr nemovitostí…",
+        "a": [
+          "je veřejný",
+          "je neveřejný",
+          "je přístupný výhradně vlastníkům nemovitostí",
+          "je přístupný výhradně katastrálním úřadům"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Nahlížení nezahrnuje celorepublikový přehled vlastnictví, sbírku listin a dosažené ceny. Právní opora: § 1 odst. 1 a § 52 katastrálního zákona."
+      },
+      {
+        "id": "K19",
+        "q": "Které údaje nelze získávat formou nahlížení do katastru nemovitostí?",
+        "a": [
+          "Přehled vlastnictví z území České republiky, údaje ze sbírky listin a údaje o dosažených cenách nemovitostí.",
+          "parcelní čísla a druhy pozemků",
+          "výměry evidovaných parcel a názvy katastrálních území",
+          "údaje o poloze a hranicích parcel v katastrální mapě"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Nahlížení nezahrnuje celorepublikový přehled vlastnictví, sbírku listin a dosažené ceny. Právní opora: § 52 odst. 2 katastrálního zákona."
+      },
+      {
+        "id": "K20",
+        "q": "Komu lze poskytnout údaje ze sbírky listin katastru či pozemkové knihy?",
+        "a": [
+          "Osobě, která prokáže svoji totožnost.",
+          "Komukoli anonymně bez ověření totožnosti.",
+          "Výhradně stavebnímu úřadu.",
+          "Nikomu ani po prokázání totožnosti."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Nahlížení nezahrnuje celorepublikový přehled vlastnictví, sbírku listin a dosažené ceny. Právní opora: § 52 odst. 4 katastrálního zákona."
+      },
+      {
+        "id": "K21",
+        "q": "Dálkový přístup k údajům katastru nemovitostí vedeným v elektronické podobě může získat za úplatu…",
+        "a": [
+          "každý, kdo si písemně požádá o zřízení dálkového přístupu",
+          "pouze vlastník nemovitosti, jejíž údaje žádá",
+          "pouze autorizovaný zeměměřický inženýr",
+          "pouze orgán veřejné moci"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Nahlížení nezahrnuje celorepublikový přehled vlastnictví, sbírku listin a dosažené ceny. Právní opora: § 55 odst. 3 katastrálního zákona."
+      }
+    ]
+  },
+  {
+    "code": "K3",
+    "title": "Zeměměřické činnosti a odborné ověřování",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 8,
+    "topic": "K",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákon č. 256/2013 Sb., občanský zákoník a zákon 200/1994 Sb. Výklad vychází ze zkušebního podkladu; zvláštní podmínky ověř v aktuálním předpisu.",
+    "blocks": [
+      {
+        "title": "Geodetické podklady, vytyčení a autorizace",
+        "intro": "Správné geometrické umístění stavby vyžaduje odborné zeměměřické činnosti a v zákonných případech ověření jejich výsledku.",
+        "paragraphs": [
+          "Zeměměřické činnosti vykonávají odborně způsobilé osoby s příslušným středoškolským nebo vysokoškolským vzděláním. Vstup a vjezd na pozemky podléhá předchozímu oznámení vlastníkovi či oprávněnému uživateli, vstup do staveb jeho souhlasu; respektují se další zákonné podmínky.",
+          "Autorizovaný zeměměřický inženýr (AZI) má autorizaci České komory zeměměřičů a zápis v jejím rejstříku. Ověřuje zákonem určené výsledky, například geodetické podklady pro výstavbu, vytyčovací sítě, vytyčení prostorové polohy, dohled nad jejím dodržením a geodetickou část skutečného provedení. Autorizace zahrnuje i příslušné výsledky pro DTM.",
+          "Výsledky vyhotovené orgány zeměměřictví a katastru v rámci jejich působnosti ověřují tyto orgány. Autorizace ČKAIT nenahrazuje oprávnění AZI."
+        ],
+        "example": "Po vytyčení objektu se porovnají geodetické výsledky s dokumentací. Požadované ověření geodetických podkladů zajistí AZI v příslušném rozsahu; podpis stavbyvedoucího jej nenahrazuje.",
+        "key": "Geodetická odborná způsobilost ≠ ověření AZI ≠ autorizace ČKAIT.",
+        "ids": [
+          "K22",
+          "K23",
+          "K24",
+          "K25",
+          "K26",
+          "K27"
+        ],
+        "check": {
+          "q": "Může autorizovaný technik ČKAIT bez příslušné zeměměřické autorizace ověřit výsledek, který zákon vyhrazuje AZI?",
+          "a": [
+            "Ne.",
+            "Ano.",
+            "Ano, pokud má geodetický přístroj."
+          ],
+          "correct": 0,
+          "why": "Zeměměřická autorizace má vlastní zákonný režim."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "K22",
+        "q": "Zeměměřické činnosti jsou oprávněny vykonávat pouze…",
+        "a": [
+          "odborně způsobilé osoby, kterými jsou osoby s ukončeným středoškolským nebo vysokoškolským vzděláním zeměměřického směru",
+          "jakákoli osoba bez odborného vzdělání",
+          "výhradně osoby s vysokoškolským vzděláním v právu",
+          "výhradně stavební podnikatelé bez ohledu na vzdělání"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Geodetická odborná způsobilost ≠ ověření AZI ≠ autorizace ČKAIT. Právní opora: § 3 odst. 3 a 4 zákona č. 200/1994 Sb.."
+      },
+      {
+        "id": "K23",
+        "q": "Při výkonu zeměměřických činností se smí…",
+        "a": [
+          "vstupovat a vjíždět na pozemky po předchozím oznámení vlastníkovi nebo oprávněnému uživateli pozemků, vstupovat do staveb jen se souhlasem vlastníka nebo oprávněného uživatele stavby",
+          "vstupovat do všech staveb bez souhlasu vlastníka",
+          "vstupovat na pozemky bez předchozího oznámení bez ohledu na okolnosti",
+          "vstupovat pouze na vlastní pozemky"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Geodetická odborná způsobilost ≠ ověření AZI ≠ autorizace ČKAIT. Právní opora: § 7 odst. 1 zákona č. 200/1994 Sb.."
+      },
+      {
+        "id": "K24",
+        "q": "Výsledky zeměměřických činností ve výstavbě musí být ověřeny autorizovaným zeměměřickým inženýrem v případě, že se jedná o…",
+        "a": [
+          "geodetický podklad pro výstavbu, dokumentaci o vytyčovací síti, dokumentaci o vytyčení prostorové polohy, rozměru a tvaru stavby pro účely výstavby a o dohledu na dodržování její prostorové polohy a geodetickou část dokumentace skutečného provedení stavby",
+          "pouze o cenový rozpočet zeměměřických prací",
+          "pouze o architektonickou vizualizaci stavby",
+          "pouze o seznam dodavatelů stavby"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Geodetická odborná způsobilost ≠ ověření AZI ≠ autorizace ČKAIT. Právní opora: § 12 odst. 2 zákona č. 200/1994 Sb.."
+      },
+      {
+        "id": "K25",
+        "q": "Výsledky zeměměřických činností vyhotovené orgány zeměměřictví a katastru jako součást výkonu jejich působnosti musí být ověřeny…",
+        "a": [
+          "orgány zeměměřictví a katastru",
+          "výhradně stavebním úřadem",
+          "výhradně vlastníkem dotčeného pozemku",
+          "výhradně projektantem stavby"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Geodetická odborná způsobilost ≠ ověření AZI ≠ autorizace ČKAIT. Právní opora: § 12 odst, 3 zákona č. 200/1994 Sb.."
+      },
+      {
+        "id": "K26",
+        "q": "Autorizovaný zeměměřický inženýr je ten,…",
+        "a": [
+          "komu byla Českou komorou zeměměřičů udělena autorizace a je zapsán v rejstříku autorizovaných zeměměřických inženýrů vedeném touto komorou",
+          "kdo je členem ČKAIT bez zeměměřické autorizace",
+          "kdo absolvoval kurz práce s mapou",
+          "kdo vlastní geodetický přístroj bez ohledu na kvalifikaci"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Geodetická odborná způsobilost ≠ ověření AZI ≠ autorizace ČKAIT. Právní opora: § 16e odst 1 zákona č. 200/1994 Sb.."
+      },
+      {
+        "id": "K27",
+        "q": "Česká komora zeměměřičů uděluje autorizaci též pro ověřování…",
+        "a": [
+          "výsledků zeměměřických činností využívaných pro vedení digitální technické mapy a ve výstavbě",
+          "projektové dokumentace nosných konstrukcí",
+          "rozpočtů veřejných stavebních zakázek",
+          "požárně bezpečnostního řešení staveb"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Geodetická odborná způsobilost ≠ ověření AZI ≠ autorizace ČKAIT. Právní opora: § 16f odst. 1 písm. c) zákona č. 200/1994 Sb.."
+      }
+    ]
+  },
+  {
+    "code": "L1",
+    "title": "Pozemní komunikace a jejich právní režim",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 8,
+    "topic": "L",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákon č. 13/1997 Sb., zákon 49/1997 Sb., vyhláška 146/2024 Sb. Výklad vychází ze zkušebního podkladu; zvláštní podmínky ověř v aktuálním předpisu.",
+    "blocks": [
+      {
+        "title": "Druhy komunikací, vlastnictví a součásti",
+        "intro": "Komunikace, pozemek pod ní a její součásti jsou odlišné právní objekty.",
+        "paragraphs": [
+          "Místní komunikace je veřejně přístupná komunikace sloužící převážně místní dopravě na území obce; vlastníkem je obec. Účelová komunikace spojuje nemovitosti pro potřeby vlastníků nebo s ostatními komunikacemi; její veřejná přístupnost a další podmínky se posuzují zvlášť. Místní IV. třídy zahrnují např. samostatné chodníky, pěší či cyklistické stezky, lávky a zklidněné komunikace.",
+          "Silniční pozemek zahrnuje pozemky pod tělesem dálnice, silnice či místní komunikace a pomocný pozemek. Stavba dálnice, silnice a místní komunikace není součástí pozemku. Mosty, po nichž je komunikace vedena, včetně chodníků, jsou její součástí; na silničním pozemku také vymezené únikové zóny a protihluková opatření.",
+          "Veřejné parkoviště je stavebně a provozně vymezená plocha místní či účelové komunikace nebo samostatná taková komunikace pro stání silničních motorových vozidel."
+        ],
+        "example": "Pěší lávka může být součástí místní komunikace nebo samostatnou komunikací podle skutečného právního zařazení. Nelze rozhodnout jen podle její konstrukce.",
+        "key": "Místní komunikaci vlastní obec; stavba dálnice, silnice a místní komunikace není součástí pozemku.",
+        "ids": [
+          "L3",
+          "L5",
+          "L6",
+          "L8",
+          "L10",
+          "L13",
+          "L16",
+          "L17",
+          "L45"
+        ],
+        "check": {
+          "q": "Je stavba silnice automaticky součástí pozemku, na němž leží?",
+          "a": [
+            "Ne.",
+            "Ano.",
+            "Ano, pokud je ve vlastnictví státu."
+          ],
+          "correct": 0,
+          "why": "Zákon o pozemních komunikacích stanoví zvláštní pravidlo."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "L3",
+        "q": "Vlastníkem místní komunikace je…",
+        "a": [
+          "obec, na jejímž území se místní komunikace nachází",
+          "kraj, na jehož území se nachází",
+          "stát bez ohledu na její umístění",
+          "vlastník nejbližšího rodinného domu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Místní komunikaci vlastní obec; stavba dálnice, silnice a místní komunikace není součástí pozemku. Právní opora: § 9 odst. 1 zákona o pozemních komunikacích."
+      },
+      {
+        "id": "L5",
+        "q": "Místní komunikace je…",
+        "a": [
+          "veřejně přístupná pozemní komunikace, která slouží převážně místní dopravě na území obce",
+          "každá soukromá cesta bez veřejné přístupnosti",
+          "výhradně dálnice spojující kraje",
+          "výhradně silnice I. třídy"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Místní komunikaci vlastní obec; stavba dálnice, silnice a místní komunikace není součástí pozemku. Právní opora: § 6 odst. 1 zákona o pozemních komunikacích."
+      },
+      {
+        "id": "L6",
+        "q": "Účelová komunikace je…",
+        "a": [
+          "pozemní komunikace, která slouží ke spojení jednotlivých nemovitostí pro potřeby vlastníků, nebo ke spojení těchto nemovitostí s ostatními pozemními komunikacemi",
+          "pouze dálnice určená pro dálkovou dopravu",
+          "výhradně silnice I. třídy",
+          "každá železniční dráha spojující nemovitosti"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Místní komunikaci vlastní obec; stavba dálnice, silnice a místní komunikace není součástí pozemku. Právní opora: § 7 odst. 1 zákona o pozemních komunikacích."
+      },
+      {
+        "id": "L8",
+        "q": "Co se rozumí silničním pozemkem?",
+        "a": [
+          "pozemky, na nichž je umístěno těleso dálnice, silnice a místní komunikace a silniční pomocný pozemek",
+          "výhradně samotná vozovka bez pozemku pod ní",
+          "veškeré sousední parcely bez ohledu na jejich účel",
+          "pouze pozemek zastavěný čerpací stanicí"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Místní komunikaci vlastní obec; stavba dálnice, silnice a místní komunikace není součástí pozemku. Právní opora: § 11 odst. 1 zákona o pozemních komunikacích."
+      },
+      {
+        "id": "L10",
+        "q": "Jsou součástmi dálnic, silnic a místních komunikací únikové zóny, protihlukové stěny a protihlukové valy, pokud jsou umístěny na silničním pozemku?",
+        "a": [
+          "Ano",
+          "Ne"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Místní komunikaci vlastní obec; stavba dálnice, silnice a místní komunikace není součástí pozemku. Právní opora: § 12 odst. 1 písm. e) zákona o pozemních komunikacích."
+      },
+      {
+        "id": "L13",
+        "q": "Jsou mostní objekty součástí dálnic, silnic a místních komunikací?",
+        "a": [
+          "Mostní objekty (nadjezdy) po nichž je komunikace vedena, včetně chodníků, jsou součástí příslušné pozemní komunikace",
+          "Ne, mosty nejsou nikdy součástí komunikace.",
+          "Ano, ale pouze tehdy, jde-li o dálnici.",
+          "Ne, součástí komunikace jsou pouze chodníky, nikoli mostní objekty."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Místní komunikaci vlastní obec; stavba dálnice, silnice a místní komunikace není součástí pozemku. Právní opora: § 12 odst. 1 písm. b) zákona o pozemních komunikacích."
+      },
+      {
+        "id": "L16",
+        "q": "Místní komunikace IV. třídy jsou…",
+        "a": [
+          "samostatné chodníky, stezky pro pěší, cyklistické stezky, cesty v chatových oblastech, podchody, lávky, schody, pěšiny, zklidněné komunikace, obytné a pěší zóny apod.",
+          "dálnice a silnice I. třídy",
+          "výhradně rychlostní komunikace pro motorová vozidla",
+          "pouze silnice II. a III. třídy"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Místní komunikaci vlastní obec; stavba dálnice, silnice a místní komunikace není součástí pozemku. Právní opora: § 3 odst. 4 vyhlášky č.104/1997 Sb.."
+      },
+      {
+        "id": "L17",
+        "q": "Stavba dálnice, silnice a místní komunikace…",
+        "a": [
+          "není součástí pozemku",
+          "je vždy součástí pozemku",
+          "je součástí pozemku pouze u dálnice",
+          "je součástí pozemku vždy, pokud je ve vlastnictví obce"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Místní komunikaci vlastní obec; stavba dálnice, silnice a místní komunikace není součástí pozemku. Právní opora: § 9 odst. 1 zákona o pozemních komunikacích."
+      },
+      {
+        "id": "L45",
+        "q": "Veřejné parkoviště je…",
+        "a": [
+          "stavebně a provozně vymezená plocha místní nebo účelové komunikace anebo samostatná místní nebo účelová komunikace určená ke stání silničního motorového vozidla",
+          "každá volná plocha bez vymezení účelu",
+          "výhradně prostor uvnitř soukromé garáže",
+          "výhradně odstavná plocha určená pro železniční vozidla"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Místní komunikaci vlastní obec; stavba dálnice, silnice a místní komunikace není součástí pozemku. Právní opora: § 12 odst. 6 zákona o pozemních komunikacích."
+      }
+    ]
+  },
+  {
+    "code": "L2",
+    "title": "Připojování staveb, příslušnost a veřejný prostor",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 8,
+    "topic": "L",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákon č. 13/1997 Sb., zákon 49/1997 Sb., vyhláška 146/2024 Sb. Výklad vychází ze zkušebního podkladu; zvláštní podmínky ověř v aktuálním předpisu.",
+    "blocks": [
+      {
+        "title": "Přístup z komunikace a dopravní souvislosti",
+        "intro": "Povolení stavby a oprávnění připojit nemovitost k dopravní síti jsou různé otázky.",
+        "paragraphs": [
+          "Pro vyjádření k bezpečnosti a plynulosti provozu při povolení komunikace je podle podkladu u dálnice příslušné MV, jinde Policie ČR. Stavebním úřadem pro místní a veřejně přístupné účelové komunikace je v podkladu obecní stavební úřad ORP. Ochranná hluková pásma letišť zřizuje stavební úřad.",
+          "Samostatný sjezd či nájezd podle L42 nevyžaduje stavební povolení v uvedeném režimu. To ale neznamená, že se neřeší povolení připojení podle silničního zákona ani technické podmínky, rozhled a bezpečnost. Připojení přes odpočívku je u vymezených komunikací omezeno na stavby výlučně sloužící jejich uživatelům.",
+          "V novém nebo celkově upravovaném uličním prostoru se vymezují výsadbové pásy, je-li to technicky možné a neodporuje-li to charakteru území. Koordinují se s chodníky a sítěmi."
+        ],
+        "example": "Investor plánuje nový vjezd k domu. I když sjezd sám nevyžaduje povolení stavebního úřadu v režimu uvedeném v otázce, musí ověřit silniční správní postup a podmínky bezpečného připojení.",
+        "key": "Sjezd bez stavebního povolení neznamená automaticky připojení bez dalších aktů.",
+        "ids": [
+          "L14",
+          "L21",
+          "L40",
+          "L42",
+          "L43",
+          "L44"
+        ],
+        "check": {
+          "q": "Může absence povolení stavebního úřadu u sjezdu znamenat, že už není potřeba ověřit silniční zákon?",
+          "a": [
+            "Ne.",
+            "Ano, vždy.",
+            "Ano, při vlastnictví sousední parcely."
+          ],
+          "correct": 0,
+          "why": "Povolovací režimy jsou samostatné."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "L14",
+        "q": "Kdo je v řízení o povolení záměru stavby pozemní komunikace orgánem příslušným k uplatnění vyjádření z hlediska zajištění bezpečnosti a plynulosti provozu na pozemních komunikacích?",
+        "a": [
+          "Ministerstvo vnitra, jde-li o stavbu dálnice, v ostatních případech Policie České republiky",
+          "výhradně obecní živnostenský úřad",
+          "Policie ČR u dálnic, Ministerstvo vnitra u všech ostatních komunikací",
+          "výhradně katastrální úřad"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Sjezd bez stavebního povolení neznamená automaticky připojení bez dalších aktů. Právní opora: § 16 odst. 1 zákona o pozemních komunikacích."
+      },
+      {
+        "id": "L21",
+        "q": "Stavebním úřadem pro místní komunikace a veřejně přístupné účelové komunikace je…",
+        "a": [
+          "obecní stavební úřad obce s rozšířenou působností",
+          "výhradně Dopravní a energetický stavební úřad",
+          "katastrální úřad",
+          "živnostenský úřad"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Sjezd bez stavebního povolení neznamená automaticky připojení bez dalších aktů. Právní opora: § 34a odst. 2 stavebního zákona."
+      },
+      {
+        "id": "L40",
+        "q": "Kdo zřizuje ochranná hluková pásma letišť?",
+        "a": [
+          "Stavební úřad",
+          "provozovatel letiště vlastním rozhodnutím",
+          "katastrální úřad",
+          "vlastník každého dotčeného pozemku"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Sjezd bez stavebního povolení neznamená automaticky připojení bez dalších aktů. Právní opora: § 37 odst. 1 zákona č. 49/1997 Sb.."
+      },
+      {
+        "id": "L42",
+        "q": "Připojení sousední nemovitosti ke stavbě pozemní komunikace sjezdem nebo nájezdem povolení stavebního úřadu…",
+        "a": [
+          "nevyžaduje",
+          "vyžaduje vždy jako samostatnou stavbu",
+          "vyžaduje vždy bez ohledu na způsob připojení",
+          "vyžaduje výhradně v případě připojení rodinného domu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Sjezd bez stavebního povolení neznamená automaticky připojení bez dalších aktů. Právní opora: § 159 odst. 2 písm. a) stavebního zákona a příloha 1, bod 1 písm. a) bod 16."
+      },
+      {
+        "id": "L43",
+        "q": "K dálnici, silnici podle § 5 odst. 3 zákona o pozemních komunikacích nebo místní komunikaci podle § 6 odst. 3 zákona o pozemních komunikacích lze připojit přes odpočívku…",
+        "a": [
+          "jen stavbu, která svým účelem slouží výlučně uživatelům těchto pozemních komunikací",
+          "libovolnou stavbu bez ohledu na její účel",
+          "každou soukromou stavbu, která má zájem o zkratku",
+          "výhradně stavbu nesouvisející s potřebami uživatelů komunikace"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Sjezd bez stavebního povolení neznamená automaticky připojení bez dalších aktů. Právní opora: § 10 odst. 3 zákona o pozemních komunikacích."
+      },
+      {
+        "id": "L44",
+        "q": "V nově zakládaných uličních prostranstvích a při celkových stavebních úpravách stávajících uličních prostranství se vymezují pozemky tvořící výsadbový pás pro stromy nebo jinou veřejnou zeleň…",
+        "a": [
+          "vždy, je-li to technicky možné a není-li to v rozporu s charakterem území",
+          "nikdy, výsadbové pásy jsou vyloučeny",
+          "vždy bez ohledu na technické možnosti a charakter území",
+          "pouze na žádost jednotlivého vlastníka sousední parcely"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Sjezd bez stavebního povolení neznamená automaticky připojení bez dalších aktů. Právní opora: § 142 odst. 3 stavebního zákona."
+      }
+    ]
+  },
+  {
+    "code": "M1",
+    "title": "Vodní díla, přípojky a povolování",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 8,
+    "topic": "M",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákony 254/2001 Sb., 274/2001 Sb. a stavební zákon. Výklad vychází ze zkušebního podkladu; zvláštní podmínky ověř v aktuálním předpisu.",
+    "blocks": [
+      {
+        "title": "Vodní dílo a nakládání s vodami",
+        "intro": "Vodní stavby se posuzují podle účelu. Přípojka není vodním dílem jen proto, že vede vodu.",
+        "paragraphs": [
+          "Vodní dílo je stavba zřízená k účelům vodního zákona. Přípojky vodovodu a kanalizace se za vodní díla nepovažují; pitná voda ve veřejném vodovodu není součástí stavby. Meliorace zahrnují závlahy, odvodnění a případně protierozní ochranu. Vodohospodářské úpravy jsou vymezené terénní zásahy podstatně měnící přirozené koryto.",
+          "Žádat vyjádření vodoprávního úřadu ke každému záměru ovlivňujícímu vodní poměry není paušální povinnost. Je třeba zjistit konkrétní potřebný akt; stanovisko správce povodí se podle podkladu vyžaduje u vodních děl s výjimkou domovních studní a domovních ČOV pro jednotlivé domácnosti.",
+          "Vodní dílo může být v nezastavěném území, pokud to územně plánovací dokumentace výslovně nevylučuje a jsou splněny další podmínky. Stavebník objektu vyžadujícího zásobování vodou zajišťuje také řešení odpadních vod."
+        ],
+        "example": "Rodinný dům potřebuje vodovodní přípojku a domovní studnu. Každý objekt se posoudí podle svého účelu: přípojka není vodní dílo, studna ano; u studny se ověří i oprávnění nakládat s podzemní vodou.",
+        "key": "Přípojka ≠ vodní dílo; povolení díla a nakládání s vodami se posuzují zvlášť.",
+        "ids": [
+          "M1",
+          "M2",
+          "M3",
+          "M4",
+          "M7",
+          "M8",
+          "M12",
+          "M16",
+          "M17"
+        ],
+        "check": {
+          "q": "Je běžná vodovodní přípojka vodním dílem podle vodního zákona?",
+          "a": [
+            "Ne.",
+            "Ano, vždy.",
+            "Ano, pokud je delší než 10 m."
+          ],
+          "correct": 0,
+          "why": "Vodní zákon přípojky z vodních děl vylučuje."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "M1",
+        "q": "Považují se za vodní díla vodovodní a kanalizační přípojky?",
+        "a": [
+          "nepovažují",
+          "považují se za vodní díla vždy",
+          "považují se pouze kanalizační přípojky",
+          "považují se pouze vodovodní přípojky"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Přípojka ≠ vodní dílo; povolení díla a nakládání s vodami se posuzují zvlášť. Právní opora: § 55 odst. 3 vodního zákona."
+      },
+      {
+        "id": "M2",
+        "q": "Je pitná voda ve vodovodu pro veřejnou potřebu součástí této stavby?",
+        "a": [
+          "není",
+          "je vždy součástí stavby",
+          "je součástí stavby, pouze pokud se v ní nachází déle než 24 hodin",
+          "je nemovitou věcí evidovanou v katastru"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Přípojka ≠ vodní dílo; povolení díla a nakládání s vodami se posuzují zvlášť. Právní opora: § 55 odst. 1 písm. c) vodního zákona."
+      },
+      {
+        "id": "M3",
+        "q": "Platí povinnost investora žádat o vyjádření vodoprávního úřadu ke každému záměru, který může ovlivnit vodní poměry?",
+        "a": [
+          "Ne",
+          "Ano"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Přípojka ≠ vodní dílo; povolení díla a nakládání s vodami se posuzují zvlášť. Právní opora: § 18 vodního zákona."
+      },
+      {
+        "id": "M4",
+        "q": "Co se rozumí stavbami k vodohospodářským melioracím pozemků?",
+        "a": [
+          "stavby k závlaze a odvodnění pozemků, popř. k ochraně pozemků před erozní činností vody",
+          "stavby výhradně pro přepravu silničních vozidel",
+          "stavby k výrobě elektřiny bez vztahu k pozemkům",
+          "stavby určené výhradně k uskladnění suchých materiálů"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Přípojka ≠ vodní dílo; povolení díla a nakládání s vodami se posuzují zvlášť. Právní opora: § 56 odst. 1 vodního zákona."
+      },
+      {
+        "id": "M7",
+        "q": "Co je vodní dílo?",
+        "a": [
+          "stavba zřízená k účelům sledovaným vodním zákonem",
+          "každá stavba, v níž se náhodně nachází voda",
+          "jakákoli vodovodní přípojka",
+          "výhradně budova vodoprávního úřadu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Přípojka ≠ vodní dílo; povolení díla a nakládání s vodami se posuzují zvlášť. Právní opora: § 55 odst. 1 vodního zákona."
+      },
+      {
+        "id": "M8",
+        "q": "Co jsou vodohospodářské úpravy?",
+        "a": [
+          "zemní práce a změny terénu v přirozených korytech vodních toků a na pozemcích s nimi sousedících, pokud se jimi přirozená koryta vodních toků podstatně mění",
+          "veškeré zemní práce bez ohledu na vztah k vodnímu toku",
+          "výhradně čištění vnitřních rozvodů vody",
+          "pouze údržba vodovodního potrubí bez změny koryta"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Přípojka ≠ vodní dílo; povolení díla a nakládání s vodami se posuzují zvlášť. Právní opora: § 55 odst. 2 vodního zákona."
+      },
+      {
+        "id": "M12",
+        "q": "Při provádění staveb, jejichž charakter a účel užívání vyžaduje jejich zásobování vodou, má povinnost zajistit jejich zásobování vodou a zneškodňování odpadních vod z nich…",
+        "a": [
+          "stavebník takové stavby",
+          "výhradně dodavatel stavebních výrobků",
+          "vždy vlastník sousedního pozemku",
+          "stavební úřad jako dodavatel vody"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Přípojka ≠ vodní dílo; povolení díla a nakládání s vodami se posuzují zvlášť. Právní opora: § 5 odst. 3 vodního zákona."
+      },
+      {
+        "id": "M16",
+        "q": "Kdy musí mít stavebník stanovisko správce povodí před povolením záměru?",
+        "a": [
+          "k vodním dílům s výjimkou domovních studní a čistíren odpadních vod pro potřeby jednotlivých osob (domácností)",
+          "pouze k domovním studnám",
+          "výhradně k běžné změně dispozice bytu",
+          "ke každému stavebnímu záměru bez ohledu na vztah k vodnímu hospodářství"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Přípojka ≠ vodní dílo; povolení díla a nakládání s vodami se posuzují zvlášť. Právní opora: § 55a odst. 1 vodního zákona."
+      },
+      {
+        "id": "M17",
+        "q": "Může být vodní dílo umístěno jen v zastavěném nebo zastavitelném území?",
+        "a": [
+          "Ne, může být umístěno i v nezastavěném území, pokud to územně plánovací dokumentace výslovně nevylučuje",
+          "Ano, vodní dílo nesmí být nikdy v nezastavěném území.",
+          "Ano, vždy musí být v zastavěném území.",
+          "Ne, v nezastavěném území je lze umístit i v rozporu s územně plánovací dokumentací."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Přípojka ≠ vodní dílo; povolení díla a nakládání s vodami se posuzují zvlášť. Právní opora: § 122 odst. 1 a 3 zákona - č. 283/2021 Sb., stavební zákon\"."
+      }
+    ]
+  },
+  {
+    "code": "M2",
+    "title": "Vodovodní a kanalizační sítě",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 8,
+    "topic": "M",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákony 254/2001 Sb., 274/2001 Sb. a stavební zákon. Výklad vychází ze zkušebního podkladu; zvláštní podmínky ověř v aktuálním předpisu.",
+    "blocks": [
+      {
+        "title": "Ochranné pásmo, připojení a odpovědnost",
+        "intro": "Ochranné pásmo zajišťuje provoz a přístup k síti, nikoli pouze vzdálenost od osy potrubí.",
+        "paragraphs": [
+          "Podle § 23 zákona 274/2001 Sb. činí základní pásmo řadů a stok do průměru 500 mm včetně 1,5 m na každou stranu od vnějšího líce, nad 500 mm 2,5 m. U průměru nad 200 mm s uložením dna hlouběji než 2,5 m se příslušná vzdálenost zvětšuje o 1 m. Nezaměňuj měření od vnějšího líce s měřením od osy.",
+          "Zemní práce, stavby a další omezení přístupu v pásmu vyžadují písemný souhlas vlastníka, případně provozovatele v zákonném režimu; zákon upravuje i další postup při nezískání souhlasu.",
+          "Přípojku pořizuje odběratel na své náklady, není-li dohodnuto jinak. Vlastník či provozovatel veřejného vodovodu nebo kanalizace umožní připojení, pokud to dovolují kapacitní a technické možnosti."
+        ],
+        "example": "Řad o průměru 300 mm je uložen dnem 3 m pod povrchem. Základní pásmo 1,5 m se podle uvedeného pravidla zvětšuje o 1 m na každé straně. Před zemními pracemi se ověří skutečná poloha a souhlasy.",
+        "key": "Do 500 mm: 1,5 m; nad 500 mm: 2,5 m od líce; za stanovených podmínek +1 m.",
+        "ids": [
+          "M9",
+          "M10",
+          "M11",
+          "M18",
+          "M19"
+        ],
+        "check": {
+          "q": "Měří se ochranné pásmo řadu od jeho osy?",
+          "a": [
+            "Ne, od vnějšího líce.",
+            "Ano, vždy.",
+            "Ano, pokud je potrubí plastové."
+          ],
+          "correct": 0,
+          "why": "§ 23 používá vnější líc."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "M9",
+        "q": "Jaká je základní šířka ochranného pásma vodovodního řadu či kanalizační stoky do průměru 500 mm na každou stranu od vnějšího líce?",
+        "a": [
+          "1,5 m",
+          "0,5 m",
+          "1,0 m",
+          "2,5 m"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Do 500 mm: 1,5 m; nad 500 mm: 2,5 m od líce; za stanovených podmínek +1 m. Právní opora: § 23 odst. 3 zákona o vodovodech a kanalizacích."
+      },
+      {
+        "id": "M10",
+        "q": "Jaká je základní šířka ochranného pásma vodovodního řadu či kanalizační stoky o průměru nad 500 mm na každou stranu od vnějšího líce (bez případného rozšíření kvůli hloubce uložení)?",
+        "a": [
+          "2,5 m",
+          "1,0 m",
+          "1,5 m",
+          "4,0 m"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Do 500 mm: 1,5 m; nad 500 mm: 2,5 m od líce; za stanovených podmínek +1 m. Právní opora: § 23 odst. 3 zákona o vodovodech a kanalizacích."
+      },
+      {
+        "id": "M11",
+        "q": "Kdo pořizuje vodovodní nebo kanalizační přípojky?",
+        "a": [
+          "odběratel na své náklady, není-li dohodnuto jinak",
+          "vždy obec ze svého rozpočtu",
+          "vždy stát bez ohledu na dohodu",
+          "výhradně provozovatel na své náklady bez možnosti jiné dohody"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Do 500 mm: 1,5 m; nad 500 mm: 2,5 m od líce; za stanovených podmínek +1 m. Právní opora: § 3 odst. 6 zákona o vodovodech a kanalizacích."
+      },
+      {
+        "id": "M18",
+        "q": "Vlastník nebo provozovatel vodovodu nebo kanalizace pro veřejnou potřebu je povinen umožnit připojení stavby na ně,…",
+        "a": [
+          "pokud připojení umožňují kapacitní a technické možnosti",
+          "bez ohledu na kapacitu a technické možnosti",
+          "pouze pokud je stavebník vlastníkem celé vodovodní sítě",
+          "výhradně pokud stavba leží v majetku obce"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Do 500 mm: 1,5 m; nad 500 mm: 2,5 m od líce; za stanovených podmínek +1 m. Právní opora: § 8 odst. 5 zákona o vodovodech a kanalizacích."
+      },
+      {
+        "id": "M19",
+        "q": "V ochranném pásmu vodovodního řadu lze provádět zemní práce, stavby a provádět činnosti, které omezují přístup k řadu…",
+        "a": [
+          "jen s písemným souhlasem vlastníka (příp. provozovatele)",
+          "bez souhlasu, kdykoli je stavebník vlastníkem pozemku",
+          "pouze na základě ústního souhlasu souseda",
+          "bez jakéhokoli omezení přístupu k řadu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Do 500 mm: 1,5 m; nad 500 mm: 2,5 m od líce; za stanovených podmínek +1 m. Právní opora: § 23 odst. 4 zákona o vodovodech a kanalizacích."
+      }
+    ]
+  },
+  {
+    "code": "N1",
+    "title": "Geologický průzkum a ochrana nerostů",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 8,
+    "topic": "N",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákony 62/1988 Sb., 44/1988 Sb. a 61/1988 Sb.; báňské prováděcí předpisy. Výklad vychází ze zkušebního podkladu; zvláštní podmínky ověř v aktuálním předpisu.",
+    "blocks": [
+      {
+        "title": "Průzkum pozemku a nerostné bohatství",
+        "intro": "Geologické práce poskytují informace o podloží, ale mohou vyžadovat právní vstup na cizí pozemek.",
+        "paragraphs": [
+          "Při geologických pracích se zásahem do cizího pozemku vzniká oprávnění podle podkladu písemnou dohodou s vlastníkem či nájemcem nebo příslušným rozhodnutím krajského úřadu o omezení práv. Po skončení se pozemek neprodleně uvede do předešlého stavu, případně po dohodě rekultivuje.",
+          "Horní zákon podle podkladu rozlišuje výhradní ložiska, ložiska strategického významu a ložiska nevyhrazených nerostů. Ložisko nevyhrazených nerostů je součástí pozemku; režim nerostného bohatství a strategického významu má zvláštní pravidla.",
+          "Při územním plánování se vychází z podkladů o známých a předpokládaných ložiskách a hledá se řešení zohledňující ochranu a využití nerostného bohatství. Samotná absence těžby dnes neznamená absenci chráněných zájmů."
+        ],
+        "example": "Projektant připravuje využití plochy, v jejímž okolí jsou geologicky evidována ložiska. Ověří se příslušné podklady ještě před rozhodnutím o prostorovém řešení.",
+        "key": "Geologický zásah do cizího pozemku vyžaduje právní titul; územní plánování respektuje ložiskové poměry.",
+        "ids": [
+          "N2",
+          "N3",
+          "N5",
+          "N6",
+          "N7"
+        ],
+        "check": {
+          "q": "Náleží ložisko nevyhrazených nerostů automaticky státu?",
+          "a": [
+            "Ne, je součástí pozemku a náleží vlastníkovi.",
+            "Ano, všechna ložiska vlastní stát.",
+            "Ano, pokud je zatím nevyužité."
+          ],
+          "correct": 0,
+          "why": "Horní zákon rozlišuje vyhrazené a nevyhrazené nerosty."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "N2",
+        "q": "Právo vstupu na cizí pozemky za účelem provádění geologických prací se zásahem do tohoto pozemku vzniká…",
+        "a": [
+          "písemnou dohodou s vlastníkem nebo nájemcem pozemku, popř. rozhodnutím příslušného krajského úřadu o omezení vlastnických práv vlastníka nebo nájemce nemovitosti uložením povinnosti strpět provedení geologických prací",
+          "pouze ústním oznámením bez dohody nebo rozhodnutí",
+          "automaticky samotným zakoupením geologického nářadí",
+          "výhradně na základě rozhodnutí stavebního podnikatele"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Geologický zásah do cizího pozemku vyžaduje právní titul; územní plánování respektuje ložiskové poměry. Právní opora: § 14 odst. 1 a 2 zákona o geologických pracích."
+      },
+      {
+        "id": "N3",
+        "q": "Pozemky dotčené provedením geologických prací spojených se zásahem do pozemku, popřípadě s vyznačením a uchováváním výzkumných a průzkumných děl, je organizace po ukončení prací povinna…",
+        "a": [
+          "neprodleně po ukončení prací uvést do předešlého stavu, popř. pozemky po dohodě s vlastníkem rekultivovat",
+          "ponechat bez jakékoli obnovy",
+          "uvést do předešlého stavu až na žádost po deseti letech",
+          "převést pozemky do svého vlastnictví"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Geologický zásah do cizího pozemku vyžaduje právní titul; územní plánování respektuje ložiskové poměry. Právní opora: § 16 odst. 2 zákona o geologických pracích."
+      },
+      {
+        "id": "N5",
+        "q": "Jaké je členění ložisek nerostů podle horního zákona?",
+        "a": [
+          "výhradní ložiska, ložiska strategického významu, ložiska nevyhrazených nerostů",
+          "pouze povrchová a podzemní ložiska",
+          "pouze ložiska státní a obecní",
+          "pouze ložiska stavebních materiálů bez dalšího členění"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Geologický zásah do cizího pozemku vyžaduje právní titul; územní plánování respektuje ložiskové poměry. Právní opora: § 4, § 6, § 6a a § 7 horního zákona."
+      },
+      {
+        "id": "N6",
+        "q": "Komu náleží ložisko nevyhrazených nerostů?",
+        "a": [
+          "vlastníku pozemku, jehož je ložisko součástí",
+          "vždy státu bez ohledu na druh ložiska",
+          "vždy obci",
+          "první osobě, která ložisko objeví"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Geologický zásah do cizího pozemku vyžaduje právní titul; územní plánování respektuje ložiskové poměry. Právní opora: § 7 horního zákona."
+      },
+      {
+        "id": "N7",
+        "q": "Jak projektanti územně plánovací dokumentace zabezpečí ochranu nerostného bohatství při územně plánovací činnosti podle zákona č. 44/1988 Sb., o ochraně a využití nerostného bohatství (horní zákon)?",
+        "a": [
+          "vychází z podkladů o zjištěných a předpokládaných ložiskách a navrhnou řešení, které je z hlediska ochrany a využití nerostného bohatství nejvýhodnější",
+          "zcela pominou údaje o ložiskách",
+          "posoudí výhradně dopravní dostupnost",
+          "navrhnou zastavění všech ložisek bez posouzení ochrany nerostného bohatství"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Geologický zásah do cizího pozemku vyžaduje právní titul; územní plánování respektuje ložiskové poměry. Právní opora: § 15 horního zákona."
+      }
+    ]
+  },
+  {
+    "code": "N2",
+    "title": "Podzemní díla a báňská působnost",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 8,
+    "topic": "N",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákony 62/1988 Sb., 44/1988 Sb. a 61/1988 Sb.; báňské prováděcí předpisy. Výklad vychází ze zkušebního podkladu; zvláštní podmínky ověř v aktuálním předpisu.",
+    "blocks": [
+      {
+        "title": "Odborné oprávnění, průzkum a bezpečnost podzemního díla",
+        "intro": "Některé stavební činnosti podléhají báňským předpisům. Samotné stavební oprávnění nemusí dostačovat.",
+        "paragraphs": [
+          "Činnost prováděná hornickým způsobem je taxativně vymezena zákonem č. 61/1988 Sb. Podklad uvádí např. vrty hlubší než 30 m, vymezené podzemní práce a ražení tunelů. Příslušné oprávnění organizace a kvalifikace osob se ověřují u báňské správy; otázka N12 používá pojem osvědčení, v praxi je třeba rozlišit oprávnění organizace a osvědčení fyzické osoby.",
+          "Podzemní objekty zahrnují podle podkladu např. tunely metra, jiné tunely a štoly delší než 50 m a kanalizační stoky o průřezu nad 2 m² a délce nad 50 m. Podzemním dílem mohou být i vymezené protlaky či vrty s pobytem osob a ražené kolektory. Pro stavby určené k výrobě, zpracování a skladování výbušnin stanoví podmínky prováděcí vyhlášky ČBÚ.",
+          "Projekt vychází z geologického a inženýrskogeologického průzkumu včetně rizikové analýzy vlivu na okolí. Dokumentace geologických poměrů se průběžně doplňuje, protože skutečné podmínky se mohou lišit od předpokladů. Konkrétní rizikové práce vyžadují odborný postup a odpovídající oprávnění."
+        ],
+        "example": "Při přípravě raženého kolektoru pod zastavěným územím se neřeší jen jeho vnitřní rozměry. Odborný průzkum a riziková analýza musí zohlednit okolní stavby a možné ovlivnění. Při zjištění jiných poměrů se aktualizuje dokumentace a odborný postup.",
+        "key": "Podzemní dílo: právní zařazení, odborné oprávnění, průzkum, riziková analýza a průběžná dokumentace.",
+        "ids": [
+          "N11",
+          "N12",
+          "N13",
+          "N17",
+          "N18",
+          "N20",
+          "N21"
+        ],
+        "check": {
+          "q": "Stačí před zahájením podzemního díla pouze rozpočet a situační výkres?",
+          "a": [
+            "Ne, je třeba geologický a inženýrskogeologický průzkum a rizikové posouzení v příslušném režimu.",
+            "Ano.",
+            "Ano, pokud je dílo krátké."
+          ],
+          "correct": 0,
+          "why": "Podklad N20 vyžaduje průzkum a analýzu rizik."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "N11",
+        "q": "Co spadá do činnosti prováděné hornickým způsobem?",
+        "a": [
+          "činnosti taxativně vyjmenované v zákoně o hornické činnosti, výbušninách a o státní báňské správě, například vrty hlubší než 30 m, zajištění stability podzemních prostor, zpřístupňování jeskyní, hloubení důlních jam a studní, ražení štol a tunelů, těžba písku v korytech vodních toků",
+          "výhradně běžné malování interiéru",
+          "každá oprava chodníku bez ohledu na její charakter",
+          "výhradně administrativní evidence pozemků"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Podzemní dílo: právní zařazení, odborné oprávnění, průzkum, riziková analýza a průběžná dokumentace. Právní opora: § 3 zákona č. 61/1988 Sb.."
+      },
+      {
+        "id": "N12",
+        "q": "Co je nezbytné pro oprávněný výkon činnosti prováděné hornickým způsobem?",
+        "a": [
+          "Příslušné oprávnění podle báňských předpisů a zákonem požadovaná odborná způsobilost.",
+          "Pouhé vlastnictví pozemku.",
+          "Pouze volná živnost bez báňského oprávnění.",
+          "Pouhý souhlas objednatele."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Podzemní dílo: právní zařazení, odborné oprávnění, průzkum, riziková analýza a průběžná dokumentace. Právní opora: § 5 odst. 2 a § 3a zákona č. 61/1988 Sb.."
+      },
+      {
+        "id": "N13",
+        "q": "Co jsou to podzemní objekty podle zákona o hornické činnosti, výbušninách a o státní báňské správě?",
+        "a": [
+          "například tunely a štoly metra, tunely a štoly, pokud jejich délka přesahuje 50 m, kanalizační stoky o světlém průřezu větším než 2 m2 , pokud jejich délka přesahuje 50 m",
+          "každý sklep bez ohledu na jeho parametry",
+          "pouze povrchové zpevněné plochy",
+          "výhradně vodovodní přípojky libovolného průřezu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Podzemní dílo: právní zařazení, odborné oprávnění, průzkum, riziková analýza a průběžná dokumentace. Právní opora: § 37 odst. 1 zákona č. 61/1988 Sb.."
+      },
+      {
+        "id": "N17",
+        "q": "Podmínky pro projektování a umísťování staveb určených k výrobě, zpracování a skladování výbušnin stanoví…",
+        "a": [
+          "prováděcí vyhlášky Českého báňského úřadu k zákonu o hornické činnosti",
+          "výhradně katastrální zákon",
+          "pouze cenový předpis výrobce",
+          "výhradně vnitřní směrnice jednotlivého stavebníka"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Podzemní dílo: právní zařazení, odborné oprávnění, průzkum, riziková analýza a průběžná dokumentace. Právní opora: § 22 odst. 6 zákona č. 61/1988 Sb.."
+      },
+      {
+        "id": "N18",
+        "q": "Za podzemní dílo se podle báňských právních předpisů…",
+        "a": [
+          "mimo jiné považuje i velkoprůměrový vrt nebo protlak, pokud se v nich mohou zdržovat osoby. Za podzemní dílo se považuje podzemní stavba i mělce uložená podzemní liniová stavba, zejména ražená kanalizace a kolektor",
+          "považuje výhradně svislá důlní jáma",
+          "považují pouze stavby, které vystupují nad terén",
+          "nepovažují žádné ražené kanalizace ani kolektory"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Podzemní dílo: právní zařazení, odborné oprávnění, průzkum, riziková analýza a průběžná dokumentace. Právní opora: § 2 odst. 2 písm. a) vyhlášky ČBÚ č. 55/1996 Sb.."
+      },
+      {
+        "id": "N20",
+        "q": "Podkladem pro vypracování projektu podzemního díla je…",
+        "a": [
+          "geologický a inženýrskogeologický průzkum. Součástí projektu musí být mimo jiné riziková analýza faktorů ovlivňujících bezpečnost provádění díla a objektů v dosahu možného ovlivnění na základě celkového vyhodnocení výsledků geologického a inženýrskogeologického průzkumu",
+          "výhradně rozpočet bez průzkumu",
+          "pouze katastrální mapa bez geologických informací",
+          "výhradně harmonogram bez posouzení rizik"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Podzemní dílo: právní zařazení, odborné oprávnění, průzkum, riziková analýza a průběžná dokumentace. Právní opora: § 16a odst. 2 a 3 vyhlášky ČBÚ č. 55/1996 Sb.."
+      },
+      {
+        "id": "N21",
+        "q": "Vedení podzemního díla je dovoleno…",
+        "a": [
+          "je-li zpracována a doplňována geologická a inženýrskogeologická dokumentace, která zajišťuje potřebné informace o poměrech, ve kterých má být dílo bezpečně vedeno. Inženýrskogeologická dokumentace obsahuje mimo jiné údaje i o okolí podzemního díla do vzdálenosti jeho možného ovlivnění",
+          "bez geologické dokumentace, pokud je dílo krátké",
+          "výhradně podle odhadu bez doplňování poznatků",
+          "bez posouzení okolí díla v dosahu možného ovlivnění"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Podzemní dílo: právní zařazení, odborné oprávnění, průzkum, riziková analýza a průběžná dokumentace. Právní opora: § 17 odst. 1 a 3 vyhlášky ČBÚ č. 55/1996 Sb.."
+      }
+    ]
   }
 ];
