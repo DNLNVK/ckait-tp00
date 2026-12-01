@@ -116,7 +116,8 @@ const lectureData = [
           "Pouze novostavby."
         ],
         "correct": 1,
-        "why": "Viz definice záměru, A1."
+        "why": "Viz definice záměru, A1.",
+        "block": 0
       },
       {
         "q": "Je pevné spojení se zemí nezbytnou podmínkou stavby?",
@@ -126,7 +127,8 @@ const lectureData = [
           "Ne."
         ],
         "correct": 2,
-        "why": "A4: pevné spojení se zemí není nezbytné."
+        "why": "A4: pevné spojení se zemí není nezbytné.",
+        "block": 1
       },
       {
         "q": "Jaké čtyři kategorie staveb zná stavební zákon?",
@@ -136,7 +138,8 @@ const lectureData = [
           "Bytové, občanské, průmyslové a dopravní."
         ],
         "correct": 0,
-        "why": "A5, § 5 odst. 2."
+        "why": "A5, § 5 odst. 2.",
+        "block": 2
       },
       {
         "q": "Co je podle zákona dočasná stavba?",
@@ -146,7 +149,8 @@ const lectureData = [
           "Stavba s dobou trvání předem omezenou stavebním úřadem."
         ],
         "correct": 2,
-        "why": "A6, § 5 odst. 5."
+        "why": "A6, § 5 odst. 5.",
+        "block": 2
       },
       {
         "q": "Co určuje hlavní stavbu souboru?",
@@ -156,7 +160,8 @@ const lectureData = [
           "Cena stavebních prací."
         ],
         "correct": 0,
-        "why": "A9, § 5 odst. 4."
+        "why": "A9, § 5 odst. 4.",
+        "block": 2
       },
       {
         "q": "Může změna v užívání spadat pod změnu dokončené stavby?",
@@ -166,7 +171,8 @@ const lectureData = [
           "Jen pokud dojde ke zvýšení stavby."
         ],
         "correct": 1,
-        "why": "A11 zahrnuje také změnu v užívání."
+        "why": "A11 zahrnuje také změnu v užívání.",
+        "block": 3
       },
       {
         "q": "Jak označíme zvýšení stavby dalším podlažím?",
@@ -176,7 +182,8 @@ const lectureData = [
           "Nástavba."
         ],
         "correct": 2,
-        "why": "A12: stavební úprava nezvyšuje stavbu."
+        "why": "A12: stavební úprava nezvyšuje stavbu.",
+        "block": 3
       },
       {
         "q": "Může výrobek plnící funkci stavby být stavbou?",
@@ -186,10 +193,12 @@ const lectureData = [
           "Pouze tehdy, má-li základovou desku."
         ],
         "correct": 0,
-        "why": "A3, § 5 odst. 1."
+        "why": "A3, § 5 odst. 1.",
+        "block": 1
       }
     ],
-    "topic": "A"
+    "topic": "A",
+    "code": "A1"
   },
   {
     "title": "Drobné, jednoduché, vyhrazené a ostatní stavby",
@@ -352,7 +361,8 @@ const lectureData = [
           "Všechny stavby realizované svépomocí."
         ],
         "correct": 1,
-        "why": "A79 rozlišuje drobné stavby a určité změny využití území."
+        "why": "A79 rozlišuje drobné stavby a určité změny využití území.",
+        "block": 0
       },
       {
         "q": "Kdo zpracuje dokumentaci pro povolení jednoduchého rodinného domu?",
@@ -362,7 +372,8 @@ const lectureData = [
           "Projektant."
         ],
         "correct": 2,
-        "why": "A71."
+        "why": "A71.",
+        "block": 2
       },
       {
         "q": "Je u jednoduché garáže do 5 m výšky s jedním nadzemním podlažím, podsklepené nejvýše do hloubky 3 m, popsané v A76, povinná dokumentace pro provádění stavby?",
@@ -372,7 +383,8 @@ const lectureData = [
           "Pouze proto, že má jedno nadzemní podlaží."
         ],
         "correct": 0,
-        "why": "A76 uvádí výjimku pro popsanou garáž."
+        "why": "A76 uvádí výjimku pro popsanou garáž.",
+        "block": 2
       },
       {
         "q": "Musí být u nástavby rodinného domu zajištěn stavbyvedoucí?",
@@ -382,7 +394,8 @@ const lectureData = [
           "Pouze pokud stavbu provádí více firem."
         ],
         "correct": 1,
-        "why": "A30."
+        "why": "A30.",
+        "block": 3
       },
       {
         "q": "Který úřad podle A70 rozhoduje o vyhrazených stavbách?",
@@ -392,7 +405,8 @@ const lectureData = [
           "Dopravní a energetický stavební úřad."
         ],
         "correct": 2,
-        "why": "A70."
+        "why": "A70.",
+        "block": 4
       },
       {
         "q": "Musí být dokumentace pro provádění zpracována i u ostatních staveb?",
@@ -402,7 +416,8 @@ const lectureData = [
           "Ne, pokud stavbu provádí podnikatel."
         ],
         "correct": 0,
-        "why": "A78."
+        "why": "A78.",
+        "block": 4
       },
       {
         "q": "Vyžaduje každá jednoduchá stavba kolaudační rozhodnutí?",
@@ -412,7 +427,8 @@ const lectureData = [
           "Jen pokud má jedno nadzemní podlaží."
         ],
         "correct": 1,
-        "why": "A91: ne všechny jednoduché stavby vyžadují kolaudaci."
+        "why": "A91: ne všechny jednoduché stavby vyžadují kolaudaci.",
+        "block": 4
       },
       {
         "q": "Může dokumentaci některých jednoduchých staveb zpracovat i jiná zákonem kvalifikovaná osoba než projektant?",
@@ -422,7 +438,8 @@ const lectureData = [
           "Ano, při splnění zákonných podmínek."
         ],
         "correct": 2,
-        "why": "A49."
+        "why": "A49.",
+        "block": 2
       },
       {
         "q": "Znamená svépomoc vždy možnost stavět bez odborného vedení?",
@@ -432,10 +449,12 @@ const lectureData = [
           "Ano, pokud stavebník vlastní pozemek."
         ],
         "correct": 0,
-        "why": "A30 a A53: rozhodují zákonné podmínky."
+        "why": "A30 a A53: rozhodují zákonné podmínky.",
+        "block": 3
       }
     ],
-    "topic": "A"
+    "topic": "A",
+    "code": "A2"
   },
   {
     "title": "Stavební pozemek, budova a bydlení",
@@ -526,7 +545,7 @@ const lectureData = [
         "intro": "V této části se naučíme nezaměňovat plochu místnosti, zastavěnou plochu objektu a požadavky na přístupnost.",
         "paragraphs": [
           "Obytná místnost musí splňovat požadavky na bydlení a mít alespoň 8 m², pokud byt obsahuje více obytných místností. Tvoří-li byt jediná obytná místnost, činí minimum 16 m². Samotná výměra nezaručuje splnění ostatních požadavků, například na osvětlení, větrání nebo vytápění.",
-          "Přístupnost sleduje bezpečné samostatné užívání stavby i pozemku. Týká se nejen lidí na vozíku, ale také osob se smyslovým postižením, seniorů, těhotných žen a osob doprovázejících malé dítě.",
+          "Přístupnost sleduje bezpečné samostatné užívání stavby i pozemku. Týká se nejen lidí na vozíku, ale také osob se smyslovým postižením, seniorů, těhotných žen a osob doprovázejících malé dítě. Přístupnost při užívání je také jedním ze základních požadavků na stavby podle § 145.",
           "Zastavěnou plochu určuje půdorysný průmět vnějších obrysů nadzemních i podzemních podlaží. Zahrnuje lodžie a arkýře; u zastřešené části bez svislých obvodových konstrukcí vychází z průmětu střechy. Nejde o součet podlahových ploch jednotlivých podlaží. Překrývající se průměty se nepočítají opakovaně."
         ],
         "example": "Dvoupodlažní budova má obě podlaží o shodném vnějším obrysu 10 × 8 m a žádné přesahy ani větší podzemní část. Zastavěná plocha je 80 m², nikoli 160 m². V jednopokojovém bytě s jedinou obytnou místností o 12 m² není splněno minimum 16 m².",
@@ -560,7 +579,8 @@ const lectureData = [
           "Ne"
         ],
         "correct": 0,
-        "why": "Pozemek určuje prostor záměru, staveniště prostor provádění nebo odstraňování. Právní opora: § 9 odst. 1 stavebního zákona."
+        "why": "Pozemek určuje prostor záměru, staveniště prostor provádění nebo odstraňování. Právní opora: § 9 odst. 1 stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A14",
@@ -572,7 +592,8 @@ const lectureData = [
           "pozemek, který je vždy totožný s jednou parcelou"
         ],
         "correct": 0,
-        "why": "Pozemek určuje prostor záměru, staveniště prostor provádění nebo odstraňování. Právní opora: § 12 písm. b) stavebního zákona."
+        "why": "Pozemek určuje prostor záměru, staveniště prostor provádění nebo odstraňování. Právní opora: § 12 písm. b) stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A15",
@@ -584,7 +605,8 @@ const lectureData = [
           "hranice zastavěného území obce"
         ],
         "correct": 0,
-        "why": "Uliční čára = hranice veřejného prostranství; stavební čára = poloha hrany stavby. Právní opora: § 12 písm. m) stavebního zákona."
+        "why": "Uliční čára = hranice veřejného prostranství; stavební čára = poloha hrany stavby. Právní opora: § 12 písm. m) stavebního zákona.",
+        "block": 1
       },
       {
         "id": "A16",
@@ -596,7 +618,8 @@ const lectureData = [
           "hranice katastrálního území"
         ],
         "correct": 0,
-        "why": "Uliční čára = hranice veřejného prostranství; stavební čára = poloha hrany stavby. Právní opora: § 12 písm. n) stavebního zákona."
+        "why": "Uliční čára = hranice veřejného prostranství; stavební čára = poloha hrany stavby. Právní opora: § 12 písm. n) stavebního zákona.",
+        "block": 1
       },
       {
         "id": "A17",
@@ -608,7 +631,8 @@ const lectureData = [
           "prostor uvnitř již dokončené stavby"
         ],
         "correct": 0,
-        "why": "Uliční čára = hranice veřejného prostranství; stavební čára = poloha hrany stavby. Právní opora: § 12 písm. o) stavebního zákona."
+        "why": "Uliční čára = hranice veřejného prostranství; stavební čára = poloha hrany stavby. Právní opora: § 12 písm. o) stavebního zákona.",
+        "block": 1
       },
       {
         "id": "A18",
@@ -620,7 +644,8 @@ const lectureData = [
           "Ano, pokud je evidována v katastru."
         ],
         "correct": 0,
-        "why": "Maximálně tři byty a zákonné podmínky podlaží; ustoupení třetího NP alespoň 2 m na příslušné straně. Právní opora: § 13 písm. a) stavebního zákona."
+        "why": "Maximálně tři byty a zákonné podmínky podlaží; ustoupení třetího NP alespoň 2 m na příslušné straně. Právní opora: § 13 písm. a) stavebního zákona.",
+        "block": 2
       },
       {
         "id": "A19",
@@ -632,7 +657,8 @@ const lectureData = [
           "Ne, rodinný dům třetí nadzemní podlaží mít nikdy nemůže."
         ],
         "correct": 0,
-        "why": "Maximálně tři byty a zákonné podmínky podlaží; ustoupení třetího NP alespoň 2 m na příslušné straně. Právní opora: § 13 písm. c) stavebního zákona."
+        "why": "Maximálně tři byty a zákonné podmínky podlaží; ustoupení třetího NP alespoň 2 m na příslušné straně. Právní opora: § 13 písm. c) stavebního zákona.",
+        "block": 2
       },
       {
         "id": "A20",
@@ -644,7 +670,8 @@ const lectureData = [
           "čtyři"
         ],
         "correct": 0,
-        "why": "Maximálně tři byty a zákonné podmínky podlaží; ustoupení třetího NP alespoň 2 m na příslušné straně. Právní opora: § 13 písm. c) stavebního zákona."
+        "why": "Maximálně tři byty a zákonné podmínky podlaží; ustoupení třetího NP alespoň 2 m na příslušné straně. Právní opora: § 13 písm. c) stavebního zákona.",
+        "block": 2
       },
       {
         "id": "A21",
@@ -656,7 +683,8 @@ const lectureData = [
           "výhradně přizpůsobení stavby osobám na vozíku bez zohlednění dalších skupin"
         ],
         "correct": 0,
-        "why": "Plochy mají různé definice; 8 m² ve vícepokojovém bytě, 16 m² u jediné obytné místnosti. Právní opora: § 13 písm. d) stavebního zákona."
+        "why": "Plochy mají různé definice; 8 m² ve vícepokojovém bytě, 16 m² u jediné obytné místnosti. Právní opora: § 13 písm. d) stavebního zákona.",
+        "block": 3
       },
       {
         "id": "A22",
@@ -668,7 +696,8 @@ const lectureData = [
           "16 m²"
         ],
         "correct": 0,
-        "why": "Plochy mají různé definice; 8 m² ve vícepokojovém bytě, 16 m² u jediné obytné místnosti. Právní opora: § 13 písm. i) a l) stavebního zákona."
+        "why": "Plochy mají různé definice; 8 m² ve vícepokojovém bytě, 16 m² u jediné obytné místnosti. Právní opora: § 13 písm. i) a l) stavebního zákona.",
+        "block": 3
       },
       {
         "id": "A23",
@@ -680,7 +709,8 @@ const lectureData = [
           "20 m²"
         ],
         "correct": 0,
-        "why": "Plochy mají různé definice; 8 m² ve vícepokojovém bytě, 16 m² u jediné obytné místnosti. Právní opora: § 13 písm. i) a l) stavebního zákona."
+        "why": "Plochy mají různé definice; 8 m² ve vícepokojovém bytě, 16 m² u jediné obytné místnosti. Právní opora: § 13 písm. i) a l) stavebního zákona.",
+        "block": 3
       },
       {
         "id": "A24",
@@ -690,7 +720,8 @@ const lectureData = [
           "Ne"
         ],
         "correct": 0,
-        "why": "Plochy mají různé definice; 8 m² ve vícepokojovém bytě, 16 m² u jediné obytné místnosti. Právní opora: § 13 písm. d) stavebního zákona."
+        "why": "Plochy mají různé definice; 8 m² ve vícepokojovém bytě, 16 m² u jediné obytné místnosti. Právní opora: § 13 písm. d) stavebního zákona.",
+        "block": 3
       },
       {
         "id": "A25",
@@ -700,7 +731,8 @@ const lectureData = [
           "Ne"
         ],
         "correct": 0,
-        "why": "Plochy mají různé definice; 8 m² ve vícepokojovém bytě, 16 m² u jediné obytné místnosti. Právní opora: § 13 písm. o) stavebního zákona."
+        "why": "Plochy mají různé definice; 8 m² ve vícepokojovém bytě, 16 m² u jediné obytné místnosti. Právní opora: § 13 písm. o) stavebního zákona.",
+        "block": 3
       },
       {
         "id": "A45",
@@ -712,7 +744,8 @@ const lectureData = [
           "Ano, pokud se jedná o jednoduchou stavbu."
         ],
         "correct": 0,
-        "why": "Pozemek určuje prostor záměru, staveniště prostor provádění nebo odstraňování. Právní opora: § 143 odst. 4 stavebního zákona."
+        "why": "Pozemek určuje prostor záměru, staveniště prostor provádění nebo odstraňování. Právní opora: § 143 odst. 4 stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A46",
@@ -722,9 +755,11 @@ const lectureData = [
           "Ne"
         ],
         "correct": 0,
-        "why": "Plochy mají různé definice; 8 m² ve vícepokojovém bytě, 16 m² u jediné obytné místnosti. Právní opora: § 145 odst. 1 písm. e) stavebního zákona."
+        "why": "Plochy mají různé definice; 8 m² ve vícepokojovém bytě, 16 m² u jediné obytné místnosti. Právní opora: § 145 odst. 1 písm. e) stavebního zákona.",
+        "block": 3
       }
-    ]
+    ],
+    "code": "A3"
   },
   {
     "title": "Územní plánování a požadavky na výstavbu",
@@ -737,7 +772,7 @@ const lectureData = [
         "intro": "Územní plánování postupuje od širších souvislostí k detailu konkrétního místa. Nejdříve se nauč rozlišovat nástroje, které tento postup zajišťují.",
         "paragraphs": [
           "Čtyři druhy územně plánovací dokumentace jsou územní rozvojový plán, zásady územního rozvoje, územní plán a regulační plán. Jejich typická posloupnost jde od celostátního a krajského měřítka k obecnímu a detailnímu řešení.",
-          "Bezprostředně nadřazený dokument regulačního plánu je územní plán. Pro územní plán jsou jím zásady územního rozvoje. Územní studie sice slouží jako plánovací podklad, není však jedním ze čtyř druhů územně plánovací dokumentace.",
+          "Bezprostředně nadřazený dokument regulačního plánu je územní plán. Pro územní plán jsou jím zásady územního rozvoje. Územní studie sice slouží jako plánovací podklad, není však jedním ze čtyř druhů územně plánovací dokumentace. Územní studii musí podle § 156 odst. 1 zpracovat projektant.",
           "Územní plán zpravidla řeší funkční a prostorové uspořádání obce, regulační plán řeší vymezené území podrobněji. Při posuzování záměru je třeba zjistit, jaké dokumenty a regulativy pro místo skutečně platí."
         ],
         "example": "Obecní územní plán vymezí plochu bydlení. Regulační plán pro její konkrétní část může upřesnit polohu staveb, veřejných prostor a infrastruktury. Podrobný dokument musí respektovat nadřazené řešení.",
@@ -790,7 +825,8 @@ const lectureData = [
         "paragraphs": [
           "Požadavky na výstavbu se týkají vymezování pozemků, umístění staveb a technického řešení. Vzájemný odstup musí mimo jiné umožnit údržbu. Není tedy správné mechanicky použít jedno číslo na všechny stavební situace.",
           "U změn dokončených staveb se požadavky podle § 137 odst. 4 uplatňují v rozsahu, v němž to nevylučují závažné územně technické či stavebně technické důvody nebo jiný veřejný zájem. Jde o posouzení konkrétní situace, nikoli paušální osvobození.",
-          "Výjimka je možná jen tam, kde ji prováděcí předpis výslovně připouští a jsou splněny zákonné podmínky ochrany zdraví, bezpečnosti, životního prostředí a okolních pozemků a staveb. Praha, Brno a Ostrava mají zákonné zmocnění k vlastní úpravě podrobných požadavků v příslušném rozsahu."
+          "Výjimka je možná jen tam, kde ji prováděcí předpis výslovně připouští a jsou splněny zákonné podmínky ochrany zdraví, bezpečnosti, životního prostředí a okolních pozemků a staveb. Praha, Brno a Ostrava mají zákonné zmocnění k vlastní úpravě podrobných požadavků v příslušném rozsahu.",
+          "Je-li výjimka potřebná k povolení záměru, žádost o ni se podle § 228 odst. 2 zahrnuje do žádosti o povolení záměru; nevydává se namísto povolení."
         ],
         "example": "Při úpravě starého objektu se zjistí, že některý současný parametr nelze bez zásadního stavebního zásahu dodržet. Projektant musí konkrétní důvod odborně posoudit a doložit; nelze jednoduše prohlásit, že pro rekonstrukce pravidla neplatí.",
         "key": "Výjimka není automatická. Rozhoduje přípustnost v konkrétním ustanovení a splnění podmínek.",
@@ -825,7 +861,8 @@ const lectureData = [
           "územní studie"
         ],
         "correct": 0,
-        "why": "ÚRP → ZÚR → ÚP → RP; územní studie není územně plánovací dokumentací. Právní opora: § 12 písm. p) bod 1 stavebního zákona."
+        "why": "ÚRP → ZÚR → ÚP → RP; územní studie není územně plánovací dokumentací. Právní opora: § 12 písm. p) bod 1 stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A36",
@@ -837,7 +874,8 @@ const lectureData = [
           "pasport stavby"
         ],
         "correct": 0,
-        "why": "ÚRP → ZÚR → ÚP → RP; územní studie není územně plánovací dokumentací. Právní opora: § 12 písm. p) bod 2 stavebního zákona."
+        "why": "ÚRP → ZÚR → ÚP → RP; územní studie není územně plánovací dokumentací. Právní opora: § 12 písm. p) bod 2 stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A37",
@@ -849,7 +887,8 @@ const lectureData = [
           "pouze územní rozvojový plán a pasport stavby"
         ],
         "correct": 0,
-        "why": "ÚRP → ZÚR → ÚP → RP; územní studie není územně plánovací dokumentací. Právní opora: § 61 písm. c) stavebního zákona."
+        "why": "ÚRP → ZÚR → ÚP → RP; územní studie není územně plánovací dokumentací. Právní opora: § 61 písm. c) stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A38",
@@ -861,7 +900,8 @@ const lectureData = [
           "k vydání kolaudačního rozhodnutí bez kontroly"
         ],
         "correct": 0,
-        "why": "Uzávěra omezuje stavební činnost; plánovací smlouva sjednává vzájemnou součinnost. Právní opora: § 123 odst. 1 stavebního zákona."
+        "why": "Uzávěra omezuje stavební činnost; plánovací smlouva sjednává vzájemnou součinnost. Právní opora: § 123 odst. 1 stavebního zákona.",
+        "block": 1
       },
       {
         "id": "A39",
@@ -873,7 +913,8 @@ const lectureData = [
           "výhradně stanovení ceny za projektovou dokumentaci"
         ],
         "correct": 0,
-        "why": "Uzávěra omezuje stavební činnost; plánovací smlouva sjednává vzájemnou součinnost. Právní opora: § 130 odst. 1 a § 131 stavebního zákona."
+        "why": "Uzávěra omezuje stavební činnost; plánovací smlouva sjednává vzájemnou součinnost. Právní opora: § 130 odst. 1 a § 131 stavebního zákona.",
+        "block": 1
       },
       {
         "id": "A40",
@@ -885,7 +926,8 @@ const lectureData = [
           "pouze požadavky na vymezování pozemků"
         ],
         "correct": 0,
-        "why": "Výjimka není automatická. Rozhoduje přípustnost v konkrétním ustanovení a splnění podmínek. Právní opora: § 137 odst. 1 stavebního zákona."
+        "why": "Výjimka není automatická. Rozhoduje přípustnost v konkrétním ustanovení a splnění podmínek. Právní opora: § 137 odst. 1 stavebního zákona.",
+        "block": 2
       },
       {
         "id": "A41",
@@ -897,7 +939,8 @@ const lectureData = [
           "Uplatní se výhradně na změny stavby ve vlastnictví státu."
         ],
         "correct": 0,
-        "why": "Výjimka není automatická. Rozhoduje přípustnost v konkrétním ustanovení a splnění podmínek. Právní opora: § 137 odst. 4 stavebního zákona."
+        "why": "Výjimka není automatická. Rozhoduje přípustnost v konkrétním ustanovení a splnění podmínek. Právní opora: § 137 odst. 4 stavebního zákona.",
+        "block": 2
       },
       {
         "id": "A42",
@@ -909,7 +952,8 @@ const lectureData = [
           "Ano, pokud s výjimkou souhlasí pouze stavebník."
         ],
         "correct": 0,
-        "why": "Výjimka není automatická. Rozhoduje přípustnost v konkrétním ustanovení a splnění podmínek. Právní opora: § 138 stavebního zákona."
+        "why": "Výjimka není automatická. Rozhoduje přípustnost v konkrétním ustanovení a splnění podmínek. Právní opora: § 138 stavebního zákona.",
+        "block": 2
       },
       {
         "id": "A43",
@@ -921,7 +965,8 @@ const lectureData = [
           "pouze hlavní město Praha"
         ],
         "correct": 0,
-        "why": "Výjimka není automatická. Rozhoduje přípustnost v konkrétním ustanovení a splnění podmínek. Právní opora: § 137 odst. 1, § 152 odst. 2 a § 333 odst. 3 stavebního zákona."
+        "why": "Výjimka není automatická. Rozhoduje přípustnost v konkrétním ustanovení a splnění podmínek. Právní opora: § 137 odst. 1, § 152 odst. 2 a § 333 odst. 3 stavebního zákona.",
+        "block": 2
       },
       {
         "id": "A44",
@@ -933,7 +978,8 @@ const lectureData = [
           "musí být shodné u všech kategorií staveb"
         ],
         "correct": 0,
-        "why": "Výjimka není automatická. Rozhoduje přípustnost v konkrétním ustanovení a splnění podmínek. Právní opora: § 144 odst. 2 stavebního zákona."
+        "why": "Výjimka není automatická. Rozhoduje přípustnost v konkrétním ustanovení a splnění podmínek. Právní opora: § 144 odst. 2 stavebního zákona.",
+        "block": 2
       },
       {
         "id": "A48",
@@ -943,7 +989,8 @@ const lectureData = [
           "Ne"
         ],
         "correct": 0,
-        "why": "ÚRP → ZÚR → ÚP → RP; územní studie není územně plánovací dokumentací. Právní opora: § 156 odst. 1 stavebního zákona."
+        "why": "ÚRP → ZÚR → ÚP → RP; územní studie není územně plánovací dokumentací. Právní opora: § 156 odst. 1 stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A86",
@@ -955,9 +1002,11 @@ const lectureData = [
           "žádost o výjimku se nahrazuje souhlasem projektanta"
         ],
         "correct": 0,
-        "why": "Výjimka není automatická. Rozhoduje přípustnost v konkrétním ustanovení a splnění podmínek. Právní opora: § 228 odst. 2 stavebního zákona."
+        "why": "Výjimka není automatická. Rozhoduje přípustnost v konkrétním ustanovení a splnění podmínek. Právní opora: § 228 odst. 2 stavebního zákona.",
+        "block": 2
       }
-    ]
+    ],
+    "code": "A4"
   },
   {
     "title": "Účastníci výstavby a jejich odpovědnost",
@@ -1029,7 +1078,8 @@ const lectureData = [
         "paragraphs": [
           "Mezi vybrané činnosti patří projektové činnosti v zákonném rozsahu, odborné vedení stavby a jejího odstraňování, ověřování příslušných výsledků zeměměřických činností ve výstavbě a výkon dozoru projektanta. Přesný rozsah a výjimky jsou uvedeny v § 155 až 157.",
           "Dokumentace pro odstranění stavby do tohoto rámce patří s výjimkami pro zákonem stanovené jednoduché stavby. U některých jednoduchých staveb smí příslušnou dokumentaci zpracovat i osoba s vymezenou kvalifikací bez autorizace. Tento režim nelze rozšířit na jakoukoli projektovou práci.",
-          "Výkon vybraných činností bez požadovaného oprávnění může představovat přestupek. Samotná zkušenost s prováděním staveb nenahrazuje zákonné oprávnění."
+          "Výkon vybraných činností bez požadovaného oprávnění může představovat přestupek. Samotná zkušenost s prováděním staveb nenahrazuje zákonné oprávnění.",
+          "U jednoduché stavby rodinného domu je projektant požadován. Totéž platí pro příklad stavební úpravy kostela prohlášeného za kulturní památku, při níž se zasahuje do nosné konstrukce. Pro jednoduchou garáž do 5 m výšky s jedním nadzemním podlažím a podsklepením nejvýše do 3 m se podle podkladu uplatní výjimka: dokumentaci pro povolení může zpracovat i osoba s příslušným vysokoškolským vzděláním nebo stavební maturitou a nejméně tříletou praxí v projektování."
         ],
         "example": "Technik se stavebním vzděláním a praxí připravuje dokumentaci jednoduché garáže spadající do zákonné výjimky. To mu nedává právo automaticky zpracovat projekt rodinného domu nebo působit jako stavbyvedoucí bez příslušného oprávnění.",
         "key": "U vybrané činnosti ověř konkrétní zákonný rozsah, oprávnění a případnou výjimku.",
@@ -1060,7 +1110,8 @@ const lectureData = [
         "paragraphs": [
           "Projektant je při návrhu odpovědný za splnění požadavků na výstavbu a jedná v součinnosti s úřadem a dotčenými orgány. Neodpovídá za odchylku vzniklou při provádění, kterou neschválil; tím se však neruší jeho odpovědnost za vlastní návrh.",
           "Stavbyvedoucí musí vést práce podle příslušné ověřené dokumentace a zajistit řádné uspořádání a provoz staveniště včetně vytyčení tras technické infrastruktury. Pokud závady při odborném vedení nelze odstranit, oznamuje je neprodleně stavebnímu úřadu.",
-          "V praxi je důležité dokumentovat nesoulad, zajistit bezpečnost a postupovat podle pravidel změny záměru, ne provést změnu pouze na základě ústního pokynu."
+          "V praxi je důležité dokumentovat nesoulad, zajistit bezpečnost a postupovat podle pravidel změny záměru, ne provést změnu pouze na základě ústního pokynu.",
+          "Stavebník je povinen zajistit dostupnost příslušné ověřené dokumentace pro povolení a dokumentace pro provádění na stavbě nebo staveništi, pokud je vyžadována. Tím není dotčena povinnost stavbyvedoucího podle těchto podkladů odborně vést práce."
         ],
         "example": "Při přípravě výkopu se zjistí nesoulad mezi podklady o sítích a skutečnou situací. Stavbyvedoucí nesmí pokračovat tak, jako by riziko neexistovalo. Zajistí odborné ověření, bezpečný postup a vyřešení nesouladu s odpovědnými osobami; neodstranitelnou závadu oznámí stavebnímu úřadu.",
         "key": "Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují.",
@@ -1094,7 +1145,8 @@ const lectureData = [
           "Ne"
         ],
         "correct": 0,
-        "why": "Stavebník zajišťuje záměr, zhotovitel jej provádí, stavbyvedoucí odborně vede provádění. Právní opora: § 14 písm. a) stavebního zákona."
+        "why": "Stavebník zajišťuje záměr, zhotovitel jej provádí, stavbyvedoucí odborně vede provádění. Právní opora: § 14 písm. a) stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A27",
@@ -1106,7 +1158,8 @@ const lectureData = [
           "pouze stavební podnikatel, i při svépomocné výstavbě"
         ],
         "correct": 0,
-        "why": "Stavebník zajišťuje záměr, zhotovitel jej provádí, stavbyvedoucí odborně vede provádění. Právní opora: § 14 písm. e) stavebního zákona."
+        "why": "Stavebník zajišťuje záměr, zhotovitel jej provádí, stavbyvedoucí odborně vede provádění. Právní opora: § 14 písm. e) stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A28",
@@ -1118,7 +1171,8 @@ const lectureData = [
           "kontrola plnění smlouvy investorem bez ohledu na způsob výstavby"
         ],
         "correct": 0,
-        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 14 písm. g) stavebního zákona."
+        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 14 písm. g) stavebního zákona.",
+        "block": 1
       },
       {
         "id": "A29",
@@ -1130,7 +1184,8 @@ const lectureData = [
           "Ne, postačí živnostenské oprávnění bez odborného vzdělání."
         ],
         "correct": 0,
-        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 14 písm. g) a § 165 odst. 1 stavebního zákona."
+        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 14 písm. g) a § 165 odst. 1 stavebního zákona.",
+        "block": 1
       },
       {
         "id": "A31",
@@ -1142,7 +1197,8 @@ const lectureData = [
           "osoba pověřená výhradně kontrolou nákladů stavebníka"
         ],
         "correct": 0,
-        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 14 písm. f) stavebního zákona."
+        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 14 písm. f) stavebního zákona.",
+        "block": 1
       },
       {
         "id": "A32",
@@ -1154,7 +1210,8 @@ const lectureData = [
           "jakýkoli vlastník stavby"
         ],
         "correct": 0,
-        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 14 písm. b) stavebního zákona."
+        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 14 písm. b) stavebního zákona.",
+        "block": 1
       },
       {
         "id": "A34",
@@ -1166,7 +1223,8 @@ const lectureData = [
           "výhradně kontrola bezpečnosti práce bez vazby na dokumentaci"
         ],
         "correct": 0,
-        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 14 písm. h) stavebního zákona."
+        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 14 písm. h) stavebního zákona.",
+        "block": 1
       },
       {
         "id": "A47",
@@ -1176,7 +1234,8 @@ const lectureData = [
           "Ne"
         ],
         "correct": 0,
-        "why": "U vybrané činnosti ověř konkrétní zákonný rozsah, oprávnění a případnou výjimku. Právní opora: § 155 písm. c) a d) stavebního zákona."
+        "why": "U vybrané činnosti ověř konkrétní zákonný rozsah, oprávnění a případnou výjimku. Právní opora: § 155 písm. c) a d) stavebního zákona.",
+        "block": 2
       },
       {
         "id": "A50",
@@ -1188,7 +1247,8 @@ const lectureData = [
           "Ano, ale pouze u drobných staveb."
         ],
         "correct": 0,
-        "why": "U vybrané činnosti ověř konkrétní zákonný rozsah, oprávnění a případnou výjimku. Právní opora: § 155 písm. a) a § 157 odst. 1 písm. e) stavebního zákona."
+        "why": "U vybrané činnosti ověř konkrétní zákonný rozsah, oprávnění a případnou výjimku. Právní opora: § 155 písm. a) a § 157 odst. 1 písm. e) stavebního zákona.",
+        "block": 2
       },
       {
         "id": "A51",
@@ -1200,7 +1260,8 @@ const lectureData = [
           "Ano, pokud je technický dozor vykonáván za úplatu."
         ],
         "correct": 0,
-        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 155 stavebního zákona."
+        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 155 stavebního zákona.",
+        "block": 1
       },
       {
         "id": "A52",
@@ -1210,7 +1271,8 @@ const lectureData = [
           "Ne"
         ],
         "correct": 0,
-        "why": "U vybrané činnosti ověř konkrétní zákonný rozsah, oprávnění a případnou výjimku. Právní opora: § 155 písm. b) stavebního zákona."
+        "why": "U vybrané činnosti ověř konkrétní zákonný rozsah, oprávnění a případnou výjimku. Právní opora: § 155 písm. b) stavebního zákona.",
+        "block": 2
       },
       {
         "id": "A57",
@@ -1222,7 +1284,8 @@ const lectureData = [
           "vlastník sousedního pozemku"
         ],
         "correct": 0,
-        "why": "Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 160 odst. 2 písm. e) stavebního zákona."
+        "why": "Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 160 odst. 2 písm. e) stavebního zákona.",
+        "block": 3
       },
       {
         "id": "A59",
@@ -1234,7 +1297,8 @@ const lectureData = [
           "dodavatel stavebních výrobků"
         ],
         "correct": 0,
-        "why": "Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 162 odst. 1 stavebního zákona."
+        "why": "Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 162 odst. 1 stavebního zákona.",
+        "block": 3
       },
       {
         "id": "A60",
@@ -1246,7 +1310,8 @@ const lectureData = [
           "odpovídá automaticky u každé stavby pro bydlení"
         ],
         "correct": 0,
-        "why": "Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 162 odst. 4 stavebního zákona."
+        "why": "Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 162 odst. 4 stavebního zákona.",
+        "block": 3
       },
       {
         "id": "A62",
@@ -1258,7 +1323,8 @@ const lectureData = [
           "stavební úřad jako organizátor provozu staveniště"
         ],
         "correct": 0,
-        "why": "Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 164 odst. 1 písm. c) a f) stavebního zákona."
+        "why": "Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 164 odst. 1 písm. c) a f) stavebního zákona.",
+        "block": 3
       },
       {
         "id": "A63",
@@ -1270,7 +1336,8 @@ const lectureData = [
           "katastrálnímu úřadu"
         ],
         "correct": 0,
-        "why": "Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 164 odst. 2 stavebního zákona."
+        "why": "Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 164 odst. 2 stavebního zákona.",
+        "block": 3
       },
       {
         "id": "A65",
@@ -1282,9 +1349,11 @@ const lectureData = [
           "Ano, pokud jde o jednoduchou stavbu."
         ],
         "correct": 0,
-        "why": "U vybrané činnosti ověř konkrétní zákonný rozsah, oprávnění a případnou výjimku. Právní opora: § 303 odst. 1 a 5 a § 155 stavebního zákona."
+        "why": "U vybrané činnosti ověř konkrétní zákonný rozsah, oprávnění a případnou výjimku. Právní opora: § 303 odst. 1 a 5 a § 155 stavebního zákona.",
+        "block": 2
       }
-    ]
+    ],
+    "code": "A5"
   },
   {
     "title": "Dokumentace, stavební deník a stavební úřady",
@@ -1298,7 +1367,8 @@ const lectureData = [
         "paragraphs": [
           "Dokumentace pro povolení vymezuje záměr v rozsahu potřebném pro jeho posouzení. Dokumentace pro provádění podrobněji řeší realizaci, konstrukce a technické vazby. U zákonem vymezených staveb musí stavebník tuto dokumentaci zajistit před zahájením prací.",
           "Rodinný dům vyžaduje dokumentaci pro provádění; u vymezené jednoduché garáže zákon tuto povinnost nestanoví. Ověřená povolovací dokumentace sama o sobě nenahrazuje povinnou prováděcí dokumentaci. U nepovinné dokumentace může být podrobnější technický podklad přesto užitečný.",
-          "Prováděcí dokumentace nepodléhá schválení stavebním úřadem tak jako povolovací dokumentace. Nesmí však sloužit jako způsob, jak bez potřebného povolení změnit povolený záměr. U stavby musí být dostupné požadované podklady."
+          "Prováděcí dokumentace nepodléhá schválení stavebním úřadem tak jako povolovací dokumentace. Nesmí však sloužit jako způsob, jak bez potřebného povolení změnit povolený záměr. U stavby musí být dostupné požadované podklady.",
+          "Zopakujme otázky A71 až A74: dokumentaci pro povolení rodinného domu i popsaného zásahu do nosné konstrukce kulturní památky zpracuje projektant. U zákonem vymezené jednoduché garáže se připouští i příslušně kvalifikovaná osoba. U drobné stavební úpravy bytu, která splňuje všechny podmínky vysvětlené v A2, se dokumentace pro povolení nezpracovává, protože povolení není potřeba."
         ],
         "example": "Rodinný dům má povolené základní rozměry a konstrukční řešení. Před realizací stavebník zajistí prováděcí dokumentaci obsahující potřebné podrobnosti. Pokud prováděcí návrh mění povolený rozsah domu, musí se samostatně vyřešit příslušný postup změny.",
         "key": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci.",
@@ -1390,7 +1460,8 @@ const lectureData = [
           "Ne, tuto dokumentaci je nutné zajistit až po dokončení."
         ],
         "correct": 0,
-        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 160 odst. 2 stavebního zákona a příloha č. 2 ke stavebnímu zákonu."
+        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 160 odst. 2 stavebního zákona a příloha č. 2 ke stavebnímu zákonu.",
+        "block": 0
       },
       {
         "id": "A64",
@@ -1402,7 +1473,8 @@ const lectureData = [
           "vlastník sousední stavby"
         ],
         "correct": 0,
-        "why": "Povinnost vést záznam má zhotovitel; dokumentaci stavby uchovává vlastník po dobu jejího trvání. Právní opora: § 163 odst. 2 písm. d) stavebního zákona."
+        "why": "Povinnost vést záznam má zhotovitel; dokumentaci stavby uchovává vlastník po dobu jejího trvání. Právní opora: § 163 odst. 2 písm. d) stavebního zákona.",
+        "block": 1
       },
       {
         "id": "A66",
@@ -1414,7 +1486,8 @@ const lectureData = [
           "nemusí u žádné stavby bez ohledu na povolení"
         ],
         "correct": 0,
-        "why": "Povinnost vést záznam má zhotovitel; dokumentaci stavby uchovává vlastník po dobu jejího trvání. Právní opora: § 166 odst. 1 a § 171 stavebního zákona a příloha č. 1 ke stavebnímu zákonu."
+        "why": "Povinnost vést záznam má zhotovitel; dokumentaci stavby uchovává vlastník po dobu jejího trvání. Právní opora: § 166 odst. 1 a § 171 stavebního zákona a příloha č. 1 ke stavebnímu zákonu.",
+        "block": 1
       },
       {
         "id": "A67",
@@ -1426,7 +1499,8 @@ const lectureData = [
           "deset let od vydání povolení"
         ],
         "correct": 0,
-        "why": "Povinnost vést záznam má zhotovitel; dokumentaci stavby uchovává vlastník po dobu jejího trvání. Právní opora: § 167 písm. d) stavebního zákona."
+        "why": "Povinnost vést záznam má zhotovitel; dokumentaci stavby uchovává vlastník po dobu jejího trvání. Právní opora: § 167 písm. d) stavebního zákona.",
+        "block": 1
       },
       {
         "id": "A68",
@@ -1438,7 +1512,8 @@ const lectureData = [
           "pouze Ministerstvo dopravy a obecní úřady"
         ],
         "correct": 0,
-        "why": "Příslušnost vyplývá z druhu záměru a zákonných kompetencí, ne pouze z místa stavby. Právní opora: § 30 odst. 1 stavebního zákona."
+        "why": "Příslušnost vyplývá z druhu záměru a zákonných kompetencí, ne pouze z místa stavby. Právní opora: § 30 odst. 1 stavebního zákona.",
+        "block": 2
       },
       {
         "id": "A69",
@@ -1450,7 +1525,8 @@ const lectureData = [
           "výhradně Ministerstvo pro místní rozvoj"
         ],
         "correct": 0,
-        "why": "Příslušnost vyplývá z druhu záměru a zákonných kompetencí, ne pouze z místa stavby. Právní opora: §35 stavebního zákona."
+        "why": "Příslušnost vyplývá z druhu záměru a zákonných kompetencí, ne pouze z místa stavby. Právní opora: §35 stavebního zákona.",
+        "block": 2
       },
       {
         "id": "A70",
@@ -1462,7 +1538,8 @@ const lectureData = [
           "výhradně obecní stavební úřad"
         ],
         "correct": 0,
-        "why": "Příslušnost vyplývá z druhu záměru a zákonných kompetencí, ne pouze z místa stavby. Právní opora: § 17 a 33 stavebního zákona a příloha č. 3 ke stavebnímu zákonu."
+        "why": "Příslušnost vyplývá z druhu záměru a zákonných kompetencí, ne pouze z místa stavby. Právní opora: § 17 a 33 stavebního zákona a příloha č. 3 ke stavebnímu zákonu.",
+        "block": 2
       },
       {
         "id": "A71",
@@ -1474,7 +1551,8 @@ const lectureData = [
           "stavební podnikatel bez ohledu na kvalifikaci k projektování"
         ],
         "correct": 0,
-        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 157 odst. 1 písm. a) stavebního zákona."
+        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 157 odst. 1 písm. a) stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A72",
@@ -1486,7 +1564,8 @@ const lectureData = [
           "osoba bez odborného vzdělání se souhlasem vlastníka"
         ],
         "correct": 0,
-        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 157 odst. 1 písm. a) stavebního zákona."
+        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 157 odst. 1 písm. a) stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A73",
@@ -1498,7 +1577,8 @@ const lectureData = [
           "Ano, pokud se mění poloha nenosné příčky."
         ],
         "correct": 0,
-        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 171 stavebního zákona."
+        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 171 stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A74",
@@ -1510,7 +1590,8 @@ const lectureData = [
           "výhradně autorizovaný zeměměřický inženýr"
         ],
         "correct": 0,
-        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 157 odst. 1 písm. a) stavebního zákona."
+        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 157 odst. 1 písm. a) stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A75",
@@ -1522,7 +1603,8 @@ const lectureData = [
           "Ano, pokud je stavba jednoduchá."
         ],
         "correct": 0,
-        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 157 odst. 1 písm. d) stavebního zákona."
+        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 157 odst. 1 písm. d) stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A76",
@@ -1534,7 +1616,8 @@ const lectureData = [
           "Ano, protože každá jednoduchá stavba vyžaduje prováděcí dokumentaci."
         ],
         "correct": 0,
-        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 157 odst. 1 písm. d) stavebního zákona."
+        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 157 odst. 1 písm. d) stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A77",
@@ -1544,7 +1627,8 @@ const lectureData = [
           "Ano"
         ],
         "correct": 0,
-        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 160 odst. 2 písm. a) stavebního zákona."
+        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 160 odst. 2 písm. a) stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A78",
@@ -1556,7 +1640,8 @@ const lectureData = [
           "Ne, musí být zpracována i u všech drobných staveb bez výjimky."
         ],
         "correct": 0,
-        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 157 odst. 1 písm. d) stavebního zákona."
+        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 157 odst. 1 písm. d) stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A83",
@@ -1568,9 +1653,11 @@ const lectureData = [
           "výhradně živnostenské úřady"
         ],
         "correct": 0,
-        "why": "Příslušnost vyplývá z druhu záměru a zákonných kompetencí, ne pouze z místa stavby. Právní opora: § 33 odst. 2 písm. c) a § 34 písm. b) stavebního zákona."
+        "why": "Příslušnost vyplývá z druhu záměru a zákonných kompetencí, ne pouze z místa stavby. Právní opora: § 33 odst. 2 písm. c) a § 34 písm. b) stavebního zákona.",
+        "block": 2
       }
-    ]
+    ],
+    "code": "A6"
   },
   {
     "title": "Povolení záměru a změny během realizace",
@@ -1639,7 +1726,7 @@ const lectureData = [
           "Deset let tedy neběží od data prvního výkopu. Stavebník může před skončením platnosti požádat o prodloužení; zákon stanoví možnost opakovaného prodloužení vždy nejvýše o další dva roky. U vyhrazených staveb platí zvláštní pravidlo.",
           "Rozlišuj datum vydání rozhodnutí a právní moc. Pro výpočet platnosti je v uvedených případech rozhodující právní moc."
         ],
-        "example": "Povolení nabylo právní moci 1. 4. 2026 a jeho počáteční platnost byla dva roky. Stavba je řádně zahájena 1. 3. 2028. Při použití obecného pravidla bez dalšího prodloužení se desetiletá doba počítá od 1. 4. 2026, tedy nikoli až od března 2028.",
+        "example": "Povolení nabylo právní moci 1. 4. 2026 a jeho počáteční platnost byla dva roky. Stavba je řádně zahájena 1. 3. 2028. Při použití obecného pravidla bez dalšího prodloužení se desetiletá doba počítá od 1. 4. 2026, tedy nikoli až od března 2028. Jde o výukový příklad podle znění § 198 použitého v podkladu; u skutečného budoucího záměru ověř rozhodné znění zákona.",
         "key": "2 roky základ, až 5 let odůvodněná počáteční platnost, 10 let při včasném zahájení od právní moci příslušného rozhodnutí.",
         "ids": [
           "A87"
@@ -1694,7 +1781,8 @@ const lectureData = [
           "všechny stavby na pozemku ve vlastnictví stavebníka"
         ],
         "correct": 0,
-        "why": "Podmínky výjimek se posuzují současně; rámcové povolení samo k realizaci neopravňuje. Právní opora: § 171 a 214 stavebního zákona."
+        "why": "Podmínky výjimek se posuzují současně; rámcové povolení samo k realizaci neopravňuje. Právní opora: § 171 a 214 stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A80",
@@ -1706,7 +1794,8 @@ const lectureData = [
           "Ne, protože pozemek nehraničí s veřejnou komunikací."
         ],
         "correct": 0,
-        "why": "Podmínky výjimek se posuzují současně; rámcové povolení samo k realizaci neopravňuje. Právní opora: § 213 písm. a) a § 214 odst. 1 písm. a) stavebního zákona."
+        "why": "Podmínky výjimek se posuzují současně; rámcové povolení samo k realizaci neopravňuje. Právní opora: § 213 písm. a) a § 214 odst. 1 písm. a) stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A81",
@@ -1718,7 +1807,8 @@ const lectureData = [
           "pokud dělení navrhl stavební podnikatel"
         ],
         "correct": 0,
-        "why": "Podmínky výjimek se posuzují současně; rámcové povolení samo k realizaci neopravňuje. Právní opora: § 216 odst. 3 stavebního zákona."
+        "why": "Podmínky výjimek se posuzují současně; rámcové povolení samo k realizaci neopravňuje. Právní opora: § 216 odst. 3 stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A82",
@@ -1730,7 +1820,8 @@ const lectureData = [
           "nahrazuje povolení záměru vždy u vyhrazených staveb"
         ],
         "correct": 0,
-        "why": "Podmínky výjimek se posuzují současně; rámcové povolení samo k realizaci neopravňuje. Právní opora: § 221 odst. 2 stavebního zákona."
+        "why": "Podmínky výjimek se posuzují současně; rámcové povolení samo k realizaci neopravňuje. Právní opora: § 221 odst. 2 stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A84",
@@ -1742,7 +1833,8 @@ const lectureData = [
           "pouze zápisem do stavebního deníku"
         ],
         "correct": 0,
-        "why": "Předepsaný formulář, elektronická projektová dokumentace a případná žádost o výjimku mají vlastní pravidla. Právní opora: § 172 odst. 2 stavebního zákona."
+        "why": "Předepsaný formulář, elektronická projektová dokumentace a případná žádost o výjimku mají vlastní pravidla. Právní opora: § 172 odst. 2 stavebního zákona.",
+        "block": 1
       },
       {
         "id": "A85",
@@ -1754,7 +1846,8 @@ const lectureData = [
           "Ano, elektronická evidence se projektové dokumentace netýká."
         ],
         "correct": 0,
-        "why": "Předepsaný formulář, elektronická projektová dokumentace a případná žádost o výjimku mají vlastní pravidla. Právní opora: § 172 odst. 4 stavebního zákona."
+        "why": "Předepsaný formulář, elektronická projektová dokumentace a případná žádost o výjimku mají vlastní pravidla. Právní opora: § 172 odst. 4 stavebního zákona.",
+        "block": 1
       },
       {
         "id": "A86",
@@ -1766,7 +1859,8 @@ const lectureData = [
           "žádost o výjimku se nahrazuje souhlasem projektanta"
         ],
         "correct": 0,
-        "why": "Předepsaný formulář, elektronická projektová dokumentace a případná žádost o výjimku mají vlastní pravidla. Právní opora: § 228 odst. 2 stavebního zákona."
+        "why": "Předepsaný formulář, elektronická projektová dokumentace a případná žádost o výjimku mají vlastní pravidla. Právní opora: § 228 odst. 2 stavebního zákona.",
+        "block": 1
       },
       {
         "id": "A87",
@@ -1778,7 +1872,8 @@ const lectureData = [
           "bez časového omezení od právní moci"
         ],
         "correct": 0,
-        "why": "2 roky základ, až 5 let odůvodněná počáteční platnost, 10 let při včasném zahájení od právní moci příslušného rozhodnutí. Právní opora: § 198 odst. 1 stavebního zákona."
+        "why": "2 roky základ, až 5 let odůvodněná počáteční platnost, 10 let při včasném zahájení od právní moci příslušného rozhodnutí. Právní opora: § 198 odst. 1 stavebního zákona.",
+        "block": 2
       },
       {
         "id": "A88",
@@ -1790,7 +1885,8 @@ const lectureData = [
           "pouze změna termínu dodávky materiálu"
         ],
         "correct": 0,
-        "why": "Nepodstatnost není otázka ceny ani centimetrové tolerance; musí být splněna všechna kritéria § 224 odst. 3. Právní opora: § 224 odst. 1 stavebního zákona."
+        "why": "Nepodstatnost není otázka ceny ani centimetrové tolerance; musí být splněna všechna kritéria § 224 odst. 3. Právní opora: § 224 odst. 1 stavebního zákona.",
+        "block": 3
       },
       {
         "id": "A89",
@@ -1802,7 +1898,8 @@ const lectureData = [
           "Ne, pokud se změna zaznamená pouze do stavebního deníku."
         ],
         "correct": 0,
-        "why": "Nepodstatnost není otázka ceny ani centimetrové tolerance; musí být splněna všechna kritéria § 224 odst. 3. Právní opora: § 224 odst. 2 stavebního zákona."
+        "why": "Nepodstatnost není otázka ceny ani centimetrové tolerance; musí být splněna všechna kritéria § 224 odst. 3. Právní opora: § 224 odst. 2 stavebního zákona.",
+        "block": 3
       },
       {
         "id": "A90",
@@ -1814,9 +1911,11 @@ const lectureData = [
           "výhradně odchylky měnící účel stavby"
         ],
         "correct": 0,
-        "why": "Nepodstatnost není otázka ceny ani centimetrové tolerance; musí být splněna všechna kritéria § 224 odst. 3. Právní opora: § 224 odst. 3 stavebního zákona."
+        "why": "Nepodstatnost není otázka ceny ani centimetrové tolerance; musí být splněna všechna kritéria § 224 odst. 3. Právní opora: § 224 odst. 3 stavebního zákona.",
+        "block": 3
       }
-    ]
+    ],
+    "code": "A7"
   },
   {
     "title": "Kolaudace, užívání, odstranění a kontrola",
@@ -1941,7 +2040,8 @@ const lectureData = [
           "Ano, pokud jsou financované ze soukromých prostředků."
         ],
         "correct": 0,
-        "why": "Povolení záměru a kolaudační rozhodnutí jsou odlišné fáze; ne každá jednoduchá stavba se kolauduje. Právní opora: § 230 odst. 2 stavebního zákona a odstavec 1 písm. a) až c) a odstavec 2 písm. d) přílohy č. 2 ke stavebnímu zákonu."
+        "why": "Povolení záměru a kolaudační rozhodnutí jsou odlišné fáze; ne každá jednoduchá stavba se kolauduje. Právní opora: § 230 odst. 2 stavebního zákona a odstavec 1 písm. a) až c) a odstavec 2 písm. d) přílohy č. 2 ke stavebnímu zákonu.",
+        "block": 0
       },
       {
         "id": "A92",
@@ -1953,7 +2053,8 @@ const lectureData = [
           "podle norem zvolených libovolně stavebníkem"
         ],
         "correct": 0,
-        "why": "Povolení záměru a kolaudační rozhodnutí jsou odlišné fáze; ne každá jednoduchá stavba se kolauduje. Právní opora: § 233 odst. 3 stavebního zákona."
+        "why": "Povolení záměru a kolaudační rozhodnutí jsou odlišné fáze; ne každá jednoduchá stavba se kolauduje. Právní opora: § 233 odst. 3 stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A93",
@@ -1965,7 +2066,8 @@ const lectureData = [
           "Ano, i když ověření skutečného provedení není potřebné."
         ],
         "correct": 0,
-        "why": "Povolení záměru a kolaudační rozhodnutí jsou odlišné fáze; ne každá jednoduchá stavba se kolauduje. Právní opora: § 234 odst. 1 a § 10 odst. 2 stavebního zákona."
+        "why": "Povolení záměru a kolaudační rozhodnutí jsou odlišné fáze; ne každá jednoduchá stavba se kolauduje. Právní opora: § 234 odst. 1 a § 10 odst. 2 stavebního zákona.",
+        "block": 0
       },
       {
         "id": "A94",
@@ -1977,7 +2079,8 @@ const lectureData = [
           "Ano, bez ohledu na bezpečnost a zdraví."
         ],
         "correct": 0,
-        "why": "Kolaudace části = samostatná bezpečná uživatelnost. Zkušební provoz = ověření funkčnosti. Právní opora: § 235 odst. 5 stavebního zákona."
+        "why": "Kolaudace části = samostatná bezpečná uživatelnost. Zkušební provoz = ověření funkčnosti. Právní opora: § 235 odst. 5 stavebního zákona.",
+        "block": 1
       },
       {
         "id": "A95",
@@ -1989,7 +2092,8 @@ const lectureData = [
           "stanovit konečnou cenu stavebních prací"
         ],
         "correct": 0,
-        "why": "Kolaudace části = samostatná bezpečná uživatelnost. Zkušební provoz = ověření funkčnosti. Právní opora: § 237 odst. 1 stavebního zákona."
+        "why": "Kolaudace části = samostatná bezpečná uživatelnost. Zkušební provoz = ověření funkčnosti. Právní opora: § 237 odst. 1 stavebního zákona.",
+        "block": 1
       },
       {
         "id": "A96",
@@ -2001,7 +2105,8 @@ const lectureData = [
           "pokud změnu navrhuje vlastník stavby"
         ],
         "correct": 0,
-        "why": "Kolaudace části = samostatná bezpečná uživatelnost. Zkušební provoz = ověření funkčnosti. Právní opora: § 239 odst. 1 stavebního zákona."
+        "why": "Kolaudace části = samostatná bezpečná uživatelnost. Zkušební provoz = ověření funkčnosti. Právní opora: § 239 odst. 1 stavebního zákona.",
+        "block": 1
       },
       {
         "id": "A97",
@@ -2013,7 +2118,8 @@ const lectureData = [
           "každou drobnou stavbu bez ohledu na azbest"
         ],
         "correct": 0,
-        "why": "Azbest zakládá povinnost povolení odstranění; dodatečné povolení není automatické. Právní opora: § 247 odst. 1 stavebního zákona."
+        "why": "Azbest zakládá povinnost povolení odstranění; dodatečné povolení není automatické. Právní opora: § 247 odst. 1 stavebního zákona.",
+        "block": 2
       },
       {
         "id": "A98",
@@ -2025,7 +2131,8 @@ const lectureData = [
           "Ano, pouze pokud jsou zděné."
         ],
         "correct": 0,
-        "why": "Azbest zakládá povinnost povolení odstranění; dodatečné povolení není automatické. Právní opora: § 247 odst. 1 stavebního zákona a příloha č. 1 ke stavebnímu zákonu."
+        "why": "Azbest zakládá povinnost povolení odstranění; dodatečné povolení není automatické. Právní opora: § 247 odst. 1 stavebního zákona a příloha č. 1 ke stavebnímu zákonu.",
+        "block": 2
       },
       {
         "id": "A99",
@@ -2037,7 +2144,8 @@ const lectureData = [
           "Ne, pokud bylo vydáno jakékoli povolení."
         ],
         "correct": 0,
-        "why": "Azbest zakládá povinnost povolení odstranění; dodatečné povolení není automatické. Právní opora: § 250 odst. 1 písm. f) a § 198 stavebního zákona."
+        "why": "Azbest zakládá povinnost povolení odstranění; dodatečné povolení není automatické. Právní opora: § 250 odst. 1 písm. f) a § 198 stavebního zákona.",
+        "block": 2
       },
       {
         "id": "A100",
@@ -2049,7 +2157,8 @@ const lectureData = [
           "Ano, stačí zaplatit pokutu bez splnění podmínek."
         ],
         "correct": 0,
-        "why": "Azbest zakládá povinnost povolení odstranění; dodatečné povolení není automatické. Právní opora: § 254 odst. 1 stavebního zákona."
+        "why": "Azbest zakládá povinnost povolení odstranění; dodatečné povolení není automatické. Právní opora: § 254 odst. 1 stavebního zákona.",
+        "block": 2
       },
       {
         "id": "A101",
@@ -2061,7 +2170,8 @@ const lectureData = [
           "Ne, pokud je stavebník vlastníkem pozemku."
         ],
         "correct": 0,
-        "why": "Azbest zakládá povinnost povolení odstranění; dodatečné povolení není automatické. Právní opora: § 250 odst. 1 písm. d) stavebního zákona."
+        "why": "Azbest zakládá povinnost povolení odstranění; dodatečné povolení není automatické. Právní opora: § 250 odst. 1 písm. d) stavebního zákona.",
+        "block": 2
       },
       {
         "id": "A102",
@@ -2073,7 +2183,8 @@ const lectureData = [
           "výhradně dodavatel materiálu"
         ],
         "correct": 0,
-        "why": "Kontrola zjišťuje stav; opatření k nápravě ukládá konkrétní povinnost k ochraně veřejného zájmu. Právní opora: § 292 odst. 3 stavebního zákona."
+        "why": "Kontrola zjišťuje stav; opatření k nápravě ukládá konkrétní povinnost k ochraně veřejného zájmu. Právní opora: § 292 odst. 3 stavebního zákona.",
+        "block": 3
       },
       {
         "id": "A103",
@@ -2085,8 +2196,10 @@ const lectureData = [
           "výhradně tehdy, když vlastník plánuje prodej stavby"
         ],
         "correct": 0,
-        "why": "Kontrola zjišťuje stav; opatření k nápravě ukládá konkrétní povinnost k ochraně veřejného zájmu. Právní opora: § 295 odst. 1 písm. a) a § 167 písm. a) stavebního zákona."
+        "why": "Kontrola zjišťuje stav; opatření k nápravě ukládá konkrétní povinnost k ochraně veřejného zájmu. Právní opora: § 295 odst. 1 písm. a) a § 167 písm. a) stavebního zákona.",
+        "block": 3
       }
-    ]
+    ],
+    "code": "A8"
   }
 ];
