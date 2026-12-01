@@ -2209,5 +2209,1041 @@ const lectureData = [
     ],
     "code": "A8",
     "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář)."
+  },
+  {
+    "code": "B1",
+    "title": "Pozemek, parkování a umístění stavby",
+    "subtitle": "Od situace k prostorovým požadavkům",
+    "minutes": 30,
+    "topic": "B",
+    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k vyhlášce č. 146/2024 Sb., ve znění od 1. 7. 2026 (https://e-sbirka.gov.cz/sb/2024/146), a stavebnímu zákonu.",
+    "blocks": [
+      {
+        "title": "Stavební pozemek jako fungující celek",
+        "intro": "Při návrhu situace nejde pouze o to, zda se dům na pozemek geometricky vejde. Musí fungovat i prostor kolem něj.",
+        "paragraphs": [
+          "Základní požadavky na stavby podle § 145 zahrnují stabilitu, požární bezpečnost, zdraví, životní prostředí, bezpečnost a přístupnost při používání a údržbě, energetickou úspornost a udržitelné nakládání se zdroji. Jedno dobře vyřešené hledisko nevyváží automaticky závadu v jiném.",
+          "Při vymezení stavebního pozemku se podle § 140 řeší parkování odpovídající jeho využití, odpady, odpadní vody a srážková voda. V situaci proto koordinuj polohu domu, dopravní obsluhu, přípojky, případné retenční nebo vsakovací zařízení i prostor pro údržbu.",
+          "Počet parkovacích stání určuje příloha 1 vyhlášky podle účelu a kapacity stavby; výsledný počet může ovlivnit regulace v územně plánovací dokumentaci. Základní pravidlo je umístit stání do stavby nebo na její pozemek. Pokud to není možné, § 7 odst. 3 připouští jiný pozemek do 300 m. Tato vzdálenost se měří nejkratší spojnicí, nikoli délkou pěší trasy. Je třeba ověřit i vyhrazená stání a další podmínky."
+        ],
+        "example": "V modelové situaci vychází po aplikaci přílohy a případné korekci 7,6 parkovacího stání. Až konečný výsledek se zaokrouhlí na osm. Návrh nesmí opomenout vyhrazená stání, pokud se vyžadují. Pokud na vlastním pozemku stání nelze řešit, prověří se podmínky náhradního umístění do 300 m.",
+        "key": "Parkování, odpady, odpadní voda a srážky řeš společně se stavbou; počet stání se neurčuje odhadem.",
+        "ids": [
+          "B1",
+          "B6",
+          "B9",
+          "B10"
+        ],
+        "check": {
+          "q": "Co je správným postupem při určení počtu parkovacích stání?",
+          "a": [
+            "Použít přílohu č. 1 a případnou územní korekci; zaokrouhlit až konečný počet.",
+            "Počet stanovit pouze podle počtu podlaží.",
+            "Vždy navrhnout jedno místo bez ohledu na účel."
+          ],
+          "correct": 0,
+          "why": "Příloha 1 pracuje se základním počtem a případnou procentní korekcí."
+        },
+        "sourceNotes": []
+      },
+      {
+        "title": "Technická infrastruktura, zeleň a doplňkové podnikání",
+        "intro": "Trasy sítí a výsadba se musí koordinovat už v situaci. Pozdější kolize se obtížně napravují.",
+        "paragraphs": [
+          "Prostorové řešení sítí musí zohledňovat stromy, porosty a vegetační plochy. Současně musí návrh výsadby respektovat stávající a plánované sítě. Kořenový prostor, servisní přístup a ochrana vedení jsou rozdílné požadavky, které je nutné koordinovat.",
+          "Na pozemku rodinného domu je podle otázky B15 možné umístit jednu doplňkovou stavbu pro podnikání do 40 m² zastavěné plochy a výšky 5 m, s nejvýše jedním nadzemním podlažím a jedním podzemním podlažím. Ve znění vyhlášky od 1. 7. 2026 je pravidlo v § 10 odst. 3 a zahrnuje i pozemek stavby pro rodinnou rekreaci.",
+          "Tento parametr není automatickou výjimkou z povolení. V A2 jsme řešili jinou položku: drobný doplňkový objekt nesloužící podnikání. Pro podnikatelský objekt je nutné zvlášť posoudit kategorii, územní regulaci, vliv provozu, dopravu a další požadavky."
+        ],
+        "example": "Na pozemku rodinného domu je plánovaná samostatná dílna o ploše 32 m², výšce 4,2 m a jednom nadzemním podlaží. Rozměrově odpovídá uvedenému limitu pro jednu stavbu k podnikání. Z toho samotného ale neplyne, že ji lze postavit bez povolení nebo provozovat libovolný druh činnosti.",
+        "key": "40 m² a 5 m u podnikání je pravidlo umístění; nezaměňuj je s režimem drobné stavby.",
+        "ids": [
+          "B12",
+          "B15"
+        ],
+        "check": {
+          "q": "Znamená splnění rozměrů doplňkové podnikatelské stavby automaticky, že není potřeba povolení?",
+          "a": [
+            "Ne, kategorii a povolovací režim je třeba posoudit zvlášť.",
+            "Ano, u všech staveb do 40 m².",
+            "Ano, stačí splnit výšku 5 m."
+          ],
+          "correct": 0,
+          "why": "Pravidla umístění a povolování jsou samostatná."
+        },
+        "sourceNotes": [
+          "B15: § 10 odst. 3 vyhlášky (od 1. 7. 2026; původní odkaz ČKAIT: odst. 2)"
+        ]
+      },
+      {
+        "title": "Stavební čára, odstup a hranice parcely",
+        "intro": "Rozlišuj odstup od hranice pozemku, vzájemný odstup dvou staveb a stavební čáru.",
+        "paragraphs": [
+          "Základní odstup podle § 11 odst. 2 je 2 m od hranice pozemku mimo hranici s veřejným prostranstvím. Stavební čára se stanoví podle převládajícího charakteru zástavby. Vzájemný odstup musí zároveň umožnit údržbu a respektovat další požadavky, například požární bezpečnost.",
+          "Základní dvoumetrové pravidlo se nepoužije u staveb do 2 m výšky, vyjmenované infrastruktury a zpevněných ploch ani tam, kde je menší odstup obvyklý nebo vyplývá z charakteru území či parcelace. Zákonná výjimka z tohoto pravidla není totéž jako individuálně povolená výjimka podle § 138.",
+          "Při přípustném umístění na hranici se v příslušné stěně nesmějí zřizovat stavební otvory, kromě hranice s veřejným prostranstvím. Je potřeba zabránit odtoku srážek a spadu sněhu na sousední pozemek. Odstup se měří k vnějšímu povrchu stěny, případně balkonu, terasy či lodžie podle § 11 odst. 7."
+        ],
+        "example": "Mezi fasádou domu a hranicí souseda jsou 2,4 m. Balkon vystupuje směrem k sousedovi o 0,7 m; pokud jde o nejbližší výstupek, rozhodný odstup je 1,7 m. Bez použitelné výjimky tím není splněno základní dvoumetrové pravidlo, přestože samotná fasáda je vzdálena více než 2 m.",
+        "key": "Odstup posuzuj k rozhodné části stavby a ověř všechny souběžné podmínky.",
+        "ids": [
+          "B7",
+          "B16",
+          "B17",
+          "B18",
+          "B55"
+        ],
+        "check": {
+          "q": "Fasáda je 2,4 m od hranice, balkon vyčnívá 0,7 m směrem k ní. Jaký je odstup balkonu?",
+          "a": [
+            "1,7 m.",
+            "2,4 m.",
+            "3,1 m."
+          ],
+          "correct": 0,
+          "why": "2,4 − 0,7 = 1,7 m. Podle § 11 odst. 7 se při měření zohledňují i balkony."
+        },
+        "figure": "setback",
+        "figureCaption": "Schematický půdorys – vzdálenost fasády 2,4 m, balkon 0,7 m, zbývající odstup 1,7 m.",
+        "sourceNotes": []
+      }
+    ],
+    "exam": [
+      {
+        "id": "B1",
+        "q": "Stavební pozemek se vymezuje tak, aby na něm bylo vyřešeno…",
+        "a": [
+          "umístění odstavných a parkovacích stání pro účel využití pozemku a užívání staveb na něm umístěných, nakládání s odpady a zneškodňování odpadních vod podle jiných právních předpisů, které na pozemku vznikají jeho užíváním nebo užíváním staveb na něm umístěných, hospodaření se srážkovými vodami",
+          "pouze umístění hlavní stavby bez řešení dopravy a odpadů",
+          "pouze odstavná stání, vždy bez řešení srážkových vod",
+          "pouze připojení k elektrické síti"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Funkční vymezení pozemku zahrnuje dopravu, odpadové hospodářství a nakládání s vodami. Právní opora: § 140 odst. 3 nového stavebního zákona."
+      },
+      {
+        "id": "B6",
+        "q": "Základní požadavky na stavby jsou…",
+        "a": [
+          "mechanická odolnost a stabilita, požární bezpečnost, ochrana zdraví, ochrana životního prostředí, bezpečnost a přístupnost při užívání, provozu a údržbě, úspora energie, udržitelné využívání přírodních zdrojů",
+          "pouze mechanická odolnost, stabilita a požární bezpečnost",
+          "výhradně estetický vzhled, cena a provozní výnosnost",
+          "pouze tepelná ochrana, akustika a energetická náročnost"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Základní požadavky pokrývají nejen konstrukční bezpečnost, ale i užívání, životní prostředí a zdroje. Právní opora: § 145 odst. 1 nového stavebního zákona."
+      },
+      {
+        "id": "B9",
+        "q": "Parkovací stání musí být navržena a provedena…",
+        "a": [
+          "jako součást stavby, a to jako provozně neoddělitelná část stavby nebo na pozemku stavby, pokud tomu nebrání omezení vyplývající ze stanovených ochranných opatření podle jiného právního předpisu (např. lázeňského zákona)",
+          "výhradně na vzdáleném veřejném parkovišti",
+          "pouze jako samostatná stavba na jiném pozemku",
+          "vždy mimo pozemek stavby"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Přednost má parkování jako součást stavby nebo na jejím pozemku; alternativu upravuje § 7 odst. 3. Právní opora: § 7 odst. 2 PV."
+      },
+      {
+        "id": "B10",
+        "q": "Celkový počet parkovacích stání se stanoví…",
+        "a": [
+          "podle přílohy č. 1 vyhlášky o požadavcích na výstavbu",
+          "výhradně podle počtu podlaží stavby",
+          "podle uvážení stavebníka bez dalších kritérií",
+          "podle přílohy č. 6 vyhlášky o požadavcích na výstavbu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Výpočet určuje příloha 1, nikoli libovolný počet zvolený investorem. Právní opora: Příloha č. 1 PV."
+      },
+      {
+        "id": "B12",
+        "q": "Prostorové parametry sítí technické infrastruktury musí být…",
+        "a": [
+          "navrženy a provedeny tak, aby respektovaly ochranu stromů, porostů a vegetačních ploch",
+          "navrženy bez ohledu na existující vegetaci",
+          "navrženy vždy v ose veřejné komunikace",
+          "navrženy pouze s ohledem na nejkratší délku sítě"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Koordinace sítí se zelení předchází kolizím kořenů, výkopů a údržby. Právní opora: § 9 odst. 4 PV."
+      },
+      {
+        "id": "B15",
+        "q": "Na pozemku rodinného domu lze kromě staveb a zařízení souvisejících a podmiňujících funkci bydlení umístit…",
+        "a": [
+          "jednu stavbu pro podnikatelskou činnost do 40 m2 zastavěné plochy a 5 m výšky s nejvýše 1 nadzemním podlažím a s 1 podzemním podlažím",
+          "libovolný počet staveb pro podnikání bez omezení rozměrů",
+          "jednu stavbu pro podnikání do 100 m² a 10 m výšky",
+          "pouze dvě stavby pro podnikání, každou do 40 m²"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Limit jedné podnikatelské stavby je 40 m² a 5 m; její povolovací režim se posuzuje odděleně. Právní opora: § 10 odst. 3 vyhlášky (od 1. 7. 2026; původní odkaz ČKAIT: odst. 2)."
+      },
+      {
+        "id": "B7",
+        "q": "Vzájemné odstupy staveb musí…",
+        "a": [
+          "splňovat požadavky urbanistické, architektonické a požadavky stanovené prováděcím právním předpisem a jinými právními předpisy, musí umožňovat údržbu staveb",
+          "být vždy přesně 2 m bez ohledu na okolnosti",
+          "umožňovat pouze příjezd vozidel",
+          "splňovat jen požadavky stavebníka bez ohledu na ostatní předpisy"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Odstup musí umožnit údržbu a splnit urbanistické, architektonické i další právní požadavky. Právní opora: § 144 odst. 1 a 2 nového stavebního zákona."
+      },
+      {
+        "id": "B16",
+        "q": "Stavba se umisťuje…",
+        "a": [
+          "v souladu se stavební čárou stanovenou podle převažujícího charakteru zástavby a jejího vztahu k veřejnému prostranství",
+          "výhradně uprostřed každého stavebního pozemku",
+          "vždy přímo na uliční čáře bez ohledu na zástavbu",
+          "podle libovolné polohy zvolené investorem bez ohledu na stavební čáru"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Stavební čára vychází z převažujícího charakteru zástavby. Právní opora: § 11 odst. 1 PV."
+      },
+      {
+        "id": "B17",
+        "q": "Jaký je základní odstup stavby od hranice pozemku, pokud se neuplatní výjimka?",
+        "a": [
+          "Minimálně 2 m, vyjma hranice s pozemkem veřejného prostranství.",
+          "Minimálně 1 m od každé hranice.",
+          "Minimálně 5 m od každé hranice.",
+          "Vždy přímo na hranici."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Dva metry jsou základní pravidlo, nikoli univerzální hodnota bez výjimek. Právní opora: § 11 odst. 2 PV."
+      },
+      {
+        "id": "B18",
+        "q": "Umisťuje-li se stavba na hranici pozemku…",
+        "a": [
+          "nesmí být ve stěně stavby orientované k hranici pozemku žádné stavební otvory; to neplatí při umístění stavby na hranici s pozemkem veřejného prostranství, a musí být umístěna tak, aby bylo zamezeno stékání srážkových vod a spadu sněhu ze stavby na sousední pozemek",
+          "lze zřídit libovolné otvory směrem k sousednímu pozemku",
+          "lze svádět srážkovou vodu na sousední pozemek bez omezení",
+          "musí být stěna vždy vybavena okny bez ohledu na sousední pozemek"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Stěna na hranici má omezení otvorů a stavba nesmí odvádět srážky či sníh k sousedovi. Právní opora: § 11 odst. 4 PV."
+      },
+      {
+        "id": "B55",
+        "q": "Vyhláška o požadavcích na výstavbu…",
+        "a": [
+          "obsahuje ustanovení, ze kterých lze za podmínek stanovených v § 138 odst. 1 stavebního zákona povolit výjimku",
+          "neumožňuje výjimku z žádného svého ustanovení",
+          "umožňuje libovolné výjimky bez zákonných podmínek",
+          "umožňuje výjimku ze všech ustanovení jen na žádost stavebníka"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Výjimku lze povolit pouze z výslovně vymezených ustanovení při splnění podmínek § 138. Právní opora: § 95 PV."
+      }
+    ]
+  },
+  {
+    "code": "B2",
+    "title": "Konstrukční bezpečnost a vnitřní prostředí",
+    "subtitle": "Založení, světlo, hluk, výšky a bezpečná údržba",
+    "minutes": 30,
+    "topic": "B",
+    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k vyhlášce č. 146/2024 Sb., ve znění od 1. 7. 2026 (https://e-sbirka.gov.cz/sb/2024/146), a stavebnímu zákonu.",
+    "blocks": [
+      {
+        "title": "Základové poměry a bezpečnost výkopu",
+        "intro": "Nosná konstrukce přenáší zatížení do základové půdy. Bez znalosti podloží nelze spolehlivě rozhodnout o založení.",
+        "paragraphs": [
+          "Průzkum základových poměrů poskytuje informace o skladbě zemin, únosnosti, deformacích a podle situace o podzemní vodě. Způsob založení musí odpovídat zjištěným poměrům. Volba pasů, desky nebo hlubinného založení vychází z odborného návrhu, nikoli jen z typu stavby.",
+          "Založení posuzujeme nejen na únosnost, ale také na sedání a rozdíly v sedání. Rozdílné deformace mohou poškodit i konstrukci, která má z hlediska samotné únosnosti rezervu.",
+          "Při provádění výkopu je nutné řešit bezpečnost okolí. Výkop u chodníku musí být zabezpečen také s ohledem na osoby se zrakovým či pohybovým omezením. Pouhá výstražná páska nemusí představovat dostatečnou fyzickou ochranu."
+        ],
+        "example": "Průzkum zjistí pod částí objektu mocnou vrstvu navážky a pod druhou částí únosnou zeminu. Stejná základová spára po celé ploše nemusí zajistit rovnoměrné chování. Projektant musí posoudit vhodné založení a sedání. U navazujícího chodníku se samostatně vyřeší bezpečné oddělení výkopu.",
+        "key": "Průzkum → posouzení základových poměrů → návrh založení; výkop musí být bezpečný i pro veřejnost.",
+        "ids": [
+          "B19",
+          "B20"
+        ],
+        "check": {
+          "q": "Stačí zvolit základové pasy jen proto, že se běžně používají u obdobných staveb?",
+          "a": [
+            "Ne, založení musí odpovídat zjištěným základovým poměrům.",
+            "Ano, bez ohledu na podloží.",
+            "Ano, pokud jsou pasy levnější."
+          ],
+          "correct": 0,
+          "why": "§ 17 váže návrh založení na průzkum základových poměrů."
+        },
+        "sourceNotes": []
+      },
+      {
+        "title": "Byt, obytná a pobytová místnost",
+        "intro": "Stejné slovo pokoj může v běžné řeči označovat odlišné prostory. Stavební právo rozlišuje účel a technické podmínky.",
+        "paragraphs": [
+          "Byt je soubor místností, případně jedna obytná místnost, uspořádaný a vybavený pro trvalé bydlení. Obytná místnost je část bytu určená k bydlení; kromě obecného minima 8 m² musí splňovat i požadavky na osvětlení, větrání, vytápění a hluk.",
+          "Pobytová místnost je širší pojem odvozený od možnosti pobytu osob. Například učebna nebo kancelář může být pobytovou místností, aniž je obytnou místností bytu. Při posuzování je důležitý konkrétní účel prostoru.",
+          "Podle § 38 je běžná minimální světlá výška obytné nebo pobytové místnosti stavby pro bydlení 2,5 m. V obytné místnosti ji lze snížit až na 2,2 m nejvýše nad polovinou podlahové plochy. U podkroví je minimální světlá výška obytné místnosti 2,2 m; pro šikmé stropy platí pravidlo poloviny podlahové plochy a plocha pod 1,2 m se do plochy obytné místnosti nezapočítává. Světlou výškou rozumíme volnou výšku mezi dokončenou podlahou a stropem."
+        ],
+        "example": "Obytná místnost o ploše 20 m² má po dokončení světlou výšku 2,5 m na 12 m² a 2,2 m na 8 m². V rámci uvedeného základního pravidla může snížená část vyhovovat, protože zaujímá 40 % plochy. Kdyby měla 12 m², překročila by polovinu. Ostatní požadavky se posuzují samostatně.",
+        "key": "Obytná místnost patří k bytu; běžná světlá výška 2,5 m, omezené snížení na 2,2 m.",
+        "ids": [
+          "B2",
+          "B3",
+          "B4",
+          "B41"
+        ],
+        "check": {
+          "q": "Může mít běžná obytná místnost 20 m² světlou výšku 2,2 m nad celou plochou pouze na základě obecného pravidla snížení?",
+          "a": [
+            "Ne, snížení se vztahuje nejvýše na polovinu plochy.",
+            "Ano, plocha místnosti je dostatečná.",
+            "Ano, pokud je v přízemí."
+          ],
+          "correct": 0,
+          "why": "Výjimku pro snížení výšky nelze přenést na celou běžnou obytnou místnost."
+        },
+        "figure": "height",
+        "figureCaption": "Schematický řez běžnou obytnou místností: snížený podhled nad 40 % plochy. Nejde o detail podkroví.",
+        "sourceNotes": []
+      },
+      {
+        "title": "Denní světlo, proslunění a stínění",
+        "intro": "Denní osvětlení a proslunění nejsou synonyma. První se týká přístupu denního světla, druhé přímých slunečních paprsků.",
+        "paragraphs": [
+          "Vyhláška stanoví proslunění pobytových místností ve stavbách sociálních služeb a heren mateřských škol v uvedeném rozsahu. Nejde o všeobecnou povinnost proslunit každou místnost každé budovy.",
+          "Při nové výstavbě se řeší i dopad na denní podmínky ve stávající sousední budově. Zkoušková otázka B25 výslovně uvádí výjimku pro pobytovou místnost ve stavbě pro bydlení a byt v podzemním podlaží. U stavební proluky stanoví § 20 odst. 5 samostatné porovnání se souvislou zástavbou.",
+          "Příloha 4 vyhlášky konkretizuje odstupový úhel stínění 45°. Názorně lze princip vysvětlit výškovým rozdílem a vodorovnou vzdáleností; skutečné normové posouzení ale vyžaduje správnou geometrii a referenční body podle přílohy."
+        ],
+        "example": "Nový vyšší dům má vzniknout naproti oknům sousedního domu. Posuzuje se vliv na dotčené obytné místnosti. Nelze se spokojit s tím, že nová stavba sama má velká okna. U proluky je navíc nutné použít příslušné zvláštní pravidlo.",
+        "key": "Proslunění = přímé slunce; denní osvětlení = denní světlo; zastínění = vliv okolní překážky.",
+        "ids": [
+          "B24",
+          "B25"
+        ],
+        "check": {
+          "q": "Je při návrhu vyšší stavby relevantní zastínění obytných místností existující sousední budovy?",
+          "a": [
+            "Ano, s ohledem na zákonný rozsah a výjimky.",
+            "Ne, řeší se výhradně okna nového domu.",
+            "Ne, pokud nová stavba leží na vlastním pozemku."
+          ],
+          "correct": 0,
+          "why": "§ 20 řeší rovněž vliv navrhované stavby na okolní budovy."
+        },
+        "sourceNotes": []
+      },
+      {
+        "title": "Hluk, vibrace, pochozí plochy a údržba",
+        "intro": "Bezpečná a komfortní stavba musí dobře fungovat i po uvedení do provozu.",
+        "paragraphs": [
+          "Hluk se šíří vzduchem i konstrukcemi. Vibrace strojního zařízení se mohou přenášet přes kotevní prvky a potrubí do konstrukce budovy; následně může konstrukce vyzařovat zvuk v jiné místnosti. Proto se řeší umístění, pružné uložení a napojení zařízení jako celek.",
+          "Venkovní osvětlení má plnit svůj účel bez nadměrného působení na okolí. § 24 řeší vyjmenované komunikace, venkovní pracoviště a sportoviště, reklamní zařízení nad 8 m² i osvětlení fasád. Přímé oslňování sousedů nebo zbytečné svícení mimo potřebnou plochu je příklad nežádoucího účinku.",
+          "Protiskluznost pochozích povrchů posuzuje příloha 5 podle konkrétního využití. U venkovních ploch je důležitý odvod vody, údržba a trvanlivost úpravy. Projekt musí počítat s bezpečnou údržbou ve výškách; přístup a prostředky zajištění se navrhují podle rizika a odborného posouzení."
+        ],
+        "example": "Ventilátor v technické místnosti sousedící s obytnou částí je uložený bez vhodného oddělení od konstrukce. Zvuk může být rušivý i při zavřených dveřích, protože se vibrace přenášejí stropem. Řešením může být vhodně navržené pružné uložení a oddělení rozvodů, s následným ověřením požadavků.",
+        "key": "Hluk a vibrace řeš u zdroje i po přenosové cestě. Bezpečnost údržby patří do projektu.",
+        "ids": [
+          "B26",
+          "B27",
+          "B36",
+          "B37"
+        ],
+        "check": {
+          "q": "Proč samotné odhlučnění dveří nemusí vyřešit rušení od zabudovaného ventilátoru?",
+          "a": [
+            "Vibrace se mohou přenášet stavební konstrukcí.",
+            "Protože hluk se může šířit pouze vodou.",
+            "Protože dveře nemají žádný vliv na šíření vzduchem."
+          ],
+          "correct": 0,
+          "why": "Konstrukční přenos je jiná cesta než přenos zvuku vzduchem."
+        },
+        "sourceNotes": []
+      }
+    ],
+    "exam": [
+      {
+        "id": "B19",
+        "q": "Výkopy přiléhající k veřejným prostranstvím a komunikacím pro chodce…",
+        "a": [
+          "musí být zabezpečeny proti pádu osob s omezenou schopností pohybu nebo orientace",
+          "stačí zabezpečit pouze v noci",
+          "nemusí být zabezpečeny, jsou-li označeny ve výkresu",
+          "musí být zabezpečeny výhradně proti vjezdu automobilů"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Zajištění u veřejných ploch musí chránit i osoby s omezením orientace a pohybu. Právní opora: § 14 odst. 3 PV."
+      },
+      {
+        "id": "B20",
+        "q": "Založení stavby musí být navrženo a provedeno…",
+        "a": [
+          "způsobem odpovídajícím základovým poměrům zjištěným průzkumem základových poměrů v místě stavby",
+          "výhradně podle typového projektu bez průzkumu",
+          "vždy na základové desce bez ohledu na geologii",
+          "pouze podle požadavků na cenu stavby"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Založení vychází ze zjištěných podmínek konkrétního místa. Právní opora: § 17 odst. 1 PV."
+      },
+      {
+        "id": "B2",
+        "q": "Bytem se pro účely stavebního zákona rozumí…",
+        "a": [
+          "soubor místností, popřípadě jedna obytná místnost, který svým stavebně technickým uspořádáním a vybavením splňuje požadavky na trvalé bydlení",
+          "každá jednotlivá místnost bez ohledu na vybavení a účel",
+          "výhradně soubor nejméně dvou obytných místností",
+          "každý prostor určený k přechodnému ubytování"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Byt musí být technicky uspořádán a vybaven pro trvalé bydlení. Právní opora: § 13 písm. i) nového stavebního zákona."
+      },
+      {
+        "id": "B3",
+        "q": "Obytnou místností se pro účely stavebního zákona rozumí…",
+        "a": [
+          "část bytu, která je určena k bydlení, splňuje požadavky na bydlení z hlediska velikosti, denního osvětlení, větrání, vytápění a hluku a má podlahovou plochu nejméně 8 m2",
+          "každá část bytu s plochou alespoň 4 m² bez dalších požadavků",
+          "jakákoli místnost určená výhradně k uskladnění věcí",
+          "část bytu určená k bydlení s minimální plochou 6 m²"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Obecné minimum 8 m² není jedinou podmínkou obytné místnosti. Právní opora: § 13 písm. l) nového stavebního zákona."
+      },
+      {
+        "id": "B4",
+        "q": "Pobytovou místností se pro účely stavebního zákona rozumí…",
+        "a": [
+          "místnost, která svou polohou, velikostí a stavebním uspořádáním splňuje požadavky na to, aby se v ní zdržovaly osoby",
+          "výhradně místnost sloužící k trvalému bydlení",
+          "výhradně místnost s plochou nejméně 16 m²",
+          "každý uzavřený skladovací prostor bez ohledu na podmínky pobytu"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Pobytová místnost není omezena na místnost bytu. Právní opora: § 13 písm. m) nového stavebního zákona."
+      },
+      {
+        "id": "B41",
+        "q": "Světlá výška obytné místnosti nebo pobytové místnosti stavby pro bydlení…",
+        "a": [
+          "musí být minimálně 2,5 m. Světlá výška může být snížena až na 2,2 m, nejvýše nad polovinou podlahové plochy obytné místnosti",
+          "musí být vždy minimálně 2,0 m",
+          "musí být minimálně 3,0 m bez možnosti snížení",
+          "může být po celé podlahové ploše pouze 2,2 m"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Běžná výška 2,5 m; snížení na 2,2 m pouze v zákonném rozsahu. Podkroví má zvláštní pravidla. Právní opora: § 38 odst. 1 PV."
+      },
+      {
+        "id": "B24",
+        "q": "Pobytové místnosti ve stavbě pro sociální služby a herna mateřské školy…",
+        "a": [
+          "musí být navrženy a provedeny tak, aby bylo zajištěno jejich proslunění",
+          "nemusí splňovat žádný požadavek na proslunění",
+          "musí být navrženy výhradně bez oken",
+          "musí být prosluněny pouze v době letních prázdnin"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Proslunění je výslovně požadováno u uvedených prostor sociálních služeb a heren mateřských škol. Právní opora: § 20 odst. 3 PV."
+      },
+      {
+        "id": "B25",
+        "q": "Stavba se navrhuje a provádí…",
+        "a": [
+          "s ohledem na zastínění obytných a pobytových místností stávající budovy ovlivněné navrhovanou stavbou, s výjimkou pobytové místnosti ve stavbě pro bydlení a bytu v podzemním podlaží",
+          "bez ohledu na zastínění existujících sousedních budov",
+          "výhradně podle zastínění vlastního objektu",
+          "pouze s ohledem na zastínění parkovacích ploch"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Posuzuje se vliv na okolní stávající místnosti, nikoli pouze na nový objekt. Právní opora: § 20 odst. 4 PV."
+      },
+      {
+        "id": "B26",
+        "q": "Zabudované technické zařízení a jeho rozvody působící hluk a vibrace musí být…",
+        "a": [
+          "v budově s obytnými místnostmi a ve stavbě pro sociální služby navrženo a provedeno tak, aby byl omezen přenos hluku a vibrací do stavební konstrukce, zejména do chráněného vnitřního prostoru stavby",
+          "navrženy tak, aby se vibrace neomezeně přenášely do konstrukce",
+          "posouzeny pouze podle hlučnosti ve venkovním prostoru",
+          "navrženy bez požadavků na omezení přenosu vibrací do chráněných prostor"
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Omezuje se přenos hluku a vibrací do konstrukce a chráněných prostor. Právní opora: § 21 odst. 2 PV."
+      },
+      {
+        "id": "B27",
+        "q": "Stavba neveřejné účelové komunikace, venkovního pracoviště, venkovního sportoviště a reklamního zařízení o celkové ploše větší než 8 m2 se navrhují a provádí tak…",
+        "a": [
+          "aby bylo zajištěno omezení nežádoucích účinků venkovního osvětlení. Pro osvětlení fasády staveb to platí obdobně",
+          "aby bylo venkovní osvětlení co nejintenzivnější bez ohledu na okolí",
+          "aby světlo směřovalo výhradně nad horizont",
+          "aby bylo osvětlení posuzováno pouze podle spotřeby elektřiny"
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Venkovní osvětlení má omezovat nežádoucí dopady v rozsahu § 24. Právní opora: § 24 PV."
+      },
+      {
+        "id": "B36",
+        "q": "Protiskluzová úprava povrchu…",
+        "a": [
+          "musí být zajištěna na podlahách a pochozích plochách a musí splňovat požadavky stanovené v příloze č. 5 vyhlášky o požadavcích na výstavbu",
+          "se vyžaduje výhradně na venkovních schodech",
+          "se posuzuje jen podle barvy povrchu",
+          "je stanovena pouze přílohou č. 6 vyhlášky"
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Protiskluznost se řeší podle přílohy 5 a typu povrchu. Právní opora: § 35 odst. 1 PV."
+      },
+      {
+        "id": "B37",
+        "q": "Pro bezpečnost při údržbě stavby musí být…",
+        "a": [
+          "navržena a provedena stavebně technická opatření umožňující práci ve výškách a zajištění bezpečného provádění prací",
+          "ponechána bezpečnost práce ve výškách výhradně na pracovníkovi bez konstrukčních opatření",
+          "zajištěna výhradně pomocí písemného varování",
+          "provedena pouze opatření umožňující práce na úrovni terénu"
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Bezpečný přístup pro budoucí údržbu se navrhuje už při přípravě stavby. Právní opora: § 36 PV."
+      }
+    ]
+  },
+  {
+    "code": "B3",
+    "title": "Přístupnost a vybavení staveb",
+    "subtitle": "Bezbariérové užívání, kapacity, sociální služby a hygienické zázemí",
+    "minutes": 25,
+    "topic": "B",
+    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k vyhlášce č. 146/2024 Sb., ve znění od 1. 7. 2026 (https://e-sbirka.gov.cz/sb/2024/146), a stavebnímu zákonu.",
+    "blocks": [
+      {
+        "title": "Přístupná cesta a orientace",
+        "intro": "Přístupnost neznamená jen odstranit schod u vchodu. Důležitá je celá cesta i schopnost zorientovat se.",
+        "paragraphs": [
+          "Příchod do veřejně užívaných částí občanského vybavení se řeší bez schodů a vyrovnávacích stupňů, s přirozenými nebo umělými vodicími liniemi. Výškový rozdíl může řešit přístupná pěší komunikace, bezbariérová rampa nebo výtah. Od 1. 7. 2026 je pravidlo v § 29 odst. 3 a zahrnuje i další vymezené stavby.",
+          "Vodicí linie usnadňuje orientaci nevidomým a slabozrakým osobám. U vyjmenovaných vstupů, například úřadů, nemocnic či bank, se požaduje akustický prvek; nyní § 29 odst. 4. Veřejné pohyblivé schody a chodníky mají akusticky signalizovat polohu a směr jízdy.",
+          "Přístupnost se neposuzuje pouze podle existence rampy. Záleží na návaznosti tras, prostorovém uspořádání, dosažitelnosti ovládacích prvků a dalších požadavcích podle předpisu a odkazované normy. Rampa ani výtah bez odpovídajícího napojení nemusí řešit celou cestu."
+        ],
+        "example": "Veřejná budova má bezschodový vstup, ale před dveřmi jsou překážky a chybí vhodná orientace pro osoby se zrakovým postižením. Přístupnost není zajištěna pouhou nulovou výškou prahu. Návrh musí řešit vodicí trasu i další požadavky na daný typ budovy.",
+        "key": "Přístupnost = pohyb, orientace a bezpečné užívání, nejen bezbariérový práh.",
+        "ids": [
+          "B30",
+          "B33",
+          "B34"
+        ],
+        "check": {
+          "q": "Co se řeší vedle bezschodového příchodu do veřejně užívaných částí občanského vybavení?",
+          "a": [
+            "Vytyčení přirozené nebo umělé vodicí linie.",
+            "Výhradně barva fasády.",
+            "Pouze nejkratší trasa pro automobily."
+          ],
+          "correct": 0,
+          "why": "§ 29 zahrnuje vodicí linie i překonání výškových rozdílů."
+        },
+        "sourceNotes": [
+          "B30: § 29 odst. 3 vyhlášky (od 1. 7. 2026; původní odkaz ČKAIT: odst. 4)",
+          "B34: § 29 odst. 4 vyhlášky (od 1. 7. 2026; původní odkaz ČKAIT: odst. 5)"
+        ]
+      },
+      {
+        "title": "Pět procent kapacity a místa pro vozíky",
+        "intro": "Při určování přístupné kapacity je nutné vědět, co se počítá. Hosté nejsou totéž co ubytovací jednotky.",
+        "paragraphs": [
+          "Vybrané stavby sociálních a zdravotních služeb, školská ubytovací zařízení a turistická ubytovací zařízení pro více než 20 hostů musí mít alespoň 5 % ubytovacích jednotek odpovídajících požadavkům na byt zvláštního určení pro osoby s těžkým pohybovým postižením. Výsledek se zaokrouhluje nahoru. Od 1. 7. 2026 je ustanovení v § 29 odst. 6; zahrnuje také 5 % bytů v domě s pečovatelskou službou.",
+          "U veřejné šatny se podle § 30 posuzuje nejméně 5 % její kapacity a výsledek se zaokrouhluje nahoru. Pokud je veřejných převlékacích nebo zkoušecích kabin více, řeší se obdobný požadavek na jejich počet.",
+          "Hlediště a posluchárny mají samostatnou stupnici podle celkové kapacity, nikoli univerzální pětiprocentní pravidlo. Například při 76 až 100 místech jsou požadována nejméně čtyři místa pro osoby na vozíku."
+        ],
+        "example": "Hotel se 42 ubytovacími jednotkami má kapacitu přes 20 hostů. Pět procent ze 42 je 2,1; zaokrouhlení nahoru znamená nejméně tři odpovídající jednotky. Ve veřejné šatně s kapacitou 61 osob se obdobně počítá 3,05, tedy nejméně čtyři přístupná místa. U hlediště o 90 místech jsou podle jeho vlastní stupnice potřeba čtyři místa pro osoby na vozíku.",
+        "key": "5 % jednotek nebo kapacity → zaokrouhlit nahoru. Hlediště má vlastní stupnici.",
+        "ids": [
+          "B31",
+          "B32",
+          "B39"
+        ],
+        "check": {
+          "q": "Veřejná šatna má kapacitu 61 osob. Kolik míst musí nejméně splňovat požadavky na přístupnost?",
+          "a": [
+            "4 místa.",
+            "3 místa.",
+            "6 míst."
+          ],
+          "correct": 0,
+          "why": "5 % ze 61 = 3,05; zaokrouhluje se směrem nahoru."
+        },
+        "figure": "capacity",
+        "figureCaption": "Výpočet přístupné kapacity: 61 × 0,05 = 3,05 → 4.",
+        "sourceNotes": [
+          "B31: § 29 odst. 6 vyhlášky (od 1. 7. 2026; původní odkaz ČKAIT: odst. 7)"
+        ]
+      },
+      {
+        "title": "Sociální služby, hygienické zázemí a provoz domu",
+        "intro": "Některé stavby mají konkrétní požadavky na velikost místností a vybavení, protože způsob užívání klade odlišné nároky.",
+        "paragraphs": [
+          "Pokoj pro ubytování ve stavbě sociálních služeb má minimální plochu 8 m² pro jedno lůžko a 14 m² pro dvě lůžka. U vícelůžkových pokojů se plocha stanoví přiměřeně. Tyto hodnoty nezaměňuj s požadavkem na jedinou obytnou místnost bytu.",
+          "Ubytovací jednotky ve stavbě sociálních služeb a byty v domě s pečovatelskou službou musí splnit požadavky na byt s univerzálním standardem nebo na byt zvláštního určení. Univerzální standard zohledňuje potřeby osob používajících kompenzační pomůcky k chůzi; zvláštní určení řeší konkrétní potřeby ve stanoveném rozsahu.",
+          "Příloha 3 stanoví požadavky na počty hygienických zařizovacích předmětů u vybraných typů staveb. Příloha 6 se věnuje umělým koupalištím a saunám. Bytový dům musí mít i prostor nebo místnost s výlevkou pro úklid společných částí."
+        ],
+        "example": "Dvoulůžkový pokoj v zařízení sociálních služeb má 12 m². Nesplňuje uvedené minimum 14 m², byť by jako jiný druh místnosti mohl mít dostatečnou výměru. Při změně účelu stavby nelze bez dalšího použít kritéria původního provozu.",
+        "key": "Rozměry a vybavení závisí na druhu stavby. Sociální služby: 8/14 m²; hygienické vybavení: příloha 3; bazény a sauny: příloha 6.",
+        "ids": [
+          "B38",
+          "B40",
+          "B42",
+          "B50",
+          "B51"
+        ],
+        "check": {
+          "q": "Jaká je minimální plocha dvoulůžkového pokoje pro ubytování ve stavbě sociálních služeb?",
+          "a": [
+            "14 m².",
+            "8 m².",
+            "12 m²."
+          ],
+          "correct": 0,
+          "why": "§ 37 odst. 1 rozlišuje jednolůžkový a dvoulůžkový pokoj."
+        },
+        "sourceNotes": []
+      }
+    ],
+    "exam": [
+      {
+        "id": "B30",
+        "q": "Příchod z veřejného prostranství do stavby občanského vybavení v částech určených pro užívání veřejností musí být…",
+        "a": [
+          "vytyčen přirozenými nebo umělými vodícími liniemi a navržen a proveden bez schodů a vyrovnávacích stupňů",
+          "zajištěn výhradně schodištěm",
+          "vytyčen pouze barevnými značkami bez vodicích linií",
+          "navržen bez požadavků na překonání výškových rozdílů"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Bezschodový přístup a vodicí linie jsou součástí společného řešení přístupnosti. Právní opora: § 29 odst. 3 vyhlášky (od 1. 7. 2026; původní odkaz ČKAIT: odst. 4)."
+      },
+      {
+        "id": "B33",
+        "q": "Pohyblivé schody a pohyblivé chodníky určené pro užívání veřejností…",
+        "a": [
+          "musí být navrženy a provedeny tak, aby byl jejich chod s určením polohy a směru jízdy signalizován akustickým prvkem pro osoby se zrakovým postižením",
+          "musí signalizovat směr jízdy pouze světelným ukazatelem",
+          "nemusí signalizovat směr jízdy ani polohu",
+          "musí být přizpůsobeny pouze osobám bez omezení pohybu a orientace"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Akustická signalizace umožní osobám se zrakovým postižením určit polohu a směr pohybu. Právní opora: § 32 odst. 6 PV."
+      },
+      {
+        "id": "B34",
+        "q": "Příchod do stavby se specializovanými službami pro osoby se zrakovým postižením, stavby veřejné správy, nemocnice, polikliniky, pošty, banky, zdravotní pojišťovny, soudu, stavby pro výchovu a vzdělávání a vysoké školy, veřejné části výpravní budovy, odbavovacího terminálu veřejné dopravy a stanice metra musí být zajištěn…",
+        "a": [
+          "akustickým prvkem pro osoby se zrakovým postižením",
+          "výhradně barevným označením vstupu",
+          "pouze běžným osvětlením bez zvukového prvku",
+          "výhradně textovým nápisem nad dveřmi"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "U vyjmenovaných staveb je akustická orientace při příchodu výslovným požadavkem. Právní opora: § 29 odst. 4 vyhlášky (od 1. 7. 2026; původní odkaz ČKAIT: odst. 5)."
+      },
+      {
+        "id": "B31",
+        "q": "Kolik procent ubytovacích jednotek musí minimálně splňovat požadavky bytu zvláštního určení pro osoby s těžkým pohybovým postižením ve vymezených ubytovacích zařízeních pro více než 20 osob?",
+        "a": [
+          "5 %",
+          "1 %",
+          "10 %",
+          "20 %"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Pět procent se počítá z ubytovacích jednotek, nikoli z počtu hostů; zaokrouhluje se nahoru. Právní opora: § 29 odst. 6 vyhlášky (od 1. 7. 2026; původní odkaz ČKAIT: odst. 7)."
+      },
+      {
+        "id": "B32",
+        "q": "Jaký minimální podíl kapacity šatny určené pro užívání veřejností musí splňovat požadavky na přístupnost?",
+        "a": [
+          "5 %",
+          "1 %",
+          "10 %",
+          "25 %"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Veřejná šatna musí mít nejméně pět procent přístupné kapacity. Právní opora: § 30 odst. 2 PV."
+      },
+      {
+        "id": "B39",
+        "q": "Pro hlediště a posluchárny, které jsou součástí stavby,…",
+        "a": [
+          "vyhláška o požadavcích na výstavbu stanoví minimální počet míst pro osoby na vozíku",
+          "vyhláška nestanoví žádná vyhrazená místa pro osoby na vozíku",
+          "vyhláška stanoví pouze maximální počet sedadel",
+          "vyhláška stanoví místa pro osoby na vozíku pouze u venkovních hledišť"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Hlediště a posluchárny mají vlastní stupnici počtu míst pro vozíky. Právní opora: § 37 odst. 4 PV."
+      },
+      {
+        "id": "B38",
+        "q": "Jaká je minimální plocha pokoje pro ubytování ve stavbě pro sociální služby?",
+        "a": [
+          "8 m² pro jednolůžkový, 14 m² pro dvoulůžkový pokoj; u vícelůžkových přiměřeně.",
+          "6 m² a 10 m².",
+          "10 m² a 18 m².",
+          "Vždy 8 m² bez ohledu na počet lůžek."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Minimální plochy pokojů sociálních služeb jsou 8 m² pro jedno lůžko a 14 m² pro dvě. Právní opora: § 37 odst. 1 PV."
+      },
+      {
+        "id": "B40",
+        "q": "Vyhláška o požadavcích na výstavbu…",
+        "a": [
+          "stanoví požadavky na počty zařizovacích předmětů v některých stavbách (např. ke kulturním, sportovním nebo obdobným účelům, stavba pro bydlení, ubytovacího zařízení)",
+          "nestanoví žádné požadavky na počty zařizovacích předmětů",
+          "stanoví výhradně jeden záchod pro každou stavbu bez ohledu na účel",
+          "ponechává počty předmětů vždy výhradně na vlastníkovi"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Počty sanitárních předmětů řeší příloha 3 podle účelu a kapacity. Právní opora: Příloha č. 3 PV."
+      },
+      {
+        "id": "B42",
+        "q": "Požadavky na umělé koupaliště a saunu…",
+        "a": [
+          "jsou stanoveny v příloze 6",
+          "jsou stanoveny v příloze 1",
+          "jsou stanoveny v příloze 5",
+          "nejsou ve vyhlášce vůbec stanoveny"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Umělá koupaliště a sauny upravuje příloha 6. Právní opora: Příloha č. 6 PV."
+      },
+      {
+        "id": "B50",
+        "q": "Bytové domy musí být vybaveny…",
+        "a": [
+          "místností nebo prostorem s výlevkou pro úklid společných částí domu",
+          "výhradně samostatnou prádelnou pro každý byt",
+          "pouze úklidovým skladem bez výlevky",
+          "výhradně technickou místností bez možnosti úklidu společných částí"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Výlevka ve společném úklidovém prostoru slouží k provozu bytového domu. Právní opora: § 49 odst. 2 PV."
+      },
+      {
+        "id": "B51",
+        "q": "Ubytovací jednotka ve stavbě pro sociální služby a byt v domě s pečovatelskou službou…",
+        "a": [
+          "musí splňovat požadavky na byt s univerzálním standardem nebo požadavky na byt zvláštního určení",
+          "nemusí splňovat žádný požadavek na přístupnost",
+          "musí splňovat výhradně požadavky na běžný hotelový pokoj",
+          "musí být vždy navrženy výhradně pro osoby bez pohybového omezení"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Byt s univerzálním standardem nebo zvláštního určení respektuje potřeby uživatelů. Právní opora: § 51 odst. 1 PV."
+      }
+    ]
+  },
+  {
+    "code": "B4",
+    "title": "Technická zařízení a ochrana vody",
+    "subtitle": "Vodovod, kanalizace, studny, elektro, plyn a spalinové cesty",
+    "minutes": 30,
+    "topic": "B",
+    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k vyhlášce č. 146/2024 Sb., ve znění od 1. 7. 2026 (https://e-sbirka.gov.cz/sb/2024/146), a stavebnímu zákonu.",
+    "blocks": [
+      {
+        "title": "Zpětný tok: pitná voda a kanalizace",
+        "intro": "Zpětný tok je nežádoucí změna obvyklého směru proudění. U pitné vody hrozí kontaminace, u kanalizace zaplavení.",
+        "paragraphs": [
+          "Vodovodní přípojka musí být chráněna před návratem znečištěné vody z vnitřního vodovodu. Při poklesu tlaku nebo jiném nepříznivém tlakovém poměru může vzniknout riziko návratu vody z napojeného zařízení. Druh ochranného zařízení se navrhuje podle rizika a technických pravidel.",
+          "Při povodni či přívalovém dešti může vzrůst hladina v kanalizaci a voda se vracet do níže položených prostor. V záplavových územích a dalších místech vyžadujících ochranu se přípojka či vnitřní kanalizace vybavuje zařízením proti zpětnému toku nebo uzávěrem. Konkrétní řešení závisí na kanalizačním systému a výškách.",
+          "Čisticí tvarovka umožňuje kontrolu a čištění potrubí. Nesmí být osazena tam, kde by případný únik odpadní vody ohrozil bezpečné užívání. Je třeba řešit přístupnost pro servis a riziko úniku společně."
+        ],
+        "example": "Suterén objektu má podlahovou vpusť a při přívalovém dešti může hladina v kanalizaci stoupnout nad její úroveň. Projektant musí řešit ochranu proti zpětnému vzdutí, nikoli jen větší průměr potrubí. Samostatnou úlohou je ochrana pitné vody před návratem kontaminované vody.",
+        "key": "Pitná voda: zabránit kontaminaci. Kanalizace: zabránit zpětnému vzdutí. Čisticí tvarovka: bezpečný servis.",
+        "ids": [
+          "B28",
+          "B43",
+          "B44"
+        ],
+        "check": {
+          "q": "Vyřeší samotné zvětšení průměru kanalizační přípojky ochranu proti zpětnému vzdutí?",
+          "a": [
+            "Ne, je nutné řešit příslušné zařízení nebo uzávěr podle situace.",
+            "Ano, vždy.",
+            "Ano, pokud má potrubí větší spád."
+          ],
+          "correct": 0,
+          "why": "Ochrana proti zpětnému toku není totéž co kapacita potrubí."
+        },
+        "figure": "backflow",
+        "figureCaption": "Princip zpětného vzdutí: při zvýšené hladině ve stoce může voda směřovat k níže položené vnitřní kanalizaci. Schéma není instalační návod.",
+        "sourceNotes": []
+      },
+      {
+        "title": "Studna a zdroje možného znečištění",
+        "intro": "U ochrany studny rozhoduje druh zdroje znečištění a propustnost prostředí. Jedna univerzální vzdálenost neexistuje.",
+        "paragraphs": [
+          "Otázka B85 odkazuje na část 10 přílohy 8 vyhlášky. Podle ní se odlišuje málo propustné a propustné prostředí a konkrétní zdroj možného znečištění. Čím snadněji může znečištění pronikat podložím, tím větší odstupy jsou pro některé zdroje stanoveny.",
+          "Například u žumpy, čistírny odpadních vod do 50 EO nebo kanalizační přípojky činí základní minimum 12 m v málo propustném prostředí a 30 m v propustném. Podobně se řeší veřejná komunikace. Hodnota se ale nedá přenést na jakýkoli zdroj znečištění.",
+          "Ve znění od 1. 7. 2026 platí tyto vzdálenosti i opačně při umisťování nového zdroje znečištění vůči existující studni. Skutečné podmínky místa posuzuje odborník; pouhý vizuální odhad zeminy nestačí."
+        ],
+        "example": "Nová žumpa má být umístěna 18 m od studny. Pokud odborné posouzení určí propustné prostředí, základní požadavek 30 m není splněn. V málo propustném prostředí by 18 m překračovalo minimum 12 m, ale stále je nutné ověřit ostatní podmínky. Příklad neřeší individuální výjimku.",
+        "key": "Příloha 8 část 10: druh zdroje + propustnost = rozhodný minimální odstup.",
+        "ids": [
+          "B85"
+        ],
+        "check": {
+          "q": "Jaký základní odstup je stanoven pro žumpu od studny v propustném prostředí?",
+          "a": [
+            "30 m.",
+            "12 m.",
+            "2 m."
+          ],
+          "correct": 0,
+          "why": "Příloha 8 rozlišuje 12 m pro málo propustné a 30 m pro propustné prostředí."
+        },
+        "table": {
+          "headers": [
+            "Zdroj",
+            "Málo propustné",
+            "Propustné"
+          ],
+          "rows": [
+            [
+              "Žumpa, ČOV do 50 EO, kanalizační přípojka",
+              "12 m",
+              "30 m"
+            ],
+            [
+              "Nádrž tekutých paliv pro individuální vytápění",
+              "7 m",
+              "20 m"
+            ],
+            [
+              "Drobné ustájení: chlév, močůvková jímka, hnojiště",
+              "10 m",
+              "25 m"
+            ],
+            [
+              "Veřejná pozemní komunikace",
+              "12 m",
+              "30 m"
+            ],
+            [
+              "Individuální mycí plocha vozidel a odtok",
+              "15 m",
+              "40 m"
+            ]
+          ],
+          "caption": "Výukový přehled základních odstupů podle přílohy 8 části 10; nikoli kompletní posouzení konkrétní studny."
+        },
+        "sourceNotes": []
+      },
+      {
+        "title": "Šachty, silnoproud a dobíjení",
+        "intro": "Technická zařízení potřebují vlastní bezpečný prostor a koordinaci s ostatními profesemi.",
+        "paragraphs": [
+          "Ve výtahových, větracích a shozových šachtách nesmí být nesouvisející vedení nebo zařízení. Důvodem je zejména bezpečnost provozu, přístup pro údržbu a omezení nežádoucích interakcí. Šachta není automaticky univerzální volný prostor pro rozvody.",
+          "U stavby se silnoproudým rozvodem se zřizuje hlavní ochranná přípojnice, zpravidla uzemněná na základový zemnič. Ochranné pospojování pomáhá omezit nebezpečné rozdíly potenciálů. Návrh ochrany před úrazem elektrickým proudem je odborná elektrotechnická úloha.",
+          "Běžný AC dobíjecí bod musí mít alespoň zásuvku nebo vozidlovou zásuvkovou přípojku typu 2 podle přílohy 7. To je požadavek na rozhraní, nikoli návod k zapojení ani požadavek na počet bodů; ten se posuzuje zvlášť."
+        ],
+        "example": "V realizační dokumentaci se objeví návrh vést nesouvisející rozvod výtahovou šachtou jen kvůli nedostatku místa v instalační šachtě. Návrh je třeba přepracovat; prostorová úspora sama neodůvodňuje porušení požadavku. Současně se koordinuje základový zemnič a elektroinstalace s odpovědnou profesí.",
+        "key": "Šachty slouží svému účelu, ochranná přípojnice je součástí ochrany elektroinstalace, AC nabíjení: typ 2.",
+        "ids": [
+          "B35",
+          "B45",
+          "B53"
+        ],
+        "check": {
+          "q": "Lze vést nesouvisející potrubí výtahovou šachtou pouze proto, že je v ní dostatek volného místa?",
+          "a": [
+            "Ne.",
+            "Ano, pokud je potrubí izolované.",
+            "Ano, pokud je skryté za výtahem."
+          ],
+          "correct": 0,
+          "why": "§ 33 zakazuje nesouvisející vedení a zařízení."
+        },
+        "sourceNotes": []
+      },
+      {
+        "title": "Plynové spotřebiče a spalinové cesty",
+        "intro": "Provoz spotřebiče závisí na bezpečném přívodu paliva, odvodu spalin a možnosti kontroly.",
+        "paragraphs": [
+          "Přípojka a rozvod plynu musí zajistit potřebný provozní přetlak pro všechny spotřebiče. Projekt řeší potřebné průtoky, tlakové ztráty a provozní podmínky celého systému, nikoliv jen nejbližší spotřebič.",
+          "Pokud se spalinová cesta kontroluje a čistí ústím, musí být k ústí zajištěn trvalý přístup. Vyhláška uvádí možné způsoby, například komínovou lávku, střešní stupně nebo vnější přístupovou cestu. Konkrétní bezpečné řešení musí odpovídat konstrukci a dalším požadavkům.",
+          "Přístup se navrhuje pro budoucí pravidelný provoz, ne pouze pro jednorázovou montáž. Kontrola nebo čištění přes ústí nesmí vyžadovat improvizované nebezpečné řešení na střeše."
+        ],
+        "example": "Dva spotřebiče napojené na jeden domovní rozvod mají odlišný odběr. Nestačí ověřit tlak jen u prvního; odborný návrh musí pokrýt podmínky obou. Pokud kominík potřebuje čistit spalinovou cestu ústím, přístup k němu musí být bezpečně a trvale vyřešen.",
+        "key": "Plyn: provozní přetlak pro všechny spotřebiče. Spalinová cesta čištěná ústím: trvalý přístup.",
+        "ids": [
+          "B47",
+          "B49"
+        ],
+        "check": {
+          "q": "Stačí pro spalinovou cestu čištěnou ústím dočasný přístup použitý během výstavby?",
+          "a": [
+            "Ne, musí být zabezpečen trvalý přístup.",
+            "Ano, další přístup není třeba.",
+            "Ano, pokud je komín na rodinném domě."
+          ],
+          "correct": 0,
+          "why": "§ 48 odst. 7 řeší přístup pro budoucí kontrolu a čištění."
+        },
+        "sourceNotes": []
+      }
+    ],
+    "exam": [
+      {
+        "id": "B28",
+        "q": "V záplavovém území a tam, kde je třeba území nebo stavby chránit proti zpětnému vzdutí v kanalizaci při povodni nebo při přívalovém dešti, musí být…",
+        "a": [
+          "kanalizační přípojka, popřípadě vnitřní kanalizace, vybavena zařízením proti zpětnému toku nebo uzávěrem",
+          "kanalizační přípojka provedena bez jakéhokoli zpětného uzávěru",
+          "výhradně zřízena větší světlost potrubí",
+          "výhradně zvýšena kapacita vodovodní přípojky"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Zpětné vzdutí může zaplavit vnitřní kanalizaci; požaduje se ochranné zařízení nebo uzávěr v určených situacích. Právní opora: § 28 odst. 3 PV."
+      },
+      {
+        "id": "B43",
+        "q": "Vodovodní přípojka…",
+        "a": [
+          "musí být vybavena zařízením proti možnému zpětnému průtoku znečištěné vody z vnitřního vodovodu",
+          "nesmí obsahovat ochranu proti zpětnému toku",
+          "musí být chráněna pouze proti mechanickému poškození",
+          "musí umožnit zpětný průtok znečištěné vody do veřejného vodovodu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Ochrana vodovodní přípojky brání návratu kontaminované vody. Právní opora: § 40 odst. 3 PV."
+      },
+      {
+        "id": "B44",
+        "q": "Čistící tvarovka se nesmí osadit v místnosti,…",
+        "a": [
+          "ve které by únik odpadní vody mohl ohrozit požadavky na bezpečné užívání stavby",
+          "která je umístěna v podzemním podlaží, bez ohledu na její účel",
+          "ve které je jakékoli okno",
+          "která má více než 10 m² bez ohledu na účel"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Případný únik z čisticí tvarovky nesmí ohrozit bezpečné užívání místnosti. Právní opora: § 41 odst. 3 PV."
+      },
+      {
+        "id": "B85",
+        "q": "Minimální vzdálenost studny od zdrojů možného znečištění…",
+        "a": [
+          "je stanovena v části 10 přílohy č. 8 vyhlášky o požadavcích na výstavbu",
+          "je stanovena jednotně na 2 m bez ohledu na zdroj znečištění",
+          "je stanovena v příloze 1 vyhlášky",
+          "není právními předpisy vůbec stanovena"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Minimální vzdálenost určuje příloha 8 část 10 podle zdroje a propustnosti. Právní opora: § 79 odst. 2 PV."
+      },
+      {
+        "id": "B35",
+        "q": "Ve výtahové šachtě, větrací a shozové šachtě…",
+        "a": [
+          "nesmí být umístěno žádné vedení nebo jiné technické zařízení, které nesouvisí s provozem výtahu a šachty",
+          "lze umístit libovolné cizí rozvody bez omezení",
+          "musí být vedena všechna plynová potrubí domu",
+          "musí být vedeny veškeré elektrické rozvody stavby"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Šachta nesmí obsahovat zařízení nesouvisející s jejím provozem. Právní opora: § 33 odst. 1 a 2 PV."
+      },
+      {
+        "id": "B45",
+        "q": "Pokud je stavba vybavena silnoproudým rozvodem,…",
+        "a": [
+          "zřizuje se hlavní ochranná přípojnice uzemněná zpravidla na základový zemnič",
+          "ochranná přípojnice se nesmí uzemnit",
+          "hlavní ochranná přípojnice se nikdy nezřizuje",
+          "ochranná přípojnice se připojuje pouze k neuzemněnému vodiči"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Hlavní ochranná přípojnice je zpravidla uzemněna na základový zemnič. Právní opora: § 43 odst. 1 PV."
+      },
+      {
+        "id": "B53",
+        "q": "Běžný dobíjecí bod na střídavý proud pro elektrická vozidla…",
+        "a": [
+          "musí být vybaven alespoň zásuvkou nebo vozidlovou zásuvkovou přípojkou typu 2",
+          "výhradně konektorem typu 1",
+          "výhradně konektorem CHAdeMO",
+          "pouze běžnou zásuvkou bez požadavku na typ 2"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Pro běžný střídavý dobíjecí bod se požaduje alespoň rozhraní typu 2. Právní opora: příloha 7 bod 1. PV."
+      },
+      {
+        "id": "B47",
+        "q": "Plynovodní přípojka a rozvod plynu…",
+        "a": [
+          "musí být navrženy a provedeny tak, aby byl zajištěn potřebný provozní přetlak pro všechny plynové spotřebiče",
+          "musí zajišťovat přetlak pouze prvnímu spotřebiči",
+          "se navrhují bez ohledu na potřebný provozní tlak",
+          "musí být dimenzovány výhradně podle délky přípojky"
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Potřebný provozní přetlak musí být zajištěn u všech spotřebičů. Právní opora: § 45 odst. 2 PV."
+      },
+      {
+        "id": "B49",
+        "q": "Ke spalinové cestě, která se kontroluje a čistí jejím ústím,…",
+        "a": [
+          "musí být zabezpečen trvalý přístup budovou, otvorem ve střeše, komínovou lávkou, popřípadě střešními stupni nebo vnější přístupovou cestou",
+          "stačí dočasný přístup pouze při dokončování stavby",
+          "nemusí být zabezpečen žádný přístup",
+          "postačuje přístup jen ke spotřebiči, nikoli k ústí"
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Přístup k ústí čištěné spalinové cesty musí být trvalý. Právní opora: § 48 odst. 7 PV."
+      }
+    ]
   }
 ];
