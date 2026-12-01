@@ -25,7 +25,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Záměr je širší právní pojem. Dělení pozemků je v definici výslovně uvedeno."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Co rozhoduje o tom, zda jde o stavbu",
@@ -51,7 +52,8 @@ const lectureData = [
           ],
           "correct": 1,
           "why": "Definice stavby zahrnuje výrobek plnící funkci stavby; pevné spojení se zemí není podmínkou."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Kategorie, dočasnost a soubor staveb",
@@ -79,7 +81,8 @@ const lectureData = [
           ],
           "correct": 2,
           "why": "Účel souboru je rozhodující, nikoli cena ani rozměry."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Změna dokončené stavby",
@@ -104,7 +107,8 @@ const lectureData = [
           ],
           "correct": 1,
           "why": "Nástavbou se stavba zvyšuje; stavební úprava výškové ohraničení zachovává."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -195,6 +199,154 @@ const lectureData = [
         "correct": 0,
         "why": "A3, § 5 odst. 1.",
         "block": 1
+      },
+      {
+        "id": "A1",
+        "q": "Záměrem se rozumí…",
+        "a": [
+          "stavba, soubor staveb, zařízení, údržba dokončené stavby, změna využití území, dělení nebo scelování pozemků a stanovení ochranného pásma",
+          "výhradně novostavba vyžadující povolení",
+          "pouze stavba a její odstranění",
+          "pouze změna využití nezastavěného území"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Každá stavba je záměrem, ale ne každý záměr je stavbou. Právní opora: § 4 odst. 1 stavebního zákona."
+      },
+      {
+        "id": "A2",
+        "q": "Stavbou se rozumí…",
+        "a": [
+          "stavební dílo, které vzniká stavební nebo montážní činností ze stavebních výrobků, materiálů nebo konstrukcí za účelem užívání na určitém místě",
+          "jakýkoli movitý předmět bez ohledu na účel a místo užívání",
+          "výhradně budova s číslem popisným",
+          "pouze stavební dílo pevně spojené se zemí"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Funkce a okolnosti jsou důležitější než název výrobku nebo způsob založení. Právní opora: § 5 odst. 1 stavebního zákona."
+      },
+      {
+        "id": "A3",
+        "q": "Považuje se za stavbu také výrobek plnící funkci stavby?",
+        "a": [
+          "Ano",
+          "Ne"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Funkce a okolnosti jsou důležitější než název výrobku nebo způsob založení. Právní opora: § 5 odst. 1 věta poslední stavebního zákona."
+      },
+      {
+        "id": "A4",
+        "q": "Musí být stavba pevně spojena se zemí?",
+        "a": [
+          "Ne",
+          "Ano"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Funkce a okolnosti jsou důležitější než název výrobku nebo způsob založení. Právní opora: § 5 odst. 1 stavebního zákona."
+      },
+      {
+        "id": "A5",
+        "q": "Stavební zákon dělí stavby na…",
+        "a": [
+          "drobné, jednoduché, vyhrazené a ostatní",
+          "trvalé, dočasné, podzemní a nadzemní",
+          "obytné, občanské, průmyslové a zemědělské",
+          "veřejné, soukromé, povolované a kolaudované"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Princip: Kategorie, dočasnost a role v souboru jsou tři různé vlastnosti. Právní opora: § 5 odst. 2 stavebního zákona a přílohy č. 1, 2 a 3 ke stavebnímu zákonu."
+      },
+      {
+        "id": "A6",
+        "q": "Dočasnou stavbou se rozumí…",
+        "a": [
+          "stavba, u které stavební úřad předem omezí dobu jejího trvání",
+          "stavba zhotovená z lehkých materiálů",
+          "stavba, kterou lze přemístit",
+          "stavba s dobou užívání omezenou pouze rozhodnutím vlastníka"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Princip: Kategorie, dočasnost a role v souboru jsou tři různé vlastnosti. Právní opora: § 5 odst. 5 stavebního zákona."
+      },
+      {
+        "id": "A7",
+        "q": "Používá-li stavební zákon pojem stavba, rozumí tím podle okolností také její část nebo změna dokončené stavby?",
+        "a": [
+          "Ano",
+          "Ne"
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Princip: Nástavba = nahoru. Přístavba = do půdorysu. Stavební úprava = zachované ohraničení. Právní opora: § 5 odst. 6 stavebního zákona."
+      },
+      {
+        "id": "A8",
+        "q": "Souborem staveb se rozumí…",
+        "a": [
+          "vzájemně související stavby, jimiž se v rámci jednoho záměru uskutečňuje výstavba na souvislém území nebo za společným účelem",
+          "jakékoli stavby stejného vlastníka bez vzájemné souvislosti",
+          "všechny stavby evidované v jednom katastrálním území",
+          "výhradně stavební objekty propojené nosnou konstrukcí"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Princip: Kategorie, dočasnost a role v souboru jsou tři různé vlastnosti. Právní opora: § 5 odst. 3 stavebního zákona."
+      },
+      {
+        "id": "A9",
+        "q": "Stavbou hlavní v rámci souboru staveb se rozumí…",
+        "a": [
+          "stavba, která určuje účel výstavby souboru staveb.",
+          "stavba s největší zastavěnou plochou",
+          "stavba dokončená jako první",
+          "stavba s nejvyšší pořizovací cenou"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Princip: Kategorie, dočasnost a role v souboru jsou tři různé vlastnosti. Právní opora: § 5 odst. 4 stavebního zákona."
+      },
+      {
+        "id": "A10",
+        "q": "Musí soubor staveb vždy obsahovat stavbu hlavní?",
+        "a": [
+          "Ano",
+          "Ne"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Princip: Kategorie, dočasnost a role v souboru jsou tři různé vlastnosti. Právní opora: § 5 odst. 4 stavebního zákona."
+      },
+      {
+        "id": "A11",
+        "q": "Rozumí se změnou dokončené stavby pouze nástavba, přístavba a stavební úprava?",
+        "a": [
+          "Ne, změnou dokončené stavby se rozumí také změna v užívání stavby",
+          "Ano, změna v užívání mezi změny dokončené stavby nepatří.",
+          "Ano, pokud stavba již byla kolaudována.",
+          "Ne, zahrnuje také každou běžnou údržbu."
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Princip: Nástavba = nahoru. Přístavba = do půdorysu. Stavební úprava = zachované ohraničení. Právní opora: § 6 odst. 2 písm. e) stavebního zákona."
+      },
+      {
+        "id": "A12",
+        "q": "Může stavební úprava změnit vnější výškové ohraničení stavby?",
+        "a": [
+          "Ne. Stavební úprava zachovává vnější půdorysné i výškové ohraničení; zvýšení stavby je nástavbou.",
+          "Ano, bez omezení výšky.",
+          "Ano, pokud se nezmění půdorys.",
+          "Ano, pokud se jedná o rodinný dům."
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Princip: Nástavba = nahoru. Přístavba = do půdorysu. Stavební úprava = zachované ohraničení. Právní opora: § 6 odst. 1 písm. c) stavebního zákona."
       }
     ],
     "topic": "A",
@@ -229,7 +381,8 @@ const lectureData = [
           ],
           "correct": 1,
           "why": "Právní kategorie se odvozuje ze zákonných kritérií."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Drobné stavby: bez povolení neznamená bez pravidel",
@@ -257,7 +410,8 @@ const lectureData = [
           ],
           "correct": 1,
           "why": "Povolení není totéž jako splnění požadavků na výstavbu."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Jednoduché stavby: rodinný dům versus garáž",
@@ -287,7 +441,8 @@ const lectureData = [
           ],
           "correct": 2,
           "why": "Rodinný dům má oproti některým jiným jednoduchým stavbám přísnější požadavky."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Kdo stavbu provádí a odborně vede",
@@ -313,7 +468,8 @@ const lectureData = [
           ],
           "correct": 1,
           "why": "A30 výslovně požaduje stavbyvedoucího."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Vyhrazené a ostatní stavby, dokončení a užívání",
@@ -340,7 +496,8 @@ const lectureData = [
           ],
           "correct": 1,
           "why": "A78 výslovně zahrnuje i další kategorie."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -452,6 +609,71 @@ const lectureData = [
         "correct": 0,
         "why": "A30 a A53: rozhodují zákonné podmínky.",
         "block": 3
+      },
+      {
+        "id": "A30",
+        "q": "Může při provádění nástavby rodinného domu být zajištěn pouze stavební dozor?",
+        "a": [
+          "Ne, u všech staveb pro bydlení včetně jejich změn musí být vždy zajištěn stavbyvedoucí.",
+          "Ano, pokud je stavba prováděna svépomocí.",
+          "Ano, pokud je rodinný dům jednoduchou stavbou.",
+          "Ano, pokud nástavba nepřesáhne jedno podlaží."
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Princip: Svépomoc neznamená automaticky bez odborného vedení. Právní opora: § 159 odst. 1 stavebního zákona."
+      },
+      {
+        "id": "A49",
+        "q": "Může dokumentaci některých jednoduchých staveb zpracovat jiná osoba než projektant?",
+        "a": [
+          "Ano, pokud tato osoba má vysokoškolské vzdělání stavebního nebo architektonického směru anebo střední vzdělání stavebního směru s maturitní zkouškou a alespoň 3 roky praxe v projektování staveb",
+          "Ne, každou dokumentaci musí zpracovat výhradně projektant.",
+          "Ano, postačí libovolné vzdělání bez praxe.",
+          "Ano, postačí vlastnictví pozemku."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Princip: Jednoduchá stavba je kategorie, nikoli univerzální výjimka. Právní opora: § 156 odst. 2 stavebního zákona a odst. 1 písm. c) přílohy č. 2 ke stavebnímu zákonu."
+      },
+      {
+        "id": "A53",
+        "q": "Může stavby, zařízení a terénní úpravy provádět a odstraňovat pouze stavební podnikatel?",
+        "a": [
+          "Ne, drobné stavby a jednoduché stavby vymezené stavebním zákonem může provádět a odstraňovat svépomocí také stavebník",
+          "Ano, bez výjimky.",
+          "Ne, svépomocí lze provádět libovolnou stavbu.",
+          "Ne, svépomoc je vyhrazena pouze vyhrazeným stavbám."
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Princip: Svépomoc neznamená automaticky bez odborného vedení. Právní opora: § 159 odst. 2 a 3 stavebního zákona a příloha č. 1 a 2 ke stavebnímu zákonu."
+      },
+      {
+        "id": "A54",
+        "q": "Má stavební podnikatel povinnost zajistit odborné vedení provádění nebo odstraňování stavby stavbyvedoucím?",
+        "a": [
+          "Ano, tuto povinnost má",
+          "Ne, pokud má stavebník dokumentaci.",
+          "Ne, odborné vedení zajišťuje vždy projektant.",
+          "Ne, pokud se stavba nefinancuje z veřejných prostředků."
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Princip: Svépomoc neznamená automaticky bez odborného vedení. Právní opora: § 159 odst. 1 stavebního zákona."
+      },
+      {
+        "id": "A56",
+        "q": "U kterých staveb musí stavebník podle § 161 odst. 3 vždy zajistit dozor projektanta?",
+        "a": [
+          "U vyhrazených staveb",
+          "u všech drobných staveb",
+          "výhradně u jednoduchých garáží",
+          "pouze u staveb, které nevyžadují povolení"
+        ],
+        "correct": 0,
+        "block": 4,
+        "why": "Princip: Povolení, prováděcí dokumentace a kolaudace jsou tři samostatné otázky. Právní opora: § 161 odst. 3 stavebního zákona."
       }
     ],
     "topic": "A",
@@ -488,7 +710,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Definice v § 9 zahrnuje i odstraňování stavby."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Uliční čára, stavební čára a proluka",
@@ -514,7 +737,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Poloha fasády je otázkou stavební čáry; obě linie se nemusí překrývat."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Budova, rodinný dům a počet podlaží",
@@ -540,7 +764,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Počet bytů je samostatná podmínka definice."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Obytná místnost, přístupnost a zastavěná plocha",
@@ -569,7 +794,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "U jediného obytného pokoje je minimum 16 m²; další podmínky se posuzují samostatně."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -795,7 +1021,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Podle § 12 písm. p) je bezprostředně nadřazeným dokumentem územní plán."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Stavební uzávěra a plánovací smlouva",
@@ -820,7 +1047,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Smluvní závazky nenahrazují potřebná správní rozhodnutí."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Požadavky, odstupy a zákonné výjimky",
@@ -850,7 +1078,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Podmínky výjimky určuje § 138."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -1044,7 +1273,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 14 rozlišuje dodavatelské provádění a svépomoc."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Projektant, stavbyvedoucí a různé druhy dozoru",
@@ -1074,7 +1304,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "U staveb pro bydlení platí odlišná podmínka odborného vedení."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Vybrané činnosti a odborná způsobilost",
@@ -1106,7 +1337,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Výjimky nelze přenášet mimo jejich zákonné vymezení."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Odpovědnost na staveništi",
@@ -1137,7 +1369,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 164 odst. 2 výslovně určuje stavební úřad."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -1355,6 +1588,43 @@ const lectureData = [
         "correct": 0,
         "why": "U vybrané činnosti ověř konkrétní zákonný rozsah, oprávnění a případnou výjimku. Právní opora: § 303 odst. 1 a 5 a § 155 stavebního zákona.",
         "block": 2
+      },
+      {
+        "id": "A33",
+        "q": "Stavebním podnikatelem se rozumí…",
+        "a": [
+          "osoba oprávněná k provádění stavebních nebo montážních prací jako předmětu své činnosti podle živnostenského zákona",
+          "každá osoba vlastnící stavební pozemek",
+          "výhradně autorizovaný projektant",
+          "osoba, která pouze financuje stavbu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Stavebník zajišťuje záměr, zhotovitel jej provádí, stavbyvedoucí odborně vede provádění. Právní opora: § 14 písm. d) stavebního zákona."
+      },
+      {
+        "id": "A58",
+        "q": "Je projektant při zpracování projektové dokumentace povinen jednat v součinnosti s dotčenými orgány a se stavebním úřadem?",
+        "a": [
+          "Ano",
+          "Ne"
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Princip: Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 162 odst. 1 stavebního zákona."
+      },
+      {
+        "id": "A61",
+        "q": "Může se stavbyvedoucí při provádění stavby odchýlit od ověřené dokumentace pro povolení stavby?",
+        "a": [
+          "Ne, stavbyvedoucí musí řídit provádění stavby podle ověřené dokumentace pro povolení stavby",
+          "Ano, libovolně bez dalšího postupu.",
+          "Ano, pokud s odchylkou souhlasí pouze zhotovitel.",
+          "Ano, pokud změna nezvyšuje náklady."
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Princip: Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 161 odst. 1 písm. b) stavebního zákona."
       }
     ],
     "code": "A5",
@@ -1398,7 +1668,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 157 a § 160 rozlišují povolovací a prováděcí dokumentaci."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Deník, záznamy a archivace",
@@ -1424,7 +1695,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Desetiletou lhůtu deníku nezaměňuj s dobou uchovávání dokumentace."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Příslušnost stavebních úřadů",
@@ -1451,7 +1723,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Otázka A70 vychází z § 17 a § 33 a přílohy č. 3."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -1696,7 +1969,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 214 stanoví souběžné podmínky výjimek."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Žádost, elektronická dokumentace a výjimka",
@@ -1722,7 +1996,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Výjimka je součástí povolovacího řízení."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Platnost povolení: 2, 5 a 10 let",
@@ -1746,7 +2021,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 198 odst. 1 určuje počátek doby."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Změna záměru před dokončením a nepodstatná odchylka",
@@ -1773,7 +2049,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Změna půdorysného rozsahu vylučuje tento režim."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -1954,7 +2231,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 234 odst. 1 váže prohlídku na potřebu ověřit skutečné provedení."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Samostatná část stavby, zkušební provoz a změna užívání",
@@ -1980,7 +2258,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 237 vymezuje účel zkušebního provozu."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Odstranění stavby a dodatečné povolení",
@@ -2008,7 +2287,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 247 výslovně zahrnuje stavby obsahující azbest."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Stavební kontrola a opatření k nápravě",
@@ -2033,7 +2313,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 295 stanoví možnost opatření k nápravě."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -3280,7 +3561,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Osobní odborné oprávnění a podnikatelské oprávnění firmy jsou odlišné."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Vzdělání a praxe: proč existují různé lhůty",
@@ -3339,7 +3621,8 @@ const lectureData = [
             ]
           ],
           "caption": "Přehled časových minim § 8 odst. 6; neřeší samostatné podmínky uznání vzdělání a obsahu praxe."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Zkouška, slib a vznik oprávnění",
@@ -3364,7 +3647,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 7 odst. 4 jednoznačně určuje den složení slibu."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -3544,7 +3828,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 19 písm. e) neomezuje technika na jednoduché stavby; nadále platí oborový rozsah."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Projektování a koordinace: celek versus část",
@@ -3600,7 +3885,8 @@ const lectureData = [
             ]
           ],
           "caption": "Zjednodušené porovnání § 18 a 19; zvláštní právní předpisy zůstávají závazné."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -3704,7 +3990,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 12 odst. 2 umožňuje spolupráci s jinými fyzickými osobami pracujícími pod vedením autorizované osoby."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Papírové a elektronické autorizační razítko",
@@ -3730,7 +4017,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 13 odst. 3 písm. b) vyžaduje kvalifikovaný podpis s předepsanými údaji i kvalifikované elektronické časové razítko."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Chronologický seznam dokumentů",
@@ -3754,7 +4042,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Evidence se vztahuje na autorizované odborné dokumenty."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -3897,7 +4186,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 15a odst. 1 vyžaduje písemnou smlouvu."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Pojištění odpovědnosti: rozhoduje forma činnosti",
@@ -3921,7 +4211,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 16 odst. 1 váže výjimku na výkon činnosti v uvedeném poměru."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Disciplinární opatření a zánik oprávnění",
@@ -3971,7 +4262,8 @@ const lectureData = [
             ]
           ],
           "caption": "Přehled opatření, nikoli automatická posloupnost jejich ukládání."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -6248,7 +6540,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Vlastnictví pozemku nenahrazuje povolení nakládání s vodami."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Vodní díla, ochranná pásma a veřejné sítě",
@@ -6275,7 +6568,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 55 vymezuje stavby podle účelu."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -6420,7 +6714,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Rozhoduje definice odpadu a případné splnění podmínek jiného režimu."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Biologické odpady, kaly a obecní systém",
@@ -6447,7 +6742,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Je nutné splnit obě hranice."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -6616,7 +6912,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 9a určuje roli stanoviska."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Chráněná území a krajinné prvky",
@@ -6644,7 +6941,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Rozlišuj § 3 a § 6 zákona č. 114/1992 Sb."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -6781,7 +7079,8 @@ const lectureData = [
         "paragraphs": [
           "Zdroje jsou stacionární (např. výrobní technologie či spalovací zdroje) a mobilní. Přípustnou míru znečišťování vyjadřují emisní limity, stropy, technické podmínky a přípustná tmavost kouře. Limity se vztahují k jednotlivým komínovým průduchům či výduchům v zákonném rozsahu.",
           "Měření může být jednorázové nebo kontinuální; zákon upravuje též případy zjišťování výpočtem. Příloha 2 vymezuje vyjmenované stacionární zdroje, u nichž má příslušné kompetence krajský úřad. U vybraných zdrojů stanoví příloha 2a minimální vzdálenosti.",
-          "Povolení provozu, technické podmínky zdroje a posouzení umístění nelze zaměňovat. Pro konkrétní stavbu se ověřuje i režim JES a aktuální znění předpisu."
+          "Povolení provozu, technické podmínky zdroje a posouzení umístění nelze zaměňovat. Pro konkrétní stavbu se ověřuje i režim JES a aktuální znění předpisu.",
+          "Otázka G32 je ve zkušebním podkladu velmi obecná. Pro právní definici stacionárního zdroje je rozhodný § 2 zákona o ochraně ovzduší; § 4a se týká vymezených zdrojů a jejich minimální vzdálenosti. Zdroj nemusí být uveden v příloze 2, aby byl stacionárním zdrojem."
         ],
         "example": "Projekt kompostárny nelze posoudit jen podle počtu zaměstnanců. Nejprve se identifikuje kategorie a kapacita zdroje, případné požadavky na vzdálenost, emise a příslušný úřad.",
         "key": "Emise = zdroj, imise = okolí; vyjmenovaný zdroj posuzuj podle příloh zákona.",
@@ -6803,7 +7102,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "G30 vychází z § 4 odst. 2."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Skleníkové plyny a integrované povolení",
@@ -6832,7 +7132,10 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Rozlišuj regulované látky a fluorované skleníkové plyny."
-        }
+        },
+        "sourceNotes": [
+          "G40: zpřesněná formulace nebo vymezení právního režimu; původní znění zůstává v přehledu otázek."
+        ]
       }
     ],
     "exam": [
@@ -6994,12 +7297,12 @@ const lectureData = [
       },
       {
         "id": "G40",
-        "q": "Za jakých podmínek lze provozovat zařízení obsahující minimálně 300 kg regulovaných látek?",
+        "q": "Jaká podmínka platí pro zařízení obsahující nejméně 300 kg regulovaných látek podle § 4 odst. 1 zákona č. 73/2012 Sb. (nikoli obecně pro všechny F-plyny)?",
         "a": [
-          "za podmínky instalace systému detekce úniku těchto látek a kontroly systému nejméně 1x ročně",
-          "bez systému detekce úniku",
-          "pouze s jednorázovou kontrolou při instalaci bez dalších kontrol",
-          "s kontrolou systému jednou za deset let"
+          "Instalace systému detekce úniku a jeho kontrola nejméně jednou ročně.",
+          "Provoz bez systému detekce úniku.",
+          "Pouze jednorázová kontrola při instalaci.",
+          "Kontrola systému jednou za deset let."
         ],
         "correct": 0,
         "block": 1,
@@ -7043,7 +7346,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Obecná závaznost a smluvní závazek jsou odlišné."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "ÚNMZ, stát a Česká agentura pro standardizaci",
@@ -7069,7 +7373,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 5 zákona č. 22/1997 Sb."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -7239,7 +7544,10 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Národní a evropský režim nelze zaměňovat."
-        }
+        },
+        "sourceNotes": [
+          "CPR: čl. 94–96 nařízení EU 2024/3110; přechodné použití 305/2011 závisí na výrobku a technické specifikaci."
+        ]
       },
       {
         "title": "Posouzení shody a nezávislé subjekty",
@@ -7267,7 +7575,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Jde o dva různé druhy oprávnění."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -7443,7 +7752,11 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "CE není univerzální schválení každého použití."
-        }
+        },
+        "sourceNotes": [
+          "H41: zpřesněná formulace nebo vymezení právního režimu; původní znění zůstává v přehledu otázek.",
+          "H42: zpřesněná formulace nebo vymezení právního režimu; původní znění zůstává v přehledu otázek."
+        ]
       },
       {
         "title": "Výrobce, dovozce a distributor",
@@ -7471,7 +7784,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Rozhoduje první uvedení výrobku ze třetí země na trh EU."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -7594,12 +7908,10 @@ const lectureData = [
       },
       {
         "id": "H41",
-        "q": "Je posouzení stavebního výrobku pro jeho uvedení na trh EU podle harmonizované normy pro výrobce v režimu nařízení č. 305/2011 obecně povinné?",
+        "q": "Je v režimu nařízení EU č. 305/2011 pro výrobce obecně povinné posouzení výrobku podle použitelné harmonizované normy, pokud se neuplatní zákonná výjimka?",
         "a": [
-          "Ano, s výhradou stanovených výjimek.",
-          "Ne, je vždy dobrovolné.",
-          "Ne, je zakázané.",
-          "Jen pokud jej vyžádá konečný spotřebitel."
+          "Ano.",
+          "Ne."
         ],
         "correct": 0,
         "block": 0,
@@ -7607,12 +7919,10 @@ const lectureData = [
       },
       {
         "id": "H42",
-        "q": "Posouzení stavebního výrobku pro jeho uvedení na trh EU podle evropského dokumentu pro posuzování (EAD) je pro výrobce…",
+        "q": "Je v režimu nařízení EU č. 305/2011 cesta k evropskému technickému posouzení (ETA) na základě evropského dokumentu pro posuzování (EAD) obecně dobrovolná?",
         "a": [
-          "dobrovolné",
-          "vždy povinné",
-          "zakázané",
-          "povinné výhradně při dovozu z jiného členského státu"
+          "Ano.",
+          "Ne."
         ],
         "correct": 0,
         "block": 0,
@@ -7720,7 +8030,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Doklady musí jednoznačně souviset s výrobkem."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Česká značka shody a dozor nad trhem",
@@ -7747,7 +8058,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Dozor nad trhem je odlišný od autorizace odborných osob."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -7918,7 +8230,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 101 zákoníku práce upravuje spolupráci zaměstnavatelů."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Bezpečná organizace staveniště",
@@ -7948,7 +8261,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Předpis vyžaduje odborné prohlídky a reakci na změny."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -8157,7 +8471,12 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Hranice nejsou univerzálním potvrzením bezpečnosti."
-        }
+        },
+        "sourceNotes": [
+          "I14: zpřesněná formulace nebo vymezení právního režimu; původní znění zůstává v přehledu otázek.",
+          "I15: zpřesněná formulace nebo vymezení právního režimu; původní znění zůstává v přehledu otázek.",
+          "I16: zpřesněná formulace nebo vymezení právního režimu; původní znění zůstává v přehledu otázek."
+        ]
       },
       {
         "title": "Ochrana proti pádu",
@@ -8185,7 +8504,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 3 NV 362/2005 Sb. upřednostňuje kolektivní ochranu."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Bednění a bourací práce",
@@ -8212,7 +8532,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Podklad požaduje, aby ručně odstraňované prvky nebyly zatíženy."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -8231,7 +8552,7 @@ const lectureData = [
       },
       {
         "id": "I14",
-        "q": "Od jaké hloubky nesmí pracovník na odlehlém pracovišti provádět výkopové práce osamoceně?",
+        "q": "Od jaké hloubky nesmí pracovník na odlehlém pracovišti, kde není zajištěn dohled, provádět výkopové práce osamoceně?",
         "a": [
           "1,3 m",
           "0,5 m",
@@ -8244,12 +8565,12 @@ const lectureData = [
       },
       {
         "id": "I15",
-        "q": "Svislé stěny (boky) ručních výkopů musí být v zastavěném území zajištěny pažením při hloubce větší než…",
+        "q": "Při jaké hloubce musí být svislé boční stěny ručně kopaného výkopu v zastavěném území zajištěny pažením podle základního pravidla (bez zvláštních rizik vyžadujících dřívější zajištění)?",
         "a": [
-          "1,3 m",
-          "1,0 m",
-          "1,5 m",
-          "2,0 m"
+          "Při hloubce větší než 1,3 m.",
+          "Při hloubce větší než 1,0 m.",
+          "Při hloubce větší než 1,5 m.",
+          "Při hloubce větší než 2,0 m."
         ],
         "correct": 0,
         "block": 0,
@@ -8257,12 +8578,12 @@ const lectureData = [
       },
       {
         "id": "I16",
-        "q": "Svislé stěny (boky) ručních výkopů musí být v nezastavěném území zajištěny pažením při hloubce větší než…",
+        "q": "Při jaké hloubce musí být svislé boční stěny ručně kopaného výkopu v nezastavěném území zajištěny pažením podle základního pravidla (bez zvláštních rizik vyžadujících dřívější zajištění)?",
         "a": [
-          "1,5 m",
-          "1,0 m",
-          "1,3 m",
-          "2,0 m"
+          "Při hloubce větší než 1,5 m.",
+          "Při hloubce větší než 1,0 m.",
+          "Při hloubce větší než 1,3 m.",
+          "Při hloubce větší než 2,0 m."
         ],
         "correct": 0,
         "block": 0,
@@ -8432,7 +8753,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Podklad stanoví také dobu po ukončení prací."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Správa, revize a havárie VTZ",
@@ -8460,7 +8782,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "TIČR plní úkoly pověřené organizace."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Druhy VTZ a hranice klasifikace",
@@ -8488,7 +8811,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Klasifikace vyžaduje splnění definice v příslušném předpisu."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -8698,7 +9022,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "ČSN 73 0802 podle studijního podkladu pracuje s požárními úseky."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Požární odolnost, reakce na oheň a odstupy",
@@ -8731,7 +9056,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Reakce na oheň a požární odolnost jsou různé klasifikace."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -8967,7 +9293,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Normové dimenzování závisí na evakuovaných osobách a dalších podmínkách."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Prostory s velkým počtem osob a školské stavby",
@@ -8995,7 +9322,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Evakuační výtah má specifické požadavky."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -9178,7 +9506,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 5 odst. 2 vyhlášky 246/2001 Sb."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Zvláštní požadavky podle provozu",
@@ -9205,7 +9534,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Vyhláška vyžaduje detektory a účinné větrání."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -9364,7 +9694,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 40 odst. 2 zákona o požární ochraně."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Příslušné orgány a posuzování celé stavby",
@@ -9394,7 +9725,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 3 odst. 1 stanoví kategorizaci celku."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -9617,7 +9949,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Parcelní čísla se mohou v různých katastrálních územích opakovat."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Vklad, záznam a poznámka",
@@ -9648,7 +9981,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 10 katastrálního zákona určuje okamžik právních účinků."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -9868,7 +10202,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "K převodu je třeba právní titul a příslušný zápis."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Veřejnost katastru a omezení nahlížení",
@@ -9895,7 +10230,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 52 odst. 2 vymezuje výjimky."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -10027,7 +10363,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Zeměměřická autorizace má vlastní zákonný režim."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -10149,7 +10486,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Zákon o pozemních komunikacích stanoví zvláštní pravidlo."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -10305,7 +10643,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Povolovací režimy jsou samostatné."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -10427,7 +10766,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Vodní zákon přípojky z vodních děl vylučuje."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -10582,7 +10922,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 23 používá vnější líc."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -10687,7 +11028,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Horní zákon rozlišuje vyhrazené a nevyhrazené nerosty."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -10794,7 +11136,10 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Podklad N20 vyžaduje průzkum a analýzu rizik."
-        }
+        },
+        "sourceNotes": [
+          "N12: zpřesněná formulace nebo vymezení právního režimu; původní znění zůstává v přehledu otázek."
+        ]
       }
     ],
     "exam": [
@@ -10813,12 +11158,12 @@ const lectureData = [
       },
       {
         "id": "N12",
-        "q": "Co je nezbytné pro oprávněný výkon činnosti prováděné hornickým způsobem?",
+        "q": "Kdo může podle § 5 odst. 2 zákona č. 61/1988 Sb. a vyhlášky č. 15/1995 Sb. vykonávat činnost prováděnou hornickým způsobem?",
         "a": [
-          "Příslušné oprávnění podle báňských předpisů a zákonem požadovaná odborná způsobilost.",
-          "Pouhé vlastnictví pozemku.",
-          "Pouze volná živnost bez báňského oprávnění.",
-          "Pouhý souhlas objednatele."
+          "Organizace (fyzická nebo právnická osoba) s oprávněním od příslušného orgánu státní báňské správy; odbornou způsobilost zabezpečuje podle předpisů.",
+          "Pouze vlastník pozemku bez ohledu na oprávnění.",
+          "Každá osoba s volnou živností.",
+          "Každý, kdo obdržel souhlas objednatele."
         ],
         "correct": 0,
         "block": 0,
@@ -10926,7 +11271,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Vybraná zařízení 110 kV patří do přenosové soustavy, ostatní do distribuce."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Ochranné pásmo, přeložka a souběh",
@@ -10952,7 +11298,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Rozhoduje vztah pásem."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -11111,7 +11458,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 2 energetického zákona rozlišuje přípojku a odběrné zařízení."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Ochranné a bezpečnostní pásmo plynu",
@@ -11136,7 +11484,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 68 a § 69 energetického zákona rozlišují jejich účel."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -11294,7 +11643,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 2 vymezuje přípojku pro jeden objekt."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Energetická bezpečnost a kritická infrastruktura",
@@ -11320,7 +11670,10 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Nová úprava je samostatným zákonem o kritické infrastruktuře."
-        }
+        },
+        "sourceNotes": [
+          "O27: historický odkaz ČKAIT na krizový zákon; aktuální definice v § 2 odst. 1 písm. c) zákona 266/2025 Sb."
+        ]
       }
     ],
     "exam": [
@@ -11478,7 +11831,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Podzemní vedení zahrnuje také vymezené rozvaděče nad terénem."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Ochranná pásma a právní vztahy k pozemku",
@@ -11507,7 +11861,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 102 odst. 4 vyžaduje předchozí souhlas vlastníka."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -11701,7 +12056,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Zkušební podklad a aktuální evropská úprava se musí rozlišit."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Přípolož a výjimky z povolování",
@@ -11727,7 +12083,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 2i odst. 3 stanoví souběžné podmínky."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -11843,7 +12200,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "PENB má vlastní zákonný obsah a metodiku."
-        }
+        },
+        "sourceNotes": []
       },
       {
         "title": "Povinnosti při výstavbě a výjimky",
@@ -11870,7 +12228,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "§ 7 odst. 5 vyžaduje konkrétní důvod a doložení."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
@@ -12000,7 +12359,8 @@ const lectureData = [
           ],
           "correct": 0,
           "why": "Oprávnění energetického specialisty upravuje samostatný zákon."
-        }
+        },
+        "sourceNotes": []
       }
     ],
     "exam": [
