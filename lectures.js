@@ -6215,5 +6215,1672 @@ const lectureData = [
         "why": "Technický dozor je obsahově zařazen do uvedeného oboru volné živnosti, nikoli osvobozen od zvláštních kvalifikačních podmínek. Právní opora: nařízení vlády č. 278/2008 Sb.."
       }
     ]
+  },
+  {
+    "code": "G1",
+    "title": "Ochrana vod a vodní hospodářství",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 16,
+    "topic": "G",
+    "source": "ČKAIT V4, 30. 7. 2026; Vodní zákon 254/2001 Sb.; 274/2001 Sb.; 541/2020 Sb.; 100/2001 Sb.; 114/1992 Sb.; 201/2012 Sb.; 73/2012 Sb.; 383/2012 Sb.; 76/2002 Sb.; 25/2008 Sb. Výklad vychází ze zkušebního podkladu; u konkrétního záměru ověř aktuální předpis.",
+    "blocks": [
+      {
+        "title": "Povrchové a podzemní vody",
+        "intro": "Voda v krajině není jen materiál, který lze libovolně odčerpat. Způsob jejího výskytu a nakládání určuje právní režim.",
+        "paragraphs": [
+          "Povrchové vody se přirozeně vyskytují na povrchu země. Podzemní voda se nachází v pásmu nasycení v přímém styku s horninami. Vodní tok je povrchová voda tekoucí korytem vlastním spádem trvale nebo po převážnou část roku, včetně umělého vzdutí.",
+          "Obecné nakládání s povrchovými vodami se za zákonných podmínek obejde bez povolení, například běžné užití bez zvláštního technického zařízení. Odběr podzemní vody nebo jiné nakládání uvedené v § 8 zpravidla vyžaduje povolení; vlastnictví pozemku toto oprávnění samo nezakládá."
+        ],
+        "example": "Při stavbě je nutné snížit hladinu podzemní vody. Čerpání nelze automaticky považovat za obecné nakládání s povrchovou vodou; ověří se povolení odběru a způsob vypouštění.",
+        "key": "Podzemní voda není totéž co povrchová; obecné nakládání bez povolení má zákonné hranice.",
+        "ids": [
+          "G1",
+          "G2",
+          "G4",
+          "G5"
+        ],
+        "check": {
+          "q": "Stačí vlastnit pozemek k libovolnému odběru podzemní vody?",
+          "a": [
+            "Ne, musí se posoudit režim podle vodního zákona.",
+            "Ano, vždy.",
+            "Ano, pokud je voda čirá."
+          ],
+          "correct": 0,
+          "why": "Vlastnictví pozemku nenahrazuje povolení nakládání s vodami."
+        }
+      },
+      {
+        "title": "Vodní díla, ochranná pásma a veřejné sítě",
+        "intro": "Ochrana zdroje, veřejná síť a povolení vodního díla jsou samostatné věci.",
+        "paragraphs": [
+          "Vodní dílo je stavba sloužící zákonem vymezeným vodohospodářským účelům; nemusí být právě naplněna vodou. Ochranná pásma zdrojů pitné vody vymezuje vodoprávní úřad opatřením obecné povahy na návrh nebo z vlastního podnětu.",
+          "Plán rozvoje vodovodů a kanalizací pořizuje a schvaluje kraj v samostatné působnosti. Zákon o vodovodech a kanalizacích se vztahuje mj. na sítě s denní produkcí nad 10 m³ nebo s alespoň 50 trvale využívajícími osobami; existují i další pravidla působnosti.",
+          "Pásmo zdroje chrání kvalitu a vydatnost vody, zatímco ochranné pásmo řadu chrání samotnou infrastrukturu. Nezaměňuj je."
+        ],
+        "example": "Prázdná retenční nádrž neztrácí svůj vodohospodářský účel jen proto, že po suchém období neobsahuje vodu. U nového objektu v okolí zdroje se ověří konkrétní podmínky ochranného pásma.",
+        "key": "Kraj plánuje rozvoj sítí, vodoprávní úřad stanovuje pásma zdrojů; vodní dílo určuje účel.",
+        "ids": [
+          "G3",
+          "G6",
+          "G7",
+          "G8"
+        ],
+        "check": {
+          "q": "Je prázdná nádrž automaticky vyloučena z kategorie vodních děl?",
+          "a": [
+            "Ne, rozhoduje její účel a zákonné vymezení.",
+            "Ano, vždy.",
+            "Ano, dokud neprší."
+          ],
+          "correct": 0,
+          "why": "§ 55 vymezuje stavby podle účelu."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "G1",
+        "q": "Povrchové vody jsou…",
+        "a": [
+          "vody přirozeně se vyskytující na zemském povrchu",
+          "výhradně vody v pásmu nasycení pod povrchem",
+          "pouze voda v umělé vodovodní síti",
+          "všechny vody v uzavřených zásobnících bez ohledu na původ"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Podzemní voda není totéž co povrchová; obecné nakládání bez povolení má zákonné hranice. Právní opora: § 2 odst. 1 vodního zákona."
+      },
+      {
+        "id": "G2",
+        "q": "Podzemní vody jsou…",
+        "a": [
+          "vody přirozeně se vyskytující pod zemským povrchem v pásmu nasycení v přímém styku s horninami",
+          "výhradně vody tekoucí po zemském povrchu",
+          "voda uložená v každém sklepním zásobníku",
+          "výhradně srážková voda v atmosféře"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Podzemní voda není totéž co povrchová; obecné nakládání bez povolení má zákonné hranice. Právní opora: § 2 odst. 2 vodního zákona."
+      },
+      {
+        "id": "G4",
+        "q": "Kdo je oprávněn nakládat s povrchovými nebo podzemními vodami?",
+        "a": [
+          "ten, kdo k tomu získal povolení vodoprávního úřadu, a bez povolení každý, jde‑li o obecné nakládání s povrchovými vodami",
+          "výhradně vlastník pozemku, vždy bez povolení",
+          "každý bez povolení i při odběru podzemní vody",
+          "výhradně správce vodního toku bez možnosti povolení jiné osobě"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Podzemní voda není totéž co povrchová; obecné nakládání bez povolení má zákonné hranice. Právní opora: § 8 vodního zákona."
+      },
+      {
+        "id": "G5",
+        "q": "Vodní toky jsou…",
+        "a": [
+          "povrchové vody tekoucí v korytě vlastním spádem trvale nebo po převažující část roku, včetně vod v nich uměle vzdutých",
+          "veškeré vody stojící v uzavřených nádržích",
+          "voda v každém umělém vodovodním potrubí",
+          "výhradně příležitostné kaluže po dešti"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Podzemní voda není totéž co povrchová; obecné nakládání bez povolení má zákonné hranice. Právní opora: § 43 vodního zákona."
+      },
+      {
+        "id": "G3",
+        "q": "Plán rozvoje vodovodů a kanalizací zpracovává a schvaluje…",
+        "a": [
+          "kraj v samostatné působnosti",
+          "každá obec samostatně pro celý kraj",
+          "Ministerstvo financí",
+          "katastrální úřad"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Kraj plánuje rozvoj sítí, vodoprávní úřad stanovuje pásma zdrojů; vodní dílo určuje účel. Právní opora: § 6 zákona o vodovodech a kanalizacích."
+      },
+      {
+        "id": "G6",
+        "q": "Ochranná pásma vodních zdrojů využívaných nebo využitelných pro zásobování pitnou vodou stanoví vodoprávní úřady…",
+        "a": [
+          "na návrh nebo z vlastního podnětu opatřením obecné povahy",
+          "pouhou soukromou dohodou mezi vlastníky",
+          "výhradně zápisem do stavebního deníku",
+          "pouze ústním pokynem provozovatele zdroje"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Kraj plánuje rozvoj sítí, vodoprávní úřad stanovuje pásma zdrojů; vodní dílo určuje účel. Právní opora: § 30 vodního zákona."
+      },
+      {
+        "id": "G7",
+        "q": "Vodními díly jsou také…",
+        "a": [
+          "stavby sloužící k nakládání s vodami i v případě, že se v nich momentálně žádná voda nenachází",
+          "pouze stavby, které jsou nepřetržitě naplněny vodou",
+          "výhradně budovy s číslem popisným",
+          "každá stavba, v níž se nachází umyvadlo"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Kraj plánuje rozvoj sítí, vodoprávní úřad stanovuje pásma zdrojů; vodní dílo určuje účel. Právní opora: § 55 vodního zákona."
+      },
+      {
+        "id": "G8",
+        "q": "Jaká denní produkce dodávané vody je jedním z kritérií působnosti zákona o vodovodech a kanalizacích pro veřejnou potřebu?",
+        "a": [
+          "Více než 10 m³.",
+          "Více než 100 m³.",
+          "Více než 1 000 m³.",
+          "Denní produkce není kritériem."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Kraj plánuje rozvoj sítí, vodoprávní úřad stanovuje pásma zdrojů; vodní dílo určuje účel. Právní opora: § 1 zákona o vodovodech a kanalizacích."
+      }
+    ]
+  },
+  {
+    "code": "G2",
+    "title": "Odpady a jejich využití",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 16,
+    "topic": "G",
+    "source": "ČKAIT V4, 30. 7. 2026; Vodní zákon 254/2001 Sb.; 274/2001 Sb.; 541/2020 Sb.; 100/2001 Sb.; 114/1992 Sb.; 201/2012 Sb.; 73/2012 Sb.; 383/2012 Sb.; 76/2002 Sb.; 25/2008 Sb. Výklad vychází ze zkušebního podkladu; u konkrétního záměru ověř aktuální předpis.",
+    "blocks": [
+      {
+        "title": "Od vzniku odpadu k jeho evidenci",
+        "intro": "Na stavbě se musí odlišit výrobek, materiál k dalšímu použití a odpad. Cena sama o sobě nerozhoduje.",
+        "paragraphs": [
+          "Odpadem je movitá věc, které se osoba zbavuje, hodlá zbavit nebo má povinnost se jí zbavit. V pochybnostech rozhoduje krajský úřad. Původce odpadu odpovídá za nakládání v zákonném rozsahu; u komunálního odpadu nepodnikajících osob se obec stává původcem při odložení na určené místo.",
+          "Katalog odpadů třídí druhy odpadu podle vyhlášky; zařazení vychází z původu a vlastností. Skládka je zařízení pro odstranění odpadu řízeným ukládáním, nikoli libovolná hromada materiálu. Plány odpadového hospodářství jsou koncepční podklady pro prevenci a nakládání.",
+          "Přednost má předcházení vzniku, následně příprava k opětovnému použití, recyklace, jiné využití a až potom odstranění; skutečný režim závisí na podmínkách zákona."
+        ],
+        "example": "Při demolici se oddělí beton, dřevo a materiály s podezřením na nebezpečné látky. Pouhé označení směsi za recyklát neznamená ukončení odpadového režimu; posuzují se zákonné podmínky a předání oprávněnému zařízení.",
+        "key": "Odpad určuje zbavování se věci, katalog třídí, kraj řeší pochybnosti.",
+        "ids": [
+          "G9",
+          "G10",
+          "G11",
+          "G12",
+          "G13",
+          "G14"
+        ],
+        "check": {
+          "q": "Je každý materiál s kladnou prodejní cenou automaticky mimo odpadový režim?",
+          "a": [
+            "Ne, cena sama nerozhoduje.",
+            "Ano.",
+            "Ano, pokud je betonový."
+          ],
+          "correct": 0,
+          "why": "Rozhoduje definice odpadu a případné splnění podmínek jiného režimu."
+        }
+      },
+      {
+        "title": "Biologické odpady, kaly a obecní systém",
+        "intro": "Kompostování není univerzální cesta pro všechny organické odpady.",
+        "paragraphs": [
+          "Kaly zahrnují i kaly ze septiků sloužících k čištění odpadních vod domácností. Komunitní kompostování pracuje s rostlinnými zbytky z údržby zeleně, zahrad a domácností v obci; zákon jej vymezuje samostatně.",
+          "Malé zařízení pro biologicky rozložitelný odpad má hranice 20 t na jednu zakládku a 150 t za rok. Obě podmínky musí být splněny současně; samy o sobě nenahrazují potřebný souhlas ani další provozní podmínky.",
+          "Obec přebírá komunální odpad vznikající činností nepodnikajících fyzických osob na svém území. Stavební a demoliční odpad není automaticky komunálním odpadem; jeho předávání se řídí příslušným režimem."
+        ],
+        "example": "Zařízení plánuje osm zakládek po 19 t. Každá se vejde pod 20 t, ale roční součet je 152 t. Nesplní tedy roční limit malého zařízení.",
+        "key": "20 t na zakládku AND 150 t ročně; komunální odpad odliš od stavebního.",
+        "ids": [
+          "G15",
+          "G16",
+          "G17",
+          "G18"
+        ],
+        "check": {
+          "q": "Splní osm zakládek po 19 t hodnotové hranice malého zařízení?",
+          "a": [
+            "Ne, roční součet 152 t je příliš vysoký.",
+            "Ano, každá je pod 20 t.",
+            "Ano, roční limit neexistuje."
+          ],
+          "correct": 0,
+          "why": "Je nutné splnit obě hranice."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "G9",
+        "q": "Odpadem, na nějž se vztahuje zákon č. 541/2020 Sb., o odpadech, je…",
+        "a": [
+          "každá movitá věc, které se osoba zbavuje nebo je povinna se zbavit",
+          "výhradně nemovitá věc",
+          "pouze látky, které jsou nebezpečné",
+          "výhradně věc s nulovou tržní hodnotou"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Odpad určuje zbavování se věci, katalog třídí, kraj řeší pochybnosti. Právní opora: § 4 odst. 1 zákona o odpadech."
+      },
+      {
+        "id": "G10",
+        "q": "Původcem odpadu je také…",
+        "a": [
+          "obec od okamžiku, kdy osoba odloží odpad na místo k tomu určené",
+          "obec pouze při nákupu nového zboží občanem",
+          "výhradně výrobce každého výrobku po celou dobu jeho životnosti",
+          "vždy vlastník sousedního pozemku"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Odpad určuje zbavování se věci, katalog třídí, kraj řeší pochybnosti. Právní opora: § 5 odst. 1 písm. c) zákona č. 541/2020 Sb.."
+      },
+      {
+        "id": "G11",
+        "q": "Pro účely zákona č. 541/2020 Sb., o odpadech, se skládkou rozumí…",
+        "a": [
+          "zařízení pro odstranění odpadů pomocí řízeného povrchového nebo podpovrchového ukládání",
+          "každé místo dočasného shromažďování použitelných výrobků",
+          "zařízení výhradně k recyklaci stavebního materiálu bez ukládání",
+          "jakýkoli prostor pro skladování nových surovin"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Odpad určuje zbavování se věci, katalog třídí, kraj řeší pochybnosti. Právní opora: § 11 odst. 2 písm. g) zákona č. 541/2020 Sb.."
+      },
+      {
+        "id": "G12",
+        "q": "Kdo rozhoduje v pochybnostech o tom, zda je určitá věc odpadem?",
+        "a": [
+          "krajský úřad",
+          "katastrální úřad",
+          "stavební podnikatel",
+          "živnostenský úřad"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Odpad určuje zbavování se věci, katalog třídí, kraj řeší pochybnosti. Právní opora: § 4 odst. 4 zákona č. 541/2020 Sb.."
+      },
+      {
+        "id": "G13",
+        "q": "Co je to katalog odpadu?",
+        "a": [
+          "seznam druhů odpadu stanovený vyhláškou",
+          "seznam všech stavebních podnikatelů",
+          "seznam nemovitostí evidovaných v katastru",
+          "ceník za odvoz odpadu každé obce"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Odpad určuje zbavování se věci, katalog třídí, kraj řeší pochybnosti. Právní opora: § 6 odst. 2 zákona č. 541/2020 Sb.."
+      },
+      {
+        "id": "G14",
+        "q": "Co je to plán odpadového hospodářství?",
+        "a": [
+          "koncepční materiál státu a krajů za účelem vytváření podmínek pro předcházení vzniku odpadů a nakládání s nimi",
+          "pouze roční účetní rozpočet svozové společnosti",
+          "výhradně seznam kontejnerů jednotlivých domácností",
+          "pouze plán rozmístění skládek bez koncepčních cílů"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Odpad určuje zbavování se věci, katalog třídí, kraj řeší pochybnosti. Právní opora: § 97 odst. 2 zákona č. 541/2020 Sb.."
+      },
+      {
+        "id": "G15",
+        "q": "Kalem podle zákona č. 541/2020 Sb., o odpadech, je také…",
+        "a": [
+          "kal ze septiků sloužících čištění odpadních vod z domácností",
+          "vždy čistá pitná voda",
+          "jakýkoli suchý stavební materiál",
+          "výhradně čerstvě vytěžený kámen"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: 20 t na zakládku AND 150 t ročně; komunální odpad odliš od stavebního. Právní opora: § 67 odst. 1 písm. a) zákona č. 541/2020 Sb.."
+      },
+      {
+        "id": "G16",
+        "q": "Co je podle zákona č. 541/2020 Sb., o odpadech, komunitní kompostování?",
+        "a": [
+          "soustřeďování rostlinných zbytků z údržby zeleně, zahrad a domácností v obci a jejich zpracování na kompost",
+          "spalování rostlinných zbytků v domácích kotlích",
+          "ukládání směsného odpadu na skládku",
+          "výhradně průmyslová recyklace plastů"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: 20 t na zakládku AND 150 t ročně; komunální odpad odliš od stavebního. Právní opora: § 65 odst. 1 zákona č. 541/2020 Sb.."
+      },
+      {
+        "id": "G17",
+        "q": "Jaké nejvyšší množství biologicky rozložitelného odpadu lze použít v malém zařízení podle studijního podkladu?",
+        "a": [
+          "20 t na jednu zakládku a 150 t ročně.",
+          "10 t na zakládku a 50 t ročně.",
+          "50 t na zakládku a 300 t ročně.",
+          "Bez omezení množství."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: 20 t na zakládku AND 150 t ročně; komunální odpad odliš od stavebního. Právní opora: § 11 odst. 2 písm. e) zákona č. 541/2020 Sb.."
+      },
+      {
+        "id": "G18",
+        "q": "Povinností obcí ke komunálnímu odpadu je…",
+        "a": [
+          "převzít veškerý komunální odpad vznikající na jejím území při činnosti nepodnikajících fyzických osob",
+          "převzít pouze odpady z činnosti podnikatelů",
+          "převzít pouze papír, nikoli ostatní komunální odpad",
+          "nepřevzít žádný odpad od nepodnikajících fyzických osob"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: 20 t na zakládku AND 150 t ročně; komunální odpad odliš od stavebního. Právní opora: § 59 odst. 1 zákona č. 541/2020 Sb.."
+      }
+    ]
+  },
+  {
+    "code": "G3",
+    "title": "EIA a ochrana přírody a krajiny",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 16,
+    "topic": "G",
+    "source": "ČKAIT V4, 30. 7. 2026; Vodní zákon 254/2001 Sb.; 274/2001 Sb.; 541/2020 Sb.; 100/2001 Sb.; 114/1992 Sb.; 201/2012 Sb.; 73/2012 Sb.; 383/2012 Sb.; 76/2002 Sb.; 25/2008 Sb. Výklad vychází ze zkušebního podkladu; u konkrétního záměru ověř aktuální předpis.",
+    "blocks": [
+      {
+        "title": "Posuzování vlivů a navazující řízení",
+        "intro": "EIA je hodnocení vlivů záměru na životní prostředí; nenahrazuje vlastní povolení stavby.",
+        "paragraphs": [
+          "Zákon č. 100/2001 Sb. vymezuje záměry a koncepce, které podléhají posouzení. U záměrů se podle kategorie a parametrů posuzuje, zda je nutné zjišťovací řízení nebo úplné posouzení. Koncepční posouzení (SEA) má odlišný předmět.",
+          "Posudek zpracovává oprávněná osoba na základě smlouvy s příslušným orgánem, nikoli libovolný projektant investora. Závazné stanovisko EIA je závazným podkladem pro navazující rozhodování; samo není stavebním povolením.",
+          "Příslušným orgánem je podle zákonného rozdělení MŽP nebo krajský úřad. V praxi se ověřuje také vztah k jednotnému environmentálnímu stanovisku a dalším potřebným aktům."
+        ],
+        "example": "Připravuje se rozsáhlejší výrobní areál. Nejprve se jeho parametry porovnají s kategoriemi v zákoně; je-li potřeba EIA, její výsledek se promítne do podmínek následného povolování.",
+        "key": "EIA = posouzení vlivů; stanovisko je podklad, nikoli povolení záměru.",
+        "ids": [
+          "G19",
+          "G20",
+          "G21",
+          "G22"
+        ],
+        "check": {
+          "q": "Opravňuje kladné stanovisko EIA samo k zahájení stavebních prací?",
+          "a": [
+            "Ne, je závazným podkladem pro navazující řízení.",
+            "Ano, vždy.",
+            "Ano, pokud jej vydal kraj."
+          ],
+          "correct": 0,
+          "why": "§ 9a určuje roli stanoviska."
+        }
+      },
+      {
+        "title": "Chráněná území a krajinné prvky",
+        "intro": "Ochrana přírody se neuplatňuje jen v národních parcích. I běžný pozemek může obsahovat významný krajinný prvek.",
+        "paragraphs": [
+          "Cílem je zachování přírodní rovnováhy, biodiverzity a šetrné hospodaření se zdroji. Významné krajinné prvky (VKP) zahrnují některé prvky přímo ze zákona, např. lesy, vodní toky či údolní nivy; jiné se registrují orgánem ochrany přírody podle § 6. Původní G24 je potřeba číst ve vztahu k registrovaným prvkům.",
+          "Národní parky se podle § 18 člení do čtyř zón ochrany. CHKO jsou rozsáhlejší území s harmonickou krajinou a významnými přírodními hodnotami. Ptačí oblasti jsou vymezeny nařízením vlády s cílem ochrany vybraných populací ptáků a tvoří součást soustavy Natura 2000.",
+          "Samotná poloha v chráněném území neumožňuje bez dalšího říci, že každý záměr je zakázán nebo povolen. Rozhodují konkrétní ochranné podmínky a dotčené zájmy."
+        ],
+        "example": "Při návrhu komunikace přes údolní nivu nestačí zkontrolovat, zda je lokalita v národním parku. Niva může být VKP přímo ze zákona; ověří se zásah a potřebný postup ochrany přírody.",
+        "key": "VKP může být chráněn ze zákona nebo registrací; NP má čtyři zóny, CHKO a ptačí oblast mají odlišné účely.",
+        "ids": [
+          "G23",
+          "G24",
+          "G25",
+          "G26",
+          "G27"
+        ],
+        "check": {
+          "q": "Musí být každý významný krajinný prvek registrován, aby byl chráněn?",
+          "a": [
+            "Ne, některé jsou VKP přímo ze zákona.",
+            "Ano, bez výjimky.",
+            "Ne, žádný se neregistruje."
+          ],
+          "correct": 0,
+          "why": "Rozlišuj § 3 a § 6 zákona č. 114/1992 Sb."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "G19",
+        "q": "Předmětem posuzování vlivů na životní prostředí jsou…",
+        "a": [
+          "některé zákonem vymezené záměry staveb, činností a technologií a koncepce zadané nebo schvalované orgány veřejné správy",
+          "všechny běžné opravy bytů bez výjimky",
+          "výhradně již dokončené stavby bez koncepcí",
+          "pouze záměry s nulovým vlivem na životní prostředí"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: EIA = posouzení vlivů; stanovisko je podklad, nikoli povolení záměru. Právní opora: § 3 písm. a) a b) zákona o posuzovaní vlivů na životní prostředí."
+      },
+      {
+        "id": "G20",
+        "q": "Kdo zpracovává posudek k záměru z hlediska jeho vlivu na životní prostředí?",
+        "a": [
+          "na základě smlouvy uzavřené s příslušným orgánem ochrany životního prostředí osoba k tomu oprávněná",
+          "výhradně stavebník bez požadované kvalifikace",
+          "výhradně dodavatel stavebních prací",
+          "libovolný občan bez odborného oprávnění"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: EIA = posouzení vlivů; stanovisko je podklad, nikoli povolení záměru. Právní opora: § 9 zákona o posuzování vlivů na životní prostředí."
+      },
+      {
+        "id": "G21",
+        "q": "Závazné stanovisko orgánu ochrany životního prostředí k posouzení vlivu záměru na životní prostředí, představuje pro navazující řízení…",
+        "a": [
+          "závazný podklad pro vydání rozhodnutí podle zvláštních právních předpisů",
+          "automatické stavební povolení bez dalšího řízení",
+          "nezávazné doporučení bez právní role",
+          "nahrazení veškeré dokumentace stavby"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: EIA = posouzení vlivů; stanovisko je podklad, nikoli povolení záměru. Právní opora: § 9a zákona o posuzování vlivů na životní prostředí."
+      },
+      {
+        "id": "G22",
+        "q": "Které správní úřady jsou příslušné k posuzování vlivů na životní prostředí?",
+        "a": [
+          "Ministerstvo životního prostředí a krajské úřady, které při posuzování stavebních záměrů z hlediska vlivu na životní prostředí postupují v součinnosti s příslušným stavebním úřadem",
+          "katastrální a živnostenské úřady",
+          "Ministerstvo financí a celní úřady",
+          "výhradně obecní stavební úřady"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: EIA = posouzení vlivů; stanovisko je podklad, nikoli povolení záměru. Právní opora: § 21 a § 22 zákona o posuzování vlivů na životní prostředí."
+      },
+      {
+        "id": "G23",
+        "q": "Cílem ochrany přírody a krajiny je zejména…",
+        "a": [
+          "udržení a obnova přírodní rovnováhy v krajině, ochrana rozmanitostí forem života, přírodních hodnot a krás a šetrné hospodaření s přírodními zdroji",
+          "maximalizace zastavěné plochy bez ohledu na krajinu",
+          "úplné vyloučení ochrany druhové rozmanitosti",
+          "výhradně zvyšování produkce bez ochrany zdrojů"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: VKP může být chráněn ze zákona nebo registrací; NP má čtyři zóny, CHKO a ptačí oblast mají odlišné účely. Právní opora: § 1 zákona o ochraně přírody a krajiny."
+      },
+      {
+        "id": "G24",
+        "q": "Kdo registruje významné krajinné prvky, které nejsou VKP přímo ze zákona?",
+        "a": [
+          "Příslušný orgán ochrany přírody.",
+          "Katastrální úřad.",
+          "Stavební podnikatel.",
+          "Živnostenský úřad."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: VKP může být chráněn ze zákona nebo registrací; NP má čtyři zóny, CHKO a ptačí oblast mají odlišné účely. Právní opora: § 6 zákona o ochraně přírody a krajiny."
+      },
+      {
+        "id": "G25",
+        "q": "Národní parky se člení podle režimu ochrany…",
+        "a": [
+          "na čtyři zóny",
+          "na dvě zóny",
+          "na tři zóny",
+          "na šest zón"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: VKP může být chráněn ze zákona nebo registrací; NP má čtyři zóny, CHKO a ptačí oblast mají odlišné účely. Právní opora: § 18 zákona o ochraně přírody a krajiny."
+      },
+      {
+        "id": "G26",
+        "q": "Jako chráněné krajinné oblasti se vyhlašují zejména…",
+        "a": [
+          "rozsáhlá území s harmonicky utvářenou krajinou",
+          "výhradně centra velkých průmyslových areálů",
+          "pouze zastavěné parcely s bytovými domy",
+          "výhradně plochy určené k těžbě bez přírodních hodnot"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: VKP může být chráněn ze zákona nebo registrací; NP má čtyři zóny, CHKO a ptačí oblast mají odlišné účely. Právní opora: § 25 zákona o ochraně přírody a krajiny."
+      },
+      {
+        "id": "G27",
+        "q": "Ptačí oblasti jsou…",
+        "a": [
+          "území stanovená nařízením vlády jako nejvhodnější pro ochranu z hlediska výskytu, stavu a početnosti populací některých ptáků",
+          "výhradně soukromé chovy hospodářské drůbeže",
+          "každé území, kde se vyskytne jakýkoli pták",
+          "plochy vymezené pouze provozovatelem letiště"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: VKP může být chráněn ze zákona nebo registrací; NP má čtyři zóny, CHKO a ptačí oblast mají odlišné účely. Právní opora: § 45e zákona o ochraně přírody a krajiny."
+      }
+    ]
+  },
+  {
+    "code": "G4",
+    "title": "Ovzduší, emise a integrovaná prevence",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 16,
+    "topic": "G",
+    "source": "ČKAIT V4, 30. 7. 2026; Vodní zákon 254/2001 Sb.; 274/2001 Sb.; 541/2020 Sb.; 100/2001 Sb.; 114/1992 Sb.; 201/2012 Sb.; 73/2012 Sb.; 383/2012 Sb.; 76/2002 Sb.; 25/2008 Sb. Výklad vychází ze zkušebního podkladu; u konkrétního záměru ověř aktuální předpis.",
+    "blocks": [
+      {
+        "title": "Emise a stacionární zdroje",
+        "intro": "Emise jsou látky vypouštěné ze zdroje; imise popisují znečištění v okolním ovzduší. Jedna veličina nenahrazuje druhou.",
+        "paragraphs": [
+          "Zdroje jsou stacionární (např. výrobní technologie či spalovací zdroje) a mobilní. Přípustnou míru znečišťování vyjadřují emisní limity, stropy, technické podmínky a přípustná tmavost kouře. Limity se vztahují k jednotlivým komínovým průduchům či výduchům v zákonném rozsahu.",
+          "Měření může být jednorázové nebo kontinuální; zákon upravuje též případy zjišťování výpočtem. Příloha 2 vymezuje vyjmenované stacionární zdroje, u nichž má příslušné kompetence krajský úřad. U vybraných zdrojů stanoví příloha 2a minimální vzdálenosti.",
+          "Povolení provozu, technické podmínky zdroje a posouzení umístění nelze zaměňovat. Pro konkrétní stavbu se ověřuje i režim JES a aktuální znění předpisu."
+        ],
+        "example": "Projekt kompostárny nelze posoudit jen podle počtu zaměstnanců. Nejprve se identifikuje kategorie a kapacita zdroje, případné požadavky na vzdálenost, emise a příslušný úřad.",
+        "key": "Emise = zdroj, imise = okolí; vyjmenovaný zdroj posuzuj podle příloh zákona.",
+        "ids": [
+          "G28",
+          "G29",
+          "G30",
+          "G31",
+          "G32",
+          "G33",
+          "G34"
+        ],
+        "check": {
+          "q": "Stačí posoudit emise pouze na jednom největším komíně, pokud má zařízení více samostatných výduchů?",
+          "a": [
+            "Ne, požadavky se posuzují na jednotlivých výduších podle zákona.",
+            "Ano, vždy.",
+            "Ano, při nízké spotřebě vody."
+          ],
+          "correct": 0,
+          "why": "G30 vychází z § 4 odst. 2."
+        }
+      },
+      {
+        "title": "Skleníkové plyny a integrované povolení",
+        "intro": "Ochrana klimatu, kontrola úniku chladiv a integrovaná prevence mají odlišné právní režimy.",
+        "paragraphs": [
+          "Provozovatelem zařízení s fluorovanými plyny je osoba skutečně zajišťující provoz, případně podle podkladu vlastník, není-li provozovatel znám. Emisní povolenka odpovídá právu vypustit ekvivalent jedné tuny CO₂ v příslušném systému.",
+          "Integrované povolení soustřeďuje podmínky provozu zařízení a nahrazuje vybrané akty podle zvláštních předpisů. Příloha 1 zákona č. 76/2002 Sb. stanoví činnosti a kapacitní hranice. Integrovaný registr znečišťování je veřejný informační systém o únicích a přenosech látek spravovaný MŽP.",
+          "Pozor na G40: údaj 300 kg a roční kontrola systému detekce je formulován pro regulované látky podle § 4 zákona č. 73/2012 Sb. Nelze jej univerzálně používat pro všechny moderní F-plyny; nařízení EU 2024/573 a 2024/590 mají vlastní pravidla podle druhu látky, množství a zařízení."
+        ],
+        "example": "Pro průmyslovou chladicí jednotku se nejprve určí typ chladiva, množství a příslušný evropský režim. Nelze bez znalosti látky rozhodnout, že kontrola úniku je nutná až při 300 kg.",
+        "key": "Povolenka = 1 t CO₂e; integrované povolení = podmínky provozu; u chladiv rozhoduje konkrétní režim.",
+        "ids": [
+          "G35",
+          "G36",
+          "G37",
+          "G38",
+          "G39",
+          "G40"
+        ],
+        "check": {
+          "q": "Je údaj 300 kg z otázky G40 univerzálním limitem pro všechny F-plyny?",
+          "a": [
+            "Ne, jde o konkrétní pravidlo z podkladu; jiné látky mají odlišný režim.",
+            "Ano, pro všechna zařízení.",
+            "Ano, bez ohledu na typ látky."
+          ],
+          "correct": 0,
+          "why": "Rozlišuj regulované látky a fluorované skleníkové plyny."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "G28",
+        "q": "Zdrojem emisí znečišťujících látek do ovzduší jsou…",
+        "a": [
+          "stacionární zdroje včetně spalovacích stacionárních zdrojů a mobilní zdroje",
+          "pouze mobilní zdroje",
+          "pouze spalovací stacionární zdroje",
+          "výhradně venkovní zdroje bez spalování"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Emise = zdroj, imise = okolí; vyjmenovaný zdroj posuzuj podle příloh zákona. Právní opora: § 2 písm. b), f) a g) zákona o ochraně ovzduší."
+      },
+      {
+        "id": "G29",
+        "q": "Přípustná míra znečištění ovzduší je určena…",
+        "a": [
+          "emisními limity, emisními stropy, technickými podmínkami provozu a přípustnou tmavostí kouře",
+          "pouze cenou paliv",
+          "výhradně velikostí zastavěné plochy",
+          "pouze počtem zaměstnanců provozovatele"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Emise = zdroj, imise = okolí; vyjmenovaný zdroj posuzuj podle příloh zákona. Právní opora: § 4 odst. 1 zákona o ochraně ovzduší."
+      },
+      {
+        "id": "G30",
+        "q": "Emisní limity musí být dodrženy…",
+        "a": [
+          "na každém komínovém průduchu nebo výdechu do ovzduší",
+          "pouze na největším komíně závodu",
+          "výhradně v místě sídla provozovatele",
+          "pouze jako roční průměr všech výduchů bez posouzení jednotlivých zdrojů"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Emise = zdroj, imise = okolí; vyjmenovaný zdroj posuzuj podle příloh zákona. Právní opora: § 4 odst. 2 zákona o ochraně ovzduší."
+      },
+      {
+        "id": "G31",
+        "q": "Úroveň znečišťování ovzduší se zjišťuje…",
+        "a": [
+          "jednorázovým nebo kontinuálním měřením emisí",
+          "výhradně pohledem na barvu fasády",
+          "pouze odhadem spotřeby vody",
+          "výhradně měřením venkovní teploty"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Emise = zdroj, imise = okolí; vyjmenovaný zdroj posuzuj podle příloh zákona. Právní opora: § 6 odst. 4 zákona o ochraně ovzduší."
+      },
+      {
+        "id": "G32",
+        "q": "Které zdroje patří mezi stacionární zdroje znečišťování podle studijního podkladu?",
+        "a": [
+          "Vyjmenované stacionární zdroje a další stacionární zdroje podle zákonné definice.",
+          "Pouze osobní automobily.",
+          "Pouze pohybující se nákladní vozidla.",
+          "Pouze zdroje bez emisí."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Emise = zdroj, imise = okolí; vyjmenovaný zdroj posuzuj podle příloh zákona. Právní opora: § 4a zákona o ochraně ovzduší."
+      },
+      {
+        "id": "G33",
+        "q": "Závazné stanovisko k umístění stacionárních zdrojů vyjmenovaných v příloze 2 zákona č. 201/2012 Sb., o ochraně ovzduší, k jejich stavbě a změnám a povolení jejich provozu vydává…",
+        "a": [
+          "příslušný krajský úřad",
+          "katastrální úřad",
+          "Ministerstvo financí",
+          "živnostenský úřad"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Emise = zdroj, imise = okolí; vyjmenovaný zdroj posuzuj podle příloh zákona. Právní opora: § 11 odst. 2, § 32 odst. 1 zákona o ochraně ovzduší."
+      },
+      {
+        "id": "G34",
+        "q": "Pro které stacionární zdroje znečišťování ovzduší je stanovena minimální vzdálenost?",
+        "a": [
+          "některé skládky, kompostárny, čistírny odpadních vod a další",
+          "výhradně všechna zařízení bez ohledu na typ",
+          "pouze osobní automobily",
+          "žádný stacionární zdroj"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Emise = zdroj, imise = okolí; vyjmenovaný zdroj posuzuj podle příloh zákona. Právní opora: Příloha č. 2a zákona o ochraně ovzduší."
+      },
+      {
+        "id": "G35",
+        "q": "Kdo je provozovatel zařízení k nakládání s fluorovanými skleníkovými plyny?",
+        "a": [
+          "osoba, která skutečně zajišťuje provoz zařízení obsahující fluorované skleníkové plyny, pokud není známa, vlastník tohoto zařízení",
+          "vždy výrobce zařízení bez ohledu na provoz",
+          "vždy servisní technik, i když provoz nezajišťuje",
+          "výhradně dodavatel elektřiny"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Povolenka = 1 t CO₂e; integrované povolení = podmínky provozu; u chladiv rozhoduje konkrétní režim. Právní opora: § 2 písm. a) zákona č. 73/2012 Sb.."
+      },
+      {
+        "id": "G36",
+        "q": "Povolenky k vypouštění emisí skleníkových plynů do ovzduší jsou…",
+        "a": [
+          "majetkové hodnoty odpovídající právu provozovatele zařízení nebo provozovatele letadla vypustit do ovzduší ekvivalent tuny kysličníku uhličitého",
+          "doklady opravňující k neomezenému vypouštění bez množstevního vymezení",
+          "pouze evidenční čísla provozovatelů bez majetkové hodnoty",
+          "poukazy na spotřebu jedné tuny vody"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Povolenka = 1 t CO₂e; integrované povolení = podmínky provozu; u chladiv rozhoduje konkrétní režim. Právní opora: § 2 písm. o) zákona č. 383/2012 Sb.."
+      },
+      {
+        "id": "G37",
+        "q": "Integrované povolení…",
+        "a": [
+          "je povolení obsahující podmínky provozu vybraného zařízení a s ním přímo spojených činností, které nahrazuje povolení vydávaná podle speciálních právních předpisů",
+          "je výhradně povolením převodu vlastnického práva",
+          "je pouze stavebním povolením bez podmínek provozu",
+          "je nezávazným doporučením bez povolovacího účinku"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Povolenka = 1 t CO₂e; integrované povolení = podmínky provozu; u chladiv rozhoduje konkrétní režim. Právní opora: § 2 písm. g) zákona č. 76/2002 Sb.."
+      },
+      {
+        "id": "G38",
+        "q": "Které činnosti podléhají integrovanému povolení?",
+        "a": [
+          "činnosti a jejich rozsah vyjmenován v Příloze č. 1 zákona č. 76/2002 Sb.",
+          "všechny činnosti bez ohledu na druh a kapacitu",
+          "výhradně drobné opravy bytů",
+          "pouze činnosti vymezené zákonem o katastru nemovitostí"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Povolenka = 1 t CO₂e; integrované povolení = podmínky provozu; u chladiv rozhoduje konkrétní režim. Právní opora: Příloha č. 1 zákona č. 76/2002 Sb.."
+      },
+      {
+        "id": "G39",
+        "q": "Integrovaný registr znečišťování životního prostředí je…",
+        "a": [
+          "veřejně přístupný informační systém veřejné správy o únicích a přenosech znečišťujících látek, jehož správcem je Ministerstvo životního prostředí",
+          "neveřejná evidence stavebních povolení",
+          "soukromý seznam kupních cen nemovitostí",
+          "registr vedený pouze pro evidenci účetních dokladů"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Povolenka = 1 t CO₂e; integrované povolení = podmínky provozu; u chladiv rozhoduje konkrétní režim. Právní opora: § 2 zákona č. 25/2008 Sb.."
+      },
+      {
+        "id": "G40",
+        "q": "Za jakých podmínek lze provozovat zařízení obsahující minimálně 300 kg regulovaných látek?",
+        "a": [
+          "za podmínky instalace systému detekce úniku těchto látek a kontroly systému nejméně 1x ročně",
+          "bez systému detekce úniku",
+          "pouze s jednorázovou kontrolou při instalaci bez dalších kontrol",
+          "s kontrolou systému jednou za deset let"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Povolenka = 1 t CO₂e; integrované povolení = podmínky provozu; u chladiv rozhoduje konkrétní režim. Právní opora: § 4 odst. 1 zákona č. 73/2012 Sb., o látkách, které poškozují ozonovou vrstvu a fluorovaných skleníkových plynech."
+      }
+    ]
+  },
+  {
+    "code": "H1",
+    "title": "České technické normy a jejich závaznost",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 16,
+    "topic": "H",
+    "source": "ČKAIT V4, 30. 7. 2026; 22/1997 Sb.; 163/2002 Sb.; nařízení EU 305/2011 a 2024/3110 (čl. 94–96). https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces Výklad vychází ze zkušebního podkladu; u konkrétního záměru ověř aktuální předpis.",
+    "blocks": [
+      {
+        "title": "Jak fungují ČSN",
+        "intro": "Norma není zákon, ale může představovat zásadní měřítko odborného řešení.",
+        "paragraphs": [
+          "ČSN je dokument schválený ÚNMZ, označený ČSN a oznámený ve Věstníku. Soustavu tvoří původní normy a převzaté evropské či mezinárodní normy. Normy nesmějí odporovat právním předpisům a nejsou obecně závazné.",
+          "Závaznost konkrétního požadavku může vyplývat z právního odkazu, smlouvy nebo jiného právního titulu. Určená norma je oznámena k příslušnému technickému předpisu, harmonizovaná ČSN plně přejímá harmonizovanou evropskou normu. Splnění příslušné normy může v daném režimu zakládat předpoklad shody, nikoli automaticky splnění všech požadavků.",
+          "Sponzorovaný přístup umožňuje bezplatně číst vymezené normy závazné pro účely zvláštního předpisu. Neznamená bezplatný přístup k celé soustavě ČSN."
+        ],
+        "example": "Smlouva požaduje provedení dle určité ČSN. Zhotovitel nemůže smluvní požadavek ignorovat s poukazem na obecnou nezávaznost norem; samostatně se posuzují i zákonné požadavky.",
+        "key": "ČSN není obecně závazná; konkrétní závaznost nebo předpoklad shody závisí na právním či smluvním režimu.",
+        "ids": [
+          "H1",
+          "H2",
+          "H3",
+          "H4",
+          "H5",
+          "H6",
+          "H7"
+        ],
+        "check": {
+          "q": "Znamená obecná nezávaznost ČSN, že lze vždy ignorovat normu uvedenou ve smlouvě?",
+          "a": [
+            "Ne, smluvní povinnost může být závazná.",
+            "Ano.",
+            "Ano, pokud je řešení levnější."
+          ],
+          "correct": 0,
+          "why": "Obecná závaznost a smluvní závazek jsou odlišné."
+        }
+      },
+      {
+        "title": "ÚNMZ, stát a Česká agentura pro standardizaci",
+        "intro": "Normalizační instituce mají různé úkoly. Rozlišuj garanta, národní orgán a organizaci zajišťující vydávání.",
+        "paragraphs": [
+          "Tvorbu, vydávání a distribuci ČSN a jejich změny či rušení zaručuje stát. Národním normalizačním orgánem podle podkladu je Úřad pro technickou normalizaci, metrologii a státní zkušebnictví (ÚNMZ).",
+          "Česká agentura pro standardizaci je příspěvková organizace podřízená ÚNMZ, která zajišťuje tvorbu, vydávání a distribuci norem. Není profesní komorou a neuděluje autorizaci stavbyvedoucím.",
+          "Při ověřování normy sleduj platnost, vydání, změny a případné nahrazení. Číslo normy bez informace o vydání nemusí spolehlivě určit požadavek."
+        ],
+        "example": "Projekt odkazuje na starší vydání normy. Při revizi se ověří, které vydání je rozhodné podle smlouvy, předpisu a povolovacího režimu, nikoli jen nejnovější číslo v katalogu.",
+        "key": "Stát zaručuje, ÚNMZ je národní orgán, ČAS zajišťuje normalizační činnost.",
+        "ids": [
+          "H8",
+          "H9",
+          "H10"
+        ],
+        "check": {
+          "q": "Která organizace zajišťuje vydávání ČSN jako příspěvková organizace podřízená ÚNMZ?",
+          "a": [
+            "Česká agentura pro standardizaci.",
+            "ČKAIT.",
+            "Katastrální úřad."
+          ],
+          "correct": 0,
+          "why": "§ 5 zákona č. 22/1997 Sb."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "H1",
+        "q": "Platné české technické normy…",
+        "a": [
+          "musí být v souladu s právními předpisy",
+          "mohou libovolně odporovat zákonům",
+          "nahrazují veškeré právní předpisy",
+          "jsou nadřazené zákonům"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: ČSN není obecně závazná; konkrétní závaznost nebo předpoklad shody závisí na právním či smluvním režimu. Právní opora: § 6 písm. b) zákona č. 22/1997 Sb.."
+      },
+      {
+        "id": "H2",
+        "q": "Česká technická norma…",
+        "a": [
+          "je dokument schválený Úřadem pro technickou normalizaci, metrologii a státní zkušebnictví (ÚNMZ), označený ČSN a oznámený ve Věstníku ÚNMZ",
+          "každý technický katalog výrobce",
+          "každá evropská norma bez převzetí či oznámení",
+          "libovolný návod k použití"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: ČSN není obecně závazná; konkrétní závaznost nebo předpoklad shody závisí na právním či smluvním režimu. Právní opora: § 4 odst. 1 zákona č. 22/1997 Sb.."
+      },
+      {
+        "id": "H3",
+        "q": "Česká technická norma…",
+        "a": [
+          "není obecně závazná",
+          "je vždy obecně závazná jako zákon",
+          "má právní sílu ústavního zákona",
+          "je vždy závazná pro všechny bez ohledu na právní vztah"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: ČSN není obecně závazná; konkrétní závaznost nebo předpoklad shody závisí na právním či smluvním režimu. Právní opora: § 4 odst. 1 zákona č. 22/1997 Sb.."
+      },
+      {
+        "id": "H4",
+        "q": "Určená česká technická norma je norma…",
+        "a": [
+          "oznámená ve Věstníku Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví (ÚNMZ) k příslušnému nařízení vlády",
+          "vydaná pouze výrobcem konkrétního výrobku",
+          "zveřejněná výhradně na webu stavební firmy",
+          "určená výhradně dohodou mezi zhotovitelem a investorem"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: ČSN není obecně závazná; konkrétní závaznost nebo předpoklad shody závisí na právním či smluvním režimu. Právní opora: § 4a odst. 1 a 2 zákona č. 22/1997 Sb.."
+      },
+      {
+        "id": "H5",
+        "q": "Harmonizovaná česká technická norma je norma,…",
+        "a": [
+          "která plně přejímá požadavky harmonizované evropské normy",
+          "která přejímá pouze náhodnou část evropské normy",
+          "která je vydaná výhradně výrobcem",
+          "která nemá žádnou vazbu na harmonizované evropské normy"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: ČSN není obecně závazná; konkrétní závaznost nebo předpoklad shody závisí na právním či smluvním režimu. Právní opora: § 4a odst. 1 zákona č. 22/1997 Sb.."
+      },
+      {
+        "id": "H6",
+        "q": "Soustavu českých technických norem tvoří…",
+        "a": [
+          "původní české technické normy, evropské či mezinárodní normy přejaté překladem nebo přejaté v původním jazyce nebo přejaté schválením k přímému používání",
+          "pouze původní české normy",
+          "výhradně normy vydané ve Spojených státech",
+          "všechny zahraniční normy bez jakéhokoli převzetí"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: ČSN není obecně závazná; konkrétní závaznost nebo předpoklad shody závisí na právním či smluvním režimu. Právní opora: § 4 odst. 2 zákona č. 22/1997 Sb.."
+      },
+      {
+        "id": "H7",
+        "q": "Sponzorovaný přístup k českým technickým normám (ČSN) a jiným technickým dokumentům…",
+        "a": [
+          "je bezplatný přístup k ČSN nebo jiným technickým dokumentům, které jsou závazné pro účely uvedené ve zvláštním právním předpisu",
+          "je vždy placeným přístupem bez ohledu na právní závaznost",
+          "je bezplatným přístupem ke všem světovým normám",
+          "je výhradně soukromou licencí pro výrobce"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: ČSN není obecně závazná; konkrétní závaznost nebo předpoklad shody závisí na právním či smluvním režimu. Právní opora: § 6c odst. 1 zákona č. 22/1997 Sb.."
+      },
+      {
+        "id": "H8",
+        "q": "Tvorbu, vydávání a distribuci českých technických norem, jejich změny a zrušení zaručuje…",
+        "a": [
+          "stát",
+          "výhradně jednotlivý stavební podnikatel",
+          "výhradně ČKAIT",
+          "výhradně obecní stavební úřad"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Stát zaručuje, ÚNMZ je národní orgán, ČAS zajišťuje normalizační činnost. Právní opora: § 5 odst. 1 zákona č. 22/1997 Sb.."
+      },
+      {
+        "id": "H9",
+        "q": "Národním normalizačním orgánem, který zabezpečuje tvorbu, vydávání a distribuci českých technických norem, jejich změny a zrušení je…",
+        "a": [
+          "Úřad pro technickou normalizaci, metrologii a státní zkušebnictví",
+          "Česká obchodní inspekce",
+          "Český statistický úřad",
+          "Ministerstvo financí"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Stát zaručuje, ÚNMZ je národní orgán, ČAS zajišťuje normalizační činnost. Právní opora: § 5 odst. 1 zákona č. 22/1997 Sb.."
+      },
+      {
+        "id": "H10",
+        "q": "Česká agentura pro standardizaci je…",
+        "a": [
+          "příspěvková organizace podřízená Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví, která zajišťuje tvorbu, vydávání a distribuci českých technických norem",
+          "soukromý výrobce stavebních materiálů",
+          "orgán vydávající stavební povolení",
+          "profesní komora autorizující stavbyvedoucí"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Stát zaručuje, ÚNMZ je národní orgán, ČAS zajišťuje normalizační činnost. Právní opora: § 5 odst. 2 zákona č. 22/1997 Sb.."
+      }
+    ]
+  },
+  {
+    "code": "H2",
+    "title": "Stavební výrobky a posuzování shody",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 16,
+    "topic": "H",
+    "source": "ČKAIT V4, 30. 7. 2026; 22/1997 Sb.; 163/2002 Sb.; nařízení EU 305/2011 a 2024/3110 (čl. 94–96). https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces Výklad vychází ze zkušebního podkladu; u konkrétního záměru ověř aktuální předpis.",
+    "blocks": [
+      {
+        "title": "Národní a harmonizovaný režim",
+        "intro": "Pro správnou kontrolu výrobku nejprve zjisti jeho určené použití a technický režim. Stejná značka nemusí platit pro všechny výrobky.",
+        "paragraphs": [
+          "Stavební zákon požaduje vhodné výrobky pro stavby. V národním režimu zákona č. 22/1997 Sb. a NV 163/2002 Sb. jsou stanovené výrobky vymezeny příslušným nařízením; představují zvýšené riziko pro oprávněné zájmy a posuzuje se jejich shoda. Příloha 2 NV uvádí výrobky a postupy.",
+          "Stanovený stavební výrobek je určen k trvalému zabudování a jeho výměna či vyjmutí trvale mění vlastnosti stavby. Národní režim se týká vymezených výrobků, na něž nedopadá příslušný harmonizovaný režim.",
+          "Otázky ČKAIT odkazují na CPR 305/2011. Od 8. 1. 2026 se obecně použije nové nařízení EU 2024/3110, avšak čl. 94–96 zachovávají části starého režimu a dřívější harmonizované normy po přechodnou dobu. U konkrétního výrobku je proto nutné určit použitelné technické specifikace."
+        ],
+        "example": "Při dodávce stavebního výrobku se nejprve ověří určené použití, příslušná norma nebo technické posouzení a režim dokladů. Nelze vyžadovat prohlášení o shodě podle NV 163/2002 pro každý výrobek s CE bez rozlišení.",
+        "key": "Nejprve urči režim výrobku, potom požadované doklady; CPR 2024/3110 zavádí přechodný souběh.",
+        "ids": [
+          "H11",
+          "H12",
+          "H13",
+          "H14",
+          "H25"
+        ],
+        "check": {
+          "q": "Je NV 163/2002 Sb. automaticky jediným předpisem pro každý stavební výrobek?",
+          "a": [
+            "Ne, záleží na použitelné harmonizované specifikaci a národním vymezení.",
+            "Ano.",
+            "Ano, pokud se prodává v ČR."
+          ],
+          "correct": 0,
+          "why": "Národní a evropský režim nelze zaměňovat."
+        }
+      },
+      {
+        "title": "Posouzení shody a nezávislé subjekty",
+        "intro": "Výrobce odpovídá za výrobek; rozsah zapojení třetí strany určuje příslušný postup.",
+        "paragraphs": [
+          "Národní postupy zahrnují certifikaci, posouzení systému řízení výroby, ověření shody a posouzení shody výrobcem. Příslušný postup nelze volit libovolně podle ceny nebo jednoduchosti.",
+          "Autorizace podle zákona č. 22/1997 Sb. znamená pověření právnické osoby k úkolům posuzování shody. Je odlišná od osobní autorizace podle zákona č. 360/1992 Sb. Certifikace potvrzuje splnění technických požadavků uvedených v certifikátu.",
+          "Oznámený subjekt v režimu CPR vykonává vymezené úkoly třetí strany při posuzování a ověřování stálosti vlastností; je oznámen Evropské komisi a členským státům. Rozsah oprávnění se ověřuje pro konkrétní výrobek a postup."
+        ],
+        "example": "Stavební firma obdrží certifikát. Zkontroluje, zda se týká správného výrobku, výrobce, technické specifikace a příslušného rozsahu. Razítko autorizovaného projektanta na výkresu není certifikací výrobku.",
+        "key": "Autorizovaná osoba podle 22/1997 je právnická osoba; nezaměňuj ji s ČKAIT.",
+        "ids": [
+          "H15",
+          "H16",
+          "H17",
+          "H18",
+          "H19"
+        ],
+        "check": {
+          "q": "Může stavbyvedoucí nahradit certifikační subjekt pouhým razítkem ČKAIT?",
+          "a": [
+            "Ne.",
+            "Ano, u všech výrobků.",
+            "Ano, pokud je technik."
+          ],
+          "correct": 0,
+          "why": "Jde o dva různé druhy oprávnění."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "H11",
+        "q": "Výrobky pro stavby, které mají rozhodující význam pro výslednou kvalitu stavby a představují zvýšenou míru ohrožení oprávněných zájmů, jsou stanoveny a posuzovány podle jiných právních předpisů:",
+        "a": [
+          "zákona č. 22/1997 Sb., o technických požadavcích na výrobky, nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky, nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS",
+          "výhradně občanského zákoníku",
+          "pouze katastrálního zákona",
+          "výhradně zákona o zadávání veřejných zakázek"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Nejprve urči režim výrobku, potom požadované doklady; CPR 2024/3110 zavádí přechodný souběh. Právní opora: § 153 stavebního zákona."
+      },
+      {
+        "id": "H12",
+        "q": "Stanovený výrobek podle zákona o technických požadavcích na výrobky je výrobek, který…",
+        "a": [
+          "představuje zvýšenou míru ohrožení oprávněného zájmu, je stanoven příslušným nařízením vlády a musí být u něj posouzena shoda",
+          "je každý výrobek bez ohledu na vymezení předpisem",
+          "není nikdy nutné posoudit z hlediska shody",
+          "je stanoven výhradně ceníkem výrobce"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Nejprve urči režim výrobku, potom požadované doklady; CPR 2024/3110 zavádí přechodný souběh. Právní opora: § 12 odst. 1 písm. a) zákona č. 22/1997 Sb.."
+      },
+      {
+        "id": "H13",
+        "q": "Seznam stanovených stavebních výrobků s vyznačením postupů posuzování shody obsahuje…",
+        "a": [
+          "příloha č. 2 nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky",
+          "příloha č. 1 občanského zákoníku",
+          "příloha č. 3 stavebního zákona",
+          "příloha č. 1 katastrálního zákona"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Nejprve urči režim výrobku, potom požadované doklady; CPR 2024/3110 zavádí přechodný souběh. Právní opora: příloha č. 2 nařízení vlády č. 163/2002 Sb.."
+      },
+      {
+        "id": "H14",
+        "q": "Stanovený stavební výrobek…",
+        "a": [
+          "je určený pro trvalé zabudování do stavby, vyjmutím nebo výměnou výrobku se trvale mění vlastnosti stavby, přičemž vyjmutí nebo výměna výrobku je stavební i montážní činností",
+          "je určen výhradně k dočasnému uložení na staveništi",
+          "je každá movitá věc bez souvislosti s vlastnostmi stavby",
+          "je výrobek, jehož výměna nikdy nemění vlastnosti stavby"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Nejprve urči režim výrobku, potom požadované doklady; CPR 2024/3110 zavádí přechodný souběh. Právní opora: § 1 odst. 1 písm. a), c) nařízení vlády č. 163/2002 Sb.."
+      },
+      {
+        "id": "H25",
+        "q": "Nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky, se vztahuje na výrobky,…",
+        "a": [
+          "pro které neexistují harmonizované technické specifikace a jsou stanoveny v příloze č. 2 tohoto nařízení vlády",
+          "výhradně na všechny výrobky označené CE podle harmonizované normy",
+          "na všechny výrobky bez ohledu na přílohu č. 2",
+          "pouze na výrobky vyrobené mimo EU"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Nejprve urči režim výrobku, potom požadované doklady; CPR 2024/3110 zavádí přechodný souběh. Právní opora: § 1 odst. 3 nařízení vlády č. 163/2002 Sb.."
+      },
+      {
+        "id": "H15",
+        "q": "Postupy posuzování shody pro vybrané stavební výrobky se rozumí…",
+        "a": [
+          "certifikace, posouzení systému řízení výroby, ověření shody, posouzení shody výrobcem",
+          "pouze stanovení prodejní ceny",
+          "výhradně registrace stavby v katastru",
+          "pouze převzetí výrobku stavebníkem bez technického posouzení"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Autorizovaná osoba podle 22/1997 je právnická osoba; nezaměňuj ji s ČKAIT. Právní opora: § 5 až 8 nařízení vlády č. 163/2002 Sb.."
+      },
+      {
+        "id": "H16",
+        "q": "Autorizací podle zákona č. 22/1997 Sb., o technických požadavcích na výrobky, se rozumí…",
+        "a": [
+          "pověření právnické osoby k činnostem při posuzování shody výrobků, včetně posuzování činností souvisejících s jejich výrobou, popř. s jejich opakovaným použitím (autorizovaná osoba)",
+          "udělení oprávnění fyzické osobě k vedení staveb podle autorizačního zákona",
+          "vydání stavebního povolení",
+          "povolení provozovny výrobce"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Autorizovaná osoba podle 22/1997 je právnická osoba; nezaměňuj ji s ČKAIT. Právní opora: § 11 odst. 1 zákona č. 22/1997 Sb.."
+      },
+      {
+        "id": "H17",
+        "q": "Certifikace podle zákona o technických požadavcích na výrobky je…",
+        "a": [
+          "činnost autorizované nebo akreditované osoby, při níž se vydáním certifikátu osvědčí, že příslušný výrobek nebo činnosti související s jeho výrobou, popř. s jeho opakovaným použitím, jsou v souladu s technickými požadavky v tomto certifikátu uvedenými",
+          "činnost kupujícího spočívající ve stanovení kupní ceny",
+          "každé ústní prohlášení prodejce bez posouzení",
+          "pouhé označení výrobku názvem bez certifikátu"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Autorizovaná osoba podle 22/1997 je právnická osoba; nezaměňuj ji s ČKAIT. Právní opora: § 10 odst. 1 zákona č. 22/1997 Sb.."
+      },
+      {
+        "id": "H18",
+        "q": "Autorizovaná osoba podle zákona č. 22/1997 Sb., o technických požadavcích na výrobky,…",
+        "a": [
+          "je právnická osoba, která zajišťuje činnosti v rozsahu vymezeném v rozhodnutí o autorizaci",
+          "je každý autorizovaný stavbyvedoucí bez dalšího oprávnění",
+          "je libovolná fyzická osoba určená výrobcem",
+          "je každý vlastník stavby"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Autorizovaná osoba podle 22/1997 je právnická osoba; nezaměňuj ji s ČKAIT. Právní opora: § 11a odst. 1 zákona č. 22/1997 Sb.."
+      },
+      {
+        "id": "H19",
+        "q": "Oznámeným subjektem je…",
+        "a": [
+          "právnická osoba, která získala oprávnění provádět úkoly třetích stran v postupu posuzování a ověřování stálosti vlastností podle nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS a byla oznámena Evropské komisi a ostatním členským státům Evropské unie",
+          "každý distributor bez oznámení orgánům EU",
+          "každý autorizovaný technik ČKAIT bez zvláštního oprávnění",
+          "libovolný výrobce bez oprávnění k úkolům třetích stran"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Autorizovaná osoba podle 22/1997 je právnická osoba; nezaměňuj ji s ČKAIT. Právní opora: čl. 39 nařízení EP a Rady (EU) č. 305/2011, § 17 zákona č. 90/2016 Sb.."
+      }
+    ]
+  },
+  {
+    "code": "H3",
+    "title": "Vlastnosti výrobku, prohlášení a CE",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 16,
+    "topic": "H",
+    "source": "ČKAIT V4, 30. 7. 2026; 22/1997 Sb.; 163/2002 Sb.; nařízení EU 305/2011 a 2024/3110 (čl. 94–96). https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces Výklad vychází ze zkušebního podkladu; u konkrétního záměru ověř aktuální předpis.",
+    "blocks": [
+      {
+        "title": "Harmonizované specifikace a prohlášení",
+        "intro": "CE není univerzální značka vysoké kvality. Vyjadřuje odpovědnost výrobce za deklarované vlastnosti v příslušném režimu.",
+        "paragraphs": [
+          "V režimu CPR 305/2011 jsou harmonizovanými technickými specifikacemi harmonizované normy a evropské dokumenty pro posuzování (EAD). ETA je evropské technické posouzení konkrétního výrobku na základě EAD. Základní charakteristiky, např. pevnost nebo vodotěsnost, souvisejí s požadavky na stavbu.",
+          "Výrobce vypracuje prohlášení o vlastnostech (DoP), vztahuje-li se na výrobek harmonizovaná norma nebo vydaná ETA, s výjimkami čl. 5. Posouzení podle harmonizované normy je zásadně povinné, cesta EAD/ETA dobrovolná; pokud je ETA vydána a použita, následují příslušné povinnosti. Bez DoP se v tomto režimu nepřipojuje CE.",
+          "Nařízení 2024/3110 zavádí nový režim včetně prohlášení o vlastnostech a shodě. U stávajících harmonizovaných specifikací se uplatní přechodná ustanovení čl. 95. Zkouškové otázky v této kapitole jsou výslovně o CPR 305/2011, nikoli automaticky o novém režimu."
+        ],
+        "example": "Projekt požaduje konkrétní únosnost a další vlastnosti výrobku. Výrobek má CE, ale deklarovaná hodnota nevyhovuje projektu. CE není důvod k jeho přijetí; je třeba porovnat deklarované vlastnosti s požadavky na určené použití.",
+        "key": "hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití.",
+        "ids": [
+          "H20",
+          "H21",
+          "H22",
+          "H23",
+          "H24",
+          "H31",
+          "H32",
+          "H39",
+          "H40",
+          "H41",
+          "H42"
+        ],
+        "check": {
+          "q": "Prokazuje samotná značka CE, že výrobek vyhovuje konkrétnímu projektu?",
+          "a": [
+            "Ne, musí se ověřit deklarované vlastnosti a určené použití.",
+            "Ano, ve všech případech.",
+            "Ano, pokud je výrobek dražší."
+          ],
+          "correct": 0,
+          "why": "CE není univerzální schválení každého použití."
+        }
+      },
+      {
+        "title": "Výrobce, dovozce a distributor",
+        "intro": "Povinnosti se odvíjejí od role v dodavatelském řetězci.",
+        "paragraphs": [
+          "Výrobce vyrábí nebo si nechá výrobek navrhnout či vyrobit a uvádí jej na trh pod vlastním jménem; dovozce je osoba usazená v EU uvádějící výrobek ze třetí země na trh EU. Distributor dodává výrobky v řetězci.",
+          "Uvedení na trh je první dodání výrobku na trh v obchodní činnosti; další dodání není další první uvedení. Změna značky nebo výrobku může za stanovených podmínek změnit povinnosti subjektu.",
+          "V národním režimu NV 163/2002 vypracovává prohlášení o shodě výrobce nebo dovozce v rozsahu § 13; v režimu starého CPR DoP vypracovává výrobce. Nezaměňuj dokumenty ani osoby."
+        ],
+        "example": "Český prodejce nakupuje výrobek již uvedený na trh v Německu a dále jej prodává. Pouhý nákup uvnitř EU z něj zpravidla nečiní dovozce ze třetí země. Pokud uvádí výrobek pod vlastní značkou, musí ověřit případné povinnosti výrobce.",
+        "key": "Výrobce, dovozce ze třetí země a distributor mají odlišné role; uvedení = první dodání.",
+        "ids": [
+          "H26",
+          "H27",
+          "H28",
+          "H29",
+          "H30"
+        ],
+        "check": {
+          "q": "Je každý prodejce výrobku zakoupeného v jiném členském státě automaticky dovozcem ze třetí země?",
+          "a": [
+            "Ne.",
+            "Ano.",
+            "Ano, pokud výrobek prodává se ziskem."
+          ],
+          "correct": 0,
+          "why": "Rozhoduje první uvedení výrobku ze třetí země na trh EU."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "H20",
+        "q": "Harmonizovanými technickými specifikacemi jsou…",
+        "a": [
+          "harmonizované normy a evropské dokumenty pro posuzování",
+          "výhradně soukromé technické listy výrobce",
+          "pouze územní plány",
+          "výhradně normy, které nejsou harmonizované, bez evropských dokumentů"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití. Právní opora: čl. 2 bod 10. nařízení EP a Rady (EU) č. 305/2011."
+      },
+      {
+        "id": "H21",
+        "q": "Pojmem základní charakteristiky stavebního výrobku se rozumí…",
+        "a": [
+          "charakteristiky (např. pevnost v tlaku, mrazuvzdornost, neprůzvučnost, vodotěsnost), které se vztahují k základním požadavkům na stavby",
+          "pouze cena výrobku a jeho obchodní název",
+          "výhradně stáří výrobní linky",
+          "pouze adresa dodavatele"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití. Právní opora: čl. 2 bod 4. nařízení EP a Rady (EU) č. 305/2011."
+      },
+      {
+        "id": "H22",
+        "q": "Nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS stanoví…",
+        "a": [
+          "podmínky pro uvádění a dodávání stavebních výrobků na trh Evropské unie a stanoví pravidla pro používání označení CE u těchto výrobků",
+          "podmínky zápisu vlastnictví v katastru",
+          "pravidla výlučně pro zadávání veřejných zakázek",
+          "podmínky udělování autorizace stavebním technikům"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití. Právní opora: čl. 1 nařízení EP a Rady (EU) č. 305/2011."
+      },
+      {
+        "id": "H23",
+        "q": "Pro právní předpis EU, jehož předmětem je stanovení pravidel pro uvádění a dodávání stavebních výrobků s označením CE na trh EU, je zákonem č. 22/1997 Sb., o technických požadavcích na výrobky, zaveden pojem „přímo použitelný předpis pro stavební výrobky“ a jedná se o…",
+        "a": [
+          "nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS",
+          "směrnici 2014/24/EU o zadávání veřejných zakázek",
+          "nařízení EU o ochraně osobních údajů",
+          "zákon č. 256/2013 Sb., o katastru nemovitostí"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití. Právní opora: § 1 odst. 3 zákona č. 22/1997 Sb.."
+      },
+      {
+        "id": "H24",
+        "q": "Prohlášení o vlastnostech…",
+        "a": [
+          "uvádí vlastnosti stavebních výrobků ve vztahu k základním charakteristikám dotčených výrobků v souladu s příslušnými harmonizovanými technickými specifikacemi a opravňuje jejich označení CE",
+          "je pouze fakturou za dodávku výrobku",
+          "neobsahuje žádné informace o vlastnostech",
+          "nahrazuje stavební povolení"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití. Právní opora: čl. 6 bod 1. a čl. 8 bod 2. nařízení EP a Rady (EU) č. 305/2011."
+      },
+      {
+        "id": "H31",
+        "q": "Prohlášení o vlastnostech podle nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS, může vypracovat pouze…",
+        "a": [
+          "výrobce",
+          "výhradně konečný zákazník",
+          "výhradně stavební úřad",
+          "výhradně projektant stavby"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití. Právní opora: čl. 4 bod 1. nařízení EP a Rady (EU) č. 305/2011."
+      },
+      {
+        "id": "H32",
+        "q": "Výrobce vypracovává prohlášení o vlastnostech podle nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS, v případě, že…",
+        "a": [
+          "se na stavební výrobek vztahuje harmonizovaná norma nebo je výrobek v souladu s evropským technickým posouzením (ETA), které pro něj bylo vydáno",
+          "vždy u každého výrobku bez ohledu na technické specifikace",
+          "pouze na žádost stavebního úřadu",
+          "výhradně u výrobků bez harmonizované normy a bez ETA"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití. Právní opora: čl. 4 bod 1. nařízení EP a Rady (EU) č. 305/2011."
+      },
+      {
+        "id": "H39",
+        "q": "Výjimky z povinnosti vypracovat prohlášení o vlastnostech ke stavebnímu výrobku, na který se vztahuje harmonizovaná norma, jsou uvedeny…",
+        "a": [
+          "v článku 5 nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS",
+          "v článku 1 uvedeného nařízení",
+          "v článku 10 uvedeného nařízení",
+          "v katastrálním zákoně"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití. Právní opora: čl. 5 nařízení EP a Rady (EU) č. 305/2011."
+      },
+      {
+        "id": "H40",
+        "q": "Pokud není ke stavebnímu výrobku vypracováno prohlášení o vlastnostech podle nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS…",
+        "a": [
+          "nesmí být ke stavebnímu výrobku připojeno označení CE",
+          "musí být označení CE připojeno vždy",
+          "označení CE se připojí pouze na základě kupní smlouvy",
+          "označení CE lze připojit libovolně bez prohlášení"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití. Právní opora: čl. 8 bod 2. nařízení EP a Rady (EU) č. 305/2011."
+      },
+      {
+        "id": "H41",
+        "q": "Je posouzení stavebního výrobku pro jeho uvedení na trh EU podle harmonizované normy pro výrobce v režimu nařízení č. 305/2011 obecně povinné?",
+        "a": [
+          "Ano, s výhradou stanovených výjimek.",
+          "Ne, je vždy dobrovolné.",
+          "Ne, je zakázané.",
+          "Jen pokud jej vyžádá konečný spotřebitel."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití. Právní opora: čl. 4 bod 1. nařízení EP a Rady (EU) č. 305/2011."
+      },
+      {
+        "id": "H42",
+        "q": "Posouzení stavebního výrobku pro jeho uvedení na trh EU podle evropského dokumentu pro posuzování (EAD) je pro výrobce…",
+        "a": [
+          "dobrovolné",
+          "vždy povinné",
+          "zakázané",
+          "povinné výhradně při dovozu z jiného členského státu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití. Právní opora: čl. 4 bod 1. nařízení EP a Rady (EU) č. 305/2011."
+      },
+      {
+        "id": "H26",
+        "q": "Prohlášení o shodě vypracovává výrobce nebo dovozce v rozsahu náležitostí…",
+        "a": [
+          "stanovených v nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky",
+          "stanovených výhradně kupní smlouvou",
+          "stanovených v katastrálním zákoně",
+          "stanovených libovolně prodejcem"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Výrobce, dovozce ze třetí země a distributor mají odlišné role; uvedení = první dodání. Právní opora: § 13 odst. 1 nařízení vlády č. 163/2002 Sb.."
+      },
+      {
+        "id": "H27",
+        "q": "Výrobcem…",
+        "a": [
+          "je osoba, která vyrábí nebo i jen navrhla výrobek, za který odpovídá podle zákona a který hodlá uvést na trh pod svým jménem",
+          "je vždy poslední zákazník, který výrobek zakoupil",
+          "je výhradně celní úřad",
+          "je každý distributor bez ohledu na uvedení pod vlastním jménem"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Výrobce, dovozce ze třetí země a distributor mají odlišné role; uvedení = první dodání. Právní opora: § 2 písm. d) zákona č. 22/1997 Sb.."
+      },
+      {
+        "id": "H28",
+        "q": "Dovozcem…",
+        "a": [
+          "je osoba usazená v členském státě Evropské unie, která uvede na trh výrobek z jiného než členského státu Evropské unie",
+          "je výhradně výrobce sídlící v zemi mimo EU",
+          "je osoba kupující výrobek v jiném členském státě EU bez dovozu ze třetí země",
+          "je každá osoba používající výrobek na stavbě"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Výrobce, dovozce ze třetí země a distributor mají odlišné role; uvedení = první dodání. Právní opora: § 2 písm. e) zákona č. 22/1997 Sb.."
+      },
+      {
+        "id": "H29",
+        "q": "Distributorem…",
+        "a": [
+          "je ten, kdo v dodavatelském řetězci dodává výrobky na trh",
+          "je výhradně orgán dozoru nad trhem",
+          "je osoba, která výrobek pouze používá pro vlastní potřebu",
+          "je každý stavebník, i když výrobky na trh nedodává"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Výrobce, dovozce ze třetí země a distributor mají odlišné role; uvedení = první dodání. Právní opora: § 2 písm. g) zákona č. 22/1997 Sb.."
+      },
+      {
+        "id": "H30",
+        "q": "Uvedením výrobku na trh se rozumí…",
+        "a": [
+          "první dodání výrobku na trh v rámci obchodní činnosti, kterým se rozumí předání za účelem jeho distribuce, používání nebo spotřeby na trhu Evropské unie",
+          "každé další předání výrobku po jeho prvním uvedení",
+          "pouze výroba prototypu bez dodání na trh",
+          "výhradně konečná likvidace výrobku"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: Výrobce, dovozce ze třetí země a distributor mají odlišné role; uvedení = první dodání. Právní opora: § 2 písm. b) zákona č. 22/1997 Sb.."
+      }
+    ]
+  },
+  {
+    "code": "H4",
+    "title": "Doklady, značení a kontrola dodávky",
+    "subtitle": "Výklad, souvislosti a ověření znalostí",
+    "minutes": 16,
+    "topic": "H",
+    "source": "ČKAIT V4, 30. 7. 2026; 22/1997 Sb.; 163/2002 Sb.; nařízení EU 305/2011 a 2024/3110 (čl. 94–96). https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces Výklad vychází ze zkušebního podkladu; u konkrétního záměru ověř aktuální předpis.",
+    "blocks": [
+      {
+        "title": "Jazyk, uchování dokladů a označení CE",
+        "intro": "Při přejímce ověř nejen výrobek, ale i dokumenty, které jej identifikují.",
+        "paragraphs": [
+          "V režimu CPR 305/2011 se prohlášení o vlastnostech poskytuje papírově nebo elektronicky, na požádání v papírové podobě. Pro český trh jsou prohlášení, pokyny a bezpečnostní informace v češtině. Výrobce uchovává technickou dokumentaci a DoP zpravidla 10 let od uvedení na trh.",
+          "CE se připojuje viditelně, čitelně a nesmazatelně k výrobku či štítku; není-li to možné nebo odůvodněné, k obalu nebo průvodním dokladům. Přehled harmonizovaných norem je dostupný na informačních stránkách ÚNMZ; rozhodující je příslušné zveřejnění a stav specifikace.",
+          "U nového CPR se podmínky dokumentace mění. Pro zkouškové otázky se drž výslovně uvedeného nařízení; u skutečné dodávky kontroluj aktuální režim."
+        ],
+        "example": "Při příjmu dodávky nesouhlasí identifikátor výrobku na štítku s DoP. Dodávku nelze považovat za doloženou jen proto, že dokument obsahuje logo CE. Vyjasní se totožnost výrobku a dokladů.",
+        "key": "Starý CPR: DoP papírově/elektronicky, na požádání papír, čeština pro ČR, zpravidla 10 let archivace.",
+        "ids": [
+          "H33",
+          "H34",
+          "H35",
+          "H36",
+          "H37",
+          "H38"
+        ],
+        "check": {
+          "q": "Stačí libovolné prohlášení o vlastnostech jiného výrobku stejné značky?",
+          "a": [
+            "Ne, musí odpovídat konkrétnímu výrobku.",
+            "Ano.",
+            "Ano, pokud se výrobky podobají."
+          ],
+          "correct": 0,
+          "why": "Doklady musí jednoznačně souviset s výrobkem."
+        }
+      },
+      {
+        "title": "Česká značka shody a dozor nad trhem",
+        "intro": "CCZ a CE jsou různá označení spojená s různými postupy.",
+        "paragraphs": [
+          "V národním režimu NV 163/2002 Sb. výrobce či dovozce vydává prohlášení o shodě a připojuje českou značku shody CCZ; u kusové výroby posouzené podle § 9 ji nemusí připojit. Značka má být čitelná, viditelná a nesmazatelná na výrobku, případně obalu nebo průvodní dokumentaci.",
+          "Česká obchodní inspekce vykonává v rozsahu zákona dozor nad uváděním a dodáváním stavebních výrobků na trh. Jde o jinou činnost než kontrola zabudování výrobku projektantem nebo stavbyvedoucím.",
+          "Při přejímce je vhodné kontrolovat identitu výrobku, určené použití, požadované vlastnosti, doklady, stav dodávky a podmínky skladování. Formální označení samo nenahrazuje kontrolu technického souladu."
+        ],
+        "example": "Výrobek v národním režimu má prohlášení o shodě a CCZ. Stavbyvedoucí přesto ověří, zda má vlastnosti předepsané v dokumentaci. U výrobku s harmonizovanou normou se nejprve určí odpovídající evropský režim.",
+        "key": "CCZ = národní režim; CE = příslušný evropský režim; kontrola trhu ≠ přejímka na stavbě.",
+        "ids": [
+          "H43",
+          "H44",
+          "H45",
+          "H46"
+        ],
+        "check": {
+          "q": "Který orgán podle podkladu kontroluje uvádění stanovených stavebních výrobků na český trh?",
+          "a": [
+            "Česká obchodní inspekce.",
+            "Katastrální úřad.",
+            "ČKAIT."
+          ],
+          "correct": 0,
+          "why": "Dozor nad trhem je odlišný od autorizace odborných osob."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "H33",
+        "q": "Nezávazný přehled harmonizovaných norem k nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS, je zveřejněn na webových stránkách…",
+        "a": [
+          "Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví, informačním portálu pro stavební výrobky",
+          "Českého statistického úřadu",
+          "Ministerstva kultury",
+          "katastrálního úřadu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Starý CPR: DoP papírově/elektronicky, na požádání papír, čeština pro ČR, zpravidla 10 let archivace. Právní opora: Informace: https://www.nlfnorm.cz/normy/70/prehled-harmonizovanych-norem-kcpr."
+      },
+      {
+        "id": "H34",
+        "q": "Je-li stavební výrobek s označením CE uváděn nebo dodáván na trh v České republice, musí být prohlášení o vlastnostech a pokyny a bezpečnostní informace k tomuto výrobku…",
+        "a": [
+          "v českém jazyce",
+          "výhradně v anglickém jazyce",
+          "výhradně v jazyce země výroby bez češtiny",
+          "v libovolném jazyce bez požadavku češtiny"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Starý CPR: DoP papírově/elektronicky, na požádání papír, čeština pro ČR, zpravidla 10 let archivace. Právní opora: § 13c zákona č. 22/1997 Sb.."
+      },
+      {
+        "id": "H35",
+        "q": "Kopie prohlášení o vlastnostech stavebních výrobků, které jsou uváděny na trh se poskytne…",
+        "a": [
+          "buď v tištěné podobě nebo elektronickými prostředky",
+          "výhradně ústně",
+          "výhradně v tištěné podobě bez možnosti elektronické formy",
+          "výhradně elektronicky bez možnosti tištěné podoby"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Starý CPR: DoP papírově/elektronicky, na požádání papír, čeština pro ČR, zpravidla 10 let archivace. Právní opora: čl. 7 bod 1. nařízení EP a Rady (EU) č. 305/2011."
+      },
+      {
+        "id": "H36",
+        "q": "Na požádání se příjemci stavebního výrobku poskytne prohlášení o vlastnostech…",
+        "a": [
+          "v tištěné podobě",
+          "pouze formou ústního sdělení",
+          "výhradně na fyzickém nosiči bez tištěné kopie",
+          "nikdy v tištěné podobě"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Starý CPR: DoP papírově/elektronicky, na požádání papír, čeština pro ČR, zpravidla 10 let archivace. Právní opora: čl. 7 bod 2. nařízení EP a Rady (EU) č. 305/2011."
+      },
+      {
+        "id": "H37",
+        "q": "Výrobci uchovávají technickou dokumentaci a prohlášení o vlastnostech od uvedení stavebního výrobku na trh…",
+        "a": [
+          "po dobu 10 let",
+          "po dobu 1 roku",
+          "po dobu 3 let",
+          "po dobu 5 let"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Starý CPR: DoP papírově/elektronicky, na požádání papír, čeština pro ČR, zpravidla 10 let archivace. Právní opora: čl. 11 bod 2. nařízení EP a Rady (EU) č. 305/2011."
+      },
+      {
+        "id": "H38",
+        "q": "Označení CE u stavebního výrobku musí být viditelně, čitelně a nesmazatelně připojeno…",
+        "a": [
+          "k výrobku nebo k jeho štítku. Pokud to vzhledem k povaze výrobku není možné nebo odůvodněné, připojí se k obalu nebo k průvodní dokumentaci",
+          "výhradně k faktuře, i když je označení výrobku možné",
+          "pouze na web výrobce bez průvodní dokumentace",
+          "výhradně na prodejní regál"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Starý CPR: DoP papírově/elektronicky, na požádání papír, čeština pro ČR, zpravidla 10 let archivace. Právní opora: čl. 9 bod 1. nařízení EP a Rady (EU) č. 305/2011."
+      },
+      {
+        "id": "H43",
+        "q": "Dozor nad tím, zda jsou stanovené stavební výrobky a stavební výrobky s označením CE uváděny a dodávány na trh v České republice v souladu se zákonem č. 22/1997 Sb., o technických požadavcích na výrobky a nařízením EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS, provádí…",
+        "a": [
+          "Česká obchodní inspekce",
+          "Český statistický úřad",
+          "katastrální úřad",
+          "Česká komora autorizovaných inženýrů a techniků"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: CCZ = národní režim; CE = příslušný evropský režim; kontrola trhu ≠ přejímka na stavbě. Právní opora: § 18 zákona č. 22/1997 Sb.."
+      },
+      {
+        "id": "H44",
+        "q": "Na základě posuzování shody vydá výrobce nebo dovozce prohlášení o shodě podle § 13 nařízení vlády č. 163/2002 Sb. a…",
+        "a": [
+          "připojí českou značku shody CCZ k výrobku",
+          "připojí vždy označení CE bez harmonizovaného postupu",
+          "připojí pouze vlastní obchodní značku bez CCZ",
+          "nepřipojí nikdy žádnou značku shody"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: CCZ = národní režim; CE = příslušný evropský režim; kontrola trhu ≠ přejímka na stavbě. Právní opora: § 2 odst. 3 nařízení vlády č. 163/2002 Sb.."
+      },
+      {
+        "id": "H45",
+        "q": "Výrobce nebo dovozce označení českou značkou shody CCZ nemusí připojit v případě…",
+        "a": [
+          "posouzení shody při kusové výrobě podle § 9",
+          "výhradně při sériové výrobě bez ohledu na postup posouzení",
+          "vždy, pokud si to přeje kupující",
+          "výhradně při dovozu z jiného státu"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: CCZ = národní režim; CE = příslušný evropský režim; kontrola trhu ≠ přejímka na stavbě. Právní opora: § 2 odst. 3 nařízení vlády č. 163/2002 Sb.."
+      },
+      {
+        "id": "H46",
+        "q": "Označení českou značkou shody CCZ musí být viditelně, čitelně a nesmazatelně připojeno…",
+        "a": [
+          "k výrobku. Pokud to vzhledem k povaze výrobku není možné nebo odůvodněné, připojí se k obalu nebo k průvodní dokumentaci.",
+          "výhradně na webové stránky prodejce",
+          "pouze na cenovku bez vazby na výrobek či dokumentaci",
+          "výhradně na fakturu, i když lze označit výrobek"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Princip: CCZ = národní režim; CE = příslušný evropský režim; kontrola trhu ≠ přejímka na stavbě. Právní opora: § 2 odst. 4 nařízení vlády č. 163/2002 Sb.."
+      }
+    ]
   }
 ];
