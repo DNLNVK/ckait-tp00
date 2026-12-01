@@ -3246,5 +3246,811 @@ const lectureData = [
         "why": "Přístup k ústí čištěné spalinové cesty musí být trvalý. Právní opora: § 48 odst. 7 PV."
       }
     ]
+  },
+  {
+    "code": "C1",
+    "title": "Co je autorizace a jak ji získat",
+    "subtitle": "Osobní oprávnění, odborná praxe a zkouška",
+    "minutes": 25,
+    "topic": "C",
+    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonu č. 360/1992 Sb., znění účinné k 1. 12. 2026. https://e-sbirka.gov.cz/sb/1992/360 ; https://www.ckait.cz/rozsah-oboru-a-specializaci. Před zkouškou ověř aktuální znění.",
+    "blocks": [
+      {
+        "title": "Autorizace není živnostenské oprávnění",
+        "intro": "V okruhu A jsme rozlišovali stavebníka, podnikatele a stavbyvedoucího. Nyní se podíváme na osobní odborné oprávnění, které umožňuje vykonávat vybrané činnosti.",
+        "paragraphs": [
+          "Autorizační zákon č. 360/1992 Sb. upravuje podmínky autorizace, postavení autorizovaných osob, jejich práva a povinnosti i působnost profesních komor. ČKAIT sdružuje autorizované inženýry a techniky, zatímco autorizace architektů spadá do působnosti České komory architektů.",
+          "Autorizace je vázána na fyzickou osobu a konkrétní obor nebo specializaci. Firma může nabízet vybrané činnosti, pokud zajistí jejich výkon autorizovanými osobami. Živnostenské oprávnění firmy samo o sobě neudělá z každého zaměstnance stavbyvedoucího ani projektanta.",
+          "Zákon zná také režim registrovaných usazených a hostujících osob podle části šesté. Jde o zvláštní pravidla pro odbornou činnost osob s příslušnou kvalifikací z jiných států v zákonném rozsahu. Nestačí samotný zahraniční diplom; rozhodující je splnění příslušných podmínek a registrace."
+        ],
+        "example": "Stavební společnost má živnostenské oprávnění k provádění staveb. Na zakázku vyžadující odborné vedení musí zajistit konkrétního stavbyvedoucího s odpovídajícím oprávněním. Jiný zaměstnanec může vykonávat pomocné odborné činnosti pod jeho vedením, ale nesmí jeho autorizaci samostatně používat.",
+        "key": "Autorizace patří člověku, nikoli firmě. Oprávnění má oborový rozsah.",
+        "ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "check": {
+          "q": "Má stavební firma automaticky odborně způsobilé stavbyvedoucí jen proto, že má stavební živnost?",
+          "a": [
+            "Ne, musí zajistit výkon vybrané činnosti příslušně oprávněnou osobou.",
+            "Ano, živnost nahrazuje autorizaci všech zaměstnanců.",
+            "Ano, pokud má více než deset zaměstnanců."
+          ],
+          "correct": 0,
+          "why": "Osobní odborné oprávnění a podnikatelské oprávnění firmy jsou odlišné."
+        }
+      },
+      {
+        "title": "Vzdělání a praxe: proč existují různé lhůty",
+        "intro": "Praxe není pouhé odpracování určitého počtu kalendářních let. Musí odpovídat oboru a požadované odborné činnosti.",
+        "paragraphs": [
+          "Pro autorizovaného inženýra stanoví zkušební podklad minimálně tři roky praxe při odpovídajícím magisterském vzdělání, pět let při bakalářském nebo jiném příbuzném vzdělání. U autorizovaného technika jde o tři roky při požadovaném vysokoškolském vzdělání a pět let při požadovaném středoškolském vzdělání.",
+          "Tyto lhůty nelze oddělit od požadavků na vzdělání. Příslušná Komora může v odůvodněném případě uznat příbuzné vzdělání a ve výjimečných případech povolit výjimku z předepsaného vzdělání na základě doložené úspěšné odborné činnosti. Není na ni automatický nárok.",
+          "Komora stanovuje požadovaný obor školy, obsah praxe a zkoušky pro jednotlivé obory. Uchazeč dokládá skutečně vykonávané odborné činnosti, nikoli jen název pracovní pozice. O uznání dokladů rozhoduje Komora."
+        ],
+        "example": "Absolvent požadované stavební střední školy má pět let odborné praxe v odpovídajícím oboru. Splňuje uvedené časové minimum pro technika, pokud je praxe uznána; stále musí splnit ostatní podmínky autorizace. Samotné uplynutí pěti let z něj autorizovanou osobu neudělá.",
+        "key": "Technik: VŠ 3 roky, SŠ 5 let. Inženýr: magistr 3 roky, bakalář nebo jiné uznané příbuzné vzdělání 5 let.",
+        "ids": [
+          "C6",
+          "C7",
+          "C8",
+          "C9",
+          "C11"
+        ],
+        "check": {
+          "q": "Jaké minimum odborné praxe stanoví § 8 pro uchazeče o autorizaci technika s požadovaným středoškolským vzděláním?",
+          "a": [
+            "Pět let.",
+            "Tři roky.",
+            "Jeden rok."
+          ],
+          "correct": 0,
+          "why": "§ 8 odst. 6 písm. c) rozlišuje tříletou praxi u požadovaného VŠ vzdělání a pětiletou u SŠ."
+        },
+        "table": {
+          "headers": [
+            "Druh autorizace",
+            "Vzdělání (podle podkladu)",
+            "Minimální praxe"
+          ],
+          "rows": [
+            [
+              "Inženýr",
+              "Magisterské",
+              "3 roky"
+            ],
+            [
+              "Inženýr",
+              "Bakalářské / jiné příbuzné",
+              "5 let"
+            ],
+            [
+              "Technik",
+              "Požadované magisterské nebo bakalářské",
+              "3 roky"
+            ],
+            [
+              "Technik",
+              "Požadované středoškolské",
+              "5 let"
+            ]
+          ],
+          "caption": "Přehled časových minim § 8 odst. 6; neřeší samostatné podmínky uznání vzdělání a obsahu praxe."
+        }
+      },
+      {
+        "title": "Zkouška, slib a vznik oprávnění",
+        "intro": "Zkouška odborné způsobilosti je důležitý krok, ale právní okamžik udělení autorizace nastává až poté.",
+        "paragraphs": [
+          "Zkouška ověřuje odborné znalosti v rozsahu stanoveném zákonem a znalost platných předpisů pro dané odborné činnosti. Odbornost a právo se doplňují: schopnost navrhnout konstrukci sama neřeší povinnosti při provádění stavby.",
+          "Autorizace se uděluje ke dni složení předepsaného slibu. Úspěšná zkouška tedy sama není okamžikem udělení autorizace. Pro výkon činnosti je nutné splnit zákonné předpoklady a mít příslušné oprávnění.",
+          "Slib vyjadřuje závazek respektovat právní předpisy, profesní etiku a odborné požadavky. Nejde pouze o slavnostní předání razítka."
+        ],
+        "example": "Uchazeč úspěšně absolvuje zkoušku v pondělí a předepsaný slib složí o měsíc později. Nemůže mezitím samostatně vykonávat vybranou činnost na základě teprve získávané autorizace. Rozhodným okamžikem je den slibu.",
+        "key": "Úspěšná zkouška ≠ udělená autorizace. Rozhoduje složení slibu.",
+        "ids": [
+          "C5",
+          "C10"
+        ],
+        "check": {
+          "q": "Ke kterému dni se uděluje autorizace?",
+          "a": [
+            "Ke dni složení předepsaného slibu.",
+            "Ke dni odevzdání žádosti.",
+            "Automaticky ke dni úspěšného testu."
+          ],
+          "correct": 0,
+          "why": "§ 7 odst. 4 jednoznačně určuje den složení slibu."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "C1",
+        "q": "Autorizační zákon upravuje…",
+        "a": [
+          "postavení, práva a povinnosti autorizovaných osob, způsob a podmínky udělování autorizace, vznik, pravomoc a působnost Komor a podmínky pro výkon vybraných činností ve výstavbě v souladu s právem Evropských společenství",
+          "výhradně vydávání živnostenských oprávnění",
+          "pouze postup povolování staveb",
+          "pouze technické požadavky na stavební výrobky"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Zákon propojuje osobní oprávnění, povinnosti, podmínky udělování a činnost komor. Právní opora: § 1 písm. a) až e) autorizačního zákona."
+      },
+      {
+        "id": "C2",
+        "q": "Autorizace v příslušném oboru, popř. specializaci opravňuje…",
+        "a": [
+          "k výkonu vybraných činností ve výstavbě, není však podmínkou pro výkon těchto činností registrovanými osobami usazenými nebo hostujícími",
+          "k výkonu všech specializací bez omezení",
+          "výhradně k podnikání mimo výstavbu",
+          "pouze k výkonu administrativních prací"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Oprávnění platí v konkrétním oboru; zákon upravuje i zvláštní režim registrovaných osob. Právní opora: § 2 odst. 2 a § 30a odst. 2 autorizačního zákona."
+      },
+      {
+        "id": "C3",
+        "q": "Osobami oprávněnými vykonávat vybrané činnosti ve výstavbě jsou…",
+        "a": [
+          "autorizované osoby, registrované osoby usazené a hostující zapsané v seznamech autorizovaných a registrovaných osob, vedených příslušnou Komorou",
+          "všichni absolventi stavebních škol bez dalších podmínek",
+          "výhradně stavební podnikatelé bez ohledu na autorizaci",
+          "všechny osoby s jakýmkoli živnostenským oprávněním"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Vybrané činnosti vykonávají osoby s příslušným oprávněním nebo registrací, nikoli libovolní absolventi. Právní opora: § 2 odst. 2, § 23 odst. 6 písm. d) a e), § 30a odst. 2 autorizačního zákona."
+      },
+      {
+        "id": "C4",
+        "q": "Právnické a fyzické osoby podnikající podle příslušných předpisů mohou vykonávat vybrané činnosti ve výstavbě,…",
+        "a": [
+          "pokud zajistí výkon těchto činností autorizovanými osobami podle autorizačního zákona",
+          "pokud pouze vlastní stavební živnost bez odborného zajištění",
+          "bez ohledu na odbornou kvalifikaci osoby provádějící činnost",
+          "pouze pokud mají více než deset zaměstnanců"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Podnikatel musí zajistit výkon vybraných činností autorizovanými osobami. Právní opora: § 2 odst. 5 autorizačního zákona."
+      },
+      {
+        "id": "C6",
+        "q": "Vzdělání příbuzného oboru nebo směru, náhradou za vzdělání předepsané, může uznat…",
+        "a": [
+          "ve zdůvodněných případech příslušná Komora",
+          "výhradně stavební úřad",
+          "výhradně zaměstnavatel uchazeče",
+          "výhradně živnostenský úřad"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Příbuzné vzdělání může uznat příslušná Komora. Právní opora: § 8 odst. 3 autorizačního zákona."
+      },
+      {
+        "id": "C7",
+        "q": "Výjimku z předepsaného vzdělání může ve výjimečných případech povolit Komora zejména na základě…",
+        "a": [
+          "doložené úspěšné odborné činnosti uchazeče",
+          "pouhého vlastnictví stavební firmy",
+          "výhradně dosažení určitého věku",
+          "pouze zaplacení zvýšeného poplatku"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Výjimka z předepsaného vzdělání je výjimečná a opírá se o doloženou odbornou činnost. Právní opora: § 8 odst. 4 autorizačního zákona."
+      },
+      {
+        "id": "C8",
+        "q": "Délka odborné praxe pro oprávnění autorizovaný inženýr, je nejméně…",
+        "a": [
+          "3 roky pro absolventy magisterského studijního programu a 5 let pro absolventy bakalářského studijního programu nebo jiného příbuzného vzdělání",
+          "2 roky u magisterského a 3 roky u bakalářského programu",
+          "5 let u obou typů vzdělání",
+          "1 rok u magisterského a 2 roky u bakalářského programu"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "U inženýra rozlišuj magisterské vzdělání (3 roky) a bakalářské či jiné příbuzné vzdělání (5 let). Právní opora: § 8 odst. 6 písm. b) autorizačního zákona."
+      },
+      {
+        "id": "C9",
+        "q": "Délka odborné praxe pro oprávnění autorizovaný technik, je nejméně…",
+        "a": [
+          "3 roky, pokud má uchazeč požadované vysokoškolské vzdělání magisterského nebo bakalářského studijního programu a nejméně 5 roků, pokud má uchazeč požadované středoškolské vzdělání",
+          "1 rok s VŠ a 3 roky se SŠ",
+          "5 let s VŠ a 3 roky se SŠ",
+          "2 roky s VŠ i SŠ"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "U technika se rozlišuje požadované VŠ vzdělání (3 roky) a SŠ (5 let). Právní opora: § 8 odst. 6 písm. c) autorizačního zákona."
+      },
+      {
+        "id": "C11",
+        "q": "Požadovaný obor vzdělání a druh školy, obsah zkoušek odborné způsobilosti, obsah odborné praxe a formu osvědčení o autorizaci stanoví pro jednotlivé obory a specializace…",
+        "a": [
+          "příslušná Komora",
+          "jednotlivý zaměstnavatel uchazeče",
+          "stavební úřad",
+          "katastrální úřad"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Podrobnosti požadovaného vzdělání, praxe a zkoušky stanovuje Komora. Právní opora: § 8 odst. 8 autorizačního zákona."
+      },
+      {
+        "id": "C5",
+        "q": "Autorizace se uděluje…",
+        "a": [
+          "ke dni složení předepsaného slibu",
+          "ke dni podání žádosti",
+          "ke dni absolvování školy",
+          "ke dni uhrazení poplatku bez složení slibu"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Autorizace vzniká ke dni slibu, ne pouze splněním testu. Právní opora: § 7 odst. 4 autorizačního zákona."
+      },
+      {
+        "id": "C10",
+        "q": "Předmětem zkoušky odborné způsobilosti je zejména…",
+        "a": [
+          "ověření odborných znalostí, pokud nejsou součástí uchazečova uznaného odborného vzdělání a ověření znalostí platných právních předpisů upravujících výkon příslušných odborných činností, popř. činností souvisejících",
+          "výhradně kontrola zaplacení členského příspěvku",
+          "pouze zkouška z cizího jazyka",
+          "výhradně ověření účetních znalostí bez právních předpisů"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Zkouška ověřuje zákonem vymezené odborné znalosti i právní předpisy. Právní opora: § 8 odst. 7 autorizačního zákona."
+      }
+    ]
+  },
+  {
+    "code": "C2",
+    "title": "Kompetence technika a inženýra",
+    "subtitle": "Odborné vedení, projektování a hranice oboru",
+    "minutes": 25,
+    "topic": "C",
+    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonu č. 360/1992 Sb., znění účinné k 1. 12. 2026. https://e-sbirka.gov.cz/sb/1992/360 ; https://www.ckait.cz/rozsah-oboru-a-specializaci. Před zkouškou ověř aktuální znění.",
+    "blocks": [
+      {
+        "title": "Stejné oprávnění ke stavbyvedení v rozsahu oboru",
+        "intro": "Při volbě autorizace je důležité rozlišit odborné vedení realizace a oprávnění projektovat.",
+        "paragraphs": [
+          "Podle § 18 odst. 1 písm. i) a § 19 písm. e) mají autorizovaný inženýr i autorizovaný technik oprávnění odborně vést provádění stavby nebo její změny jako stavbyvedoucí. Platí to v rozsahu jejich oboru či specializace.",
+          "U oboru pozemní stavby tedy technik není omezen jen na jednoduché stavby z důvodu samotného druhu autorizace. Stále musí respektovat hranice oboru, zvláštní předpisy a skutečné odborné schopnosti. Autorizace neznamená neomezené oprávnění pro dopravní, vodohospodářské nebo jiné nesouvisející stavby.",
+          "Podle § 13 odst. 2 mohou inženýr i technik působící v realizaci používat označení autorizovaný stavitel. Není to automaticky vyšší stupeň oprávnění. Rozsah konkrétní autorizace se ověřuje v seznamu Komory."
+        ],
+        "example": "Firma realizuje vícepodlažní administrativní budovu. Autorizovaný technik pozemních staveb může v rozsahu své autorizace odborně vést její provádění; počet podlaží sám o sobě nezakládá nutnost autorizovaného inženýra. Pro zvláštní odborné činnosti mimo jeho obor se zajistí příslušná spolupráce.",
+        "key": "Stavbyvedení: AT a AI mají v rozsahu svého oboru stejný rozsah oprávnění.",
+        "ids": [
+          "C25",
+          "C27"
+        ],
+        "check": {
+          "q": "Může autorizovaný technik pozemních staveb odborně vést i jinou než jednoduchou stavbu, která spadá do jeho oboru?",
+          "a": [
+            "Ano, samotný druh autorizace technika jej neomezuje na jednoduché stavby.",
+            "Ne, všechny ostatní stavby musí vést inženýr.",
+            "Ano, a to bez jakéhokoli omezení oboru."
+          ],
+          "correct": 0,
+          "why": "§ 19 písm. e) neomezuje technika na jednoduché stavby; nadále platí oborový rozsah."
+        }
+      },
+      {
+        "title": "Projektování a koordinace: celek versus část",
+        "intro": "Zde je největší rozdíl oproti stavbyvedení. Rozhodující není název nebo velikost stavby, nýbrž odborný obsah dokumentace.",
+        "paragraphs": [
+          "Autorizovaný technik podle § 19 písm. a) zpracovává projektovou dokumentaci jako celek tehdy, pokud celá náleží jeho oboru. Jinak zpracovává příslušné části. Může se také podílet na dokumentaci zpracovávané inženýrem či architektem a koordinovat její vypracování.",
+          "Koordinace neznamená oprávnění samostatně vypracovat každou odbornou část. Například samostatná část elektroinstalace nebo požárně bezpečnostní řešení mohou vyžadovat odpovídající odborné oprávnění. Podle § 12 odst. 6 musí autorizovaná osoba zajistit spolupráci tam, kde činnost přesahuje její obor.",
+          "U autorizovaného inženýra ve vyjmenovaných oborech včetně pozemních staveb stanoví § 18 odst. 2 širší oprávnění k oborově vyděleným částem dokumentace stavby příslušející jeho oboru. Zůstávají však zachovány zvláštní předpisy a povinnost zajistit spolupráci podle § 12 odst. 6. Není tedy správné vyvozovat, že inženýr smí bez dalšího projektovat vše."
+        ],
+        "example": "Připravuje se projekt budovy s několika samostatnými profesními částmi. Technik zpracuje části spadající do jeho oboru a může koordinovat práci dalších oprávněných specialistů. Nemůže jejich práci nahradit pouhým otiskem svého razítka.",
+        "key": "AT: celá dokumentace jen v rozsahu vlastního oboru; jinak příslušné části. Koordinace není neomezená autorizace.",
+        "ids": [
+          "C15",
+          "C26",
+          "C28"
+        ],
+        "check": {
+          "q": "Dokumentace obsahuje samostatnou odbornou část přesahující rozsah autorizace technika. Jak má postupovat?",
+          "a": [
+            "Zajistit spolupráci osoby s odpovídající autorizací; sám zpracovat části ve svém rozsahu.",
+            "Označit všechny části vlastním razítkem bez spolupráce.",
+            "Přenést odbornou odpovědnost na investora."
+          ],
+          "correct": 0,
+          "why": "§ 12 odst. 6 a § 19 oddělují odbornou působnost a koordinaci."
+        },
+        "table": {
+          "headers": [
+            "Činnost",
+            "Autorizovaný technik",
+            "Autorizovaný inženýr"
+          ],
+          "rows": [
+            [
+              "Stavbyvedení",
+              "Ano, v oboru",
+              "Ano, v oboru"
+            ],
+            [
+              "Koordinace dokumentace",
+              "Ano, v oboru",
+              "Ano, v oboru"
+            ],
+            [
+              "Dokumentace",
+              "Celek, pokud celý náleží oboru; jinak části",
+              "V rozsahu § 18; u vyjmenovaných oborů též § 18 odst. 2"
+            ],
+            [
+              "Spolupráce mimo oprávnění",
+              "Povinná podle § 12 odst. 6",
+              "Povinná podle § 12 odst. 6"
+            ]
+          ],
+          "caption": "Zjednodušené porovnání § 18 a 19; zvláštní právní předpisy zůstávají závazné."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "C25",
+        "q": "Autorizovaná osoba je oprávněna v rozsahu oboru, popř. specializace, pro kterou jí byla udělena autorizace,…",
+        "a": [
+          "vykonávat vybrané a další odborné činnosti, které jsou vymezeny v příslušných ustanoveních autorizačního zákona",
+          "vykonávat vybrané činnosti v libovolném oboru bez omezení",
+          "vykonávat jen pomocné činnosti bez odborné odpovědnosti",
+          "vykonávat jen činnosti, které nejsou upraveny zákonem"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Oprávnění vyplývá z konkrétní autorizace a z výčtu zákonných činností. Právní opora: § 17 až 19 autorizačního zákona."
+      },
+      {
+        "id": "C27",
+        "q": "Autorizovaný inženýr a autorizovaný technik v rozsahu oboru, popř. specializace, pro kterou jim byla udělena autorizace,…",
+        "a": [
+          "mají stejný rozsah oprávnění pro odborné vedení provádění stavby nebo její změny v pozici stavbyvedoucího",
+          "nemají oprávnění k odbornému vedení staveb",
+          "mají rozdílné oprávnění pouze podle délky zaměstnání",
+          "mají stejné oprávnění k vedení staveb i mimo rozsah autorizace"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Obě kategorie mají v oboru stejné oprávnění k odbornému vedení provádění stavby. Právní opora: § 18 odst. 1 písm. i) a § 19 písm. e) autorizačního zákona."
+      },
+      {
+        "id": "C15",
+        "q": "K zajištění řádného výkonu vybraných činností ve výstavbě, přesahujících rozsah oboru, popř. specializace, je autorizovaná osoba…",
+        "a": [
+          "povinna zajistit spolupráci osoby s autorizací v příslušném oboru, nebo specializaci",
+          "oprávněna vykonat všechny činnosti mimo svůj obor bez spolupráce",
+          "povinna požádat stavebníka o převzetí odborné odpovědnosti",
+          "oprávněna nahradit jinou autorizaci souhlasem zaměstnavatele"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Přesah oboru vyžaduje spolupráci s příslušně autorizovanou osobou. Právní opora: § 12 odst. 6 autorizačního zákona."
+      },
+      {
+        "id": "C26",
+        "q": "Autorizovaný inženýr a autorizovaný technik v rozsahu oboru, popř. specializace, pro kterou jim byla udělena autorizace, jsou mj. oprávněni…",
+        "a": [
+          "koordinovat vypracování projektové dokumentace",
+          "koordinovat dokumentaci pouze mimo rozsah vlastní autorizace",
+          "vydávat stavební povolení",
+          "nahrazovat rozhodnutí dotčených orgánů"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Obě kategorie mohou koordinovat vypracování projektové dokumentace. Právní opora: § 18 odst. 1 písm. c) a § 19 písm. c) autorizačního zákona."
+      },
+      {
+        "id": "C28",
+        "q": "Autorizovaný technik v rozsahu oboru, popř. specializace, pro který mu byla udělena autorizace, je oprávněn mimo jiné…",
+        "a": [
+          "vypracovávat projektovou dokumentaci, jestliže celá přísluší jeho oboru; v ostatních případech vypracovávat příslušné části projektové dokumentace",
+          "vypracovávat celou dokumentaci libovolného oboru",
+          "výhradně vypracovávat rozpočty, nikoli projektovou dokumentaci",
+          "vypracovávat dokumentaci pouze po získání další autorizace inženýra"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Technik může zpracovat celek, pokud celý přísluší jeho oboru; jinak příslušné části. Právní opora: § 19 písm. a) autorizačního zákona."
+      }
+    ]
+  },
+  {
+    "code": "C3",
+    "title": "Profesní odpovědnost, razítka a evidence",
+    "subtitle": "Osobní výkon odborné činnosti a průkaznost dokumentů",
+    "minutes": 25,
+    "topic": "C",
+    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonu č. 360/1992 Sb., znění účinné k 1. 12. 2026. https://e-sbirka.gov.cz/sb/1992/360 ; https://www.ckait.cz/rozsah-oboru-a-specializaci. Před zkouškou ověř aktuální znění.",
+    "blocks": [
+      {
+        "title": "Odpovědnost a osobní odborné vedení",
+        "intro": "Autorizace nepřináší pouze oprávnění. Je spojena s osobní odpovědností za odbornou úroveň práce.",
+        "paragraphs": [
+          "Autorizovaná osoba odpovídá za činnost spojenou s autorizací i dodržování právních a komorových předpisů. Odpovědnost nelze odstranit tím, že smlouvu s investorem uzavřel zaměstnavatel. Smluvní odpovědnost firmy a odborná či disciplinární odpovědnost fyzické osoby jsou různé roviny.",
+          "Činnosti vykonává osobně nebo se podílí na jejich zpracování společně s jinými autorizovanými osobami či osobami pod vlastním vedením. Pomocný pracovník může připravovat podklady, ale odpovědná osoba je musí skutečně odborně vést a kontrolovat. Razítko není prostředek k dodatečnému formálnímu zakrytí práce, na níž se nepodílela.",
+          "Součástí profesních povinností je průběžné vzdělávání a sledování odborných informací, stejně jako řádné a včasné placení členských příspěvků. Vývoj předpisů, materiálů a technologií nekončí dnem zkoušky."
+        ],
+        "example": "Mladší technik připraví podklady pro výkres. Autorizovaná osoba průběžně určuje odborné řešení, kontroluje výstupy a odpovídá za svou činnost. Jiná situace by nastala, kdyby cizí dokumentaci pouze formálně orazítkovala bez skutečné účasti a odborného vedení.",
+        "key": "Spolupráce je dovolená; formální půjčování razítka není řádný osobní výkon autorizované činnosti.",
+        "ids": [
+          "C12",
+          "C13",
+          "C14",
+          "C16"
+        ],
+        "check": {
+          "q": "Je autorizovaná osoba oprávněna nechat pomocné pracovníky připravovat podklady pod svým odborným vedením?",
+          "a": [
+            "Ano, zákon umožňuje takovou spolupráci při zachování osobního odborného výkonu a odpovědnosti.",
+            "Ne, musí úplně sama vykonat všechny pomocné práce.",
+            "Ano, i bez jakéhokoli odborného vedení."
+          ],
+          "correct": 0,
+          "why": "§ 12 odst. 2 umožňuje spolupráci s jinými fyzickými osobami pracujícími pod vedením autorizované osoby."
+        }
+      },
+      {
+        "title": "Papírové a elektronické autorizační razítko",
+        "intro": "Označení odborného dokumentu má umožnit určit, kdo za příslušný odborný výstup odpovídá.",
+        "paragraphs": [
+          "U listinného dokumentu se v zákonem stanoveném režimu používá vlastnoruční podpis a otisk autorizačního razítka. Elektronická varianta využívá elektronické autorizační razítko s kvalifikovaným elektronickým podpisem a dalšími zákonnými náležitostmi. Obrázek razítka vložený do PDF sám o sobě elektronické autorizační razítko nenahrazuje.",
+          "Výlučné oprávnění k dodávání a odjímání autorizačních razítek náleží Komorám. Nejde o razítko společnosti ani razítko, které lze libovolně předat kolegovi. Odborná odpovědnost je osobní.",
+          "Dokumenty řádně označené podle § 13 mají pro úřední účely povahu veřejné listiny. To ovšem není záruka, že dokumentace je bezchybná, ani náhrada rozhodnutí stavebního úřadu."
+        ],
+        "example": "Projektant exportuje výkres do PDF a vloží do něj naskenovaný otisk razítka a podpisu. Takový obrázek není sám o sobě kvalifikovaným elektronickým podpisem ani zákonným elektronickým autorizačním razítkem. Pro řádné elektronické označení musí použít odpovídající postup.",
+        "key": "Listina: podpis a razítko. Elektronický dokument: zákonné elektronické autorizační razítko; pouhý obrázek nestačí.",
+        "ids": [
+          "C17",
+          "C18",
+          "C20"
+        ],
+        "check": {
+          "q": "Stačí do PDF vložit obrázek autorizačního razítka, aby vzniklo zákonné elektronické autorizační razítko?",
+          "a": [
+            "Ne, je nutné splnit požadavky na elektronické autorizační razítko včetně kvalifikovaného podpisu.",
+            "Ano, pokud je obrázek barevný.",
+            "Ano, pokud je v názvu PDF číslo autorizace."
+          ],
+          "correct": 0,
+          "why": "§ 13 stanoví požadavky na elektronické označení odborného dokumentu."
+        }
+      },
+      {
+        "title": "Chronologický seznam dokumentů",
+        "intro": "Evidence autorizovaných výstupů umožňuje zpětně určit, které dokumenty byly označeny a kdy.",
+        "paragraphs": [
+          "Autorizovaná osoba vede chronologický seznam dokumentů označených podle § 13 odst. 3. Povinnost se týká listinného i elektronického způsobu autorizace. Smyslem je dohledatelnost, nikoli pouze soupis faktur nebo klientů.",
+          "V praxi je vhodné propojit evidenci s jednoznačnou identifikací dokumentu, zakázky a příslušné verze. Konkrétní způsob evidence se řídí právními a komorovými pravidly; interní systém zaměstnavatele nenahrazuje povinnost, pokud není zajištěna její skutečná realizace.",
+          "Změna dokumentace může vytvořit nový odborný výstup. Nestačí spoléhat na to, že původní verze byla kdysi autorizována. Je nutné rozlišovat obsah, který osoba skutečně autorizovala, od následných neautorizovaných změn."
+        ],
+        "example": "Na jedné zakázce vznikne původní dokument a pozdější upravená verze. Autorizovaná osoba udržuje průkaznou evidenci označených výstupů tak, aby bylo možné určit, ke které verzi se její označení vztahuje.",
+        "key": "Eviduj chronologicky autorizované dokumenty, nikoli pouze obchodní zakázky.",
+        "ids": [
+          "C19"
+        ],
+        "check": {
+          "q": "Co patří do chronologického seznamu podle § 13 odst. 4?",
+          "a": [
+            "Dokumenty opatřené autorizačním razítkem nebo elektronickým autorizačním razítkem podle zákona.",
+            "Pouze vystavené faktury.",
+            "Výhradně zamítnutá stavební povolení."
+          ],
+          "correct": 0,
+          "why": "Evidence se vztahuje na autorizované odborné dokumenty."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "C12",
+        "q": "Autorizovaná osoba odpovídá za odbornou úroveň výkonu…",
+        "a": [
+          "veškerých odborných činností poskytovaných v souvislosti s udělenou autorizací, za porušení obecně závazných právních předpisů při výkonu takových činností a za porušení vnitřních předpisů Komory",
+          "pouze činností výslovně reklamovaných klientem",
+          "výhradně těch činností, za které nebyla sjednána odměna",
+          "pouze dodržování smluvní ceny bez odpovědnosti za odbornou úroveň"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Odborná odpovědnost zahrnuje vlastní autorizovanou činnost a dodržování předpisů. Právní opora: § 12 odst. 1 autorizačního zákona."
+      },
+      {
+        "id": "C13",
+        "q": "Autorizovaná osoba je povinna vykonávat činnosti, pro které jí byla udělena autorizace,…",
+        "a": [
+          "osobně, popř. ve spolupráci s dalšími autorizovanými osobami nebo ve spolupráci s jinými fyzickými osobami pracujícími pod jejím vedením",
+          "výhradně prostřednictvím osob bez jejího vedení",
+          "pouze formálním propůjčením autorizačního razítka",
+          "výhradně prostřednictvím zaměstnavatele bez osobní účasti"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Činnost je osobní, s možností řádně vedené spolupráce. Právní opora: § 12 odst. 2 autorizačního zákona."
+      },
+      {
+        "id": "C14",
+        "q": "K povinnostem autorizované osoby mimo jiné patří…",
+        "a": [
+          "další odborné vzdělávání a sledování informací nezbytných pro správný výkon své činnosti",
+          "ukončení odborného vzdělávání po udělení autorizace",
+          "výhradně vedení účetnictví všech klientů",
+          "povinnost pracovat pouze v pracovním poměru"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Další odborné vzdělávání je trvalou profesní povinností. Právní opora: § 12 odst. 5 autorizačního zákona."
+      },
+      {
+        "id": "C16",
+        "q": "Autorizovaná osoba je povinna…",
+        "a": [
+          "platit řádně a včas členské příspěvky",
+          "platit členské příspěvky pouze před zkouškou",
+          "neplatit žádné příspěvky po udělení autorizace",
+          "platit příspěvky pouze při podnikání, nikoli v zaměstnání"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Členské příspěvky se platí řádně a včas. Právní opora: § 12 odst. 7 autorizačního zákona."
+      },
+      {
+        "id": "C17",
+        "q": "Dokumenty související s výkonem činnosti autorizované osoby musí být opatřeny…",
+        "a": [
+          "vlastnoručním podpisem a otiskem autorizačního razítka nebo elektronickým autorizačním razítkem, které obsahuje kvalifikovaný elektronický podpis",
+          "pouze neověřenou kopií razítka bez podpisu",
+          "pouze číslem živnostenského oprávnění",
+          "výhradně razítkem zaměstnavatele"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Zákon rozlišuje listinné a elektronické označení dokumentů. Právní opora: § 13 odst. 3 autorizačního zákona."
+      },
+      {
+        "id": "C18",
+        "q": "Výlučné oprávnění k dodávání a odjímání autorizačních razítek i elektronických autorizačních razítek…",
+        "a": [
+          "je svěřeno Komorám",
+          "je svěřeno stavebním úřadům",
+          "je svěřeno zaměstnavatelům autorizovaných osob",
+          "je svěřeno živnostenským úřadům"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Razítka dodávají a odjímají Komory. Právní opora: § 13 odst.6 autorizačního zákona."
+      },
+      {
+        "id": "C20",
+        "q": "Dokumenty označené autorizovanou osobou otiskem autorizačního razítka a vlastnoručním podpisem nebo opatřeny elektronickým autorizačním razítkem s kvalifikovaným elektronickým podpisem…",
+        "a": [
+          "jsou pro úřední účely veřejnými listinami",
+          "nemají pro úřední účely žádnou zvláštní povahu",
+          "jsou veřejnými listinami pouze při ověření notářem",
+          "jsou vždy soukromými listinami bez výjimky"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Řádně označené dokumenty mají pro úřední účely povahu veřejných listin. Právní opora: § 13 odst. 5 autorizačního zákona."
+      },
+      {
+        "id": "C19",
+        "q": "Autorizovaná osoba je povinna vést chronologický seznam…",
+        "a": [
+          "dokumentů opatřených autorizačním razítkem a vlastnoručním podpisem nebo elektronickým autorizačním razítkem s kvalifikovaným elektronickým podpisem",
+          "pouze vystavených faktur",
+          "výhradně zamítnutých stavebních povolení",
+          "pouze seznamu všech zaměstnanců"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Chronologický seznam zahrnuje dokumenty označené zákonným způsobem. Právní opora: § 13 odst. 4 autorizačního zákona."
+      }
+    ]
+  },
+  {
+    "code": "C4",
+    "title": "Výkon povolání, pojištění a disciplína",
+    "subtitle": "Rozdíly mezi samostatnou činností a zaměstnáním, následky porušení povinností",
+    "minutes": 20,
+    "topic": "C",
+    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonu č. 360/1992 Sb., znění účinné k 1. 12. 2026. https://e-sbirka.gov.cz/sb/1992/360 ; https://www.ckait.cz/rozsah-oboru-a-specializaci. Před zkouškou ověř aktuální znění.",
+    "blocks": [
+      {
+        "title": "Nezávislost při výkonu svobodného povolání",
+        "intro": "Svobodný architekt a svobodný inženýr jsou zákonné formy výkonu povolání. Nejde o synonymum každé osoby pracující na vlastní účet.",
+        "paragraphs": [
+          "Podle § 15 vykonávají projektovou činnost a související odborné služby nezávisle, vlastním jménem, na vlastní odpovědnost a za odměnu. Nesmí vykonávat činnosti nebo zaměstnání ohrožující nezávislost jejich postavení.",
+          "Při společném výkonu povolání upravují vzájemné vztahy písemnou smlouvou. Společný výkon neodstraňuje osobní odpovědnost jednotlivých autorizovaných osob.",
+          "Autorizovaný technik nemá samostatné zákonné označení svobodný technik podle tohoto ustanovení. Je nutné rozlišovat formy výkonu činnosti podle § 14 a následujících ustanovení od samotného druhu autorizace."
+        ],
+        "example": "Dva svobodní inženýři se dohodnou na společném poskytování projektových služeb. Vzájemné vztahy upraví písemnou smlouvou. Každý nadále respektuje odborný rozsah oprávnění a pravidla odpovědnosti.",
+        "key": "Nezávislost, vlastní odpovědnost a při společném výkonu písemná smlouva.",
+        "ids": [
+          "C21",
+          "C22",
+          "C23"
+        ],
+        "check": {
+          "q": "Stačí při společném výkonu povolání svobodných inženýrů vždy ústní dohoda?",
+          "a": [
+            "Ne, vzájemné vztahy upraví písemnou smlouvou.",
+            "Ano, písemná smlouva je zakázána.",
+            "Ano, pokud se jejich obory shodují."
+          ],
+          "correct": 0,
+          "why": "§ 15a odst. 1 vyžaduje písemnou smlouvu."
+        }
+      },
+      {
+        "title": "Pojištění odpovědnosti: rozhoduje forma činnosti",
+        "intro": "Odborná chyba může způsobit škodu. Pojištění má pomoci pokrýt následky v rozsahu sjednaného krytí.",
+        "paragraphs": [
+          "Autorizovaná osoba uzavírá pojištění odpovědnosti nejpozději při zahájení výkonu činnosti a pojištění musí trvat po celou dobu jejího výkonu. Zákon stanoví výjimku pro činnost v pracovním, služebním, členském nebo obdobném poměru.",
+          "Výjimku je potřeba vztáhnout ke konkrétnímu způsobu výkonu. Když osoba vedle zaměstnání začne samostatně poskytovat autorizované služby, nelze automaticky přenést výjimku pro zaměstnaneckou činnost na samostatné zakázky.",
+          "Pojistná smlouva má své limity, výluky a podmínky. Pojištění nezbavuje osobu odborné odpovědnosti ani disciplinárních povinností. Doklad o pojištění podle § 16 odst. 1 se předkládá objednateli a na vyžádání Komoře."
+        ],
+        "example": "Autorizovaný technik působí výhradně v pracovním poměru a později začne samostatně nabízet autorizované odborné služby. Pro samostatný výkon musí vyřešit pojištění nejpozději při jeho zahájení, i když pro práci v zaměstnání platila zákonná výjimka.",
+        "key": "Samostatný výkon: pojištění nejpozději při zahájení a po celou dobu. Výjimka platí pro zákonem vymezený poměr.",
+        "ids": [
+          "C24"
+        ],
+        "check": {
+          "q": "Je autorizovaná osoba, která začne samostatně vykonávat autorizovanou činnost mimo zaměstnání, osvobozena od pojištění jen proto, že současně pracuje v pracovním poměru?",
+          "a": [
+            "Ne, pro samostatnou činnost se výjimka automaticky neuplatní.",
+            "Ano, pracovní poměr osvobozuje všechny další zakázky.",
+            "Ano, pojištění je povinné až po škodě."
+          ],
+          "correct": 0,
+          "why": "§ 16 odst. 1 váže výjimku na výkon činnosti v uvedeném poměru."
+        }
+      },
+      {
+        "title": "Disciplinární opatření a zánik oprávnění",
+        "intro": "Pozastavení a odejmutí autorizace nejsou totéž. První dočasně omezuje možnost vykonávat oprávnění, druhé je jeho odnětím.",
+        "paragraphs": [
+          "Při závažném nebo opětovném porušení povinností podle autorizačního zákona upravuje § 20 disciplinární opatření, nejde-li o trestný čin. Patří sem písemná důtka, pokuta do 300 000 Kč, pozastavení autorizace nejvýše na tři roky a odejmutí autorizace.",
+          "Odejmutí podle § 10 odst. 2 nemusí být pouze disciplinárním následkem. Zákon je stanoví také při omezení svéprávnosti, udělení autorizace na základě nesprávných nebo neúplných údajů nebo při písemném vzdání se autorizace.",
+          "Při řešení odborného pochybení je třeba oddělit disciplinární řízení Komory od případné občanskoprávní, pracovněprávní či trestní odpovědnosti. O konkrétním následku rozhoduje příslušný orgán na základě okolností a právních pravidel; automaticky nelze předjímat sankci."
+        ],
+        "example": "Autorizovaná osoba se rozhodne písemně vzdát autorizace. Komora ji odejme podle § 10 odst. 2, i když se osoba nedopustila disciplinárního provinění. Naproti tomu pozastavení uložené v disciplinárním řízení je časově omezené.",
+        "key": "Disciplinární stupnice: důtka, pokuta do 300 000 Kč, pozastavení do 3 let, odejmutí. Odejmutí může mít i nedisciplinární důvod.",
+        "ids": [
+          "C29",
+          "C30"
+        ],
+        "check": {
+          "q": "Je odejmutí autorizace možné i bez disciplinárního provinění?",
+          "a": [
+            "Ano, například při písemném vzdání se autorizace.",
+            "Ne, vždy musí předcházet disciplinární pokuta.",
+            "Ne, autorizace je vždy doživotní."
+          ],
+          "correct": 0,
+          "why": "§ 10 odst. 2 uvádí i důvody nesouvisející s disciplinárním proviněním."
+        },
+        "table": {
+          "headers": [
+            "Opatření podle § 20",
+            "Rozsah"
+          ],
+          "rows": [
+            [
+              "Písemná důtka",
+              "Písemné disciplinární opatření"
+            ],
+            [
+              "Pokuta",
+              "Do 300 000 Kč"
+            ],
+            [
+              "Pozastavení autorizace",
+              "Nejvýše 3 roky"
+            ],
+            [
+              "Odejmutí autorizace",
+              "Odnětí oprávnění"
+            ]
+          ],
+          "caption": "Přehled opatření, nikoli automatická posloupnost jejich ukládání."
+        }
+      }
+    ],
+    "exam": [
+      {
+        "id": "C21",
+        "q": "Svobodný architekt nebo svobodný inženýr vykonává…",
+        "a": [
+          "projektovou činnost a poskytuje související odborné služby nezávisle, vlastním jménem, na vlastní odpovědnost a za odměnu",
+          "výhradně jménem stavebního úřadu",
+          "výhradně bezplatně",
+          "výhradně na odpovědnost jiné osoby"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Svobodný architekt a inženýr jednají nezávisle, vlastním jménem, na vlastní odpovědnost a za odměnu. Právní opora: § 15 odst. 1 písm. a) autorizačního zákona."
+      },
+      {
+        "id": "C22",
+        "q": "Svobodný architekt nebo svobodný inženýr…",
+        "a": [
+          "nesmí vykonávat činnosti nebo zaměstnání, při nichž by ohrozil nezávislost svého postavení",
+          "musí přijmout každé zaměstnání bez ohledu na nezávislost",
+          "může se vzdát nezávislosti pouhou ústní dohodou",
+          "nesmí vykonávat žádnou další činnost bez výjimky"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Další činnost nesmí ohrozit nezávislost postavení. Právní opora: § 15 odst. 1 písm. b) autorizačního zákona."
+      },
+      {
+        "id": "C23",
+        "q": "Vykonávají-li svobodní architekti nebo svobodní inženýři povolání společně,…",
+        "a": [
+          "upraví si vzájemné vztahy písemnou smlouvou",
+          "stačí vždy ústní dohoda",
+          "nemusí upravovat vzájemné vztahy",
+          "upraví vztahy výhradně rozhodnutím stavebního úřadu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Společný výkon vyžaduje písemnou smlouvu. Právní opora: § 15a odst. 1 autorizačního zákona."
+      },
+      {
+        "id": "C24",
+        "q": "Při výkonu své činnosti je autorizovaná osoba povinna uzavřít pojištění z odpovědnosti za škody způsobené výkonem této činnosti…",
+        "a": [
+          "nejpozději při jejím započetí; to neplatí, vykonává-li autorizovaná osoba tuto činnost v pracovním, služebním, členském nebo jiném obdobném poměru",
+          "nejpozději rok po zahájení samostatné činnosti",
+          "až po první způsobené škodě",
+          "výhradně v pracovním poměru, nikoli při samostatném výkonu"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Pojištění musí být sjednáno nejpozději při zahájení samostatného výkonu; zákon vymezuje výjimku. Právní opora: § 16 odst. 1 autorizačního zákona."
+      },
+      {
+        "id": "C29",
+        "q": "Za závažné nebo opětovné porušení povinností autorizované osoby stanovené autorizačním zákonem, Komora autorizované osobě uloží některé z těchto disciplinárních opatření…",
+        "a": [
+          "písemnou důtku, pokutu až do výše 300 000 Kč, pozastavení autorizace na dobu nejvýše tří let, odejmutí autorizace",
+          "pouze ústní napomenutí bez dalších opatření",
+          "pokutu nejvýše 10 000 Kč bez možnosti pozastavení",
+          "pouze doživotní zákaz činnosti bez dalších možností"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "§ 20 stanoví čtyři opatření; pokuta nejvýše 300 000 Kč a pozastavení nejvýše tři roky. Právní opora: § 20 odst. 1 autorizačního zákona."
+      },
+      {
+        "id": "C30",
+        "q": "Komora odejme autorizaci tomu,…",
+        "a": [
+          "komu byla omezena svéprávnost, komu bylo Komorou uloženo disciplinární opatření odejmutí autorizace, komu byla udělena autorizace na podkladě nesprávných nebo neúplných údajů, kdo se písemně vzdá autorizace",
+          "kdo se přestěhuje do jiného kraje",
+          "kdo změní zaměstnavatele",
+          "kdo dočasně neprojektuje stavby"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Odejmutí má i nedisciplinární důvody, například písemné vzdání se. Právní opora: § 10 odst. 2 autorizačního zákona."
+      }
+    ]
   }
 ];
