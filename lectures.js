@@ -198,7 +198,8 @@ const lectureData = [
       }
     ],
     "topic": "A",
-    "code": "A1"
+    "code": "A1",
+    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář)."
   },
   {
     "title": "Drobné, jednoduché, vyhrazené a ostatní stavby",
@@ -454,7 +455,8 @@ const lectureData = [
       }
     ],
     "topic": "A",
-    "code": "A2"
+    "code": "A2",
+    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář)."
   },
   {
     "title": "Stavební pozemek, budova a bydlení",
@@ -518,7 +520,7 @@ const lectureData = [
         "title": "Budova, rodinný dům a počet podlaží",
         "intro": "Stavba je širší pojem než budova. U rodinného domu je navíc potřeba současně splnit několik podmínek.",
         "paragraphs": [
-          "Budova je podle § 13 nadzemní prostorově soustředěná stavba převážně uzavřená stěnami a střechou. Otevřený přístřešek může být stavbou, ale nesplňuje definici budovy pouze tím, že má střechu.",
+          "Budova je podle § 13 nadzemní prostorově soustředěná stavba, včetně její podzemní části, převážně uzavřená stěnami a střechou. Otevřený přístřešek může být stavbou, ale nesplňuje definici budovy pouze tím, že má střechu.",
           "Rodinný dům musí sloužit bydlení více než polovinou podlahové plochy, smí mít maximálně tři samostatné byty a nejvýše dvě nadzemní a jedno podzemní podlaží s podkrovím, nebo variantu třetího nadzemního podlaží ustoupeného alespoň o 2 m od vnějšího líce stěny orientované k uliční čáře. Jde o kritéria § 13 písm. c), ne o automatické povolení stavby.",
           "Zaměnit definici rodinného domu za pravidla územního plánu je častá chyba. I když stavba definici splní, místní regulace může její výšku či tvar omezit."
         ],
@@ -544,12 +546,12 @@ const lectureData = [
         "title": "Obytná místnost, přístupnost a zastavěná plocha",
         "intro": "V této části se naučíme nezaměňovat plochu místnosti, zastavěnou plochu objektu a požadavky na přístupnost.",
         "paragraphs": [
-          "Obytná místnost musí splňovat požadavky na bydlení a mít alespoň 8 m², pokud byt obsahuje více obytných místností. Tvoří-li byt jediná obytná místnost, činí minimum 16 m². Samotná výměra nezaručuje splnění ostatních požadavků, například na osvětlení, větrání nebo vytápění.",
+          "Obytná místnost musí splňovat požadavky na bydlení a mít alespoň 8 m², pokud byt obsahuje více obytných místností. Tvoří-li byt jediná obytná místnost, činí minimum 16 m². Samotná výměra nezaručuje splnění ostatních požadavků, například na osvětlení, větrání nebo vytápění. Kuchyň je obytnou místností, pokud má nejméně 12 m² a splní příslušné požadavky. Proto nelze osmimetrové minimum bez dalšího přenést na kuchyň.",
           "Přístupnost sleduje bezpečné samostatné užívání stavby i pozemku. Týká se nejen lidí na vozíku, ale také osob se smyslovým postižením, seniorů, těhotných žen a osob doprovázejících malé dítě. Přístupnost při užívání je také jedním ze základních požadavků na stavby podle § 145.",
-          "Zastavěnou plochu určuje půdorysný průmět vnějších obrysů nadzemních i podzemních podlaží. Zahrnuje lodžie a arkýře; u zastřešené části bez svislých obvodových konstrukcí vychází z průmětu střechy. Nejde o součet podlahových ploch jednotlivých podlaží. Překrývající se průměty se nepočítají opakovaně."
+          "Zastavěnou plochu určuje půdorysný průmět vnějších obrysů nadzemních i podzemních podlaží. Zahrnuje lodžie a arkýře; u zastřešené části bez svislých obvodových konstrukcí vychází z průmětu střechy. Nejde o součet podlahových ploch jednotlivých podlaží. Překrývající se průměty se nepočítají opakovaně. U poloodkrytého objektu se zastavěná plocha vymezuje obalovými čarami vnějšího líce svislých konstrukcí; u zastřešené části bez obvodových svislých konstrukcí průmětem střešní konstrukce. Podlahová plocha se naopak určuje podle vnitřních rozměrů prostorů; u šikmých stěn nebo stropu má § 13 písm. n) zvláštní pravidlo."
         ],
         "example": "Dvoupodlažní budova má obě podlaží o shodném vnějším obrysu 10 × 8 m a žádné přesahy ani větší podzemní část. Zastavěná plocha je 80 m², nikoli 160 m². V jednopokojovém bytě s jedinou obytnou místností o 12 m² není splněno minimum 16 m².",
-        "key": "Plochy mají různé definice; 8 m² ve vícepokojovém bytě, 16 m² u jediné obytné místnosti.",
+        "key": "Plochy mají různé definice; obecně 8 m², kuchyň nejméně 12 m², jediná obytná místnost bytu nejméně 16 m².",
         "ids": [
           "A21",
           "A22",
@@ -584,7 +586,7 @@ const lectureData = [
       },
       {
         "id": "A14",
-        "q": "Stavebním pozemkem se rozumí",
+        "q": "Stavebním pozemkem se rozumí…",
         "a": [
           "pozemek, jeho část nebo soubor pozemků vymezený a určený k zastavění",
           "jakýkoli pozemek ve vlastnictví stavebníka",
@@ -597,7 +599,7 @@ const lectureData = [
       },
       {
         "id": "A15",
-        "q": "Uliční čarou se rozumí",
+        "q": "Uliční čarou se rozumí…",
         "a": [
           "hranice mezi pozemky a veřejným prostranstvím",
           "hranice mezi stavbou a nezastavěnou částí pozemku",
@@ -610,7 +612,7 @@ const lectureData = [
       },
       {
         "id": "A16",
-        "q": "Stavební čarou se rozumí",
+        "q": "Stavební čarou se rozumí…",
         "a": [
           "rozhraní mezi stavbou a nezastavěnou částí pozemku, která určuje polohu hrany stavby ve výši rostlého nebo upraveného terénu",
           "hranice mezi soukromým pozemkem a veřejným prostranstvím",
@@ -623,7 +625,7 @@ const lectureData = [
       },
       {
         "id": "A17",
-        "q": "Stavební prolukou se rozumí",
+        "q": "Stavební prolukou se rozumí…",
         "a": [
           "nezastavěný prostor ve stávající souvislé zástavbě, včetně nezastavěného nároží, který je určen k zastavění",
           "každý nezastavěný pozemek mimo souvislou zástavbu",
@@ -675,7 +677,7 @@ const lectureData = [
       },
       {
         "id": "A21",
-        "q": "Přístupností se rozumí",
+        "q": "Přístupností se rozumí…",
         "a": [
           "vytváření podmínek pro samostatné a bezpečné využití pozemků a staveb osobami s omezenou schopností pohybu nebo orientace s cílem bezbariérového užívání",
           "zajištění příjezdu vozidel bez ohledu na potřeby osob",
@@ -759,7 +761,8 @@ const lectureData = [
         "block": 3
       }
     ],
-    "code": "A3"
+    "code": "A3",
+    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář)."
   },
   {
     "title": "Územní plánování a požadavky na výstavbu",
@@ -853,7 +856,7 @@ const lectureData = [
     "exam": [
       {
         "id": "A35",
-        "q": "Nejblíže nadřazenou územně plánovací dokumentací se pro regulační plán rozumí",
+        "q": "Nejblíže nadřazenou územně plánovací dokumentací se pro regulační plán rozumí…",
         "a": [
           "územní plán",
           "územní rozvojový plán",
@@ -866,7 +869,7 @@ const lectureData = [
       },
       {
         "id": "A36",
-        "q": "Nejblíže nadřazenou územně plánovací dokumentací se pro územní plán rozumí",
+        "q": "Nejblíže nadřazenou územně plánovací dokumentací se pro územní plán rozumí…",
         "a": [
           "zásady územního rozvoje",
           "regulační plán",
@@ -879,7 +882,7 @@ const lectureData = [
       },
       {
         "id": "A37",
-        "q": "Územně plánovací dokumentací je",
+        "q": "Územně plánovací dokumentací je…",
         "a": [
           "územní rozvojový plán, zásady územního rozvoje, územní plán a regulační plán",
           "pouze územní plán a územní studie",
@@ -918,7 +921,7 @@ const lectureData = [
       },
       {
         "id": "A40",
-        "q": "Požadavky na výstavbu se rozumí",
+        "q": "Požadavky na výstavbu se rozumí…",
         "a": [
           "požadavky na vymezování pozemků, požadavky na umisťování staveb a technické požadavky na stavby",
           "pouze technické požadavky na nosné konstrukce",
@@ -1006,7 +1009,8 @@ const lectureData = [
         "block": 2
       }
     ],
-    "code": "A4"
+    "code": "A4",
+    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář)."
   },
   {
     "title": "Účastníci výstavby a jejich odpovědnost",
@@ -1018,7 +1022,7 @@ const lectureData = [
         "title": "Stavebník, zhotovitel a stavební podnikatel",
         "intro": "Jedna stavba zahrnuje různé role. Zákonná odpovědnost se neurčuje pouze podle názvu pracovní pozice.",
         "paragraphs": [
-          "Stavebník je osoba, pro kterou se záměr připravuje či provádí v zákonem vymezeném postavení. Pojem zahrnuje také osobu žádající o povolení odstranění pro sebe nebo stavbu odstraňující.",
+          "Stavebník je v zákonném smyslu osoba, která žádá pro sebe o povolení záměru či odstranění, nebo osoba, která stavbu, zařízení či terénní úpravu sama provádí nebo odstraňuje, pokud nejde o stavebního podnikatele jednajícího v rámci podnikání. Stavebníkem tedy může být i osoba, která staví pro sebe svépomocí nebo odstraňuje objekt.",
           "Zhotovitelem je stavební podnikatel; při svépomocné výstavbě tuto roli plní stavebník. Stavební podnikatel musí mít oprávnění k příslušné podnikatelské činnosti. Živnostenské oprávnění firmy a osobní autorizace odborně odpovědné osoby jsou dvě odlišné věci.",
           "Stavebník zajišťuje splnění svých zákonných povinností, včetně potřebné dokumentace. Zhotovitel odpovídá za provádění a organizuje práci v rámci svých povinností. Stavbyvedoucí zajišťuje odborné vedení."
         ],
@@ -1150,7 +1154,7 @@ const lectureData = [
       },
       {
         "id": "A27",
-        "q": "Zhotovitelem se rozumí",
+        "q": "Zhotovitelem se rozumí…",
         "a": [
           "stavební podnikatel a v případě svépomocné formy výstavby se zhotovitelem rozumí stavebník",
           "výhradně osoba, která stavbu vlastní",
@@ -1163,7 +1167,7 @@ const lectureData = [
       },
       {
         "id": "A28",
-        "q": "Stavebním dozorem se rozumí",
+        "q": "Stavebním dozorem se rozumí…",
         "a": [
           "odborný dozor nad prováděním nebo odstraňováním stavby, zařízení anebo terénní úpravy svépomocí",
           "kontrola stavebním úřadem v průběhu správního řízení",
@@ -1189,7 +1193,7 @@ const lectureData = [
       },
       {
         "id": "A31",
-        "q": "Stavbyvedoucím se rozumí",
+        "q": "Stavbyvedoucím se rozumí…",
         "a": [
           "fyzická osoba oprávněná podle autorizačního zákona k odbornému vedení provádění nebo odstraňování stavby",
           "každý zaměstnanec stavebního podnikatele",
@@ -1202,7 +1206,7 @@ const lectureData = [
       },
       {
         "id": "A32",
-        "q": "Projektantem se rozumí",
+        "q": "Projektantem se rozumí…",
         "a": [
           "fyzická osoba oprávněná podle autorizačního zákona ke zpracování územně plánovací dokumentace, územní studie a projektové dokumentace",
           "každý absolvent stavební školy bez ohledu na oprávnění",
@@ -1215,7 +1219,7 @@ const lectureData = [
       },
       {
         "id": "A34",
-        "q": "Dozorem projektanta se rozumí",
+        "q": "Dozorem projektanta se rozumí…",
         "a": [
           "průběžný odborný dozor nad souladem realizace dokumentace pro provádění záměru s dokumentací o povolení záměru a nad prováděním záměru v souladu s dokumentací pro provedení záměru",
           "kontrola výhradně účetních dokladů",
@@ -1353,7 +1357,8 @@ const lectureData = [
         "block": 2
       }
     ],
-    "code": "A5"
+    "code": "A5",
+    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář)."
   },
   {
     "title": "Dokumentace, stavební deník a stavební úřady",
@@ -1657,7 +1662,8 @@ const lectureData = [
         "block": 2
       }
     ],
-    "code": "A6"
+    "code": "A6",
+    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář)."
   },
   {
     "title": "Povolení záměru a změny během realizace",
@@ -1915,7 +1921,8 @@ const lectureData = [
         "block": 3
       }
     ],
-    "code": "A7"
+    "code": "A7",
+    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář)."
   },
   {
     "title": "Kolaudace, užívání, odstranění a kontrola",
@@ -2200,6 +2207,7 @@ const lectureData = [
         "block": 3
       }
     ],
-    "code": "A8"
+    "code": "A8",
+    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář)."
   }
 ];
