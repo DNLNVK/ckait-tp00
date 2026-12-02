@@ -1,0 +1,11 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import vm from 'node:vm';
+const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const bank=JSON.parse(read('questions.json')),review=JSON.parse(read('reviewed-questions.json')),lectures=vm.runInNewContext(read('lectures.js')+';lectureData');
+const ids=new Set(bank.map(x=>x.id));assert.equal(ids.size,bank.length);assert.equal(Object.keys(review).length,bank.length);
+const answer=(a,i,label)=>{assert.ok(Array.isArray(a)&&a.length>=2,label);assert.ok(a.every(x=>typeof x==='string'&&x.trim()),label);assert.ok(Number.isInteger(i)&&i>=0&&i<a.length,label);assert.equal(new Set(a.map(x=>x.trim().toLowerCase())).size,a.length,label)};
+for(const c of bank){assert.ok(c.q.trim()&&c.a.trim(),c.id);const r=review[c.id];assert.ok(r&&[2,4].includes(r.options.length),c.id);answer(r.options,0,c.id)}
+const covered=new Set();let blocks=0,exams=0;
+for(const l of lectures){assert.ok(l.blocks.length&&l.exam.length,l.code);for(const b of l.blocks){blocks++;for(const id of b.ids){assert.ok(ids.has(id),id);covered.add(id)}answer(b.check.a,b.check.correct,l.code+' / '+b.title)}for(const e of l.exam){exams++;answer(e.a,e.correct,l.code+' / '+e.q);assert.ok(Number.isInteger(e.block)&&l.blocks[e.block],l.code+' missing block: '+e.q);if(e.id)assert.ok(ids.has(e.id),e.id)}}
+assert.equal(covered.size,ids.size);
+for(const p of ['app.js','learning.js','adaptive.js','exam.js','sw.js','lectures.js'])new vm.Script(read(p),{filename:p});
+console.log('PASS: '+bank.length+' questions, '+lectures.length+' chapters, '+blocks+' blocks, '+exams+' exam items; full ID coverage and JS syntax');

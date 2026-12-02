@@ -520,7 +520,8 @@ const lectureData = [
           "Pouze v rozpočtu stavby."
         ],
         "correct": 0,
-        "why": "Kategorie vycházejí ze zákona a jeho příloh."
+        "why": "Kategorie vycházejí ze zákona a jeho příloh.",
+        "block": 0
       },
       {
         "q": "Které záměry podle A79 nevyžadují povolení?",
