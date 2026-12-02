@@ -22,3 +22,5 @@ for(const [group,keys] of [[ledger.questions,bank.map(c=>c.id)],[ledger.chapters
 }
 console.log('Content review documentation: '+(total-pending)+' / '+total+' two-pass accepted');
 if(process.env.ACADEMY_RELEASE==='1')assert.equal(pending,0,'Academy 1.0 blocked: unfinished two-pass content review');
+
+const grade=vm.runInNewContext(read('exam.js')+';exGrade');for(let g=0;g<=20;g++)for(let s=0;s<=10;s++){const expected=g<=10||s<=5?0:g>=16&&s>=8?2:1;assert.equal(grade(g,s).overall,expected)}console.log('PASS: all 231 exam score combinations');
