@@ -9,14 +9,20 @@ function adApply(a,id,right,t=Date.now()){
  s[right?'right':'wrong']++;if(!right){s.streak=0;s.due=t}else if(!s.streak||t>=s.due){s.streak++;s.due=t+AD_INTERVALS[Math.min(s.streak-1,AD_INTERVALS.length-1)]*AD_DAY} s.last=t;
  let day=adDay(a,t);day.answers++;if(right)day.correct++;
 }
+function adLegalRevision(a){
+ if(a.legalRevision!=='2026-12-02'){
+  for(let id of ['A87','A91'])if(a.items[id]){a.items[id].streak=0;a.items[id].due=Date.now();}
+  a.legalRevision='2026-12-02';save();
+ }return a;
+}
 function adState(){
- if(profile.adaptive?.version===1&&profile.adaptive.items&&profile.adaptive.days)return profile.adaptive;
+ if(profile.adaptive?.version===1&&profile.adaptive.items&&profile.adaptive.days)return adLegalRevision(profile.adaptive);
  let a=adNew(),events=[];
  for(let h of profile.history||[]){if(h.revision!==2||!Array.isArray(h.ids)||!Array.isArray(h.wrong))continue;let t=Date.parse(h.date);for(let id of new Set(h.ids))if(!h.skipped?.includes(id))events.push({id,right:!h.wrong.includes(id),t})}
  // Older chapter results identify errors, not the exact deck/version. Do not invent correct answers.
  for(let h of profile.lectureResults||[]){let t=Date.parse(h.date);for(let e of h.errors||[])if(e.id)events.push({id:e.id,right:false,t})}
  events.sort((x,y)=>x.t-y.t);for(let e of events)adApply(a,e.id,e.right,e.t);
- profile.adaptive=a;save();return a;
+ profile.adaptive=a;return adLegalRevision(a);
 }
 function adRecord(id,right){if(!id)return;adApply(adState(),id,right);save()}
 function adCompleteChapter(i,wasMastered){if(!wasMastered){adDay(adState(),Date.now()).chapters++;save()}}
