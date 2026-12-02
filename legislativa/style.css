@@ -5,3 +5,5 @@
 .brand{display:flex;align-items:center;gap:10px}.build-logo{font-size:28px;font-weight:800;letter-spacing:-.7px}.build-logo span{color:#55ce80}@media(max-width:650px){.brand img{width:30px;height:30px}.build-logo{font-size:22px}}
 
 .paragraph-link{display:block;width:100%;text-align:left;border:0;background:transparent;font-weight:650;padding:9px 10px}.paragraph-link:hover,.paragraph-link[aria-expanded=true]{background:var(--soft)}#results article,#favorites article{padding:3px 0}#results article>div,#favorites article>div{padding:12px 10px}.page article{padding:14px 0;border-bottom:1px solid var(--line)}
+
+.import-panel{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:20px}.import-panel input{display:block;max-width:100%;margin:12px 0}.legal-text{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.75;padding:14px 0}
