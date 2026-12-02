@@ -425,7 +425,8 @@ const lectureData = [
           "Rozdíl se projevuje i v dokumentaci pro provádění stavby. A75 uvádí, že pro rodinný dům je potřeba dokumentace pro provádění stavby. U garáže popsané v A76 není povinná. Nemíchej dokumentaci pro povolení a dokumentaci pro provádění: první slouží k posouzení záměru, druhá k podrobnému provedení.",
           "Při skutečném zařazování garáže je nutné ověřit všechny zákonné podmínky, nikoli pouze vybrané rozměry ze zkušební otázky.",
           "Důležitý detail: garáže jsou z kategorie drobných staveb výslovně vyloučeny (příloha č. 1 odst. 2 písm. c). Nepoužívej tedy na garáž automaticky limit 40 m² platný pro některé jiné doplňkové objekty.",
-          "Nově patří mezi jednoduché stavby i bytové domy určené výlučně k bydlení: zastavěná plocha do 500 m², nejvýše čtyři nadzemní a jedno podzemní podlaží a výška do 9 m měřená dle vyhlášky 460/2021 Sb. Všechny podmínky musí být splněny současně. Označení jednoduchá stavba neznamená, že je přípustný projektant bez autorizace."
+          "Nově patří mezi jednoduché stavby i bytové domy určené výlučně k bydlení: zastavěná plocha do 500 m², nejvýše čtyři nadzemní a jedno podzemní podlaží a výška do 9 m měřená dle vyhlášky 460/2021 Sb. Všechny podmínky musí být splněny současně. Označení jednoduchá stavba neznamená, že je přípustný projektant bez autorizace.",
+          "Aktualizace ČKAIT 25. 11. 2026: A49: Ano, kromě jednoduchých staveb pro bydlení a rodinnou rekreaci a vodních děl; stavební nebo architektonické VŠ vzdělání, případně stavební maturita v oboru pozemních staveb a pět let praxe v projektování. A55: Ne; povinnost se týká jednoduchých bytových domů podle přílohy 2 odst. 1 písm. b), vyhrazených a ostatních staveb. Jde o zkušební podklad; rozhodné právní znění ještě ověřujeme."
         ],
         "example": "Dva stavebníci plánují garáž a rodinný dům. I když obě stavby patří mezi jednoduché, nelze jim automaticky předepsat stejný rozsah dokumentace ani stejné požadavky na jejího zpracovatele.",
         "key": "Jednoduchá stavba je kategorie, nikoli univerzální výjimka.",
@@ -457,7 +458,8 @@ const lectureData = [
         "paragraphs": [
           "Podle A53 zákon umožňuje u vymezených drobných a jednoduchých staveb svépomoc. Není to univerzální povolení k provádění jakékoli stavby bez odborné osoby.",
           "Stavební podnikatel musí podle A54 zajistit odborné vedení provádění nebo odstraňování stavby stavbyvedoucím. U staveb pro bydlení a jejich změn je podle A30 nutné zajistit stavbyvedoucího; pouhý stavební dozor při nástavbě rodinného domu nestačí.",
-          "Při svépomocném provádění zákonem vymezených staveb se zajišťuje stavební dozor, pokud stavebník není sám odborně způsobilý. U staveb pro bydlení a změn kulturních památek je nutné odborné vedení stavbyvedoucím. Zákon navíc ze svépomoci některé drobné a jednoduché stavby vylučuje (§ 159 odst. 2 a 3). Stavební dozor není totéž co stavbyvedoucí ani technický dozor stavebníka."
+          "Při svépomocném provádění zákonem vymezených staveb se zajišťuje stavební dozor, pokud stavebník není sám odborně způsobilý. U staveb pro bydlení a změn kulturních památek je nutné odborné vedení stavbyvedoucím. Zákon navíc ze svépomoci některé drobné a jednoduché stavby vylučuje (§ 159 odst. 2 a 3). Stavební dozor není totéž co stavbyvedoucí ani technický dozor stavebníka.",
+          "Aktualizace ČKAIT 25. 11. 2026: A53: Ne, vymezené drobné a jednoduché stavby lze provádět svépomocí s výjimkami zejména pro jednoduché bytové domy, stavby OZE a vodní díla. Jde o zkušební podklad; rozhodné právní znění ještě ověřujeme."
         ],
         "example": "Při svépomocném provádění nástavby rodinného domu není možné nahradit požadovaného stavbyvedoucího pouhým stavebním dozorem.",
         "key": "Svépomoc neznamená automaticky bez odborného vedení.",
@@ -639,27 +641,27 @@ const lectureData = [
         "id": "A49",
         "q": "Může dokumentaci některých jednoduchých staveb zpracovat jiná osoba než projektant?",
         "a": [
-          "Ano, pokud tato osoba má vysokoškolské vzdělání stavebního nebo architektonického směru anebo střední vzdělání stavebního směru s maturitní zkouškou a alespoň 3 roky praxe v projektování staveb",
+          "Ano, kromě jednoduchých staveb pro bydlení a rodinnou rekreaci a vodních děl; stavební nebo architektonické VŠ vzdělání, případně stavební maturita v oboru pozemních staveb a pět let praxe v projektování.",
           "Ne, každou dokumentaci musí zpracovat výhradně projektant.",
           "Ano, postačí libovolné vzdělání bez praxe.",
           "Ano, postačí vlastnictví pozemku."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Princip: Jednoduchá stavba je kategorie, nikoli univerzální výjimka. Právní opora: § 156 odst. 2 stavebního zákona a odst. 1 písm. c) přílohy č. 2 ke stavebnímu zákonu."
+        "why": "Studijní podklad ČKAIT, 3. vydání, str. 10. § 156 odst. 2 stavebního zákona. Účinnost konkrétní změny vyžaduje samostatnou kontrolu."
       },
       {
         "id": "A53",
         "q": "Může stavby, zařízení a terénní úpravy provádět a odstraňovat pouze stavební podnikatel?",
         "a": [
-          "Ne, drobné stavby a jednoduché stavby vymezené stavebním zákonem může provádět a odstraňovat svépomocí také stavebník",
+          "Ne, vymezené drobné a jednoduché stavby lze provádět svépomocí s výjimkami zejména pro jednoduché bytové domy, stavby OZE a vodní díla.",
           "Ano, bez výjimky.",
           "Ne, svépomocí lze provádět libovolnou stavbu.",
           "Ne, svépomoc je vyhrazena pouze vyhrazeným stavbám."
         ],
         "correct": 0,
         "block": 3,
-        "why": "Princip: Svépomoc neznamená automaticky bez odborného vedení. Právní opora: § 159 odst. 2 a 3 stavebního zákona a příloha č. 1 a 2 ke stavebnímu zákonu."
+        "why": "Studijní podklad ČKAIT, 3. vydání, str. 10. § 159 odst. 2 a 3 a přílohy 1 a 2 stavebního zákona. Účinnost konkrétní změny vyžaduje samostatnou kontrolu."
       },
       {
         "id": "A54",
@@ -704,7 +706,8 @@ const lectureData = [
         "paragraphs": [
           "Stavební pozemek je plocha určená k zastavění. Nemusí být totožný s parcelou katastru: může zahrnovat část parcely nebo několik pozemků. Katastr popisuje evidované nemovitosti; stavební zákon pracuje i s funkčním vymezením záměru.",
           "Staveniště je naopak místo, kde se realizují nebo odstraňují stavby, zařízení či terénní úpravy, případně probíhá údržba. Proto vzniká i při demolici. Jeho rozsah může podle § 9 zahrnovat též další potřebné plochy vymezené stavebním úřadem.",
-          "Rodinný dům nelze podle § 143 odst. 4 umístit mimo stavební pozemek. Výjimka pro zařízení staveniště a připojení na technickou infrastrukturu a komunikace není výjimkou pro samotný dům."
+          "Rodinný dům nelze podle § 143 odst. 4 umístit mimo stavební pozemek. Výjimka pro zařízení staveniště a připojení na technickou infrastrukturu a komunikace není výjimkou pro samotný dům.",
+          "Nový studijní klíč A45 uvádí navíc stavby pro parkování."
         ],
         "example": "Stavebník má dvě sousední parcely, které společně tvoří stavební pozemek. Na části jedné bude dům, na druhé zahrada. Při stavbě bude navíc potřebovat dočasný pracovní prostor; jeho využití musí být právně a organizačně vyřešeno. Samotné vlastnictví sousední parcely neznamená automaticky možnost rozšířit na ni staveniště.",
         "key": "Pozemek určuje prostor záměru, staveniště prostor provádění nebo odstraňování.",
@@ -980,13 +983,13 @@ const lectureData = [
         "id": "A45",
         "q": "Lze mimo stavební pozemek umístit i stavbu rodinného domu?",
         "a": [
-          "Ne, mimo stavební pozemek lze umístit jen stavby zařízení staveniště a připojení staveb na sítě technické infrastruktury a pozemní komunikace",
+          "Ne; mimo stavební pozemek lze umístit jen parkovací stavby, zařízení staveniště a napojení na infrastrukturu a komunikace.",
           "Ano, pokud je stavebník vlastníkem sousedního pozemku.",
           "Ano, pokud dům nepřesahuje dvě podlaží.",
           "Ano, pokud se jedná o jednoduchou stavbu."
         ],
         "correct": 0,
-        "why": "Pozemek určuje prostor záměru, staveniště prostor provádění nebo odstraňování. Právní opora: § 143 odst. 4 stavebního zákona.",
+        "why": "Studijní podklad ČKAIT, 3. vydání, str. 10. § 143 odst. 4 stavebního zákona. Účinnost konkrétní změny vyžaduje samostatnou kontrolu.",
         "block": 0
       },
       {
@@ -1016,7 +1019,8 @@ const lectureData = [
         "paragraphs": [
           "Čtyři druhy územně plánovací dokumentace jsou územní rozvojový plán, zásady územního rozvoje, územní plán a regulační plán. Jejich typická posloupnost jde od celostátního a krajského měřítka k obecnímu a detailnímu řešení.",
           "Bezprostředně nadřazený dokument regulačního plánu je územní plán. Pro územní plán jsou jím zásady územního rozvoje. Územní studie sice slouží jako plánovací podklad, není však jedním ze čtyř druhů územně plánovací dokumentace. Územní studii musí podle § 156 odst. 1 zpracovat projektant.",
-          "Územní plán zpravidla řeší funkční a prostorové uspořádání obce, regulační plán řeší vymezené území podrobněji. Při posuzování záměru je třeba zjistit, jaké dokumenty a regulativy pro místo skutečně platí."
+          "Územní plán zpravidla řeší funkční a prostorové uspořádání obce, regulační plán řeší vymezené území podrobněji. Při posuzování záměru je třeba zjistit, jaké dokumenty a regulativy pro místo skutečně platí.",
+          "Nové znění otázky ČKAIT se ptá na všechny nadřazené dokumentace, nikoli pouze na bezprostředně nadřazenou. Pro regulační plán jsou to ÚP, ZÚR a ÚRP; pro ÚP jsou to ZÚR a ÚRP."
         ],
         "example": "Obecní územní plán vymezí plochu bydlení. Regulační plán pro její konkrétní část může upřesnit polohu staveb, veřejných prostor a infrastruktury. Podrobný dokument musí respektovat nadřazené řešení.",
         "key": "ÚRP → ZÚR → ÚP → RP; územní studie není územně plánovací dokumentací.",
@@ -1046,7 +1050,8 @@ const lectureData = [
         "paragraphs": [
           "Stavební uzávěra dočasně omezuje nebo zakazuje stavební činnost ve vymezeném území v nezbytném rozsahu, aby výstavba nezmařila připravované řešení územního plánování. Není obecným zákazem jakékoliv stavební činnosti na neomezenou dobu.",
           "Plánovací smlouva vyjadřuje vzájemné závazky a součinnost při realizaci konkrétního záměru. Umožňuje předem dohodnout postup, například při řešení potřebné infrastruktury, ale není sama povolením stavby.",
-          "Rozlišuj tedy opatření, které omezuje určité činnosti v území, od smlouvy, která upravuje spolupráci účastníků."
+          "Rozlišuj tedy opatření, které omezuje určité činnosti v území, od smlouvy, která upravuje spolupráci účastníků.",
+          "Nový studijní klíč A38 zahrnuje i jiné rozhodnutí nebo opatření upravující využití území."
         ],
         "example": "Obec připravuje novou koncepci veřejné komunikace. Uzávěra může v potřebném rozsahu zabránit výstavbě, která by budoucí trasu zablokovala. Jinde může stavebník s obcí uzavřít plánovací smlouvu týkající se spolupráce na infrastruktuře.",
         "key": "Uzávěra omezuje stavební činnost; plánovací smlouva sjednává vzájemnou součinnost.",
@@ -1073,7 +1078,8 @@ const lectureData = [
           "Požadavky na výstavbu se týkají vymezování pozemků, umístění staveb a technického řešení. Vzájemný odstup musí mimo jiné umožnit údržbu. Není tedy správné mechanicky použít jedno číslo na všechny stavební situace.",
           "U změn dokončených staveb se požadavky podle § 137 odst. 4 uplatňují v rozsahu, v němž to nevylučují závažné územně technické či stavebně technické důvody nebo jiný veřejný zájem. Jde o posouzení konkrétní situace, nikoli paušální osvobození.",
           "Výjimka je možná jen tam, kde ji prováděcí předpis výslovně připouští a jsou splněny zákonné podmínky ochrany zdraví, bezpečnosti, životního prostředí a okolních pozemků a staveb. Praha, Brno a Ostrava mají zákonné zmocnění k vlastní úpravě podrobných požadavků v příslušném rozsahu.",
-          "Je-li výjimka potřebná k povolení záměru, žádost o ni se podle § 228 odst. 2 zahrnuje do žádosti o povolení záměru; nevydává se namísto povolení."
+          "Je-li výjimka potřebná k povolení záměru, žádost o ni se podle § 228 odst. 2 zahrnuje do žádosti o povolení záměru; nevydává se namísto povolení.",
+          "Pozor na časové znění: aktualizované otázky A41–A43 zahrnují ekonomickou přiměřenost, podmínky ochrany při výjimce a možnost vlastních pravidel Prahy a krajských měst. Starší výklad výše není potvrzením účinnosti nových ustanovení."
         ],
         "example": "Při úpravě starého objektu se zjistí, že některý současný parametr nelze bez zásadního stavebního zásahu dodržet. Projektant musí konkrétní důvod odborně posoudit a doložit; nelze jednoduše prohlásit, že pro rekonstrukce pravidla neplatí.",
         "key": "Výjimka není automatická. Rozhoduje přípustnost v konkrétním ustanovení a splnění podmínek.",
@@ -1101,28 +1107,28 @@ const lectureData = [
     "exam": [
       {
         "id": "A35",
-        "q": "Nejblíže nadřazenou územně plánovací dokumentací se pro regulační plán rozumí…",
+        "q": "Které druhy ÚPD jsou nadřazené regulačnímu plánu?",
         "a": [
-          "územní plán",
+          "územní plán, zásady územního rozvoje i územní rozvojový plán",
           "územní rozvojový plán",
           "zásady územního rozvoje",
           "územní studie"
         ],
         "correct": 0,
-        "why": "ÚRP → ZÚR → ÚP → RP; územní studie není územně plánovací dokumentací. Právní opora: § 12 písm. p) bod 1 stavebního zákona.",
+        "why": "Studijní podklad ČKAIT, 3. vydání, str. 9. § 12 písm. r) bod 1 stavebního zákona. Účinnost konkrétní změny vyžaduje samostatnou kontrolu.",
         "block": 0
       },
       {
         "id": "A36",
-        "q": "Nejblíže nadřazenou územně plánovací dokumentací se pro územní plán rozumí…",
+        "q": "Které druhy ÚPD jsou nadřazené územnímu plánu?",
         "a": [
-          "zásady územního rozvoje",
+          "zásady územního rozvoje a územní rozvojový plán",
           "regulační plán",
           "územní studie",
           "pasport stavby"
         ],
         "correct": 0,
-        "why": "ÚRP → ZÚR → ÚP → RP; územní studie není územně plánovací dokumentací. Právní opora: § 12 písm. p) bod 2 stavebního zákona.",
+        "why": "Studijní podklad ČKAIT, 3. vydání, str. 9. § 12 písm. r) bod 2 stavebního zákona. Účinnost konkrétní změny vyžaduje samostatnou kontrolu.",
         "block": 0
       },
       {
@@ -1142,13 +1148,13 @@ const lectureData = [
         "id": "A38",
         "q": "K čemu slouží územní opatření o stavební uzávěře?",
         "a": [
-          "k omezení nebo zakázání stavební činnosti v nezbytném rozsahu ve vymezeném území, pokud by mohla ztížit nebo znemožnit jeho budoucí využití podle připravované územně plánovací dokumentace",
+          "omezit či zakázat nezbytný rozsah výstavby ohrožující budoucí využití území podle připravované ÚPD nebo jiného rozhodnutí či opatření o jeho využití",
           "k trvalému zákazu jakékoli údržby všech staveb v obci",
           "k automatickému odnětí vlastnického práva",
           "k vydání kolaudačního rozhodnutí bez kontroly"
         ],
         "correct": 0,
-        "why": "Uzávěra omezuje stavební činnost; plánovací smlouva sjednává vzájemnou součinnost. Právní opora: § 123 odst. 1 stavebního zákona.",
+        "why": "Studijní podklad ČKAIT, 3. vydání, str. 9. § 123 odst. 1 stavebního zákona. Účinnost konkrétní změny vyžaduje samostatnou kontrolu.",
         "block": 1
       },
       {
@@ -1181,39 +1187,39 @@ const lectureData = [
         "id": "A41",
         "q": "Musí se požadavky na výstavbu uplatnit v celém rozsahu také na změny dokončených staveb?",
         "a": [
-          "nemusí, uplatní se jen v rozsahu, v jakém to závažné územně technické nebo stavebně technické důvody nebo jiný veřejný zájem nevylučují",
+          "Ne; zákonné výjimky zahrnují závažné technické důvody, jiný veřejný zájem nebo zjevnou ekonomickou nepřiměřenost přínosům.",
           "Ano, vždy bez výjimky.",
           "Ne, nikdy se na změny neuplatňují.",
           "Uplatní se výhradně na změny stavby ve vlastnictví státu."
         ],
         "correct": 0,
-        "why": "Výjimka není automatická. Rozhoduje přípustnost v konkrétním ustanovení a splnění podmínek. Právní opora: § 137 odst. 4 stavebního zákona.",
+        "why": "Studijní podklad ČKAIT, 3. vydání, str. 9. § 137 odst. 4 až 6 stavebního zákona. Účinnost konkrétní změny vyžaduje samostatnou kontrolu.",
         "block": 2
       },
       {
         "id": "A42",
         "q": "Lze povolit výjimky z požadavků na výstavbu?",
         "a": [
-          "Ano, výjimku lze povolit, avšak pouze z těch ustanovení prováděcího právního předpisu, ze kterých tento předpis povolení výjimky výslovně umožňuje",
+          "Ano, při zachování účelu požadavku a bez ohrožení bezpečnosti, zdraví, života osob či zvířat, prostředí a sousedních nemovitostí.",
           "Ano, z libovolného požadavku bez zákonného omezení.",
           "Ne, výjimky nelze povolit nikdy.",
           "Ano, pokud s výjimkou souhlasí pouze stavebník."
         ],
         "correct": 0,
-        "why": "Výjimka není automatická. Rozhoduje přípustnost v konkrétním ustanovení a splnění podmínek. Právní opora: § 138 stavebního zákona.",
+        "why": "Studijní podklad ČKAIT, 3. vydání, str. 9. § 138 odst. 1 stavebního zákona. Účinnost konkrétní změny vyžaduje samostatnou kontrolu.",
         "block": 2
       },
       {
         "id": "A43",
         "q": "Které územní samosprávné celky mohou vydat nařízení, v němž stanoví podrobné požadavky na výstavbu pro své území odlišně od celostátní vyhlášky?",
         "a": [
-          "pouze hlavní město Praha, statutární město Brno a statutární město Ostrava",
+          "Praha a krajská města",
           "všechny obce",
           "všechny kraje",
           "pouze hlavní město Praha"
         ],
         "correct": 0,
-        "why": "Výjimka není automatická. Rozhoduje přípustnost v konkrétním ustanovení a splnění podmínek. Právní opora: § 137 odst. 1, § 152 odst. 2 a § 333 odst. 3 stavebního zákona.",
+        "why": "Studijní podklad ČKAIT, 3. vydání, str. 10. § 333 odst. 3 a § 152 odst. 2 stavebního zákona. Účinnost konkrétní změny vyžaduje samostatnou kontrolu.",
         "block": 2
       },
       {
@@ -1269,7 +1275,8 @@ const lectureData = [
         "paragraphs": [
           "Stavebník je v zákonném smyslu osoba, která žádá pro sebe o povolení záměru či odstranění, nebo osoba, která stavbu, zařízení či terénní úpravu sama provádí nebo odstraňuje, pokud nejde o stavebního podnikatele jednajícího v rámci podnikání. Stavebníkem tedy může být i osoba, která staví pro sebe svépomocí nebo odstraňuje objekt.",
           "Zhotovitelem je stavební podnikatel; při svépomocné výstavbě tuto roli plní stavebník. Stavební podnikatel musí mít oprávnění k příslušné podnikatelské činnosti. Živnostenské oprávnění firmy a osobní autorizace odborně odpovědné osoby jsou dvě odlišné věci.",
-          "Stavebník zajišťuje splnění svých zákonných povinností, včetně potřebné dokumentace. Zhotovitel odpovídá za provádění a organizuje práci v rámci svých povinností. Stavbyvedoucí zajišťuje odborné vedení."
+          "Stavebník zajišťuje splnění svých zákonných povinností, včetně potřebné dokumentace. Zhotovitel odpovídá za provádění a organizuje práci v rámci svých povinností. Stavbyvedoucí zajišťuje odborné vedení.",
+          "Aktualizace ČKAIT 25. 11. 2026: A53: Ne, vymezené drobné a jednoduché stavby lze provádět svépomocí s výjimkami zejména pro jednoduché bytové domy, stavby OZE a vodní díla. Jde o zkušební podklad; rozhodné právní znění ještě ověřujeme."
         ],
         "example": "Investor objedná výstavbu haly u stavební firmy. Investor vystupuje jako stavebník, firma jako zhotovitel a určená autorizovaná fyzická osoba jako stavbyvedoucí. Nejde o tři názvy téže funkce.",
         "key": "Stavebník zajišťuje záměr, zhotovitel jej provádí, stavbyvedoucí odborně vede provádění.",
@@ -1330,7 +1337,8 @@ const lectureData = [
           "Mezi vybrané činnosti patří projektové činnosti v zákonném rozsahu, odborné vedení stavby a jejího odstraňování, ověřování příslušných výsledků zeměměřických činností ve výstavbě a výkon dozoru projektanta. Přesný rozsah a výjimky jsou uvedeny v § 155 až 157.",
           "Dokumentace pro odstranění stavby do tohoto rámce patří s výjimkami pro zákonem stanovené jednoduché stavby. U některých jednoduchých staveb smí příslušnou dokumentaci zpracovat i osoba s vymezenou kvalifikací bez autorizace. Tento režim nelze rozšířit na jakoukoli projektovou práci.",
           "Výkon vybraných činností bez požadovaného oprávnění může představovat přestupek. Samotná zkušenost s prováděním staveb nenahrazuje zákonné oprávnění.",
-          "U jednoduché stavby rodinného domu je projektant požadován. Totéž platí pro příklad stavební úpravy kostela prohlášeného za kulturní památku, při níž se zasahuje do nosné konstrukce. Pro jednoduchou garáž do 5 m výšky s jedním nadzemním podlažím a podsklepením nejvýše do 3 m se podle podkladu uplatní výjimka: dokumentaci pro povolení může zpracovat i osoba s příslušným vysokoškolským vzděláním nebo stavební maturitou a nejméně tříletou praxí v projektování."
+          "U jednoduché stavby rodinného domu je projektant požadován. Totéž platí pro příklad stavební úpravy kostela prohlášeného za kulturní památku, při níž se zasahuje do nosné konstrukce. Pro jednoduchou garáž do 5 m výšky s jedním nadzemním podlažím a podsklepením nejvýše do 3 m se podle podkladu uplatní výjimka: dokumentaci pro povolení může zpracovat i osoba s příslušným vysokoškolským vzděláním nebo stavební maturitou a nejméně tříletou praxí v projektování.",
+          "Aktualizace ČKAIT 25. 11. 2026: A49: Ano, kromě jednoduchých staveb pro bydlení a rodinnou rekreaci a vodních děl; stavební nebo architektonické VŠ vzdělání, případně stavební maturita v oboru pozemních staveb a pět let praxe v projektování. Jde o zkušební podklad; rozhodné právní znění ještě ověřujeme."
         ],
         "example": "Technik se stavebním vzděláním a praxí připravuje dokumentaci jednoduché garáže spadající do zákonné výjimky. To mu nedává právo automaticky zpracovat projekt rodinného domu nebo působit jako stavbyvedoucí bez příslušného oprávnění.",
         "key": "U vybrané činnosti ověř konkrétní zákonný rozsah, oprávnění a případnou výjimku.",
@@ -1659,7 +1667,8 @@ const lectureData = [
           "Dokumentace pro povolení vymezuje záměr v rozsahu potřebném pro jeho posouzení. Dokumentace pro provádění podrobněji řeší realizaci, konstrukce a technické vazby. U zákonem vymezených staveb musí stavebník tuto dokumentaci zajistit před zahájením prací.",
           "Rodinný dům vyžaduje dokumentaci pro provádění; u vymezené jednoduché garáže zákon tuto povinnost nestanoví. Ověřená povolovací dokumentace sama o sobě nenahrazuje povinnou prováděcí dokumentaci. U nepovinné dokumentace může být podrobnější technický podklad přesto užitečný.",
           "Prováděcí dokumentace nepodléhá schválení stavebním úřadem tak jako povolovací dokumentace. Nesmí však sloužit jako způsob, jak bez potřebného povolení změnit povolený záměr. U stavby musí být dostupné požadované podklady.",
-          "Zopakujme otázky A71 až A74: dokumentaci pro povolení rodinného domu i popsaného zásahu do nosné konstrukce kulturní památky zpracuje projektant. U zákonem vymezené jednoduché garáže se připouští i příslušně kvalifikovaná osoba. U drobné stavební úpravy bytu, která splňuje všechny podmínky vysvětlené v A2, se dokumentace pro povolení nezpracovává, protože povolení není potřeba."
+          "Zopakujme otázky A71 až A74: dokumentaci pro povolení rodinného domu i popsaného zásahu do nosné konstrukce kulturní památky zpracuje projektant. U zákonem vymezené jednoduché garáže se připouští i příslušně kvalifikovaná osoba. U drobné stavební úpravy bytu, která splňuje všechny podmínky vysvětlené v A2, se dokumentace pro povolení nezpracovává, protože povolení není potřeba.",
+          "Aktualizace ČKAIT 25. 11. 2026: A55: Ne; povinnost se týká jednoduchých bytových domů podle přílohy 2 odst. 1 písm. b), vyhrazených a ostatních staveb. Jde o zkušební podklad; rozhodné právní znění ještě ověřujeme."
         ],
         "example": "Rodinný dům má povolené základní rozměry a konstrukční řešení. Před realizací stavebník zajistí prováděcí dokumentaci obsahující potřebné podrobnosti. Pokud prováděcí návrh mění povolený rozsah domu, musí se samostatně vyřešit příslušný postup změny.",
         "key": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci.",
@@ -1750,13 +1759,13 @@ const lectureData = [
         "id": "A55",
         "q": "Je stavebník povinen před zahájením každé stavby, která podléhá povolení, zajistit vypracování dokumentace pro provádění stavby?",
         "a": [
-          "Ne, tuto povinnost nemá u některých jednoduchých staveb vymezených ve stavebním zákoně",
+          "Ne; povinnost se týká jednoduchých bytových domů podle přílohy 2 odst. 1 písm. b), vyhrazených a ostatních staveb.",
           "Ano, bez jakékoli výjimky.",
           "Ne, dokumentace pro provádění není povinná u žádné stavby.",
           "Ne, tuto dokumentaci je nutné zajistit až po dokončení."
         ],
         "correct": 0,
-        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 160 odst. 2 stavebního zákona a příloha č. 2 ke stavebnímu zákonu.",
+        "why": "Studijní podklad ČKAIT, 3. vydání, str. 10. § 160 odst. 2 písm. a) a § 157 odst. 1 písm. d) stavebního zákona. Účinnost konkrétní změny vyžaduje samostatnou kontrolu.",
         "block": 0
       },
       {

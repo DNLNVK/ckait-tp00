@@ -239,16 +239,16 @@
   },
   {
     "id": "A35",
-    "q": "Nejblíže nadřazenou územně plánovací dokumentací se pro regulační plán rozumí",
-    "a": "územní plán",
-    "src": "§ 12 písm. p) bod 1 stavebního zákona",
+    "q": "Které druhy ÚPD jsou nadřazené regulačnímu plánu?",
+    "a": "územní plán, zásady územního rozvoje i územní rozvojový plán",
+    "src": "§ 12 písm. r) bod 1 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A36",
-    "q": "Nejblíže nadřazenou územně plánovací dokumentací se pro územní plán rozumí",
-    "a": "zásady územního rozvoje",
-    "src": "§ 12 písm. p) bod 2 stavebního zákona",
+    "q": "Které druhy ÚPD jsou nadřazené územnímu plánu?",
+    "a": "zásady územního rozvoje a územní rozvojový plán",
+    "src": "§ 12 písm. r) bod 2 stavebního zákona",
     "topic": "A"
   },
   {
@@ -261,7 +261,7 @@
   {
     "id": "A38",
     "q": "K čemu slouží územní opatření o stavební uzávěře?",
-    "a": "k omezení nebo zakázání stavební činnosti v nezbytném rozsahu ve vymezeném území, pokud by mohla ztížit nebo znemožnit jeho budoucí využití podle připravované územně plánovací dokumentace",
+    "a": "omezit či zakázat nezbytný rozsah výstavby ohrožující budoucí využití území podle připravované ÚPD nebo jiného rozhodnutí či opatření o jeho využití",
     "src": "§ 123 odst. 1 stavebního zákona",
     "topic": "A"
   },
@@ -282,22 +282,22 @@
   {
     "id": "A41",
     "q": "Musí se požadavky na výstavbu uplatnit v celém rozsahu také na změny dokončených staveb?",
-    "a": "nemusí, uplatní se jen v rozsahu, v jakém to závažné územně technické nebo stavebně technické důvody nebo jiný veřejný zájem nevylučují",
-    "src": "§ 137 odst. 4 stavebního zákona",
+    "a": "Ne; zákonné výjimky zahrnují závažné technické důvody, jiný veřejný zájem nebo zjevnou ekonomickou nepřiměřenost přínosům.",
+    "src": "§ 137 odst. 4 až 6 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A42",
     "q": "Lze povolit výjimky z požadavků na výstavbu?",
-    "a": "Ano, výjimku lze povolit, avšak pouze z těch ustanovení prováděcího právního předpisu, ze kterých tento předpis povolení výjimky výslovně umožňuje",
-    "src": "§ 138 stavebního zákona",
+    "a": "Ano, při zachování účelu požadavku a bez ohrožení bezpečnosti, zdraví, života osob či zvířat, prostředí a sousedních nemovitostí.",
+    "src": "§ 138 odst. 1 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A43",
     "q": "Které územní samosprávné celky mohou vydat nařízení, v němž stanoví podrobné požadavky na výstavbu pro své území odlišně od celostátní vyhlášky?",
-    "a": "pouze hlavní město Praha, statutární město Brno a statutární město Ostrava",
-    "src": "§ 137 odst. 1, § 152 odst. 2 a § 333 odst. 3 stavebního zákona",
+    "a": "Praha a krajská města",
+    "src": "§ 333 odst. 3 a § 152 odst. 2 stavebního zákona",
     "topic": "A"
   },
   {
@@ -310,7 +310,7 @@
   {
     "id": "A45",
     "q": "Lze mimo stavební pozemek umístit i stavbu rodinného domu?",
-    "a": "Ne, mimo stavební pozemek lze umístit jen stavby zařízení staveniště a připojení staveb na sítě technické infrastruktury a pozemní komunikace",
+    "a": "Ne; mimo stavební pozemek lze umístit jen parkovací stavby, zařízení staveniště a napojení na infrastrukturu a komunikace.",
     "src": "§ 143 odst. 4 stavebního zákona",
     "topic": "A"
   },
@@ -338,8 +338,8 @@
   {
     "id": "A49",
     "q": "Může dokumentaci některých jednoduchých staveb zpracovat jiná osoba než projektant?",
-    "a": "Ano, pokud tato osoba má vysokoškolské vzdělání stavebního nebo architektonického směru anebo střední vzdělání stavebního směru s maturitní zkouškou a alespoň 3 roky praxe v projektování staveb",
-    "src": "§ 156 odst. 2 stavebního zákona a odst. 1 písm. c) přílohy č. 2 ke stavebnímu zákonu",
+    "a": "Ano, kromě jednoduchých staveb pro bydlení a rodinnou rekreaci a vodních děl; stavební nebo architektonické VŠ vzdělání, případně stavební maturita v oboru pozemních staveb a pět let praxe v projektování.",
+    "src": "§ 156 odst. 2 stavebního zákona",
     "topic": "A"
   },
   {
@@ -366,8 +366,8 @@
   {
     "id": "A53",
     "q": "Může stavby, zařízení a terénní úpravy provádět a odstraňovat pouze stavební podnikatel?",
-    "a": "Ne, drobné stavby a jednoduché stavby vymezené stavebním zákonem může provádět a odstraňovat svépomocí také stavebník",
-    "src": "§ 159 odst. 2 a 3 stavebního zákona a příloha č. 1 a 2 ke stavebnímu zákonu",
+    "a": "Ne, vymezené drobné a jednoduché stavby lze provádět svépomocí s výjimkami zejména pro jednoduché bytové domy, stavby OZE a vodní díla.",
+    "src": "§ 159 odst. 2 a 3 a přílohy 1 a 2 stavebního zákona",
     "topic": "A"
   },
   {
@@ -380,8 +380,8 @@
   {
     "id": "A55",
     "q": "Je stavebník povinen před zahájením každé stavby, která podléhá povolení, zajistit vypracování dokumentace pro provádění stavby?",
-    "a": "Ne, tuto povinnost nemá u některých jednoduchých staveb vymezených ve stavebním zákoně",
-    "src": "§ 160 odst. 2 stavebního zákona a příloha č. 2 ke stavebnímu zákonu",
+    "a": "Ne; povinnost se týká jednoduchých bytových domů podle přílohy 2 odst. 1 písm. b), vyhrazených a ostatních staveb.",
+    "src": "§ 160 odst. 2 písm. a) a § 157 odst. 1 písm. d) stavebního zákona",
     "topic": "A"
   },
   {

@@ -4,10 +4,10 @@ const legalReviewNotes={
     "checked": "2026-12-02",
     "effective": "2026-12-01",
     "reference": "§ 5 odst. 4 zákona č. 283/2021 Sb.",
-    "source": "https://e-sbirka.gov.cz/sb/2021/283?odkazId=215247737&predmetneDatum=2026-11-30",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283?odkazId=214785403",
     "exam": "Hlavní stavba určuje účel, druh stavby a příslušnost stavebního úřadu.",
     "law": "Znění označené e-Sbírkou jako účinné od 1. 12. 2026 vymezuje hlavní stavbu podle účelu výstavby souboru.",
-    "note": "Rozdíl mezi časovými zněními; další datum účinnosti této konkrétní změny ještě není ověřeno."
+    "note": "Rozdíl mezi časovými zněními; přesnou účinnost nové definice je třeba dále prověřit."
   }
 };
 const legalEdition='2026-11-25';

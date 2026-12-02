@@ -294,7 +294,8 @@
       "Ano, pokud je rodinný dům jednoduchou stavbou.",
       "Ano, pokud nástavba nepřesáhne jedno podlaží."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "A31": {
     "options": [
@@ -303,7 +304,8 @@
       "osoba oprávněná pouze ke zpracování rozpočtu",
       "osoba pověřená výhradně kontrolou nákladů stavebníka"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "A32": {
     "options": [
@@ -312,7 +314,8 @@
       "osoba pověřená výhradně řízením stavebních prací",
       "jakýkoli vlastník stavby"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "A33": {
     "options": [
@@ -321,7 +324,8 @@
       "výhradně autorizovaný projektant",
       "osoba, která pouze financuje stavbu"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "A34": {
     "options": [
@@ -330,25 +334,32 @@
       "správní kontrola stavebního úřadu",
       "výhradně kontrola bezpečnosti práce bez vazby na dokumentaci"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "A35": {
     "options": [
-      "územní plán",
+      "územní plán, zásady územního rozvoje i územní rozvojový plán",
       "územní rozvojový plán",
       "zásady územního rozvoje",
       "územní studie"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Které druhy ÚPD jsou nadřazené regulačnímu plánu?",
+    "sourceEdition": "2026-11-25",
+    "sourceCompared": "2026-11-25"
   },
   "A36": {
     "options": [
-      "zásady územního rozvoje",
+      "zásady územního rozvoje a územní rozvojový plán",
       "regulační plán",
       "územní studie",
       "pasport stavby"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Které druhy ÚPD jsou nadřazené územnímu plánu?",
+    "sourceEdition": "2026-11-25",
+    "sourceCompared": "2026-11-25"
   },
   "A37": {
     "options": [
@@ -357,16 +368,20 @@
       "pouze stavební povolení a regulační plán",
       "pouze územní rozvojový plán a pasport stavby"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "A38": {
     "options": [
-      "k omezení nebo zakázání stavební činnosti v nezbytném rozsahu ve vymezeném území, pokud by mohla ztížit nebo znemožnit jeho budoucí využití podle připravované územně plánovací dokumentace",
+      "omezit či zakázat nezbytný rozsah výstavby ohrožující budoucí využití území podle připravované ÚPD nebo jiného rozhodnutí či opatření o jeho využití",
       "k trvalému zákazu jakékoli údržby všech staveb v obci",
       "k automatickému odnětí vlastnického práva",
       "k vydání kolaudačního rozhodnutí bez kontroly"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "K čemu slouží územní opatření o stavební uzávěře?",
+    "sourceEdition": "2026-11-25",
+    "sourceCompared": "2026-11-25"
   },
   "A39": {
     "options": [
@@ -375,7 +390,8 @@
       "pouze jednostranné rozhodnutí stavebního úřadu",
       "výhradně stanovení ceny za projektovou dokumentaci"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "A40": {
     "options": [
@@ -384,34 +400,44 @@
       "pouze požadavky na vzhled fasád",
       "pouze požadavky na vymezování pozemků"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "A41": {
     "options": [
-      "nemusí, uplatní se jen v rozsahu, v jakém to závažné územně technické nebo stavebně technické důvody nebo jiný veřejný zájem nevylučují",
+      "Ne; zákonné výjimky zahrnují závažné technické důvody, jiný veřejný zájem nebo zjevnou ekonomickou nepřiměřenost přínosům.",
       "Ano, vždy bez výjimky.",
       "Ne, nikdy se na změny neuplatňují.",
       "Uplatní se výhradně na změny stavby ve vlastnictví státu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Musí se požadavky na výstavbu uplatnit v celém rozsahu také na změny dokončených staveb?",
+    "sourceEdition": "2026-11-25",
+    "sourceCompared": "2026-11-25"
   },
   "A42": {
     "options": [
-      "Ano, výjimku lze povolit, avšak pouze z těch ustanovení prováděcího právního předpisu, ze kterých tento předpis povolení výjimky výslovně umožňuje",
+      "Ano, při zachování účelu požadavku a bez ohrožení bezpečnosti, zdraví, života osob či zvířat, prostředí a sousedních nemovitostí.",
       "Ano, z libovolného požadavku bez zákonného omezení.",
       "Ne, výjimky nelze povolit nikdy.",
       "Ano, pokud s výjimkou souhlasí pouze stavebník."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Lze povolit výjimky z požadavků na výstavbu?",
+    "sourceEdition": "2026-11-25",
+    "sourceCompared": "2026-11-25"
   },
   "A43": {
     "options": [
-      "pouze hlavní město Praha, statutární město Brno a statutární město Ostrava",
+      "Praha a krajská města",
       "všechny obce",
       "všechny kraje",
       "pouze hlavní město Praha"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Které územní samosprávné celky mohou vydat nařízení, v němž stanoví podrobné požadavky na výstavbu pro své území odlišně od celostátní vyhlášky?",
+    "sourceEdition": "2026-11-25",
+    "sourceCompared": "2026-11-25"
   },
   "A44": {
     "options": [
@@ -420,46 +446,56 @@
       "musí být vždy alespoň 10 m",
       "musí být shodné u všech kategorií staveb"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "A45": {
     "options": [
-      "Ne, mimo stavební pozemek lze umístit jen stavby zařízení staveniště a připojení staveb na sítě technické infrastruktury a pozemní komunikace",
+      "Ne; mimo stavební pozemek lze umístit jen parkovací stavby, zařízení staveniště a napojení na infrastrukturu a komunikace.",
       "Ano, pokud je stavebník vlastníkem sousedního pozemku.",
       "Ano, pokud dům nepřesahuje dvě podlaží.",
       "Ano, pokud se jedná o jednoduchou stavbu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Lze mimo stavební pozemek umístit i stavbu rodinného domu?",
+    "sourceEdition": "2026-11-25",
+    "sourceCompared": "2026-11-25"
   },
   "A46": {
     "options": [
       "Ano",
       "Ne"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "A47": {
     "options": [
       "Ano",
       "Ne"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "A48": {
     "options": [
       "Ano",
       "Ne"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "A49": {
     "options": [
-      "Ano, pokud tato osoba má vysokoškolské vzdělání stavebního nebo architektonického směru anebo střední vzdělání stavebního směru s maturitní zkouškou a alespoň 3 roky praxe v projektování staveb",
+      "Ano, kromě jednoduchých staveb pro bydlení a rodinnou rekreaci a vodních děl; stavební nebo architektonické VŠ vzdělání, případně stavební maturita v oboru pozemních staveb a pět let praxe v projektování.",
       "Ne, každou dokumentaci musí zpracovat výhradně projektant.",
       "Ano, postačí libovolné vzdělání bez praxe.",
       "Ano, postačí vlastnictví pozemku."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Může dokumentaci některých jednoduchých staveb zpracovat jiná osoba než projektant?",
+    "sourceEdition": "2026-11-25",
+    "sourceCompared": "2026-11-25"
   },
   "A50": {
     "options": [
@@ -468,7 +504,8 @@
       "Ano, bez jakékoli výjimky.",
       "Ano, ale pouze u drobných staveb."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "A51": {
     "options": [
@@ -477,23 +514,28 @@
       "Ano, výhradně u staveb financovaných soukromě.",
       "Ano, pokud je technický dozor vykonáván za úplatu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "A52": {
     "options": [
       "Ano",
       "Ne"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "A53": {
     "options": [
-      "Ne, drobné stavby a jednoduché stavby vymezené stavebním zákonem může provádět a odstraňovat svépomocí také stavebník",
+      "Ne, vymezené drobné a jednoduché stavby lze provádět svépomocí s výjimkami zejména pro jednoduché bytové domy, stavby OZE a vodní díla.",
       "Ano, bez výjimky.",
       "Ne, svépomocí lze provádět libovolnou stavbu.",
       "Ne, svépomoc je vyhrazena pouze vyhrazeným stavbám."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Může stavby, zařízení a terénní úpravy provádět a odstraňovat pouze stavební podnikatel?",
+    "sourceEdition": "2026-11-25",
+    "sourceCompared": "2026-11-25"
   },
   "A54": {
     "options": [
@@ -502,16 +544,20 @@
       "Ne, odborné vedení zajišťuje vždy projektant.",
       "Ne, pokud se stavba nefinancuje z veřejných prostředků."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "A55": {
     "options": [
-      "Ne, tuto povinnost nemá u některých jednoduchých staveb vymezených ve stavebním zákoně",
+      "Ne; povinnost se týká jednoduchých bytových domů podle přílohy 2 odst. 1 písm. b), vyhrazených a ostatních staveb.",
       "Ano, bez jakékoli výjimky.",
       "Ne, dokumentace pro provádění není povinná u žádné stavby.",
       "Ne, tuto dokumentaci je nutné zajistit až po dokončení."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Je stavebník povinen před zahájením každé stavby, která podléhá povolení, zajistit vypracování dokumentace pro provádění stavby?",
+    "sourceEdition": "2026-11-25",
+    "sourceCompared": "2026-11-25"
   },
   "A56": {
     "q": "U kterých staveb musí stavebník podle § 161 odst. 3 vždy zajistit dozor projektanta?",
