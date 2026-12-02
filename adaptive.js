@@ -12,7 +12,7 @@ function adApply(a,id,right,t=Date.now()){
 function adState(){
  if(profile.adaptive?.version===1&&profile.adaptive.items&&profile.adaptive.days)return profile.adaptive;
  let a=adNew(),events=[];
- for(let h of profile.history||[]){if(h.revision!==2||!Array.isArray(h.ids)||!Array.isArray(h.wrong))continue;let t=Date.parse(h.date);for(let id of new Set(h.ids))events.push({id,right:!h.wrong.includes(id),t})}
+ for(let h of profile.history||[]){if(h.revision!==2||!Array.isArray(h.ids)||!Array.isArray(h.wrong))continue;let t=Date.parse(h.date);for(let id of new Set(h.ids))if(!h.skipped?.includes(id))events.push({id,right:!h.wrong.includes(id),t})}
  // Older chapter results identify errors, not the exact deck/version. Do not invent correct answers.
  for(let h of profile.lectureResults||[]){let t=Date.parse(h.date);for(let e of h.errors||[])if(e.id)events.push({id:e.id,right:false,t})}
  events.sort((x,y)=>x.t-y.t);for(let e of events)adApply(a,e.id,e.right,e.t);
