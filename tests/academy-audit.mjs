@@ -13,3 +13,12 @@ console.log('PASS: '+bank.length+' questions, '+lectures.length+' chapters, '+bl
 const notes=vm.runInNewContext(read('legal-review.js')+';legalReviewNotes');for(const [id,n] of Object.entries(notes)){assert.ok(ids.has(id));assert.equal(n.status,'difference');for(const k of ['exam','law','reference','checked','effective','source','note'])assert.ok(typeof n[k]==='string'&&n[k].trim());assert.ok(n.source.startsWith('https://e-sbirka.gov.cz/'));assert.ok(/^\d{4}-\d{2}-\d{2}$/.test(n.checked)&&/^\d{4}-\d{2}-\d{2}$/.test(n.effective))}console.log('PASS: legal review note schema');
 
 const fc=vm.runInNewContext(read('flashcards.js')+';({flashcardOverrides,flashcardContent})');for(const [id,v] of Object.entries(fc.flashcardOverrides)){assert.ok(ids.has(id),id);assert.ok(Array.isArray(v)&&v.length===2&&v.some(x=>typeof x==='string'&&x.trim()));assert.ok(v.every(x=>x===null||typeof x==='string'&&x.trim()))}for(const c of bank){const v=fc.flashcardContent(c,review[c.id]);assert.ok(v.front.trim()&&v.back.trim(),c.id)}assert.equal(fc.flashcardContent(bank.find(c=>c.id==='K5'),review.K5).front,'Jsou cenové údaje součástí obsahu katastru nemovitostí?');console.log('PASS: '+Object.keys(fc.flashcardOverrides).length+' independent flashcard overrides; all cards renderable');
+
+for(const c of bank){const v=fc.flashcardContent(c,review[c.id]);assert.ok(v.front.trim().endsWith('?'),c.id+' incomplete prompt');assert.ok(!/kter[ýáéou].*z (?:uveden|následuj)/i.test(v.front),c.id+' depends on options')}
+const ledger=JSON.parse(read('content-review.json'));assert.equal(ledger.schema,1);
+let pending=0,total=0;
+for(const [group,keys] of [[ledger.questions,bank.map(c=>c.id)],[ledger.chapters,lectures.map(c=>c.code)]]){
+ assert.equal(Object.keys(group).length,keys.length);for(const id of keys){total++;const row=group[id];assert.ok(row,id);for(const k of ['pass1','pass2']){const p=row[k];if(p===null)continue;assert.ok(['accepted','blocked'].includes(p.status),id);for(const field of ['document','locator','source','version','checked','findings'])assert.ok(typeof p[field]==='string'&&p[field].trim(),id+' '+field);assert.match(p.checked,/^\d{4}-\d{2}-\d{2}$/)}if(row.pass1?.status!=='accepted'||row.pass2?.status!=='accepted')pending++;if(row.pass2?.status==='accepted')assert.equal(row.pass1?.status,'accepted',id)}
+}
+console.log('Content review documentation: '+(total-pending)+' / '+total+' two-pass accepted');
+if(process.env.ACADEMY_RELEASE==='1')assert.equal(pending,0,'Academy 1.0 blocked: unfinished two-pass content review');
