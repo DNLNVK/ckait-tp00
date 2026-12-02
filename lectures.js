@@ -10096,7 +10096,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Katastrální definice budovy se liší od stavební; parcelní číslo musí mít vazbu na katastrální území. Právní opora: § 4 odst. 1 písm. c) katastrálního zákona."
+        "why": "Katastr obsahuje také cenové údaje (§ 4 odst. 1 písm. c) zákona č. 256/2013 Sb.). To neznamená, že údaje o dosažených cenách lze získat formou běžného nahlížení (§ 52 odst. 2). Zdroj: ČKAIT, 3. vydání, str. 45."
       },
       {
         "id": "K17",

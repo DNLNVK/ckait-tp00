@@ -1747,8 +1747,24 @@
       "pass2": null
     },
     "K5": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 45, K5",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=45",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Studijní klíč potvrzuje zahrnutí cenových údajů; kartička zachovává význam. Nesprávné možnosti popírají nebo bez opory omezují tento údaj."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 256/2013 Sb., katastrální zákon (e-Sbírka)",
+        "locator": "§ 4 odst. 1 písm. c)",
+        "source": "https://e-sbirka.gov.cz/sb/2013/256?odkazId=40055239",
+        "version": "účinné znění od 2025-10-01",
+        "checked": "2026-12-02",
+        "findings": "Zákon výslovně zahrnuje cenové údaje bez uvedených omezení na stát či číslo popisné; § 52 odst. 2 upravuje odlišný režim získávání cen. Výklad a testový klíč jsou v tomto bodě v souladu."
+      }
     },
     "K6": {
       "pass1": null,
@@ -1803,8 +1819,24 @@
       "pass2": null
     },
     "K19": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 46, K19",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=46",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Zkušební klíč i kartička zachovávají všechny tři výjimky z nahlížení; ostatní možnosti jsou běžné údaje katastru."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 256/2013 Sb., katastrální zákon (e-Sbírka)",
+        "locator": "§ 52 odst. 2",
+        "source": "https://e-sbirka.gov.cz/sb/2013/256?odkazId=40055239",
+        "version": "účinné znění od 2025-10-01",
+        "checked": "2026-12-02",
+        "findings": "§ 52 odst. 2 obsahuje přesně tři uvedené výjimky; § 4 odst. 1 a § 52 odst. 1 podporují odlišení běžných údajů. Kartička, testový klíč a vysvětlení jsou v souladu. Doplňková kontrola ČÚZK: https://cuzk.gov.cz/Je-dobre-vedet/Zivotni-situace/FAQ-PU.aspx"
+      }
     },
     "K20": {
       "pass1": null,
