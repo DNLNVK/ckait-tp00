@@ -1071,6 +1071,430 @@ const flashcardOverrides={
   "H42": [
     null,
     "Ano, cesta k ETA na základě EAD je v uvedeném režimu obecně dobrovolná."
+  ],
+  "I1": [
+    "Koho musí zaměstnavatel zahrnout do zajištění BOZP na svém pracovišti?",
+    null
+  ],
+  "I2": [
+    "Jaké povinnosti mají zaměstnavatelé, jejichž zaměstnanci pracují na společném pracovišti?",
+    null
+  ],
+  "I6": [
+    "Jakou součinnost musí zhotovitel poskytovat koordinátorovi BOZP?",
+    null
+  ],
+  "I7": [
+    "Jaká minimální podchodná výška musí být pod vystupujícími konstrukcemi nad komunikací v prostorech s pohybem osob?",
+    null
+  ],
+  "I8": [
+    "Jaká minimální výška souvislého oplocení staveniště v zastavěném území je uvedena v podkladu?",
+    null
+  ],
+  "I9": [
+    "Jak musí zhotovitel reagovat na změnu podmínek ohrožující bezpečnost práce?",
+    null
+  ],
+  "I10": [
+    "Kdy a jak se provádějí odborné prohlídky pracoviště?",
+    null
+  ],
+  "I11": [
+    "Do jaké výšky lze ručně skladovat sypké materiály v pytlích?",
+    null
+  ],
+  "I12": [
+    "Proč musí být při osamocené práci na rizikovém pracovišti zajištěna pravidla dorozumívání a účinný dohled?",
+    null
+  ],
+  "I13": [
+    "Při jakém rozdílu úrovní se na uvedených volných okrajích pracovišť a komunikací vyžaduje zábradlí, pokud není bezpečnost zajištěna jinak?",
+    null
+  ],
+  "I17": [
+    "Jaký nejvyšší sklon smí mít bezpečná komunikace pro přepravu zeminy kolečkem?",
+    null
+  ],
+  "I18": [
+    "Při jaké možné hloubce pádu musí být nechráněné otvory ve stěnách zabezpečeny, kromě otvorů s dolním okrajem nad 1,1 m nebo rozměry pod 0,30 × 0,75 m?",
+    null
+  ],
+  "I19": [
+    "Jak se dokládá únosnost podpěrných konstrukcí a bednění?",
+    null
+  ],
+  "I20": [
+    "Do jaké výšky odbedňovací konstrukce lze při odbedňování použít pouze žebřík, pokud se neodstraňují nosné části a stabilita žebříku není závislá na demontáži?",
+    null
+  ],
+  "I21": [
+    "Jaká výška nebo volná hloubka zakládá obecnou povinnost ochrany proti pádu podle NV č. 362/2005 Sb., mimo zvláštní situace nad vodou či nebezpečnými látkami?",
+    null
+  ],
+  "I22": [
+    "Jaká výška madla zábradlí se považuje za dostatečnou, pokud zvláštní předpis nestanoví jinak?",
+    null
+  ],
+  "I23": [
+    "Jak daleko od okraje se umisťuje zábrana na souvislé ploše se sklonem do 10°, pokud se tím nahrazuje ochrana přímo u okraje podle uvedeného předpisu?",
+    null
+  ],
+  "I24": [
+    "Jaký druh ochrany proti pádu má zaměstnavatel upřednostnit?",
+    null
+  ],
+  "I25": [
+    "Co musí zhotovitel zajistit ve vztahu ke stabilitě okolních staveb při bourání?",
+    null
+  ],
+  "I27": [
+    "Jak dlouho po lepení uvedených podlahových krytin musí pokračovat intenzivní větrání proti vzniku výbušné atmosféry?",
+    null
+  ],
+  "I28": [
+    "Pod jakou teplotou se poskytuje ochranný nápoj proti chladu na uvedených vnitřních nebo venkovních pracovištích?",
+    null
+  ],
+  "I29": [
+    "Na jakou míru se musí při uvedené mimořádné expozici chemické látce či směsi snížit koncentrace?",
+    null
+  ],
+  "I30": [
+    "Čí bezpečnost musí fyzická osoba zajistit na svém pracovišti, aby se nedopustila uvedeného přestupku?",
+    null
+  ],
+  "I31": [
+    "Jaké opomenutí povinnosti zhotovitele vůči koordinátorovi BOZP je přestupkem?",
+    null
+  ],
+  "I32": [
+    "Které orgány vykonávají státní správu bezpečnosti provozu vyhrazených technických zařízení?",
+    null
+  ],
+  "I34": [
+    "Co je vyhrazené technické zařízení podle zákona č. 250/2021 Sb.?",
+    null
+  ],
+  "I35": [
+    "Co je revize vyhrazeného technického zařízení podle zákona č. 250/2021 Sb.?",
+    null
+  ],
+  "I36": [
+    "Při jaké zjevně překročené výši škody na majetku se podle podkladu bezodkladně hlásí havárie související s vyhrazeným technickým zařízením oblastnímu inspektorátu?",
+    null
+  ],
+  "I38": [
+    "Které druhy elektrických zařízení se považují za vyhrazené?",
+    null
+  ],
+  "I39": [
+    "Kdo určuje osobu odpovědnou za provoz vyhrazeného plynového zařízení a za co přitom odpovídá?",
+    null
+  ],
+  "I40": [
+    "Které druhy tlakových zařízení patří mezi vyhrazená technická zařízení?",
+    null
+  ],
+  "I41": [
+    "Která zdvihací zařízení patří podle studijního podkladu do I. třídy?",
+    null
+  ],
+  "J1": [
+    "Co je požární bezpečnost staveb podle ČSN 73 0802?",
+    null
+  ],
+  "J3": [
+    "Čím je charakterizována požární bezpečnost stavebního objektu podle ČSN 73 0802?",
+    null
+  ],
+  "J4": [
+    "Jaká je základní jednotka šířky únikové cesty podle ČSN 73 0802?",
+    null
+  ],
+  "J6": [
+    "Kdy se prostor posuzuje jako shromažďovací podle ČSN 73 0831?",
+    null
+  ],
+  "J7": [
+    "U kterých staveb vykonává Ministerstvo vnitra státní požární dozor podle § 31 odst. 1 písm. b) a c)?",
+    null
+  ],
+  "J8": [
+    "Co je úniková cesta podle ČSN 73 0802?",
+    null
+  ],
+  "J9": [
+    "Podle čeho se z hlediska požární ochrany postupuje při změnách dokončených staveb, užívání nebo údržbě?",
+    null
+  ],
+  "J10": [
+    "Jaká požární odolnost se požaduje u požárně dělicích a nosných konstrukcí staveb se třemi a více nadzemními podlažími podle uvedené vyhlášky?",
+    null
+  ],
+  "J11": [
+    "Jakou minimální třídu reakce na oheň musí mít nášlapná vrstva podlahy chráněné únikové cesty?",
+    null
+  ],
+  "J12": [
+    "Co je normativní požadavek podle vyhlášky o požární prevenci?",
+    null
+  ],
+  "J13": [
+    "Která ze vzdáleností se použije pro vymezení požárně nebezpečného prostoru po porovnání odstupové a bezpečnostní vzdálenosti?",
+    null
+  ],
+  "J15": [
+    "Jakým vybavením musí být podle vyhlášky č. 23/2008 Sb. opatřen rodinný dům a každý byt v rodinném a bytovém domě?",
+    null
+  ],
+  "J16": [
+    "U čeho dalšího musí být podle vyhlášky č. 23/2008 Sb. vymezen požárně nebezpečný prostor?",
+    null
+  ],
+  "J17": [
+    "Čím musí být vybaveny požární úseky s vnitřním shromažďovacím prostorem a navazující únikové cesty?",
+    null
+  ],
+  "J18": [
+    "Jaká třída reakce na oheň se požaduje pro povrchové úpravy stěn, stropů a podhledů vnitřního shromažďovacího prostoru?",
+    null
+  ],
+  "J19": [
+    "Na jaké technické podmínky požární ochrany se dbá při umisťování a návrhu stavby podle uvedené vyhlášky?",
+    null
+  ],
+  "J20": [
+    "Jaké další technické podmínky požární ochrany se podle druhu stavby uplatňují při návrhu?",
+    null
+  ],
+  "J21": [
+    "Jakou klasifikaci musí mít střešní plášť v požárně nebezpečném prostoru?",
+    null
+  ],
+  "J22": [
+    "Jaké dveře se nesmějí použít na únikové cestě ve vyjmenovaných školských stavbách a stavbách s dětskou skupinou podle vyhlášky č. 23/2008 Sb.?",
+    null
+  ],
+  "J23": [
+    "Co je požární nebezpečí podle vyhlášky o požární prevenci?",
+    null
+  ],
+  "J24": [
+    "Podle čeho se projektují požárně bezpečnostní zařízení?",
+    null
+  ],
+  "J25": [
+    "Kdo koordinuje funkce vzájemně se ovlivňujících požárně bezpečnostních zařízení při projektování?",
+    null
+  ],
+  "J26": [
+    "Jakou minimální třídu reakce na oheň musí mít výrobky tvořící systém ochrany před bleskem podle podkladu?",
+    null
+  ],
+  "J27": [
+    "Kde musí být umístěna nízkotlaká plynová kotelna ve stavbě vysoké alespoň 45 m?",
+    null
+  ],
+  "J28": [
+    "Která stavba nebo prostor musí být podle studijního podkladu vybaven nouzovým osvětlením?",
+    null
+  ],
+  "J29": [
+    "Čím musí být vybaveno ubytovací zařízení s projektovanou kapacitou nad 75 osob?",
+    null
+  ],
+  "J30": [
+    "Co musí být navrženo na každém podlaží ubytovacího zařízení s nejméně třemi NP a kapacitou alespoň 20 osob?",
+    null
+  ],
+  "J31": [
+    "Jaké požadavky platí pro požárně dělicí a nosné konstrukce zdravotnických a sociálních zařízení?",
+    null
+  ],
+  "J32": [
+    "Jaké vybavení se vyžaduje v servisu nebo opravně také pro vozidla na plynná paliva?",
+    null
+  ],
+  "J33": [
+    "Jak se navrhuje nosná konstrukce střechy nad shromažďovacím prostorem do 2500 osob a konstrukce zajišťující stabilitu stavby?",
+    null
+  ],
+  "J34": [
+    "Jaké požárně bezpečnostní vybavení se vyžaduje ve stavbě s vnitřním shromažďovacím prostorem typu VP2 a VP3?",
+    null
+  ],
+  "J35": [
+    "Jak musí být navržena dřevěná vyhlídková věž bez obvodových stěn?",
+    null
+  ],
+  "J36": [
+    "Čím se vybavuje požární úsek garáže se zakladači, kde není umožněn rychlý a účinný zásah?",
+    null
+  ],
+  "J37": [
+    "Jak se únikové cesty dělí podle stupně ochrany osob?",
+    null
+  ],
+  "J38": [
+    "Co je chráněná úniková cesta podle ČSN 73 0802?",
+    null
+  ],
+  "J39": [
+    "Na které typy se člení chráněné únikové cesty?",
+    null
+  ],
+  "J40": [
+    "Který předpis stanoví obsah a rozsah požárně bezpečnostního řešení?",
+    null
+  ],
+  "J42": [
+    "Pro které kategorie staveb se zpracovává požárně bezpečnostní řešení?",
+    null
+  ],
+  "J43": [
+    "Na které kategorie se člení stavby z hlediska požární bezpečnosti a ochrany obyvatelstva?",
+    null
+  ],
+  "J44": [
+    "Kdo je nadřízeným orgánem pro přezkum uvedeného závazného stanoviska HZS kraje u stavby kategorie II?",
+    null
+  ],
+  "J45": [
+    "Kdo je nadřízeným orgánem pro přezkum uvedeného závazného stanoviska HZS kraje u stavby kategorie III?",
+    null
+  ],
+  "J46": [
+    "Který předpis stanovuje kritéria a charakteristiky pro kategorizaci staveb z hlediska požární bezpečnosti?",
+    null
+  ],
+  "J47": [
+    "Co je třída využití pro účely požární kategorizace staveb?",
+    null
+  ],
+  "J48": [
+    "Jak se vymezuje výška stavby, která není budovou, podle vyhlášky č. 460/2021 Sb.?",
+    null
+  ],
+  "J49": [
+    "Která je nejvyšší třída využití podle vyhlášky č. 460/2021 Sb.?",
+    null
+  ],
+  "J50": [
+    "Podle čeho je stavba zařazena do příslušné požární kategorie podle vyhlášky č. 460/2021 Sb.?",
+    null
+  ],
+  "L3": [
+    "Kdo je vlastníkem místní komunikace?",
+    null
+  ],
+  "L5": [
+    "Co je místní komunikace?",
+    null
+  ],
+  "L6": [
+    "Co je účelová komunikace?",
+    null
+  ],
+  "L16": [
+    "Jaké komunikace patří mezi místní komunikace IV. třídy?",
+    null
+  ],
+  "L21": [
+    "Který stavební úřad je příslušný pro místní a veřejně přístupné účelové komunikace podle studijního klíče?",
+    null
+  ],
+  "L43": [
+    "Co lze připojit přes odpočívku k dálnici nebo uvedeným silnicím a místním komunikacím?",
+    null
+  ],
+  "L44": [
+    "Za jakých podmínek se vymezuje výsadbový pás v nových nebo celkově upravovaných uličních prostranstvích?",
+    null
+  ],
+  "L45": [
+    "Co je veřejné parkoviště?",
+    null
+  ],
+  "M12": [
+    "Kdo zajišťuje zásobování stavby vodou a zneškodňování odpadních vod, pokud to vyžaduje její charakter a účel?",
+    null
+  ],
+  "M18": [
+    "Za jakých podmínek musí vlastník či provozovatel veřejného vodovodu nebo kanalizace umožnit připojení stavby?",
+    null
+  ],
+  "M19": [
+    "Za jakých podmínek lze v ochranném pásmu vodovodu provádět zemní práce, stavby a činnosti omezující přístup k řadu?",
+    null
+  ],
+  "N2": [
+    "Jak vzniká právo vstupu na cizí pozemek pro geologické práce spojené se zásahem do něj?",
+    null
+  ],
+  "N3": [
+    "Co musí organizace po ukončení geologických prací udělat s dotčenými pozemky?",
+    null
+  ],
+  "N17": [
+    "Který předpis stanoví podmínky projektování a umisťování staveb určených k výrobě, zpracování a skladování výbušnin?",
+    null
+  ],
+  "N18": [
+    "Co se podle báňských právních předpisů považuje za podzemní dílo?",
+    null
+  ],
+  "N20": [
+    "Co slouží jako podklad pro projekt podzemního díla?",
+    null
+  ],
+  "N21": [
+    "Za jakých podmínek je dovoleno vedení podzemního díla?",
+    null
+  ],
+  "O26": [
+    "Co se označuje jako stavba pro energetickou bezpečnost?",
+    null
+  ],
+  "P1": [
+    "Co je zajišťování sítě elektronických komunikací?",
+    null
+  ],
+  "P9": [
+    "Za jakých podmínek lze v ochranném pásmu podzemního komunikačního vedení vykonávat činnosti znemožňující přístup k vedení?",
+    null
+  ],
+  "P10": [
+    "Jakou povinnost má podnikatel zajišťující výstavbu a provoz podzemního komunikačního vedení?",
+    null
+  ],
+  "P11": [
+    "Co je nadzemní komunikační vedení?",
+    null
+  ],
+  "P12": [
+    "Co je podzemní komunikační vedení?",
+    null
+  ],
+  "P13": [
+    "Kdo hradí náklady na vynucenou překládku veřejné komunikační sítě?",
+    null
+  ],
+  "P23": [
+    "Co je přípolož podle zákona č. 416/2009 Sb.?",
+    null
+  ],
+  "R1": [
+    "Co je energetická náročnost budovy?",
+    null
+  ],
+  "R2": [
+    "Co je průkaz energetické náročnosti budovy?",
+    null
+  ],
+  "R3": [
+    "Co je energetický audit?",
+    null
   ]
 };
 function flashcardContent(c,r){const v=flashcardOverrides[c.id];return {front:v?.[0]||r?.q||c.q,back:v?.[1]||r?.options?.[0]||c.a,adapted:!!v}}
