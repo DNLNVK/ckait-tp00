@@ -9,22 +9,22 @@ const lectureData = [
         "intro": "Nejdřív si ujasníme, co vlastně stavební zákon posuzuje. Záměr je zastřešující pojem, pod který patří nejen samotná výstavba, ale i další činnosti a změny v území.",
         "paragraphs": [
           "Představ si, že vlastník chce na svém pozemku postavit rodinný dům, připojit jej na infrastrukturu a změnit hranice parcel. Neřeší pouze jednotlivé stavební objekty. Řeší celkový záměr, který může zahrnovat více dílčích kroků.",
-          "Podle § 4 odst. 1 může být záměrem stavba, soubor staveb, zařízení, údržba dokončené stavby, změna využití území, dělení nebo scelování pozemků i stanovení ochranného pásma. Proto záměr nemusí vždy znamenat, že vznikne nová budova."
+          "Aktualizovaný podklad ČKAIT již v definici záměru samostatně neuvádí dělení ani scelování pozemků. Tyto úkony mají vlastní právní režim. Záměr zahrnuje stavby, zařízení, údržbu, změnu využití území a ochranná pásma."
         ],
-        "example": "Rozdělení jednoho pozemku na dva je záměrem, i když se na něm v daném okamžiku nic nestaví.",
+        "example": "Změna využití území může být záměrem i bez nové budovy.",
         "key": "Každá stavba je záměrem, ale ne každý záměr je stavbou.",
         "ids": [
           "A1"
         ],
         "check": {
-          "q": "Je dělení pozemku záměrem, i když nevznikne nová stavba?",
+          "q": "Uvádí nové vydání dělení pozemků výslovně v definici záměru?",
           "a": [
-            "Ano, dělení pozemků patří mezi záměry.",
-            "Ne, záměr musí vždy zahrnovat stavební práce.",
-            "Pouze pokud je současně povolen rodinný dům."
+            "Ano.",
+            "Ne.",
+            "Jen u rodinného domu."
           ],
-          "correct": 0,
-          "why": "Záměr je širší právní pojem. Dělení pozemků je v definici výslovně uvedeno."
+          "correct": 1,
+          "why": "Dělení pozemků již není v této definici samostatně uvedeno."
         },
         "sourceNotes": []
       },
@@ -60,7 +60,7 @@ const lectureData = [
         "intro": "Nyní už víme, co stavba je. Další krok je rozlišit její právní kategorii a její vztah k ostatním objektům.",
         "paragraphs": [
           "Zákon rozlišuje čtyři kategorie: drobné, jednoduché, vyhrazené a ostatní stavby. Podrobně se jim budeme věnovat v další kapitole. Dočasnost není pátá kategorie; vyjadřuje časové omezení trvání stavby, které předem stanoví stavební úřad.",
-          "Soubor staveb tvoří vzájemně související stavby realizované v rámci jednoho záměru na souvislém území nebo za společným účelem. Hlavní stavba určuje účel výstavby souboru. Vedlejší objekty tento účel doplňují.",
+          "Soubor může zahrnovat vzájemně související stavby v jednom či více záměrech nebo etapách. Hlavní stavba určuje účel výstavby, druh stavby a příslušnost stavebního úřadu.",
           "Hlavní stavba nemusí být nutně nejdražší či největší. Rozhoduje její význam pro účel celého souboru."
         ],
         "example": "U nového provozního areálu může být hlavní stavbou výrobní hala a její funkci doplňují přípojky, vrátnice a zpevněné plochy. Konkrétní zařazení závisí na záměru.",
@@ -77,10 +77,10 @@ const lectureData = [
           "a": [
             "Podle největší zastavěné plochy.",
             "Podle nejvyšší ceny.",
-            "Podle toho, která stavba určuje účel výstavby souboru."
+            "Podle účelu výstavby, druhu stavby a příslušnosti úřadu."
           ],
           "correct": 2,
-          "why": "Účel souboru je rozhodující, nikoli cena ani rozměry."
+          "why": "Rozhodující jsou tyto charakteristiky, nikoli cena nebo velikost."
         },
         "sourceNotes": []
       },
@@ -89,7 +89,7 @@ const lectureData = [
         "intro": "Stavební právo se netýká pouze novostaveb. Stejně důležité je rozlišit, co se děje s již existujícím objektem.",
         "paragraphs": [
           "Podle okolností zahrnuje pojem stavba také její část nebo změnu dokončené stavby. Pro pochopení otázky A12 je důležité rozlišit nástavbu a stavební úpravu: nástavbou se stavba zvyšuje, zatímco při stavební úpravě se zachovává vnější půdorysné a výškové ohraničení. Přístavba půdorysně rozšiřuje stavbu a je s ní provozně propojena.",
-          "Změna v užívání podle § 6 odst. 2 zahrnuje například změnu způsobu užívání, provozního zařízení, způsobu výroby či doby trvání dočasné stavby. Změnu funkce je nutné právně posoudit i tehdy, když se fyzicky nic nestaví. Samotné snížení výšky nelze bez posouzení okolností označit za nástavbu: nástavbou se stavba zvyšuje."
+          "Aktualizovaný podklad zahrnuje také změnu účelu užívání, doby trvání dočasné stavby, přeměnu dočasné stavby na trvalou a zákonem vymezenou změnu činnosti. I bez fyzické přestavby je nutné posoudit právní režim."
         ],
         "example": "Přidání dalšího podlaží je nástavba. Přestavba vnitřních prostor bez změny vnějšího ohraničení může být stavební úpravou. Přeměna provozovny na byt může představovat změnu v užívání.",
         "key": "Nástavba = nahoru. Přístavba = do půdorysu. Stavební úprava = zachované ohraničení.",
@@ -159,7 +159,7 @@ const lectureData = [
       {
         "q": "Co určuje hlavní stavbu souboru?",
         "a": [
-          "Účel výstavby souboru.",
+          "Účel výstavby, druh stavby a příslušnost stavebního úřadu.",
           "Pořadí realizace.",
           "Cena stavebních prací."
         ],
@@ -202,16 +202,16 @@ const lectureData = [
       },
       {
         "id": "A1",
-        "q": "Záměrem se rozumí…",
+        "q": "Co zahrnuje záměr podle stavebního zákona?",
         "a": [
-          "stavba, soubor staveb, zařízení, údržba dokončené stavby, změna využití území, dělení nebo scelování pozemků a stanovení ochranného pásma",
+          "stavby a jejich soubory, zařízení, údržbu dokončených staveb, změny využití území a stanovení ochranných pásem",
           "výhradně novostavba vyžadující povolení",
           "pouze stavba a její odstranění",
           "pouze změna využití nezastavěného území"
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Každá stavba je záměrem, ale ne každý záměr je stavbou. Právní opora: § 4 odst. 1 stavebního zákona."
+        "why": "Podle studijního podkladu ČKAIT z 25. 11. 2026; § 4 odst. 1 stavebního zákona. Ověř rozhodné datum účinnosti."
       },
       {
         "id": "A2",
@@ -287,29 +287,29 @@ const lectureData = [
       },
       {
         "id": "A8",
-        "q": "Souborem staveb se rozumí…",
+        "q": "Souborem staveb se rozumí",
         "a": [
-          "vzájemně související stavby, jimiž se v rámci jednoho záměru uskutečňuje výstavba na souvislém území nebo za společným účelem",
+          "související stavby v jednom či více navazujících záměrech nebo etapách, spojené územím nebo účelem",
           "jakékoli stavby stejného vlastníka bez vzájemné souvislosti",
           "všechny stavby evidované v jednom katastrálním území",
           "výhradně stavební objekty propojené nosnou konstrukcí"
         ],
         "correct": 0,
         "block": 2,
-        "why": "Princip: Kategorie, dočasnost a role v souboru jsou tři různé vlastnosti. Právní opora: § 5 odst. 3 stavebního zákona."
+        "why": "Podle studijního podkladu ČKAIT z 25. 11. 2026; § 5 odst. 3 stavebního zákona. Ověř rozhodné datum účinnosti."
       },
       {
         "id": "A9",
-        "q": "Stavbou hlavní v rámci souboru staveb se rozumí…",
+        "q": "Stavbou hlavní v rámci souboru staveb se rozumí",
         "a": [
-          "stavba, která určuje účel výstavby souboru staveb.",
+          "stavba rozhodná pro účel výstavby, druh stavby a příslušnost stavebního úřadu celého souboru",
           "stavba s největší zastavěnou plochou",
           "stavba dokončená jako první",
           "stavba s nejvyšší pořizovací cenou"
         ],
         "correct": 0,
         "block": 2,
-        "why": "Princip: Kategorie, dočasnost a role v souboru jsou tři různé vlastnosti. Právní opora: § 5 odst. 4 stavebního zákona."
+        "why": "Podle studijního podkladu ČKAIT z 25. 11. 2026; § 5 odst. 4 stavebního zákona. Ověř rozhodné datum účinnosti."
       },
       {
         "id": "A10",
@@ -326,14 +326,14 @@ const lectureData = [
         "id": "A11",
         "q": "Rozumí se změnou dokončené stavby pouze nástavba, přístavba a stavební úprava?",
         "a": [
-          "Ne, změnou dokončené stavby se rozumí také změna v užívání stavby",
+          "Ne, patří sem i změna účelu užívání, změna trvání dočasné stavby, její přeměna na trvalou nebo zákonem určená změna činnosti",
           "Ano, změna v užívání mezi změny dokončené stavby nepatří.",
           "Ano, pokud stavba již byla kolaudována.",
           "Ne, zahrnuje také každou běžnou údržbu."
         ],
         "correct": 0,
         "block": 3,
-        "why": "Princip: Nástavba = nahoru. Přístavba = do půdorysu. Stavební úprava = zachované ohraničení. Právní opora: § 6 odst. 2 písm. e) stavebního zákona."
+        "why": "Podle studijního podkladu ČKAIT z 25. 11. 2026; § 6 odst. 2 písm. a) a b) stavebního zákona. Ověř rozhodné datum účinnosti."
       },
       {
         "id": "A12",
@@ -729,12 +729,12 @@ const lectureData = [
         "title": "Uliční čára, stavební čára a proluka",
         "intro": "Tyto pojmy určují vztah objektu k okolnímu prostoru, nikoli jeho konstrukční systém.",
         "paragraphs": [
-          "Uliční čára odděluje pozemky od veřejného prostranství. Stavební čára popisuje polohu hrany stavby vůči nezastavěné části pozemku v úrovni terénu. Obě čáry mohou být totožné, ale často mezi nimi zůstává předzahrádka.",
+          "Uliční čára odděluje uliční prostranství od bloků. Stavební čára určuje polohu hrany stavby vůči nezastavěné části pozemku.",
           "Při návrhu nestačí zakreslit objekt k hranici parcely. Je nutné respektovat příslušnou regulaci umístění a charakter okolní zástavby. Stavební proluka je volný prostor uvnitř souvislé zástavby určený k zastavění; může jít i o nezastavěné nároží.",
           "Ne každý volný pozemek je prolukou. Rozhodující je jeho vztah ke stávající souvislé zástavbě a určení k zastavění."
         ],
-        "example": "Mezi chodníkem a fasádami řady domů jsou předzahrádky hluboké 4 m. Pokud hranice pozemků s veřejným prostranstvím probíhá u chodníku, odpovídá uliční čáře. Linie fasád o 4 m dále je stavební čára. Volný pozemek mezi domy může být stavební prolukou, je-li určen k zastavění.",
-        "key": "Uliční čára = hranice veřejného prostranství; stavební čára = poloha hrany stavby.",
+        "example": "Předzahrádky mohou oddělovat uliční čáru od linie fasád. Přesné vymezení ověř v územně plánovací regulaci.",
+        "key": "Uliční čára odděluje uliční prostranství a bloky; stavební čára určuje polohu hrany stavby.",
         "ids": [
           "A15",
           "A16",
@@ -743,7 +743,7 @@ const lectureData = [
         "check": {
           "q": "Co určuje uliční čára?",
           "a": [
-            "Hranici mezi pozemky a veřejným prostranstvím.",
+            "Rozhraní uličního prostranství a bloků.",
             "Vždy polohu přední fasády domu.",
             "Hranici mezi dvěma místnostmi stavby."
           ],
@@ -786,8 +786,8 @@ const lectureData = [
         "intro": "V této části se naučíme nezaměňovat plochu místnosti, zastavěnou plochu objektu a požadavky na přístupnost.",
         "paragraphs": [
           "Obytná místnost musí splňovat požadavky na bydlení a mít alespoň 8 m², pokud byt obsahuje více obytných místností. Tvoří-li byt jediná obytná místnost, činí minimum 16 m². Samotná výměra nezaručuje splnění ostatních požadavků, například na osvětlení, větrání nebo vytápění. Kuchyň je obytnou místností, pokud má nejméně 12 m² a splní příslušné požadavky. Proto nelze osmimetrové minimum bez dalšího přenést na kuchyň.",
-          "Přístupnost sleduje bezpečné samostatné užívání stavby i pozemku. Týká se nejen lidí na vozíku, ale také osob se smyslovým postižením, seniorů, těhotných žen a osob doprovázejících malé dítě. Přístupnost při užívání je také jedním ze základních požadavků na stavby podle § 145.",
-          "Zastavěnou plochu určuje půdorysný průmět vnějších obrysů nadzemních i podzemních podlaží. Zahrnuje lodžie a arkýře; u zastřešené části bez svislých obvodových konstrukcí vychází z průmětu střechy. Nejde o součet podlahových ploch jednotlivých podlaží. Překrývající se průměty se nepočítají opakovaně. U poloodkrytého objektu se zastavěná plocha vymezuje obalovými čarami vnějšího líce svislých konstrukcí; u zastřešené části bez obvodových svislých konstrukcí průmětem střešní konstrukce. Podlahová plocha se naopak určuje podle vnitřních rozměrů prostorů; u šikmých stěn nebo stropu má § 13 písm. n) zvláštní pravidlo."
+          "Definice přístupnosti v novém vydání výslovně pracuje s pohybovým, zrakovým a sluchovým postižením. Doprovod dítěte není v této definici výslovně uveden; to neznamená, že bezbariérové řešení není pro rodiče užitečné.",
+          "Zastavěná plocha není součet podlahových ploch. Podle aktuálního studijního podkladu se plochy balkonů a arkýřů nezapočítávají. U dalších konstrukcí a půdorysných přesahů je nutné ověřit konkrétní zákonnou definici."
         ],
         "example": "Dvoupodlažní budova má obě podlaží o shodném vnějším obrysu 10 × 8 m a žádné přesahy ani větší podzemní část. Zastavěná plocha je 80 m², nikoli 160 m². V jednopokojovém bytě s jedinou obytnou místností o 12 m² není splněno minimum 16 m².",
         "key": "Plochy mají různé definice; obecně 8 m², kuchyň nejméně 12 m², jediná obytná místnost bytu nejméně 16 m².",
@@ -839,15 +839,15 @@ const lectureData = [
       },
       {
         "id": "A15",
-        "q": "Uliční čarou se rozumí…",
+        "q": "Uliční čarou se rozumí",
         "a": [
-          "hranice mezi pozemky a veřejným prostranstvím",
+          "rozhraní uličního prostranství a bloků",
           "hranice mezi stavbou a nezastavěnou částí pozemku",
           "osa pozemní komunikace",
           "hranice zastavěného území obce"
         ],
         "correct": 0,
-        "why": "Uliční čára = hranice veřejného prostranství; stavební čára = poloha hrany stavby. Právní opora: § 12 písm. m) stavebního zákona.",
+        "why": "Podle studijního podkladu ČKAIT z 25. 11. 2026; § 12 písm. n) stavebního zákona. Ověř rozhodné datum účinnosti.",
         "block": 1
       },
       {
@@ -860,7 +860,7 @@ const lectureData = [
           "hranice katastrálního území"
         ],
         "correct": 0,
-        "why": "Uliční čára = hranice veřejného prostranství; stavební čára = poloha hrany stavby. Právní opora: § 12 písm. n) stavebního zákona.",
+        "why": "Uliční čára = hranice veřejného prostranství; stavební čára = poloha hrany stavby. Právní opora: § 12 písm. p) stavebního zákona.",
         "block": 1
       },
       {
@@ -873,7 +873,7 @@ const lectureData = [
           "prostor uvnitř již dokončené stavby"
         ],
         "correct": 0,
-        "why": "Uliční čára = hranice veřejného prostranství; stavební čára = poloha hrany stavby. Právní opora: § 12 písm. o) stavebního zákona.",
+        "why": "Uliční čára = hranice veřejného prostranství; stavební čára = poloha hrany stavby. Právní opora: § 12 písm. q) stavebního zákona.",
         "block": 1
       },
       {
@@ -917,15 +917,15 @@ const lectureData = [
       },
       {
         "id": "A21",
-        "q": "Přístupností se rozumí…",
+        "q": "Přístupností se rozumí",
         "a": [
-          "vytváření podmínek pro samostatné a bezpečné využití pozemků a staveb osobami s omezenou schopností pohybu nebo orientace s cílem bezbariérového užívání",
+          "podmínky umožňující osobám s pohybovým, zrakovým či sluchovým postižením bezpečně a samostatně využívat stavby a pozemky podle jejich účelu",
           "zajištění příjezdu vozidel bez ohledu na potřeby osob",
           "pouze možnost vstupu do veřejných budov",
           "výhradně přizpůsobení stavby osobám na vozíku bez zohlednění dalších skupin"
         ],
         "correct": 0,
-        "why": "Plochy mají různé definice; 8 m² ve vícepokojovém bytě, 16 m² u jediné obytné místnosti. Právní opora: § 13 písm. d) stavebního zákona.",
+        "why": "Podle studijního podkladu ČKAIT z 25. 11. 2026; § 13 písm. d) stavebního zákona. Ověř rozhodné datum účinnosti.",
         "block": 3
       },
       {
@@ -956,24 +956,24 @@ const lectureData = [
       },
       {
         "id": "A24",
-        "q": "Patří mezi osoby s omezenou schopností pohybu a orientace také osoba doprovázející dítě v kočárku nebo dítě do 3 let?",
+        "q": "Uvádí zákonná definice přístupnosti výslovně doprovod dítěte v kočárku nebo dítěte do tří let?",
         "a": [
-          "Ano",
-          "Ne"
+          "Ne",
+          "Ano"
         ],
         "correct": 0,
-        "why": "Plochy mají různé definice; 8 m² ve vícepokojovém bytě, 16 m² u jediné obytné místnosti. Právní opora: § 13 písm. d) stavebního zákona.",
+        "why": "Podle studijního podkladu ČKAIT z 25. 11. 2026; § 13 písm. d) stavebního zákona. Ověř rozhodné datum účinnosti.",
         "block": 3
       },
       {
         "id": "A25",
-        "q": "Započítávají se plochy lodžií a arkýřů do zastavěné plochy stavby?",
+        "q": "Zahrnuje zastavěná plocha stavby plochy balkonů a arkýřů?",
         "a": [
-          "Ano",
-          "Ne"
+          "Ne",
+          "Ano"
         ],
         "correct": 0,
-        "why": "Plochy mají různé definice; 8 m² ve vícepokojovém bytě, 16 m² u jediné obytné místnosti. Právní opora: § 13 písm. o) stavebního zákona.",
+        "why": "Podle studijního podkladu ČKAIT z 25. 11. 2026; § 13 písm. o) stavebního zákona. Ověř rozhodné datum účinnosti.",
         "block": 3
       },
       {
@@ -1297,7 +1297,7 @@ const lectureData = [
         "intro": "Slovo dozor se v praxi používá pro několik činností. Pro zkoušku je nutné oddělit jejich účel a kvalifikaci.",
         "paragraphs": [
           "Projektant a stavbyvedoucí jsou fyzické osoby s příslušným oprávněním podle autorizačního zákona. První odpovídá za odborný návrh v rozsahu své činnosti, druhý za odborné vedení provádění nebo odstraňování.",
-          "Stavební dozor je odborný dohled při svépomocném provádění či odstraňování. Nemusí ho vždy vykonávat autorizovaná osoba; § 165 vyžaduje příslušné vysokoškolské vzdělání, nebo stavební střední vzdělání s maturitou a nejméně tři roky praxe při provádění staveb. U bydlení nelze požadovaného stavbyvedoucího nahradit pouhým stavebním dozorem.",
+          "Stavební dozor při svépomocné výstavbě nemusí být autorizovanou osobou. Podle třetího vydání ČKAIT je požadováno stavební či architektonické VŠ vzdělání nebo stavební SŠ s maturitou a alespoň pět let praxe při provádění staveb. Stavbyvedoucího nelze zaměnit se stavebním dozorem.",
           "Dozor projektanta sleduje soulad provádění s dokumentací. Technický dozor stavebníka naopak není sám o sobě vybranou činností podle § 155; samostatné požadavky na jeho kvalifikaci mohou nastat, například u veřejného financování."
         ],
         "example": "Při stavbě rodinného domu svépomocí stavebník přizve zkušenou osobu s maturitou a praxí. Ta může splňovat požadavky na stavební dozor, avšak pro odborné vedení této stavby musí být zajištěn stavbyvedoucí s příslušnou autorizací.",
@@ -1431,13 +1431,13 @@ const lectureData = [
         "id": "A29",
         "q": "Musí stavební dozor vykonávat autorizovaná osoba?",
         "a": [
-          "Ne, postačí fyzická osoba, která má vysokoškolské vzdělání stavebního nebo architektonického směru nebo střední vzdělání stavebního směru s maturitní zkouškou a alespoň 3 roky praxe při provádění staveb",
+          "Ne, postačí VŠ vzdělání stavebního či architektonického směru nebo stavební SŠ s maturitou a nejméně pěti lety praxe při provádění staveb",
           "Ano, vždy.",
           "Ne, postačí jakékoli základní vzdělání bez praxe.",
           "Ne, postačí živnostenské oprávnění bez odborného vzdělání."
         ],
         "correct": 0,
-        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 14 písm. g) a § 165 odst. 1 stavebního zákona.",
+        "why": "Podle studijního podkladu ČKAIT z 25. 11. 2026; § 14 písm. g) a § 165 odst. 1 stavebního zákona. Ověř rozhodné datum účinnosti.",
         "block": 1
       },
       {
