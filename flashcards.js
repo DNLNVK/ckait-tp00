@@ -151,6 +151,926 @@ const flashcardOverrides={
   "J5": [
     null,
     "Ano, podle uvedeného studijního podkladu musí být šíření požáru na sousední stavby omezeno."
+  ],
+  "A2": [
+    "Co se podle stavebního zákona rozumí stavbou?",
+    null
+  ],
+  "A5": [
+    "Na které čtyři kategorie dělí stavební zákon stavby?",
+    null
+  ],
+  "A6": [
+    "Co je dočasná stavba?",
+    null
+  ],
+  "A8": [
+    "Co se rozumí souborem staveb?",
+    null
+  ],
+  "A9": [
+    "Jak se vymezuje hlavní stavba v souboru staveb?",
+    null
+  ],
+  "A14": [
+    "Co je stavební pozemek?",
+    null
+  ],
+  "A15": [
+    "Co vymezuje uliční čára?",
+    null
+  ],
+  "A16": [
+    "Co vymezuje stavební čára?",
+    null
+  ],
+  "A17": [
+    "Co je stavební proluka?",
+    null
+  ],
+  "A21": [
+    "Jak se vymezuje přístupnost ve stavebním zákoně?",
+    null
+  ],
+  "A27": [
+    "Kdo je zhotovitelem při dodavatelské a svépomocné výstavbě?",
+    null
+  ],
+  "A28": [
+    "Co je stavební dozor?",
+    null
+  ],
+  "A31": [
+    "Kdo je stavbyvedoucí?",
+    null
+  ],
+  "A32": [
+    "Kdo je projektant?",
+    null
+  ],
+  "A33": [
+    "Kdo je stavební podnikatel?",
+    null
+  ],
+  "A34": [
+    "Co je dozor projektanta?",
+    null
+  ],
+  "A37": [
+    "Které druhy územně plánovací dokumentace zákon rozlišuje?",
+    null
+  ],
+  "A40": [
+    "Co zahrnují požadavky na výstavbu?",
+    null
+  ],
+  "B1": [
+    "Co musí být vyřešeno při vymezení stavebního pozemku?",
+    null
+  ],
+  "B2": [
+    "Co je byt pro účely stavebního zákona?",
+    null
+  ],
+  "B3": [
+    "Jaké znaky musí splňovat obytná místnost?",
+    null
+  ],
+  "B4": [
+    "Co je pobytová místnost?",
+    null
+  ],
+  "B6": [
+    "Jaké jsou základní požadavky na stavby?",
+    null
+  ],
+  "B7": [
+    "Jaké požadavky musí splňovat vzájemné odstupy staveb?",
+    null
+  ],
+  "B10": [
+    "Podle čeho se stanoví celkový počet parkovacích stání?",
+    null
+  ],
+  "B12": [
+    "Jak musí být navrženy prostorové parametry sítí technické infrastruktury ve vztahu k zeleni?",
+    null
+  ],
+  "B15": [
+    "Jakou další stavbu pro podnikání lze umístit na pozemku rodinného domu podle uvedeného podkladu?",
+    null
+  ],
+  "B16": [
+    "Jak se při umisťování stavby uplatní stavební čára?",
+    null
+  ],
+  "B18": [
+    "Jaké podmínky platí při umístění stavby na hranici pozemku?",
+    null
+  ],
+  "B19": [
+    "Jak musí být zajištěny výkopy u veřejných prostranství a komunikací pro chodce?",
+    null
+  ],
+  "B20": [
+    "Čemu musí odpovídat návrh a provedení základů stavby?",
+    null
+  ],
+  "B24": [
+    "Jaký požadavek na proslunění platí pro pobytové místnosti sociálních služeb a herny MŠ mimo uvedené výjimky?",
+    null
+  ],
+  "B25": [
+    "Jak se při návrhu stavby zohledňuje zastínění stávající budovy?",
+    null
+  ],
+  "B26": [
+    "Jaké požadavky platí pro zabudovaná technická zařízení způsobující hluk a vibrace?",
+    null
+  ],
+  "B27": [
+    "Co musí návrh venkovního osvětlení neveřejných komunikací, pracovišť, sportovišť a reklam nad 8 m² zajistit?",
+    null
+  ],
+  "B28": [
+    "Jak musí být chráněna kanalizace při hrozbě zpětného vzdutí?",
+    null
+  ],
+  "B30": [
+    "Jak se řeší přístup z veřejného prostranství do veřejných částí občanského vybavení?",
+    null
+  ],
+  "B33": [
+    "Jak musí být signalizován chod veřejných pohyblivých schodů a chodníků?",
+    null
+  ],
+  "B34": [
+    "Jaký prvek zajišťuje přístup osob se zrakovým postižením k vyjmenovaným veřejným stavbám?",
+    null
+  ],
+  "B35": [
+    "Jaká vedení a zařízení nesmějí být umístěna ve výtahové, větrací nebo shozové šachtě?",
+    null
+  ],
+  "B36": [
+    "Kde musí být zajištěna protiskluzová úprava a podle čeho?",
+    null
+  ],
+  "B37": [
+    "Jaká opatření musí být navržena pro bezpečnou údržbu stavby ve výškách?",
+    null
+  ],
+  "B40": [
+    "Co stanoví vyhláška o požadavcích na výstavbu ohledně počtu zařizovacích předmětů?",
+    null
+  ],
+  "B42": [
+    "Kde jsou stanoveny požadavky na umělé koupaliště a saunu?",
+    null
+  ],
+  "B43": [
+    "Jak musí být vodovodní přípojka chráněna proti zpětnému toku?",
+    null
+  ],
+  "B44": [
+    "Ve které místnosti se nesmí osadit čistící tvarovka?",
+    null
+  ],
+  "B45": [
+    "Co se zřizuje u stavby vybavené silnoproudým rozvodem?",
+    null
+  ],
+  "B47": [
+    "Jaký provozní požadavek musí splňovat plynovodní přípojka a rozvod plynu?",
+    null
+  ],
+  "B49": [
+    "Jak musí být zajištěn přístup ke spalinové cestě čištěné jejím ústím?",
+    null
+  ],
+  "B50": [
+    "Jaký prostor pro úklid musí být v bytovém domě?",
+    null
+  ],
+  "B51": [
+    "Jaký standard musí splňovat ubytovací jednotka sociálních služeb a byt v domě s pečovatelskou službou?",
+    null
+  ],
+  "B53": [
+    "Jakou zásuvkou musí být vybaven běžný AC dobíjecí bod pro elektromobily?",
+    null
+  ],
+  "B55": [
+    "Umožňuje vyhláška o požadavcích na výstavbu povolit výjimky z některých ustanovení?",
+    "Ano, z výslovně uvedených ustanovení a při splnění zákonných podmínek."
+  ],
+  "B85": [
+    "Kde jsou stanoveny minimální vzdálenosti studny od zdrojů znečištění?",
+    null
+  ],
+  "C1": [
+    "Co upravuje autorizační zákon?",
+    null
+  ],
+  "C2": [
+    "K čemu opravňuje autorizace a jaký režim platí pro registrované osoby?",
+    null
+  ],
+  "C3": [
+    "Kdo smí vykonávat vybrané činnosti ve výstavbě?",
+    null
+  ],
+  "C4": [
+    "Za jakých podmínek mohou podnikající osoby vykonávat vybrané činnosti ve výstavbě?",
+    null
+  ],
+  "C5": [
+    "Ke kterému dni se uděluje autorizace?",
+    null
+  ],
+  "C6": [
+    "Kdo může uznat příbuzné vzdělání namísto předepsaného?",
+    null
+  ],
+  "C7": [
+    "Na základě čeho může komora výjimečně povolit výjimku ze vzdělání?",
+    null
+  ],
+  "C8": [
+    "Jaká je minimální délka praxe pro autorizovaného inženýra podle vzdělání?",
+    null
+  ],
+  "C9": [
+    "Jaká je minimální délka praxe pro autorizovaného technika podle vzdělání?",
+    null
+  ],
+  "C10": [
+    "Co je předmětem zkoušky odborné způsobilosti?",
+    null
+  ],
+  "C11": [
+    "Kdo stanoví požadované vzdělání, obsah zkoušek a praxe a formu osvědčení?",
+    null
+  ],
+  "C12": [
+    "Za co odpovídá autorizovaná osoba při odborné činnosti?",
+    null
+  ],
+  "C13": [
+    "Jakým způsobem musí autorizovaná osoba vykonávat činnosti, pro něž má autorizaci?",
+    null
+  ],
+  "C14": [
+    "Jaké povinnosti má autorizovaná osoba v oblasti dalšího vzdělávání?",
+    null
+  ],
+  "C15": [
+    "Co musí autorizovaná osoba zajistit, když činnost přesahuje její obor autorizace?",
+    null
+  ],
+  "C16": [
+    "Jakou povinnost má autorizovaná osoba ohledně členských příspěvků?",
+    null
+  ],
+  "C17": [
+    "Jak se označují dokumenty související s výkonem autorizované činnosti?",
+    null
+  ],
+  "C18": [
+    "Kdo má výlučné oprávnění dodávat a odnímat autorizační razítka?",
+    "Příslušným komorám."
+  ],
+  "C19": [
+    "Jaký chronologický seznam musí autorizovaná osoba vést?",
+    null
+  ],
+  "C20": [
+    "Jaké postavení mají pro úřední účely řádně autorizované a podepsané dokumenty?",
+    null
+  ],
+  "C21": [
+    "Jak vykonává povolání svobodný architekt či svobodný inženýr?",
+    null
+  ],
+  "C22": [
+    "Jaké činnosti nesmí vykonávat svobodný architekt či inženýr?",
+    null
+  ],
+  "C23": [
+    "Jak upraví vzájemné vztahy společně působící svobodní architekti či inženýři?",
+    null
+  ],
+  "C24": [
+    "Kdy musí být autorizovaná osoba pojištěna a kdy se tato povinnost neuplatní?",
+    null
+  ],
+  "C25": [
+    "Jaké činnosti smí autorizovaná osoba vykonávat v rozsahu svého oboru?",
+    null
+  ],
+  "C26": [
+    "Jaké oprávnění mají autorizovaný inženýr a technik ve vztahu ke koordinaci projektové dokumentace?",
+    null
+  ],
+  "C27": [
+    "Liší se oprávnění autorizovaného technika a inženýra pro výkon stavbyvedoucího ve stejném oboru?",
+    "Ne, ve stejném oboru mají pro odborné vedení stavby stejný rozsah oprávnění."
+  ],
+  "C28": [
+    "V jakém rozsahu smí autorizovaný technik zpracovávat projektovou dokumentaci?",
+    null
+  ],
+  "C29": [
+    "Jaká disciplinární opatření může komora uložit autorizované osobě?",
+    null
+  ],
+  "C30": [
+    "Z jakých důvodů komora odejme autorizaci?",
+    null
+  ],
+  "D1": [
+    "Pro jakou smlouvu týkající se nemovitosti vyžaduje občanský zákoník písemnou formu?",
+    null
+  ],
+  "D3": [
+    "Kdy musí být podle občanského zákoníku plná moc písemná?",
+    null
+  ],
+  "D4": [
+    "Jak postupuje osoba podepisující za právnickou osobu?",
+    null
+  ],
+  "D6": [
+    "Co je obchodní firma podle občanského zákoníku?",
+    null
+  ],
+  "D7": [
+    "Jaká odpovědnost vzniká při úplatném postoupení pohledávky?",
+    null
+  ],
+  "D8": [
+    "Co nastane, pokud oprávněná strana včas nevyzve k uzavření budoucí smlouvy?",
+    null
+  ],
+  "D9": [
+    "Kdy zaniká závazek z příkazní smlouvy?",
+    null
+  ],
+  "D10": [
+    "Jaké právo může vzniknout při podstatné změně okolností zakládající zvlášť hrubý nepoměr?",
+    null
+  ],
+  "D11": [
+    "Jak se nabývá vlastnictví k nemovitosti evidované v katastru?",
+    null
+  ],
+  "D12": [
+    "Komu náleží stavba budovaná na pozemku objednatele podle smlouvy o dílo?",
+    null
+  ],
+  "D14": [
+    "Do kdy nese zhotovitel nebezpečí škody nebo zničení stavby?",
+    null
+  ],
+  "D17": [
+    "Jak může zhotovitel postupovat, pokud objednatel trvá na zřejmě nevhodném pokynu i po upozornění?",
+    null
+  ],
+  "D20": [
+    "Jak občanský zákoník upravuje záruku u smlouvy o dílo?",
+    null
+  ],
+  "D21": [
+    "Jaké právo má druhá strana při podstatném porušení smlouvy?",
+    null
+  ],
+  "D26": [
+    "Za jakých podmínek se zhotovitel zprostí povinnosti z vady stavby?",
+    null
+  ],
+  "D28": [
+    "Jakou odpovědnost nese zhotovitel při poškození vodovodu výkopovými pracemi?",
+    null
+  ],
+  "D29": [
+    "V jakém rozsahu smí objednatel užívat projektovou dokumentaci chráněnou právem duševního vlastnictví?",
+    null
+  ],
+  "D32": [
+    "Jsou liniové stavby, například vodovody a energetická vedení, součástí pozemku?",
+    null
+  ],
+  "D33": [
+    "Jak vzniká zástavní právo k pozemku, jehož součástí je stavba?",
+    null
+  ],
+  "D36": [
+    "Co je právo stavby?",
+    null
+  ],
+  "D37": [
+    "Jaká vydržecí doba platí pro vydržení pozemku za uvedených podmínek?",
+    null
+  ],
+  "D38": [
+    "Jaký následek má přestavek na malou část cizího pozemku?",
+    null
+  ],
+  "D39": [
+    "Co je trestný čin?",
+    null
+  ],
+  "D40": [
+    "Za jakých podmínek nastává trestní odpovědnost podle trestního zákoníku?",
+    null
+  ],
+  "D42": [
+    "Jaká odpovědnost může vzniknout zhotoviteli, který jako odborník neodhalil vady dokumentace vedoucí ke zřícení mostu a úmrtím?",
+    null
+  ],
+  "D43": [
+    "Jaká odpovědnost může vzniknout projektantovi, pokud vadná dokumentace způsobí zřícení mostu a úmrtí?",
+    null
+  ],
+  "E1": [
+    "Jak se veřejné zakázky dělí podle předmětu?",
+    null
+  ],
+  "E2": [
+    "Jak se veřejné zakázky dělí podle předpokládané hodnoty?",
+    null
+  ],
+  "E5": [
+    "Jaké druhy zadávacích řízení upravuje zákon o zadávání veřejných zakázek?",
+    null
+  ],
+  "E7": [
+    "Jaký další předmět může mít veřejná zakázka na stavební práce?",
+    null
+  ],
+  "E8": [
+    "Co je stavba pro účely zákona o zadávání veřejných zakázek?",
+    null
+  ],
+  "E10": [
+    "Co určuje dokumentace pro zadání stavebních prací bez projektové činnosti?",
+    null
+  ],
+  "E12": [
+    "Co stanoví soupis stavebních prací, dodávek a služeb?",
+    null
+  ],
+  "E14": [
+    "Jaké pravidlo platí pro hodnocení nabídek na služby architektů a projektantů u nadlimitních zakázek?",
+    null
+  ],
+  "E15": [
+    "Co může být kritériem kvality při hodnocení ekonomické výhodnosti nabídek?",
+    null
+  ],
+  "E16": [
+    "Co je soutěž o návrh?",
+    null
+  ],
+  "E17": [
+    "Jaké druhy soutěže o návrh se rozlišují podle způsobu zadávání?",
+    null
+  ],
+  "E18": [
+    "Co se považuje za koncesi na stavební práce?",
+    null
+  ],
+  "F1": [
+    "Co je živnost?",
+    null
+  ],
+  "F2": [
+    "Jaké jsou všeobecné podmínky provozování živnosti fyzickou osobou?",
+    null
+  ],
+  "F3": [
+    "Jaké jsou zvláštní podmínky provozování živnosti?",
+    null
+  ],
+  "F4": [
+    "Kdy vzniká živnostenské oprávnění?",
+    null
+  ],
+  "F5": [
+    "Čím se prokazuje živnostenské oprávnění?",
+    null
+  ],
+  "F6": [
+    "Kdo je odpovědný zástupce podnikatele?",
+    null
+  ],
+  "F7": [
+    "Jaké podmínky musí splňovat odpovědný zástupce?",
+    null
+  ],
+  "F8": [
+    "Kdo musí ustanovit odpovědného zástupce?",
+    null
+  ],
+  "F9": [
+    "Kdy musí česká právnická osoba ustanovit odpovědného zástupce?",
+    null
+  ],
+  "F12": [
+    "Pro kolik podnikatelů nejvýše může působit jeden odpovědný zástupce?",
+    null
+  ],
+  "F13": [
+    "Co je provozovna podle živnostenského zákona?",
+    null
+  ],
+  "F14": [
+    "Jak musí být označena provozovna?",
+    null
+  ],
+  "F15": [
+    "Jak se stanovuje odborná způsobilost pro vázané živnosti?",
+    null
+  ],
+  "F16": [
+    "Co je volná živnost?",
+    null
+  ],
+  "F17": [
+    "Který předpis stanoví obsahové náplně živností?",
+    null
+  ],
+  "F18": [
+    "Jaké činnosti zahrnuje živnost Provádění staveb, jejich změn a odstraňování?",
+    null
+  ],
+  "F19": [
+    "Jakou činností je vedení realizace staveb a jejich změn?",
+    null
+  ],
+  "G1": [
+    "Co jsou povrchové vody?",
+    null
+  ],
+  "G2": [
+    "Co jsou podzemní vody?",
+    null
+  ],
+  "G3": [
+    "Kdo zpracovává a schvaluje plán rozvoje vodovodů a kanalizací?",
+    null
+  ],
+  "G5": [
+    "Co je vodní tok?",
+    null
+  ],
+  "G6": [
+    "Jakým způsobem stanoví vodoprávní úřad ochranná pásma zdrojů pitné vody?",
+    null
+  ],
+  "G7": [
+    "Které další stavby se považují za vodní díla?",
+    null
+  ],
+  "G9": [
+    "Co je odpad podle zákona o odpadech?",
+    null
+  ],
+  "G10": [
+    "Kdo další se považuje za původce odpadu?",
+    null
+  ],
+  "G11": [
+    "Co je skládka podle zákona o odpadech?",
+    null
+  ],
+  "G15": [
+    "Co se podle zákona o odpadech považuje také za kal?",
+    null
+  ],
+  "G18": [
+    "Jaká je povinnost obce vůči komunálnímu odpadu?",
+    null
+  ],
+  "G19": [
+    "Co je předmětem posuzování vlivů na životní prostředí?",
+    null
+  ],
+  "G21": [
+    "Jaký význam má závazné stanovisko EIA pro navazující řízení?",
+    null
+  ],
+  "G23": [
+    "Jaké jsou hlavní cíle ochrany přírody a krajiny?",
+    null
+  ],
+  "G25": [
+    "Na kolik zón se člení národní parky podle režimu ochrany?",
+    null
+  ],
+  "G26": [
+    "Jaká území se vyhlašují jako chráněné krajinné oblasti?",
+    null
+  ],
+  "G27": [
+    "Co jsou ptačí oblasti?",
+    null
+  ],
+  "G28": [
+    "Co je zdrojem emisí znečišťujících látek do ovzduší?",
+    null
+  ],
+  "G29": [
+    "Čím je určena přípustná míra znečištění ovzduší?",
+    null
+  ],
+  "G30": [
+    "Kdy musí být dodrženy emisní limity?",
+    null
+  ],
+  "G31": [
+    "Jak se zjišťuje úroveň znečišťování ovzduší?",
+    null
+  ],
+  "G33": [
+    "Kdo vydává stanoviska a povolení k vyjmenovaným stacionárním zdrojům podle uvedeného zkušebního podkladu?",
+    null
+  ],
+  "G36": [
+    "Co jsou povolenky k vypouštění emisí skleníkových plynů?",
+    null
+  ],
+  "G37": [
+    "Co je integrované povolení?",
+    null
+  ],
+  "G39": [
+    "Co je integrovaný registr znečišťování životního prostředí?",
+    null
+  ],
+  "H1": [
+    "Jaký vztah musí mít platné ČSN k právním předpisům?",
+    "Platné ČSN musí být v souladu s právními předpisy."
+  ],
+  "H2": [
+    "Co je česká technická norma?",
+    null
+  ],
+  "H4": [
+    "Co je určená česká technická norma?",
+    null
+  ],
+  "H5": [
+    "Co je harmonizovaná česká technická norma?",
+    null
+  ],
+  "H6": [
+    "Co tvoří soustavu ČSN?",
+    null
+  ],
+  "H7": [
+    "Co znamená sponzorovaný přístup k ČSN a technickým dokumentům?",
+    null
+  ],
+  "H9": [
+    "Kdo je národním normalizačním orgánem?",
+    null
+  ],
+  "H10": [
+    "Co je Česká agentura pro standardizaci?",
+    null
+  ],
+  "H11": [
+    "Které předpisy uvádí studijní podklad pro posuzování vybraných stavebních výrobků?",
+    null
+  ],
+  "H12": [
+    "Co je stanovený výrobek podle zákona o technických požadavcích na výrobky?",
+    null
+  ],
+  "H13": [
+    "Kde je seznam stanovených stavebních výrobků a postupů posuzování shody?",
+    null
+  ],
+  "H14": [
+    "Jaké znaky má stanovený stavební výrobek?",
+    null
+  ],
+  "H15": [
+    "Jaké postupy posuzování shody se používají pro vybrané stavební výrobky?",
+    null
+  ],
+  "H16": [
+    "Co znamená autorizace podle zákona č. 22/1997 Sb.?",
+    null
+  ],
+  "H17": [
+    "Co je certifikace podle zákona o technických požadavcích na výrobky?",
+    null
+  ],
+  "H18": [
+    "Kdo je autorizovaná osoba podle zákona č. 22/1997 Sb.?",
+    null
+  ],
+  "H19": [
+    "Co je oznámený subjekt v režimu nařízení EU č. 305/2011?",
+    null
+  ],
+  "H20": [
+    "Co tvoří harmonizované technické specifikace?",
+    null
+  ],
+  "H21": [
+    "Co jsou základní charakteristiky stavebního výrobku?",
+    null
+  ],
+  "H22": [
+    "Co upravuje nařízení EU č. 305/2011?",
+    null
+  ],
+  "H23": [
+    "Který předpis označuje uvedený studijní podklad jako přímo použitelný předpis pro stavební výrobky?",
+    null
+  ],
+  "H24": [
+    "Co uvádí prohlášení o vlastnostech v režimu nařízení EU č. 305/2011?",
+    null
+  ],
+  "H25": [
+    "Na které stavební výrobky se vztahuje nařízení vlády č. 163/2002 Sb.?",
+    null
+  ],
+  "H26": [
+    "Kde jsou stanoveny náležitosti prohlášení o shodě podle NV č. 163/2002 Sb.?",
+    null
+  ],
+  "H27": [
+    "Kdo je výrobce?",
+    null
+  ],
+  "H28": [
+    "Kdo je dovozce?",
+    null
+  ],
+  "H29": [
+    "Kdo je distributor?",
+    null
+  ],
+  "H30": [
+    "Co znamená uvedení výrobku na trh?",
+    null
+  ],
+  "H31": [
+    "Kdo smí vypracovat prohlášení o vlastnostech podle nařízení EU č. 305/2011?",
+    null
+  ],
+  "H32": [
+    "Kdy výrobce vypracovává prohlášení o vlastnostech podle nařízení EU č. 305/2011?",
+    null
+  ],
+  "H33": [
+    "Kde je podle podkladu zveřejněn nezávazný přehled harmonizovaných norem k nařízení EU č. 305/2011?",
+    null
+  ],
+  "H34": [
+    "V jakém jazyce musí být v ČR prohlášení o vlastnostech, pokyny a bezpečnostní informace k výrobku s CE?",
+    null
+  ],
+  "H35": [
+    "V jaké podobě se poskytuje kopie prohlášení o vlastnostech?",
+    null
+  ],
+  "H36": [
+    "V jaké podobě se poskytne prohlášení o vlastnostech na požádání příjemce?",
+    null
+  ],
+  "H37": [
+    "Jak dlouho výrobce uchovává technickou dokumentaci a prohlášení o vlastnostech podle uvedeného podkladu?",
+    null
+  ],
+  "H38": [
+    "Kam se připojuje označení CE u stavebního výrobku?",
+    null
+  ],
+  "H39": [
+    "Kde jsou uvedeny výjimky z povinnosti vypracovat prohlášení o vlastnostech podle nařízení EU č. 305/2011?",
+    null
+  ],
+  "H40": [
+    "Lze v režimu nařízení EU č. 305/2011 připojit CE bez prohlášení o vlastnostech?",
+    "Ne, bez prohlášení o vlastnostech nelze v tomto režimu připojit CE."
+  ],
+  "H43": [
+    "Kdo v ČR provádí dozor nad uváděním a dodáváním stanovených stavebních výrobků a výrobků s CE na trh podle uvedeného podkladu?",
+    null
+  ],
+  "H44": [
+    "Co výrobce nebo dovozce připojí k výrobku po vydání prohlášení o shodě podle NV č. 163/2002 Sb.?",
+    null
+  ],
+  "H45": [
+    "Kdy nemusí výrobce nebo dovozce připojit značku CCZ?",
+    null
+  ],
+  "H46": [
+    "Kam se připojuje značka CCZ?",
+    null
+  ],
+  "A3": [
+    null,
+    "Ano, výrobek plnící funkci stavby se také považuje za stavbu."
+  ],
+  "A4": [
+    null,
+    "Ne, pevné spojení se zemí není obecnou podmínkou stavby."
+  ],
+  "A7": [
+    null,
+    "Ano, podle okolností zahrnuje i část stavby nebo změnu dokončené stavby."
+  ],
+  "A10": [
+    null,
+    "Ano, soubor musí obsahovat hlavní stavbu podle studijního klíče."
+  ],
+  "A13": [
+    null,
+    "Ano, staveništěm je také místo odstraňování stavby."
+  ],
+  "A20": [
+    null,
+    "Nejvýše tři samostatné byty."
+  ],
+  "A22": [
+    null,
+    "Nejméně 8 m²."
+  ],
+  "A23": [
+    null,
+    "Nejméně 16 m²."
+  ],
+  "A24": [
+    null,
+    "Ne, v uvedené definici není doprovod dítěte výslovně uveden."
+  ],
+  "A25": [
+    null,
+    "Ne, podle aktualizovaného studijního klíče se tyto plochy nezahrnují."
+  ],
+  "A26": [
+    null,
+    "Ano, i osoba žádající pro sebe o povolení odstranění nebo odstraňující stavbu může být stavebníkem."
+  ],
+  "A46": [
+    null,
+    "Ano, přístupnost při užívání patří mezi základní požadavky na stavby."
+  ],
+  "A47": [
+    null,
+    "Ano, obě činnosti patří mezi vybrané činnosti."
+  ],
+  "A48": [
+    null,
+    "Ano, územní studii zpracovává projektant."
+  ],
+  "A52": [
+    null,
+    "Ano, odborné vedení provádění i odstraňování stavby je vybranou činností."
+  ],
+  "A54": [
+    null,
+    "Ano, stavební podnikatel musí zajistit odborné vedení stavbyvedoucím."
+  ],
+  "A58": [
+    null,
+    "Ano, projektant musí jednat v součinnosti s dotčenými orgány a stavebním úřadem."
+  ],
+  "A60": [
+    null,
+    "Ne, projektant neodpovídá za neschválené odchylky při provádění stavby."
+  ],
+  "A65": [
+    null,
+    "Ne, výkon vybrané činnosti bez potřebného oprávnění je přestupkem."
+  ],
+  "A77": [
+    null,
+    "Ne, prováděcí dokumentace schválení stavebním úřadem nevyžaduje podle studijního klíče."
+  ],
+  "B31": [
+    null,
+    "Nejméně 5 % ubytovacích jednotek."
+  ],
+  "B32": [
+    null,
+    "Nejméně 5 % kapacity šatny."
+  ],
+  "H41": [
+    null,
+    "Ano, pokud se neuplatní zákonná výjimka."
+  ],
+  "H42": [
+    null,
+    "Ano, cesta k ETA na základě EAD je v uvedeném režimu obecně dobrovolná."
   ]
 };
 function flashcardContent(c,r){const v=flashcardOverrides[c.id];return {front:v?.[0]||r?.q||c.q,back:v?.[1]||r?.options?.[0]||c.a,adapted:!!v}}
