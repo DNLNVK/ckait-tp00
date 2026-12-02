@@ -9,3 +9,5 @@ for(const l of lectures){assert.ok(l.blocks.length&&l.exam.length,l.code);for(co
 assert.equal(covered.size,ids.size);
 for(const p of ['app.js','learning.js','adaptive.js','exam.js','sw.js','lectures.js'])new vm.Script(read(p),{filename:p});
 console.log('PASS: '+bank.length+' questions, '+lectures.length+' chapters, '+blocks+' blocks, '+exams+' exam items; full ID coverage and JS syntax');
+
+const notes=vm.runInNewContext(read('legal-review.js')+';legalReviewNotes');for(const [id,n] of Object.entries(notes)){assert.ok(ids.has(id));assert.equal(n.status,'difference');for(const k of ['exam','law','reference','checked','effective','source','note'])assert.ok(typeof n[k]==='string'&&n[k].trim());assert.ok(n.source.startsWith('https://e-sbirka.gov.cz/'));assert.ok(/^\d{4}-\d{2}-\d{2}$/.test(n.checked)&&/^\d{4}-\d{2}-\d{2}$/.test(n.effective))}console.log('PASS: legal review note schema');
