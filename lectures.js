@@ -382,7 +382,9 @@ const lectureData = [
           "correct": 1,
           "why": "Právní kategorie se odvozuje ze zákonných kritérií."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Novela 215/2026 Sb. — Přílohy 1 a 2 se změnily již 1. 12. 2026; klasifikace podle červencového výčtu nemusí být správná. U každé položky se ověřuje celé znění včetně výluk."
+        ]
       },
       {
         "title": "Drobné stavby: bez povolení neznamená bez pravidel",
@@ -411,7 +413,9 @@ const lectureData = [
           "correct": 1,
           "why": "Povolení není totéž jako splnění požadavků na výstavbu."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Novela 215/2026 Sb. — Rozšíření drobných staveb: například opěrné zdi do 1,5 m v zákonném režimu, vymezené zemědělské stavby do 60 m² a 5 m, změny přípojek. Nestačí jediný rozměr; je nutné splnit celé podmínky přílohy č. 1."
+        ]
       },
       {
         "title": "Jednoduché stavby: rodinný dům versus garáž",
@@ -420,7 +424,8 @@ const lectureData = [
           "Otázka A71 stanoví, že dokumentaci pro povolení jednoduché stavby rodinného domu zpracovává projektant. Otázka A74 naopak uvádí příklad jednoduché garáže do 5 m výšky s jedním nadzemním podlažím a podsklepením nejvýše do hloubky 3 m, kde může dokumentaci zpracovat i osoba s předepsaným vzděláním a případnou praxí dle zákona.",
           "Rozdíl se projevuje i v dokumentaci pro provádění stavby. A75 uvádí, že pro rodinný dům je potřeba dokumentace pro provádění stavby. U garáže popsané v A76 není povinná. Nemíchej dokumentaci pro povolení a dokumentaci pro provádění: první slouží k posouzení záměru, druhá k podrobnému provedení.",
           "Při skutečném zařazování garáže je nutné ověřit všechny zákonné podmínky, nikoli pouze vybrané rozměry ze zkušební otázky.",
-          "Důležitý detail: garáže jsou z kategorie drobných staveb výslovně vyloučeny (příloha č. 1 odst. 2 písm. c). Nepoužívej tedy na garáž automaticky limit 40 m² platný pro některé jiné doplňkové objekty."
+          "Důležitý detail: garáže jsou z kategorie drobných staveb výslovně vyloučeny (příloha č. 1 odst. 2 písm. c). Nepoužívej tedy na garáž automaticky limit 40 m² platný pro některé jiné doplňkové objekty.",
+          "Nově patří mezi jednoduché stavby i bytové domy určené výlučně k bydlení: zastavěná plocha do 500 m², nejvýše čtyři nadzemní a jedno podzemní podlaží a výška do 9 m měřená dle vyhlášky 460/2021 Sb. Všechny podmínky musí být splněny současně. Označení jednoduchá stavba neznamená, že je přípustný projektant bez autorizace."
         ],
         "example": "Dva stavebníci plánují garáž a rodinný dům. I když obě stavby patří mezi jednoduché, nelze jim automaticky předepsat stejný rozsah dokumentace ani stejné požadavky na jejího zpracovatele.",
         "key": "Jednoduchá stavba je kategorie, nikoli univerzální výjimka.",
@@ -442,7 +447,9 @@ const lectureData = [
           "correct": 2,
           "why": "Rodinný dům má oproti některým jiným jednoduchým stavbám přísnější požadavky."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Příloha 2 odst. 1 písm. b), čl. I bod 673 novely. Jde o změnu účinnou od 1. 12. 2026. Další ustanovení o dokumentaci mají vlastní datum účinnosti."
+        ]
       },
       {
         "title": "Kdo stavbu provádí a odborně vede",
@@ -469,7 +476,9 @@ const lectureData = [
           "correct": 1,
           "why": "A30 výslovně požaduje stavbyvedoucího."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Novela 215/2026 Sb. — Po novelizaci seznamu drobných a jednoduchých staveb zkontroluj také konkrétní podmínky provádění a odborného vedení; historické otázky nelze bez dalšího vztáhnout na nově zařazený objekt."
+        ]
       },
       {
         "title": "Vyhrazené a ostatní stavby, dokončení a užívání",
@@ -477,7 +486,7 @@ const lectureData = [
         "paragraphs": [
           "Vyhrazené stavby jsou vymezeny přílohou č. 3. Otázka A70 uvádí Dopravní a energetický stavební úřad. U vyhrazených staveb se vždy zajišťuje dozor projektanta (§ 161 odst. 3). Pozor: dozor projektanta může být povinný i u staveb financovaných z veřejných prostředků, za podmínek § 161 odst. 2, nejde-li o výjimku stanovenou tímto ustanovením.",
           "Dokumentace pro provádění stavby není výhradní povinností vyhrazených staveb. A78 ji vyžaduje také u ostatních staveb a u jednoduchých staveb pro bydlení a rodinnou rekreaci.",
-          "Po dokončení následuje otázka užívání. A91 učí, že ne všechny jednoduché stavby potřebují kolaudační rozhodnutí. Zkušební odpověď zdůrazňuje jednoduché stavby pro bydlení a rodinnou rekreaci. V praxi je nutné ověřit konkrétní aktuální zákonné výjimky a příslušné podmínky. Pokud povolovaná stavba kolaudační rozhodnutí nepotřebuje, její dokončení se stavebnímu úřadu neprodleně oznamuje podle § 230 odst. 3; nejde o stejný postup jako u drobné stavby bez povolení."
+          "Po dokončení následuje posouzení užívání. Podle novelizovaného § 230 se z jednoduchých staveb kolaudují vymezené rodinné domy, stavby pro rodinnou rekreaci a nově výslovně bytové domy podle přílohy 2 odst. 1 písm. b). Zařízení staveniště kolaudační rozhodnutí nevyžaduje bez ohledu na kategorii. U povolované stavby bez požadavku na kolaudaci se oznámí dokončení podle § 230 odst. 3."
         ],
         "example": "Zařazení objektu určuje, na který úřad se obrátit, jaké dokumenty zajistit před zahájením stavby a jak postupovat po dokončení.",
         "key": "Povolení, prováděcí dokumentace a kolaudace jsou tři samostatné otázky.",
@@ -497,7 +506,9 @@ const lectureData = [
           "correct": 1,
           "why": "A78 výslovně zahrnuje i další kategorie."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Novela 215/2026 Sb. — Kolaudace podle nového § 230. Příloha 3 a institucionální reforma mají vlastní datum účinnosti; nepromítej automaticky lednové změny do prosincového právního stavu."
+        ]
       }
     ],
     "exam": [
@@ -678,7 +689,7 @@ const lectureData = [
     ],
     "topic": "A",
     "code": "A2",
-    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář)."
+    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář). Dílčí aktualizace 2. 12. 2026: zákon 215/2026 Sb.; https://www.zakonyprolidi.cz/cs/2026-215 . Nejde o kompletní revizi ani nové vydání ČKAIT."
   },
   {
     "title": "Stavební pozemek, budova a bydlení",
@@ -765,7 +776,9 @@ const lectureData = [
           "correct": 0,
           "why": "Počet bytů je samostatná podmínka definice."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Novela 215/2026 Sb. — § 5 odst. 7 nově vymezuje stavby pro hromadné bydlení. Nezaměňuj je s jednoduchými bytovými domy podle přílohy 2."
+        ]
       },
       {
         "title": "Obytná místnost, přístupnost a zastavěná plocha",
@@ -988,7 +1001,7 @@ const lectureData = [
       }
     ],
     "code": "A3",
-    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář)."
+    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář). Dílčí aktualizace 2. 12. 2026: zákon 215/2026 Sb.; https://www.zakonyprolidi.cz/cs/2026-215 . Nejde o kompletní revizi ani nové vydání ČKAIT."
   },
   {
     "title": "Územní plánování a požadavky na výstavbu",
@@ -1022,7 +1035,9 @@ const lectureData = [
           "correct": 0,
           "why": "Podle § 12 písm. p) je bezprostředně nadřazeným dokumentem územní plán."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Novela 215/2026 Sb. — Územní plánování a organizace úřadů se mění v dalších fázích novely; právní stav roku 2027 je nutné posoudit zvlášť."
+        ]
       },
       {
         "title": "Stavební uzávěra a plánovací smlouva",
@@ -1239,7 +1254,7 @@ const lectureData = [
       }
     ],
     "code": "A4",
-    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář)."
+    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář). Dílčí aktualizace 2. 12. 2026: zákon 215/2026 Sb.; https://www.zakonyprolidi.cz/cs/2026-215 . Nejde o kompletní revizi ani nové vydání ČKAIT."
   },
   {
     "title": "Účastníci výstavby a jejich odpovědnost",
@@ -1724,7 +1739,9 @@ const lectureData = [
           "correct": 0,
           "why": "Otázka A70 vychází z § 17 a § 33 a přílohy č. 3."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Novela 215/2026 Sb. — Institucionální reforma je postupná. U právní příslušnosti úřadu ověř ustanovení účinné v dané době a přechodná pravidla, zejména změny od 1. 1. 2027 a 1. 1. 2028."
+        ]
       }
     ],
     "exam": [
@@ -1936,7 +1953,7 @@ const lectureData = [
       }
     ],
     "code": "A6",
-    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář)."
+    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář). Dílčí aktualizace 2. 12. 2026: zákon 215/2026 Sb.; https://www.zakonyprolidi.cz/cs/2026-215 . Nejde o kompletní revizi ani nové vydání ČKAIT."
   },
   {
     "title": "Povolení záměru a změny během realizace",
@@ -1970,7 +1987,9 @@ const lectureData = [
           "correct": 0,
           "why": "§ 214 stanoví souběžné podmínky výjimek."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Novela 215/2026 Sb. — § 212 se mění v prosinci; nový § 212a (fikce povolení ve vymezených případech) má jiné datum účinnosti. Nelze považovat každý záměr za povolený pouhým uplynutím lhůty."
+        ]
       },
       {
         "title": "Žádost, elektronická dokumentace a výjimka",
@@ -1997,32 +2016,36 @@ const lectureData = [
           "correct": 0,
           "why": "Výjimka je součástí povolovacího řízení."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Novela 215/2026 Sb. — § 184, 187–189 a 193: změny řízení včetně souhlasu vlastníka a možnosti přiložit návrh rozhodnutí. U konkrétního řízení posuď přechodná ustanovení."
+        ]
       },
       {
-        "title": "Platnost povolení: 2, 5 a 10 let",
-        "intro": "Čísla se dobře pamatují, pokud rozumíš tomu, od kterého okamžiku běží a co je spouští.",
+        "title": "Platnost povolení: 2, 4, 7 a 10 let",
+        "intro": "Od 1. 12. 2026 se mění počáteční doby platnosti povolení. Rozlišuj počáteční platnost, zahájení provádění a prodloužení na žádost.",
         "paragraphs": [
-          "Výchozí doba platnosti povolení je dva roky od právní moci. Úřad může v odůvodněném případě určit delší počáteční dobu, nejvýše pět let. Pokud se provádění zahájí za platnosti povolení, uplatní se podle § 198 desetiletá doba počítaná od právní moci povolení nebo rozhodnutí o prodloužení jeho platnosti.",
-          "Deset let tedy neběží od data prvního výkopu. Stavebník může před skončením platnosti požádat o prodloužení; zákon stanoví možnost opakovaného prodloužení vždy nejvýše o další dva roky. U vyhrazených staveb platí zvláštní pravidlo.",
-          "Rozlišuj datum vydání rozhodnutí a právní moc. Pro výpočet platnosti je v uvedených případech rozhodující právní moc."
+          "Podle § 198 odst. 1 je počáteční doba zpravidla dva roky, pro stavby dopravní a technické infrastruktury čtyři roky. V odůvodněných případech může stavební úřad určit delší dobu, maximálně sedm let. V červencovém podkladu bylo uvedeno maximum pěti let.",
+          "Při včasném zahájení provádění se podle obecného pravidla platnost prodlužuje na deset let od právní moci povolení nebo rozhodnutí o prodloužení jeho platnosti. U veřejně prospěšných a vyhrazených staveb včetně souvisejících staveb platí zvláštní pravidlo § 198 odst. 3: povolení nepozbývá platnosti, pokud bylo provádění zahájeno včas.",
+          "Stavebník může před skončením platnosti požádat o prodloužení; běžně vždy nejvýše o další dva roky, u vyhrazených staveb o dalších pět let. Pro dříve vydaná povolení je třeba posoudit přechodná ustanovení."
         ],
-        "example": "Povolení nabylo právní moci 1. 4. 2026 a jeho počáteční platnost byla dva roky. Stavba je řádně zahájena 1. 3. 2028. Při použití obecného pravidla bez dalšího prodloužení se desetiletá doba počítá od 1. 4. 2026, tedy nikoli až od března 2028. Jde o výukový příklad podle znění § 198 použitého v podkladu; u skutečného budoucího záměru ověř rozhodné znění zákona.",
-        "key": "2 roky základ, až 5 let odůvodněná počáteční platnost, 10 let při včasném zahájení od právní moci příslušného rozhodnutí.",
+        "example": "Model: běžná stavba mimo zvláštní režim. Povolení nabude právní moci 1. 2. 2027, počáteční platnost je dva roky, provádění začne 1. 9. 2028. Desetiletá platnost se počítá od 1. 2. 2027, nikoli od září 2028. Pokud by šlo o stavbu dopravní nebo technické infrastruktury, základní počáteční doba by byla čtyři roky. U veřejně prospěšné nebo vyhrazené stavby se ověří zvláštní pravidlo.",
+        "key": "Počáteční platnost: 2 / 4 roky, odůvodněné maximum 7 let. Obecně 10 let při včasném zahájení; zvláštní režim § 198 odst. 3.",
         "ids": [
           "A87"
         ],
         "check": {
-          "q": "Od kdy se při včasném zahájení provádění počítá desetiletá doba podle obecného pravidla?",
+          "q": "Jaká je od 1. 12. 2026 nejdelší počáteční platnost, kterou smí stavební úřad určit v odůvodněném případě?",
           "a": [
-            "Od právní moci povolení nebo rozhodnutí o prodloužení jeho platnosti.",
-            "Od prvního výkopu.",
-            "Od dokončení hrubé stavby."
+            "7 let.",
+            "5 let.",
+            "10 let."
           ],
           "correct": 0,
-          "why": "§ 198 odst. 1 určuje počátek doby."
+          "why": "Novela č. 215/2026 Sb., čl. I bod 456: základ 2 roky (dopravní a technická infrastruktura 4 roky), odůvodněné maximum 7 let. Jde o počáteční platnost, nikoli desetiletou dobu po zahájení."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Novela 215/2026 Sb. — § 198 odst. 1–4, čl. I body 456–459. Původní A87 je ponechána ve zdrojovém přehledu; cvičná otázka a výklad byly aktualizovány."
+        ]
       },
       {
         "title": "Změna záměru před dokončením a nepodstatná odchylka",
@@ -2050,7 +2073,9 @@ const lectureData = [
           "correct": 0,
           "why": "Změna půdorysného rozsahu vylučuje tento režim."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Novela 215/2026 Sb. — § 224 odst. 6 od 1. 12. 2026 stanoví výchozí rozhodné požadavky na výstavbu a územně plánovací dokumentaci ke dni podání žádosti o povolení původního záměru; stavebník může požádat o použití stavu ke dni žádosti o změnu nebo rozhodnutí. Zohledni přechodná pravidla."
+        ]
       }
     ],
     "exam": [
@@ -2147,15 +2172,15 @@ const lectureData = [
       },
       {
         "id": "A87",
-        "q": "Jak dlouhou dobu platí povolení stavby?",
+        "q": "Jaká je počáteční doba platnosti povolení a její horní hranice podle § 198 odst. 1 ve znění účinném od 1. 12. 2026?",
         "a": [
-          "Povolení stavby platí 2 roky, nejdéle 5 let ode dne nabytí právní moci; bylo-li provádění stavby zahájeno v době jeho platnosti, prodlužuje se doba platnosti povolení na 10 let ode dne právní moci povolení nebo rozhodnutí o prodloužení jeho platnosti.",
-          "vždy pouze jeden rok bez možnosti prodloužení",
-          "vždy deset let bez ohledu na zahájení stavby",
-          "bez časového omezení od právní moci"
+          "Zpravidla 2 roky; u staveb dopravní a technické infrastruktury 4 roky. V odůvodněných případech nejvýše 7 let.",
+          "2 roky u všech staveb, nejvýše 5 let.",
+          "Vždy 4 roky, nejvýše 10 let.",
+          "Vždy 7 let bez možnosti odlišné doby."
         ],
         "correct": 0,
-        "why": "2 roky základ, až 5 let odůvodněná počáteční platnost, 10 let při včasném zahájení od právní moci příslušného rozhodnutí. Právní opora: § 198 odst. 1 stavebního zákona.",
+        "why": "Novela č. 215/2026 Sb., čl. I bod 456: základ 2 roky (dopravní a technická infrastruktura 4 roky), odůvodněné maximum 7 let. Jde o počáteční platnost, nikoli desetiletou dobu po zahájení.",
         "block": 2
       },
       {
@@ -2199,7 +2224,7 @@ const lectureData = [
       }
     ],
     "code": "A7",
-    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář)."
+    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář). Dílčí aktualizace 2. 12. 2026: zákon 215/2026 Sb.; https://www.zakonyprolidi.cz/cs/2026-215 . Nejde o kompletní revizi ani nové vydání ČKAIT."
   },
   {
     "title": "Kolaudace, užívání, odstranění a kontrola",
@@ -2211,7 +2236,7 @@ const lectureData = [
         "title": "Kolaudace a dokončení stavby",
         "intro": "Dokončení stavebních prací ještě samo o sobě neznamená oprávnění stavbu užívat.",
         "paragraphs": [
-          "Obecně lze stavbu vyžadující povolení užívat na základě kolaudačního rozhodnutí k určenému účelu. Zkouškový podklad A91 uvádí výjimku pro jednoduché stavby s tím, že stavby pro bydlení a rodinnou rekreaci kolaudaci vyžadují.",
+          "Od 1. 12. 2026 vydává kolaudační rozhodnutí na žádost stavebníka nebo vlastníka stavební úřad či autorizovaný inspektor v zákonném rozsahu. U jednoduchých staveb jej vyžadují rodinné domy a stavby pro rodinnou rekreaci uvedené v příloze 2 odst. 1 písm. a) a vymezené bytové domy podle písm. b). Zařízení staveniště je výslovně vyňato z kolaudace bez ohledu na kategorii.",
           "U povolené stavby, která kolaudační rozhodnutí nepotřebuje, je možné užívání po dokončení v souladu s povoleným účelem; dokončení se neprodleně oznámí stavebnímu úřadu. Kolaudace ověřuje soulad skutečného provedení a způsobilost k užívání v zákonném rozsahu.",
           "Pokud se během provádění změnily technické normy, posuzuje se stavba podle norem platných při ověření dokumentace pro povolení (§ 233 odst. 3). Závěrečná kontrolní prohlídka se provádí, je-li pro ověření skutečného stavu nezbytná."
         ],
@@ -2232,7 +2257,9 @@ const lectureData = [
           "correct": 0,
           "why": "§ 234 odst. 1 váže prohlídku na potřebu ověřit skutečné provedení."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "§ 230 odst. 1 a 2 od 1. 12. 2026: rozšíření působnosti autorizovaných inspektorů a úprava výjimek z kolaudace; čl. I body 496–498 zákona 215/2026 Sb."
+        ]
       },
       {
         "title": "Samostatná část stavby, zkušební provoz a změna užívání",
@@ -2259,7 +2286,9 @@ const lectureData = [
           "correct": 0,
           "why": "§ 237 vymezuje účel zkušebního provozu."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Novela 215/2026 Sb. — § 230–245 se mění včetně možnosti autorizovaného inspektora rozhodovat v zákonném rozsahu o zkušebním provozu, předčasném užívání a změně v užívání."
+        ]
       },
       {
         "title": "Odstranění stavby a dodatečné povolení",
@@ -2288,7 +2317,9 @@ const lectureData = [
           "correct": 0,
           "why": "§ 247 výslovně zahrnuje stavby obsahující azbest."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Novela 215/2026 Sb. — Autorizovaný inspektor může v zákonem vymezeném případě jednoduché stavby vydat povolení odstranění jako první úkon v řízení. Nejde o obecné oprávnění k legalizaci nepovolených staveb."
+        ]
       },
       {
         "title": "Stavební kontrola a opatření k nápravě",
@@ -2320,15 +2351,15 @@ const lectureData = [
     "exam": [
       {
         "id": "A91",
-        "q": "Vyžadují všechny jednoduché stavby kolaudační rozhodnutí?",
+        "q": "Které jednoduché stavby podle § 230 odst. 2 ve znění od 1. 12. 2026 vyžadují kolaudační rozhodnutí?",
         "a": [
-          "Ne, kolaudační rozhodnutí vyžadují pouze jednoduché stavby pro bydlení a rodinnou rekreaci",
-          "Ano, všechny bez výjimky.",
-          "Ne, žádná jednoduchá stavba nevyžaduje kolaudaci.",
-          "Ano, pokud jsou financované ze soukromých prostředků."
+          "Stavby pro bydlení a rodinnou rekreaci dle přílohy 2 odst. 1 písm. a) a bytové domy dle písm. b).",
+          "Všechny jednoduché stavby včetně zařízení staveniště.",
+          "Žádné jednoduché stavby, ani rodinné domy.",
+          "Pouze jednoduché stavby financované z veřejných prostředků."
         ],
         "correct": 0,
-        "why": "Povolení záměru a kolaudační rozhodnutí jsou odlišné fáze; ne každá jednoduchá stavba se kolauduje. Právní opora: § 230 odst. 2 stavebního zákona a odstavec 1 písm. a) až c) a odstavec 2 písm. d) přílohy č. 2 ke stavebnímu zákonu.",
+        "why": "Čl. I body 496–498 novely 215/2026 Sb. upravují § 230. Kolaudaci vyžadují i uvedené jednoduché bytové domy; stavby zařízení staveniště ji nevyžadují bez ohledu na kategorii.",
         "block": 0
       },
       {
@@ -2489,7 +2520,7 @@ const lectureData = [
       }
     ],
     "code": "A8",
-    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář)."
+    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář). Dílčí aktualizace 2. 12. 2026: zákon 215/2026 Sb.; https://www.zakonyprolidi.cz/cs/2026-215 . Nejde o kompletní revizi ani nové vydání ČKAIT."
   },
   {
     "code": "B1",
@@ -6514,7 +6545,7 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "G",
-    "source": "ČKAIT V4, 30. 7. 2026; Vodní zákon 254/2001 Sb.; 274/2001 Sb.; 541/2020 Sb.; 100/2001 Sb.; 114/1992 Sb.; 201/2012 Sb.; 73/2012 Sb.; 383/2012 Sb.; 76/2002 Sb.; 25/2008 Sb. Výklad vychází ze zkušebního podkladu; u konkrétního záměru ověř aktuální předpis.",
+    "source": "ČKAIT V4, 30. 7. 2026; Vodní zákon 254/2001 Sb.; 274/2001 Sb.; 541/2020 Sb.; 100/2001 Sb.; 114/1992 Sb.; 201/2012 Sb.; 73/2012 Sb.; 383/2012 Sb.; 76/2002 Sb.; 25/2008 Sb. Výklad vychází ze zkušebního podkladu; u konkrétního záměru ověř aktuální předpis. Dílčí aktualizace 2. 12. 2026: zákon 215/2026 Sb.; https://www.zakonyprolidi.cz/cs/2026-215 . Nejde o kompletní revizi ani nové vydání ČKAIT.",
     "blocks": [
       {
         "title": "Povrchové a podzemní vody",
@@ -6541,7 +6572,9 @@ const lectureData = [
           "correct": 0,
           "why": "Vlastnictví pozemku nenahrazuje povolení nakládání s vodami."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Novela 215/2026 Sb. — Změna § 8 vodního zákona od 1. 12. 2026: vymezené vsakování či akumulace srážkové vody a následné využití nebo řízené odvádění do kanalizace nepotřebují povolení k nakládání s vodami. Jiná povolení a podmínky mohou být nadále potřebné."
+        ]
       },
       {
         "title": "Vodní díla, ochranná pásma a veřejné sítě",
@@ -6885,7 +6918,7 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "G",
-    "source": "ČKAIT V4, 30. 7. 2026; Vodní zákon 254/2001 Sb.; 274/2001 Sb.; 541/2020 Sb.; 100/2001 Sb.; 114/1992 Sb.; 201/2012 Sb.; 73/2012 Sb.; 383/2012 Sb.; 76/2002 Sb.; 25/2008 Sb. Výklad vychází ze zkušebního podkladu; u konkrétního záměru ověř aktuální předpis.",
+    "source": "ČKAIT V4, 30. 7. 2026; Vodní zákon 254/2001 Sb.; 274/2001 Sb.; 541/2020 Sb.; 100/2001 Sb.; 114/1992 Sb.; 201/2012 Sb.; 73/2012 Sb.; 383/2012 Sb.; 76/2002 Sb.; 25/2008 Sb. Výklad vychází ze zkušebního podkladu; u konkrétního záměru ověř aktuální předpis. Dílčí aktualizace 2. 12. 2026: zákon 215/2026 Sb.; https://www.zakonyprolidi.cz/cs/2026-215 . Nejde o kompletní revizi ani nové vydání ČKAIT.",
     "blocks": [
       {
         "title": "Posuzování vlivů a navazující řízení",
@@ -6913,7 +6946,9 @@ const lectureData = [
           "correct": 0,
           "why": "§ 9a určuje roli stanoviska."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Novela 215/2026 Sb. — Změny § 9a a příloh zákona o EIA: platnost stanoviska a limity pro zjišťovací řízení. U skutečného projektu ověř aktuální limity a přechodná ustanovení."
+        ]
       },
       {
         "title": "Chráněná území a krajinné prvky",
@@ -6942,7 +6977,9 @@ const lectureData = [
           "correct": 0,
           "why": "Rozlišuj § 3 a § 6 zákona č. 114/1992 Sb."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Novela 215/2026 Sb. — § 12 odst. 4, § 37 a § 44 zákona o ochraně přírody a krajiny se mění od 1. 12. 2026. Nejde o plošné zrušení ochrany; zkoumej konkrétní podmínky výjimky."
+        ]
       }
     ],
     "exam": [
@@ -10734,7 +10771,7 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 8,
     "topic": "M",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákony 254/2001 Sb., 274/2001 Sb. a stavební zákon. Výklad vychází ze zkušebního podkladu; zvláštní podmínky ověř v aktuálním předpisu.",
+    "source": "ČKAIT V4, 30. 7. 2026; Zákony 254/2001 Sb., 274/2001 Sb. a stavební zákon. Výklad vychází ze zkušebního podkladu; zvláštní podmínky ověř v aktuálním předpisu. Dílčí aktualizace 2. 12. 2026: zákon 215/2026 Sb.; https://www.zakonyprolidi.cz/cs/2026-215 . Nejde o kompletní revizi ani nové vydání ČKAIT.",
     "blocks": [
       {
         "title": "Vodní dílo a nakládání s vodami",
@@ -10767,7 +10804,9 @@ const lectureData = [
           "correct": 0,
           "why": "Vodní zákon přípojky z vodních děl vylučuje."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Novela 215/2026 Sb. — Změna § 8 vodního zákona: vymezené nakládání se srážkovými vodami bez vodoprávního povolení; povolení vodního díla a jiné povinnosti se posuzují odděleně."
+        ]
       }
     ],
     "exam": [
