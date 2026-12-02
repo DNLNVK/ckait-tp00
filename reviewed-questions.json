@@ -1004,7 +1004,8 @@
       "výhradně zastavěná část území",
       "každá plocha stejného druhu využití bez ohledu na hranice"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K2": {
     "options": [
@@ -1013,7 +1014,8 @@
       "každý výrobek plnící funkci stavby bez ohledu na základ",
       "nezastřešená zpevněná plocha"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K3": {
     "options": [
@@ -1023,7 +1025,8 @@
       "Je součástí pozemku pouze u staveb obce."
     ],
     "kind": "curated",
-    "q": "Jaké je obecné pravidlo pro trvalou stavbu na pozemku podle občanského zákoníku, nejde-li o zákonnou výjimku?"
+    "q": "Jaké je obecné pravidlo pro trvalou stavbu na pozemku podle občanského zákoníku, nejde-li o zákonnou výjimku?",
+    "sourceCompared": "2026-11-25"
   },
   "K4": {
     "options": [
@@ -1032,7 +1035,8 @@
       "veškeré movité věci umístěné na pozemku",
       "pouze budovy s číslem popisným a žádná další práva"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K5": {
     "options": [
@@ -1051,7 +1055,8 @@
       "výhradně elektronické",
       "ústního prohlášení bez písemnosti"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K7": {
     "options": [
@@ -1060,7 +1065,8 @@
       "k okamžiku vydání rozhodnutí o povolení vkladu",
       "k okamžiku doručení rozhodnutí poslednímu účastníkovi"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K8": {
     "options": [
@@ -1069,7 +1075,8 @@
       "výhradně dosavadní vlastník nemovitosti",
       "výhradně katastrální úřad"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K9": {
     "options": [
@@ -1078,7 +1085,8 @@
       "10 dnů ode dne odeslání informace o vyznačení plomby",
       "30 dnů ode dne odeslání informace o vyznačení plomby"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K10": {
     "options": [
@@ -1087,7 +1095,8 @@
       "je přípustný rozklad",
       "je přípustná obnova řízení na návrh každého účastníka"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K11": {
     "options": [
@@ -1096,7 +1105,8 @@
       "je přípustné odvolání k obecnímu úřadu do 15 dnů",
       "je přípustná žaloba ve lhůtě 90 dnů od doručení rozhodnutí"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K12": {
     "options": [
@@ -1105,7 +1115,8 @@
       "doklad o kolaudaci stavby",
       "rozpočtový podklad určující cenu zeměměřických prací"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K13": {
     "options": [
@@ -1114,7 +1125,8 @@
       "pouze při zápisu změny vlastníka bez změny hranic",
       "pouze pokud se zapisuje nová výše kupní ceny"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K14": {
     "options": [
@@ -1123,7 +1135,8 @@
       "výhradně informace o dosažených kupních cenách",
       "pouze geometrické změny parcel"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K15": {
     "options": [
@@ -1132,7 +1145,8 @@
       "je geometrické rozdělení parcely",
       "je forma stavebního povolení"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K16": {
     "options": [
@@ -1141,7 +1155,8 @@
       "výhradně změnou vlastníků všech parcel",
       "výhradně vydáním územního plánu"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K17": {
     "options": [
@@ -1150,7 +1165,8 @@
       "pouze výměra parcely",
       "pouze druh pozemku a evidovaná cena"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K18": {
     "options": [
@@ -1159,7 +1175,8 @@
       "je přístupný výhradně vlastníkům nemovitostí",
       "je přístupný výhradně katastrálním úřadům"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K19": {
     "q": "Které údaje nelze získávat formou nahlížení do katastru nemovitostí?",
@@ -1181,7 +1198,8 @@
       "Výhradně stavebnímu úřadu.",
       "Nikomu ani po prokázání totožnosti."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K21": {
     "options": [
@@ -1190,7 +1208,8 @@
       "pouze autorizovaný zeměměřický inženýr",
       "pouze orgán veřejné moci"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K22": {
     "options": [
@@ -1199,7 +1218,8 @@
       "výhradně osoby s vysokoškolským vzděláním v právu",
       "výhradně stavební podnikatelé bez ohledu na vzdělání"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K23": {
     "options": [
@@ -1208,7 +1228,8 @@
       "vstupovat na pozemky bez předchozího oznámení bez ohledu na okolnosti",
       "vstupovat pouze na vlastní pozemky"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K24": {
     "options": [
@@ -1217,7 +1238,8 @@
       "pouze o architektonickou vizualizaci stavby",
       "pouze o seznam dodavatelů stavby"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K25": {
     "options": [
@@ -1226,7 +1248,8 @@
       "výhradně vlastníkem dotčeného pozemku",
       "výhradně projektantem stavby"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K26": {
     "options": [
@@ -1235,7 +1258,8 @@
       "kdo absolvoval kurz práce s mapou",
       "kdo vlastní geodetický přístroj bez ohledu na kvalifikaci"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K27": {
     "options": [
@@ -1244,7 +1268,8 @@
       "rozpočtů veřejných stavebních zakázek",
       "požárně bezpečnostního řešení staveb"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "L10": {
     "options": [

@@ -10044,7 +10044,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Katastrální definice budovy se liší od stavební; parcelní číslo musí mít vazbu na katastrální území. Právní opora: § 2 písm. a) katastrálního zákona."
+        "why": "Pozemek vymezují zákonem určené hranice; samotný plot ani druh využití definici nenahrazuje. Právní opora: § 2 písm. a) katastrálního zákona."
       },
       {
         "id": "K2",
@@ -10057,7 +10057,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Katastrální definice budovy se liší od stavební; parcelní číslo musí mít vazbu na katastrální území. Právní opora: § 2 písm. l) katastrálního zákona."
+        "why": "Katastrální budova je nadzemní, založená na pevném základu, prostorově soustředěná a převážně uzavřená stěnami a střechou. Právní opora: § 2 písm. l) katastrálního zákona."
       },
       {
         "id": "K3",
@@ -10070,7 +10070,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Katastrální definice budovy se liší od stavební; parcelní číslo musí mít vazbu na katastrální území. Právní opora: § 506 odst. 1 občanského zákoníku."
+        "why": "Obecně je stavba součástí pozemku; § 506 výslovně vylučuje dočasné stavby. Další výjimky obsahuje např. § 509 a přechodná úprava § 3055. Právní opora: § 506 odst. 1 občanského zákoníku."
       },
       {
         "id": "K4",
@@ -10083,7 +10083,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Katastrální definice budovy se liší od stavební; parcelní číslo musí mít vazbu na katastrální území. Právní opora: § 3 odst. 1 katastrálního zákona."
+        "why": "Evidence zahrnuje parcely, zákonem vymezené samostatné budovy, oba typy jednotek, právo stavby a další nemovitosti určené předpisem. Právní opora: § 3 odst. 1 katastrálního zákona."
       },
       {
         "id": "K5",
@@ -10109,7 +10109,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Katastrální definice budovy se liší od stavební; parcelní číslo musí mít vazbu na katastrální území. Právní opora: § 51 katastrálního zákona."
+        "why": "Závazný výčet obsahuje parcelní číslo, geometrické určení nemovitosti a název i geometrické určení katastrálního území; nikoli samotnou výměru. Právní opora: § 51 katastrálního zákona."
       },
       {
         "id": "K6",
@@ -10122,7 +10122,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Vklad: účinky k doručení návrhu; 20 dnů od odeslání informace; žaloba proti zamítnutí do 30 dnů. Právní opora: § 7 odst. 1 katastrálního zákona."
+        "why": "Zápis práv vychází z listiny v papírové nebo elektronické podobě. Elektronická listina má další požadavky podle § 7 odst. 1. Právní opora: § 7 odst. 1 katastrálního zákona."
       },
       {
         "id": "K7",
@@ -10135,7 +10135,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Vklad: účinky k doručení návrhu; 20 dnů od odeslání informace; žaloba proti zamítnutí do 30 dnů. Právní opora: § 10 katastrálního zákona."
+        "why": "Rozhodný okamžik právních účinků je doručení návrhu příslušnému úřadu, nikoli datum smlouvy či rozhodnutí. Právní opora: § 10 katastrálního zákona."
       },
       {
         "id": "K8",
@@ -10148,7 +10148,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Vklad: účinky k doručení návrhu; 20 dnů od odeslání informace; žaloba proti zamítnutí do 30 dnů. Právní opora: § 13 katastrálního zákona."
+        "why": "Účastníky jsou osoby, jejichž práva se zápisem vznikají, mění, rozšiřují, omezují nebo zanikají; nejde jen o navrhovatele. Právní opora: § 13 katastrálního zákona."
       },
       {
         "id": "K9",
@@ -10161,7 +10161,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Vklad: účinky k doručení návrhu; 20 dnů od odeslání informace; žaloba proti zamítnutí do 30 dnů. Právní opora: § 18 odst. 1 katastrálního zákona."
+        "why": "Ochranná lhůta činí 20 dnů od odeslání informace podle § 16 odst. 1, nikoli od podání návrhu. Právní opora: § 18 odst. 1 katastrálního zákona."
       },
       {
         "id": "K10",
@@ -10174,7 +10174,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Vklad: účinky k doručení návrhu; 20 dnů od odeslání informace; žaloba proti zamítnutí do 30 dnů. Právní opora: § 18 odst. 4 katastrálního zákona."
+        "why": "Proti povolení vkladu § 18 odst. 4 vylučuje opravné prostředky, přezkum, obnovu i uvedenou žalobu podle OSŘ. Právní opora: § 18 odst. 4 katastrálního zákona."
       },
       {
         "id": "K11",
@@ -10187,7 +10187,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Vklad: účinky k doručení návrhu; 20 dnů od odeslání informace; žaloba proti zamítnutí do 30 dnů. Právní opora: § 18 odst. 5 katastrálního zákona."
+        "why": "Proti zamítnutí je přípustná žaloba podle OSŘ do 30 dnů od doručení rozhodnutí; běžné odvolání není přípustné. Právní opora: § 18 odst. 5 katastrálního zákona."
       },
       {
         "id": "K14",
@@ -10200,7 +10200,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Vklad: účinky k doručení návrhu; 20 dnů od odeslání informace; žaloba proti zamítnutí do 30 dnů. Právní opora: § 6 katastrálního zákona."
+        "why": "Záznam slouží zápisu práv odvozených od vlastnického práva; konkrétní výčet uvádí § 19. Právní opora: § 6 katastrálního zákona."
       },
       {
         "id": "K15",
@@ -10213,7 +10213,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Vklad: účinky k doručení návrhu; 20 dnů od odeslání informace; žaloba proti zamítnutí do 30 dnů. Právní opora: § 6 katastrálního zákona."
+        "why": "Poznámka zaznamenává významné informace o nemovitosti či evidované osobě; sama nepřevádí vlastnické právo. Právní opora: § 6 katastrálního zákona."
       }
     ]
   },
@@ -10293,7 +10293,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: GP je technický podklad, nikoli převodní listina. Právní opora: § 2 písm. j) katastrálního zákona."
+        "why": "Geometrický plán je technický podklad pro listiny měnící geodetické a popisné informace, nikoli samostatná převodní listina. Právní opora: § 2 písm. j) katastrálního zákona."
       },
       {
         "id": "K13",
@@ -10306,7 +10306,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: GP je technický podklad, nikoli převodní listina. Právní opora: § 48 odst. 1 katastrálního zákona."
+        "why": "Geometrický plán se vyžaduje při zobrazení předmětu zápisu do mapy, zpřesnění geometrického a polohového určení nebo soudním určení hranice. Právní opora: § 48 odst. 1 katastrálního zákona."
       },
       {
         "id": "K16",
@@ -10319,7 +10319,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: GP je technický podklad, nikoli převodní listina. Právní opora: § 40 odst. 1 katastrálního zákona."
+        "why": "Obnova operátu má tři zákonné způsoby: nové mapování, přepracování geodetických informací a využití výsledků pozemkových úprav. Právní opora: § 40 odst. 1 katastrálního zákona."
       },
       {
         "id": "K18",
@@ -10332,7 +10332,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Nahlížení nezahrnuje celorepublikový přehled vlastnictví, sbírku listin a dosažené ceny. Právní opora: § 1 odst. 1 a § 52 katastrálního zákona."
+        "why": "Katastr je veřejný seznam. Způsoby a omezení poskytování údajů upravuje zejména § 52. Právní opora: § 1 odst. 1 a § 52 katastrálního zákona."
       },
       {
         "id": "K19",
@@ -10358,7 +10358,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Nahlížení nezahrnuje celorepublikový přehled vlastnictví, sbírku listin a dosažené ceny. Právní opora: § 52 odst. 4 katastrálního zákona."
+        "why": "Při poskytování údajů ze sbírky listin či pozemkové knihy je vyžadováno prokázání totožnosti. Právní opora: § 52 odst. 4 katastrálního zákona."
       },
       {
         "id": "K21",
@@ -10371,7 +10371,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Nahlížení nezahrnuje celorepublikový přehled vlastnictví, sbírku listin a dosažené ceny. Právní opora: § 55 odst. 3 katastrálního zákona."
+        "why": "Studijní klíč hovoří o žádosti o zřízení dálkového přístupu. Zákon stanoví obecné právo placeného přístupu za podmínek prováděcího předpisu; ČÚZK nabízí i elektronickou žádost a přístup bez registrace. Právní opora: § 55 odst. 3 katastrálního zákona."
       }
     ]
   },
@@ -10426,7 +10426,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Geodetická odborná způsobilost ≠ ověření AZI ≠ autorizace ČKAIT. Právní opora: § 3 odst. 3 a 4 zákona č. 200/1994 Sb.."
+        "why": "Studijní klíč spojuje odbornou způsobilost s ukončeným zeměměřickým středoškolským nebo vysokoškolským vzděláním. Právní opora: § 3 odst. 3 a 4 zákona č. 200/1994 Sb.."
       },
       {
         "id": "K23",
@@ -10439,7 +10439,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Geodetická odborná způsobilost ≠ ověření AZI ≠ autorizace ČKAIT. Právní opora: § 7 odst. 1 zákona č. 200/1994 Sb.."
+        "why": "Studijní klíč rozlišuje předchozí oznámení vstupu či vjezdu na pozemek a souhlas ke vstupu do stavby. Právní opora: § 7 odst. 1 zákona č. 200/1994 Sb.."
       },
       {
         "id": "K24",
@@ -10452,7 +10452,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Geodetická odborná způsobilost ≠ ověření AZI ≠ autorizace ČKAIT. Právní opora: § 12 odst. 2 zákona č. 200/1994 Sb.."
+        "why": "Studijní klíč vyjmenovává geodetický podklad, vytyčovací síť, dokumentaci vytyčení a dohledu a geodetickou část skutečného provedení. Právní opora: § 12 odst. 2 zákona č. 200/1994 Sb.."
       },
       {
         "id": "K25",
@@ -10465,7 +10465,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Geodetická odborná způsobilost ≠ ověření AZI ≠ autorizace ČKAIT. Právní opora: § 12 odst, 3 zákona č. 200/1994 Sb.."
+        "why": "Podklad přiřazuje ověření výsledků vytvořených při výkonu působnosti zeměměřických a katastrálních orgánů těmto orgánům. Právní opora: § 12 odst, 3 zákona č. 200/1994 Sb.."
       },
       {
         "id": "K26",
@@ -10478,7 +10478,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Geodetická odborná způsobilost ≠ ověření AZI ≠ autorizace ČKAIT. Právní opora: § 16e odst 1 zákona č. 200/1994 Sb.."
+        "why": "Podklad definuje AZI udělením autorizace Českou komorou zeměměřičů a zápisem do jejího rejstříku. Právní opora: § 16e odst 1 zákona č. 200/1994 Sb.."
       },
       {
         "id": "K27",
@@ -10491,7 +10491,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Geodetická odborná způsobilost ≠ ověření AZI ≠ autorizace ČKAIT. Právní opora: § 16f odst. 1 písm. c) zákona č. 200/1994 Sb.."
+        "why": "Podklad zahrnuje autorizaci pro ověřování výsledků pro digitální technickou mapu a ve výstavbě. Právní opora: § 16f odst. 1 písm. c) zákona č. 200/1994 Sb.."
       }
     ]
   },

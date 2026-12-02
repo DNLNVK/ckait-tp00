@@ -9,8 +9,8 @@ const flashcardOverrides={
     null
   ],
   "K3": [
-    "Je trvalá stavba podle občanského zákoníku zpravidla součástí pozemku?",
-    "Ano, pokud se neuplatní zákonná výjimka."
+    "Jaké je obecné pravidlo pro stavbu jako součást pozemku a jakou výjimku uvádí § 506 odst. 1?",
+    "Stavba je zpravidla součástí pozemku; výslovnou výjimkou jsou dočasné stavby. Existují i další zákonné výjimky."
   ],
   "K4": [
     "Jaké nemovité věci a právo stavby se evidují v katastru?",
@@ -30,7 +30,7 @@ const flashcardOverrides={
   ],
   "K8": [
     "Kdo je účastníkem vkladového řízení?",
-    null
+    "Osoby, jejichž právo vzniká, mění se, rozšiřuje, omezuje nebo zaniká."
   ],
   "K9": [
     "Jaká ochranná lhůta musí uplynout před povolením vkladu?",
@@ -78,7 +78,7 @@ const flashcardOverrides={
   ],
   "K20": [
     "Za jaké podmínky lze získat údaje ze sbírky listin katastru nebo pozemkové knihy?",
-    null
+    "Žadatel musí prokázat svou totožnost."
   ],
   "K21": [
     "Kdo může získat placený dálkový přístup k elektronickým údajům katastru?",
@@ -105,8 +105,8 @@ const flashcardOverrides={
     null
   ],
   "K27": [
-    "Pro ověřování jakých výsledků v oblasti výstavby a digitálních technických map uděluje ČKZ autorizaci?",
-    null
+    "Zahrnuje autorizace České komory zeměměřičů také ověřování výsledků zeměměřických činností pro DTM a výstavbu?",
+    "Ano, tento rozsah je uveden v § 16f odst. 1 písm. c) zákona o zeměměřictví."
   ],
   "D22": [
     "Odpovídá zhotovitel stavby za vady způsobené jeho subdodavateli?",

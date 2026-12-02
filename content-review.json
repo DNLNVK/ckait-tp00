@@ -1731,20 +1731,76 @@
       "pass2": null
     },
     "K1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 44, K1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=44",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Pozemek vymezují zákonem určené hranice; samotný plot ani druh využití definici nenahrazuje."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 256/2013 Sb., katastrální zákon, konsolidované znění (Zákony pro lidi); e-Sbírka potvrzuje verzi",
+        "locator": "§ 2 písm. a) katastrálního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2013-256",
+        "version": "2025-10-01",
+        "checked": "2026-12-02",
+        "findings": "Pozemek vymezují zákonem určené hranice; samotný plot ani druh využití definici nenahrazuje. Správná možnost odpovídá ustanovení, ostatní tři jsou s ním v rozporu. Referenční oficiální znění: https://e-sbirka.gov.cz/sb/2013/256?odkazId=40055239"
+      }
     },
     "K2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 44, K2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=44",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Katastrální budova je nadzemní, založená na pevném základu, prostorově soustředěná a převážně uzavřená stěnami a střechou."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 256/2013 Sb., katastrální zákon, konsolidované znění (Zákony pro lidi); e-Sbírka potvrzuje verzi",
+        "locator": "§ 2 písm. l) katastrálního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2013-256",
+        "version": "2025-10-01",
+        "checked": "2026-12-02",
+        "findings": "Katastrální budova je nadzemní, založená na pevném základu, prostorově soustředěná a převážně uzavřená stěnami a střechou. Správná možnost odpovídá ustanovení, ostatní tři jsou s ním v rozporu. Referenční oficiální znění: https://e-sbirka.gov.cz/sb/2013/256?odkazId=40055239"
+      }
     },
     "K3": {
-      "pass1": null,
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 45, K3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=45",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Obecně je stavba součástí pozemku; § 506 výslovně vylučuje dočasné stavby. Další výjimky obsahuje např. § 509 a přechodná úprava § 3055."
+      },
       "pass2": null
     },
     "K4": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 45, K4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=45",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Evidence zahrnuje parcely, zákonem vymezené samostatné budovy, oba typy jednotek, právo stavby a další nemovitosti určené předpisem."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 256/2013 Sb., katastrální zákon, konsolidované znění (Zákony pro lidi); e-Sbírka potvrzuje verzi",
+        "locator": "§ 3 odst. 1 katastrálního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2013-256",
+        "version": "2025-10-01",
+        "checked": "2026-12-02",
+        "findings": "Evidence zahrnuje parcely, zákonem vymezené samostatné budovy, oba typy jednotek, právo stavby a další nemovitosti určené předpisem. Správná možnost odpovídá ustanovení, ostatní tři jsou s ním v rozporu. Referenční oficiální znění: https://e-sbirka.gov.cz/sb/2013/256?odkazId=40055239"
+      }
     },
     "K5": {
       "pass1": {
@@ -1767,56 +1823,264 @@
       }
     },
     "K6": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 45, K6",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=45",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Zápis práv vychází z listiny v papírové nebo elektronické podobě. Elektronická listina má další požadavky podle § 7 odst. 1."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 256/2013 Sb., katastrální zákon, konsolidované znění (Zákony pro lidi); e-Sbírka potvrzuje verzi",
+        "locator": "§ 7 odst. 1 katastrálního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2013-256",
+        "version": "2025-10-01",
+        "checked": "2026-12-02",
+        "findings": "Zápis práv vychází z listiny v papírové nebo elektronické podobě. Elektronická listina má další požadavky podle § 7 odst. 1. Správná možnost odpovídá ustanovení, ostatní tři jsou s ním v rozporu. Referenční oficiální znění: https://e-sbirka.gov.cz/sb/2013/256?odkazId=40055239"
+      }
     },
     "K7": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 45, K7",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=45",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Rozhodný okamžik právních účinků je doručení návrhu příslušnému úřadu, nikoli datum smlouvy či rozhodnutí."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 256/2013 Sb., katastrální zákon, konsolidované znění (Zákony pro lidi); e-Sbírka potvrzuje verzi",
+        "locator": "§ 10 katastrálního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2013-256",
+        "version": "2025-10-01",
+        "checked": "2026-12-02",
+        "findings": "Rozhodný okamžik právních účinků je doručení návrhu příslušnému úřadu, nikoli datum smlouvy či rozhodnutí. Správná možnost odpovídá ustanovení, ostatní tři jsou s ním v rozporu. Referenční oficiální znění: https://e-sbirka.gov.cz/sb/2013/256?odkazId=40055239"
+      }
     },
     "K8": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 45, K8",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=45",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Účastníky jsou osoby, jejichž práva se zápisem vznikají, mění, rozšiřují, omezují nebo zanikají; nejde jen o navrhovatele."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 256/2013 Sb., katastrální zákon, konsolidované znění (Zákony pro lidi); e-Sbírka potvrzuje verzi",
+        "locator": "§ 13 katastrálního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2013-256",
+        "version": "2025-10-01",
+        "checked": "2026-12-02",
+        "findings": "Účastníky jsou osoby, jejichž práva se zápisem vznikají, mění, rozšiřují, omezují nebo zanikají; nejde jen o navrhovatele. Správná možnost odpovídá ustanovení, ostatní tři jsou s ním v rozporu. Referenční oficiální znění: https://e-sbirka.gov.cz/sb/2013/256?odkazId=40055239"
+      }
     },
     "K9": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 45, K9",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=45",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Ochranná lhůta činí 20 dnů od odeslání informace podle § 16 odst. 1, nikoli od podání návrhu."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 256/2013 Sb., katastrální zákon, konsolidované znění (Zákony pro lidi); e-Sbírka potvrzuje verzi",
+        "locator": "§ 18 odst. 1 katastrálního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2013-256",
+        "version": "2025-10-01",
+        "checked": "2026-12-02",
+        "findings": "Ochranná lhůta činí 20 dnů od odeslání informace podle § 16 odst. 1, nikoli od podání návrhu. Správná možnost odpovídá ustanovení, ostatní tři jsou s ním v rozporu. Referenční oficiální znění: https://e-sbirka.gov.cz/sb/2013/256?odkazId=40055239"
+      }
     },
     "K10": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 45, K10",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=45",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Proti povolení vkladu § 18 odst. 4 vylučuje opravné prostředky, přezkum, obnovu i uvedenou žalobu podle OSŘ."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 256/2013 Sb., katastrální zákon, konsolidované znění (Zákony pro lidi); e-Sbírka potvrzuje verzi",
+        "locator": "§ 18 odst. 4 katastrálního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2013-256",
+        "version": "2025-10-01",
+        "checked": "2026-12-02",
+        "findings": "Proti povolení vkladu § 18 odst. 4 vylučuje opravné prostředky, přezkum, obnovu i uvedenou žalobu podle OSŘ. Správná možnost odpovídá ustanovení, ostatní tři jsou s ním v rozporu. Referenční oficiální znění: https://e-sbirka.gov.cz/sb/2013/256?odkazId=40055239"
+      }
     },
     "K11": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 45, K11",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=45",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Proti zamítnutí je přípustná žaloba podle OSŘ do 30 dnů od doručení rozhodnutí; běžné odvolání není přípustné."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 256/2013 Sb., katastrální zákon, konsolidované znění (Zákony pro lidi); e-Sbírka potvrzuje verzi",
+        "locator": "§ 18 odst. 5 katastrálního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2013-256",
+        "version": "2025-10-01",
+        "checked": "2026-12-02",
+        "findings": "Proti zamítnutí je přípustná žaloba podle OSŘ do 30 dnů od doručení rozhodnutí; běžné odvolání není přípustné. Správná možnost odpovídá ustanovení, ostatní tři jsou s ním v rozporu. Referenční oficiální znění: https://e-sbirka.gov.cz/sb/2013/256?odkazId=40055239"
+      }
     },
     "K12": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 45, K12",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=45",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Geometrický plán je technický podklad pro listiny měnící geodetické a popisné informace, nikoli samostatná převodní listina."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 256/2013 Sb., katastrální zákon, konsolidované znění (Zákony pro lidi); e-Sbírka potvrzuje verzi",
+        "locator": "§ 2 písm. j) katastrálního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2013-256",
+        "version": "2025-10-01",
+        "checked": "2026-12-02",
+        "findings": "Geometrický plán je technický podklad pro listiny měnící geodetické a popisné informace, nikoli samostatná převodní listina. Správná možnost odpovídá ustanovení, ostatní tři jsou s ním v rozporu. Referenční oficiální znění: https://e-sbirka.gov.cz/sb/2013/256?odkazId=40055239"
+      }
     },
     "K13": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 45, K13",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=45",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Geometrický plán se vyžaduje při zobrazení předmětu zápisu do mapy, zpřesnění geometrického a polohového určení nebo soudním určení hranice."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 256/2013 Sb., katastrální zákon, konsolidované znění (Zákony pro lidi); e-Sbírka potvrzuje verzi",
+        "locator": "§ 48 odst. 1 katastrálního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2013-256",
+        "version": "2025-10-01",
+        "checked": "2026-12-02",
+        "findings": "Geometrický plán se vyžaduje při zobrazení předmětu zápisu do mapy, zpřesnění geometrického a polohového určení nebo soudním určení hranice. Správná možnost odpovídá ustanovení, ostatní tři jsou s ním v rozporu. Referenční oficiální znění: https://e-sbirka.gov.cz/sb/2013/256?odkazId=40055239"
+      }
     },
     "K14": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 45, K14",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=45",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Záznam slouží zápisu práv odvozených od vlastnického práva; konkrétní výčet uvádí § 19."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 256/2013 Sb., katastrální zákon, konsolidované znění (Zákony pro lidi); e-Sbírka potvrzuje verzi",
+        "locator": "§ 6 katastrálního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2013-256",
+        "version": "2025-10-01",
+        "checked": "2026-12-02",
+        "findings": "Záznam slouží zápisu práv odvozených od vlastnického práva; konkrétní výčet uvádí § 19. Správná možnost odpovídá ustanovení, ostatní tři jsou s ním v rozporu. Referenční oficiální znění: https://e-sbirka.gov.cz/sb/2013/256?odkazId=40055239"
+      }
     },
     "K15": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 45, K15",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=45",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Poznámka zaznamenává významné informace o nemovitosti či evidované osobě; sama nepřevádí vlastnické právo."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 256/2013 Sb., katastrální zákon, konsolidované znění (Zákony pro lidi); e-Sbírka potvrzuje verzi",
+        "locator": "§ 6 katastrálního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2013-256",
+        "version": "2025-10-01",
+        "checked": "2026-12-02",
+        "findings": "Poznámka zaznamenává významné informace o nemovitosti či evidované osobě; sama nepřevádí vlastnické právo. Správná možnost odpovídá ustanovení, ostatní tři jsou s ním v rozporu. Referenční oficiální znění: https://e-sbirka.gov.cz/sb/2013/256?odkazId=40055239"
+      }
     },
     "K16": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 45, K16",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=45",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Obnova operátu má tři zákonné způsoby: nové mapování, přepracování geodetických informací a využití výsledků pozemkových úprav."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 256/2013 Sb., katastrální zákon, konsolidované znění (Zákony pro lidi); e-Sbírka potvrzuje verzi",
+        "locator": "§ 40 odst. 1 katastrálního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2013-256",
+        "version": "2025-10-01",
+        "checked": "2026-12-02",
+        "findings": "Obnova operátu má tři zákonné způsoby: nové mapování, přepracování geodetických informací a využití výsledků pozemkových úprav. Správná možnost odpovídá ustanovení, ostatní tři jsou s ním v rozporu. Referenční oficiální znění: https://e-sbirka.gov.cz/sb/2013/256?odkazId=40055239"
+      }
     },
     "K17": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 46, K17",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=46",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Závazný výčet obsahuje parcelní číslo, geometrické určení nemovitosti a název i geometrické určení katastrálního území; nikoli samotnou výměru."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 256/2013 Sb., katastrální zákon, konsolidované znění (Zákony pro lidi); e-Sbírka potvrzuje verzi",
+        "locator": "§ 51 katastrálního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2013-256",
+        "version": "2025-10-01",
+        "checked": "2026-12-02",
+        "findings": "Závazný výčet obsahuje parcelní číslo, geometrické určení nemovitosti a název i geometrické určení katastrálního území; nikoli samotnou výměru. Správná možnost odpovídá ustanovení, ostatní tři jsou s ním v rozporu. Referenční oficiální znění: https://e-sbirka.gov.cz/sb/2013/256?odkazId=40055239"
+      }
     },
     "K18": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 46, K18",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=46",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Katastr je veřejný seznam. Způsoby a omezení poskytování údajů upravuje zejména § 52."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 256/2013 Sb., katastrální zákon, konsolidované znění (Zákony pro lidi); e-Sbírka potvrzuje verzi",
+        "locator": "§ 1 odst. 1 a § 52 katastrálního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2013-256",
+        "version": "2025-10-01",
+        "checked": "2026-12-02",
+        "findings": "Katastr je veřejný seznam. Způsoby a omezení poskytování údajů upravuje zejména § 52. Správná možnost odpovídá ustanovení, ostatní tři jsou s ním v rozporu. Referenční oficiální znění: https://e-sbirka.gov.cz/sb/2013/256?odkazId=40055239"
+      }
     },
     "K19": {
       "pass1": {
@@ -1839,35 +2103,115 @@
       }
     },
     "K20": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 46, K20",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=46",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Při poskytování údajů ze sbírky listin či pozemkové knihy je vyžadováno prokázání totožnosti."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 256/2013 Sb., katastrální zákon, konsolidované znění (Zákony pro lidi); e-Sbírka potvrzuje verzi",
+        "locator": "§ 52 odst. 4 katastrálního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2013-256",
+        "version": "2025-10-01",
+        "checked": "2026-12-02",
+        "findings": "Při poskytování údajů ze sbírky listin či pozemkové knihy je vyžadováno prokázání totožnosti. Správná možnost odpovídá ustanovení, ostatní tři jsou s ním v rozporu. Referenční oficiální znění: https://e-sbirka.gov.cz/sb/2013/256?odkazId=40055239"
+      }
     },
     "K21": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 46, K21",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=46",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Studijní klíč hovoří o žádosti o zřízení dálkového přístupu. Zákon stanoví obecné právo placeného přístupu za podmínek prováděcího předpisu; ČÚZK nabízí i elektronickou žádost a přístup bez registrace."
+      },
+      "pass2": {
+        "status": "blocked",
+        "document": "Zákon č. 256/2013 Sb. a ČÚZK – Zřízení účtu dálkového přístupu",
+        "locator": "§ 55 odst. 3; zřízení účtu a DPN",
+        "source": "https://cuzk.gov.cz/Katastr-nemovitosti/Poskytovani-udaju-z-KN/Dalkovy-pristup/Zrizeni-uctu-dalkoveho-pristupu.aspx",
+        "version": "zákon od 2025-10-01; web ČÚZK k datu kontroly",
+        "checked": "2026-12-02",
+        "findings": "Studijní klíč hovoří o žádosti o zřízení dálkového přístupu. Zákon stanoví obecné právo placeného přístupu za podmínek prováděcího předpisu; ČÚZK nabízí i elektronickou žádost a přístup bez registrace. Nutno ještě ověřit přesné znění § 11 prováděcí vyhlášky č. 358/2013 Sb.; nejde zatím o potvrzený rozpor."
+      }
     },
     "K22": {
-      "pass1": null,
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 46, K22",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=46",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Studijní klíč spojuje odbornou způsobilost s ukončeným zeměměřickým středoškolským nebo vysokoškolským vzděláním."
+      },
       "pass2": null
     },
     "K23": {
-      "pass1": null,
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 46, K23",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=46",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Studijní klíč rozlišuje předchozí oznámení vstupu či vjezdu na pozemek a souhlas ke vstupu do stavby."
+      },
       "pass2": null
     },
     "K24": {
-      "pass1": null,
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 46, K24",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=46",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Studijní klíč vyjmenovává geodetický podklad, vytyčovací síť, dokumentaci vytyčení a dohledu a geodetickou část skutečného provedení."
+      },
       "pass2": null
     },
     "K25": {
-      "pass1": null,
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 46, K25",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=46",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Podklad přiřazuje ověření výsledků vytvořených při výkonu působnosti zeměměřických a katastrálních orgánů těmto orgánům."
+      },
       "pass2": null
     },
     "K26": {
-      "pass1": null,
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 46, K26",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=46",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Podklad definuje AZI udělením autorizace Českou komorou zeměměřičů a zápisem do jejího rejstříku."
+      },
       "pass2": null
     },
     "K27": {
-      "pass1": null,
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 46, K27",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=46",
+        "version": "2026-11-25",
+        "checked": "2026-12-02",
+        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Podklad zahrnuje autorizaci pro ověřování výsledků pro digitální technickou mapu a ve výstavbě."
+      },
       "pass2": null
     },
     "L3": {
