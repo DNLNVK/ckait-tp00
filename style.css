@@ -14,3 +14,6 @@
 .legal-note{border-left:3px solid #c18b26;padding:12px 15px;margin:12px 0;background:var(--panel);border-radius:4px;text-align:left}.legal-note>strong{color:inherit}.legal-note p{margin:8px 0;line-height:1.55}.legal-note a{color:inherit;text-decoration:underline}
 
 .flash .flash-context{display:block;font-size:.55em;line-height:1.45;margin:0 0 16px;opacity:.85;font-weight:500;overflow-wrap:anywhere}
+
+/* Academy interaction: visible keyboard focus and comfortably sized touch controls. */
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.flash span,.answers button,.legal-note{overflow-wrap:anywhere;min-width:0}.legal-note{background:var(--surface)}@media(max-width:700px){.answers button,.lessonactions button,#next,#prev,#continue,#nextBlock,#retry,#exNext,#exPrev,#exFlag,#exClear,#adSave,.sidebar nav button{min-height:44px}.row{flex-wrap:wrap}.flash{padding:18px}.flash-context{font-size:.65em!important}}
