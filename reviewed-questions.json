@@ -2044,7 +2044,8 @@
       "postupník ručí postupiteli za existenci pohledávky",
       "pohledávka vždy automaticky zaniká"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Jaké je obecné pravidlo odpovědnosti postupitele při úplatném postoupení pohledávky podle § 1885, s výhradou zákonných omezení a výjimek?"
   },
   "D8": {
     "options": [
@@ -2057,12 +2058,13 @@
   },
   "D9": {
     "options": [
-      "smrtí příkazce i smrtí příkazníka nebo zánikem příkazce nebo příkazníka bez právního nástupce",
-      "pouze změnou bydliště příkazce",
-      "pouze změnou výše odměny",
-      "nikdy smrtí žádného z účastníků"
+      "Závazek z příkazu zaniká.",
+      "Závazek vždy pokračuje beze změny i bez právního nástupce.",
+      "Závazek se pouze přerušuje do rozhodnutí stavebního úřadu.",
+      "Závazek automaticky přechází na vlastníka sousedního pozemku."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Jaký následek má podle § 2441 smrt příkazce nebo příkazníka či zánik některého z nich bez právního nástupce pro závazek z příkazní smlouvy?"
   },
   "D10": {
     "options": [
@@ -2080,7 +2082,8 @@
       "samotným zaplacením kupní ceny",
       "převzetím klíčů bez zápisu"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Jak se při smluvním převodu nabývá vlastnictví k nemovité věci zapsané v katastru podle § 1105?"
   },
   "D12": {
     "options": [
@@ -2089,7 +2092,8 @@
       "stává se automaticky samostatnou věcí ve vlastnictví státu",
       "stává se vlastnictvím vlastníka sousedního pozemku"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Komu náleží běžná trvalá stavba zhotovovaná na pozemku objednatele, nejde-li o zákonnou výjimku ani právo stavby?"
   },
   "D13": {
     "options": [
@@ -2103,12 +2107,13 @@
   },
   "D14": {
     "options": [
-      "až do předání stavby objednateli, ledaže by ke škodě došlo i jinak (např. vichřicí či povodní)",
+      "Až do předání stavby objednateli, ledaže by ke škodě došlo i jinak.",
       "pouze do zahájení prací",
       "pouze do dokončení hrubé stavby",
       "vždy po dobu deset let po předání"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Do kdy podle § 2624 nese zhotovitel nebezpečí škody nebo zničení stavby zhotovované na objednávku?"
   },
   "D15": {
     "options": [
@@ -2187,7 +2192,7 @@
   },
   "D23": {
     "options": [
-      "Pět let od převzetí stavby; vadu je však nutné vytknout bez zbytečného odkladu po jejím zjistění při dostatečné péči.",
+      "Pět let od převzetí stavby; vadu je však nutné vytknout bez zbytečného odkladu poté, co ji objednatel mohl při dostatečné péči zjistit.",
       "Pět let od zjištění vady bez ohledu na převzetí.",
       "Dva roky od převzetí každé stavby bez výjimky.",
       "Deset let od kolaudace."
@@ -2234,12 +2239,13 @@
   },
   "D28": {
     "options": [
-      "je povinen nahradit škodu. Povinnosti k náhradě škody se však zprostí, prokáže-li, že vynaložil veškerou péči, kterou lze rozumně požadovat, aby ke škodě nedošlo",
-      "neodpovídá za škodu za žádných okolností",
-      "odpovídá vždy bez možnosti zprostit se povinnosti",
-      "odpovídá pouze tehdy, když jednal úmyslně"
+      "Prokáže-li, že vynaložil veškerou péči, kterou lze rozumně požadovat, aby ke škodě nedošlo.",
+      "Pouhým tvrzením, že měl živnostenské oprávnění.",
+      "Samotným odkazem na stavební povolení.",
+      "V tomto režimu se povinnosti nemůže zprostit za žádných okolností."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Jak se může provozovatel zprostit povinnosti nahradit škodu z provozní činnosti podle § 2924, pokud se věc posuzuje právě podle tohoto ustanovení?"
   },
   "D29": {
     "options": [
@@ -2286,7 +2292,8 @@
       "samotným předáním klíčů",
       "automaticky zahájením stavebních prací"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Jak podle § 1316 vzniká zástavní právo k pozemku evidovanému v katastru, jehož součástí je stavba, nestanoví-li jiný právní předpis jinak?"
   },
   "D34": {
     "options": [
@@ -2319,12 +2326,13 @@
   },
   "D37": {
     "options": [
-      "10 let pro řádné vydržení a 20 let pro mimořádné vydržení",
+      "10 let při řádném a 20 let při mimořádném vydržení; vždy musí být splněny i další zákonné předpoklady.",
       "3 roky pro řádné a 6 let pro mimořádné vydržení",
       "5 let pro řádné a 10 let pro mimořádné vydržení",
       "15 let pro řádné a 30 let pro mimořádné vydržení"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Jak dlouhá je zákonná vydržecí doba nemovité věci při řádném a mimořádném vydržení?"
   },
   "D38": {
     "options": [
@@ -2333,7 +2341,8 @@
       "zřizovatel nikdy nezíská ani zastavěnou část pozemku",
       "zřizovatel získá zastavěnou část bez ohledu na dobrou víru"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Jaký následek má podle § 1087 trvalá stavba zřízená na vlastním pozemku, která jen malou částí zasahuje na malou část cizího pozemku, stavěl-li zřizovatel v dobré víře?"
   },
   "D39": {
     "options": [
@@ -2351,7 +2360,8 @@
       "vždy bez ohledu na zavinění",
       "pouze úmyslně, nedbalost nikdy nestačí"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Jaké zavinění obecně vyžaduje § 13 odst. 2 trestního zákoníku pro trestní odpovědnost?"
   },
   "D41": {
     "options": [
@@ -2379,7 +2389,8 @@
       "trestně odpovědný může být výhradně investor, nikdo jiný",
       "trestní řízení lze vést výhradně vůči právnickým osobám"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?"
   },
   "E1": {
     "options": [

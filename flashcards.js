@@ -1,5 +1,5 @@
 /* Independent learning wording. Null means use the current reviewed question/answer. */
-const flashcardOverrides={
+const flashcardOverrides = {
   "K1": [
     "Jak je v katastrálním zákoně vymezen pozemek?",
     "Část zemského povrchu oddělená od sousedních částí hranicemi stanovenými zákonem."
@@ -505,7 +505,7 @@ const flashcardOverrides={
     null
   ],
   "D7": [
-    "Jaká odpovědnost vzniká při úplatném postoupení pohledávky?",
+    "Jaké je obecné pravidlo odpovědnosti postupitele při úplatném postoupení pohledávky podle § 1885, s výhradou zákonných omezení a výjimek?",
     null
   ],
   "D8": [
@@ -513,7 +513,7 @@ const flashcardOverrides={
     null
   ],
   "D9": [
-    "Kdy zaniká závazek z příkazní smlouvy?",
+    "Jaký následek má podle § 2441 smrt příkazce nebo příkazníka či zánik některého z nich bez právního nástupce pro závazek z příkazní smlouvy?",
     null
   ],
   "D10": [
@@ -521,15 +521,15 @@ const flashcardOverrides={
     null
   ],
   "D11": [
-    "Jak se nabývá vlastnictví k nemovitosti evidované v katastru?",
+    "Jak se při smluvním převodu nabývá vlastnictví k nemovité věci zapsané v katastru podle § 1105?",
     null
   ],
   "D12": [
-    "Komu náleží stavba budovaná na pozemku objednatele podle smlouvy o dílo?",
+    "Komu náleží běžná trvalá stavba zhotovovaná na pozemku objednatele, nejde-li o zákonnou výjimku ani právo stavby?",
     null
   ],
   "D14": [
-    "Do kdy nese zhotovitel nebezpečí škody nebo zničení stavby?",
+    "Do kdy podle § 2624 nese zhotovitel nebezpečí škody nebo zničení stavby zhotovované na objednávku?",
     null
   ],
   "D17": [
@@ -549,7 +549,7 @@ const flashcardOverrides={
     null
   ],
   "D28": [
-    "Jakou odpovědnost nese zhotovitel při poškození vodovodu výkopovými pracemi?",
+    "Jak se může provozovatel zprostit povinnosti nahradit škodu z provozní činnosti podle § 2924, pokud se věc posuzuje právě podle tohoto ustanovení?",
     null
   ],
   "D29": [
@@ -561,7 +561,7 @@ const flashcardOverrides={
     null
   ],
   "D33": [
-    "Jak vzniká zástavní právo k pozemku, jehož součástí je stavba?",
+    "Jak podle § 1316 vzniká zástavní právo k pozemku evidovanému v katastru, jehož součástí je stavba, nestanoví-li jiný právní předpis jinak?",
     null
   ],
   "D36": [
@@ -569,11 +569,11 @@ const flashcardOverrides={
     null
   ],
   "D37": [
-    "Jaká vydržecí doba platí pro vydržení pozemku za uvedených podmínek?",
+    "Jak dlouhá je zákonná vydržecí doba nemovité věci při řádném a mimořádném vydržení?",
     null
   ],
   "D38": [
-    "Jaký následek má přestavek na malou část cizího pozemku?",
+    "Jaký následek má podle § 1087 trvalá stavba zřízená na vlastním pozemku, která jen malou částí zasahuje na malou část cizího pozemku, stavěl-li zřizovatel v dobré víře?",
     null
   ],
   "D39": [
@@ -581,7 +581,7 @@ const flashcardOverrides={
     null
   ],
   "D40": [
-    "Za jakých podmínek nastává trestní odpovědnost podle trestního zákoníku?",
+    "Jaké zavinění obecně vyžaduje § 13 odst. 2 trestního zákoníku pro trestní odpovědnost?",
     null
   ],
   "D42": [
@@ -589,7 +589,7 @@ const flashcardOverrides={
     null
   ],
   "D43": [
-    "Jaká odpovědnost může vzniknout projektantovi, pokud vadná dokumentace způsobí zřícení mostu a úmrtí?",
+    "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
   "E1": [
@@ -1502,3 +1502,4 @@ const flashcardOverrides={
   ]
 };
 function flashcardContent(c,r){const v=flashcardOverrides[c.id];return {front:v?.[0]||r?.q||c.q,back:v?.[1]||r?.options?.[0]||c.a,adapted:!!v}}
+

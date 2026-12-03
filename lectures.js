@@ -4485,7 +4485,7 @@ const lectureData = [
         "intro": "Právní nárok může trvat, ale jeho vymahatelnost se může časem změnit. Závazek může také změnit svého věřitele.",
         "paragraphs": [
           "Obecná promlčecí lhůta podle § 629 je tři roky. Promlčení zpravidla nezpůsobuje automatický zánik dluhu; pokud dlužník namítne promlčení, soud promlčené právo nepřizná. Počátek a případné zvláštní lhůty závisí na druhu práva.",
-          "Postoupením pohledávky se mění věřitel. Při úplatném postoupení odpovídá postupitel za existenci pohledávky a ručí za dobytnost v zákonném rozsahu; § 1885 obsahuje také omezení a výjimky, například podle znalosti postupníka. Není to automatické odpuštění dluhu.",
+          "Postoupením pohledávky se mění věřitel. Při úplatném postoupení odpovídá postupitel postupníkovi až do výše přijaté úplaty s úroky za trvání pohledávky v době postoupení a ručí za její dobytnost. Podle § 1885 odst. 1 to neplatí, pokud postupník věděl, že pohledávka je budoucí, nejistá nebo nedobytná. Odstavec 2 vylučuje odpovědnost za dobytnost, stala-li se pohledávka nedobytnou až po postoupení náhodou nebo nedopatřením postupníka. Postoupení samo dluh neodpouští.",
           "Smlouva o smlouvě budoucí zavazuje k pozdějšímu uzavření smlouvy. Jestliže oprávněná strana nevyzve zavázanou stranu včas, povinnost uzavřít budoucí smlouvu zaniká. Naproti tomu příkazní smlouva, například pro zastupování investora, řeší obstarání záležitosti; závazek podle § 2441 zaniká i smrtí nebo zánikem strany bez právního nástupce, se zákonnými pravidly pro nezbytné úkony."
         ],
         "example": "Zhotovitel postoupí za úplatu pohledávku za provedené práce jiné společnosti. Objednatelův dluh se tím sám o sobě nemaže, mění se věřitel. U smlouvy budoucí je naopak zásadní včasná výzva k uzavření budoucí smlouvy.",
@@ -4506,7 +4506,9 @@ const lectureData = [
           "correct": 0,
           "why": "§ 629 odst. 1 stanoví tři roky, zvláštní pravidla mohou být odlišná."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Redakční oprava D7, D9 (3. 12. 2026): sjednoceny studijní otázky, kartičky a zkouška kapitoly. Úplná dvojí zdrojová revize listopadového vydání ČKAIT dosud není uzavřena."
+        ]
       }
     ],
     "exam": [
@@ -4590,7 +4592,7 @@ const lectureData = [
       },
       {
         "id": "D7",
-        "q": "Při postoupení pohledávky za úplatu…",
+        "q": "Jaké je obecné pravidlo odpovědnosti postupitele při úplatném postoupení pohledávky podle § 1885, s výhradou zákonných omezení a výjimek?",
         "a": [
           "odpovídá postupitel postupníkovi za to, že pohledávka existuje a ručí za její dobytnost",
           "postupitel nikdy neodpovídá za existenci pohledávky",
@@ -4616,12 +4618,12 @@ const lectureData = [
       },
       {
         "id": "D9",
-        "q": "Závazek z příkazní smlouvy (např. k zajištění investorské či inženýrské činnosti) zaniká…",
+        "q": "Jaký následek má podle § 2441 smrt příkazce nebo příkazníka či zánik některého z nich bez právního nástupce pro závazek z příkazní smlouvy?",
         "a": [
-          "smrtí příkazce i smrtí příkazníka nebo zánikem příkazce nebo příkazníka bez právního nástupce",
-          "pouze změnou bydliště příkazce",
-          "pouze změnou výše odměny",
-          "nikdy smrtí žádného z účastníků"
+          "Závazek z příkazu zaniká.",
+          "Závazek vždy pokračuje beze změny i bez právního nástupce.",
+          "Závazek se pouze přerušuje do rozhodnutí stavebního úřadu.",
+          "Závazek automaticky přechází na vlastníka sousedního pozemku."
         ],
         "correct": 0,
         "block": 2,
@@ -4663,7 +4665,8 @@ const lectureData = [
           "why": "Otázka D13 je zjednodušená; základní lhůtu nezaměňuj s absolutním maximem."
         },
         "sourceNotes": [
-          "D13: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu."
+          "D13: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu.",
+          "Redakční oprava D12, D14 (3. 12. 2026): sjednoceny studijní otázky, kartičky a zkouška kapitoly. Úplná dvojí zdrojová revize listopadového vydání ČKAIT dosud není uzavřena."
         ]
       },
       {
@@ -4780,7 +4783,7 @@ const lectureData = [
     "exam": [
       {
         "id": "D12",
-        "q": "Stavba budovaná podle smlouvy o dílo na pozemku ve vlastnictví objednatele…",
+        "q": "Komu náleží běžná trvalá stavba zhotovovaná na pozemku objednatele, nejde-li o zákonnou výjimku ani právo stavby?",
         "a": [
           "se stává součástí pozemku objednatele, a tak jeho vlastnictvím",
           "zůstává vždy vlastnictvím zhotovitele",
@@ -4806,9 +4809,9 @@ const lectureData = [
       },
       {
         "id": "D14",
-        "q": "Zhotovitel stavby nese nebezpečí škody (např. pro případ krádeží) nebo zničení stavby…",
+        "q": "Do kdy podle § 2624 nese zhotovitel nebezpečí škody nebo zničení stavby zhotovované na objednávku?",
         "a": [
-          "až do předání stavby objednateli, ledaže by ke škodě došlo i jinak (např. vichřicí či povodní)",
+          "Až do předání stavby objednateli, ledaže by ke škodě došlo i jinak.",
           "pouze do zahájení prací",
           "pouze do dokončení hrubé stavby",
           "vždy po dobu deset let po předání"
@@ -4968,7 +4971,8 @@ const lectureData = [
           "caption": "Rozlišení lhůt a nároků podle občanského zákoníku."
         },
         "sourceNotes": [
-          "D23: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu."
+          "D23: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu.",
+          "Redakční oprava D23 (3. 12. 2026): sjednoceny studijní otázky, kartičky a zkouška kapitoly. Úplná dvojí zdrojová revize listopadového vydání ČKAIT dosud není uzavřena."
         ]
       },
       {
@@ -5006,7 +5010,7 @@ const lectureData = [
         "paragraphs": [
           "§ 2950 upravuje povinnost odborníka nahradit škodu způsobenou neúplnou či nesprávnou informací nebo škodlivou radou za odměnu. V otázce D24 se toto pravidlo vztahuje na nesprávnou projektovou dokumentaci. Je nutné prokázat příslušné předpoklady, škodu a příčinnou souvislost, nikoli automaticky zavinění.",
           "§ 2926 řeší škodu na nemovité věci způsobenou prováděním nebo zajišťováním prací i tehdy, byly-li práce oprávněné. Odpovědnost tak může vzniknout při poškození sousedního objektu i bez porušení konkrétní právní povinnosti.",
-          "§ 2924 upravuje škodu z provozní činnosti a možnost zproštění, pokud provozovatel prokáže veškerou rozumně požadovatelnou péči. Otázka D28 používá tento režim u poškození vodovodu; při reálném případu je nutné posoudit i možné jiné či zvláštní právní základy, povahu poškozené věci a okolnosti."
+          "§ 2924 upravuje škodu z provozní činnosti a možnost zproštění, pokud provozovatel prokáže veškerou rozumně požadovatelnou péči. Z toho však nelze odvodit stejnou možnost u každého poškození vodovodu výkopovými pracemi. Jsou-li naplněny podmínky škody na nemovité věci podle § 2926, tato zvláštní úprava se uplatní přednostně a liberaci nepřipouští. Rozlišení potvrzuje NS 25 Cdo 3704/2021, body 13–14. Studijní otázka D28 proto nově výslovně zkouší pouze režim § 2924; původní formulace zůstává ve zdrojovém přehledu."
         ],
         "example": "Při výstavbě vznikne na sousedním domě prokazatelné poškození přímo v důsledku provádění prací. Samotný soulad postupu s povolením nevylučuje náhradu podle § 2926. Dokumentace původního stavu, záznamy o pracích a odborné posouzení pomáhají určit příčinu i rozsah škody.",
         "key": "U náhrady škody vždy zkoumej právní základ, vznik škody a příčinnou souvislost; podmínky zproštění se liší.",
@@ -5025,7 +5029,10 @@ const lectureData = [
           "correct": 0,
           "why": "§ 2926 zahrnuje i škodu způsobenou oprávněně prováděnými pracemi."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "§ 2924 a § 2926: NS 25 Cdo 3704/2021 ze dne 19. 8. 2022, body 13–14, https://sbirka.nsoud.cz/sbirka/22526/ . D28 je do dokončení porovnání s aktuálním PDF ČKAIT vyřazena ze simulace.",
+          "Redakční oprava D28 (3. 12. 2026): sjednoceny studijní otázky, kartičky a zkouška kapitoly. Úplná dvojí zdrojová revize listopadového vydání ČKAIT dosud není uzavřena."
+        ]
       }
     ],
     "exam": [
@@ -5046,7 +5053,7 @@ const lectureData = [
         "id": "D23",
         "q": "Jaká je obecná nejzazší lhůta pro vytknutí skryté vady stavby podle § 2629 odst. 1 občanského zákoníku, není-li dána zvláštní výjimka?",
         "a": [
-          "Pět let od převzetí stavby; vadu je však nutné vytknout bez zbytečného odkladu po jejím zjistění při dostatečné péči.",
+          "Pět let od převzetí stavby; vadu je však nutné vytknout bez zbytečného odkladu poté, co ji objednatel mohl při dostatečné péči zjistit.",
           "Pět let od zjištění vady bez ohledu na převzetí.",
           "Dva roky od převzetí každé stavby bez výjimky.",
           "Deset let od kolaudace."
@@ -5122,16 +5129,16 @@ const lectureData = [
       },
       {
         "id": "D28",
-        "q": "Pokud zhotovitel při výkopových pracích poškodí vodovodní potrubí, zhotovitel…",
+        "q": "Jak se může provozovatel zprostit povinnosti nahradit škodu z provozní činnosti podle § 2924, pokud se věc posuzuje právě podle tohoto ustanovení?",
         "a": [
-          "je povinen nahradit škodu. Povinnosti k náhradě škody se však zprostí, prokáže-li, že vynaložil veškerou péči, kterou lze rozumně požadovat, aby ke škodě nedošlo",
-          "neodpovídá za škodu za žádných okolností",
-          "odpovídá vždy bez možnosti zprostit se povinnosti",
-          "odpovídá pouze tehdy, když jednal úmyslně"
+          "Prokáže-li, že vynaložil veškerou péči, kterou lze rozumně požadovat, aby ke škodě nedošlo.",
+          "Pouhým tvrzením, že měl živnostenské oprávnění.",
+          "Samotným odkazem na stavební povolení.",
+          "V tomto režimu se povinnosti nemůže zprostit za žádných okolností."
         ],
         "correct": 0,
         "block": 2,
-        "why": "V režimu § 2924 je možná obrana prokázáním veškeré rozumně požadovatelné péče. Právní opora: § 2924 občanského zákoníku."
+        "why": "§ 2924 připouští zproštění při prokázání veškeré rozumně požadovatelné péče. Nelze to zobecnit na každé poškození vodovodu: jsou-li splněny znaky § 2926, tento režim možnost liberace nepřipouští (NS 25 Cdo 3704/2021, body 13–14)."
       }
     ]
   },
@@ -5147,7 +5154,7 @@ const lectureData = [
         "title": "Vlastnictví a právo stavby",
         "intro": "Stavební povolení řeší veřejnoprávní přípustnost záměru. Vlastnictví a oprávnění stavět na cizím pozemku řeší soukromé právo.",
         "paragraphs": [
-          "Při smluvním převodu nemovitosti zapsané ve veřejném seznamu se vlastnictví nabývá zápisem (§ 1105). Samotná kupní smlouva ani úhrada kupní ceny vlastnictví v tomto režimu nepřevádí. Obdobně vzniká zástavní právo k evidované věci zápisem podle § 1316.",
+          "Při smluvním převodu nemovitosti zapsané ve veřejném seznamu se vlastnictví nabývá zápisem (§ 1105). Samotná kupní smlouva ani úhrada kupní ceny vlastnictví v tomto režimu nepřevádí. Obdobně vzniká zástavní právo k evidované věci zápisem podle § 1316, ledaže jiný právní předpis stanoví jinak.",
           "Zásada, že stavba je součástí pozemku, se uplatní u běžné trvalé stavby, s výjimkami stanovenými zákonem. Stavba na cizím pozemku zásadně připadá vlastníkovi pozemku. Dohoda sama nemůže libovolně vytvořit výjimku z věcněprávního režimu; důležitý je například institut práva stavby.",
           "Právo stavby je věcné právo mít stavbu na povrchu nebo pod povrchem cizího pozemku. Je samo nemovitou věcí a stavba odpovídající právu stavby je jeho součástí. Nezaměňuj je se stavebním povolením. Liniové stavby, například vodovody a energetická vedení, podle § 509 nejsou součástí pozemku."
         ],
@@ -5171,7 +5178,8 @@ const lectureData = [
           "why": "§ 1240 upravuje soukromé věcné právo."
         },
         "sourceNotes": [
-          "D35: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu."
+          "D35: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu.",
+          "Redakční oprava D11, D33 (3. 12. 2026): sjednoceny studijní otázky, kartičky a zkouška kapitoly. Úplná dvojí zdrojová revize listopadového vydání ČKAIT dosud není uzavřena."
         ]
       },
       {
@@ -5200,7 +5208,8 @@ const lectureData = [
           "why": "§ 1024 stanoví domněnku, nikoli nezměnitelné pravidlo."
         },
         "sourceNotes": [
-          "D34: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu."
+          "D34: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu.",
+          "Redakční oprava D34 (3. 12. 2026): sjednoceny studijní otázky, kartičky a zkouška kapitoly. Úplná dvojí zdrojová revize listopadového vydání ČKAIT dosud není uzavřena."
         ]
       },
       {
@@ -5227,7 +5236,10 @@ const lectureData = [
           "correct": 0,
           "why": "§ 1087 vylučuje použití při nedostatku dobré víry."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Přestavek: § 1087 odst. 1–2; NS 22 Cdo 2593/2021 ze dne 27. 9. 2022, bod 39, https://sbirka.nsoud.cz/sbirka/22044/ . Podmínkou je trvalá stavba zřízená na vlastním pozemku, malý přesah a dobrá víra.",
+          "Redakční oprava D37, D38 (3. 12. 2026): sjednoceny studijní otázky, kartičky a zkouška kapitoly. Úplná dvojí zdrojová revize listopadového vydání ČKAIT dosud není uzavřena."
+        ]
       },
       {
         "title": "Použití projektové dokumentace",
@@ -5258,7 +5270,7 @@ const lectureData = [
     "exam": [
       {
         "id": "D11",
-        "q": "Vlastnictví k nemovité věci zapsané do katastru nemovitostí se nabývá…",
+        "q": "Jak se při smluvním převodu nabývá vlastnictví k nemovité věci zapsané v katastru podle § 1105?",
         "a": [
           "zápisem do katastru nemovitostí",
           "pouze podpisem kupní smlouvy",
@@ -5284,7 +5296,7 @@ const lectureData = [
       },
       {
         "id": "D33",
-        "q": "Zástavní právo ke stavbě, která je součástí pozemku zapsaného v katastru nemovitostí, vzniká…",
+        "q": "Jak podle § 1316 vzniká zástavní právo k pozemku evidovanému v katastru, jehož součástí je stavba, nestanoví-li jiný právní předpis jinak?",
         "a": [
           "zápisem do katastru nemovitostí",
           "podpisem jakékoli ústní dohody",
@@ -5358,13 +5370,13 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Smluvní služebnost k evidované nemovitosti vzniká zápisem. Právní opora: § 1257, 1265 a 1302 občanského zákoníku."
+        "why": "Smluvně zřízená služebnost k věci evidované ve veřejném seznamu vzniká zápisem podle § 1262 odst. 1. Jiné způsoby vzniku upravuje § 1260."
       },
       {
         "id": "D37",
-        "q": "Pokud osoba v dobré víře užívá cizí pozemek jako vlastní, může za určitých podmínek cizí pozemek vydržet (tj. stát se jeho vlastníkem) po uplynutí vydržecí doby…",
+        "q": "Jak dlouhá je zákonná vydržecí doba nemovité věci při řádném a mimořádném vydržení?",
         "a": [
-          "10 let pro řádné vydržení a 20 let pro mimořádné vydržení",
+          "10 let při řádném a 20 let při mimořádném vydržení; vždy musí být splněny i další zákonné předpoklady.",
           "3 roky pro řádné a 6 let pro mimořádné vydržení",
           "5 let pro řádné a 10 let pro mimořádné vydržení",
           "15 let pro řádné a 30 let pro mimořádné vydržení"
@@ -5375,7 +5387,7 @@ const lectureData = [
       },
       {
         "id": "D38",
-        "q": "Pokud trvalá stavba zasahuje malou částí na malou část cizího pozemku (jde o tzv. přestavek)…",
+        "q": "Jaký následek má podle § 1087 trvalá stavba zřízená na vlastním pozemku, která jen malou částí zasahuje na malou část cizího pozemku, stavěl-li zřizovatel v dobré víře?",
         "a": [
           "zřizovatel stavby se stane vlastníkem části cizího pozemku zastavěného přestavkem, pokud je zřizovatel stavby v dobré víře",
           "zřizovatel automaticky získá celý sousední pozemek",
@@ -5384,7 +5396,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 2,
-        "why": "Přestavek vyžaduje malý přesah a dobrou víru. Právní opora: § 1087 občanského zákoníku."
+        "why": "Zastavěná část cizího pozemku se při splnění podmínek přestavku stává vlastnictvím zřizovatele. Vlastníku dotčeného pozemku náleží náhrada obvyklé ceny nabyté části (§ 1087 odst. 2)."
       },
       {
         "id": "D29",
@@ -5435,7 +5447,8 @@ const lectureData = [
           "why": "§ 16 odst. 1 písm. b) vyžaduje souběh povinnosti a možnosti vědět."
         },
         "sourceNotes": [
-          "D41: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu."
+          "D41: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu.",
+          "Redakční oprava D40, D41 (3. 12. 2026): sjednoceny studijní otázky, kartičky a zkouška kapitoly. Úplná dvojí zdrojová revize listopadového vydání ČKAIT dosud není uzavřena."
         ]
       },
       {
@@ -5462,7 +5475,9 @@ const lectureData = [
           "correct": 0,
           "why": "Zákon č. 418/2011 Sb. upravuje samostatnou odpovědnost právnických osob."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Redakční oprava D43 (3. 12. 2026): sjednoceny studijní otázky, kartičky a zkouška kapitoly. Úplná dvojí zdrojová revize listopadového vydání ČKAIT dosud není uzavřena."
+        ]
       }
     ],
     "exam": [
@@ -5481,7 +5496,7 @@ const lectureData = [
       },
       {
         "id": "D40",
-        "q": "Trestní odpovědnost za spáchaný trestný čin podle zákona č. 40/2009 Sb., trestní zákoník, nastává tehdy,…",
+        "q": "Jaké zavinění obecně vyžaduje § 13 odst. 2 trestního zákoníku pro trestní odpovědnost?",
         "a": [
           "byl-li spáchán úmyslně, nebo jestliže trestní zákoník výslovně stanoví, že postačí zavinění z nedbalosti",
           "pouze pokud pachatel jednal z nedbalosti",
@@ -5503,7 +5518,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Vědomá a nevědomá nedbalost mají odlišné znaky; u nevědomé musí osoba vědět mít i moci. Právní opora: § 16 odst. 1 trestního zákoníku."
+        "why": "Vědomá a nevědomá nedbalost mají odlišné znaky; u nevědomé nedbalosti pachatel o riziku vědět měl a mohl; viz § 16 odst. 1 písm. b) trestního zákoníku."
       },
       {
         "id": "D42",
@@ -5520,7 +5535,7 @@ const lectureData = [
       },
       {
         "id": "D43",
-        "q": "Pokud kvůli vadné projektové dokumentace dojde ke zřícení mostu, přičemž přijde o život několik lidí,…",
+        "q": "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
         "a": [
           "trestní stíhání může být vedeno nejen vůči odpovědným osobám (např. projektant, zhotovitel, subdodavatel), ale také proti právnickým osobám (např. projekční kancelář, stavební společnost)",
           "trestní odpovědnost právnických osob je vždy vyloučena",

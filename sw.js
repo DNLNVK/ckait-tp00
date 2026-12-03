@@ -1,4 +1,4 @@
-const VERSION='45', C='tp00-v'+VERSION;
+const VERSION='46', C='tp00-v'+VERSION;
 const ASSETS=['./index.html','./style.css','./app.js','./legal-review.js','./flashcards.js','./lectures.js','./learning.js','./adaptive.js','./exam.js','./manifest.json','./icon.svg','./questions.json','./reviewed-questions.json','./legislativa/index.html','./legislativa/data.js','./legislativa/app.js','./legislativa/style.css','./legislativa/snapshot.js','./legislativa/snapshot-schema.json','./legislativa/courses.js','./legislativa/training.js'];
 const root=new URL(self.registration.scope);
 const canonical=p=>new URL(p,root).href;
@@ -8,3 +8,4 @@ self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.o
 self.addEventListener('message',e=>{if(e.data?.type==='VERSION')e.ports[0]?.postMessage({version:VERSION});if(e.data?.type==='ACTIVATE')e.waitUntil(self.skipWaiting())});
 self.addEventListener('activate',e=>e.waitUntil((async()=>{await Promise.all((await caches.keys()).filter(k=>k.startsWith('tp00-')&&k!==C).map(k=>caches.delete(k)));await self.clients.claim()})()));
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==root.origin)return;const k=key(r.url);if(!CORE.has(k))return;e.respondWith((async()=>{const c=await caches.open(C);return (await c.match(k))||Response.error()})())});
+
