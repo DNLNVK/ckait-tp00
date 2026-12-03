@@ -8,7 +8,7 @@ const route=(page,name)=>page.locator('#nav button').filter({hasText:name}).clic
 try{
  for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
   const ctx=await browser.newContext({viewport});const page=await ctx.newPage();page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>d.accept());
-  await page.goto(base);await ready(page);
+  await page.goto(base);await ready(page);await page.locator('#updateApp').waitFor();assert.match(await page.locator('#appVersion').innerText(),/^v\d+$/);
   if(viewport.width<=700){
    // Test both endpoints and middle routes without relying on Playwright auto-scrolling the nav.
    for(const name of ['Nastavení','Kartičky','Zkouška','Domů','Můj pokrok','Domů']){
@@ -68,7 +68,7 @@ await page.setViewportSize(viewport);
   await page.locator('#exSubmit').click();assert.match(await page.locator('main').innerText(),/VÝSLEDEK SIMULACE/);
   await route(page,'Můj pokrok');assert.ok(await page.evaluate(()=>JSON.parse(localStorage.getItem('tp00-profile')).history.length>=2));
   await page.evaluate(()=>navigator.serviceWorker.ready);await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
-  await ctx.setOffline(true);await page.reload();await ready(page);await route(page,'Kartičky');await page.locator('#startCards').click();await page.locator('#flip').click();assert.match(await page.locator('section .eyebrow').innerText(),/ODPOVĚĎ/);
+  await ctx.setOffline(true);await page.reload();await ready(page);await page.locator('#updateApp').click();await page.waitForFunction(()=>document.getElementById('updateStatus').textContent.includes('Offline'));await route(page,'Kartičky');await page.locator('#startCards').click();await page.locator('#flip').click();assert.match(await page.locator('section .eyebrow').innerText(),/ODPOVĚĎ/);
   await ctx.close();console.log('PASS browser flows '+viewport.width+'×'+viewport.height);
  }
  assert.deepEqual(errors,[]);

@@ -28,3 +28,5 @@ button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-vis
 }
 /* Rendering a new question must not activate browser scroll anchoring. */
 #main{overflow-anchor:none}
+
+.update-control{display:flex;flex-direction:column;align-items:flex-end;gap:3px;flex:none}.build-top #updateApp{white-space:nowrap;min-height:36px}.build-top #updateApp.update-ready{background:#55ce80;color:#0c2942;border-color:#55ce80;font-weight:700}#appVersion{font-size:.8em;opacity:.85}#updateStatus{font-size:11px;line-height:1.2;color:#dce7ef;max-width:190px;text-align:right}#updateStatus:empty{display:none}@media(max-width:700px){.update-control{align-items:flex-start}.build-top #updateApp{min-height:36px}#updateStatus{text-align:left;max-width:260px}}
