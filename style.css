@@ -17,3 +17,14 @@
 
 /* Academy interaction: visible keyboard focus and comfortably sized touch controls. */
 button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.flash span,.answers button,.legal-note{overflow-wrap:anywhere;min-width:0}.legal-note{background:var(--surface)}@media(max-width:700px){.answers button,.lessonactions button,#next,#prev,#continue,#nextBlock,#retry,#exNext,#exPrev,#exFlag,#exClear,#adSave,.sidebar nav button{min-height:44px}.row{flex-wrap:wrap}.flash{padding:18px}.flash-context{font-size:.65em!important}}
+
+/* Keep the selected mobile route recognizable even during tap/hover/focus. */
+@media(max-width:700px){
+ .sidebar #nav{display:flex;flex-flow:row nowrap;flex:0 1 auto;width:100%;min-width:0;max-width:100%;overflow-x:auto;overflow-y:hidden;gap:6px;padding:4px 2px 6px;overscroll-behavior-x:contain;scrollbar-width:none;box-sizing:border-box}
+ .sidebar #nav::-webkit-scrollbar{display:none}
+ .sidebar #nav button{flex:0 0 auto;min-height:44px;padding:8px 13px;border-radius:8px;white-space:nowrap;touch-action:pan-x pan-y;-webkit-tap-highlight-color:transparent}
+ .sidebar #nav button.active,.sidebar #nav button[aria-current="page"],.sidebar #nav button.active:hover,.sidebar #nav button.active:active,.sidebar #nav button.active:focus{background:#55ce80;color:#0c2942;font-weight:700}
+ .sidebar #nav button:focus-visible{outline:2px solid #55ce80;outline-offset:-2px}
+}
+/* Rendering a new question must not activate browser scroll anchoring. */
+#main{overflow-anchor:none}

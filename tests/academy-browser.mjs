@@ -9,12 +9,30 @@ try{
  for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
   const ctx=await browser.newContext({viewport});const page=await ctx.newPage();page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>d.accept());
   await page.goto(base);await ready(page);
+  if(viewport.width<=700){
+   // Test both endpoints and middle routes without relying on Playwright auto-scrolling the nav.
+   for(const name of ['Nastavení','Kartičky','Zkouška','Domů','Můj pokrok','Domů']){
+    await page.evaluate(n=>go(n),name);
+    await page.waitForFunction(n=>{
+     const nav=document.getElementById('nav'),btn=nav.querySelector('[aria-current="page"]');
+     if(!btn||btn.dataset.route!==n)return false;
+     const a=btn.getBoundingClientRect(),r=nav.getBoundingClientRect();
+     const target=Math.max(0,Math.min(nav.scrollWidth-nav.clientWidth,nav.scrollLeft+a.left-r.left-nav.clientLeft+a.width/2-nav.clientWidth/2));
+     return Math.abs(nav.scrollLeft-target)<=2 && a.left>=r.left-2 && a.right<=r.right+2 && getComputedStyle(btn).backgroundColor==='rgb(85, 206, 128)';
+    },name);
+    assert.equal(await page.locator('#nav [aria-current="page"]').count(),1);
+   }
+   await page.locator('#theme').click();
+   assert.equal(await page.locator('#nav [aria-current="page"]').evaluate(e=>getComputedStyle(e).backgroundColor),'rgb(85, 206, 128)');
+   await page.locator('#theme').click();
+  }
 const clickPreservingScroll=async selector=>{
  const el=page.locator(selector);
  await el.evaluate(e=>e.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'}));
- const before=await page.evaluate(()=>window.scrollY);
- assert.ok(before>10,selector+' must exercise a nonzero scroll position');
+ await el.evaluate(e=>{e.addEventListener('click',()=>{window.__academyScrollBefore=window.scrollY},{capture:true,once:true})});
  await el.click();
+ const before=await page.evaluate(()=>window.__academyScrollBefore);
+ assert.ok(before>10,selector+' must exercise a nonzero scroll position');
  await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
  const after=await page.evaluate(()=>({y:window.scrollY,max:Math.max(0,document.documentElement.scrollHeight-window.innerHeight)}));
  assert.ok(Math.abs(after.y-Math.min(before,after.max))<=2,selector+' scroll changed from '+before+' to '+after.y);
