@@ -19,7 +19,30 @@ try{
   await route(page,'Nauč mě to');assert.ok(await page.locator('[data-lecture="1"]').isDisabled());await page.locator('[data-lecture="0"]').click();await page.locator('#checkBlock').click();
   const correct=await page.evaluate(()=>lectureData[0].blocks[0].check.a[lectureData[0].blocks[0].check.correct]);const options=page.locator('#options button');const texts=await options.allTextContents();await options.nth(texts.findIndex(x=>x!==correct)).click();assert.ok(await page.locator('#nextBlock').isDisabled());await page.locator('#retry').click();await page.locator('#options button').filter({hasText:correct}).click();assert.ok(await page.locator('#nextBlock').isEnabled());await page.locator('#nextBlock').click();
   await route(page,'Revize učiva');assert.ok(await page.locator('#legalFilter').isVisible());
-  await route(page,'Zkouška');assert.ok(await page.locator('#exStart').isEnabled());await page.locator('#exStart').click();assert.equal(await page.locator('.exam-options button').count(),3);await page.locator('#exA0').click();await page.locator('#exFlag').click();await page.locator('#exNext').click();
+  await route(page,'Zkouška');assert.ok(await page.locator('#exStart').isEnabled());await page.locator('#exStart').click();assert.equal(await page.locator('.exam-options button').count(),3);
+// Short viewport makes the in-exam scroll regression observable even for short questions.
+// Padding permits reaching the same scroll offset when the next question is shorter.
+await page.setViewportSize({width:viewport.width,height:500});
+await page.addStyleTag({content:'main section:has(.exam-options){padding-bottom:500px}'});
+const clickPreservingScroll=async selector=>{
+ const el=page.locator(selector);
+ await el.evaluate(e=>e.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'}));
+ const before=await page.evaluate(()=>window.scrollY);
+ assert.ok(before>10,selector+' must exercise a nonzero scroll position');
+ await el.click();
+ await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
+ const after=await page.evaluate(()=>({y:window.scrollY,max:Math.max(0,document.documentElement.scrollHeight-window.innerHeight)}));
+ assert.ok(Math.abs(after.y-Math.min(before,after.max))<=2,selector+' scroll changed from '+before+' to '+after.y);
+};
+await clickPreservingScroll('#exA2');
+await clickPreservingScroll('#exClear');
+await clickPreservingScroll('#exA2');
+await clickPreservingScroll('#exFlag');
+await clickPreservingScroll('#exNext');
+await clickPreservingScroll('#exPrev');
+await clickPreservingScroll('#exNext');
+await page.setViewportSize(viewport);
+
   await page.reload();await ready(page);await page.locator('#exClock').waitFor();assert.match(await page.locator('#exN0').getAttribute('class'),/answered/);assert.match(await page.locator('#exN0').getAttribute('class'),/flagged/);
   await page.locator('#exSubmit').click();assert.match(await page.locator('main').innerText(),/VÝSLEDEK SIMULACE/);
   await route(page,'Můj pokrok');assert.ok(await page.evaluate(()=>JSON.parse(localStorage.getItem('tp00-profile')).history.length>=2));
