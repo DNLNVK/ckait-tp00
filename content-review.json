@@ -2829,16 +2829,64 @@
       "pass2": null
     },
     "K1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 44–46; K1–K11, K14–K15, K17",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Opětovně otevřeny a vizuálně zkontrolovány strany publikace. Porovnáno pokrytí všech 14 příslušných otázek s bloky, kartičkami, minitesty a studijním klíčem. K24 je vědomě oddělený právní rozpor."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Konsolidované znění příslušných právních předpisů",
+        "locator": "§ 2–4, § 6–8, § 10–13, § 16, § 18–19, § 51 zákona č. 256/2013 Sb.; § 506, 509, 1242, 3055 občanského zákoníku",
+        "source": "https://www.zakonyprolidi.cz/cs/2013-256",
+        "version": "Znění účinná k 2026-12-03",
+        "checked": "2026-12-03",
+        "findings": "Výklad zkontrolován proti definicím, evidenci, identifikaci a režimům zápisu. Opraveno zjednodušení o číselných řadách a nájmu/pachtu; příklad vkladu odlišuje doručení od ochranné lhůty. Další zdroj: https://www.zakonyprolidi.cz/cs/2012-89 Kontrolovány také modelové příklady a kontrolní otázky. Text e-Sbírky nebyl strojově dostupný; kontrola vychází z čitelných konsolidací."
+      }
     },
     "K2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 45–46; K12–K13, K16, K18–K21",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Opětovně otevřeny a vizuálně zkontrolovány strany publikace. Porovnáno pokrytí všech 7 příslušných otázek s bloky, kartičkami, minitesty a studijním klíčem. K24 je vědomě oddělený právní rozpor."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Konsolidované znění příslušných právních předpisů",
+        "locator": "§ 2 písm. j), § 7 odst. 3, § 40, 48, 50, 52, 55 zákona č. 256/2013 Sb.; § 1105 OZ; § 11 odst. 2 a 5 vyhl. č. 358/2013 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2013-358",
+        "version": "Znění účinná k 2026-12-03",
+        "checked": "2026-12-03",
+        "findings": "Rozlišeny technický podklad a právní převod, doplněn § 7 odst. 3 a zpřesnění podle § 50; potvrzena výjimka jednorázového dálkového přístupu. Další zdroje: https://www.zakonyprolidi.cz/cs/2013-256 a https://www.zakonyprolidi.cz/cs/2012-89 Kontrolovány také modelové příklady a kontrolní otázky. Text e-Sbírky nebyl strojově dostupný; kontrola vychází z čitelných konsolidací."
+      }
     },
     "K3": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 46; K22–K27",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Opětovně otevřeny a vizuálně zkontrolovány strany publikace. Porovnáno pokrytí všech 6 příslušných otázek s bloky, kartičkami, minitesty a studijním klíčem. K24 je vědomě oddělený právní rozpor."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Konsolidované znění příslušných právních předpisů",
+        "locator": "§ 3 odst. 3–4, § 7 odst. 1, § 12 odst. 2–3, § 16e, 16f zákona č. 200/1994 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1994-200/20261203",
+        "version": "Znění účinná k 2026-12-03",
+        "checked": "2026-12-03",
+        "findings": "Přezkoumány odborná způsobilost, vstup na pozemek a do stavby, vymezení ověřovaných výsledků a rozsah autorizace. K24 zůstává výslovně odlišen jako starší zkušební klíč. Modelový příklad a kontrolní otázka odpovídají zákonnému požadavku. Kontrolovány také modelové příklady a kontrolní otázky. Text e-Sbírky nebyl strojově dostupný; kontrola vychází z čitelných konsolidací."
+      }
     },
     "L1": {
       "pass1": null,

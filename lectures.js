@@ -9967,17 +9967,17 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "K",
-    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 44–46; zákon č. 256/2013 Sb., občanský zákoník, zákon č. 200/1994 Sb. a vyhláška č. 358/2013 Sb. Právní kontrola otázek 3. 12. 2026; samostatná kontrola všech tvrzení přednášky není uzavřena.",
+    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 44–46; § 2–4, § 6–8, § 10–13, § 16, § 18–19, § 51 zákona č. 256/2013 Sb.; § 506, 509, 1242, 3055 občanského zákoníku. Dvojitá obsahová kontrola 3. 12. 2026 (opětovné porovnání s ČKAIT a samostatná kontrola právního textu; e-Sbírka má omezenou strojovou čitelnost).",
     "blocks": [
       {
         "title": "Pozemek, budova, parcela a závazné údaje",
         "intro": "Katastr je veřejný seznam nemovitostí a práv. Jeho definice se nemusí shodovat s pojmy stavebního zákona.",
         "paragraphs": [
           "Pozemek je část zemského povrchu vymezená příslušnými hranicemi, parcela je pozemek geometricky a polohově určený, zobrazený v mapě a označený parcelním číslem. Katastrální budova je prostorově soustředěná nadzemní stavba s pevným základem, převážně uzavřená stěnami a střechou.",
-          "Podle občanského zákoníku je stavba zásadně součástí pozemku s výjimkou dočasných staveb a dalších zákonných případů, například práva stavby a liniových staveb. Katastr eviduje parcely, samostatné budovy v zákonném rozsahu, jednotky, právo stavby a další určené nemovitosti. Eviduje také cenové údaje.",
-          "Pro právní jednání jsou závaznými údaji parcelní číslo, geometrické určení nemovitosti, název a geometrické určení katastrálního území. Výměra není v tomto výčtu; sama nenahrazuje geometrické určení."
+          "Podle občanského zákoníku je stavba zpravidla součástí pozemku. § 506 odst. 1 výslovně vyjímá dočasné stavby. Další zvláštní situace upravují § 509 (liniové stavby), § 1242 (stavba jako součást práva stavby) a § 3055 (přechodná pravidla pro starší stavby). Katastr eviduje parcely, zákonem vymezené samostatné budovy, jednotky podle obou právních režimů, právo stavby a další nemovitosti určené předpisem. Součástí obsahu jsou také cenové údaje.",
+          "Pro právní jednání jsou závaznými údaji parcelní číslo, geometrické určení nemovitosti, název a geometrické určení katastrálního území. Výměra není v tomto výčtu; sama nenahrazuje geometrické určení. V listinách pro zápis práv se běžná parcela identifikuje číslem a názvem katastrálního území. Pokud jsou vedeny dvě číselné řady, musí se u stavební parcely uvést i tato skutečnost (§ 8 písm. a)."
         ],
-        "example": "Dvě parcely mají stejné číslo, ale leží v odlišných katastrálních územích. Pro smlouvu je nutné správně určit nemovitost včetně území, ne pouze její výměru a číslo.",
+        "example": "Modelový příklad: Dvě parcely mají stejné číslo, ale leží v odlišných katastrálních územích. Pro listinu k zápisu práv nelze použít jen číslo a výměru. Je nutné rozlišit i katastrální území a případně číselnou řadu.",
         "key": "Katastrální definice budovy se liší od stavební; parcelní číslo musí mít vazbu na katastrální území.",
         "ids": [
           "K1",
@@ -9995,19 +9995,22 @@ const lectureData = [
             "Ano, pokud známe cenu."
           ],
           "correct": 0,
-          "why": "Parcelní čísla se mohou v různých katastrálních územích opakovat."
+          "why": "Podle § 8 písm. a) katastrálního zákona je při označení běžné parcely pro zápis práv nutné uvést parcelní číslo a název katastrálního území, případně údaj o stavební parcele."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 256/2013 Sb., § 2 písm. a), b), l), § 3 odst. 1, § 4 odst. 1 písm. c), § 8 písm. a), § 51; https://www.zakonyprolidi.cz/cs/2013-256",
+          "Zákon č. 89/2012 Sb., § 506, § 509, § 1242, § 3055; https://www.zakonyprolidi.cz/cs/2012-89"
+        ]
       },
       {
         "title": "Vklad, záznam a poznámka",
-        "intro": "Ne každý zápis má stejný právní účinek. Vklad zapisuje vymezená věcná práva, záznam jiná zákonem určená práva a poznámka významné informace.",
+        "intro": "Vklad, záznam a poznámka mají rozdílný předmět. Vkladem se zapisují věcná práva, práva sjednaná jako věcná práva a za zákonných podmínek také nájem a pacht. Záznam slouží právům odvozeným od vlastnictví a poznámka eviduje významné informace.",
         "paragraphs": [
           "Listiny pro zápis mohou být listinné nebo elektronické při splnění zákonných náležitostí. Účastníkem vkladového řízení je ten, jehož právo vzniká, mění se, rozšiřuje, zaniká nebo se omezuje.",
-          "Po pravomocném povolení vkladu nastávají právní účinky ke chvíli doručení návrhu katastrálnímu úřadu. Vklad lze povolit nejdříve po 20 dnech od odeslání informace o vyznačení plomby. Proti povolení vkladu zákon nepřipouští uvedené opravné prostředky; proti zamítnutí je možná žaloba podle OSŘ do 30 dnů od doručení.",
+          "Vklad lze provést na základě pravomocného rozhodnutí o povolení. Právní účinky zápisu se vztahují k okamžiku doručení návrhu příslušnému katastrálnímu úřadu (§ 10 a § 12). Vklad lze povolit až po uplynutí 20 dnů od odeslání informace podle § 16 odst. 1, pokud jsou splněny zákonné podmínky. Proti povolení zákon nepřipouští opravný prostředek, přezkumné řízení, obnovu ani žalobu podle příslušných ustanovení OSŘ. Proti zamítnutí lze podat žalobu podle OSŘ do 30 dnů od doručení rozhodnutí.",
           "Záznamem se podle podkladu zapisují práva odvozená od vlastnického práva v zákonném rozsahu. Poznámka informuje o právně významných skutečnostech týkajících se nemovitosti či oprávněného; sama není obecným způsobem převodu vlastnictví."
         ],
-        "example": "Návrh na vklad je podán 2. března a vklad je později pravomocně povolen. Účinky se vztáhnou ke chvíli podání, ne až ke dni rozhodnutí. Dvacetidenní ochranná lhůta se počítá od odeslání informace o plombě.",
+        "example": "Modelový příklad: návrh na vklad je doručen příslušnému úřadu 2. března. Pokud je následně vklad pravomocně povolen a proveden, právní účinky nastanou k okamžiku doručení návrhu. Ochranná lhůta se však počítá od odeslání informace podle § 16 odst. 1, nikoli od data doručení návrhu.",
         "key": "Vklad: účinky k doručení návrhu; 20 dnů od odeslání informace; žaloba proti zamítnutí do 30 dnů.",
         "ids": [
           "K6",
@@ -10029,7 +10032,9 @@ const lectureData = [
           "correct": 0,
           "why": "§ 10 katastrálního zákona určuje okamžik právních účinků."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 256/2013 Sb., § 6–7, § 10–13, § 16 odst. 1, § 18 odst. 1, 4 a 5, § 19; https://www.zakonyprolidi.cz/cs/2013-256"
+        ]
       }
     ],
     "exam": [
@@ -10223,17 +10228,17 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "K",
-    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 44–46; zákon č. 256/2013 Sb., občanský zákoník, zákon č. 200/1994 Sb. a vyhláška č. 358/2013 Sb. Právní kontrola otázek 3. 12. 2026; samostatná kontrola všech tvrzení přednášky není uzavřena.",
+    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 45–46; § 2 písm. j), § 7 odst. 3, § 40, 48, 50, 52, 55 zákona č. 256/2013 Sb.; § 1105 OZ; § 11 odst. 2 a 5 vyhl. č. 358/2013 Sb.. Dvojitá obsahová kontrola 3. 12. 2026 (opětovné porovnání s ČKAIT a samostatná kontrola právního textu; e-Sbírka má omezenou strojovou čitelnost).",
     "blocks": [
       {
         "title": "Geometrický plán a obnova operátu",
-        "intro": "Geometrický plán převádí změnu v terénu do jednoznačného technického podkladu pro katastrální zápis.",
+        "intro": "Geometrický plán je technický podklad pro listiny, na jejichž základě se mění geometrické a popisné údaje katastru.",
         "paragraphs": [
-          "Geometrický plán je technický podklad pro listiny měnící soubor geodetických a popisných informací. Je neoddělitelnou součástí listiny, pokud je nutné předmět zápisu zobrazit v mapě, zpřesnit jeho určení nebo pokud hranici určil soud.",
-          "Plán sám nepřevádí vlastnické právo a nenahrazuje příslušné povolení dělení pozemků. Odděluj technický podklad, právní listinu a katastrální zápis.",
-          "Obnovu operátu lze provést novým mapováním, přepracováním souboru geodetických informací nebo výsledky pozemkových úprav. Obnova sama neznamená automatický převod vlastnictví."
+          "Geometrický plán je technický podklad pro listiny měnící soubor geodetických a popisných informací. Podle § 48 odst. 1 je součástí listiny, pokud se předmět zápisu musí zobrazit v katastrální mapě, zpřesňuje se jeho geometrické a polohové určení nebo hranici určil soud. Podle § 7 odst. 3 musí být s listinou spojen i tehdy, týká-li se zapisované právo jen části evidovaného pozemku.",
+          "Plán sám nepřevádí vlastnické právo. Při smluvním převodu nemovitosti evidované v katastru se vlastnictví nabývá zápisem (§ 1105 občanského zákoníku). Odděluj technický podklad, právní listinu a katastrální zápis.",
+          "Obnovou operátu vzniká nový soubor geodetických a popisných informací v elektronické podobě. Zákon stanoví tři způsoby: nové mapování, přepracování souboru geodetických informací nebo využití výsledků pozemkových úprav. Samotné zpřesnění evidenčních údajů podle § 50 odst. 2 nemění práva k pozemku."
         ],
-        "example": "Vlastník chce prodat část parcely. Geometrický plán vymezí oddělovanou část; následně se vyřeší příslušný právní a povolovací postup a zápis. Samotné vyhotovení plánu vlastnictví nepřevede.",
+        "example": "Modelový příklad: vlastník chce smluvně převést část parcely. Geometrický plán vymezí dotčenou část; příslušná listina a zápis jsou samostatné kroky. Samotné vyhotovení plánu vlastnictví nepřevede.",
         "key": "GP je technický podklad, nikoli převodní listina.",
         "ids": [
           "K12",
@@ -10250,7 +10255,10 @@ const lectureData = [
           "correct": 0,
           "why": "K převodu je třeba právní titul a příslušný zápis."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 256/2013 Sb., § 2 písm. j), § 7 odst. 3, § 40 odst. 1, § 48 a § 50 odst. 2; https://www.zakonyprolidi.cz/cs/2013-256",
+          "Zákon č. 89/2012 Sb., § 1105; https://www.zakonyprolidi.cz/cs/2012-89"
+        ]
       },
       {
         "title": "Veřejnost katastru a omezení nahlížení",
@@ -10279,7 +10287,8 @@ const lectureData = [
           "why": "§ 52 odst. 2 vymezuje výjimky."
         },
         "sourceNotes": [
-          "K21 – § 11 odst. 2 a 5 vyhlášky č. 358/2013 Sb.; ČÚZK, https://www.cuzk.gov.cz/aplikace-dp"
+          "Zákon č. 256/2013 Sb., § 1, § 52 odst. 1–4 a § 55 odst. 3; https://www.zakonyprolidi.cz/cs/2013-256",
+          "K21 – § 11 odst. 2 a 5 vyhlášky č. 358/2013 Sb.; https://www.zakonyprolidi.cz/cs/2013-358"
         ]
       }
     ],
@@ -10383,17 +10392,17 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 8,
     "topic": "K",
-    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 44–46; zákon č. 256/2013 Sb., občanský zákoník, zákon č. 200/1994 Sb. a vyhláška č. 358/2013 Sb. Právní kontrola otázek 3. 12. 2026; samostatná kontrola všech tvrzení přednášky není uzavřena.",
+    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 46; § 3 odst. 3–4, § 7 odst. 1, § 12 odst. 2–3, § 16e, 16f zákona č. 200/1994 Sb.. Dvojitá obsahová kontrola 3. 12. 2026 (opětovné porovnání s ČKAIT a samostatná kontrola právního textu; e-Sbírka má omezenou strojovou čitelnost).",
     "blocks": [
       {
         "title": "Geodetické podklady, vytyčení a autorizace",
         "intro": "Správné geometrické umístění stavby vyžaduje odborné zeměměřické činnosti a v zákonných případech ověření jejich výsledku.",
         "paragraphs": [
-          "Zeměměřické činnosti vykonávají odborně způsobilé osoby s ukončeným SŠ nebo VŠ vzděláním zeměměřického směru. V nezbytném rozsahu výkonu činnosti je vstup a vjezd na pozemky možný po předchozím oznámení vlastníkovi či oprávněnému uživateli, vstup do staveb s jeho souhlasem; respektují se další zákonné podmínky.",
-          "AZI má autorizaci České komory zeměměřičů a zápis v jejím rejstříku. Podle aktuálního § 12 odst. 2 ověřuje vymezené výsledky ve výstavbě: geodetické podklady, dokumentaci vytyčovací sítě, vytyčení prostorové polohy, rozměru a tvaru a dohled nad dodržováním polohy, a dokumentaci zaměření prostorové polohy, rozměru a tvaru dokončené stavby či technologického zařízení stavby. Autorizace může zahrnovat samostatnou kategorii výsledků pro DTM a výstavbu.",
+          "Zeměměřické činnosti vykonávají odborně způsobilé osoby s ukončeným SŠ nebo VŠ vzděláním zeměměřického směru. V nezbytném rozsahu mohou oprávněné osoby vstupovat a vjíždět na pozemek po předchozím oznámení vlastníkovi nebo oprávněnému uživateli; do stavby vstupují se souhlasem vlastníka nebo oprávněného uživatele stavby. Při výkonu činnosti se uplatní i další podmínky § 7.",
+          "AZI je osoba autorizovaná Českou komorou zeměměřičů a zapsaná v jejím rejstříku. Podle aktuálního § 12 odst. 2 musí AZI ověřovat vymezené výsledky ve výstavbě: geodetický podklad pro výstavbu, dokumentaci vytyčovací sítě, dokumentaci vytyčení prostorové polohy, rozměru a tvaru stavby a dohledu nad dodržením její prostorové polohy a dokumentaci zaměření polohy, rozměru a tvaru dokončené stavby nebo technologického zařízení stavby. Autorizace pro DTM a výstavbu je kategorií podle § 16f odst. 1 písm. c), kterou lze udělit samostatně.",
           "Výsledky vyhotovené orgány zeměměřictví a katastru v rámci jejich působnosti ověřují tyto orgány. Autorizace ČKAIT nenahrazuje oprávnění AZI."
         ],
-        "example": "Po vytyčení objektu se porovnají geodetické výsledky s dokumentací. Požadované ověření geodetických podkladů zajistí AZI v příslušném rozsahu; podpis stavbyvedoucího jej nenahrazuje.",
+        "example": "Modelový příklad: po vytyčení objektu musí příslušnou dokumentaci vytyčení ověřit AZI v odpovídajícím rozsahu. Samotná autorizace stavbyvedoucího ČKAIT nenahrazuje oprávnění k tomuto ověření.",
         "key": "Geodetická odborná způsobilost ≠ ověření AZI ≠ autorizace ČKAIT.",
         "ids": [
           "K22",
@@ -10414,7 +10423,8 @@ const lectureData = [
           "why": "Zeměměřická autorizace má vlastní zákonný režim."
         },
         "sourceNotes": [
-          "K24 – odlišný zkušební klíč z 25. 11. 2026: geodetická část dokumentace skutečného provedení. Aktuální znění § 12 odst. 2 je uvedeno ve výkladu. Viz e-Sbírka a Revize učiva."
+          "K24 – odlišný zkušební klíč z 25. 11. 2026: geodetická část dokumentace skutečného provedení. Aktuální znění § 12 odst. 2 je uvedeno ve výkladu. Viz e-Sbírka a Revize učiva.",
+          "Zákon č. 200/1994 Sb., § 3 odst. 3–4, § 7 odst. 1, § 12 odst. 2–3, § 16e a § 16f; znění od 3. 12. 2026: https://www.zakonyprolidi.cz/cs/1994-200/20261203"
         ]
       }
     ],
