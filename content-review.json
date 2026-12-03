@@ -3189,20 +3189,84 @@
       "pass2": null
     },
     "C1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 19–20; C1–C11",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Znovu vizuálně otevřeny strany 19–22. Porovnána témata a správné možnosti všech 11 příslušných otázek s výkladem a minitestem; zkrácení zákonného znění jsou upřesněna."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Autorizační zákon, konsolidované znění; úplné znění a rozsah oborů na webu ČKAIT",
+        "locator": "§ 1–9, § 12 odst. 2, část šestá",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360/20240101",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Vzdělání, délky praxe, podmínky slibu, výjimky a registrace ověřeny; tabulka rozlišuje zákonná minima, VOŠ není automaticky zařazena mezi VŠ. Právní text znovu přečten, porovnán také s https://www.ckait.cz/autorizacni-zakon. Kontrolovány příklady, tabulky, kontrolní otázky i návaznost na zkušební klíč. Přímý text e-Sbírky nebyl strojově dostupný."
+      }
     },
     "C2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 21–22; C15, C25–C28",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Znovu vizuálně otevřeny strany 19–22. Porovnána témata a správné možnosti všech 5 příslušných otázek s výkladem a minitestem; zkrácení zákonného znění jsou upřesněna."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Autorizační zákon, konsolidované znění; úplné znění a rozsah oborů na webu ČKAIT",
+        "locator": "§ 5, § 12 odst. 6, § 13 odst. 1, § 18–19",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360/20240101",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Rozlišení vedení stavby a projektování, tabulka a příklady kontrolovány proti konkrétním ustanovením a rozsahu TP00/IP00 podle ČKAIT. Právní text znovu přečten, porovnán také s https://www.ckait.cz/autorizacni-zakon. Kontrolovány příklady, tabulky, kontrolní otázky i návaznost na zkušební klíč. Přímý text e-Sbírky nebyl strojově dostupný."
+      }
     },
     "C3": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 20–21; C12–C14, C16–C20",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Znovu vizuálně otevřeny strany 19–22. Porovnána témata a správné možnosti všech 8 příslušných otázek s výkladem a minitestem; zkrácení zákonného znění jsou upřesněna."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Autorizační zákon, konsolidované znění; úplné znění a rozsah oborů na webu ČKAIT",
+        "locator": "§ 12 a § 13",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360/20240101",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Odpovědnost, spolupráce, vzdělávání, příspěvky, listinné a elektronické označení a evidence; výslovně odlišeno praktické doporučení od právní povinnosti. Právní text znovu přečten, porovnán také s https://www.ckait.cz/autorizacni-zakon. Kontrolovány příklady, tabulky, kontrolní otázky i návaznost na zkušební klíč. Přímý text e-Sbírky nebyl strojově dostupný."
+      }
     },
     "C4": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 21–22; C21–C24, C29–C30",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Znovu vizuálně otevřeny strany 19–22. Porovnána témata a správné možnosti všech 6 příslušných otázek s výkladem a minitestem; zkrácení zákonného znění jsou upřesněna."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Autorizační zákon, konsolidované znění; úplné znění a rozsah oborů na webu ČKAIT",
+        "locator": "§ 10–11, § 14–16, § 20–21; čl. XX zákona č. 215/2026 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360/20240101",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Odděleny formy výkonu, pojištění podle konkrétní činnosti a disciplinární i nedisciplinární důvody pozastavení a odnětí; budoucí novela odlišena. Právní text znovu přečten, porovnán také s https://www.ckait.cz/autorizacni-zakon. Kontrolovány příklady, tabulky, kontrolní otázky i návaznost na zkušební klíč. Přímý text e-Sbírky nebyl strojově dostupný."
+      }
     },
     "D1": {
       "pass1": null,

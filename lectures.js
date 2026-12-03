@@ -3575,14 +3575,14 @@ const lectureData = [
     "subtitle": "Osobní oprávnění, odborná praxe a zkouška",
     "minutes": 25,
     "topic": "C",
-    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 19–22; zákon č. 360/1992 Sb., znění 1. 1. 2024–31. 12. 2026. Otázky ověřeny 3. 12. 2026; dvojitá revize celého výkladu kapitoly dosud neuzavřena.",
+    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 19–20; zákon č. 360/1992 Sb., účinné znění k 3. 12. 2026. Dva kontrolní průchody 3. 12. 2026. Budoucí změny jsou označeny samostatně.",
     "blocks": [
       {
         "title": "Autorizace není živnostenské oprávnění",
         "intro": "V okruhu A jsme rozlišovali stavebníka, podnikatele a stavbyvedoucího. Nyní se podíváme na osobní odborné oprávnění, které umožňuje vykonávat vybrané činnosti.",
         "paragraphs": [
           "Autorizační zákon č. 360/1992 Sb. upravuje podmínky autorizace, postavení autorizovaných osob, jejich práva a povinnosti i působnost profesních komor. ČKAIT sdružuje autorizované inženýry a techniky, zatímco autorizace architektů spadá do působnosti České komory architektů.",
-          "Autorizace je vázána na fyzickou osobu a konkrétní obor nebo specializaci. Firma může nabízet vybrané činnosti, pokud zajistí jejich výkon autorizovanými osobami. Živnostenské oprávnění firmy samo o sobě neudělá z každého zaměstnance stavbyvedoucího ani projektanta.",
+          "Autorizace náleží fyzické osobě v určitém oboru nebo specializaci. Podnikatel musí pro vybrané činnosti zajistit autorizovanou osobu, pokud zákon nestanoví jinak. Živnostenské oprávnění společnosti samo o sobě nezakládá osobní odborné oprávnění zaměstnanců.",
           "Zákon zná také režim registrovaných usazených a hostujících osob podle části šesté. Jde o zvláštní pravidla pro odbornou činnost osob s příslušnou kvalifikací z jiných států v zákonném rozsahu. Nestačí samotný zahraniční diplom; rozhodující je splnění příslušných podmínek a registrace."
         ],
         "example": "Stavební společnost má živnostenské oprávnění k provádění staveb. Na zakázku vyžadující odborné vedení musí zajistit konkrétního stavbyvedoucího s odpovídajícím oprávněním. Jiný zaměstnanec může vykonávat pomocné odborné činnosti pod jeho vedením, ale nesmí jeho autorizaci samostatně používat.",
@@ -3603,7 +3603,10 @@ const lectureData = [
           "correct": 0,
           "why": "Osobní odborné oprávnění a podnikatelské oprávnění firmy jsou odlišné."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 360/1992 Sb., § 1–5, § 12 odst. 2, část šestá (znění účinné k 3. 12. 2026): https://www.zakonyprolidi.cz/cs/1992-360/20240101",
+          "ČKAIT, úplné znění autorizačního zákona: https://www.ckait.cz/autorizacni-zakon"
+        ]
       },
       {
         "title": "Vzdělání a praxe: proč existují různé lhůty",
@@ -3612,7 +3615,7 @@ const lectureData = [
           "Pro autorizovaného inženýra stanoví zkušební podklad minimálně tři roky praxe při odpovídajícím magisterském vzdělání, pět let při bakalářském nebo jiném příbuzném vzdělání. U autorizovaného technika jde o tři roky při požadovaném vysokoškolském vzdělání a pět let při požadovaném středoškolském vzdělání.",
           "Tyto lhůty nelze oddělit od požadavků na vzdělání. Příslušná Komora může v odůvodněném případě uznat příbuzné vzdělání a ve výjimečných případech povolit výjimku z předepsaného vzdělání na základě doložené úspěšné odborné činnosti. Není na ni automatický nárok.",
           "Komora stanovuje požadovaný obor školy, obsah praxe a zkoušky pro jednotlivé obory. Uchazeč dokládá skutečně vykonávané odborné činnosti, nikoli jen název pracovní pozice. O uznání dokladů rozhoduje Komora.",
-          "Pozor na rozdíl mezi délkou praxe a kvalifikací: § 8 odst. 2 písm. b) u inženýra standardně požaduje bakalářský program s nejméně čtyřletou standardní dobou studia nebo magisterský program. Pět let praxe samo o sobě nezaručuje uznání libovolného bakalářského programu. U technika zákon připouští i vyšší odborné vzdělání obdobného směru; konkrétní požadavky si ověř u Komory."
+          "Pro inženýra § 8 odst. 2 písm. b) vyžaduje odpovídající magisterský program nebo bakalářský program s nejméně čtyřletou standardní dobou studia. Pro technika připouští i obdobné střední či vyšší odborné vzdělání. Zákonné minimum praxe v § 8 odst. 6 písm. c) výslovně rozlišuje VŠ a SŠ; konkrétní požadavky u VOŠ a nestandardního vzdělání ověř u Komory. Pět let praxe samo o sobě nezaručuje uznání vzdělání."
         ],
         "example": "Absolvent požadované stavební střední školy má pět let odborné praxe v odpovídajícím oboru. Splňuje uvedené časové minimum pro technika, pokud je praxe uznána; stále musí splnit ostatní podmínky autorizace. Samotné uplynutí pěti let z něj autorizovanou osobu neudělá.",
         "key": "Technik: VŠ 3 roky, SŠ 5 let. Inženýr: magistr 3 roky, bakalář nebo jiné uznané příbuzné vzdělání 5 let.",
@@ -3663,15 +3666,18 @@ const lectureData = [
           ],
           "caption": "Přehled časových minim § 8 odst. 6; neřeší samostatné podmínky uznání vzdělání a obsahu praxe."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 360/1992 Sb., § 7 odst. 1, § 8 odst. 2–8 (znění účinné k 3. 12. 2026): https://www.zakonyprolidi.cz/cs/1992-360/20240101",
+          "ČKAIT, pokyny pro žádost a dokládání odborné činnosti: https://www.ckait.cz/pokyny-pro-vyplneni-zadosti-o-udeleni-autorizace"
+        ]
       },
       {
         "title": "Zkouška, slib a vznik oprávnění",
         "intro": "Zkouška odborné způsobilosti je důležitý krok, ale právní okamžik udělení autorizace nastává až poté.",
         "paragraphs": [
-          "Zkouška ověřuje odborné znalosti v rozsahu stanoveném zákonem a znalost platných předpisů pro dané odborné činnosti. Odbornost a právo se doplňují: schopnost navrhnout konstrukci sama neřeší povinnosti při provádění stavby.",
+          "Zkouška ověřuje potřebné odborné znalosti, pokud již nejsou součástí uznaného vzdělání, a znalost platných souvisejících předpisů. Komora umožní složení slibu nejpozději do měsíce po úspěšné zkoušce, jsou-li splněny zákonné podmínky.",
           "Autorizace se uděluje ke dni složení předepsaného slibu. Úspěšná zkouška tedy sama není okamžikem udělení autorizace. Pro výkon činnosti je nutné splnit zákonné předpoklady a mít příslušné oprávnění.",
-          "Slib vyjadřuje závazek respektovat právní předpisy, profesní etiku a odborné požadavky. Nejde pouze o slavnostní předání razítka."
+          "Slib podle § 8 odst. 9 vyjadřuje závazek ke kvalitě odborné práce, respektování veřejných zájmů i zájmů klientů, přírodních a kulturních hodnot a profesní etiky. Po udělení autorizace následuje zápis do seznamu a vydání osvědčení a oprávnění k označování dokumentů podle § 9."
         ],
         "example": "Uchazeč úspěšně absolvuje zkoušku v pondělí a předepsaný slib složí o měsíc později. Nemůže mezitím samostatně vykonávat vybranou činnost na základě teprve získávané autorizace. Rozhodným okamžikem je den slibu.",
         "key": "Úspěšná zkouška ≠ udělená autorizace. Rozhoduje složení slibu.",
@@ -3689,7 +3695,9 @@ const lectureData = [
           "correct": 0,
           "why": "§ 7 odst. 4 jednoznačně určuje den složení slibu."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 360/1992 Sb., § 7 odst. 3–4, § 8 odst. 7 a 9, § 9 odst. 1 (znění účinné k 3. 12. 2026): https://www.zakonyprolidi.cz/cs/1992-360/20240101"
+        ]
       }
     ],
     "exam": [
@@ -3844,14 +3852,14 @@ const lectureData = [
     "subtitle": "Odborné vedení, projektování a hranice oboru",
     "minutes": 25,
     "topic": "C",
-    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 19–22; zákon č. 360/1992 Sb., znění 1. 1. 2024–31. 12. 2026. Otázky ověřeny 3. 12. 2026; dvojitá revize celého výkladu kapitoly dosud neuzavřena.",
+    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 21–22; zákon č. 360/1992 Sb., účinné znění k 3. 12. 2026. Dva kontrolní průchody 3. 12. 2026. Budoucí změny jsou označeny samostatně.",
     "blocks": [
       {
         "title": "Stejné oprávnění ke stavbyvedení v rozsahu oboru",
         "intro": "Při volbě autorizace je důležité rozlišit odborné vedení realizace a oprávnění projektovat.",
         "paragraphs": [
           "Podle § 18 odst. 1 písm. i) a § 19 písm. e) mají autorizovaný inženýr i autorizovaný technik oprávnění odborně vést provádění stavby nebo její změny jako stavbyvedoucí. Platí to v rozsahu jejich oboru či specializace.",
-          "U oboru pozemní stavby tedy technik není omezen jen na jednoduché stavby z důvodu samotného druhu autorizace. Stále musí respektovat hranice oboru, zvláštní předpisy a skutečné odborné schopnosti. Autorizace neznamená neomezené oprávnění pro dopravní, vodohospodářské nebo jiné nesouvisející stavby.",
+          "ČKAIT vymezuje pro TP00 i IP00 obor pozemní stavby zahrnující obytné, občanské, výrobní, zemědělské, skladovací a průmyslové budovy a haly. Samotná kategorie technika neomezuje výkon stavbyvedoucího jen na jednoduché stavby; rozhoduje rozsah autorizace, konkrétní stavba a případné další zákonné požadavky.",
           "Podle § 13 odst. 1 mohou inženýr i technik působící v realizaci používat označení autorizovaný stavitel. Není to automaticky vyšší stupeň oprávnění. Rozsah konkrétní autorizace se ověřuje v seznamu Komory."
         ],
         "example": "Firma realizuje vícepodlažní administrativní budovu. Autorizovaný technik pozemních staveb může v rozsahu své autorizace odborně vést její provádění; počet podlaží sám o sobě nezakládá nutnost autorizovaného inženýra. Pro zvláštní odborné činnosti mimo jeho obor se zajistí příslušná spolupráce.",
@@ -3870,7 +3878,10 @@ const lectureData = [
           "correct": 0,
           "why": "§ 19 písm. e) neomezuje technika na jednoduché stavby; nadále platí oborový rozsah."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 360/1992 Sb., § 5, § 12 odst. 6, § 13 odst. 1, § 18 odst. 1 písm. i), § 19 písm. e) (znění účinné k 3. 12. 2026): https://www.zakonyprolidi.cz/cs/1992-360/20240101",
+          "ČKAIT, rozsah oboru TP00/IP00: https://www.ckait.cz/rozsah-oboru-a-specializaci"
+        ]
       },
       {
         "title": "Projektování a koordinace: celek versus část",
@@ -3878,7 +3889,7 @@ const lectureData = [
         "paragraphs": [
           "Autorizovaný technik podle § 19 písm. a) zpracovává projektovou dokumentaci jako celek tehdy, pokud celá náleží jeho oboru. Jinak zpracovává příslušné části. Může se také podílet na dokumentaci zpracovávané inženýrem či architektem a koordinovat její vypracování.",
           "Koordinace neznamená oprávnění samostatně vypracovat každou odbornou část. Například samostatná část elektroinstalace nebo požárně bezpečnostní řešení mohou vyžadovat odpovídající odborné oprávnění. Podle § 12 odst. 6 musí autorizovaná osoba zajistit spolupráci tam, kde činnost přesahuje její obor.",
-          "U autorizovaného inženýra ve vyjmenovaných oborech včetně pozemních staveb stanoví § 18 odst. 2 širší oprávnění k oborově vyděleným částem dokumentace stavby příslušející jeho oboru. Zůstávají však zachovány zvláštní předpisy a povinnost zajistit spolupráci podle § 12 odst. 6. Není tedy správné vyvozovat, že inženýr smí bez dalšího projektovat vše."
+          "U inženýra ve vyjmenovaných oborech (včetně pozemních staveb) § 18 odst. 2 zahrnuje i oborově vydělené části pro techniku prostředí staveb, statiku a dynamiku, geotechniku a požární bezpečnost, pokud stavba náleží oboru jeho autorizace. Tím nejsou dotčeny zvláštní předpisy ani § 12 odst. 6. Nejde o univerzální oprávnění bez hranic."
         ],
         "example": "Připravuje se projekt budovy s několika samostatnými profesními částmi. Technik zpracuje části spadající do jeho oboru a může koordinovat práci dalších oprávněných specialistů. Nemůže jejich práci nahradit pouhým otiskem svého razítka.",
         "key": "AT: celá dokumentace jen v rozsahu vlastního oboru; jinak příslušné části. Koordinace není neomezená autorizace.",
@@ -3917,7 +3928,7 @@ const lectureData = [
             [
               "Dokumentace",
               "Celek, pokud celý náleží oboru; jinak části",
-              "V rozsahu § 18; u vyjmenovaných oborů též § 18 odst. 2"
+              "Rozsah § 18; u vyjmenovaných oborů i oborově vydělené části podle odst. 2"
             ],
             [
               "Spolupráce mimo oprávnění",
@@ -3927,7 +3938,10 @@ const lectureData = [
           ],
           "caption": "Zjednodušené porovnání § 18 a 19; zvláštní právní předpisy zůstávají závazné."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 360/1992 Sb., § 12 odst. 6, § 18 odst. 1 písm. a)–c) a odst. 2, § 19 písm. a)–c) (znění účinné k 3. 12. 2026): https://www.zakonyprolidi.cz/cs/1992-360/20240101",
+          "ČKAIT, úplné znění autorizačního zákona: https://www.ckait.cz/autorizacni-zakon"
+        ]
       }
     ],
     "exam": [
@@ -4004,13 +4018,13 @@ const lectureData = [
     "subtitle": "Osobní výkon odborné činnosti a průkaznost dokumentů",
     "minutes": 25,
     "topic": "C",
-    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 19–22; zákon č. 360/1992 Sb., znění 1. 1. 2024–31. 12. 2026. Otázky ověřeny 3. 12. 2026; dvojitá revize celého výkladu kapitoly dosud neuzavřena.",
+    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 20–21; zákon č. 360/1992 Sb., účinné znění k 3. 12. 2026. Dva kontrolní průchody 3. 12. 2026. Budoucí změny jsou označeny samostatně.",
     "blocks": [
       {
         "title": "Odpovědnost a osobní odborné vedení",
         "intro": "Autorizace nepřináší pouze oprávnění. Je spojena s osobní odpovědností za odbornou úroveň práce.",
         "paragraphs": [
-          "Autorizovaná osoba odpovídá za činnost spojenou s autorizací i dodržování právních a komorových předpisů. Odpovědnost nelze odstranit tím, že smlouvu s investorem uzavřel zaměstnavatel. Smluvní odpovědnost firmy a odborná či disciplinární odpovědnost fyzické osoby jsou různé roviny.",
+          "Autorizovaná osoba nese vlastní odbornou odpovědnost a odpovídá za dodržování právních i komorových předpisů. Odpovědnost podle obecných předpisů zůstává nedotčena. Smlouva uzavřená zaměstnavatelem proto sama o sobě nezbavuje fyzickou osobu profesních povinností.",
           "Činnosti vykonává osobně nebo se podílí na jejich zpracování společně s jinými autorizovanými osobami či osobami pod vlastním vedením. Pomocný pracovník může připravovat podklady, ale odpovědná osoba je musí skutečně odborně vést a kontrolovat. Razítko není prostředek k dodatečnému formálnímu zakrytí práce, na níž se nepodílela.",
           "Součástí profesních povinností je průběžné vzdělávání a sledování odborných informací, stejně jako řádné a včasné placení členských příspěvků. Vývoj předpisů, materiálů a technologií nekončí dnem zkoušky."
         ],
@@ -4032,7 +4046,9 @@ const lectureData = [
           "correct": 0,
           "why": "§ 12 odst. 2 umožňuje spolupráci s jinými fyzickými osobami pracujícími pod vedením autorizované osoby."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 360/1992 Sb., § 12 odst. 1–3, 5 a 7 (znění účinné k 3. 12. 2026): https://www.zakonyprolidi.cz/cs/1992-360/20240101"
+        ]
       },
       {
         "title": "Papírové a elektronické autorizační razítko",
@@ -4052,21 +4068,23 @@ const lectureData = [
         "check": {
           "q": "Stačí do PDF vložit obrázek autorizačního razítka, aby vzniklo zákonné elektronické autorizační razítko?",
           "a": [
-            "Ne, je nutné splnit požadavky na elektronické autorizační razítko včetně kvalifikovaného podpisu.",
+            "Ne. Vyžaduje se kvalifikovaný elektronický podpis s předepsanými údaji a kvalifikované elektronické časové razítko.",
             "Ano, pokud je obrázek barevný.",
             "Ano, pokud je v názvu PDF číslo autorizace."
           ],
           "correct": 0,
           "why": "§ 13 odst. 3 písm. b) vyžaduje kvalifikovaný podpis s předepsanými údaji i kvalifikované elektronické časové razítko."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 360/1992 Sb., § 13 odst. 3, 5 a 6 (znění účinné k 3. 12. 2026): https://www.zakonyprolidi.cz/cs/1992-360/20240101"
+        ]
       },
       {
         "title": "Chronologický seznam dokumentů",
         "intro": "Evidence autorizovaných výstupů umožňuje zpětně určit, které dokumenty byly označeny a kdy.",
         "paragraphs": [
           "Autorizovaná osoba vede chronologický seznam dokumentů označených podle § 13 odst. 3. Povinnost se týká listinného i elektronického způsobu autorizace. Smyslem je dohledatelnost, nikoli pouze soupis faktur nebo klientů.",
-          "V praxi je vhodné propojit evidenci s jednoznačnou identifikací dokumentu, zakázky a příslušné verze. Konkrétní způsob evidence se řídí právními a komorovými pravidly; interní systém zaměstnavatele nenahrazuje povinnost, pokud není zajištěna její skutečná realizace.",
+          "Jednoznačná identifikace zakázky, dokumentu a jeho verze je praktické doporučení pro dohledatelnost. Samotný § 13 odst. 4 ukládá chronologickou evidenci označených dokumentů; konkrétní způsob vedení evidence se řídí také příslušnými pravidly Komory.",
           "Změna dokumentace může vytvořit nový odborný výstup. Nestačí spoléhat na to, že původní verze byla kdysi autorizována. Je nutné rozlišovat obsah, který osoba skutečně autorizovala, od následných neautorizovaných změn."
         ],
         "example": "Na jedné zakázce vznikne původní dokument a pozdější upravená verze. Autorizovaná osoba udržuje průkaznou evidenci označených výstupů tak, aby bylo možné určit, ke které verzi se její označení vztahuje.",
@@ -4084,7 +4102,9 @@ const lectureData = [
           "correct": 0,
           "why": "Evidence se vztahuje na autorizované odborné dokumenty."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 360/1992 Sb., § 13 odst. 3–4 (znění účinné k 3. 12. 2026): https://www.zakonyprolidi.cz/cs/1992-360/20240101"
+        ]
       }
     ],
     "exam": [
@@ -4200,16 +4220,16 @@ const lectureData = [
     "subtitle": "Rozdíly mezi samostatnou činností a zaměstnáním, následky porušení povinností",
     "minutes": 20,
     "topic": "C",
-    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 19–22; zákon č. 360/1992 Sb., znění 1. 1. 2024–31. 12. 2026. Otázky ověřeny 3. 12. 2026; dvojitá revize celého výkladu kapitoly dosud neuzavřena.",
+    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 21–22; zákon č. 360/1992 Sb., účinné znění k 3. 12. 2026. Dva kontrolní průchody 3. 12. 2026. Budoucí změny jsou označeny samostatně.",
     "blocks": [
       {
         "title": "Nezávislost při výkonu svobodného povolání",
         "intro": "Svobodný architekt a svobodný inženýr jsou zákonné formy výkonu povolání. Nejde o synonymum každé osoby pracující na vlastní účet.",
         "paragraphs": [
           "Podle § 15 vykonávají projektovou činnost a související odborné služby nezávisle, vlastním jménem, na vlastní odpovědnost a za odměnu. Nesmí vykonávat činnosti nebo zaměstnání ohrožující nezávislost jejich postavení.",
-          "Při společném výkonu povolání upravují vzájemné vztahy písemnou smlouvou. Společný výkon neodstraňuje osobní odpovědnost jednotlivých autorizovaných osob.",
+          "Při společném výkonu svobodného povolání je nutná písemná smlouva; společníky mohou být pouze svobodní architekti nebo inženýři a musí mít společné sídlo.",
           "Autorizovaný technik nemá samostatné zákonné označení svobodný technik podle tohoto ustanovení. Je nutné rozlišovat formy výkonu činnosti podle § 14 a následujících ustanovení od samotného druhu autorizace.",
-          "Podle § 14 odst. 2 je nutné Komoře bez zbytečného prodlení oznámit způsob výkonu činnosti a jeho změny. Zaměstnání a samostatnou živnost lze za zákonných podmínek kombinovat."
+          "Podle § 14 odst. 2 se Komoře bez zbytečného prodlení oznamuje forma činnosti a její změna. Odstavec 3 umožňuje kombinovat způsoby uvedené v odst. 1 písm. b) až e), tedy například zaměstnání a živnost."
         ],
         "example": "Dva svobodní inženýři se dohodnou na společném poskytování projektových služeb. Vzájemné vztahy upraví písemnou smlouvou. Každý nadále respektuje odborný rozsah oprávnění a pravidla odpovědnosti.",
         "key": "Nezávislost, vlastní odpovědnost a při společném výkonu písemná smlouva.",
@@ -4228,7 +4248,9 @@ const lectureData = [
           "correct": 0,
           "why": "§ 15a odst. 1 vyžaduje písemnou smlouvu."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 360/1992 Sb., § 14 odst. 1–3, § 15 a § 15a (znění účinné k 3. 12. 2026): https://www.zakonyprolidi.cz/cs/1992-360/20240101"
+        ]
       },
       {
         "title": "Pojištění odpovědnosti: rozhoduje forma činnosti",
@@ -4253,7 +4275,9 @@ const lectureData = [
           "correct": 0,
           "why": "§ 16 odst. 1 váže výjimku na výkon činnosti v uvedeném poměru."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 360/1992 Sb., § 16 odst. 1–3 (znění účinné k 3. 12. 2026): https://www.zakonyprolidi.cz/cs/1992-360/20240101"
+        ]
       },
       {
         "title": "Disciplinární opatření a zánik oprávnění",
@@ -4261,7 +4285,8 @@ const lectureData = [
         "paragraphs": [
           "Při závažném nebo opětovném porušení povinností podle autorizačního zákona upravuje § 20 disciplinární opatření, nejde-li o trestný čin. Patří sem písemná důtka, pokuta do 300 000 Kč, pozastavení autorizace nejvýše na tři roky a odejmutí autorizace.",
           "Odejmutí podle § 10 odst. 2 nemusí být pouze disciplinárním následkem. Zákon je stanoví také při omezení svéprávnosti, udělení autorizace na základě nesprávných nebo neúplných údajů nebo při písemném vzdání se autorizace.",
-          "Při řešení odborného pochybení je třeba oddělit disciplinární řízení Komory od případné občanskoprávní, pracovněprávní či trestní odpovědnosti. O konkrétním následku rozhoduje příslušný orgán na základě okolností a právních pravidel; automaticky nelze předjímat sankci."
+          "Při řešení odborného pochybení je třeba oddělit disciplinární řízení Komory od případné občanskoprávní, pracovněprávní či trestní odpovědnosti. O konkrétním následku rozhoduje příslušný orgán na základě okolností a právních pravidel; automaticky nelze předjímat sankci.",
+          "Zánik autorizace úmrtím nebo prohlášením za mrtvého řeší § 10 odst. 1. Pozastavení má i jiné než disciplinární důvody podle § 11, například vlastní písemnou žádost. Tříletá hranice platí pro disciplinární opatření podle § 20 odst. 1, nikoli obecně pro všechny důvody pozastavení."
         ],
         "example": "Autorizovaná osoba se rozhodne písemně vzdát autorizace. Komora ji odejme podle § 10 odst. 2, i když se osoba nedopustila disciplinárního provinění. Naproti tomu pozastavení uložené v disciplinárním řízení je časově omezené.",
         "key": "Disciplinární stupnice: důtka, pokuta do 300 000 Kč, pozastavení do 3 let, odejmutí. Odejmutí může mít i nedisciplinární důvod.",
@@ -4305,7 +4330,9 @@ const lectureData = [
           "caption": "Přehled opatření, nikoli automatická posloupnost jejich ukládání."
         },
         "sourceNotes": [
-          "Budoucí změna od 1. 1. 2027: čl. XX bod 1 zákona č. 215/2026 Sb. doplňuje do § 22 odst. 4 povinnost Komory bezodkladně informovat Úřad rozvoje území ČR o pravomocném disciplinárním pozastavení nebo odnětí autorizace. Bod 2 mění název ministerstva v § 29. Zdroj: https://www.zakonyprolidi.cz/cs/2026-215#cast11"
+          "Budoucí změna od 1. 1. 2027: čl. XX bod 1 zákona č. 215/2026 Sb. doplňuje do § 22 odst. 4 povinnost Komory bezodkladně informovat Úřad rozvoje území ČR o pravomocném disciplinárním pozastavení nebo odnětí autorizace. Bod 2 mění název ministerstva v § 29. Zdroj: https://www.zakonyprolidi.cz/cs/2026-215#cast11",
+          "Zákon č. 360/1992 Sb., § 10–11, § 20 odst. 1, § 21 (znění účinné k 3. 12. 2026): https://www.zakonyprolidi.cz/cs/1992-360/20240101",
+          "Novela č. 215/2026 Sb., čl. XX – schválené budoucí znění § 22 a § 29: https://www.zakonyprolidi.cz/cs/2026-215#cast11"
         ]
       }
     ],
