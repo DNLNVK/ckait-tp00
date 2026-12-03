@@ -9967,7 +9967,7 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "K",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákon č. 256/2013 Sb., občanský zákoník a zákon 200/1994 Sb. Výklad vychází ze zkušebního podkladu; zvláštní podmínky ověř v aktuálním předpisu.",
+    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 44–46; zákon č. 256/2013 Sb., občanský zákoník, zákon č. 200/1994 Sb. a vyhláška č. 358/2013 Sb. Právní kontrola otázek 3. 12. 2026; samostatná kontrola všech tvrzení přednášky není uzavřena.",
     "blocks": [
       {
         "title": "Pozemek, budova, parcela a závazné údaje",
@@ -10070,7 +10070,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Obecně je stavba součástí pozemku; § 506 výslovně vylučuje dočasné stavby. Další výjimky obsahuje např. § 509 a přechodná úprava § 3055. Právní opora: § 506 odst. 1 občanského zákoníku."
+        "why": "§ 506 odst. 1 stanoví obecné pravidlo a výslovnou výjimku dočasných staveb. Kartička i cvičný test jsou formulovány jako obecné pravidlo."
       },
       {
         "id": "K4",
@@ -10223,7 +10223,7 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "K",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákon č. 256/2013 Sb., občanský zákoník a zákon 200/1994 Sb. Výklad vychází ze zkušebního podkladu; zvláštní podmínky ověř v aktuálním předpisu.",
+    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 44–46; zákon č. 256/2013 Sb., občanský zákoník, zákon č. 200/1994 Sb. a vyhláška č. 358/2013 Sb. Právní kontrola otázek 3. 12. 2026; samostatná kontrola všech tvrzení přednášky není uzavřena.",
     "blocks": [
       {
         "title": "Geometrický plán a obnova operátu",
@@ -10257,7 +10257,7 @@ const lectureData = [
         "intro": "Veřejný seznam neznamená, že všechny jeho údaje lze získat anonymně každým způsobem.",
         "paragraphs": [
           "Podle katastrálního zákona je katastr veřejný. Formou nahlížení ale nelze získat celorepublikový přehled vlastnictví, údaje ze sbírky listin ani údaje o dosažených cenách nemovitostí. Tyto údaje mají odlišné režimy poskytování.",
-          "Údaje ze sbírky listin a pozemkové knihy se poskytují osobě, která prokáže totožnost. Dálkový přístup podle podkladu může za úplatu získat každý, kdo požádá o jeho zřízení; konkrétní elektronické služby a identifikační postupy se řídí aktuálními pravidly ČÚZK.",
+          "Údaje ze sbírky listin a pozemkové knihy se poskytují po prokázání totožnosti. Pro zřízení účtu dálkového přístupu se podává písemná žádost a prokazuje totožnost; § 11 odst. 5 vyhlášky č. 358/2013 Sb. stanoví výjimku pro jednorázové online placené výstupy.",
           "Rozlišuj právní formu nahlížení od názvu webové aplikace. To, že portál nabízí odkaz na placený nebo ověřený výstup, neznamená, že všechny údaje jsou volně dostupné formou nahlížení."
         ],
         "example": "Zájemce zjistí parcelní číslo a polohu v katastrální mapě. Chce-li kopii kupní smlouvy ze sbírky listin, použije příslušný režim poskytování s prokázáním totožnosti.",
@@ -10278,7 +10278,9 @@ const lectureData = [
           "correct": 0,
           "why": "§ 52 odst. 2 vymezuje výjimky."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "K21 – § 11 odst. 2 a 5 vyhlášky č. 358/2013 Sb.; ČÚZK, https://www.cuzk.gov.cz/aplikace-dp"
+        ]
       }
     ],
     "exam": [
@@ -10371,7 +10373,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Studijní klíč hovoří o žádosti o zřízení dálkového přístupu. Zákon stanoví obecné právo placeného přístupu za podmínek prováděcího předpisu; ČÚZK nabízí i elektronickou žádost a přístup bez registrace. Právní opora: § 55 odst. 3 katastrálního zákona."
+        "why": "Podle § 11 odst. 2 vyhlášky je pro zřízení účtu vyžadována písemná žádost a prokázání totožnosti. Odst. 5 stanoví výjimku pro jednorázový výstup s online platbou. ČÚZK potvrzuje provoz DPN: https://www.cuzk.gov.cz/aplikace-dp. Zachován klíč ČKAIT, doplněna výjimka."
       }
     ]
   },
@@ -10381,14 +10383,14 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 8,
     "topic": "K",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákon č. 256/2013 Sb., občanský zákoník a zákon 200/1994 Sb. Výklad vychází ze zkušebního podkladu; zvláštní podmínky ověř v aktuálním předpisu.",
+    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 44–46; zákon č. 256/2013 Sb., občanský zákoník, zákon č. 200/1994 Sb. a vyhláška č. 358/2013 Sb. Právní kontrola otázek 3. 12. 2026; samostatná kontrola všech tvrzení přednášky není uzavřena.",
     "blocks": [
       {
         "title": "Geodetické podklady, vytyčení a autorizace",
         "intro": "Správné geometrické umístění stavby vyžaduje odborné zeměměřické činnosti a v zákonných případech ověření jejich výsledku.",
         "paragraphs": [
-          "Zeměměřické činnosti vykonávají odborně způsobilé osoby s příslušným středoškolským nebo vysokoškolským vzděláním. Vstup a vjezd na pozemky podléhá předchozímu oznámení vlastníkovi či oprávněnému uživateli, vstup do staveb jeho souhlasu; respektují se další zákonné podmínky.",
-          "Autorizovaný zeměměřický inženýr (AZI) má autorizaci České komory zeměměřičů a zápis v jejím rejstříku. Ověřuje zákonem určené výsledky, například geodetické podklady pro výstavbu, vytyčovací sítě, vytyčení prostorové polohy, dohled nad jejím dodržením a geodetickou část skutečného provedení. Autorizace zahrnuje i příslušné výsledky pro DTM.",
+          "Zeměměřické činnosti vykonávají odborně způsobilé osoby s ukončeným SŠ nebo VŠ vzděláním zeměměřického směru. V nezbytném rozsahu výkonu činnosti je vstup a vjezd na pozemky možný po předchozím oznámení vlastníkovi či oprávněnému uživateli, vstup do staveb s jeho souhlasem; respektují se další zákonné podmínky.",
+          "AZI má autorizaci České komory zeměměřičů a zápis v jejím rejstříku. Podle aktuálního § 12 odst. 2 ověřuje vymezené výsledky ve výstavbě: geodetické podklady, dokumentaci vytyčovací sítě, vytyčení prostorové polohy, rozměru a tvaru a dohled nad dodržováním polohy, a dokumentaci zaměření prostorové polohy, rozměru a tvaru dokončené stavby či technologického zařízení stavby. Autorizace může zahrnovat samostatnou kategorii výsledků pro DTM a výstavbu.",
           "Výsledky vyhotovené orgány zeměměřictví a katastru v rámci jejich působnosti ověřují tyto orgány. Autorizace ČKAIT nenahrazuje oprávnění AZI."
         ],
         "example": "Po vytyčení objektu se porovnají geodetické výsledky s dokumentací. Požadované ověření geodetických podkladů zajistí AZI v příslušném rozsahu; podpis stavbyvedoucího jej nenahrazuje.",
@@ -10411,7 +10413,9 @@ const lectureData = [
           "correct": 0,
           "why": "Zeměměřická autorizace má vlastní zákonný režim."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "K24 – odlišný zkušební klíč z 25. 11. 2026: geodetická část dokumentace skutečného provedení. Aktuální znění § 12 odst. 2 je uvedeno ve výkladu. Viz e-Sbírka a Revize učiva."
+        ]
       }
     ],
     "exam": [
@@ -10426,7 +10430,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Studijní klíč spojuje odbornou způsobilost s ukončeným zeměměřickým středoškolským nebo vysokoškolským vzděláním. Právní opora: § 3 odst. 3 a 4 zákona č. 200/1994 Sb.."
+        "why": "§ 3 odst. 3 a 4 vyžaduje odbornou způsobilost a ukončené SŠ nebo VŠ vzdělání zeměměřického směru. Ostatní možnosti tuto kvalifikaci nenahrazují."
       },
       {
         "id": "K23",
@@ -10439,7 +10443,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Studijní klíč rozlišuje předchozí oznámení vstupu či vjezdu na pozemek a souhlas ke vstupu do stavby. Právní opora: § 7 odst. 1 zákona č. 200/1994 Sb.."
+        "why": "§ 7 odst. 1 potvrzuje oznámení vstupu/vjezdu na pozemek a souhlas pro vstup do stavby; jde o nezbytný rozsah výkonu činnosti. Doplněno do výkladu."
       },
       {
         "id": "K24",
@@ -10452,7 +10456,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Studijní klíč vyjmenovává geodetický podklad, vytyčovací síť, dokumentaci vytyčení a dohledu a geodetickou část skutečného provedení. Právní opora: § 12 odst. 2 zákona č. 200/1994 Sb.."
+        "why": "ČKAIT str. 46 uvádí starší označení geodetické části dokumentace skutečného provedení. § 12 odst. 2 již v znění od 1. 11. 2026 a také v konsolidaci od 3. 12. 2026 uvádí dokumentaci zaměření polohy, rozměru a tvaru dokončené stavby nebo technologického zařízení stavby. Odpovědi odděleny, rozpor zaznamenán, otázka vyřazena ze simulace."
       },
       {
         "id": "K25",
@@ -10465,7 +10469,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Podklad přiřazuje ověření výsledků vytvořených při výkonu působnosti zeměměřických a katastrálních orgánů těmto orgánům. Právní opora: § 12 odst, 3 zákona č. 200/1994 Sb.."
+        "why": "§ 12 odst. 3 potvrzuje ověřování výsledků těchto orgánů vyhotovených při výkonu jejich působnosti samotnými orgány."
       },
       {
         "id": "K26",
@@ -10478,7 +10482,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Podklad definuje AZI udělením autorizace Českou komorou zeměměřičů a zápisem do jejího rejstříku. Právní opora: § 16e odst 1 zákona č. 200/1994 Sb.."
+        "why": "§ 16e odst. 1 potvrzuje požadavek udělení autorizace Českou komorou zeměměřičů a zápisu v jejím rejstříku."
       },
       {
         "id": "K27",
@@ -10491,7 +10495,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Podklad zahrnuje autorizaci pro ověřování výsledků pro digitální technickou mapu a ve výstavbě. Právní opora: § 16f odst. 1 písm. c) zákona č. 200/1994 Sb.."
+        "why": "§ 16f odst. 1 písm. c) potvrzuje ověřování výsledků pro DTM a výstavbu; odst. 2 dovoluje samostatné udělení autorizace pro kategorii."
       }
     ]
   },

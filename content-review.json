@@ -1780,7 +1780,15 @@
         "checked": "2026-12-02",
         "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Obecně je stavba součástí pozemku; § 506 výslovně vylučuje dočasné stavby. Další výjimky obsahuje např. § 509 a přechodná úprava § 3055."
       },
-      "pass2": null
+      "pass2": {
+        "status": "accepted",
+        "document": "Občanský zákoník č. 89/2012 Sb.",
+        "locator": "§ 506 odst. 1 občanského zákoníku",
+        "source": "https://e-sbirka.gov.cz/sb/2012/89?odkazId=212670625",
+        "version": "2026-01-01",
+        "checked": "2026-12-03",
+        "findings": "§ 506 odst. 1 stanoví obecné pravidlo a výslovnou výjimku dočasných staveb. Kartička i cvičný test jsou formulovány jako obecné pravidlo."
+      }
     },
     "K4": {
       "pass1": {
@@ -2133,13 +2141,13 @@
         "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Studijní klíč hovoří o žádosti o zřízení dálkového přístupu. Zákon stanoví obecné právo placeného přístupu za podmínek prováděcího předpisu; ČÚZK nabízí i elektronickou žádost a přístup bez registrace."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 256/2013 Sb. a ČÚZK – Zřízení účtu dálkového přístupu",
-        "locator": "§ 55 odst. 3; zřízení účtu a DPN",
-        "source": "https://cuzk.gov.cz/Katastr-nemovitosti/Poskytovani-udaju-z-KN/Dalkovy-pristup/Zrizeni-uctu-dalkoveho-pristupu.aspx",
-        "version": "zákon od 2025-10-01; web ČÚZK k datu kontroly",
-        "checked": "2026-12-02",
-        "findings": "Studijní klíč hovoří o žádosti o zřízení dálkového přístupu. Zákon stanoví obecné právo placeného přístupu za podmínek prováděcího předpisu; ČÚZK nabízí i elektronickou žádost a přístup bez registrace. Nutno ještě ověřit přesné znění § 11 prováděcí vyhlášky č. 358/2013 Sb.; nejde zatím o potvrzený rozpor."
+        "status": "accepted",
+        "document": "Vyhláška č. 358/2013 Sb. a ČÚZK",
+        "locator": "§ 11 odst. 2 a 5",
+        "source": "https://e-sbirka.gov.cz/sb/2013/358?odkazId=39359471",
+        "version": "2024-07-01",
+        "checked": "2026-12-03",
+        "findings": "Podle § 11 odst. 2 vyhlášky je pro zřízení účtu vyžadována písemná žádost a prokázání totožnosti. Odst. 5 stanoví výjimku pro jednorázový výstup s online platbou. ČÚZK potvrzuje provoz DPN: https://www.cuzk.gov.cz/aplikace-dp. Zachován klíč ČKAIT, doplněna výjimka."
       }
     },
     "K22": {
@@ -2152,7 +2160,15 @@
         "checked": "2026-12-02",
         "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Studijní klíč spojuje odbornou způsobilost s ukončeným zeměměřickým středoškolským nebo vysokoškolským vzděláním."
       },
-      "pass2": null
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 200/1994 Sb., konsolidované znění",
+        "locator": "§ 3 odst. 3 a 4 zákona č. 200/1994 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1994-200/20261203",
+        "version": "2026-12-03",
+        "checked": "2026-12-03",
+        "findings": "§ 3 odst. 3 a 4 vyžaduje odbornou způsobilost a ukončené SŠ nebo VŠ vzdělání zeměměřického směru. Ostatní možnosti tuto kvalifikaci nenahrazují."
+      }
     },
     "K23": {
       "pass1": {
@@ -2164,7 +2180,15 @@
         "checked": "2026-12-02",
         "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Studijní klíč rozlišuje předchozí oznámení vstupu či vjezdu na pozemek a souhlas ke vstupu do stavby."
       },
-      "pass2": null
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 200/1994 Sb., konsolidované znění",
+        "locator": "§ 7 odst. 1 zákona č. 200/1994 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1994-200/20261203",
+        "version": "2026-12-03",
+        "checked": "2026-12-03",
+        "findings": "§ 7 odst. 1 potvrzuje oznámení vstupu/vjezdu na pozemek a souhlas pro vstup do stavby; jde o nezbytný rozsah výkonu činnosti. Doplněno do výkladu."
+      }
     },
     "K24": {
       "pass1": {
@@ -2176,7 +2200,15 @@
         "checked": "2026-12-02",
         "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Studijní klíč vyjmenovává geodetický podklad, vytyčovací síť, dokumentaci vytyčení a dohledu a geodetickou část skutečného provedení."
       },
-      "pass2": null
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 200/1994 Sb., konsolidované znění",
+        "locator": "§ 12 odst. 2 zákona č. 200/1994 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1994-200/20261203",
+        "version": "2026-12-03",
+        "checked": "2026-12-03",
+        "findings": "ČKAIT str. 46 uvádí starší označení geodetické části dokumentace skutečného provedení. § 12 odst. 2 již v znění od 1. 11. 2026 a také v konsolidaci od 3. 12. 2026 uvádí dokumentaci zaměření polohy, rozměru a tvaru dokončené stavby nebo technologického zařízení stavby. Odpovědi odděleny, rozpor zaznamenán, otázka vyřazena ze simulace."
+      }
     },
     "K25": {
       "pass1": {
@@ -2188,7 +2220,15 @@
         "checked": "2026-12-02",
         "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Podklad přiřazuje ověření výsledků vytvořených při výkonu působnosti zeměměřických a katastrálních orgánů těmto orgánům."
       },
-      "pass2": null
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 200/1994 Sb., konsolidované znění",
+        "locator": "§ 12 odst, 3 zákona č. 200/1994 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1994-200/20261203",
+        "version": "2026-12-03",
+        "checked": "2026-12-03",
+        "findings": "§ 12 odst. 3 potvrzuje ověřování výsledků těchto orgánů vyhotovených při výkonu jejich působnosti samotnými orgány."
+      }
     },
     "K26": {
       "pass1": {
@@ -2200,7 +2240,15 @@
         "checked": "2026-12-02",
         "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Podklad definuje AZI udělením autorizace Českou komorou zeměměřičů a zápisem do jejího rejstříku."
       },
-      "pass2": null
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 200/1994 Sb., konsolidované znění",
+        "locator": "§ 16e odst 1 zákona č. 200/1994 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1994-200/20261203",
+        "version": "2026-12-03",
+        "checked": "2026-12-03",
+        "findings": "§ 16e odst. 1 potvrzuje požadavek udělení autorizace Českou komorou zeměměřičů a zápisu v jejím rejstříku."
+      }
     },
     "K27": {
       "pass1": {
@@ -2212,7 +2260,15 @@
         "checked": "2026-12-02",
         "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Podklad zahrnuje autorizaci pro ověřování výsledků pro digitální technickou mapu a ve výstavbě."
       },
-      "pass2": null
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 200/1994 Sb., konsolidované znění",
+        "locator": "§ 16f odst. 1 písm. c) zákona č. 200/1994 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1994-200/20261203",
+        "version": "2026-12-03",
+        "checked": "2026-12-03",
+        "findings": "§ 16f odst. 1 písm. c) potvrzuje ověřování výsledků pro DTM a výstavbu; odst. 2 dovoluje samostatné udělení autorizace pro kategorii."
+      }
     },
     "L3": {
       "pass1": null,

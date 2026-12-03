@@ -7,7 +7,7 @@ function exCommon(c){
  let n=+c.id.slice(1);
  return c.topic==='A'?(n<71||n>76):c.topic==='B'?[6,19].includes(n):['C','D','E','F','H','I','K'].includes(c.topic)?true:c.topic==='G'?n>=9&&n<=18:c.topic==='J'?n===7||n===18||n>=40:c.topic==='N'?[2,3,5,6,7,11,12,13,17].includes(n):c.id==='P1'||c.id==='R18';
 }
-function exPools(){let p=reviewedPool().filter(c=>reviewedQuestions[c.id].options.length>=3&&!EX_EXCLUDED.has(c.id)&&!legalReviewNotes[c.id]);return [p.filter(exCommon),p.filter(c=>!exCommon(c))]}
+function exPools(){let p=reviewedPool().filter(c=>reviewedQuestions[c.id].options.length>=3&&!EX_EXCLUDED.has(c.id)&&legalReviewNotes[c.id]?.status!=='difference');return [p.filter(exCommon),p.filter(c=>!exCommon(c))]}
 function exSample(pool,n){
  let groups=Object.values(pool.reduce((a,c)=>{(a[c.topic]??=[]).push(c);return a},{})).map(shuffle),out=[];
  while(out.length<n&&groups.some(g=>g.length)){for(let g of shuffle(groups)){if(g.length)out.push(g.pop());if(out.length===n)break}}
