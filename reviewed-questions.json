@@ -1988,7 +1988,9 @@
       "pro každou smlouvu o dílo bez výjimky",
       "pro každou ústní objednávku služby"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D2": {
     "options": [
@@ -1998,7 +2000,9 @@
       "Automatická změna na pracovní smlouvu."
     ],
     "kind": "curated",
-    "q": "Jaký je podle § 582 odst. 1 občanského zákoníku obecný následek nedodržení sjednané písemné formy smlouvy o dílo (s výhradou pravidla odst. 2 pro již poskytnuté plnění)?"
+    "q": "Jaký je podle § 582 odst. 1 občanského zákoníku obecný následek nedodržení sjednané písemné formy smlouvy o dílo (s výhradou pravidla odst. 2 pro již poskytnuté plnění)?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D3": {
     "options": [
@@ -2007,7 +2011,9 @@
       "nikdy, ústní forma vždy postačuje",
       "vždy i pro jediné jednání nevyžadující písemnou formu"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D4": {
     "options": [
@@ -2016,7 +2022,9 @@
       "použije pouze razítko bez svého podpisu",
       "podepíše vždy jméno libovolného jiného zaměstnance"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D5": {
     "options": [
@@ -2026,7 +2034,9 @@
       "desetiletá"
     ],
     "kind": "curated",
-    "q": "Jaká je obecná promlčecí lhůta podle občanského zákoníku?"
+    "q": "Jaká je obecná promlčecí lhůta podle občanského zákoníku?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D6": {
     "options": [
@@ -2035,7 +2045,9 @@
       "číslo jeho živnostenského oprávnění",
       "adresa provozovny"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D7": {
     "options": [
@@ -2045,7 +2057,9 @@
       "pohledávka vždy automaticky zaniká"
     ],
     "kind": "curated",
-    "q": "Jaké je obecné pravidlo odpovědnosti postupitele při úplatném postoupení pohledávky podle § 1885, s výhradou zákonných omezení a výjimek?"
+    "q": "Jaké je obecné pravidlo odpovědnosti postupitele při úplatném postoupení pohledávky podle § 1885, s výhradou zákonných omezení a výjimek?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D8": {
     "options": [
@@ -2054,7 +2068,9 @@
       "budoucí smlouva vzniká automaticky",
       "oprávněná strana se automaticky stává vlastníkem nemovitosti"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D9": {
     "options": [
@@ -2064,7 +2080,9 @@
       "Závazek automaticky přechází na vlastníka sousedního pozemku."
     ],
     "kind": "curated",
-    "q": "Jaký následek má podle § 2441 smrt příkazce nebo příkazníka či zánik některého z nich bez právního nástupce pro závazek z příkazní smlouvy?"
+    "q": "Jaký následek má podle § 2441 smrt příkazce nebo příkazníka či zánik některého z nich bez právního nástupce pro závazek z příkazní smlouvy?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D10": {
     "options": [
@@ -2073,7 +2091,10 @@
       "znevýhodněná strana vždy sama jednostranně určí novou cenu",
       "není nikdy možné požadovat nové jednání o smlouvě"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Jaké právo může mít znevýhodněná strana při zvlášť hrubém nepoměru následkem změny okolností, jsou-li splněny další podmínky § 1765 a nepřevzala nebezpečí změny okolností?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D11": {
     "options": [
@@ -2083,7 +2104,9 @@
       "převzetím klíčů bez zápisu"
     ],
     "kind": "curated",
-    "q": "Jak se při smluvním převodu nabývá vlastnictví k nemovité věci zapsané v katastru podle § 1105?"
+    "q": "Jak se při smluvním převodu nabývá vlastnictví k nemovité věci zapsané v katastru podle § 1105?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D12": {
     "options": [
@@ -2093,7 +2116,9 @@
       "stává se vlastnictvím vlastníka sousedního pozemku"
     ],
     "kind": "curated",
-    "q": "Komu náleží běžná trvalá stavba zhotovovaná na pozemku objednatele, nejde-li o zákonnou výjimku ani právo stavby?"
+    "q": "Komu náleží běžná trvalá stavba zhotovovaná na pozemku objednatele, nejde-li o zákonnou výjimku ani právo stavby?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D13": {
     "options": [
@@ -2103,7 +2128,9 @@
       "Jeden rok od dokončení díla."
     ],
     "kind": "curated",
-    "q": "Jaká je základní zákonná lhůta splatnosti ceny zboží nebo služby ve vztahu mezi podnikateli podle § 1963 odst. 1, pokud nebyla sjednána jiná přípustná splatnost?"
+    "q": "Jaká je základní zákonná lhůta splatnosti ceny zboží nebo služby ve vztahu mezi podnikateli podle § 1963 odst. 1, pokud nebyla sjednána jiná přípustná splatnost?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D14": {
     "options": [
@@ -2113,7 +2140,9 @@
       "vždy po dobu deset let po předání"
     ],
     "kind": "curated",
-    "q": "Do kdy podle § 2624 nese zhotovitel nebezpečí škody nebo zničení stavby zhotovované na objednávku?"
+    "q": "Do kdy podle § 2624 nese zhotovitel nebezpečí škody nebo zničení stavby zhotovované na objednávku?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D15": {
     "options": [
@@ -2122,7 +2151,9 @@
       "upozorní pouze po dokončení díla",
       "upozorní jen tehdy, když objednatel výslovně požádá"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D16": {
     "options": [
@@ -2132,7 +2163,9 @@
       "Musí ihned odstoupit od smlouvy bez možnosti nápravy."
     ],
     "kind": "curated",
-    "q": "Jak má zhotovitel podle § 2594 odst. 2 postupovat, pokud nevhodná věc nebo příkaz překáží řádnému provádění díla?"
+    "q": "Jak má zhotovitel podle § 2594 odst. 2 a 3 postupovat, pokud nevhodná věc nebo příkaz překáží řádnému provádění díla?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D17": {
     "options": [
@@ -2141,7 +2174,9 @@
       "musí vždy bezplatně přepracovat cizí dokumentaci",
       "nesmí na nevhodný příkaz upozorňovat"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D18": {
     "options": [
@@ -2151,7 +2186,9 @@
       "Ano, i kdyby vady neměly žádný vliv na užívání."
     ],
     "kind": "curated",
-    "q": "Může objednatel odmítnout převzetí stavby jen kvůli ojedinělým drobným vadám, které jednotlivě ani společně nebrání funkčnímu či estetickému užívání a ani je podstatně neomezují?"
+    "q": "Může objednatel odmítnout převzetí stavby jen kvůli ojedinělým drobným vadám, které jednotlivě ani společně nebrání funkčnímu či estetickému užívání a ani je podstatně neomezují?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D19": {
     "options": [
@@ -2161,7 +2198,9 @@
       "Ano, pokud cenu změní zápisem v deníku."
     ],
     "kind": "curated",
-    "q": "Může zhotovitel jednostranně požadovat zvýšení sjednané ceny podle závazného úplného rozpočtu jen proto, že dílo vyžaduje vyšší náklady, než předpokládal?"
+    "q": "Může zhotovitel jednostranně požadovat zvýšení sjednané ceny podle závazného úplného rozpočtu jen proto, že dílo vyžaduje vyšší náklady, než předpokládal?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D20": {
     "options": [
@@ -2170,7 +2209,9 @@
       "stanoví povinnou desetiletou záruku u všech staveb",
       "zakazuje sjednání smluvní záruky"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D21": {
     "options": [
@@ -2179,7 +2220,9 @@
       "smlouva musí bez výjimky pokračovat",
       "druhá strana může pouze požádat stavební úřad o zrušení smlouvy"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D22": {
     "options": [
@@ -2188,7 +2231,9 @@
       "pouze pokud subdodavatel není podnikatelem",
       "pouze pokud objednatel s využitím subdodavatele nesouhlasil"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D23": {
     "options": [
@@ -2198,7 +2243,9 @@
       "Deset let od kolaudace."
     ],
     "kind": "curated",
-    "q": "Jaká je obecná nejzazší lhůta pro vytknutí skryté vady stavby podle § 2629 odst. 1 občanského zákoníku, není-li dána zvláštní výjimka?"
+    "q": "Jaká je obecná nejzazší lhůta pro vytknutí skryté vady stavby podle § 2629 odst. 1 občanského zákoníku, není-li dána zvláštní výjimka?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D24": {
     "options": [
@@ -2207,7 +2254,9 @@
       "projektant odpovídá jen tehdy, když úmyslně způsobil škodu",
       "projektant odpovídá pouze do okamžiku předání dokumentace bez ohledu na vznik škody"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D25": {
     "options": [
@@ -2217,7 +2266,9 @@
       "Vždy výhradně objednatel."
     ],
     "kind": "curated",
-    "q": "Kdo může být podle § 2630 odst. 1 vedle zhotovitele společně a nerozdílně zavázán z vadného plnění vzhledem k tomu, co sám dodal?"
+    "q": "Kdo může být podle § 2630 odst. 1 vedle zhotovitele společně a nerozdílně zavázán z vadného plnění vzhledem k tomu, co sám dodal?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D26": {
     "options": [
@@ -2226,7 +2277,9 @@
       "pokud objednatel uhradil cenu díla",
       "pokud tvrdí, že dokumentaci nečetl, bez dalšího dokazování"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D27": {
     "options": [
@@ -2235,7 +2288,9 @@
       "majitel nemá nárok, pokud zhotovitel neporušil právní povinnost",
       "majitel má nárok pouze na opravu, nikdy na náhradu škody"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D28": {
     "options": [
@@ -2245,7 +2300,9 @@
       "V tomto režimu se povinnosti nemůže zprostit za žádných okolností."
     ],
     "kind": "curated",
-    "q": "Jak se může provozovatel zprostit povinnosti nahradit škodu z provozní činnosti podle § 2924, pokud se věc posuzuje právě podle tohoto ustanovení?"
+    "q": "Jak se může provozovatel zprostit povinnosti nahradit škodu z provozní činnosti podle § 2924, pokud se věc posuzuje právě podle tohoto ustanovení?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D29": {
     "options": [
@@ -2254,7 +2311,9 @@
       "pouze k soukromé archivaci bez možnosti výstavby",
       "k neomezenému dalšímu prodeji bez ohledu na sjednaná práva"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D30": {
     "options": [
@@ -2264,7 +2323,9 @@
       "může pouze tehdy, je-li vlastníkem obou pozemků"
     ],
     "kind": "curated",
-    "q": "Může vlastník pozemku požadovat, aby se soused zdržel zřizování stavby na sousedním pozemku?"
+    "q": "Může vlastník pozemku požadovat, aby se soused zdržel zřizování stavby na sousedním pozemku?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D31": {
     "options": [
@@ -2274,7 +2335,9 @@
       "Vždy náleží tomu, kdo je naposledy natřel."
     ],
     "kind": "curated",
-    "q": "Jaká domněnka platí pro ploty, zdi, meze a jiné rozhrady mezi sousedními pozemky?"
+    "q": "Jaká domněnka platí pro ploty, zdi, meze a jiné rozhrady mezi sousedními pozemky?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D32": {
     "options": [
@@ -2283,7 +2346,9 @@
       "jsou vždy vlastnictvím vlastníka prvního pozemku",
       "nejsou samostatnou věcí a nelze je samostatně vlastnit"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D33": {
     "options": [
@@ -2293,7 +2358,9 @@
       "automaticky zahájením stavebních prací"
     ],
     "kind": "curated",
-    "q": "Jak podle § 1316 vzniká zástavní právo k pozemku evidovanému v katastru, jehož součástí je stavba, nestanoví-li jiný právní předpis jinak?"
+    "q": "Jak podle § 1316 vzniká zástavní právo k pozemku evidovanému v katastru, jehož součástí je stavba, nestanoví-li jiný právní předpis jinak?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D34": {
     "options": [
@@ -2303,7 +2370,9 @@
       "Samotným převzetím klíčů."
     ],
     "kind": "curated",
-    "q": "Jak typicky vzniká smluvně zřízená služebnost k nemovitosti evidované v katastru?"
+    "q": "Jak typicky vzniká smluvně zřízená služebnost k nemovitosti evidované v katastru?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D35": {
     "options": [
@@ -2313,7 +2382,9 @@
       "Nikomu až do kolaudace."
     ],
     "kind": "curated",
-    "q": "Komu podle obecného pravidla § 1084 náleží trvalá stavba zřízená na cizím pozemku po 1. 1. 2014, nejde-li o zákonnou výjimku ani právo stavby?"
+    "q": "Komu podle obecného pravidla § 1084 náleží trvalá stavba zřízená na cizím pozemku po 1. 1. 2014, nejde-li o zákonnou výjimku ani právo stavby?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D36": {
     "options": [
@@ -2322,7 +2393,9 @@
       "je smlouvou o dodávce stavebního materiálu",
       "je právem vydat kolaudační rozhodnutí"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D37": {
     "options": [
@@ -2332,7 +2405,9 @@
       "15 let pro řádné a 30 let pro mimořádné vydržení"
     ],
     "kind": "curated",
-    "q": "Jak dlouhá je zákonná vydržecí doba nemovité věci při řádném a mimořádném vydržení?"
+    "q": "Jak dlouhá je zákonná vydržecí doba nemovité věci při řádném a mimořádném vydržení?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D38": {
     "options": [
@@ -2342,7 +2417,9 @@
       "zřizovatel získá zastavěnou část bez ohledu na dobrou víru"
     ],
     "kind": "curated",
-    "q": "Jaký následek má podle § 1087 trvalá stavba zřízená na vlastním pozemku, která jen malou částí zasahuje na malou část cizího pozemku, stavěl-li zřizovatel v dobré víře?"
+    "q": "Jaký následek má podle § 1087 trvalá stavba zřízená na vlastním pozemku, která jen malou částí zasahuje na malou část cizího pozemku, stavěl-li zřizovatel v dobré víře?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D39": {
     "options": [
@@ -2351,7 +2428,9 @@
       "každé jednání považované za nevhodné bez ohledu na zákon",
       "jakýkoli přestupek bez dalších podmínek"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D40": {
     "options": [
@@ -2361,7 +2440,9 @@
       "pouze úmyslně, nedbalost nikdy nestačí"
     ],
     "kind": "curated",
-    "q": "Jaké zavinění obecně vyžaduje § 13 odst. 2 trestního zákoníku pro trestní odpovědnost?"
+    "q": "Jaké zavinění obecně vyžaduje § 13 odst. 2 trestního zákoníku pro trestní odpovědnost?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D41": {
     "options": [
@@ -2371,7 +2452,9 @@
       "Každý škodlivý následek bez ohledu na zavinění."
     ],
     "kind": "curated",
-    "q": "Kdy jde podle § 16 odst. 1 trestního zákoníku o nedbalost?"
+    "q": "Kdy jde podle § 16 odst. 1 trestního zákoníku o nedbalost?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D42": {
     "options": [
@@ -2380,7 +2463,9 @@
       "odpovědnost může být řešena výhradně jako smluvní spor bez trestní roviny",
       "pozůstalí nemohou za žádných okolností požadovat náhradu škody"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "D43": {
     "options": [
@@ -2390,7 +2475,9 @@
       "trestní řízení lze vést výhradně vůči právnickým osobám"
     ],
     "kind": "curated",
-    "q": "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?"
+    "q": "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   },
   "E1": {
     "options": [
@@ -5191,5 +5278,17 @@
       "katastrální úřad"
     ],
     "kind": "curated"
+  },
+  "D44": {
+    "kind": "curated",
+    "q": "Na jakou dobu může soud fyzické osobě při splnění zákonných podmínek uložit zákaz plnění veřejných zakázek nebo přijímání dotací podle § 74c a § 74e trestního zákoníku?",
+    "options": [
+      "Na jeden rok až deset let.",
+      "Nejvýše na tři roky.",
+      "Vždy doživotně.",
+      "Na jeden rok až dvacet let, stejně jako právnické osobě podle zákona č. 418/2011 Sb."
+    ],
+    "sourceCompared": "2026-11-25",
+    "sourceEdition": "2026-11-25"
   }
 }

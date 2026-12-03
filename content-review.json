@@ -1188,863 +1188,906 @@
     },
     "D1": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D1; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 22, D1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=22",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 560 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 559, § 560, § 2128 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Zákonná písemná forma převodu věcného práva k nemovitosti; obecná smlouva o dílo takovou formu bez dalšího nevyžaduje. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "df5a3f5bd0371b8c964872898c3cdc85e936443d7860ce5c8e35c23f53eeea24"
     },
     "D2": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D2; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 22, D2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=22",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 582 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 582 odst. 1–2",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Zhojení vady formy a omezení námitky při již poskytnutém plnění jsou v otázce i výkladu odlišeny. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "4963a0ef3f23776b580da98a40c913297c55f6db4b8e10c0bbad04adc4b03593"
     },
     "D3": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D3; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 22, D3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=22",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 441 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 441 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Forma plné moci odpovídá rozsahu a druhu zastoupeného právního jednání; výklad zmiňuje zvláštní pravidlo veřejné listiny. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "e231ea8f237b9d556feab0e277075f296aad4cdd59c82e38686ae4d1dcbff83f"
     },
     "D4": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D4; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 22, D4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=22",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 161 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 161; § 164 a § 166",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Podpis jednající osoby a rozsah zastoupení nejsou totéž; razítko samo oprávnění neprokazuje. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "60d1b3e18994fb0fa345abe44db9caa4b758dede6a3cb467dfd58ff8e2b6ef58"
     },
     "D5": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D5; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 22, D5",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=22",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 629 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 609, § 610 odst. 1, § 629 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Tříletá obecná lhůta; promlčení odlišeno od automatického zániku dluhu a zohledněna námitka. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "49c67b368a74d1362305731828f207ff5a8c190d15d52189c391cf198c77f8a9"
     },
     "D6": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D6; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 22, D6",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=22",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 423 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 423 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Obchodní firma je jméno zápisu podnikatele do obchodního rejstříku, nikoli libovolná značka či IČO. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "e08a92425bbf099b5b9914e4c0354f0233066e94ffe212b688f8ef4683a12058"
     },
     "D7": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D7; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 22, D7",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=22",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 1885 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 1879, § 1885 odst. 1–2",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Ověřen limit přijaté úplaty s úroky i výjimky pro vědomost postupníka a pozdější nedobytnost. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "37f87b32e78b00701ab27cace73934aabd47f2b174617ddad512bc92caa187d3"
     },
     "D8": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D8; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 22, D8",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=22",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 1788 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 1788 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Bez včasné výzvy zaniká povinnost uzavřít budoucí smlouvu; nevzniká automaticky vlastnictví. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "1281f23eb441bfd5d4fdccd0daa13d047c0059a9bd56f7ec0eca3e13cd727f0d"
     },
     "D9": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D9; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 22, D9",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=22",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 2441 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 2441–2442",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Otázka se omezuje na smrt či zánik strany; výklad zachovává pravidlo neodkladných úkonů. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "b99e6b6749226117b93af6a80d6a9a87b30434ae13d2477c8dab27fad4633756"
     },
     "D10": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D10; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 23, D10",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=23",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 1765 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 1764–1765",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Podmíněnost obnovení jednání a nepřevzetí nebezpečí změny okolností jsou výslovné; plnění se automaticky neodkládá. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "9eff25d2ef92175374c3349838413e5c7ba402065c1635221775905a62b2709a"
     },
     "D11": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D11; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 23, D11",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=23",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 1105 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 1105",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Studijní otázka je omezena na smluvní převod evidované nemovitosti, nikoli všechny způsoby nabytí. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "c6d32bbbbd734c3431e9a37605c28f120a315b0f9c3af55ec3e6fad244611464"
     },
     "D12": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D12; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 23, D12",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=23",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 498 a 1083 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 506 odst. 1; § 1083 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Běžná trvalá stavba bez výjimek a práva stavby je součástí pozemku; vlastnictví odlišeno od nebezpečí škody. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "4753e5d3d59e8c60d3eef0a22705f3b438d29ae2a4cfa2cdd79a814e5a248ef4"
     },
     "D13": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D13; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 23, D13",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=23",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 1963 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 1963 odst. 1–3",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Základní 30denní lhůta zkoušena ve vymezených obchodních vztazích, jiné přípustné sjednání i veřejný zadavatel odlišeny. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "689c88197fa3718e89409b3725e3750b6951e8081f476825b4cad93708296c72"
     },
     "D14": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D14; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 23, D14",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=23",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 2624 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 2624",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Klíč neobsahuje automatickou výjimku pro vichřici či povodeň; podmínka ke škodě by došlo i jinak je zachována. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "3fa30a4e8228b6b4789ee682a867786d37a2cfa04c754026962c0542919b3036"
     },
     "D15": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D15; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 23, D15",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=23",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 2594 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 2594 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Bezodkladné upozornění na rozpoznatelnou nevhodnost s výhradou potřebné péče. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "928b9873cc0a70b3fe5c960b054b4b03b9e4e6e0dee640e02ec430bb2c89090f"
     },
     "D16": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D16; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 23, D16",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=23",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 2594 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 2594 odst. 2–3",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Přerušení v nezbytném rozsahu a prodloužení lhůty se opírají o dva odlišné odstavce; citace opravena. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "81d8749377762b3c7e29e7f60ac69a3584367e764a281bb2502af0f875bee7da"
     },
     "D17": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D17; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 23, D17",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=23",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 2595 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 2595",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Možnost odstoupit při trvání objednatele na zřejmě nevhodném pokynu či věci po upozornění. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "a55c6f3e527eb64570f6d5a7e066613e273d32303bb4ed865c442a016e8df07c"
     },
     "D18": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D18; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 23, D18",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=23",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 2628 a 2630 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 2628; § 2604–2605",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Otázka obsahuje funkční i estetické užívání a podstatné omezení, převzetí odlišeno od kolaudace a vypořádání vad. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "5ae757637f5609178fbc900cfc4b5d56c555d46d20be4e8ceabe33dc91c1b5f2"
     },
     "D19": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D19; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 23, D19",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=23",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 2620 až 2622 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 2620–2622",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Otázka omezuje zákaz změny ceny na pouhé překročení předpokládaných nákladů, výklad rozlišuje mimořádné okolnosti a nové práce. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "23dc23f318f0024183b5e792af599f370f6ce54c99ec2312853381ae890a20b3"
     },
     "D20": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D20; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 23, D20",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=23",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 2615 až 2619 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 2615 odst. 1–2, § 2617–2619; § 2113 odst. 1–3",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Zákonná práva z vad odlišena od dobrovolné záruky, přiměřené použití záruky na jiné smlouvy. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "1984ff0dd4dc8a1a916fa683d93631982925b90ac3e07070d3d4f2476fc19c89"
     },
     "D21": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D21; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 23, D21",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=23",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 2001 až 2005 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 2001; § 2002 odst. 1–2",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Podstatné porušení může zakládat bezodkladné odstoupení; nikoli každé prodlení. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "21aabf60c41b8c01889913163b8c787c91125ed2d1487ab0cb04ab197fc7be21"
     },
     "D22": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D22; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 23, D22",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=23",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 1935 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 1935",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Zhotovitel při plnění pomocí subdodavatele odpovídá jako za vlastní plnění; vlastní zadní strana kartičky ověřena. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "8df32bdc76af1bb3556d8931f977550c3eef68af1bac24265cef84cc20b7716c"
     },
     "D23": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D23; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 24, D23",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=24",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 2629 a 2630 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 2629 odst. 1–3",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Bezodkladné vytknutí od možnosti zjistit vadu, nejvýše pět let od převzetí; spotřebitelská domněnka není záruka. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "0cd5f37c9cb17f8e0570648a5e8824b50d8cf4d48c3a6c9281c917a3ec4d8f7e"
     },
     "D24": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D24; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 24, D24",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=24",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 2950 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 2950; § 5 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Odborné informace a rady za odměnu, škoda a příčinná souvislost; žádný distractor není souběžně správný. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "a11861336f95cee3f6d822a85909220c0e24781d3032a2c9dbc37882c660314d"
     },
     "D25": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D25; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 24, D25",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=24",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 2630 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 2630 odst. 1 písm. a)–c)",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Společná a nerozdílná povinnost vzhledem k tomu, co osoba sama dodala, s příslušnými možnostmi zproštění. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "9d16d2b86574e0ba0cd35218ad8c34133ca9c6fa168c2d054af05ee46c22f9ba"
     },
     "D26": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D26; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 24, D26",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=24",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 2630 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 2630 odst. 2; § 2594",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Výlučná příčina v dokumentaci či dozoru zvoleném objednatelem; rozpoznatelná nevhodnost vyžaduje upozornění. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "46af89337b413c1da0afcc5977085260b49bbc9be27072e79874bd90cb29eb85"
     },
     "D27": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D27; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 24, D27",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=24",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 2926 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 2926; NS 25 Cdo 3704/2021, body 13–14",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Oprávněnost prací sama nevylučuje povinnost nahradit prokázanou škodu na nemovité věci; příčinná souvislost zachována. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "a34dd084b01fe8545b29fe74d95d41a01714c45fc869434010ca62b3857a8d6a"
     },
     "D28": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D28; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 24, D28",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=24",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 2924 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 2924 a § 2926; NS 25 Cdo 3704/2021, body 13–14",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Přijato pouze upravené studijní zadání výslovně omezené na § 2924. Rozdíl původního obecného vodovodního příkladu je viditelně popsán a otázka zůstává mimo simulaci. Nejde o přijetí univerzální liberace pro potrubí. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "398604ea0781bd10cc72d2806902a2d7c1fc5375f09987042ddee6b90524c207"
     },
     "D29": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D29; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 24, D29",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=24",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 2631 až 2634 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 2631–2634, zvláště § 2634",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Účel smlouvy omezuje užití chráněného výsledku; zaplacení nosiče nezakládá neomezené oprávnění. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "46bf9e5f0f98aff1bbf5b9decaadfcd289ae3750ac5e33156f585ce9581e60ad"
     },
     "D30": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D30; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 24, D30",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=24",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 1020 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 1020",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Rozumný důvod a těsná blízkost společné hranice jsou v odpovědi i výkladu. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "970a47881e0b751d6ee3bf457c7e5750377f75164aa69ff5d27aca5dd2a84a37"
     },
     "D31": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D31; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 24, D31",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=24",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 1024 až 1028 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 1024 odst. 1; § 1025–1028",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Společné rozhrady jsou vyvratitelnou domněnkou, nikoli absolutním pravidlem. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "e8de20d5f76609bac15c80c2efc9b5f800027f127d8abe7c0eda8e138d89cac1"
     },
     "D32": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D32; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 24, D32",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=24",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 509 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 509",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Liniové stavby nejsou součástí pozemku; výklad nevytváří automatické vlastnictví majitelů jednotlivých parcel. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "2ad83d3beb1acb6fc61d3bf0185898d3234cbbb6d7293c67efd4217ead1075fa"
     },
     "D33": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D33; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 24, D33",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=24",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 1316 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 1316",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Otázka obsahuje evidovaný pozemek se stavbou jako součástí a výhradu jiného právního předpisu. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "f7ff8431d2ed3f8de95f5eea0ea189c12ec57076fd86ed540258271b66b9a7f3"
     },
     "D34": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D34; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 25, D34",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=25",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 1257, 1265 a 1302 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 1257 odst. 1–2, § 1260 odst. 1, § 1262 odst. 1, § 1302 odst. 1–2",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Smluvní vznik zápisem odlišen od dalších způsobů vzniku a výjimek zániku osobní služebnosti. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "c45b5627e729bf95bb01bf69116f3d40342a074325a2dfd83179efb24d0a8940"
     },
     "D35": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D35; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 25, D35",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=25",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 506, 1084 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 506 odst. 1–2; § 1084 odst. 1–2",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Obecné pravidlo pro novou trvalou stavbu, zákonné výjimky a právo stavby jsou výslovně vyloučeny z otázky. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "45c8c1b4460c8f96d8b1e93a09adbbd3e257e8b1d124fbdbc20add0be1ff74d7"
     },
     "D36": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D36; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 25, D36",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=25",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 1240 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 1240 odst. 1–2, § 1242, § 1243 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Právo stavby je věcné právo a nemovitá věc, nikoli povolení; vyhovující stavba je jeho součástí. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "f28ee5dc28b072734b5f9237d8af6041455070eed8b02c7e70e20d6261fb3efc"
     },
     "D37": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D37; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 25, D37",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=25",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 1089, 1091 a 1095 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 1089 odst. 1, § 1090 odst. 1, § 1091 odst. 2, § 1095",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Doby 10/20 let jsou doplněny dalšími předpoklady. Mimořádnému vydržení nebrání samotné neprokázání právního důvodu; brání prokázaný nepoctivý úmysl. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "6a794712d2880a837fcec2f058117030a62daa9db087d03b29e64e9c72ed604b"
     },
     "D38": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D38; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 25, D38",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=25",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "§ 1087 občanského zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 89/2012 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 1087 odst. 1–2",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "verze 18, 2026-01-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Ověřeny vlastní pozemek, trvalá stavba, malý přesah, dobrá víra a náhrada obvyklé ceny nabyté části. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "c7ea680b635f531d042f4faa33385b51489f2e75ca46ea97ffc06f0decdc47cf"
     },
     "D39": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D39; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 25, D39",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=25",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 40/2009 Sb., trestní zákoník",
-        "locator": "§13 odst. 1 trestního zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2009/40",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 40/2009 Sb., zákonný text v konsolidaci Zákony pro lidi; příslušné primární paragrafy MZe",
+        "locator": "§ 13 odst. 1 trestního zákoníku",
+        "source": "https://www.zakonyprolidi.cz/cs/2009-40",
+        "version": "znění od 2026-01-01; procesní opora TŘ od 2026-11-01",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Definice trestného činu; pouhé porušení smlouvy není automaticky trestným činem. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "b76c70de536eb03101a132705542a4d9a071821d0f5a5147a6685fe6c2014139"
     },
     "D40": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D40; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 25, D40",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=25",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 40/2009 Sb., trestní zákoník",
+        "status": "accepted",
+        "document": "Zákon č. 40/2009 Sb., zákonný text v konsolidaci Zákony pro lidi; příslušné primární paragrafy MZe",
         "locator": "§ 13 odst. 2 trestního zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2009/40",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "source": "https://www.zakonyprolidi.cz/cs/2009-40",
+        "version": "znění od 2026-01-01; procesní opora TŘ od 2026-11-01",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Otázka se výslovně ptá jen na zavinění; úmysl je pravidlem, nedbalost vyžaduje výslovnou úpravu. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "faa3bfdd89114a64abf8f75b65792123d70ceecebd79bcaa0b6b1003b5941f13"
     },
     "D41": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D41; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 25, D41",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=25",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 40/2009 Sb., trestní zákoník",
-        "locator": "§ 16 odst. 1 trestního zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2009/40",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 40/2009 Sb., zákonný text v konsolidaci Zákony pro lidi; příslušné primární paragrafy MZe",
+        "locator": "§ 16 odst. 1 písm. a)–b) trestního zákoníku",
+        "source": "https://www.zakonyprolidi.cz/cs/2009-40",
+        "version": "znění od 2026-01-01; procesní opora TŘ od 2026-11-01",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Přijato zákonné studijní znění měl a mohl. Rozdíl proti spojce nebo v originálu je zobrazen a otázka je vyloučena ze simulace. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "1d879446bd1447f2dfc3e4434f31e2715231952c275ef1a3e2e35302a8585097"
     },
     "D42": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D42; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 25, D42",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=25",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 40/2009 Sb., trestní zákoník",
-        "locator": "§ 143 odst. 2 a 273 trestního zákoníku",
-        "source": "https://e-sbirka.gov.cz/sb/2009/40",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 40/2009 Sb., zákonný text v konsolidaci Zákony pro lidi; příslušné primární paragrafy MZe",
+        "locator": "§ 143 a § 273 trestního zákoníku; § 43 odst. 3 trestního řádu",
+        "source": "https://www.zakonyprolidi.cz/cs/2009-40",
+        "version": "znění od 2026-01-01; procesní opora TŘ od 2026-11-01",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Možná trestní odpovědnost je podmíněna konkrétními znaky a příčinnou souvislostí; nároky poškozených mají vlastní procesní předpoklady. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "053a0844d8af5bb08e4a6575dd9d5aabb2535ff4c44de2467cca3add574d48c3"
     },
     "D43": {
       "pass1": {
-        "status": "blocked",
+        "status": "accepted",
         "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Okruh D; D43; přesná stránka neověřena",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "locator": "Pozemní stavby, str. 25, D43",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=25",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Původní klíč questions.json obsahově odpovídá listopadovému vydání. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 418/2011 Sb.",
-        "locator": "§ 1 a násl. zákona č. 418/2011 Sb., o trestní odpovědnosti právnických osob a řízení proti nim",
-        "source": "https://e-sbirka.gov.cz/sb/2011/418",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Zákon č. 418/2011 Sb., zákonný text v konsolidaci Zákony pro lidi",
+        "locator": "§ 1, § 7, § 8 a § 9 zákona č. 418/2011 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2011-418",
+        "version": "znění od 2026-07-01",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Přičitatelnost a předpoklady odpovědnosti firmy jsou odlišeny od individuální odpovědnosti; obě mohou existovat vedle sebe. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "ded3568b8f41b0e071efd86b73f3e6e020d5d0207e9bb83d084f0758b42cb536"
     },
     "E1": {
       "pass1": null,
@@ -3825,6 +3868,27 @@
     "R18": {
       "pass1": null,
       "pass2": null
+    },
+    "D44": {
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 25, D44",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=25",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Přečtena původní otázka, odpověď a právní lokátor v kompletním PDF. Nově doplněno do banky, kartiček a přednášky D5. Studijní formulace a případná zjednodušení originálu jsou odlišena od zdrojového přepisu; poznámky a evidence viz reviews/d-2026-12-03-v47.md."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 270/2025 Sb. a konsolidované zákony č. 40/2009 a 418/2011 Sb.",
+        "locator": "§ 74c a § 74e trestního zákoníku; § 21 a § 22 zákona č. 418/2011 Sb.; novela č. 270/2025 Sb., čl. I bod 27 a čl. XLV",
+        "source": "https://mzd.gov.cz/wp-content/uploads/2025/10/Sb_2025_270_2026-01-01_IZ.pdf",
+        "version": "znění od 2026-01-01; procesní opora TŘ od 2026-11-01",
+        "checked": "2026-12-03",
+        "findings": "Nová otázka listopadového vydání. Fyzická osoba 1–10 let při zákonných podmínkách, právnická osoba 1–20 let. Zákonná účinnost vložených paragrafů ověřena od 1. 1. 2026. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
+      },
+      "contentSha256": "20cc28d3bef5b62a09c77168d02ff7b1d989a92bded076cae1f8db7f46699a59"
     }
   },
   "chapters": {
@@ -3958,103 +4022,108 @@
     },
     "D1": {
       "pass1": {
-        "status": "blocked",
-        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Přednáška D1; Forma smlouvy a následky jejího nedodržení [D1, D2]; Kdo může za koho jednat [D3, D4, D6]; Promlčení, postoupení a smlouva budoucí [D5, D7, D8, D9]",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "status": "accepted",
+        "document": "ČKAIT, 3. vydání z 25. 11. 2026; výukový komentář",
+        "locator": "D1; D1, D2, D3, D4, D6, D5, D7, D8, D9; str. 22–25",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=22",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Výklad, klíčové závěry, hypotetické příklady, mini testy a zkouška kapitoly porovnány s otázkami a právními odkazy; přímé paragrafy u jednotlivých bloků. D5 obsahuje také novou D44. Záměrně zpřesněná studijní znění jsou doprovázena právními poznámkami."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "Forma smlouvy a následky jejího nedodržení [D1, D2]; Kdo může za koho jednat [D3, D4, D6]; Promlčení, postoupení a smlouva budoucí [D5, D7, D8, D9]",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Příslušné konsolidované zákonné texty, podpůrné předpisy a judikatura uvedené u bloků",
+        "locator": "Forma smlouvy a následky jejího nedodržení: § 559, § 560, § 2128 odst. 1; § 582 odst. 1–2 | Kdo může za koho jednat: § 441 odst. 2; § 161; § 164 a § 166; § 423 odst. 1 | Promlčení, postoupení a smlouva budoucí: § 609, § 610 odst. 1, § 629 odst. 1; § 1879, § 1885 odst. 1–2; § 1788 odst. 1; § 2441–2442",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "OZ verze 18, 2026-01-01 až 2026-12-31; doplňující předpisy viz sourceNotes",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Nezávisle přečteny všechny bloky, příklady, tabulky, kontrolní i závěrečné otázky a jejich distractory proti uvedeným právním textům. Doplňující opora: § 164 a § 166 (rozsah zastupování), § 440 (překročení), § 559 (forma). Známé zkrácení ČKAIT je vysvětleno; D28 a D41 se nevracejí do simulace. AI kontrola, nikoli nezávislá lidská revize."
+      },
+      "contentSha256": "435e9ef7ca2ad536d9f45183b6c6ee56c2298baef22b9160fc1b14a454cb21d9"
     },
     "D2": {
       "pass1": {
-        "status": "blocked",
-        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Přednáška D2; Cena, splatnost a nebezpečí škody [D12, D13, D14]; Pevný rozpočet, změna rozsahu a změna okolností [D10, D19]; Vadná dokumentace a nevhodný pokyn [D15, D16, D17]; Předání stavby a odstoupení od smlouvy [D18, D21]",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "status": "accepted",
+        "document": "ČKAIT, 3. vydání z 25. 11. 2026; výukový komentář",
+        "locator": "D2; D12, D13, D14, D10, D19, D15, D16, D17, D18, D21; str. 22–25",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=23",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Výklad, klíčové závěry, hypotetické příklady, mini testy a zkouška kapitoly porovnány s otázkami a právními odkazy; přímé paragrafy u jednotlivých bloků. D5 obsahuje také novou D44. Záměrně zpřesněná studijní znění jsou doprovázena právními poznámkami."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "Cena, splatnost a nebezpečí škody [D12, D13, D14]; Pevný rozpočet, změna rozsahu a změna okolností [D10, D19]; Vadná dokumentace a nevhodný pokyn [D15, D16, D17]; Předání stavby a odstoupení od smlouvy [D18, D21]",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Příslušné konsolidované zákonné texty, podpůrné předpisy a judikatura uvedené u bloků",
+        "locator": "Cena, splatnost a nebezpečí škody: § 506 odst. 1; § 1083 odst. 1; § 1963 odst. 1–3; § 2624 | Pevný rozpočet, změna rozsahu a změna okolností: § 1764–1765; § 2620–2622 | Vadná dokumentace a nevhodný pokyn: § 2594 odst. 1; § 2594 odst. 2–3; § 2595 | Předání stavby a odstoupení od smlouvy: § 2628; § 2604–2605; § 2001; § 2002 odst. 1–2",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "OZ verze 18, 2026-01-01 až 2026-12-31; doplňující předpisy viz sourceNotes",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Nezávisle přečteny všechny bloky, příklady, tabulky, kontrolní i závěrečné otázky a jejich distractory proti uvedeným právním textům. Doplňující opora: § 2604–2605, § 2610–2611 a § 2002 občanského zákoníku; převzetí a užívání stavby odlišuje také § 230 stavebního zákona. Povinnosti při provádění: § 163–164 a § 166 stavebního zákona. Známé zkrácení ČKAIT je vysvětleno; D28 a D41 se nevracejí do simulace. AI kontrola, nikoli nezávislá lidská revize."
+      },
+      "contentSha256": "7f94359787472512d18387f1618278cfd96dd286cb58a869ade2fd8c88d6dfe8"
     },
     "D3": {
       "pass1": {
-        "status": "blocked",
-        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Přednáška D3; Práva z vadného plnění nejsou záruka [D20, D23]; Subdodavatel, projektant a dozor [D22, D25, D26]; Škoda způsobená odbornou chybou nebo stavebními pracemi [D24, D27, D28]",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "status": "accepted",
+        "document": "ČKAIT, 3. vydání z 25. 11. 2026; výukový komentář",
+        "locator": "D3; D20, D23, D22, D25, D26, D24, D27, D28; str. 22–25",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=23",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Výklad, klíčové závěry, hypotetické příklady, mini testy a zkouška kapitoly porovnány s otázkami a právními odkazy; přímé paragrafy u jednotlivých bloků. D5 obsahuje také novou D44. Záměrně zpřesněná studijní znění jsou doprovázena právními poznámkami."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "Práva z vadného plnění nejsou záruka [D20, D23]; Subdodavatel, projektant a dozor [D22, D25, D26]; Škoda způsobená odbornou chybou nebo stavebními pracemi [D24, D27, D28]",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Příslušné konsolidované zákonné texty, podpůrné předpisy a judikatura uvedené u bloků",
+        "locator": "Práva z vadného plnění nejsou záruka: § 2615 odst. 1–2, § 2617–2619; § 2113 odst. 1–3; § 2629 odst. 1–3 | Subdodavatel, projektant a dozor: § 1935; § 2630 odst. 1 písm. a)–c); § 2630 odst. 2; § 2594 | Škoda způsobená odbornou chybou nebo stavebními pracemi: § 2950; § 5 odst. 1; § 2926; NS 25 Cdo 3704/2021, body 13–14; § 2924 a § 2926; NS 25 Cdo 3704/2021, body 13–14",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "OZ verze 18, 2026-01-01 až 2026-12-31; doplňující předpisy viz sourceNotes",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Nezávisle přečteny všechny bloky, příklady, tabulky, kontrolní i závěrečné otázky a jejich distractory proti uvedeným právním textům. Záruka: § 2113 odst. 1–3 v návaznosti na § 2619. Judikatura k § 2926: https://sbirka.nsoud.cz/sbirka/22526/ , body 13–14. Známé zkrácení ČKAIT je vysvětleno; D28 a D41 se nevracejí do simulace. AI kontrola, nikoli nezávislá lidská revize."
+      },
+      "contentSha256": "19ea674188787bcaad35848e792078db0a639db8e348230ac7785a358c0e7da8"
     },
     "D4": {
       "pass1": {
-        "status": "blocked",
-        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Přednáška D4; Vlastnictví a právo stavby [D11, D32, D33, D35, D36]; Sousedská práva, rozhrady a služebnosti [D30, D31, D34]; Vydržení a přestavek [D37, D38]; Použití projektové dokumentace [D29]",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "status": "accepted",
+        "document": "ČKAIT, 3. vydání z 25. 11. 2026; výukový komentář",
+        "locator": "D4; D11, D32, D33, D35, D36, D30, D31, D34, D37, D38, D29; str. 22–25",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=23",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Výklad, klíčové závěry, hypotetické příklady, mini testy a zkouška kapitoly porovnány s otázkami a právními odkazy; přímé paragrafy u jednotlivých bloků. D5 obsahuje také novou D44. Záměrně zpřesněná studijní znění jsou doprovázena právními poznámkami."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 89/2012 Sb., občanský zákoník",
-        "locator": "Vlastnictví a právo stavby [D11, D32, D33, D35, D36]; Sousedská práva, rozhrady a služebnosti [D30, D31, D34]; Vydržení a přestavek [D37, D38]; Použití projektové dokumentace [D29]",
-        "source": "https://e-sbirka.gov.cz/sb/2012/89",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Příslušné konsolidované zákonné texty, podpůrné předpisy a judikatura uvedené u bloků",
+        "locator": "Vlastnictví a právo stavby: § 1105; § 509; § 1316; § 506 odst. 1–2; § 1084 odst. 1–2; § 1240 odst. 1–2, § 1242, § 1243 odst. 2 | Sousedská práva, rozhrady a služebnosti: § 1020; § 1024 odst. 1; § 1025–1028; § 1257 odst. 1–2, § 1260 odst. 1, § 1262 odst. 1, § 1302 odst. 1–2 | Vydržení a přestavek: § 1089 odst. 1, § 1090 odst. 1, § 1091 odst. 2, § 1095; § 1087 odst. 1–2 | Použití projektové dokumentace: § 2631–2634, zvláště § 2634",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-89",
+        "version": "OZ verze 18, 2026-01-01 až 2026-12-31; doplňující předpisy viz sourceNotes",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Nezávisle přečteny všechny bloky, příklady, tabulky, kontrolní i závěrečné otázky a jejich distractory proti uvedeným právním textům. Autorské dílo a nosič: § 2 odst. 1 a 6 a § 9 odst. 3 zákona č. 121/2000 Sb. (znění od 1. 7. 2025), https://www.zakonyprolidi.cz/cs/2000-121 . Osobní výkon a autorizační označení: § 12 odst. 1–2 a § 13 odst. 3 zákona č. 360/1992 Sb. (znění 1. 1. 2024–31. 12. 2026), https://www.zakonyprolidi.cz/cs/1992-360 . Známé zkrácení ČKAIT je vysvětleno; D28 a D41 se nevracejí do simulace. AI kontrola, nikoli nezávislá lidská revize."
+      },
+      "contentSha256": "373540e926c02495a2334d266bf5750bf9c3951927fd28c5e61a50c2f13205a6"
     },
     "D5": {
       "pass1": {
-        "status": "blocked",
-        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Přednáška D5; Trestný čin a druhy zavinění [D39, D40, D41]; Odpovědnost při závažné stavební havárii [D42, D43]",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25; úplný text se nepodařilo načíst",
+        "status": "accepted",
+        "document": "ČKAIT, 3. vydání z 25. 11. 2026; výukový komentář",
+        "locator": "D5; D39, D40, D41, D42, D43, D44; str. 22–25",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=25",
+        "version": "2026-11-25",
         "checked": "2026-12-03",
-        "findings": "Provedena obsahová a vnitřní kontrola studijního znění dvěma AI agenty. Porovnání s úplným originálem ČKAIT nedokončeno kvůli nedostupnému PDF. Doklady, konkrétní opravy a omezení: reviews/d-2026-12-03.md. Není přijato jako zdrojová revize."
+        "findings": "Výklad, klíčové závěry, hypotetické příklady, mini testy a zkouška kapitoly porovnány s otázkami a právními odkazy; přímé paragrafy u jednotlivých bloků. D5 obsahuje také novou D44. Záměrně zpřesněná studijní znění jsou doprovázena právními poznámkami."
       },
       "pass2": {
-        "status": "blocked",
-        "document": "Zákon č. 40/2009 Sb. a zákon č. 418/2011 Sb.",
-        "locator": "Trestný čin a druhy zavinění [D39, D40, D41]; Odpovědnost při závažné stavební havárii [D42, D43]",
-        "source": "https://e-sbirka.gov.cz/sb/2009/40",
-        "version": "Požadováno znění účinné k 2026-12-03; úplně neověřeno",
+        "status": "accepted",
+        "document": "Příslušné konsolidované zákonné texty, podpůrné předpisy a judikatura uvedené u bloků",
+        "locator": "Trestný čin a druhy zavinění: § 13 odst. 1 trestního zákoníku; § 13 odst. 2 trestního zákoníku; § 16 odst. 1 písm. a)–b) trestního zákoníku | Odpovědnost při závažné stavební havárii: § 143 a § 273 trestního zákoníku; § 43 odst. 3 trestního řádu; § 1, § 7, § 8 a § 9 zákona č. 418/2011 Sb. | Zákazy veřejných zakázek a přijímání dotací: § 74c a § 74e trestního zákoníku; § 21 a § 22 zákona č. 418/2011 Sb.; novela č. 270/2025 Sb., čl. I bod 27 a čl. XLV",
+        "source": "https://www.zakonyprolidi.cz/cs/2009-40",
+        "version": "TZ od 2026-01-01; TOPO od 2026-07-01; TŘ 2026-11-01 až 2026-12-31",
         "checked": "2026-12-03",
-        "findings": "Nezávislá AI kontrola našla a prověřila dílčí opravy; čtené primární důkazy a jejich časová omezení jsou v reviews/d-2026-12-03.md. Úplná kontrola časového znění a všech tvrzení včetně alternativ není uzavřena. Tento záznam nepotvrzuje právní aktuálnost celého obsahu."
-      }
+        "findings": "Nezávisle přečteny všechny bloky, příklady, tabulky, kontrolní i závěrečné otázky a jejich distractory proti uvedeným právním textům. Nároky poškozených: § 43 odst. 3 zákona č. 141/1961 Sb. (znění 1. 11.–31. 12. 2026), https://www.zakonyprolidi.cz/cs/1961-141 . Nové zákazy: novela č. 270/2025 Sb., čl. I bod 27, čl. XLV, https://mzd.gov.cz/wp-content/uploads/2025/10/Sb_2025_270_2026-01-01_IZ.pdf . Známé zkrácení ČKAIT je vysvětleno; D28 a D41 se nevracejí do simulace. AI kontrola, nikoli nezávislá lidská revize."
+      },
+      "contentSha256": "a349aaa1f3b6868dfde8532555bd390093d8fc1ab514bef75a976da6aaee72be"
     },
     "E1": {
       "pass1": null,

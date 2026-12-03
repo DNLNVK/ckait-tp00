@@ -517,7 +517,7 @@ const flashcardOverrides = {
     null
   ],
   "D10": [
-    "Jaké právo může vzniknout při podstatné změně okolností zakládající zvlášť hrubý nepoměr?",
+    "Jaké právo může mít znevýhodněná strana při zvlášť hrubém nepoměru následkem změny okolností, jsou-li splněny další podmínky § 1765 a nepřevzala nebezpečí změny okolností?",
     null
   ],
   "D11": [

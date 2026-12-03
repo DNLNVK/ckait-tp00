@@ -1,4 +1,5 @@
 import fs from 'node:fs';import assert from 'node:assert/strict';import vm from 'node:vm';
+import {questionFingerprint,chapterFingerprint} from './content-fingerprint.mjs';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const bank=JSON.parse(read('questions.json')),review=JSON.parse(read('reviewed-questions.json')),lectures=vm.runInNewContext(read('lectures.js')+';lectureData');
 const ids=new Set(bank.map(x=>x.id));assert.equal(ids.size,bank.length);assert.equal(Object.keys(review).length,bank.length);
@@ -28,3 +29,8 @@ const grade=vm.runInNewContext(read('exam.js')+';exGrade');for(let g=0;g<=20;g++
 const html=read('index.html'),worker=read('sw.js');const v=html.match(/name="buildiq-version" content="(\d+)"/)[1];assert.equal(worker.match(/const VERSION='(\d+)'/)[1],v);assert.ok(html.includes('id="appVersion">v'+v));for(const m of html.matchAll(/(?:src|href)="([^"?]+)\?v=(\d+)"/g))assert.equal(m[2],v,m[1]);assert.ok(worker.includes("type==='ACTIVATE'"));console.log('PASS: consistent PWA version '+v);
 
 for(const ch of lectures){if(ledger.chapters[ch.code]?.pass2?.status!=='accepted')continue;for(const b of ch.blocks){assert.ok(b.sourceNotes?.length,ch.code+' missing block sources');for(const id of b.ids){assert.equal(ledger.questions[id]?.pass2?.status,'accepted',id);const ex=ch.exam.filter(e=>e.id===id);assert.ok(ex.length,id+' missing exam item');for(const e of ex)assert.equal(e.a[e.correct],review[id].options[0],id+' key mismatch')}}}console.log('PASS: reviewed chapter evidence and answer consistency');
+
+for(const c of bank){const row=ledger.questions[c.id];if(row.pass2?.status!=='accepted')continue;if(c.topic==='D'||row.contentSha256){assert.equal(row.contentSha256,questionFingerprint(c,review[c.id],fc.flashcardContent(c,review[c.id]),lectures,notes[c.id]),c.id+' changed after content review; repeat both passes');assert.equal(review[c.id].sourceCompared,'2026-11-25',c.id+' missing edition comparison')}}
+for(const ch of lectures){const row=ledger.chapters[ch.code];if(row.pass2?.status==='accepted'&&(ch.topic==='D'||row.contentSha256))assert.equal(row.contentSha256,chapterFingerprint(ch),ch.code+' changed after chapter review; repeat both passes')}
+console.log('PASS: accepted D reviews bound to current questions, cards, explanations and chapters');
+

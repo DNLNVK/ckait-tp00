@@ -4423,7 +4423,7 @@ const lectureData = [
     "subtitle": "Jak vznikají a mění se právní vztahy na stavbě",
     "minutes": 30,
     "topic": "D",
-    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonům č. 89/2012 Sb., 40/2009 Sb. a 418/2011 Sb. Právní texty: https://e-sbirka.gov.cz/sb/2012/89 ; https://e-sbirka.gov.cz/sb/2009/40 ; https://e-sbirka.gov.cz/sb/2011/418 . U zjednodušených odpovědí ČKAIT jsou v komentáři uvedeny podstatné výjimky.",
+    "source": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání, 25. 11. 2026, Pozemní stavby, str. 22–25. Porovnáno s originálem: https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf. Právní kontrola 3. 12. 2026: zákonný text v konsolidaci Zákony pro lidi; občanský zákoník verze 18 (1. 1.–31. 12. 2026), trestní zákoník verze 46 (od 1. 1. 2026), zákon č. 418/2011 Sb. verze 15 (od 1. 7. 2026). Zjednodušení původního klíče a odlišné studijní znění jsou výslovně rozlišeny.",
     "blocks": [
       {
         "title": "Forma smlouvy a následky jejího nedodržení",
@@ -4433,7 +4433,7 @@ const lectureData = [
           "Jestliže si strany písemnou formu sjednaly a nedodržely ji, § 582 odst. 1 stanoví obecný následek neplatnosti s možností dodatečného zhojení. Důležitý doplněk k otázce D2: podle odst. 2 lze neplatnost pro nedodržení smluvené formy namítnout jen tehdy, nebylo-li již plněno. Neplatnost tedy není možné mechanicky vyvozovat bez znalosti skutečného průběhu.",
           "V praxi zaznamenej nejen samotnou smlouvu, ale také oprávnění jednajících osob, rozsah objednávky a sjednaný postup změn. Zápis ve stavebním deníku může dokládat skutečnost, sám však nemusí být platnou objednávkou víceprací."
         ],
-        "example": "Objednatel a zhotovitel se dohodli, že smlouvu uzavřou písemně, ale zatím ji nepodepsali ani nezačali plnit. Je třeba sjednanou formu dodržet nebo nedostatek zhojit. Pokud už bylo plněno, situaci je nutné posoudit i podle § 582 odst. 2.",
+        "example": "Hypotetický příklad: Objednatel a zhotovitel se dohodli, že smlouvu uzavřou písemně, ale zatím ji nepodepsali ani nezačali plnit. Je třeba sjednanou formu dodržet nebo nedostatek zhojit. Pokud už bylo plněno, situaci je nutné posoudit i podle § 582 odst. 2.",
         "key": "Sjednaná forma je významná; u již poskytnutého plnění zohledni § 582 odst. 2.",
         "ids": [
           "D1",
@@ -4450,7 +4450,9 @@ const lectureData = [
           "why": "§ 560 a § 582 řeší odlišné otázky: zákonnou formu a následek jejího nedodržení."
         },
         "sourceNotes": [
-          "D2: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu."
+          "ČKAIT, 3. vydání z 25. 11. 2026, Pozemní stavby, D1 (str. 22), D2 (str. 22).",
+          "Právní opora: § 559, § 560, § 2128 odst. 1; § 582 odst. 1–2. Čtené konsolidované zákonné texty: https://www.zakonyprolidi.cz/cs/2012-89.",
+          "Upřesnění původních odpovědí: D2. Podrobné právní poznámky se zobrazují u otázek a jejich vyhodnocení."
         ]
       },
       {
@@ -4461,7 +4463,7 @@ const lectureData = [
           "Kdo podepisuje za právnickou osobu, připojuje svůj podpis k jejímu názvu, případně uvádí funkci nebo pracovní zařazení. Samotné firemní razítko neprokazuje, že osoba může sjednat konkrétní smluvní změnu.",
           "Obchodní firma je jméno, pod kterým je podnikatel zapsán do obchodního rejstříku. Není to obecné označení každé společnosti, značka výrobku ani IČO. Při smluvním jednání je třeba správně identifikovat stranu a oprávnění jejího zástupce."
         ],
-        "example": "Technik investora podepíše záznam o zjištěném množství prací. To ještě neznamená, že je oprávněn objednat práce za další statisíce korun. Zhotovitel musí ověřit, zda mu takové oprávnění vyplývá ze smlouvy, plné moci nebo jiného právního titulu.",
+        "example": "Hypotetický příklad: Technik investora podepíše záznam o zjištěném množství prací. To ještě neznamená, že je oprávněn objednat práce za další statisíce korun. Zhotovitel musí ověřit, zda mu takové oprávnění vyplývá ze smlouvy, plné moci nebo jiného právního titulu.",
         "key": "Identita osoby, její podpis a rozsah zastoupení jsou tři samostatné otázky.",
         "ids": [
           "D3",
@@ -4478,7 +4480,11 @@ const lectureData = [
           "correct": 0,
           "why": "Rozsah zastoupení nelze odvodit jen z razítka."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "ČKAIT, 3. vydání z 25. 11. 2026, Pozemní stavby, D3 (str. 22), D4 (str. 22), D6 (str. 22).",
+          "Právní opora: § 441 odst. 2; § 161; § 164 a § 166; § 423 odst. 1. Čtené konsolidované zákonné texty: https://www.zakonyprolidi.cz/cs/2012-89.",
+          "Doplňující opora: § 164 a § 166 (rozsah zastupování), § 440 (překročení), § 559 (forma)."
+        ]
       },
       {
         "title": "Promlčení, postoupení a smlouva budoucí",
@@ -4488,7 +4494,7 @@ const lectureData = [
           "Postoupením pohledávky se mění věřitel. Při úplatném postoupení odpovídá postupitel postupníkovi až do výše přijaté úplaty s úroky za trvání pohledávky v době postoupení a ručí za její dobytnost. Podle § 1885 odst. 1 to neplatí, pokud postupník věděl, že pohledávka je budoucí, nejistá nebo nedobytná. Odstavec 2 vylučuje odpovědnost za dobytnost, stala-li se pohledávka nedobytnou až po postoupení náhodou nebo nedopatřením postupníka. Postoupení samo dluh neodpouští.",
           "Smlouva o smlouvě budoucí zavazuje k pozdějšímu uzavření smlouvy. Jestliže oprávněná strana nevyzve zavázanou stranu včas, povinnost uzavřít budoucí smlouvu zaniká. Naproti tomu příkazní smlouva, například pro zastupování investora, řeší obstarání záležitosti; závazek podle § 2441 zaniká i smrtí nebo zánikem strany bez právního nástupce, se zákonnými pravidly pro nezbytné úkony."
         ],
-        "example": "Zhotovitel postoupí za úplatu pohledávku za provedené práce jiné společnosti. Objednatelův dluh se tím sám o sobě nemaže, mění se věřitel. U smlouvy budoucí je naopak zásadní včasná výzva k uzavření budoucí smlouvy.",
+        "example": "Hypotetický příklad: Zhotovitel postoupí za úplatu pohledávku za provedené práce jiné společnosti. Objednatelův dluh se tím sám o sobě nemaže, mění se věřitel. U smlouvy budoucí je naopak zásadní včasná výzva k uzavření budoucí smlouvy.",
         "key": "Promlčení ≠ zánik dluhu; postoupení ≠ zánik pohledávky; smlouva budoucí vyžaduje včasnou výzvu.",
         "ids": [
           "D5",
@@ -4507,7 +4513,9 @@ const lectureData = [
           "why": "§ 629 odst. 1 stanoví tři roky, zvláštní pravidla mohou být odlišná."
         },
         "sourceNotes": [
-          "Redakční oprava D7, D9 (3. 12. 2026): sjednoceny studijní otázky, kartičky a zkouška kapitoly. Úplná dvojí zdrojová revize listopadového vydání ČKAIT dosud není uzavřena."
+          "ČKAIT, 3. vydání z 25. 11. 2026, Pozemní stavby, D5 (str. 22), D7 (str. 22), D8 (str. 22), D9 (str. 22).",
+          "Právní opora: § 609, § 610 odst. 1, § 629 odst. 1; § 1879, § 1885 odst. 1–2; § 1788 odst. 1; § 2441–2442. Čtené konsolidované zákonné texty: https://www.zakonyprolidi.cz/cs/2012-89.",
+          "Upřesnění původních odpovědí: D7. Podrobné právní poznámky se zobrazují u otázek a jejich vyhodnocení."
         ]
       }
     ],
@@ -4637,7 +4645,7 @@ const lectureData = [
     "subtitle": "Jak řešit změny ceny, nevhodné pokyny a předání",
     "minutes": 35,
     "topic": "D",
-    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonům č. 89/2012 Sb., 40/2009 Sb. a 418/2011 Sb. Právní texty: https://e-sbirka.gov.cz/sb/2012/89 ; https://e-sbirka.gov.cz/sb/2009/40 ; https://e-sbirka.gov.cz/sb/2011/418 . U zjednodušených odpovědí ČKAIT jsou v komentáři uvedeny podstatné výjimky.",
+    "source": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání, 25. 11. 2026, Pozemní stavby, str. 22–25. Porovnáno s originálem: https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf. Právní kontrola 3. 12. 2026: zákonný text v konsolidaci Zákony pro lidi; občanský zákoník verze 18 (1. 1.–31. 12. 2026), trestní zákoník verze 46 (od 1. 1. 2026), zákon č. 418/2011 Sb. verze 15 (od 1. 7. 2026). Zjednodušení původního klíče a odlišné studijní znění jsou výslovně rozlišeny.",
     "blocks": [
       {
         "title": "Cena, splatnost a nebezpečí škody",
@@ -4647,7 +4655,7 @@ const lectureData = [
           "Zhotovitel nese podle § 2624 nebezpečí škody nebo zničení stavby do předání, ledaže by ke škodě došlo i jinak. Přírodní událost proto není automatickou výjimkou; musí se posoudit konkrétní okolnosti.",
           "Vlastnictví stavby se posuzuje odděleně: běžná trvalá stavba na pozemku objednatele je zásadně součástí tohoto pozemku, i když ještě nebyla předána a cena není zcela uhrazena."
         ],
-        "example": "Objednatel vlastní pozemek s rozestavěnou budovou. Před předáním dojde ke krádeži zabudovaných prvků. Samotné vlastnictví pozemku neznamená, že riziko škody automaticky přešlo na objednatele. Posuzuje se § 2624, smlouva a konkrétní okolnosti.",
+        "example": "Hypotetický příklad: Objednatel vlastní pozemek s rozestavěnou budovou. Před předáním dojde ke krádeži zabudovaných prvků. Samotné vlastnictví pozemku neznamená, že riziko škody automaticky přešlo na objednatele. Posuzuje se § 2624, smlouva a konkrétní okolnosti.",
         "key": "Vlastnictví, předání, riziko a splatnost jsou samostatné právní otázky.",
         "ids": [
           "D12",
@@ -4665,8 +4673,10 @@ const lectureData = [
           "why": "Otázka D13 je zjednodušená; základní lhůtu nezaměňuj s absolutním maximem."
         },
         "sourceNotes": [
-          "D13: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu.",
-          "Redakční oprava D12, D14 (3. 12. 2026): sjednoceny studijní otázky, kartičky a zkouška kapitoly. Úplná dvojí zdrojová revize listopadového vydání ČKAIT dosud není uzavřena."
+          "ČKAIT, 3. vydání z 25. 11. 2026, Pozemní stavby, D12 (str. 23), D13 (str. 23), D14 (str. 23).",
+          "Právní opora: § 506 odst. 1; § 1083 odst. 1; § 1963 odst. 1–3; § 2624. Čtené konsolidované zákonné texty: https://www.zakonyprolidi.cz/cs/2012-89.",
+          "Vznik práva na cenu a dílčí plnění: § 2610–2611 občanského zákoníku.",
+          "Upřesnění původních odpovědí: D13, D14. Podrobné právní poznámky se zobrazují u otázek a jejich vyhodnocení."
         ]
       },
       {
@@ -4677,7 +4687,7 @@ const lectureData = [
           "Skutečná změna objednaného rozsahu je jiná situace. Pokud investor požaduje novou konstrukci, je třeba doložit původní a změněný rozsah, ocenění, termínový dopad a souhlas oprávněné osoby podle smlouvy. Neznamená to automatický nárok na každou práci označenou jako vícepráce.",
           "§ 1765 umožňuje za přísných podmínek žádat obnovení jednání při zvlášť hrubém nepoměru následkem změny okolností; mimo jiné musí jít o změnu, kterou nebylo rozumné předpokládat ani ovlivnit, a strana nesmí nést riziko změny. Povinnost plnit sama nezaniká. § 2620 odst. 2 obsahuje zvláštní možnost soudního zásahu při zcela mimořádné nepředvídatelné okolnosti podstatně ztěžující dokončení díla, nikoli právo jednostranně přepsat cenu."
         ],
-        "example": "Pevná cena je 2 000 000 Kč. Zhotovitel chybně odhadne množství práce a jeho náklady vzrostou o 100 000 Kč. To samo nezakládá nárok na zvýšení ceny. Pokud investor nově objedná konstrukci za dalších 100 000 Kč, posuzuje se samostatná změna rozsahu a její smluvní schválení.",
+        "example": "Hypotetický příklad: Pevná cena je 2 000 000 Kč. Zhotovitel chybně odhadne množství práce a jeho náklady vzrostou o 100 000 Kč. To samo nezakládá nárok na zvýšení ceny. Pokud investor nově objedná konstrukci za dalších 100 000 Kč, posuzuje se samostatná změna rozsahu a její smluvní schválení.",
         "key": "Více nákladů ≠ vícepráce. Nový rozsah vyžaduje řádný smluvní postup.",
         "ids": [
           "D10",
@@ -4719,7 +4729,8 @@ const lectureData = [
           "caption": "Modelové rozlišení; rozhoduje konkrétní smlouva a zákonné podmínky."
         },
         "sourceNotes": [
-          "D19: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu."
+          "ČKAIT, 3. vydání z 25. 11. 2026, Pozemní stavby, D10 (str. 23), D19 (str. 23).",
+          "Právní opora: § 1764–1765; § 2620–2622. Čtené konsolidované zákonné texty: https://www.zakonyprolidi.cz/cs/2012-89."
         ]
       },
       {
@@ -4730,7 +4741,7 @@ const lectureData = [
           "Překáží-li nevhodnost řádnému provádění, zhotovitel práce v nezbytném rozsahu přeruší do výměny věci nebo změny příkazu. Trvá-li objednatel na původním pokynu, zhotovitel má právo požadovat jeho písemné potvrzení. Lhůta se prodlužuje o dobu vyvolanou přerušením. Písemné potvrzení ale nelegalizuje nebezpečný či protiprávní postup.",
           "Pokud objednatel i po upozornění trvá na zřejmě nevhodném pokynu nebo věci, může zhotovitel podle § 2595 odstoupit. Vedle smluvních práv zůstávají povinnosti bezpečnosti a odborného vedení."
         ],
-        "example": "Ve výkresu nosné konstrukce zjistí odborně způsobilá osoba zjevný nesoulad. Zhotovitel upozorní objednatele a vyžádá odborné vyřešení, dotčené práce v nezbytném rozsahu přeruší a pokračuje až po bezpečném a právně správném vyřešení. Nestačí pokyn investora, aby se chyba ignorovala.",
+        "example": "Hypotetický příklad: Ve výkresu nosné konstrukce zjistí odborně způsobilá osoba zjevný nesoulad. Zhotovitel upozorní objednatele a vyžádá odborné vyřešení, dotčené práce v nezbytném rozsahu přeruší a pokračuje až po bezpečném a právně správném vyřešení. Nestačí pokyn investora, aby se chyba ignorovala.",
         "key": "Zjistit → upozornit → potřebný rozsah prací přerušit → vyřešit; při trvání na zřejmě nevhodném pokynu může nastat odstoupení.",
         "ids": [
           "D15",
@@ -4748,7 +4759,9 @@ const lectureData = [
           "why": "§ 2594 upravuje upozornění a přerušení, § 2595 odstoupení."
         },
         "sourceNotes": [
-          "D16: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu."
+          "ČKAIT, 3. vydání z 25. 11. 2026, Pozemní stavby, D15 (str. 23), D16 (str. 23), D17 (str. 23).",
+          "Právní opora: § 2594 odst. 1; § 2594 odst. 2–3; § 2595. Čtené konsolidované zákonné texty: https://www.zakonyprolidi.cz/cs/2012-89.",
+          "Upřesnění původních odpovědí: D16. Podrobné právní poznámky se zobrazují u otázek a jejich vyhodnocení."
         ]
       },
       {
@@ -4759,7 +4772,7 @@ const lectureData = [
           "Rozlišuj předání stavby a kolaudaci. První je smluvní vztah mezi stranami, druhá veřejnoprávní režim užívání. Dokončení či převzetí nemusí automaticky umožnit užívání bez potřebného rozhodnutí.",
           "Při podstatném porušení smlouvy může druhá strana podle § 2002 bez zbytečného odkladu odstoupit. Zda je porušení podstatné, závisí na smlouvě a zákonných kritériích; ne každé zpoždění nebo drobný nedostatek tento režim zakládá."
         ],
-        "example": "Při předání jsou zjištěny dvě malé kosmetické vady, které nijak nebrání funkčnímu ani estetickému užívání a ani je podstatně neomezují. Objednatel je uvede do protokolu, ale pouze kvůli nim nemůže odmítnout převzetí. Závažný nedostatek ohrožující užívání by vyžadoval jiné posouzení.",
+        "example": "Hypotetický příklad: Při předání jsou zjištěny dvě malé kosmetické vady, které nijak nebrání funkčnímu ani estetickému užívání a ani je podstatně neomezují. Objednatel je uvede do protokolu, ale pouze kvůli nim nemůže odmítnout převzetí. Závažný nedostatek ohrožující užívání by vyžadoval jiné posouzení.",
         "key": "Převzetí s drobnými vadami je možné a za podmínek § 2628 nelze převzetí jen kvůli nim odmítnout.",
         "ids": [
           "D18",
@@ -4776,7 +4789,9 @@ const lectureData = [
           "why": "Převzetí může proběhnout s výhradami; samo o sobě neřeší všechny nároky."
         },
         "sourceNotes": [
-          "D18: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu."
+          "ČKAIT, 3. vydání z 25. 11. 2026, Pozemní stavby, D18 (str. 23), D21 (str. 23).",
+          "Právní opora: § 2628; § 2604–2605; § 2001; § 2002 odst. 1–2. Čtené konsolidované zákonné texty: https://www.zakonyprolidi.cz/cs/2012-89.",
+          "Doplňující opora: § 2604–2605, § 2610–2611 a § 2002 občanského zákoníku; převzetí a užívání stavby odlišuje také § 230 stavebního zákona. Povinnosti při provádění: § 163–164 a § 166 stavebního zákona."
         ]
       }
     ],
@@ -4792,7 +4807,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Stavba je zásadně součástí pozemku objednatele; vlastnictví a předání nejsou totéž. Právní opora: § 498 a 1083 občanského zákoníku."
+        "why": "Běžná trvalá stavba na pozemku objednatele je zásadně součástí tohoto pozemku; zákonné výjimky a právo stavby se posuzují zvlášť. Přímá opora: § 506 odst. 1 občanského zákoníku."
       },
       {
         "id": "D13",
@@ -4822,7 +4837,7 @@ const lectureData = [
       },
       {
         "id": "D10",
-        "q": "Dojde-li po uzavření smlouvy ke změně okolností tak podstatné, že změna založí zvlášť hrubý nepoměr v právech a povinnostech stran, pro který jedna z nich bude znevýhodněna…",
+        "q": "Jaké právo může mít znevýhodněná strana při zvlášť hrubém nepoměru následkem změny okolností, jsou-li splněny další podmínky § 1765 a nepřevzala nebezpečí změny okolností?",
         "a": [
           "může se strana dotčená takovou změnou (znevýhodněná strana) domáhat po druhé straně, aby jednání o smlouvě byla obnovena",
           "smlouva vždy automaticky zaniká",
@@ -4861,7 +4876,7 @@ const lectureData = [
       },
       {
         "id": "D16",
-        "q": "Jak má zhotovitel podle § 2594 odst. 2 postupovat, pokud nevhodná věc nebo příkaz překáží řádnému provádění díla?",
+        "q": "Jak má zhotovitel podle § 2594 odst. 2 a 3 postupovat, pokud nevhodná věc nebo příkaz překáží řádnému provádění díla?",
         "a": [
           "Přeruší práce v nezbytném rozsahu do výměny věci nebo změny příkazu; lhůta se prodlužuje o dobu vyvolanou přerušením.",
           "Musí pokračovat bez ohledu na překážku.",
@@ -4919,7 +4934,7 @@ const lectureData = [
     "subtitle": "Odpovědnost zhotovitele, projektanta a dalších účastníků",
     "minutes": 35,
     "topic": "D",
-    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonům č. 89/2012 Sb., 40/2009 Sb. a 418/2011 Sb. Právní texty: https://e-sbirka.gov.cz/sb/2012/89 ; https://e-sbirka.gov.cz/sb/2009/40 ; https://e-sbirka.gov.cz/sb/2011/418 . U zjednodušených odpovědí ČKAIT jsou v komentáři uvedeny podstatné výjimky.",
+    "source": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání, 25. 11. 2026, Pozemní stavby, str. 22–25. Porovnáno s originálem: https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf. Právní kontrola 3. 12. 2026: zákonný text v konsolidaci Zákony pro lidi; občanský zákoník verze 18 (1. 1.–31. 12. 2026), trestní zákoník verze 46 (od 1. 1. 2026), zákon č. 418/2011 Sb. verze 15 (od 1. 7. 2026). Zjednodušení původního klíče a odlišné studijní znění jsou výslovně rozlišeny.",
     "blocks": [
       {
         "title": "Práva z vadného plnění nejsou záruka",
@@ -4929,7 +4944,7 @@ const lectureData = [
           "U skryté vady stavby § 2629 obecně požaduje vytknutí bez zbytečného odkladu od okamžiku, kdy ji objednatel mohl při dostatečné péči zjistit, nejpozději do pěti let od převzetí. Opožděné vytknutí soud zohlední na námitku druhé strany. Existují zvláštní výjimky a možnost odlišného režimu v zákonných mezích.",
           "U spotřebitele platí podle § 2629 odst. 3 domněnka, že stavba byla vadná už při převzetí, projeví-li se vada do dvou let, pokud to povaha vady nevylučuje. Nejde o dvouletou záruku. Práva se posuzují i podle původu vady, smlouvy a času jejího zjištění."
         ],
-        "example": "Stavba byla převzata v lednu 2026. V březnu 2028 se zjistí skrytá vada hydroizolace. Objednatel ji má vytknout bez zbytečného odkladu, ne čekat do ledna 2031. Pětiletá nejzazší lhůta sama o sobě není pětiletou zárukou.",
+        "example": "Hypotetický příklad: Stavba byla převzata v lednu 2026. V březnu 2028 se zjistí skrytá vada hydroizolace. Objednatel ji má vytknout bez zbytečného odkladu, ne čekat do ledna 2031. Pětiletá nejzazší lhůta sama o sobě není pětiletou zárukou.",
         "key": "Vada = nesoulad se smlouvou; záruka = zvláštní závazek; pět let = obecná nejzazší lhůta pro skryté vady stavby.",
         "ids": [
           "D20",
@@ -4971,8 +4986,10 @@ const lectureData = [
           "caption": "Rozlišení lhůt a nároků podle občanského zákoníku."
         },
         "sourceNotes": [
-          "D23: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu.",
-          "Redakční oprava D23 (3. 12. 2026): sjednoceny studijní otázky, kartičky a zkouška kapitoly. Úplná dvojí zdrojová revize listopadového vydání ČKAIT dosud není uzavřena."
+          "ČKAIT, 3. vydání z 25. 11. 2026, Pozemní stavby, D20 (str. 23), D23 (str. 24).",
+          "Právní opora: § 2615 odst. 1–2, § 2617–2619; § 2113 odst. 1–3; § 2629 odst. 1–3. Čtené konsolidované zákonné texty: https://www.zakonyprolidi.cz/cs/2012-89.",
+          "Záruka za jakost: § 2113 odst. 1–3 v návaznosti na § 2619 občanského zákoníku.",
+          "Upřesnění původních odpovědí: D23. Podrobné právní poznámky se zobrazují u otázek a jejich vyhodnocení."
         ]
       },
       {
@@ -4983,7 +5000,7 @@ const lectureData = [
           "§ 2630 rozšiřuje okruh osob zavázaných společně a nerozdílně se zhotovitelem vzhledem k tomu, co samy dodaly. Subdodavatel se může zprostit odpovědnosti, pokud prokáže výlučné rozhodnutí zhotovitele či dozoru jako příčinu; dodavatel dokumentace, pokud prokáže, že vada není způsobena chybou dokumentace; dozor, pokud prokáže, že vada není způsobena selháním dozoru. Nejde o automatickou odpovědnost každého účastníka za každou vadu.",
           "Zhotovitel se podle odst. 2 zprostí povinnosti z vady, prokáže-li, že ji způsobila výlučně chyba dokumentace dodané osobou zvolenou objednatelem nebo výlučně selhání dozoru zvoleného objednatelem. To nezbavuje významu povinnost upozornit na rozpoznatelnou nevhodnost podle § 2594."
         ],
-        "example": "Subdodavatel provede vadně část střechy. Objednatel má vztah s generálním zhotovitelem; ten nemůže reklamaci automaticky odmítnout jen kvůli subdodávce. Podle okolností může být zavázán i subdodavatel. Následné vypořádání mezi firmami je samostatná záležitost.",
+        "example": "Hypotetický příklad: Subdodavatel provede vadně část střechy. Objednatel má vztah s generálním zhotovitelem; ten nemůže reklamaci automaticky odmítnout jen kvůli subdodávce. Podle okolností může být zavázán i subdodavatel. Následné vypořádání mezi firmami je samostatná záležitost.",
         "key": "Subdodávka sama nezbavuje zhotovitele odpovědnosti; § 2630 vymezuje další osoby a podmínky zproštění.",
         "ids": [
           "D22",
@@ -5001,7 +5018,8 @@ const lectureData = [
           "why": "§ 1935 upravuje odpovědnost za plnění pomocí jiné osoby."
         },
         "sourceNotes": [
-          "D25: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu."
+          "ČKAIT, 3. vydání z 25. 11. 2026, Pozemní stavby, D22 (str. 23), D25 (str. 24), D26 (str. 24).",
+          "Právní opora: § 1935; § 2630 odst. 1 písm. a)–c); § 2630 odst. 2; § 2594. Čtené konsolidované zákonné texty: https://www.zakonyprolidi.cz/cs/2012-89."
         ]
       },
       {
@@ -5012,7 +5030,7 @@ const lectureData = [
           "§ 2926 řeší škodu na nemovité věci způsobenou prováděním nebo zajišťováním prací i tehdy, byly-li práce oprávněné. Odpovědnost tak může vzniknout při poškození sousedního objektu i bez porušení konkrétní právní povinnosti.",
           "§ 2924 upravuje škodu z provozní činnosti a možnost zproštění, pokud provozovatel prokáže veškerou rozumně požadovatelnou péči. Z toho však nelze odvodit stejnou možnost u každého poškození vodovodu výkopovými pracemi. Jsou-li naplněny podmínky škody na nemovité věci podle § 2926, tato zvláštní úprava se uplatní přednostně a liberaci nepřipouští. Rozlišení potvrzuje NS 25 Cdo 3704/2021, body 13–14. Studijní otázka D28 proto nově výslovně zkouší pouze režim § 2924; původní formulace zůstává ve zdrojovém přehledu."
         ],
-        "example": "Při výstavbě vznikne na sousedním domě prokazatelné poškození přímo v důsledku provádění prací. Samotný soulad postupu s povolením nevylučuje náhradu podle § 2926. Dokumentace původního stavu, záznamy o pracích a odborné posouzení pomáhají určit příčinu i rozsah škody.",
+        "example": "Hypotetický příklad: Při výstavbě vznikne na sousedním domě prokazatelné poškození přímo v důsledku provádění prací. Samotný soulad postupu s povolením nevylučuje náhradu podle § 2926. Dokumentace původního stavu, záznamy o pracích a odborné posouzení pomáhají určit příčinu i rozsah škody.",
         "key": "U náhrady škody vždy zkoumej právní základ, vznik škody a příčinnou souvislost; podmínky zproštění se liší.",
         "ids": [
           "D24",
@@ -5030,8 +5048,10 @@ const lectureData = [
           "why": "§ 2926 zahrnuje i škodu způsobenou oprávněně prováděnými pracemi."
         },
         "sourceNotes": [
-          "§ 2924 a § 2926: NS 25 Cdo 3704/2021 ze dne 19. 8. 2022, body 13–14, https://sbirka.nsoud.cz/sbirka/22526/ . D28 je do dokončení porovnání s aktuálním PDF ČKAIT vyřazena ze simulace.",
-          "Redakční oprava D28 (3. 12. 2026): sjednoceny studijní otázky, kartičky a zkouška kapitoly. Úplná dvojí zdrojová revize listopadového vydání ČKAIT dosud není uzavřena."
+          "ČKAIT, 3. vydání z 25. 11. 2026, Pozemní stavby, D24 (str. 24), D27 (str. 24), D28 (str. 24).",
+          "Právní opora: § 2950; § 5 odst. 1; § 2926; NS 25 Cdo 3704/2021, body 13–14; § 2924 a § 2926; NS 25 Cdo 3704/2021, body 13–14. Čtené konsolidované zákonné texty: https://www.zakonyprolidi.cz/cs/2012-89.",
+          "Judikatura k § 2926: https://sbirka.nsoud.cz/sbirka/22526/ , body 13–14.",
+          "Upřesnění původních odpovědí: D28. Podrobné právní poznámky se zobrazují u otázek a jejich vyhodnocení."
         ]
       }
     ],
@@ -5148,7 +5168,7 @@ const lectureData = [
     "subtitle": "Vlastnictví, služebnosti, právo stavby a sousedské vztahy",
     "minutes": 30,
     "topic": "D",
-    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonům č. 89/2012 Sb., 40/2009 Sb. a 418/2011 Sb. Právní texty: https://e-sbirka.gov.cz/sb/2012/89 ; https://e-sbirka.gov.cz/sb/2009/40 ; https://e-sbirka.gov.cz/sb/2011/418 . U zjednodušených odpovědí ČKAIT jsou v komentáři uvedeny podstatné výjimky.",
+    "source": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání, 25. 11. 2026, Pozemní stavby, str. 22–25. Porovnáno s originálem: https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf. Právní kontrola 3. 12. 2026: zákonný text v konsolidaci Zákony pro lidi; občanský zákoník verze 18 (1. 1.–31. 12. 2026), trestní zákoník verze 46 (od 1. 1. 2026), zákon č. 418/2011 Sb. verze 15 (od 1. 7. 2026). Zjednodušení původního klíče a odlišné studijní znění jsou výslovně rozlišeny.",
     "blocks": [
       {
         "title": "Vlastnictví a právo stavby",
@@ -5158,7 +5178,7 @@ const lectureData = [
           "Zásada, že stavba je součástí pozemku, se uplatní u běžné trvalé stavby, s výjimkami stanovenými zákonem. Stavba na cizím pozemku zásadně připadá vlastníkovi pozemku. Dohoda sama nemůže libovolně vytvořit výjimku z věcněprávního režimu; důležitý je například institut práva stavby.",
           "Právo stavby je věcné právo mít stavbu na povrchu nebo pod povrchem cizího pozemku. Je samo nemovitou věcí a stavba odpovídající právu stavby je jeho součástí. Nezaměňuj je se stavebním povolením. Liniové stavby, například vodovody a energetická vedení, podle § 509 nejsou součástí pozemku."
         ],
-        "example": "Investor chce vybudovat trvalou budovu na cizím pozemku. Nestačí, že získá povolení a zaplatí výstavbu. Musí právně vyřešit vztah k pozemku, například řádně zřízeným právem stavby. Vedení vodovodu přes více pozemků se naproti tomu nestává automaticky součástí každého z nich.",
+        "example": "Hypotetický příklad: Investor chce vybudovat trvalou budovu na cizím pozemku. Nestačí, že získá povolení a zaplatí výstavbu. Musí právně vyřešit vztah k pozemku, například řádně zřízeným právem stavby. Vedení vodovodu přes více pozemků se naproti tomu nestává automaticky součástí každého z nich.",
         "key": "Povolení ≠ vlastnictví. Stavba zásadně následuje pozemek; liniové stavby a právo stavby mají zvláštní režim.",
         "ids": [
           "D11",
@@ -5178,8 +5198,8 @@ const lectureData = [
           "why": "§ 1240 upravuje soukromé věcné právo."
         },
         "sourceNotes": [
-          "D35: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu.",
-          "Redakční oprava D11, D33 (3. 12. 2026): sjednoceny studijní otázky, kartičky a zkouška kapitoly. Úplná dvojí zdrojová revize listopadového vydání ČKAIT dosud není uzavřena."
+          "ČKAIT, 3. vydání z 25. 11. 2026, Pozemní stavby, D11 (str. 23), D32 (str. 24), D33 (str. 24), D35 (str. 25), D36 (str. 25).",
+          "Právní opora: § 1105; § 509; § 1316; § 506 odst. 1–2; § 1084 odst. 1–2; § 1240 odst. 1–2, § 1242, § 1243 odst. 2. Čtené konsolidované zákonné texty: https://www.zakonyprolidi.cz/cs/2012-89."
         ]
       },
       {
@@ -5190,7 +5210,7 @@ const lectureData = [
           "U plotů, zdí, mezí a jiných rozhrad mezi sousedními pozemky platí podle § 1024 vyvratitelná domněnka společného vlastnictví. Skutečné právní poměry mohou prokázat opak; pouhá údržba plotu sama nerozhoduje.",
           "Služebnost zavazuje vlastníka něco trpět nebo se něčeho zdržet. Může být spojena s panujícím pozemkem nebo určitou osobou. Smluvní služebnost k evidované nemovitosti vzniká zápisem podle § 1262; zákon zná i další způsoby vzniku. Osobní služebnost zpravidla zaniká smrtí oprávněného, s případnými zákonnými výjimkami."
         ],
-        "example": "Příjezd k pozemku vede přes sousední parcelu. Ústní svolení současného vlastníka nemusí zajistit trvalé právo při jeho změně. Pokud má být právo cesty věcněprávně zajištěno, řeší se odpovídající služebnost a zápis. Samostatně se posuzuje veřejnoprávní dopravní napojení.",
+        "example": "Hypotetický příklad: Příjezd k pozemku vede přes sousední parcelu. Ústní svolení současného vlastníka nemusí zajistit trvalé právo při jeho změně. Pokud má být právo cesty věcněprávně zajištěno, řeší se odpovídající služebnost a zápis. Samostatně se posuzuje veřejnoprávní dopravní napojení.",
         "key": "Služebnost je věcné právo; rozhrady mají vyvratitelnou domněnku; soused nemá automatické právo veta.",
         "ids": [
           "D30",
@@ -5208,8 +5228,9 @@ const lectureData = [
           "why": "§ 1024 stanoví domněnku, nikoli nezměnitelné pravidlo."
         },
         "sourceNotes": [
-          "D34: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu.",
-          "Redakční oprava D34 (3. 12. 2026): sjednoceny studijní otázky, kartičky a zkouška kapitoly. Úplná dvojí zdrojová revize listopadového vydání ČKAIT dosud není uzavřena."
+          "ČKAIT, 3. vydání z 25. 11. 2026, Pozemní stavby, D30 (str. 24), D31 (str. 24), D34 (str. 25).",
+          "Právní opora: § 1020; § 1024 odst. 1; § 1025–1028; § 1257 odst. 1–2, § 1260 odst. 1, § 1262 odst. 1, § 1302 odst. 1–2. Čtené konsolidované zákonné texty: https://www.zakonyprolidi.cz/cs/2012-89.",
+          "Upřesnění původních odpovědí: D31, D34. Podrobné právní poznámky se zobrazují u otázek a jejich vyhodnocení."
         ]
       },
       {
@@ -5220,7 +5241,7 @@ const lectureData = [
           "Přestavek podle § 1087 nastává, pokud trvalá stavba zřízená na vlastním pozemku zasahuje malou částí na malou část cizího pozemku a zřizovatel jednal v dobré víře. Zastavěná část cizího pozemku se stává jeho vlastnictvím; původnímu vlastníkovi náleží obvyklá cena nabyté části.",
           "Úmyslné překročení hranice nelze automaticky omlouvat přestavkem. Před zahájením stavby je důležité ověřit hranice a řádně vytyčit stavbu; při zjištěném přesahu se řeší konkrétní právní a geodetické okolnosti."
         ],
-        "example": "U trvalé budovy zřízené na vlastním pozemku je dodatečně zjištěn malý přesah rohu na malou část sousední parcely. Pokud stavebník prokazatelně jednal v dobré víře a jsou splněny další podmínky § 1087, může jít o přestavek s náhradou obvyklé ceny dotčené části. Samotný malý rozměr přesahu nestačí.",
+        "example": "Hypotetický příklad: U trvalé budovy zřízené na vlastním pozemku je dodatečně zjištěn malý přesah rohu na malou část sousední parcely. Pokud stavebník prokazatelně jednal v dobré víře a jsou splněny další podmínky § 1087, může jít o přestavek s náhradou obvyklé ceny dotčené části. Samotný malý rozměr přesahu nestačí.",
         "key": "Vydržení: 10/20 let a další podmínky. Přestavek: malý přesah, dobrá víra a náhrada.",
         "ids": [
           "D37",
@@ -5237,8 +5258,9 @@ const lectureData = [
           "why": "§ 1087 vylučuje použití při nedostatku dobré víry."
         },
         "sourceNotes": [
-          "Přestavek: § 1087 odst. 1–2; NS 22 Cdo 2593/2021 ze dne 27. 9. 2022, bod 39, https://sbirka.nsoud.cz/sbirka/22044/ . Podmínkou je trvalá stavba zřízená na vlastním pozemku, malý přesah a dobrá víra.",
-          "Redakční oprava D37, D38 (3. 12. 2026): sjednoceny studijní otázky, kartičky a zkouška kapitoly. Úplná dvojí zdrojová revize listopadového vydání ČKAIT dosud není uzavřena."
+          "ČKAIT, 3. vydání z 25. 11. 2026, Pozemní stavby, D37 (str. 25), D38 (str. 25).",
+          "Právní opora: § 1089 odst. 1, § 1090 odst. 1, § 1091 odst. 2, § 1095; § 1087 odst. 1–2. Čtené konsolidované zákonné texty: https://www.zakonyprolidi.cz/cs/2012-89.",
+          "Upřesnění původních odpovědí: D37, D38. Podrobné právní poznámky se zobrazují u otázek a jejich vyhodnocení."
         ]
       },
       {
@@ -5249,7 +5271,7 @@ const lectureData = [
           "Pro praktické použití je významné, zda smlouva počítá s jednou realizací, opakováním projektu, změnami, předáním třetím osobám nebo dalšími způsoby užití. Rozsah licence a případné další oprávnění se posuzují podle smlouvy i autorského práva.",
           "Odborná odpovědnost za následnou změnu dokumentace je samostatnou otázkou. Původní autorizační označení nelze automaticky vztáhnout na úpravy, které původní zpracovatel neprovedl ani neschválil."
         ],
-        "example": "Investor objedná chráněný projekt pro jednu konkrétní stavbu a následně ho chce použít pro další projekt na jiném pozemku. Musí ověřit, zda takové použití pokrývá smluvený účel či licence, nikoli se spoléhat jen na zaplacenou fakturu.",
+        "example": "Hypotetický příklad: Investor objedná chráněný projekt pro jednu konkrétní stavbu a následně ho chce použít pro další projekt na jiném pozemku. Musí ověřit, zda takové použití pokrývá smluvený účel či licence, nikoli se spoléhat jen na zaplacenou fakturu.",
         "key": "U chráněné dokumentace rozhoduje účel smlouvy a rozsah oprávnění k užití.",
         "ids": [
           "D29"
@@ -5264,7 +5286,11 @@ const lectureData = [
           "correct": 0,
           "why": "§ 2634 vychází z účelu smlouvy."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "ČKAIT, 3. vydání z 25. 11. 2026, Pozemní stavby, D29 (str. 24).",
+          "Právní opora: § 2631–2634, zvláště § 2634. Čtené konsolidované zákonné texty: https://www.zakonyprolidi.cz/cs/2012-89.",
+          "Autorské dílo a nosič: § 2 odst. 1 a 6 a § 9 odst. 3 zákona č. 121/2000 Sb. (znění od 1. 7. 2025), https://www.zakonyprolidi.cz/cs/2000-121 . Osobní výkon a autorizační označení: § 12 odst. 1–2 a § 13 odst. 3 zákona č. 360/1992 Sb. (znění 1. 1. 2024–31. 12. 2026), https://www.zakonyprolidi.cz/cs/1992-360 ."
+        ]
       }
     ],
     "exam": [
@@ -5417,9 +5443,9 @@ const lectureData = [
     "code": "D5",
     "title": "Trestní odpovědnost ve výstavbě",
     "subtitle": "Úmysl, nedbalost a odpovědnost osob i firem",
-    "minutes": 20,
+    "minutes": 25,
     "topic": "D",
-    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonům č. 89/2012 Sb., 40/2009 Sb. a 418/2011 Sb. Právní texty: https://e-sbirka.gov.cz/sb/2012/89 ; https://e-sbirka.gov.cz/sb/2009/40 ; https://e-sbirka.gov.cz/sb/2011/418 . U zjednodušených odpovědí ČKAIT jsou v komentáři uvedeny podstatné výjimky.",
+    "source": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání, 25. 11. 2026, Pozemní stavby, str. 22–25. Porovnáno s originálem: https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf. Právní kontrola 3. 12. 2026: zákonný text v konsolidaci Zákony pro lidi; občanský zákoník verze 18 (1. 1.–31. 12. 2026), trestní zákoník verze 46 (od 1. 1. 2026), zákon č. 418/2011 Sb. verze 15 (od 1. 7. 2026). Zjednodušení původního klíče a odlišné studijní znění jsou výslovně rozlišeny.",
     "blocks": [
       {
         "title": "Trestný čin a druhy zavinění",
@@ -5429,7 +5455,7 @@ const lectureData = [
           "Základním pravidlem § 13 odst. 2 je úmyslné zavinění, pokud zákon výslovně nestanoví, že postačí nedbalost. U vědomé nedbalosti pachatel ví o možnosti následku, ale bez přiměřených důvodů spoléhá, že nenastane. U nevědomé nedbalosti riziko nezná, ačkoli je vzhledem k okolnostem a osobním poměrům znát měl a mohl. Pozor: zákon používá spojku A, nikoli NEBO, jak je uvedeno ve zjednodušené odpovědi D41.",
           "Při posuzování odborných osob je relevantní jejich funkce, znalosti, skutečné povinnosti a možnost riziko rozpoznat. Samotná pracovní funkce ale neznamená automatickou trestní odpovědnost."
         ],
-        "example": "Odpovědný pracovník obdrží odborné upozornění na bezpečnostní závadu, ale bez odpovídajícího ověření spoléhá, že se nic nestane. Podle okolností může takové jednání vykazovat znaky vědomé nedbalosti. Zda byl spáchán trestný čin, vyžaduje posouzení všech jeho znaků.",
+        "example": "Hypotetický příklad: Odpovědný pracovník obdrží odborné upozornění na bezpečnostní závadu, ale bez odpovídajícího ověření spoléhá, že se nic nestane. Podle okolností může takové jednání vykazovat znaky vědomé nedbalosti. Zda byl spáchán trestný čin, vyžaduje posouzení všech jeho znaků.",
         "key": "Úmysl je obecné pravidlo; nedbalost postačí jen tam, kde to zákon stanoví. Nevědomá nedbalost: vědět měl A mohl.",
         "ids": [
           "D39",
@@ -5447,8 +5473,9 @@ const lectureData = [
           "why": "§ 16 odst. 1 písm. b) vyžaduje souběh povinnosti a možnosti vědět."
         },
         "sourceNotes": [
-          "D41: otázka nebo odpověď byla zpřesněna podle zákonného znění; originál ČKAIT zůstává v rozbalovacím zdrojovém přehledu.",
-          "Redakční oprava D40, D41 (3. 12. 2026): sjednoceny studijní otázky, kartičky a zkouška kapitoly. Úplná dvojí zdrojová revize listopadového vydání ČKAIT dosud není uzavřena."
+          "ČKAIT, 3. vydání z 25. 11. 2026, Pozemní stavby, D39 (str. 25), D40 (str. 25), D41 (str. 25).",
+          "Právní opora: § 13 odst. 1 trestního zákoníku; § 13 odst. 2 trestního zákoníku; § 16 odst. 1 písm. a)–b) trestního zákoníku. Čtené konsolidované zákonné texty: https://www.zakonyprolidi.cz/cs/2009-40 ; https://www.zakonyprolidi.cz/cs/2011-418.",
+          "Upřesnění původních odpovědí: D41. Podrobné právní poznámky se zobrazují u otázek a jejich vyhodnocení."
         ]
       },
       {
@@ -5459,7 +5486,7 @@ const lectureData = [
           "Poškození mohou za zákonných podmínek uplatňovat náhradu majetkové škody či nemajetkové újmy v trestním nebo občanskoprávním řízení. Vedle toho mohou být řešeny profesní a správní povinnosti.",
           "Trestní odpovědnost může dopadnout i na právnickou osobu podle zákona č. 418/2011 Sb., pokud jsou splněny podmínky přičitatelnosti podle § 8 a další zákonné předpoklady. Odpovědnost firmy ani odpovědnost jednotlivce se automaticky nevylučují. Důležitý je reálný výkon prevence a kontroly, nikoli pouze formální dokumentace."
         ],
-        "example": "Při hypotetické stavební havárii se zkoumá, zda projektant splnil své odborné povinnosti, zda zhotovitel mohl zjistit závadu, zda odpovědné osoby reagovaly na upozornění a jaké byly příčiny následku. Každá osoba se posuzuje samostatně, stejně jako případná přičitatelnost jednání firmě.",
+        "example": "Hypotetický příklad: Při hypotetické stavební havárii se zkoumá, zda projektant splnil své odborné povinnosti, zda zhotovitel mohl zjistit závadu, zda odpovědné osoby reagovaly na upozornění a jaké byly příčiny následku. Každá osoba se posuzuje samostatně, stejně jako případná přičitatelnost jednání firmě.",
         "key": "Trestní odpovědnost se prokazuje individuálně; může existovat vedle náhrady škody i odpovědnosti firmy.",
         "ids": [
           "D42",
@@ -5476,7 +5503,39 @@ const lectureData = [
           "why": "Zákon č. 418/2011 Sb. upravuje samostatnou odpovědnost právnických osob."
         },
         "sourceNotes": [
-          "Redakční oprava D43 (3. 12. 2026): sjednoceny studijní otázky, kartičky a zkouška kapitoly. Úplná dvojí zdrojová revize listopadového vydání ČKAIT dosud není uzavřena."
+          "ČKAIT, 3. vydání z 25. 11. 2026, Pozemní stavby, D42 (str. 25), D43 (str. 25).",
+          "Právní opora: § 143 a § 273 trestního zákoníku; § 43 odst. 3 trestního řádu; § 1, § 7, § 8 a § 9 zákona č. 418/2011 Sb.. Čtené konsolidované zákonné texty: https://www.zakonyprolidi.cz/cs/2009-40 ; https://www.zakonyprolidi.cz/cs/2011-418.",
+          "Nároky poškozených: § 43 odst. 3 zákona č. 141/1961 Sb., znění 1. 11.–31. 12. 2026, https://www.zakonyprolidi.cz/cs/1961-141 ."
+        ]
+      },
+      {
+        "title": "Zákazy veřejných zakázek a přijímání dotací",
+        "intro": "Trestní odpovědnost může ovlivnit i další účast odsouzeného ve veřejných zakázkách nebo jeho přístup k veřejné podpoře. Rozlišuj fyzickou a právnickou osobu.",
+        "paragraphs": [
+          "Podle § 74c trestního zákoníku může soud fyzickému pachateli uložit zákaz plnění veřejných zakázek nebo účasti ve veřejné soutěži na jeden rok až deset let, pokud trestný čin souvisel s uzavíráním nebo plněním příslušné smlouvy, zadávacím řízením či veřejnou soutěží. Uložení není automatické; soud zkoumá zákonné předpoklady.",
+          "Podle § 74e může soud na stejnou dobu uložit zákaz přijímání dotací a subvencí při trestném činu souvisejícím s žádostí o veřejnou podporu, jejím vyřizováním, poskytováním nebo využíváním. Tyto tresty byly do trestního zákoníku vloženy zákonem č. 270/2025 Sb., čl. I bodem 27, s účinností od 1. 1. 2026.",
+          "U právnických osob upravují obdobné zákazy § 21 a § 22 zákona č. 418/2011 Sb. s rozmezím jeden rok až dvacet let. Desetiletou horní hranici z otázky D44 proto nevztahuj na všechny pachatele bez rozlišení. Odpovědnost firmy se samostatně posuzuje podle podmínek tohoto zákona."
+        ],
+        "example": "Hypotetický příklad: Hypoteticky se fyzická osoba dopustí trestného činu při plnění veřejné zakázky. Pokud soud shledá splněné podmínky § 74c, může uložit příslušný zákaz v rozmezí jednoho roku až deseti let. Případná odpovědnost stavební společnosti a její trest se posuzují samostatně.",
+        "key": "Fyzická osoba podle § 74c a § 74e: 1–10 let. Právnická osoba podle § 21 a § 22 zákona č. 418/2011 Sb.: 1–20 let. Vždy záleží na zákonných podmínkách.",
+        "ids": [
+          "D44"
+        ],
+        "check": {
+          "q": "Je deset let společnou horní hranicí těchto zákazů pro fyzickou i právnickou osobu?",
+          "a": [
+            "Ne. U fyzické osoby jde podle trestního zákoníku o 1–10 let; u právnické osoby podle zákona č. 418/2011 Sb. o 1–20 let.",
+            "Ano, deset let je maximum v obou případech.",
+            "Ne, oba zákazy jsou vždy doživotní."
+          ],
+          "correct": 0,
+          "why": "§ 74c a § 74e trestního zákoníku a § 21 a § 22 zákona č. 418/2011 Sb. stanoví různé sazby."
+        },
+        "sourceNotes": [
+          "ČKAIT, 3. vydání z 25. 11. 2026, Pozemní stavby, D44 (str. 25).",
+          "Právní opora: § 74c a § 74e trestního zákoníku; § 21 a § 22 zákona č. 418/2011 Sb.; novela č. 270/2025 Sb., čl. I bod 27 a čl. XLV. Čtené konsolidované zákonné texty: https://www.zakonyprolidi.cz/cs/2009-40 ; https://www.zakonyprolidi.cz/cs/2011-418.",
+          "Účinnost nových zákazů: novela č. 270/2025 Sb., čl. I bod 27 a čl. XLV, https://mzd.gov.cz/wp-content/uploads/2025/10/Sb_2025_270_2026-01-01_IZ.pdf .",
+          "Upřesnění původních odpovědí: D44. Podrobné právní poznámky se zobrazují u otázek a jejich vyhodnocení."
         ]
       }
     ],
@@ -5545,8 +5604,22 @@ const lectureData = [
         "correct": 0,
         "block": 1,
         "why": "Právnická osoba může být trestně odpovědná při splnění zákonných podmínek včetně přičitatelnosti. Právní opora: § 1 a násl. zákona č. 418/2011 Sb., o trestní odpovědnosti právnických osob a řízení proti nim."
+      },
+      {
+        "id": "D44",
+        "q": "Na jakou dobu může soud fyzické osobě při splnění zákonných podmínek uložit zákaz plnění veřejných zakázek nebo přijímání dotací podle § 74c a § 74e trestního zákoníku?",
+        "a": [
+          "Na jeden rok až deset let.",
+          "Nejvýše na tři roky.",
+          "Vždy doživotně.",
+          "Na jeden rok až dvacet let, stejně jako právnické osobě podle zákona č. 418/2011 Sb."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "U fyzické osoby stanoví § 74c a § 74e dobu jednoho roku až deseti let. Odlišných 1–20 let platí pro právnickou osobu podle § 21 a § 22 zákona č. 418/2011 Sb.; uložení vyžaduje zákonné podmínky."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "E1",
