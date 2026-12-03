@@ -382,7 +382,7 @@ const flashcardOverrides={
   ],
   "C4": [
     "Za jakých podmínek mohou podnikající osoby vykonávat vybrané činnosti ve výstavbě?",
-    null
+    "Musí zajistit výkon autorizovanými osobami, pokud autorizační zákon nestanoví jinak."
   ],
   "C5": [
     "Ke kterému dni se uděluje autorizace?",
@@ -434,11 +434,11 @@ const flashcardOverrides={
   ],
   "C17": [
     "Jak se označují dokumenty související s výkonem autorizované činnosti?",
-    null
+    "Listinný dokument: vlastnoruční podpis a razítko s předepsanými údaji. Elektronický: kvalifikovaný elektronický podpis s předepsanými údaji a kvalifikované elektronické časové razítko."
   ],
   "C18": [
     "Kdo má výlučné oprávnění dodávat a odnímat autorizační razítka?",
-    "Příslušným komorám."
+    "Příslušné Komory."
   ],
   "C19": [
     "Jaký chronologický seznam musí autorizovaná osoba vést?",
@@ -482,7 +482,7 @@ const flashcardOverrides={
   ],
   "C29": [
     "Jaká disciplinární opatření může komora uložit autorizované osobě?",
-    null
+    "Písemná důtka, pokuta do 300 000 Kč, pozastavení autorizace nejvýše na 3 roky nebo odejmutí autorizace; podle § 20 odst. 1 nejde-li o trestný čin."
   ],
   "C30": [
     "Z jakých důvodů komora odejme autorizaci?",

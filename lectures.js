@@ -3575,7 +3575,7 @@ const lectureData = [
     "subtitle": "Osobní oprávnění, odborná praxe a zkouška",
     "minutes": 25,
     "topic": "C",
-    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonu č. 360/1992 Sb., znění účinné k 1. 12. 2026. https://e-sbirka.gov.cz/sb/1992/360 ; https://www.ckait.cz/rozsah-oboru-a-specializaci. Před zkouškou ověř aktuální znění.",
+    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 19–22; zákon č. 360/1992 Sb., znění 1. 1. 2024–31. 12. 2026. Otázky ověřeny 3. 12. 2026; dvojitá revize celého výkladu kapitoly dosud neuzavřena.",
     "blocks": [
       {
         "title": "Autorizace není živnostenské oprávnění",
@@ -3704,7 +3704,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Zákon propojuje osobní oprávnění, povinnosti, podmínky udělování a činnost komor. Právní opora: § 1 písm. a) až e) autorizačního zákona."
+        "why": "Rozsah zákona zahrnuje postavení autorizovaných osob, podmínky autorizace, Komory a výkon vybraných činností. Právní opora: § 1 písm. a) až e) autorizačního zákona."
       },
       {
         "id": "C2",
@@ -3717,7 +3717,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Oprávnění platí v konkrétním oboru; zákon upravuje i zvláštní režim registrovaných osob. Právní opora: § 2 odst. 2 a § 30a odst. 2 autorizačního zákona."
+        "why": "Autorizace platí pro udělený obor; část šestá upravuje zvláštní režim usazených a hostujících osob. Právní opora: § 2 odst. 2 a § 30a odst. 2 autorizačního zákona."
       },
       {
         "id": "C3",
@@ -3730,7 +3730,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Vybrané činnosti vykonávají osoby s příslušným oprávněním nebo registrací, nikoli libovolní absolventi. Právní opora: § 2 odst. 2, § 23 odst. 6 písm. d) a e), § 30a odst. 2 autorizačního zákona."
+        "why": "Osobní oprávnění a registrace vycházejí z § 2, § 23 odst. 6 a části šesté; u hostujících osob viz též § 30n a § 30r. Právní opora: § 2 odst. 2, § 23 odst. 6 písm. d) a e), § 30a odst. 2 autorizačního zákona."
       },
       {
         "id": "C4",
@@ -3743,7 +3743,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Podnikatel musí zajistit výkon vybraných činností autorizovanými osobami. Právní opora: § 2 odst. 5 autorizačního zákona."
+        "why": "Podnikající osoba zajišťuje výkon autorizovanými osobami, pokud zákon nestanoví jinak. Samotná živnost nestačí. Právní opora: § 2 odst. 5 autorizačního zákona."
       },
       {
         "id": "C6",
@@ -3756,7 +3756,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Příbuzné vzdělání může uznat příslušná Komora. Právní opora: § 8 odst. 3 autorizačního zákona."
+        "why": "Uznání příbuzného vzdělání přísluší Komoře a musí být odůvodněno. Právní opora: § 8 odst. 3 autorizačního zákona."
       },
       {
         "id": "C7",
@@ -3769,7 +3769,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Výjimka z předepsaného vzdělání je výjimečná a opírá se o doloženou odbornou činnost. Právní opora: § 8 odst. 4 autorizačního zákona."
+        "why": "Výjimka je mimořádná; úspěšná odborná činnost může být podkladem, nikoli automatickým nárokem. Právní opora: § 8 odst. 4 autorizačního zákona."
       },
       {
         "id": "C8",
@@ -3782,7 +3782,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "U inženýra rozlišuj magisterské vzdělání (3 roky) a bakalářské či jiné příbuzné vzdělání (5 let). Právní opora: § 8 odst. 6 písm. b) autorizačního zákona."
+        "why": "Minima 3 a 5 let platí společně s požadavkem na vzdělání podle § 8 odst. 2 písm. b), včetně standardní délky bakalářského programu nejméně čtyři roky. Právní opora: § 8 odst. 6 písm. b) autorizačního zákona."
       },
       {
         "id": "C9",
@@ -3795,7 +3795,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "U technika se rozlišuje požadované VŠ vzdělání (3 roky) a SŠ (5 let). Právní opora: § 8 odst. 6 písm. c) autorizačního zákona."
+        "why": "Pro požadované VŠ vzdělání jsou nejméně 3 roky praxe, pro požadované SŠ vzdělání nejméně 5 let. Právní opora: § 8 odst. 6 písm. c) autorizačního zákona."
       },
       {
         "id": "C11",
@@ -3808,7 +3808,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Podrobnosti požadovaného vzdělání, praxe a zkoušky stanovuje Komora. Právní opora: § 8 odst. 8 autorizačního zákona."
+        "why": "Požadované vzdělání, obsah praxe a zkoušky a formu osvědčení určuje příslušná Komora. Právní opora: § 8 odst. 8 autorizačního zákona."
       },
       {
         "id": "C5",
@@ -3821,7 +3821,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 2,
-        "why": "Autorizace vzniká ke dni slibu, ne pouze splněním testu. Právní opora: § 7 odst. 4 autorizačního zákona."
+        "why": "Rozhodný den udělení je den slibu, nikoli žádosti či úhrady poplatku. Právní opora: § 7 odst. 4 autorizačního zákona."
       },
       {
         "id": "C10",
@@ -3834,7 +3834,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 2,
-        "why": "Zkouška ověřuje zákonem vymezené odborné znalosti i právní předpisy. Právní opora: § 8 odst. 7 autorizačního zákona."
+        "why": "Zkouška ověřuje odborné znalosti v zákonném rozsahu a znalost platných souvisejících předpisů. Právní opora: § 8 odst. 7 autorizačního zákona."
       }
     ]
   },
@@ -3844,7 +3844,7 @@ const lectureData = [
     "subtitle": "Odborné vedení, projektování a hranice oboru",
     "minutes": 25,
     "topic": "C",
-    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonu č. 360/1992 Sb., znění účinné k 1. 12. 2026. https://e-sbirka.gov.cz/sb/1992/360 ; https://www.ckait.cz/rozsah-oboru-a-specializaci. Před zkouškou ověř aktuální znění.",
+    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 19–22; zákon č. 360/1992 Sb., znění 1. 1. 2024–31. 12. 2026. Otázky ověřeny 3. 12. 2026; dvojitá revize celého výkladu kapitoly dosud neuzavřena.",
     "blocks": [
       {
         "title": "Stejné oprávnění ke stavbyvedení v rozsahu oboru",
@@ -3942,7 +3942,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Oprávnění vyplývá z konkrétní autorizace a z výčtu zákonných činností. Právní opora: § 17 až 19 autorizačního zákona."
+        "why": "Rozsah vybraných a dalších odborných činností vymezují § 17–19 a konkrétní autorizace. Právní opora: § 17 až 19 autorizačního zákona."
       },
       {
         "id": "C27",
@@ -3955,7 +3955,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Obě kategorie mají v oboru stejné oprávnění k odbornému vedení provádění stavby. Právní opora: § 18 odst. 1 písm. i) a § 19 písm. e) autorizačního zákona."
+        "why": "§ 18 odst. 1 písm. i) a § 19 písm. e) shodně opravňují k odbornému vedení provádění stavby nebo její změny v rozsahu autorizace. Právní opora: § 18 odst. 1 písm. i) a § 19 písm. e) autorizačního zákona."
       },
       {
         "id": "C15",
@@ -3968,7 +3968,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Přesah oboru vyžaduje spolupráci s příslušně autorizovanou osobou. Právní opora: § 12 odst. 6 autorizačního zákona."
+        "why": "Přesah oboru vyžaduje spolupráci s osobou s příslušnou autorizací. Právní opora: § 12 odst. 6 autorizačního zákona."
       },
       {
         "id": "C26",
@@ -3981,7 +3981,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Obě kategorie mohou koordinovat vypracování projektové dokumentace. Právní opora: § 18 odst. 1 písm. c) a § 19 písm. c) autorizačního zákona."
+        "why": "Koordinaci mohou v rozsahu oprávnění provádět AI i AT; koordinace sama nerozšiřuje jejich obor. Právní opora: § 18 odst. 1 písm. c) a § 19 písm. c) autorizačního zákona."
       },
       {
         "id": "C28",
@@ -3994,7 +3994,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Technik může zpracovat celek, pokud celý přísluší jeho oboru; jinak příslušné části. Právní opora: § 19 písm. a) autorizačního zákona."
+        "why": "Technik zpracovává celý projekt pouze pokud celý náleží oboru; jinak příslušné části. Právní opora: § 19 písm. a) autorizačního zákona."
       }
     ]
   },
@@ -4004,7 +4004,7 @@ const lectureData = [
     "subtitle": "Osobní výkon odborné činnosti a průkaznost dokumentů",
     "minutes": 25,
     "topic": "C",
-    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonu č. 360/1992 Sb., znění účinné k 1. 12. 2026. https://e-sbirka.gov.cz/sb/1992/360 ; https://www.ckait.cz/rozsah-oboru-a-specializaci. Před zkouškou ověř aktuální znění.",
+    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 19–22; zákon č. 360/1992 Sb., znění 1. 1. 2024–31. 12. 2026. Otázky ověřeny 3. 12. 2026; dvojitá revize celého výkladu kapitoly dosud neuzavřena.",
     "blocks": [
       {
         "title": "Odpovědnost a osobní odborné vedení",
@@ -4099,7 +4099,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Odborná odpovědnost zahrnuje vlastní autorizovanou činnost a dodržování předpisů. Právní opora: § 12 odst. 1 autorizačního zákona."
+        "why": "Odborná odpovědnost se vztahuje na autorizovanou činnost a dodržování právních i vnitřních předpisů. Právní opora: § 12 odst. 1 autorizačního zákona."
       },
       {
         "id": "C13",
@@ -4112,7 +4112,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Činnost je osobní, s možností řádně vedené spolupráce. Právní opora: § 12 odst. 2 autorizačního zákona."
+        "why": "Osobní výkon připouští spolupráci s autorizovanými osobami i dalšími fyzickými osobami pod vedením. Právní opora: § 12 odst. 2 autorizačního zákona."
       },
       {
         "id": "C14",
@@ -4125,7 +4125,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Další odborné vzdělávání je trvalou profesní povinností. Právní opora: § 12 odst. 5 autorizačního zákona."
+        "why": "Další odborné vzdělávání a sledování potřebných informací zůstává povinností po získání autorizace. Právní opora: § 12 odst. 5 autorizačního zákona."
       },
       {
         "id": "C16",
@@ -4138,7 +4138,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Členské příspěvky se platí řádně a včas. Právní opora: § 12 odst. 7 autorizačního zákona."
+        "why": "Členské příspěvky se platí řádně a včas, zákon nerozlišuje zaměstnance a podnikatele. Právní opora: § 12 odst. 7 autorizačního zákona."
       },
       {
         "id": "C17",
@@ -4151,7 +4151,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Zákon rozlišuje listinné a elektronické označení dokumentů. Právní opora: § 13 odst. 3 autorizačního zákona. Úplné zákonné požadavky elektronické varianty zahrnují též kvalifikované elektronické časové razítko."
+        "why": "Listinná varianta vyžaduje podpis a razítko s předepsanými údaji; elektronická také kvalifikované časové razítko. Klíč ČKAIT je zkrácen. Právní opora: § 13 odst. 3 autorizačního zákona."
       },
       {
         "id": "C18",
@@ -4164,7 +4164,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Razítka dodávají a odjímají Komory. Právní opora: § 13 odst.6 autorizačního zákona."
+        "why": "Dodávání a odjímání obou druhů autorizačních razítek je výlučné oprávnění Komor. Právní opora: § 13 odst.6 autorizačního zákona."
       },
       {
         "id": "C20",
@@ -4177,7 +4177,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Řádně označené dokumenty mají pro úřední účely povahu veřejných listin. Právní opora: § 13 odst. 5 autorizačního zákona."
+        "why": "Dokumenty označené podle § 13 odst. 3 mají pro úřední účely postavení veřejných listin. Právní opora: § 13 odst. 5 autorizačního zákona."
       },
       {
         "id": "C19",
@@ -4190,7 +4190,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 2,
-        "why": "Chronologický seznam zahrnuje dokumenty označené zákonným způsobem. Právní opora: § 13 odst. 4 autorizačního zákona."
+        "why": "Chronologická evidence zahrnuje dokumenty označené podle § 13 odst. 3, nikoli pouze obchodní evidenci. Právní opora: § 13 odst. 4 autorizačního zákona."
       }
     ]
   },
@@ -4200,7 +4200,7 @@ const lectureData = [
     "subtitle": "Rozdíly mezi samostatnou činností a zaměstnáním, následky porušení povinností",
     "minutes": 20,
     "topic": "C",
-    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonu č. 360/1992 Sb., znění účinné k 1. 12. 2026. https://e-sbirka.gov.cz/sb/1992/360 ; https://www.ckait.cz/rozsah-oboru-a-specializaci. Před zkouškou ověř aktuální znění.",
+    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 19–22; zákon č. 360/1992 Sb., znění 1. 1. 2024–31. 12. 2026. Otázky ověřeny 3. 12. 2026; dvojitá revize celého výkladu kapitoly dosud neuzavřena.",
     "blocks": [
       {
         "title": "Nezávislost při výkonu svobodného povolání",
@@ -4236,7 +4236,7 @@ const lectureData = [
         "paragraphs": [
           "Autorizovaná osoba uzavírá pojištění odpovědnosti nejpozději při zahájení výkonu činnosti a pojištění musí trvat po celou dobu jejího výkonu. Zákon stanoví výjimku pro činnost v pracovním, služebním, členském nebo obdobném poměru.",
           "Výjimku je potřeba vztáhnout ke konkrétnímu způsobu výkonu. Když osoba vedle zaměstnání začne samostatně poskytovat autorizované služby, nelze automaticky přenést výjimku pro zaměstnaneckou činnost na samostatné zakázky.",
-          "Pojistná smlouva má své limity, výluky a podmínky. Pojištění nezbavuje osobu odborné odpovědnosti ani disciplinárních povinností. Doklad o pojištění podle § 16 odst. 1 se předkládá objednateli a na vyžádání Komoře."
+          "Pojistná smlouva má své limity, výluky a podmínky. Pojištění nezbavuje osobu odborné odpovědnosti ani disciplinárních povinností. Doklad o pojištění podle § 16 odst. 3 se předkládá objednateli a na vyžádání Komoře."
         ],
         "example": "Autorizovaný technik působí výhradně v pracovním poměru a později začne samostatně nabízet autorizované odborné služby. Pro samostatný výkon musí vyřešit pojištění nejpozději při jeho zahájení, i když pro práci v zaměstnání platila zákonná výjimka.",
         "key": "Samostatný výkon: pojištění nejpozději při zahájení a po celou dobu. Výjimka platí pro zákonem vymezený poměr.",
@@ -4304,7 +4304,9 @@ const lectureData = [
           ],
           "caption": "Přehled opatření, nikoli automatická posloupnost jejich ukládání."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Budoucí změna od 1. 1. 2027: čl. XX bod 1 zákona č. 215/2026 Sb. doplňuje do § 22 odst. 4 povinnost Komory bezodkladně informovat Úřad rozvoje území ČR o pravomocném disciplinárním pozastavení nebo odnětí autorizace. Bod 2 mění název ministerstva v § 29. Zdroj: https://www.zakonyprolidi.cz/cs/2026-215#cast11"
+        ]
       }
     ],
     "exam": [
@@ -4319,7 +4321,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Svobodný architekt a inženýr jednají nezávisle, vlastním jménem, na vlastní odpovědnost a za odměnu. Právní opora: § 15 odst. 1 písm. a) autorizačního zákona."
+        "why": "Svobodné povolání zahrnuje nezávislou projektovou činnost a odborné služby vlastním jménem a na vlastní odpovědnost za odměnu. Právní opora: § 15 odst. 1 písm. a) autorizačního zákona."
       },
       {
         "id": "C22",
@@ -4332,7 +4334,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Další činnost nesmí ohrozit nezávislost postavení. Právní opora: § 15 odst. 1 písm. b) autorizačního zákona."
+        "why": "Zákaz se týká činností ohrožujících nezávislé postavení, nikoli absolutně všech dalších činností. Právní opora: § 15 odst. 1 písm. b) autorizačního zákona."
       },
       {
         "id": "C23",
@@ -4345,7 +4347,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 0,
-        "why": "Společný výkon vyžaduje písemnou smlouvu. Právní opora: § 15a odst. 1 autorizačního zákona."
+        "why": "Společný výkon vyžaduje písemnou smlouvu; § 15a stanoví i podmínky osob společníků a společného sídla. Právní opora: § 15a odst. 1 autorizačního zákona."
       },
       {
         "id": "C24",
@@ -4358,7 +4360,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Pojištění musí být sjednáno nejpozději při zahájení samostatného výkonu; zákon vymezuje výjimku. Právní opora: § 16 odst. 1 autorizačního zákona."
+        "why": "Pojištění vzniká nejpozději při zahájení a trvá po dobu činnosti; výjimka se vztahuje na zákonem určené poměry. Právní opora: § 16 odst. 1 autorizačního zákona."
       },
       {
         "id": "C29",
@@ -4371,7 +4373,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 2,
-        "why": "§ 20 stanoví čtyři opatření; pokuta nejvýše 300 000 Kč a pozastavení nejvýše tři roky. Právní opora: § 20 odst. 1 autorizačního zákona."
+        "why": "Čtyři opatření odpovídají § 20 odst. 1 včetně maxima pokuty a délky pozastavení; ustanovení platí, nejde-li o trestný čin. Právní opora: § 20 odst. 1 autorizačního zákona."
       },
       {
         "id": "C30",
@@ -4384,7 +4386,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 2,
-        "why": "Odejmutí má i nedisciplinární důvody, například písemné vzdání se. Právní opora: § 10 odst. 2 autorizačního zákona."
+        "why": "§ 10 odst. 2 uvádí čtyři důvody odejmutí. Úmrtí je odlišný případ zániku podle odst. 1. Právní opora: § 10 odst. 2 autorizačního zákona."
       }
     ]
   },

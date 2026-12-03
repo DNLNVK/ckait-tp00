@@ -587,124 +587,604 @@
       "pass2": null
     },
     "C1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 19, C1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=19",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Rozsah zákona zahrnuje postavení autorizovaných osob, podmínky autorizace, Komory a výkon vybraných činností."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 1 písm. a) až e) autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Rozsah zákona zahrnuje postavení autorizovaných osob, podmínky autorizace, Komory a výkon vybraných činností. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 20, C2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=20",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Autorizace platí pro udělený obor; část šestá upravuje zvláštní režim usazených a hostujících osob."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 2 odst. 2 a § 30a odst. 2 autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Autorizace platí pro udělený obor; část šestá upravuje zvláštní režim usazených a hostujících osob. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C3": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 20, C3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=20",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Osobní oprávnění a registrace vycházejí z § 2, § 23 odst. 6 a části šesté; u hostujících osob viz též § 30n a § 30r."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 2 odst. 2, § 23 odst. 6 písm. d) a e), § 30a odst. 2 autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Osobní oprávnění a registrace vycházejí z § 2, § 23 odst. 6 a části šesté; u hostujících osob viz též § 30n a § 30r. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C4": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 20, C4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=20",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Podnikající osoba zajišťuje výkon autorizovanými osobami, pokud zákon nestanoví jinak. Samotná živnost nestačí."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 2 odst. 5 autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Podnikající osoba zajišťuje výkon autorizovanými osobami, pokud zákon nestanoví jinak. Samotná živnost nestačí. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C5": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 20, C5",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=20",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Rozhodný den udělení je den slibu, nikoli žádosti či úhrady poplatku."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 7 odst. 4 autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Rozhodný den udělení je den slibu, nikoli žádosti či úhrady poplatku. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C6": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 20, C6",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=20",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Uznání příbuzného vzdělání přísluší Komoře a musí být odůvodněno."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 8 odst. 3 autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Uznání příbuzného vzdělání přísluší Komoře a musí být odůvodněno. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C7": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 20, C7",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=20",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Výjimka je mimořádná; úspěšná odborná činnost může být podkladem, nikoli automatickým nárokem."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 8 odst. 4 autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Výjimka je mimořádná; úspěšná odborná činnost může být podkladem, nikoli automatickým nárokem. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C8": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 20, C8",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=20",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Minima 3 a 5 let platí společně s požadavkem na vzdělání podle § 8 odst. 2 písm. b), včetně standardní délky bakalářského programu nejméně čtyři roky."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 8 odst. 6 písm. b) autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Minima 3 a 5 let platí společně s požadavkem na vzdělání podle § 8 odst. 2 písm. b), včetně standardní délky bakalářského programu nejméně čtyři roky. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C9": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 20, C9",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=20",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Pro požadované VŠ vzdělání jsou nejméně 3 roky praxe, pro požadované SŠ vzdělání nejméně 5 let."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 8 odst. 6 písm. c) autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Pro požadované VŠ vzdělání jsou nejméně 3 roky praxe, pro požadované SŠ vzdělání nejméně 5 let. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C10": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 20, C10",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=20",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Zkouška ověřuje odborné znalosti v zákonném rozsahu a znalost platných souvisejících předpisů."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 8 odst. 7 autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Zkouška ověřuje odborné znalosti v zákonném rozsahu a znalost platných souvisejících předpisů. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C11": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 20, C11",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=20",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Požadované vzdělání, obsah praxe a zkoušky a formu osvědčení určuje příslušná Komora."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 8 odst. 8 autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Požadované vzdělání, obsah praxe a zkoušky a formu osvědčení určuje příslušná Komora. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C12": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 20, C12",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=20",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Odborná odpovědnost se vztahuje na autorizovanou činnost a dodržování právních i vnitřních předpisů."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 12 odst. 1 autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Odborná odpovědnost se vztahuje na autorizovanou činnost a dodržování právních i vnitřních předpisů. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C13": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 20, C13",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=20",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Osobní výkon připouští spolupráci s autorizovanými osobami i dalšími fyzickými osobami pod vedením."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 12 odst. 2 autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Osobní výkon připouští spolupráci s autorizovanými osobami i dalšími fyzickými osobami pod vedením. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C14": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 20, C14",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=20",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Další odborné vzdělávání a sledování potřebných informací zůstává povinností po získání autorizace."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 12 odst. 5 autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Další odborné vzdělávání a sledování potřebných informací zůstává povinností po získání autorizace. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C15": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 21, C15",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=21",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Přesah oboru vyžaduje spolupráci s osobou s příslušnou autorizací."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 12 odst. 6 autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Přesah oboru vyžaduje spolupráci s osobou s příslušnou autorizací. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C16": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 21, C16",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=21",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Členské příspěvky se platí řádně a včas, zákon nerozlišuje zaměstnance a podnikatele."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 12 odst. 7 autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Členské příspěvky se platí řádně a včas, zákon nerozlišuje zaměstnance a podnikatele. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C17": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 21, C17",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=21",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Listinná varianta vyžaduje podpis a razítko s předepsanými údaji; elektronická také kvalifikované časové razítko. Klíč ČKAIT je zkrácen."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 13 odst. 3 autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Listinná varianta vyžaduje podpis a razítko s předepsanými údaji; elektronická také kvalifikované časové razítko. Klíč ČKAIT je zkrácen. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C18": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 21, C18",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=21",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Dodávání a odjímání obou druhů autorizačních razítek je výlučné oprávnění Komor."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 13 odst.6 autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Dodávání a odjímání obou druhů autorizačních razítek je výlučné oprávnění Komor. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C19": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 21, C19",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=21",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Chronologická evidence zahrnuje dokumenty označené podle § 13 odst. 3, nikoli pouze obchodní evidenci."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 13 odst. 4 autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Chronologická evidence zahrnuje dokumenty označené podle § 13 odst. 3, nikoli pouze obchodní evidenci. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C20": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 21, C20",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=21",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Dokumenty označené podle § 13 odst. 3 mají pro úřední účely postavení veřejných listin."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 13 odst. 5 autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Dokumenty označené podle § 13 odst. 3 mají pro úřední účely postavení veřejných listin. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C21": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 21, C21",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=21",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Svobodné povolání zahrnuje nezávislou projektovou činnost a odborné služby vlastním jménem a na vlastní odpovědnost za odměnu."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 15 odst. 1 písm. a) autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Svobodné povolání zahrnuje nezávislou projektovou činnost a odborné služby vlastním jménem a na vlastní odpovědnost za odměnu. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C22": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 21, C22",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=21",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Zákaz se týká činností ohrožujících nezávislé postavení, nikoli absolutně všech dalších činností."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 15 odst. 1 písm. b) autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Zákaz se týká činností ohrožujících nezávislé postavení, nikoli absolutně všech dalších činností. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C23": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 21, C23",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=21",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Společný výkon vyžaduje písemnou smlouvu; § 15a stanoví i podmínky osob společníků a společného sídla."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 15a odst. 1 autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Společný výkon vyžaduje písemnou smlouvu; § 15a stanoví i podmínky osob společníků a společného sídla. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C24": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 21, C24",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=21",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Pojištění vzniká nejpozději při zahájení a trvá po dobu činnosti; výjimka se vztahuje na zákonem určené poměry."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 16 odst. 1 autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Pojištění vzniká nejpozději při zahájení a trvá po dobu činnosti; výjimka se vztahuje na zákonem určené poměry. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C25": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 21, C25",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=21",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Rozsah vybraných a dalších odborných činností vymezují § 17–19 a konkrétní autorizace."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 17 až 19 autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Rozsah vybraných a dalších odborných činností vymezují § 17–19 a konkrétní autorizace. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C26": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 21, C26",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=21",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Koordinaci mohou v rozsahu oprávnění provádět AI i AT; koordinace sama nerozšiřuje jejich obor."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 18 odst. 1 písm. c) a § 19 písm. c) autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Koordinaci mohou v rozsahu oprávnění provádět AI i AT; koordinace sama nerozšiřuje jejich obor. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C27": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 21, C27",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=21",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. § 18 odst. 1 písm. i) a § 19 písm. e) shodně opravňují k odbornému vedení provádění stavby nebo její změny v rozsahu autorizace."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 18 odst. 1 písm. i) a § 19 písm. e) autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "§ 18 odst. 1 písm. i) a § 19 písm. e) shodně opravňují k odbornému vedení provádění stavby nebo její změny v rozsahu autorizace. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C28": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 22, C28",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=22",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Technik zpracovává celý projekt pouze pokud celý náleží oboru; jinak příslušné části."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 19 písm. a) autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Technik zpracovává celý projekt pouze pokud celý náleží oboru; jinak příslušné části. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C29": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 22, C29",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=22",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. Čtyři opatření odpovídají § 20 odst. 1 včetně maxima pokuty a délky pozastavení; ustanovení platí, nejde-li o trestný čin."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 20 odst. 1 autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "Čtyři opatření odpovídají § 20 odst. 1 včetně maxima pokuty a délky pozastavení; ustanovení platí, nejde-li o trestný čin. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "C30": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
+        "locator": "Pozemní stavby, str. 22, C30",
+        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=22",
+        "version": "2026-11-25",
+        "checked": "2026-12-03",
+        "findings": "Vizuální porovnání otázky a správné možnosti s originálem; studijní klíč významově odpovídá. § 10 odst. 2 uvádí čtyři důvody odejmutí. Úmrtí je odlišný případ zániku podle odst. 1."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 360/1992 Sb., autorizační zákon, konsolidované znění",
+        "locator": "§ 10 odst. 2 autorizačního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-360",
+        "version": "2024-01-01 až 2026-12-31",
+        "checked": "2026-12-03",
+        "findings": "§ 10 odst. 2 uvádí čtyři důvody odejmutí. Úmrtí je odlišný případ zániku podle odst. 1. Porovnány alternativní možnosti a výuková formulace. Čl. XX novely 215/2026 Sb. mění pouze § 22 a § 29 od 1. 1. 2027; nejde o změnu této odpovědi. e-Sbírka: https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985"
+      }
     },
     "D1": {
       "pass1": null,

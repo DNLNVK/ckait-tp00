@@ -28,6 +28,36 @@ const legalReviewNotes={
     "exam": "Výčet končí geodetickou částí dokumentace skutečného provedení stavby.",
     "law": "Výčet nyní končí dokumentací zaměření prostorové polohy, rozměru a tvaru dokončené stavby nebo technologického zařízení stavby.",
     "note": "Rozdíl doložen již ve znění od 1. 11. 2026; stejné ustanovení je v konsolidaci od 3. 12. 2026. Uvedené datum označuje ověřené znění, nikoli nutně první účinnost změny. Zkouškový klíč zachován; položka vyřazena ze simulace."
+  },
+  "C4": {
+    "status": "qualification",
+    "checked": "2026-12-03",
+    "effective": "2024-01-01",
+    "reference": "§ 2 odst. 5 zákona č. 360/1992 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985",
+    "exam": "Podnikající osoby musí zajistit výkon vybraných činností autorizovanými osobami.",
+    "law": "Zákon stanoví tuto podmínku s výhradou případů, kdy sám upravuje jiný režim.",
+    "note": "Například registrované osoby podle části šesté. Klíč zachován."
+  },
+  "C17": {
+    "status": "qualification",
+    "checked": "2026-12-03",
+    "effective": "2024-01-01",
+    "reference": "§ 13 odst. 3 zákona č. 360/1992 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985",
+    "exam": "Podpis a otisk razítka nebo elektronické autorizační razítko s kvalifikovaným elektronickým podpisem.",
+    "law": "Elektronický způsob vyžaduje i předepsané identifikační údaje a kvalifikované elektronické časové razítko.",
+    "note": "Nejde o novou změnu, nýbrž o zkrácení zákonného požadavku v otázce ČKAIT."
+  },
+  "C29": {
+    "status": "qualification",
+    "checked": "2026-12-03",
+    "effective": "2024-01-01",
+    "reference": "§ 20 odst. 1 zákona č. 360/1992 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/1992/360?odkazId=28057985",
+    "exam": "Výčet čtyř disciplinárních opatření.",
+    "law": "Ustanovení obsahuje podmínku, že nejde o trestný čin.",
+    "note": "Maxima 300 000 Kč a tří let odpovídají aktuálnímu znění. Čl. XX novely č. 215/2026 Sb. mění od 1. 1. 2027 oznamovací povinnost v § 22, nikoli tento výčet."
   }
 };
 const legalEdition='2026-11-25';
