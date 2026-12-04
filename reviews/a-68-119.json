@@ -1,0 +1,840 @@
+{
+  "edition": "2026-11-25",
+  "checked": "2026-12-04",
+  "scope": "A68–A119",
+  "method": "Plné relevantní zákonné texty konsolidace hostované Zákony pro lidi; nejde o vlastní čtení e-Sbírky. Otázky výslovně odlišují účinný právní stav od vyhlášeného budoucího znění. Původní přepis ČKAIT se nemění.",
+  "questions": {
+    "A68": {
+      "q": "Kdo je podle vyhlášeného budoucího § 30 odst. 4 stavebního zákona pro rok 2027 nadřízeným správním orgánem autorizovaného inspektora?",
+      "options": [
+        "Stavební úřad, který v dané věci vydal povolení záměru; jinak úřad rozvoje území kraje podle sídla inspektora.",
+        "Vždy Česká komora autorizovaných inženýrů a techniků činných ve výstavbě.",
+        "Vždy obec podle bydliště stavebníka.",
+        "Výhradně katastrální úřad podle polohy stavby."
+      ],
+      "why": "Budoucí § 30 odst. 4 používá nejprve vazbu na úřad, který vydal povolení, a teprve podpůrně na sídlo inspektora. Otázka výslovně zkouší budoucí normativní text, nikoli aktuální organizační uspořádání. Dosavadní § 30 odst. 4 řeší správní obvody obecních stavebních úřadů. Praktické zahájení činnosti nových úřadů se musí řídit i přechodnými ustanoveními.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 30 odst. 4 ve znění pro rok 2027; pro srovnání § 30 odst. 4 ve znění 1. 12. 2026",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+      "version": "Verze 16: vyhlášené budoucí znění 1. 1. až 31. 12. 2027; nejde o účinné právo k 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": "Listopadový klíč odpovídá budoucímu § 30 odst. 4; k 4. 12. 2026 toto ustanovení takové pravidlo neobsahuje. Nelze jej prezentovat jako současnou soustavu úřadů.",
+      "status": "checked"
+    },
+    "A69": {
+      "q": "Která ministerstva jsou k 4. 12. 2026 jinými stavebními úřady podle stavebního zákona?",
+      "options": [
+        "Ministerstvo obrany, Ministerstvo vnitra a Ministerstvo spravedlnosti.",
+        "Ministerstvo obrany, Ministerstvo financí a Ministerstvo kultury.",
+        "Ministerstvo vnitra, Ministerstvo dopravy a Ministerstvo zemědělství.",
+        "Ministerstvo spravedlnosti, Ministerstvo zdravotnictví a Ministerstvo školství."
+      ],
+      "why": "Výčet jiných stavebních úřadů obsahuje § 30 odst. 6. Jejich věcnou působnost vymezuje § 35; nejde o jakékoli ministerstvo, které má zájem na stavbě.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 30 odst. 6 a § 35",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A70": {
+      "q": "Který stavební úřad má k 4. 12. 2026 podle § 33 odst. 2 písm. a) působnost ve věcech vyhrazených staveb?",
+      "options": [
+        "Dopravní a energetický stavební úřad.",
+        "Každý obecní stavební úřad bez rozlišení.",
+        "Katastrální úřad.",
+        "Česká komora autorizovaných inženýrů a techniků činných ve výstavbě."
+      ],
+      "why": "Aktuální § 33 odst. 2 písm. a) určuje Dopravní a energetický stavební úřad. Budoucí § 32 odst. 1 písm. a) v konsolidaci pro rok 2027 používá Úřad rozvoje území České republiky; jde o časově odlišný text a při reformě se uplatní přechodná ustanovení.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 33 odst. 2 písm. a); srov. budoucí § 32 odst. 1 písm. a)",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": "Listopadový klíč uvádí Úřad rozvoje území České republiky, tedy budoucí organizační úpravu, nikoli aktuální DESÚ.",
+      "status": "checked"
+    },
+    "A71": {
+      "q": "Kdo může k 4. 12. 2026 zpracovat dokumentaci pro povolení jednoduché stavby rodinného domu?",
+      "options": [
+        "Projektant s příslušným oprávněním podle autorizačního zákona.",
+        "Kdokoli, pokud má stavebník ústní souhlas.",
+        "Pouze vlastník pozemku bez ohledu na kvalifikaci.",
+        "Každý absolvent stavební školy automaticky bez autorizace."
+      ],
+      "why": "§ 156 odst. 1 požaduje u projektové dokumentace projektanta. Výjimka odst. 2 pro některé jednoduché stavby výslovně nezahrnuje jednoduché stavby pro bydlení a rodinnou rekreaci.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 156 odst. 1–2 a § 157 odst. 1 písm. a)",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A72": {
+      "q": "Kdo může zpracovat dokumentaci pro povolení stavební úpravy památkově chráněného kostela se zásahem do nosné konstrukce?",
+      "options": [
+        "Projektant s příslušným oprávněním.",
+        "Libovolný stavební dozor pouze na základě praxe.",
+        "Každý vlastník kulturní památky bez odborného oprávnění.",
+        "Pouze zhotovitel, i kdyby neměl oprávnění k projektové činnosti."
+      ],
+      "why": "Zásah do nosné konstrukce nelze zaměnit s drobnou stavební úpravou splňující podmínky přílohy č. 1. Pro příslušnou projektovou dokumentaci platí požadavek projektanta; vlastnictví kostela ani funkce dozoru jej nenahrazuje.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 156 odst. 1, § 157 odst. 1 písm. a), příloha č. 1 odst. 1 písm. e)",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A73": {
+      "q": "Vyžaduje k 4. 12. 2026 povolení vnitřní změna dispozice bytu, která splňuje všechny podmínky drobné stavební úpravy podle přílohy č. 1 odst. 1 písm. e)?",
+      "options": [
+        "Ne; splní-li vymezené podmínky drobné úpravy, povolení ani dokumentace pro toto povolení se nevyžaduje.",
+        "Ano, každá změna polohy nenosné příčky vyžaduje povolení.",
+        "Ano, každá vnitřní úprava automaticky vyžaduje rámcové povolení.",
+        "Ano, povolení je nutné pouze proto, že se jedná o byt."
+      ],
+      "why": "Musí současně zůstat neovlivněna mechanická odolnost a stabilita, nesmí se významně změnit vzhled ani účel užívání a nesmí být negativně ovlivněna požární bezpečnost. Nesplnění některé podmínky brání tomuto jednoduchému závěru. Bez povolení neznamená bez ostatních zákonných pravidel.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 171; příloha č. 1 odst. 1 písm. e)",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A74": {
+      "q": "Je k 4. 12. 2026 stavebník před zahájením jednoduché stavby rodinného domu povinen zajistit dokumentaci pro provádění stavby?",
+      "options": [
+        "Ano, aktuální § 160 odst. 2 písm. a) ji vyžaduje i u jednoduchých staveb pro bydlení a rodinnou rekreaci.",
+        "Ne, u každého jednoduchého rodinného domu je vždy dobrovolná.",
+        "Ne, nahrazuje ji pouze kupní smlouva na pozemek.",
+        "Ano, ale až po dokončení stavby."
+      ],
+      "why": "Je třeba rozlišovat dokumentaci pro povolení a dokumentaci pro provádění. K uvedenému dni § 157 odst. 1 písm. d) a § 160 odst. 2 písm. a) zahrnují jednoduché stavby pro bydlení a rodinnou rekreaci. Budoucí úprava pro rok 2027 je užší.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 157 odst. 1 písm. d), § 160 odst. 2 písm. a); srov. budoucí § 157 odst. 1 písm. d)",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": "Původní klíč říká ne; odpovídá budoucímu omezení povinnosti, nikoli účinnému znění k 4. 12. 2026.",
+      "status": "checked"
+    },
+    "A75": {
+      "q": "Podléhá dokumentace pro provádění stavby podle § 160 odst. 2 písm. a) samostatnému schválení stavebním úřadem jako dokumentace pro povolení?",
+      "options": [
+        "Ne; povinnost zajistit její vypracování není samostatným schvalováním stavebním úřadem.",
+        "Ano, každá její stránka musí být samostatným rozhodnutím úřadu povolena.",
+        "Ano, ale schvaluje ji katastrální úřad.",
+        "Ano, vždy nahrazuje samotné povolení záměru."
+      ],
+      "why": "Stavebník ji musí v případech stanovených zákonem zajistit před zahájením stavby. To je jiná povinnost než získat povolení na základě dokumentace pro povolení. Tím není dotčena případná povinnost opatřit souhlas orgánu státního požárního dozoru podle § 160 odst. 2 písm. b).",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 160 odst. 2 písm. a), b) a e); § 157",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A76": {
+      "q": "Pro které skupiny staveb ukládá k 4. 12. 2026 § 160 odst. 2 písm. a) zajistit dokumentaci pro provádění stavby?",
+      "options": [
+        "Pro jednoduché stavby pro bydlení a rodinnou rekreaci, vyhrazené a ostatní stavby.",
+        "Pouze pro vyhrazené stavby, nikdy pro rodinné domy.",
+        "Pouze pro stavby odstraňované bez povolení.",
+        "Pro každou drobnou stavbu bez jakékoli výjimky."
+      ],
+      "why": "Uvedený výčet je v aktuálním § 160 odst. 2 písm. a) a odpovídá aktuálnímu § 157 odst. 1 písm. d). Nezaměňovat s budoucím zněním, které z jednoduchých staveb vyjmenovává bytové domy podle přílohy č. 2 odst. 1 písm. b).",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 157 odst. 1 písm. d), § 160 odst. 2 písm. a)",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": "Listopadový klíč uvádí pouze jednoduché bytové domy, vyhrazené a ostatní stavby. K 4. 12. 2026 je účinný výčet jednoduchých staveb širší.",
+      "status": "checked"
+    },
+    "A77": {
+      "q": "Které záměry jsou podle § 171 stavebního zákona osvobozeny od povolení?",
+      "options": [
+        "Drobné stavby a změny využití území, u kterých to stavební zákon stanoví.",
+        "Všechny jednoduché stavby včetně každého rodinného domu.",
+        "Všechny stavby do libovolné plochy, pokud jsou na vlastním pozemku.",
+        "Všechny vyhrazené stavby."
+      ],
+      "why": "Základním pravidlem je nutnost povolení. Výjimka je zákonná a závisí na přesném zařazení záměru; nelze ji odvodit jen z vlastnictví pozemku nebo neformálního označení stavby za malou.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 171 a příloha č. 1",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A78": {
+      "q": "Vyžaduje k 4. 12. 2026 povolení terénní úprava do 1,5 m výšky či hloubky o výměře 450 m², která nehraničí s veřejnou komunikací ani veřejným prostranstvím?",
+      "options": [
+        "Ano; překračuje limit 300 m² pro uvedenou drobnou změnu využití území.",
+        "Ne; pro osvobození je vždy rozhodující pouze výška do 1,5 m.",
+        "Ne; každá úprava do 1000 m² je bez povolení.",
+        "Ne; povolení se u terénních úprav nikdy nevyžaduje."
+      ],
+      "why": "Podmínky drobné úpravy v příloze č. 1 odst. 1 písm. j) bodu 1 jsou souběžné. Plocha 450 m² nesplní limit 300 m². Ustanovení § 213 písm. a) proto nelze obejít jen tím, že je splněn výškový limit.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 213 písm. a); příloha č. 1 odst. 1 písm. j) bod 1",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A79": {
+      "q": "Umožňuje samotné rámcové povolení provést záměr?",
+      "options": [
+        "Ne; provedení se povoluje povolením záměru, rámcové povolení samo nestačí.",
+        "Ano; vždy nahrazuje povolení záměru i kolaudaci.",
+        "Ano; pokud stavebník pouze zahájí práci.",
+        "Ano; automaticky povoluje jakékoli jiné stavby v okolí."
+      ],
+      "why": "§ 221 odst. 3 výslovně odděluje rámcové povolení od oprávnění provést stavbu. Jeho funkce spočívá ve stanovení rámce pro následné povolení; zákon obsahuje i zvláštní pravidla pro jaderné a jiné specifické záměry.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 221 odst. 3",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A80": {
+      "q": "Kdo k 4. 12. 2026 vydává rámcové povolení pro jaderné zařízení a pro záměry v působnosti jiného stavebního úřadu?",
+      "options": [
+        "DESÚ pro jaderné zařízení a související stavby; krajský stavební úřad pro stavby v působnosti jiného stavebního úřadu.",
+        "Katastrální úřad pro obě skupiny.",
+        "Pouze obecní úřad podle bydliště stavebníka pro obě skupiny.",
+        "ČKAIT pro jaderné zařízení a stavebník sám pro ostatní záměry."
+      ],
+      "why": "Aktuální působnost je rozdělena mezi § 33 odst. 2 písm. c) a § 34 písm. b). Vyhlášená reforma používá jiné názvy a uspořádání úřadů; nelze je bez časového označení dosadit do aktuální odpovědi.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 33 odst. 2 písm. c), § 34 písm. b), § 221",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": "Listopadový klíč používá budoucí Úřad rozvoje území ČR a úřad rozvoje území kraje; aktuálními orgány jsou DESÚ a krajský stavební úřad.",
+      "status": "checked"
+    },
+    "A81": {
+      "q": "Musí být žádost o povolení záměru podle § 172 odst. 2 podána na stanoveném formuláři?",
+      "options": [
+        "Ano; aktuální ustanovení předepisuje formulář pro elektronické i listinné podání.",
+        "Ne; formulář je pouze dobrovolná pomůcka bez právního významu.",
+        "Pouze tehdy, jde-li o žádost právnické osoby.",
+        "Pouze tehdy, požádá-li o něj vlastník sousedního pozemku."
+      ],
+      "why": "Forma formuláře a způsob doručení jsou různé otázky. Aktuální § 172 odst. 2 počítá s portálem stavebníka i listinnou podobou, ale oběma předepisuje stanovený formulář.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 172 odst. 2",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A82": {
+      "q": "Jaké pravidlo obsahuje vyhlášený budoucí § 172 odst. 1 pro rok 2027, je-li součástí podání dokumentace pro povolení záměru?",
+      "options": [
+        "Podání včetně příloh se učiní jako digitální úkon; výjimkou jsou stavby v areálu jaderného zařízení a podání vůči jinému stavebnímu úřadu.",
+        "Vždy se vyžaduje pouze papír, digitální podání je zakázáno.",
+        "Dokumentace se nikdy nepřikládá ani neeviduje.",
+        "Způsob podání určuje výhradně soused bez ohledu na zákon."
+      ],
+      "why": "Jde o výslovně budoucí text. Tentýž odstavec zahrnuje i osoby s datovou schránkou zpřístupněnou bez žádosti. Aktuální § 172 k 4. 12. 2026 má jiné členění a řeší také vložení projektové dokumentace do evidence; nesmí být zaměněn s budoucím digitálním úkonem.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "Budoucí § 172 odst. 1–3; pro srovnání aktuální § 172 odst. 1–4 a § 334b",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+      "version": "Verze 16: vyhlášené budoucí znění 1. 1. až 31. 12. 2027; nejde o účinné právo k 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": "Listopadový klíč odpovídá budoucímu § 172 odst. 1, nikoli aktuálnímu znění. Otázka proto výslovně zkouší vyhlášené budoucí pravidlo.",
+      "status": "checked"
+    },
+    "A83": {
+      "q": "Musí žadatel znovu přiložit elektronický dokument již vedený v zákonné evidenci elektronických dokumentací nebo stavebních postupů?",
+      "options": [
+        "Nemusí; v žádosti může namísto přiložení na tento dokument odkázat.",
+        "Ano, zákon výslovně vyžaduje vždy tři papírové kopie.",
+        "Ano, evidovaný dokument se každým použitím automaticky zneplatní.",
+        "Na evidovaný dokument lze odkázat jen s předchozím souhlasem všech sousedních vlastníků."
+      ],
+      "why": "§ 172 odst. 3 umožňuje odkaz namísto opakovaného přiložení dokumentu z uvedených evidencí. Nejde o obecné osvobození od povinných podkladů, které v evidenci nejsou.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 172 odst. 3",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A84": {
+      "q": "Je-li pro povolení záměru potřebná výjimka z požadavků na výstavbu, kam patří žádost o tuto výjimku?",
+      "options": [
+        "Je součástí žádosti o povolení záměru a musí uvést požadovanou výjimku i její odůvodnění.",
+        "Podává se výhradně až po kolaudaci stavby.",
+        "Nahrazuje ji ústní dohoda se zhotovitelem.",
+        "Patří výhradně do návrhu na vklad do katastru nemovitostí."
+      ],
+      "why": "§ 228 spojuje rozhodnutí o nezbytné výjimce s řízením o povolení záměru. Žadatel musí určit, z čeho výjimku žádá, a žádost odůvodnit; samotné označení stavby za atypickou ji nezakládá.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 228 odst. 1–2",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A85": {
+      "q": "Jaké základní doby platnosti povolení stanoví k 4. 12. 2026 § 198 odst. 1 stavebního zákona?",
+      "options": [
+        "2 roky, u dopravní a technické infrastruktury 4 roky; odůvodněně nejvýše 7 let, při včasném zahájení prodloužení na 10 let od právní moci povolení nebo rozhodnutí o jeho prodloužení.",
+        "Vždy pouze 2 roky bez jakékoli možnosti odlišné doby.",
+        "Vždy 10 let od skutečného zahájení každé stavby.",
+        "Vždy neomezeně bez ohledu na zahájení či druh stavby."
+      ],
+      "why": "Rozhodující je právní moc povolení, případně rozhodnutí o prodloužení, nikoli libovolný zápis v deníku. Otázka zkouší odstavec 1; § 198 odst. 3 zvlášť řeší veřejně prospěšné a vyhrazené stavby včetně souvisejících, u nichž povolení při včasném zahájení nepozbývá platnosti. Odstavec 4 upravuje žádost o další prodloužení.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 198 odst. 1, 3 a 4",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A86": {
+      "q": "Co je podle § 224 odst. 1 změnou záměru před jeho dokončením?",
+      "options": [
+        "Změna oproti povolení záměru nebo oproti dokumentaci pro povolení stavby ověřené stavebním úřadem.",
+        "Každá výměna pracovníka bez změny povolení či dokumentace.",
+        "Pouze změna dodavatele téhož materiálu bez změny záměru.",
+        "Každá změna názvu stavební firmy bez změny stavby."
+      ],
+      "why": "Výchozím srovnávacím podkladem je povolení a ověřená dokumentace. Nelze rozhodovat jen podle označení vícepráce v rozpočtu. Pro nepodstatné odchylky má zákon samostatné pravidlo v odstavci 3.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 224 odst. 1 a 3",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A87": {
+      "q": "Lze změnu záměru před dokončením, která spadá pod § 224 odst. 2, provést jen na základě souhlasu zhotovitele?",
+      "options": [
+        "Ne; vyžaduje povolení stavebního úřadu, který záměr povolil.",
+        "Ano; zhotovitel může vždy sám změnit povolený záměr.",
+        "Ano; stačí, že stavebník úpravu zaplatí.",
+        "Ano; zákon všechny změny automaticky povoluje."
+      ],
+      "why": "Aktuální § 224 odst. 2 vyžaduje povolení a určuje rozhodující stavební úřad. Budoucí text používá přesnější výraz změna povolení. Nepodstatné odchylky, které zákon za změnu nepovažuje, je třeba od této otázky odlišit.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 224 odst. 2–3",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A88": {
+      "q": "Které odchylky se podle vyhlášeného budoucího § 224 odst. 3 pro rok 2027 nepovažují za změnu stavby a projednají se při kolaudaci?",
+      "options": [
+        "Nepodstatné odchylky beze změny půdorysného a výškového rozsahu, mechanické odolnosti a stability, účelu užívání a požární bezpečnosti, nebo jiné nepodstatné změny.",
+        "Každé přidání celého nadzemního podlaží.",
+        "Každé rozšíření půdorysu bez ohledu na jeho vliv.",
+        "Každá změna užívání nebo požární bezpečnosti pouze proto, že ji schválil dodavatel."
+      ],
+      "why": "Budoucí ustanovení je formulováno jinak než aktuální text. K 4. 12. 2026 § 224 odst. 3 mimo jiné požaduje, aby se nezasahovalo do nosných konstrukcí, a neobsahuje závěrečný obecný dovětek o jiných nepodstatných změnách. Proto je otázka výslovně časově omezena na vyhlášený text pro rok 2027.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "Budoucí § 224 odst. 3; pro srovnání aktuální § 224 odst. 3",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+      "version": "Verze 16: vyhlášené budoucí znění 1. 1. až 31. 12. 2027; nejde o účinné právo k 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": "Listopadový klíč odpovídá budoucímu textu. Současný text používá podmínku nezasahování do nosných konstrukcí a nemá dovětek nebo jiné nepodstatné změny.",
+      "status": "checked"
+    },
+    "A89": {
+      "q": "Podle jakého časového stavu požadavků na výstavbu a územně plánovací dokumentace se podle § 224 odst. 6 posuzuje změna záměru před dokončením?",
+      "options": [
+        "Zpravidla podle stavu ke dni žádosti o původní povolení; na žádost stavebníka lze použít stav ke dni žádosti o změnu nebo ke dni rozhodnutí.",
+        "Vždy podle libovolného roku zvoleného zhotovitelem.",
+        "Vždy podle předpisů účinných až deset let po dokončení.",
+        "Výhradně podle pravidel použitých při koupi pozemku bez ohledu na povolení."
+      ],
+      "why": "Zákon zachovává vazbu na původní žádost, ale dává stavebníkovi vymezenou možnost požádat o použití pozdějšího stavu. Nelze si zvolit jakékoli historické znění ani bez žádosti automaticky nahrazovat původní právní stav.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 224 odst. 6",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A90": {
+      "q": "Vyžadují k 4. 12. 2026 kolaudační rozhodnutí všechny jednoduché stavby?",
+      "options": [
+        "Ne; u jednoduchých staveb jsou rozhodující zákonné výjimky pro bydlení a rodinnou rekreaci a pro vymezené bytové domy.",
+        "Ano; všechny bez výjimky.",
+        "Ne; ani rodinný dům jej nikdy nevyžaduje.",
+        "Ano; ale rozhodnutí může nahradit pouhá faktura od zhotovitele."
+      ],
+      "why": "§ 230 odst. 2 obecně jednoduché stavby z kolaudace vyjímá, ale výslovně vrací do povinnosti stavby podle přílohy č. 2 odst. 1 písm. a) a b). Zároveň zvlášť osvobozuje zařízení staveniště bez ohledu na kategorii. Zjednodušené heslo jednoduchá stavba nekolauduje je proto chybné.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 230 odst. 2; příloha č. 2 odst. 1 písm. a) a b)",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A91": {
+      "q": "Může k 4. 12. 2026 podle stavebního zákona vydat kolaudační rozhodnutí také autorizovaný inspektor?",
+      "options": [
+        "Ano, za zákonných podmínek a v rozsahu svého oprávnění.",
+        "Ne; zákon mu dovoluje výhradně kreslit projekt.",
+        "Ano, a nepotřebuje k tomu žádnou žádost ani zákonné podmínky.",
+        "Ne; kolaudaci může vydávat pouze katastrální úřad."
+      ],
+      "why": "Aktuální § 230 odst. 1 výslovně uvádí vedle stavebního úřadu autorizovaného inspektora. Rozsah činnosti doplňují § 276 a 284. Oprávnění neznamená neomezené rozhodování o jakémkoli záměru; musí být dodrženy zákonné podmínky.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 230 odst. 1, § 276 odst. 1 a § 284 odst. 1",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A92": {
+      "q": "Co musí stavebník neprodleně udělat po dokončení povolené stavby, která nevyžaduje kolaudační rozhodnutí podle § 230 odst. 3?",
+      "options": [
+        "Oznámit dokončení stavebnímu úřadu a v zákonných případech uvést číslo geometrického plánu a identifikátor změn digitální technické mapy.",
+        "Počkat vždy pět let a teprve poté oznámit dokončení.",
+        "Pouze vyvěsit na stavbě cenu zakázky.",
+        "Získat kolaudační rozhodnutí i přesto, že je zákon výslovně nevyžaduje."
+      ],
+      "why": "Osvobození od kolaudačního rozhodnutí neodstraňuje oznamovací povinnost. Číslo geometrického plánu a identifikátor DTM se uvádějí tehdy, nastanou-li podmínky stanovené v písmenech a) a b). Užívání musí odpovídat účelu vymezenému v povolení. Drobným stavbám se samostatně věnuje odstavec 4.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 230 odst. 3–4",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A93": {
+      "q": "Podle jakých požadavků a norem se při kolaudaci posuzuje stavba, pokud se tyto požadavky během provádění změnily?",
+      "options": [
+        "Podle požadavků na výstavbu a norem platných v době podání žádosti o povolení záměru stavebnímu úřadu.",
+        "Vždy podle nejstarší normy, kterou si stavebník vybere.",
+        "Vždy podle předpisů z roku koupě stavebního materiálu.",
+        "Výhradně podle osobního názoru dodavatele bez vztahu k předpisům."
+      ],
+      "why": "Aktuální § 233 odst. 3 určuje rozhodné datum podání žádosti o povolení záměru. Změnu normy během výstavby proto nelze bez dalšího zaměnit se změnou časového právního základu kolaudace.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 233 odst. 3",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A94": {
+      "q": "Musí být k 4. 12. 2026 při každé kolaudaci bez výjimky provedena závěrečná kontrolní prohlídka?",
+      "options": [
+        "Ne; provádí se, je-li nezbytná pro ověření skutečného provedení, a zákon obsahuje i zvláštní výluky.",
+        "Ano; zákon výslovně nepřipouští žádnou výjimku.",
+        "Ne; při kolaudaci se nikdy skutečné provedení neověřuje.",
+        "Ano; ale prohlídku může vždy nahradit pouze telefonát dodavatele."
+      ],
+      "why": "§ 234 odst. 1 podmiňuje prohlídku její nezbytností a vyjímá vymezené podzemní energetické sítě, s výjimkami uvedenými v témže ustanovení. Oprávnění upustit při doloženém odborném posudku dále řeší odstavec 2.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 234 odst. 1–2",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A95": {
+      "q": "Může stavební úřad upustit od závěrečné kontrolní prohlídky na základě odborného posudku autorizovaného inspektora?",
+      "options": [
+        "Ano, je-li přiložen posudek ověřující soulad skutečného provedení s povolením.",
+        "Ano, postačí libovolný nepodepsaný náčrt souseda.",
+        "Ne; zákon takový posudek nikdy nepřipouští.",
+        "Ano, vždy stačí pouze označení dokumentu slovem posudek bez jeho obsahu."
+      ],
+      "why": "§ 234 odst. 2 stanoví možnost, nikoli automatický nárok na upuštění za jakýchkoli okolností. Posudek musí mít zákonem předpokládaný obsah a oprávněného zpracovatele.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 234 odst. 2; § 284 odst. 2–3",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A96": {
+      "q": "Lze vydat kolaudační rozhodnutí jen pro část stavby?",
+      "options": [
+        "Ano, lze-li ji užívat samostatně bez ohrožení bezpečnosti a zdraví osob či zvířat nebo životního prostředí.",
+        "Ne; vždy musí být dokončen celý soubor všech staveb.",
+        "Ano, i když ji vůbec nelze samostatně užívat.",
+        "Ano, a otázka bezpečnosti se nesmí posuzovat."
+      ],
+      "why": "§ 235 odst. 5 připouští kolaudaci části stavby se souběhem podmínek samostatného užívání a ochrany zákonem uvedených zájmů. Pouhé rozdělení ceny na faktuře tyto podmínky nesplní.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 235 odst. 5",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A97": {
+      "q": "Má podle § 235 odst. 6 k 4. 12. 2026 odvolání proti kolaudačnímu rozhodnutí odkladný účinek?",
+      "options": [
+        "Nemá.",
+        "Má vždy bez jakékoli výjimky přímo podle tohoto ustanovení.",
+        "Má pouze tehdy, když stavebník nezaplatil poslední fakturu.",
+        "Má pouze podle rozhodnutí zhotovitele bez účasti správního orgánu."
+      ],
+      "why": "Stavební zákon pro tento typ rozhodnutí výslovně vylučuje odkladný účinek odvolání. To neznamená, že odvolání není přípustné nebo že rozhodnutí nelze přezkoumat.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 235 odst. 6",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A98": {
+      "q": "Co se podle § 237 odst. 1 ověřuje zkušebním provozem?",
+      "options": [
+        "Funkčnost dokončené stavby.",
+        "Výhradně budoucí kupní cena sousedního pozemku.",
+        "Pouze existence živnostenského oprávnění projektanta.",
+        "Jen to, zda byl dokončen základ před zahájením stavby."
+      ],
+      "why": "Zkušební provoz se vztahuje k dokončené stavbě a ověření její funkčnosti. Nesmí se zaměňovat s předčasným užíváním stavby před dokončením, které upravuje § 236.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 237 odst. 1; pro rozlišení § 236 odst. 1",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A99": {
+      "q": "Kdy nelze změnu účelu užívání vyřídit samotným povolením změny v užívání podle § 239 odst. 1?",
+      "options": [
+        "Je-li změna podmíněna úpravou stavby, která vyžaduje povolení.",
+        "Vždy, když stavba má vlastníka.",
+        "Vždy, když se změna týká jen části stavby.",
+        "Pouze proto, že má stavba přiděleno číslo popisné."
+      ],
+      "why": "Je-li potřebná povolovaná stavební úprava, použije se postup podle § 242 odst. 2: úprava se projedná v řízení o povolení záměru a následné užívání podle zákonného režimu. Samostatná rekolaudace nesmí obcházet potřebné povolení úpravy.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 239 odst. 1 a § 242 odst. 2",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A100": {
+      "q": "Která stavba může být podle § 247 odst. 1 odstraněna pouze na základě povolení odstranění?",
+      "options": [
+        "Stavba podléhající povolení nebo stavba obsahující azbest.",
+        "Pouze stavba s více než deseti podlažími.",
+        "Pouze stavba s nezaplacenou fakturou za materiál.",
+        "Pouze stavba vlastněná státem."
+      ],
+      "why": "Zákon stanoví dvě alternativní vazby: povolovací režim stavby, nebo obsah azbestu. Ani malá plocha nebo soukromé vlastnictví proto samy o sobě nedokazují, že povolení odstranění není potřeba.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 247 odst. 1",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A101": {
+      "q": "Vyžaduje povolení odstranění také drobná stavba obsahující azbest?",
+      "options": [
+        "Ano; obsah azbestu samostatně zakládá požadavek povolení odstranění.",
+        "Ne; označení drobná vždy vylučuje jakékoli povolení odstranění.",
+        "Ne; azbest se podle stavebního zákona nikdy nezohledňuje.",
+        "Pouze tehdy, požaduje-li to dodavatel v rozpočtu."
+      ],
+      "why": "Výjimku z povolování při výstavbě nelze přenést na odstranění stavby obsahující azbest. Základem odpovědi je druhá alternativa § 247 odst. 1, nikoli neověřený limit množství azbestu.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 247 odst. 1",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A102": {
+      "q": "U kterých staveb připouští vyhlášený budoucí § 247 odst. 1 pro rok 2027 vydání povolení odstranění autorizovaným inspektorem?",
+      "options": [
+        "U jednoduchých staveb, u nichž lze povolení odstranění vydat jako první úkon v řízení.",
+        "U všech vyhrazených staveb bez jakýchkoli omezení.",
+        "Pouze u staveb s azbestem, pro něž zákon výslovně vylučuje první úkon.",
+        "U každé stavby bez žádosti a bez splnění podmínek zákona."
+      ],
+      "why": "Budoucí § 247 odst. 1 výslovně propojuje tuto pravomoc s jednoduchou stavbou a možností rozhodnout prvním úkonem. Aktuální § 276 a § 284 již obsahují obecné oprávnění inspektora vydávat povolení odstranění za zákonných podmínek, ale aktuální § 247 tuto výslovnou formulaci ještě nemá. Tuto nesourodost nelze řešit tvrzením, že inspektor dnes nikdy nic takového vydat nemůže.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "Budoucí § 247 odst. 1 a 3; aktuální § 247, § 276 odst. 1 a § 284 odst. 1",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+      "version": "Verze 16: vyhlášené budoucí znění 1. 1. až 31. 12. 2027; nejde o účinné právo k 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": "Klíč přebírá výslovné budoucí omezení v § 247 odst. 1. Aktuální konsolidace již obsahuje obecnou pravomoc v § 276/284, ale nikoli stejný text § 247. Otázka proto zkouší výslovně budoucí ustanovení.",
+      "status": "checked"
+    },
+    "A103": {
+      "q": "Kdy lze podle vyhlášeného budoucího § 247 odst. 3 pro rok 2027 vydat povolení odstranění jako první úkon v řízení?",
+      "options": [
+        "Při úplné žádosti, mimo rezervaci či zónu, bez azbestu a mimo vyhrazené stavby, bez zákonem vymezeného dotčení věcných práv a bez potřeby stanovit podmínky odstranění či ochrany veřejných zájmů.",
+        "Vždy, obsahuje-li stavba azbest.",
+        "Vždy, jde-li o vyhrazenou stavbu, i při dotčení práv sousedů.",
+        "Pokaždé, když je žádost neúplná a chybí nezbytné podmínky."
+      ],
+      "why": "Podmínky je třeba posuzovat společně. Budoucí text oproti aktuálnímu § 247 odst. 3 navíc výslovně vylučuje vyhrazenou stavbu a upravuje rozhodování autorizovaného inspektora. Otázka neslibuje totožné znění pro prosinec 2026.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "Budoucí § 247 odst. 3; pro srovnání aktuální § 247 odst. 3",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+      "version": "Verze 16: vyhlášené budoucí znění 1. 1. až 31. 12. 2027; nejde o účinné právo k 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": "Listopadový klíč obsahuje výslovné vyloučení vyhrazených staveb z budoucího textu. Aktuální § 247 odst. 3 takovou výslovnou položku ještě neobsahuje.",
+      "status": "checked"
+    },
+    "A104": {
+      "q": "Kdo může podle vyhlášeného budoucího § 248 odst. 1 pro rok 2027 podat žádost o povolení odstranění stavby?",
+      "options": [
+        "Vlastník, stavebník se souhlasem vlastníka a za vymezených podmínek též stavebník vyvlastňovacího záměru bez souhlasu vlastníka odstraňované stavby.",
+        "Kdokoli bez vztahu ke stavbě a bez jakýchkoli podmínek.",
+        "Výhradně dodavatel bouracího stroje.",
+        "Pouze vlastník sousedního domu, vlastník odstraňované stavby nikdy."
+      ],
+      "why": "Výjimka bez souhlasu vlastníka je vázána na potřebu odstranění cizí stavby pro realizaci záměru se zákonným účelem vyvlastnění. Nejde o obecnou možnost odstranit cizí stavbu na základě vlastního zájmu. Aktuální § 248 odst. 1 se zabývá náležitostmi žádosti a tuto novou výslovnou úpravu neobsahuje.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "Budoucí § 248 odst. 1; pro srovnání aktuální § 248 odst. 1",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+      "version": "Verze 16: vyhlášené budoucí znění 1. 1. až 31. 12. 2027; nejde o účinné právo k 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": "Klíč uvádí obsah budoucího § 248 odst. 1. Jako současný výslovný text téhož odstavce jej prezentovat nelze.",
+      "status": "checked"
+    },
+    "A105": {
+      "q": "Lze podle vyhlášeného budoucího § 248 odst. 4 pro rok 2027 podat žádost o odstranění stavby jako součást žádosti o povolení záměru?",
+      "options": [
+        "Ano.",
+        "Ne; zákon tuto možnost výslovně zakazuje.",
+        "Pouze jako náhradu žádosti o zápis do katastru.",
+        "Pouze místo kolaudačního rozhodnutí bez žádosti o záměr."
+      ],
+      "why": "Budoucí § 248 odst. 4 výslovně připouští společné podání žádostí. Aktuální § 249 odst. 2 již dovoluje, aby rozhodnutí o odstranění bylo součástí rozhodnutí o povolení záměru; to je související, ale textově jiná otázka než nová výslovná úprava žádosti.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "Budoucí § 248 odst. 4; aktuální § 249 odst. 2",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+      "version": "Verze 16: vyhlášené budoucí znění 1. 1. až 31. 12. 2027; nejde o účinné právo k 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": "Listopadový podklad odkazuje na novou výslovnou úpravu společného podání žádostí; aktuální zákon výslovně upravuje společné rozhodnutí v § 249 odst. 2.",
+      "status": "checked"
+    },
+    "A106": {
+      "q": "Co podle vyhlášeného budoucího § 249 odst. 3 pro rok 2027 zašle stavební úřad po právní moci povolení odstranění stavebníkovi?",
+      "options": [
+        "Oznámení o ověření dokumentace pro odstranění spolu se štítkem s identifikačními údaji odstraňované stavby.",
+        "Automaticky nové vlastnické právo k sousednímu pozemku.",
+        "Výhradně seznam zaměstnanců libovolné stavební firmy.",
+        "Pouze kolaudační rozhodnutí pro stavbu, která má být odstraněna."
+      ],
+      "why": "Otázka se týká nového výslovného následku právní moci povolení odstranění. Aktuální § 249 má pouze dva odstavce; toto ustanovení se nesmí předkládat jako aktuální odstavec 3 k 4. 12. 2026.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "Budoucí § 249 odst. 3; pro srovnání aktuální § 249 odst. 1–2",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+      "version": "Verze 16: vyhlášené budoucí znění 1. 1. až 31. 12. 2027; nejde o účinné právo k 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": "Klíč je z budoucího odstavce 3, který v aktuálním § 249 není.",
+      "status": "checked"
+    },
+    "A107": {
+      "q": "Je podle § 250 odst. 1 písm. f) nedokončení stavby v době platnosti povolení zákonným důvodem pro nařízení odstranění?",
+      "options": [
+        "Ano; je to jeden ze zákonem vyjmenovaných důvodů.",
+        "Ne; zákon dokončení v době platnosti nikdy neřeší.",
+        "Pouze tehdy, požaduje-li to prodejce materiálu.",
+        "Pouze tehdy, když zhotovitel změní obchodní název."
+      ],
+      "why": "Pro aplikaci tohoto důvodu je nutné správně určit platnost povolení podle § 198, včetně účinků včasného zahájení, zákonných výjimek a rozhodnutí o prodloužení. Nelze mechanicky považovat každý původní dvouletý termín za konec platnosti.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 250 odst. 1 písm. f); § 198",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A108": {
+      "q": "Lze nařídit odstranění i stavby, která sama nevyžaduje povolení?",
+      "options": [
+        "Ano, pokud je prováděna nebo byla provedena v rozporu s právními předpisy.",
+        "Ne; taková stavba je vždy vyňata z působnosti stavebního úřadu.",
+        "Ne; u drobných staveb se právní předpisy nikdy neuplatní.",
+        "Pouze proto, že je stavba na soukromém pozemku."
+      ],
+      "why": "§ 250 odst. 1 písm. d) výslovně počítá se stavbou bez povolovací povinnosti, která odporuje právním předpisům. Podle § 254 odst. 3 se odstranění nenařídí, pokud povinný uvede takovou stavbu do souladu s předpisy.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 250 odst. 1 písm. d) a § 254 odst. 3",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A109": {
+      "q": "Jak postupuje stavební úřad, když povinný v řízení o odstranění včas nepředloží požadovanou dokumentaci pro odstranění stavby?",
+      "options": [
+        "Opatří ji na náklady povinného; povinný o tom musí být poučen.",
+        "Vždy řízení bez dalšího zastaví a stavbu automaticky povolí.",
+        "Vždy ji musí bezplatně zpracovat vlastník sousední stavby.",
+        "Dokumentace se tím automaticky přestává vyžadovat."
+      ],
+      "why": "Tento postup stanoví § 251 odst. 2. Opatření dokumentace úřadem není odpuštěním nákladů ani automatickým dodatečným povolením stavby; je to zajištění podkladu pro další proces.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 251 odst. 1–2",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A110": {
+      "q": "Může být stavba provedená bez potřebného povolení nebo v rozporu s ním dodatečně povolena?",
+      "options": [
+        "Ano, požádá-li povinný a splní zákonné podmínky pro dodatečné povolení.",
+        "Ano, automaticky pouhým uplynutím jednoho měsíce.",
+        "Ano, vždy jen zaplacením faktury zhotoviteli bez řízení.",
+        "Ne; zákon žádný postup dodatečného povolení nezná."
+      ],
+      "why": "§ 254 odst. 1 připouští dodatečné povolení, ale nikoli bezpodmínečnou legalizaci. Zkoumá se včasná žádost a podmínky podle § 255 a 256. Nejde o totožný postup jako opakované řízení po zrušení původního povolení.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 254 odst. 1; § 255–256",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A111": {
+      "q": "Do kdy může povinný po zahájení řízení o odstranění podat žádost o dodatečné povolení podle § 255 odst. 1?",
+      "options": [
+        "Do 30 dnů od zahájení řízení.",
+        "Do 30 dnů od libovolného budoucího prodeje stavby.",
+        "Až do pěti let po právní moci nařízení odstranění bez dalších podmínek.",
+        "Bez časového omezení kdykoli po odstranění stavby."
+      ],
+      "why": "Úřad musí o této možnosti povinného poučit. Není-li žádost ve stanovené lhůtě podána, stavbu nelze dodatečně povolit. Žádost podaná již před zahájením řízení se podle téhož odstavce považuje za podanou v okamžiku jeho zahájení.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 255 odst. 1",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A112": {
+      "q": "Za jakých podmínek dovoluje vyhlášený budoucí § 256 odst. 3 pro rok 2027 dodatečné povolení i bez splnění podmínek odstavce 1?",
+      "options": [
+        "Odstranění by bylo zcela zjevně nepřiměřené přínosům a ponecháním stavby nejsou dotčeny veřejné zájmy ani práva třetích osob.",
+        "Vždy, když stavebník tvrdí, že demolice je drahá, i při dotčení práv sousedů.",
+        "Vždy, když stavebník odmítne zaplatit uloženou pokutu.",
+        "Automaticky u každé stavby bez povolení bez jakéhokoli posouzení."
+      ],
+      "why": "Jde o výslovně budoucí a přísně podmíněnou úpravu. Budoucí text zároveň ponechává odpovědnost za přestupek nedotčenou. Aktuální § 256 odst. 3 upravuje obsah dodatečného povolení; tuto zvláštní proporcionalitní výjimku ještě neobsahuje.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "Budoucí § 256 odst. 3; aktuální § 256 odst. 1–4",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+      "version": "Verze 16: vyhlášené budoucí znění 1. 1. až 31. 12. 2027; nejde o účinné právo k 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": "Klíč používá budoucí výjimku. K 4. 12. 2026 ji aktuální § 256 odst. 3 neobsahuje; výjimka aktuálního odstavce 2 pro umístění a souhlasy je jiná.",
+      "status": "checked"
+    },
+    "A113": {
+      "q": "Lze u dokončené stavby spojit dodatečné povolení a kolaudační rozhodnutí do společného rozhodnutí?",
+      "options": [
+        "Ano, na společnou žádost povinného a po ověření zákonných podmínek, vyžaduje-li stavba kolaudaci.",
+        "Ano, automaticky bez žádosti a bez posouzení skutečného provedení.",
+        "Ne; zákon tuto možnost nikdy nepřipouští.",
+        "Pouze když se stavba nebude moci bezpečně užívat."
+      ],
+      "why": "Aktuální § 256 odst. 4 vyžaduje ověření podmínek § 232 a 233 a žádost podanou společně se žádostí o dodatečné povolení. Budoucí znění přesouvá stejnou základní možnost do odstavce 5; samotné přečíslování není jinou odpovědí.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "Aktuální § 256 odst. 4; budoucí § 256 odst. 5",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A114": {
+      "q": "Který soubor rozhodnutí může k 4. 12. 2026 za zákonných podmínek vydávat autorizovaný inspektor podle § 276 odst. 1?",
+      "options": [
+        "Kolaudační rozhodnutí, povolení zkušebního provozu, předčasného užívání, zrychlené změny užívání a povolení odstranění stavby.",
+        "Povolení každé nové stavby, územní plán a rozhodnutí o vkladu vlastnictví do katastru.",
+        "Výhradně rozhodnutí o přidělení parcely a o ceně stavebního materiálu.",
+        "Pouze rozsudek v soukromoprávním sporu o vlastnictví."
+      ],
+      "why": "Aktuální § 276 odst. 1 obsahuje vymezený seznam. Nezakládá pravomoc vydávat libovolné povolení nové stavby ani nahrazovat soud či katastrální úřad. Rozsah oboru a další podmínky doplňují § 283 a 284.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 276 odst. 1, § 283 odst. 4 a § 284 odst. 1",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A115": {
+      "q": "Může k 4. 12. 2026 autorizovaný inspektor na žádost stavebníka nebo vlastníka ověřit pasport stavby místo stavebního úřadu?",
+      "options": [
+        "Ano, za podmínek stanovených zákonem.",
+        "Ne; pasport smí ověřit výhradně libovolný realitní makléř.",
+        "Ano, i kdyby pasport vyžadoval doplnění a zákonné podmínky nebyly splněny.",
+        "Ne; zákon ověřování pasportu vůbec nezná."
+      ],
+      "why": "Možnost uvádí § 276 odst. 1. § 245 odst. 4 spojuje ověření s tím, že pasport není třeba doplnit, změnit nebo jinak přepracovat. Ověření pasportu samo není dodatečným povolením nepovolené stavby.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 276 odst. 1; § 245 odst. 1 a 4",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A116": {
+      "q": "Na jakém území může autorizovaný inspektor vykonávat oprávnění podle § 284 odst. 1 v rozsahu svého oboru či specializace?",
+      "options": [
+        "Na celém území České republiky.",
+        "Pouze v obci svého trvalého bydliště.",
+        "Pouze na pozemcích, které sám vlastní.",
+        "Automaticky na celém světě bez ohledu na právo daného státu."
+      ],
+      "why": "Územní rozsah ČR nenahrazuje věcné oprávnění. Inspektor musí dodržet rozsah oboru či specializace a ostatní zákonné podmínky, včetně vyloučení střetu u staveb, na jejichž přípravě či realizaci se podílel.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 284 odst. 1; § 283 odst. 4",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A117": {
+      "q": "Pro které z uvedených staveb § 284 odst. 6 vylučuje odborný posudek autorizovaného inspektora?",
+      "options": [
+        "Pro zákonem vymezené stavby spojené s přípravou a dobýváním ložisek, sklady výbušnin a vodní díla.",
+        "Pro každý rodinný dům bez jakékoli výjimky.",
+        "Pro každou kancelářskou budovu jen proto, že má více než jednu místnost.",
+        "Pro všechny stavby, které nejsou ve vlastnictví inspektora."
+      ],
+      "why": "Výluka míří na vymezené odborné posudky a konkrétní druhy staveb uvedené v § 284 odst. 6. Nesmí být bez dalšího rozšířena na všechny úkony inspektora nebo na všechny stavby mimo obec jeho sídla.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 284 odst. 6",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A118": {
+      "q": "Kdo je povinen na písemnou výzvu stavebního úřadu účastnit se kontroly podle § 292 odst. 3?",
+      "options": [
+        "Stavebník a, je-li to nezbytné, také zákonem vyjmenované osoby, např. vlastník, projektant, zhotovitel, stavbyvedoucí či stavební dozor.",
+        "Každý obyvatel obce bez vztahu ke stavbě.",
+        "Pouze prodavač materiálu, stavebník nikdy.",
+        "Výhradně vlastník sousedního pozemku bez možnosti přizvat jiné osoby."
+      ],
+      "why": "Výzva musí být písemná, doručena do vlastních rukou nejméně s pětidenním předstihem a musí obsahovat zákonem stanovené údaje i následky nedostavení. Povinnost dalších uvedených osob je vázána na nezbytnost jejich účasti.",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 292 odst. 3",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    },
+    "A119": {
+      "q": "Za jaké základní podmínky může stavební úřad vlastníkovi nařídit udržovací práce?",
+      "options": [
+        "Je-li to nezbytné k ochraně zákonem chráněného veřejného zájmu, zejména při nedostatečné údržbě stavby.",
+        "Kdykoli pouze kvůli osobnímu vkusu souseda bez veřejného zájmu.",
+        "Pouze po změně obchodního názvu projektanta.",
+        "Nikdy; vlastník nemá zákonnou povinnost údržby."
+      ],
+      "why": "§ 295 odst. 1 písm. a) vymezuje toto opatření k nápravě, které lze při splnění podmínek nařídit i bez předchozí kontroly. Odstavec 2 určuje adresáta; s tím souvisí obecná povinnost vlastníka udržovat stavbu podle § 167 písm. a).",
+      "document": "Zákon č. 283/2021 Sb., stavební zákon",
+      "locator": "§ 295 odst. 1 písm. a) a odst. 2; § 167 písm. a)",
+      "url": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+      "version": "Verze 15: 1. 12. až 31. 12. 2026; kontrola 4. 12. 2026. Hostitel Zákony pro lidi.",
+      "examDifference": null,
+      "status": "checked"
+    }
+  }
+}
