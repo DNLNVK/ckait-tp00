@@ -1,28 +1,65 @@
 /* Offline adaptive study planner. No external AI or network required. */
 const AD_DAY=86400000,AD_INTERVALS=[1,3,7,14,30,60];
+const AD_CONTENT_REVISION='ckait-ps-2026-11-25-a-v48';
+let adSyncedState=null,adSyncedBank=null,adSyncedReview=null;
+let adSignatureBank=null,adSignatureReview=null;
+const adSignatureCache=new Map();
+function adReady(){return typeof dataStatus!=='undefined'&&dataStatus==='ready'&&Array.isArray(bank)&&bank.length>0&&reviewedQuestions&&typeof reviewedQuestions==='object'}
+function adSignature(id){
+ if(!adReady())return null;
+ if(adSignatureBank!==bank||adSignatureReview!==reviewedQuestions){adSignatureCache.clear();adSignatureBank=bank;adSignatureReview=reviewedQuestions;}
+ if(adSignatureCache.has(id))return adSignatureCache.get(id);
+ const c=bank.find(x=>x.id===id),r=reviewedQuestions[id];if(!c||!r||r.kind==='reference')return null;
+ const assessment=x=>[x.q,x.a[x.correct],[...x.a].sort(),x.why];
+ const teaching=lectureData.filter(l=>l.blocks.some(b=>b.ids.includes(id))||l.exam.some(e=>e.id===id)).map(l=>[
+  l.code,l.blocks.filter(b=>b.ids.includes(id)).map(b=>[b.title,b.intro,b.paragraphs,b.example,b.key,assessment(b.check),b.table? [b.table.headers,b.table.rows,b.table.caption]:null,b.figure||null,b.figureCaption||null]),l.exam.filter(e=>e.id===id).map(assessment)
+ ]);
+ const f=flashcardContent(c,r),n=legalReviewNotes[id];
+ // This non-security signature detects changed study material. Review evidence
+ // uses its separate SHA-256 audit; citation dates/URLs do not reset learning.
+ const material=JSON.stringify(['study-content-v1',r.q||c.q,r.options[0],[...r.options].sort(),f.front,f.back,teaching,n?[n.status,n.exam,n.law,n.note]:null]);
+ let first=2166136261,second=5381;for(let i=0;i<material.length;i++){const code=material.charCodeAt(i);first=Math.imul(first^code,16777619)>>>0;second=(Math.imul(second,33)^code)>>>0;}
+ const signature=first.toString(16).padStart(8,'0')+second.toString(16).padStart(8,'0');adSignatureCache.set(id,signature);return signature;
+}
+function adHistorySnapshot(deck){const contentSignatures={};for(const c of deck){const signature=adSignature(c.id);if(signature)contentSignatures[c.id]=signature;}return {contentRevision:AD_CONTENT_REVISION,contentSignatures}}
+function adHistoryCurrent(h,id){return adReady()&&h.contentRevision===AD_CONTENT_REVISION&&!!h.contentSignatures?.[id]&&h.contentSignatures[id]===adSignature(id)}
+function adHistoryIsCurrent(h){return Array.isArray(h.ids)&&h.ids.length>0&&h.ids.every(id=>h.skipped?.includes(id)||adHistoryCurrent(h,id))&&h.contentRevision===AD_CONTENT_REVISION}
 function adDate(t=Date.now()){let x=new Date(t);return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')}
 function adNew(){return {version:1,minutes:30,target:'',items:{},days:{}}}
 function adDay(a,t){return a.days[adDate(t)]??={answers:0,correct:0,chapters:0}}
 function adApply(a,id,right,t=Date.now()){
  if(!/^[A-Z]+\d+$/.test(id)||!Number.isFinite(t))return;
- let s=a.items[id]??={right:0,wrong:0,streak:0,due:0,last:0};if(t<s.last)return;
+ const signature=adSignature(id);if(!signature)return;
+ if(a.items[id]?.contentSignature!==signature)delete a.items[id];
+ let s=a.items[id]??={right:0,wrong:0,streak:0,due:0,last:0,contentSignature:signature};if(t<s.last)return;
  s[right?'right':'wrong']++;if(!right){s.streak=0;s.due=t}else if(!s.streak||t>=s.due){s.streak++;s.due=t+AD_INTERVALS[Math.min(s.streak-1,AD_INTERVALS.length-1)]*AD_DAY} s.last=t;
  let day=adDay(a,t);day.answers++;if(right)day.correct++;
 }
-function adLegalRevision(a){
- if(a.legalRevision!=='2026-12-02'){
-  for(let id of ['A87','A91'])if(a.items[id]){a.items[id].streak=0;a.items[id].due=Date.now();}
-  a.legalRevision='2026-12-02';save();
- }return a;
-}
 function adState(){
- if(profile.adaptive?.version===1&&profile.adaptive.items&&profile.adaptive.days)return adLegalRevision(profile.adaptive);
- let a=adNew(),events=[];
- for(let h of profile.history||[]){if(h.revision!==2||!Array.isArray(h.ids)||!Array.isArray(h.wrong))continue;let t=Date.parse(h.date);for(let id of new Set(h.ids))if(!h.skipped?.includes(id))events.push({id,right:!h.wrong.includes(id),t})}
- // Older chapter results identify errors, not the exact deck/version. Do not invent correct answers.
- for(let h of profile.lectureResults||[]){let t=Date.parse(h.date);for(let e of h.errors||[])if(e.id)events.push({id:e.id,right:false,t})}
- events.sort((x,y)=>x.t-y.t);for(let e of events)adApply(a,e.id,e.right,e.t);
- profile.adaptive=a;return adLegalRevision(a);
+ let a=profile.adaptive;
+ if(a?.version!==1||!a.items||!a.days){a=adNew();profile.adaptive=a;}
+ // Do not infer the meaning of historical IDs, or mutate progress while data
+ // is still loading. Reindexed editions cannot safely replay old score lists.
+ if(!adReady())return a;
+ if(adSyncedState===a&&adSyncedBank===bank&&adSyncedReview===reviewedQuestions)return a;
+ let reset=0,concepts=0,changed=false;
+ if(a.contentRevision!==AD_CONTENT_REVISION){
+  reset=Object.keys(a.items).length;concepts=Object.keys(profile.lectureConcepts||{}).length;
+  a.items={};profile.lectureConcepts={};a.contentRevision=AD_CONTENT_REVISION;delete a.legalRevision;changed=true;
+  if(reset||concepts||profile.history?.length||profile.lectureResults?.length){
+   profile.contentMigration={revision:AD_CONTENT_REVISION,checked:new Date().toISOString(),resetQuestions:reset,resetConcepts:concepts};
+   if(typeof contentMigrationMessage!=='undefined')contentMigrationMessage='Učivo bylo aktualizováno a otázky přečíslovány. Historie zůstala zachována; intervaly opakování a záznamy chyb jsme zahájili pro nové znění.';
+  }
+ }else{
+  const invalid=new Set();for(const [id,item] of Object.entries(a.items)){const signature=adSignature(id);if(!signature||item.contentSignature!==signature){delete a.items[id];invalid.add(id);reset++;}}
+  if(reset){
+   for(const [i,l] of lectureData.entries())for(const [p,b] of l.blocks.entries())if(b.ids.some(id=>invalid.has(id))){const key=chapterCode(i)+':'+p;if(profile.lectureConcepts?.[key]){delete profile.lectureConcepts[key];concepts++;}}
+   profile.contentMigration={revision:AD_CONTENT_REVISION,checked:new Date().toISOString(),resetQuestions:reset,resetConcepts:concepts};changed=true;
+   if(typeof contentMigrationMessage!=='undefined')contentMigrationMessage='Aktualizované učivo změnilo '+reset+' sledovaných otázek. Jejich opakování začíná znovu; historie výsledků zůstala zachována.';
+  }
+ }
+ profile.contentRevision=AD_CONTENT_REVISION;adSyncedState=a;adSyncedBank=bank;adSyncedReview=reviewedQuestions;
+ if(changed)save();return a;
 }
 function adRecord(id,right){if(!id)return;adApply(adState(),id,right);save()}
 function adCompleteChapter(i,wasMastered){if(!wasMastered){adDay(adState(),Date.now()).chapters++;save()}}

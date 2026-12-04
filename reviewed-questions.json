@@ -1,25 +1,30 @@
 {
   "A1": {
+    "q": "Co zahrnuje záměr podle § 4 odst. 1 stavebního zákona ve znění k 4. 12. 2026?",
+    "a": "Stavbu, soubor staveb, zařízení, údržbu dokončené stavby, změnu využití území, dělení nebo scelování pozemků a stanovení ochranného pásma.",
     "options": [
-      "stavby a jejich soubory, zařízení, údržbu dokončených staveb, změny využití území a stanovení ochranných pásem",
-      "výhradně novostavba vyžadující povolení",
-      "pouze stavba a její odstranění",
-      "pouze změna využití nezastavěného území"
+      "Stavbu, soubor staveb, zařízení, údržbu dokončené stavby, změnu využití území, dělení nebo scelování pozemků a stanovení ochranného pásma.",
+      "Pouze nové stavby a jejich přístavby.",
+      "Jen změny využití území a ochranná pásma.",
+      "Pouze stavby a zařízení vyžadující kolaudaci."
     ],
     "kind": "curated",
-    "q": "Co zahrnuje záměr podle stavebního zákona?",
-    "sourceEdition": "2026-11-25",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 4 odst. 1",
+    "examExcluded": true
   },
   "A2": {
     "options": [
-      "stavební dílo, které vzniká stavební nebo montážní činností ze stavebních výrobků, materiálů nebo konstrukcí za účelem užívání na určitém místě",
+      "Stavební nebo montážní dílo ze stavebních výrobků, materiálů nebo konstrukcí určené k užívání na určitém místě. Za stavbu se považuje také výrobek plnící její funkci.",
       "jakýkoli movitý předmět bez ohledu na účel a místo užívání",
       "výhradně budova s číslem popisným",
       "pouze stavební dílo pevně spojené se zemí"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Jak stavební zákon vymezuje stavbu?",
+    "a": "Stavební nebo montážní dílo ze stavebních výrobků, materiálů nebo konstrukcí určené k užívání na určitém místě. Za stavbu se považuje také výrobek plnící její funkci.",
+    "src": "§ 5 odst. 1"
   },
   "A3": {
     "options": [
@@ -27,7 +32,9 @@
       "Ne"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Považuje se za stavbu také výrobek plnící funkci stavby?",
+    "a": "Ano"
   },
   "A4": {
     "options": [
@@ -35,7 +42,9 @@
       "Ano"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Musí být stavba pevně spojena se zemí?",
+    "a": "Ne"
   },
   "A5": {
     "options": [
@@ -45,7 +54,9 @@
       "veřejné, soukromé, povolované a kolaudované"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Na které čtyři kategorie dělí stavební zákon stavby?",
+    "a": "drobné, jednoduché, vyhrazené a ostatní"
   },
   "A6": {
     "options": [
@@ -55,7 +66,9 @@
       "stavba s dobou užívání omezenou pouze rozhodnutím vlastníka"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Jak stavební zákon vymezuje dočasnou stavbu?",
+    "a": "stavba, u které stavební úřad předem omezí dobu jejího trvání"
   },
   "A7": {
     "options": [
@@ -63,48 +76,68 @@
       "Ne"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Používá-li stavební zákon pojem stavba, rozumí tím podle okolností také její část nebo změna dokončené stavby?",
+    "a": "Ano"
   },
   "A8": {
     "options": [
-      "související stavby v jednom či více navazujících záměrech nebo etapách, spojené územím nebo účelem",
+      "vzájemně související stavby, jimiž se v rámci jednoho záměru, více souvisejících záměrů anebo v etapách uskutečňuje výstavba na souvislém území nebo za společným účelem",
       "jakékoli stavby stejného vlastníka bez vzájemné souvislosti",
       "všechny stavby evidované v jednom katastrálním území",
       "výhradně stavební objekty propojené nosnou konstrukcí"
     ],
     "kind": "curated",
     "sourceEdition": "2026-11-25",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Podle znění od 1. 1. 2027 – Co se podle stavebního zákona rozumí souborem staveb?",
+    "a": "vzájemně související stavby, jimiž se v rámci jednoho záměru, více souvisejících záměrů anebo v etapách uskutečňuje výstavba na souvislém území nebo za společným účelem",
+    "examExcluded": true,
+    "practiceExcluded": false
   },
   "A9": {
     "options": [
-      "stavba rozhodná pro účel výstavby, druh stavby a příslušnost stavebního úřadu celého souboru",
+      "stavba, která určuje účel výstavby, druh stavby a příslušnost stavebního úřadu k celému souboru staveb",
       "stavba s největší zastavěnou plochou",
       "stavba dokončená jako první",
       "stavba s nejvyšší pořizovací cenou"
     ],
     "kind": "curated",
     "sourceEdition": "2026-11-25",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Podle znění od 1. 1. 2027 – Co je hlavní stavba v souboru staveb?",
+    "a": "stavba, která určuje účel výstavby, druh stavby a příslušnost stavebního úřadu k celému souboru staveb",
+    "examExcluded": true,
+    "practiceExcluded": false
   },
   "A10": {
     "options": [
-      "Ano",
-      "Ne"
+      "Podle příslušnosti k povolení hlavní stavby souboru.",
+      "Podle nejdražší stavby.",
+      "Podle stavby dokončené jako první.",
+      "Podle sídla stavebního podnikatele."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Podle které stavby se podle obecného pravidla § 37 odst. 3 určuje příslušnost k povolení souboru staveb?",
+    "a": "Podle příslušnosti k povolení hlavní stavby souboru.",
+    "src": "§ 37 odst. 3 a § 34a odst. 2",
+    "examExcluded": true
   },
   "A11": {
     "options": [
-      "Ne, patří sem i změna účelu užívání, změna trvání dočasné stavby, její přeměna na trvalou nebo zákonem určená změna činnosti",
+      "ne, změnou dokončené stavby se rozumí také změna účelu užívání stavby, změna doby trvání dočasné stavby, změna dočasné stavby na stavbu trvalou nebo zákonem vymezená změna činnosti",
       "Ano, změna v užívání mezi změny dokončené stavby nepatří.",
       "Ano, pokud stavba již byla kolaudována.",
       "Ne, zahrnuje také každou běžnou údržbu."
     ],
     "kind": "curated",
     "sourceEdition": "2026-11-25",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Podle znění od 1. 1. 2027 – Rozumí se změnou dokončené stavby pouze nástavba, přístavba a stavební úprava?",
+    "a": "ne, změnou dokončené stavby se rozumí také změna účelu užívání stavby, změna doby trvání dočasné stavby, změna dočasné stavby na stavbu trvalou nebo zákonem vymezená změna činnosti",
+    "examExcluded": true,
+    "practiceExcluded": false
   },
   "A12": {
     "q": "Může stavební úprava změnit vnější výškové ohraničení stavby?",
@@ -124,7 +157,9 @@
       "Ne"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Rozumí se staveništěm také místo, na kterém se stavba odstraňuje?",
+    "a": "Ano"
   },
   "A14": {
     "options": [
@@ -134,18 +169,24 @@
       "pozemek, který je vždy totožný s jednou parcelou"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Co se podle stavebního zákona rozumí stavebním pozemkem?",
+    "a": "pozemek, jeho část nebo soubor pozemků vymezený a určený k zastavění"
   },
   "A15": {
     "options": [
-      "rozhraní uličního prostranství a bloků",
+      "hranice mezi uličním prostranstvím a bloky",
       "hranice mezi stavbou a nezastavěnou částí pozemku",
       "osa pozemní komunikace",
       "hranice zastavěného území obce"
     ],
     "kind": "curated",
     "sourceEdition": "2026-11-25",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Podle znění od 1. 1. 2027 – Jak stavební zákon definuje uliční čáru?",
+    "a": "hranice mezi uličním prostranstvím a bloky",
+    "examExcluded": true,
+    "practiceExcluded": false
   },
   "A16": {
     "options": [
@@ -155,17 +196,23 @@
       "hranice katastrálního území"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Jak stavební zákon definuje stavební čáru?",
+    "a": "rozhraní mezi stavbou a nezastavěnou částí pozemku, která určuje polohu hrany stavby ve výši rostlého nebo upraveného terénu",
+    "src": "§ 12 písm. n) do 31. 12. 2026 a písm. p) od 1. 1. 2027"
   },
   "A17": {
+    "q": "Co stavební zákon označuje jako stavební proluku?",
+    "a": "nezastavěný prostor ve stávající souvislé zástavbě, včetně nezastavěného nároží, který je určen k zastavění",
     "options": [
       "nezastavěný prostor ve stávající souvislé zástavbě, včetně nezastavěného nároží, který je určen k zastavění",
-      "každý nezastavěný pozemek mimo souvislou zástavbu",
-      "mezera mezi stavbami určená výhradně k zachování zeleně",
-      "prostor uvnitř již dokončené stavby"
+      "Jakýkoli nezastavěný pozemek mimo souvislou zástavbu.",
+      "Pouze mezera mezi dvěma stavbami, nikdy nezastavěné nároží.",
+      "Každý nezastavěný pozemek v obci bez ohledu na jeho určení."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 12 písm. o) do 31. 12. 2026 a písm. q) od 1. 1. 2027"
   },
   "A18": {
     "options": [
@@ -175,7 +222,10 @@
       "Ano, pokud je evidována v katastru."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Může být budova stavebně otevřená (např. přístřešek)?",
+    "a": "ne, budova musí být navenek převážně uzavřená obvodovými stěnami a střešní konstrukcí.",
+    "src": "§ 13 písm. a)"
   },
   "A19": {
     "options": [
@@ -185,7 +235,9 @@
       "Ne, rodinný dům třetí nadzemní podlaží mít nikdy nemůže."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Je rodinným domem stavba pro bydlení, která obsahuje i třetí nadzemní podlaží?",
+    "a": "Ano, pokud je třetí nadzemní podlaží ustoupené od vnějšího líce obvodové stěny budovy orientované k uliční čáře alespoň o 2 metry"
   },
   "A20": {
     "options": [
@@ -195,18 +247,24 @@
       "čtyři"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Jaký je maximální počet samostatných bytů v rodinném domě?",
+    "a": "tři"
   },
   "A21": {
     "options": [
-      "podmínky umožňující osobám s pohybovým, zrakovým či sluchovým postižením bezpečně a samostatně využívat stavby a pozemky podle jejich účelu",
+      "vytváření podmínek pro samostatné a bezpečné využití pozemků a staveb podle jejich potřeby a účelu osobami s pohybovým, zrakovým nebo sluchovým postižením s cílem zajištění jejich bezpečnosti a nezbytného bezbariérového užívání",
       "zajištění příjezdu vozidel bez ohledu na potřeby osob",
       "pouze možnost vstupu do veřejných budov",
       "výhradně přizpůsobení stavby osobám na vozíku bez zohlednění dalších skupin"
     ],
     "kind": "curated",
     "sourceEdition": "2026-11-25",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Podle znění od 1. 1. 2027 – Jak stavební zákon vymezuje přístupnost?",
+    "a": "vytváření podmínek pro samostatné a bezpečné využití pozemků a staveb podle jejich potřeby a účelu osobami s pohybovým, zrakovým nebo sluchovým postižením s cílem zajištění jejich bezpečnosti a nezbytného bezbariérového užívání",
+    "examExcluded": true,
+    "practiceExcluded": false
   },
   "A22": {
     "options": [
@@ -216,7 +274,10 @@
       "16 m²"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Jaká je obecná nejmenší podlahová plocha obytné místnosti v bytě s několika obytnými místnostmi, pokud nejde o kuchyň?",
+    "a": "8 m2",
+    "src": "§ 13 písm. l)"
   },
   "A23": {
     "options": [
@@ -226,27 +287,37 @@
       "20 m²"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Jaká je nejmenší možná podlahová plocha obytné místnosti v případě, že byt tvoří pouze jedna obytná místnost?",
+    "a": "16 m2"
   },
   "A24": {
+    "q": "Podle znění od 1. 1. 2027 – Zahrnuje definice přístupnosti výslovně také osobu doprovázející dítě v kočárku nebo dítě do 3 let?",
+    "a": "ne",
     "options": [
-      "Ne",
-      "Ano"
+      "ne",
+      "Ano, v obou případech výslovně.",
+      "Ano, výslovně však jen u dítěte do tří let.",
+      "Ano, výslovně však jen u osoby doprovázející dítě v kočárku."
     ],
     "kind": "curated",
-    "q": "Uvádí zákonná definice přístupnosti výslovně doprovod dítěte v kočárku nebo dítěte do tří let?",
-    "sourceEdition": "2026-11-25",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "examExcluded": true,
+    "practiceExcluded": false
   },
   "A25": {
+    "q": "Podle znění od 1. 1. 2027 – Započítávají se plochy balkonů a arkýřů do zastavěné plochy stavby?",
+    "a": "ne",
     "options": [
-      "Ne",
-      "Ano"
+      "ne",
+      "Ano, všechny bez ohledu na jejich konstrukci.",
+      "Ano, vždy pouze balkony.",
+      "Ano, vždy pouze arkýře."
     ],
     "kind": "curated",
-    "q": "Zahrnuje zastavěná plocha stavby plochy balkonů a arkýřů?",
-    "sourceEdition": "2026-11-25",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "examExcluded": true,
+    "practiceExcluded": false
   },
   "A26": {
     "options": [
@@ -254,7 +325,9 @@
       "Ne"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Rozumí se stavebníkem též osoba, která pro sebe žádá vydání povolení odstranění stavby nebo stavbu odstraňuje?",
+    "a": "Ano"
   },
   "A27": {
     "options": [
@@ -264,7 +337,9 @@
       "pouze stavební podnikatel, i při svépomocné výstavbě"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Kdo je podle stavebního zákona zhotovitelem?",
+    "a": "stavební podnikatel a v případě svépomocné formy výstavby se zhotovitelem rozumí stavebník"
   },
   "A28": {
     "options": [
@@ -274,18 +349,24 @@
       "kontrola plnění smlouvy investorem bez ohledu na způsob výstavby"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Co je stavební dozor?",
+    "a": "odborný dozor nad prováděním nebo odstraňováním stavby, zařízení anebo terénní úpravy svépomocí"
   },
   "A29": {
     "options": [
-      "Ne, postačí VŠ vzdělání stavebního či architektonického směru nebo stavební SŠ s maturitou a nejméně pěti lety praxe při provádění staveb",
+      "ne, postačí fyzická osoba s vysokoškolským vzděláním stavebního nebo architektonického směru nebo se středním vzděláním stavebního směru s maturitní zkouškou a alespoň 5 lety praxe při provádění staveb",
       "Ano, vždy.",
       "Ne, postačí jakékoli základní vzdělání bez praxe.",
       "Ne, postačí živnostenské oprávnění bez odborného vzdělání."
     ],
     "kind": "curated",
     "sourceEdition": "2026-11-25",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Podle znění od 1. 1. 2027 – Musí stavební dozor vykonávat autorizovaná osoba?",
+    "a": "ne, postačí fyzická osoba s vysokoškolským vzděláním stavebního nebo architektonického směru nebo se středním vzděláním stavebního směru s maturitní zkouškou a alespoň 5 lety praxe při provádění staveb",
+    "examExcluded": true,
+    "practiceExcluded": false
   },
   "A30": {
     "options": [
@@ -295,7 +376,10 @@
       "Ano, pokud nástavba nepřesáhne jedno podlaží."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Může při provádění nástavby rodinného domu být zajištěn pouze stavební dozor?",
+    "a": "Ne, u všech staveb pro bydlení včetně jejich změn musí být vždy zajištěn stavbyvedoucí.",
+    "src": "§ 159 odst. 1 a 2"
   },
   "A31": {
     "options": [
@@ -305,7 +389,9 @@
       "osoba pověřená výhradně kontrolou nákladů stavebníka"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Kdo je podle stavebního zákona stavbyvedoucím?",
+    "a": "fyzická osoba oprávněná podle autorizačního zákona k odbornému vedení provádění nebo odstraňování stavby"
   },
   "A32": {
     "options": [
@@ -315,7 +401,9 @@
       "jakýkoli vlastník stavby"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Kdo je podle stavebního zákona projektantem?",
+    "a": "fyzická osoba oprávněná podle autorizačního zákona ke zpracování územně plánovací dokumentace, územní studie a projektové dokumentace"
   },
   "A33": {
     "options": [
@@ -325,7 +413,9 @@
       "osoba, která pouze financuje stavbu"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Kdo je podle stavebního zákona stavebním podnikatelem?",
+    "a": "osoba oprávněná k provádění stavebních nebo montážních prací jako předmětu své činnosti podle živnostenského zákona"
   },
   "A34": {
     "options": [
@@ -335,31 +425,35 @@
       "výhradně kontrola bezpečnosti práce bez vazby na dokumentaci"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Co je dozor projektanta?",
+    "a": "průběžný odborný dozor nad souladem realizace dokumentace pro provádění záměru s dokumentací o povolení záměru a nad prováděním záměru v souladu s dokumentací pro provedení záměru"
   },
   "A35": {
+    "q": "Která územně plánovací dokumentace je nadřazená regulačnímu plánu?",
+    "a": "územní plán, zásady územního rozvoje a územní rozvojový plán",
     "options": [
-      "územní plán, zásady územního rozvoje i územní rozvojový plán",
-      "územní rozvojový plán",
-      "zásady územního rozvoje",
-      "územní studie"
+      "územní plán, zásady územního rozvoje a územní rozvojový plán",
+      "Pouze územní plán.",
+      "Územní studie a územní plán.",
+      "Pouze zásady územního rozvoje."
     ],
     "kind": "curated",
-    "q": "Které druhy ÚPD jsou nadřazené regulačnímu plánu?",
-    "sourceEdition": "2026-11-25",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 12 písm. p) bod 1 do 31. 12. 2026 a písm. r) bod 1 od 1. 1. 2027"
   },
   "A36": {
+    "q": "Která územně plánovací dokumentace je nadřazená územnímu plánu?",
+    "a": "zásady územního rozvoje a územní rozvojový plán",
     "options": [
       "zásady územního rozvoje a územní rozvojový plán",
-      "regulační plán",
-      "územní studie",
-      "pasport stavby"
+      "Regulační plán a územní studie.",
+      "Pouze regulační plán.",
+      "Výhradně zásady územního rozvoje."
     ],
     "kind": "curated",
-    "q": "Které druhy ÚPD jsou nadřazené územnímu plánu?",
-    "sourceEdition": "2026-11-25",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 12 písm. p) bod 2 do 31. 12. 2026 a písm. r) bod 2 od 1. 1. 2027"
   },
   "A37": {
     "options": [
@@ -369,7 +463,9 @@
       "pouze územní rozvojový plán a pasport stavby"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Co patří mezi územně plánovací dokumentaci?",
+    "a": "územní rozvojový plán, zásady územního rozvoje, územní plán a regulační plán"
   },
   "A38": {
     "options": [
@@ -381,7 +477,9 @@
     "kind": "curated",
     "q": "K čemu slouží územní opatření o stavební uzávěře?",
     "sourceEdition": "2026-11-25",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "a": "omezit či zakázat nezbytný rozsah výstavby ohrožující budoucí využití území podle připravované ÚPD nebo jiného rozhodnutí či opatření o jeho využití",
+    "src": "§ 123 odst. 1"
   },
   "A39": {
     "options": [
@@ -391,7 +489,9 @@
       "výhradně stanovení ceny za projektovou dokumentaci"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Co je obsahem plánovací smlouvy?",
+    "a": "vzájemná povinnost stran poskytnout si součinnost při uskutečnění ve smlouvě uvedeného záměru a postupovat při jeho uskutečňování ujednaným způsobem"
   },
   "A40": {
     "options": [
@@ -401,43 +501,52 @@
       "pouze požadavky na vymezování pozemků"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Které skupiny požadavků zahrnují požadavky na výstavbu?",
+    "a": "požadavky na vymezování pozemků, požadavky na umisťování staveb a technické požadavky na stavby",
+    "src": "§ 137 odst. 1"
   },
   "A41": {
+    "q": "Podle znění od 1. 1. 2027 – Musí se požadavky na výstavbu v celém rozsahu uplatnit také na změny dokončených staveb?",
+    "a": "nemusí; v zákonem vymezeném rozsahu se neuplatní zejména tehdy, pokud je vylučují závažné územně technické nebo stavebně technické důvody, jiný veřejný zájem nebo jsou zjevně ekonomicky nepřiměřené vůči přínosům",
     "options": [
-      "Ne; zákonné výjimky zahrnují závažné technické důvody, jiný veřejný zájem nebo zjevnou ekonomickou nepřiměřenost přínosům.",
-      "Ano, vždy bez výjimky.",
-      "Ne, nikdy se na změny neuplatňují.",
-      "Uplatní se výhradně na změny stavby ve vlastnictví státu."
+      "nemusí; v zákonem vymezeném rozsahu se neuplatní zejména tehdy, pokud je vylučují závažné územně technické nebo stavebně technické důvody, jiný veřejný zájem nebo jsou zjevně ekonomicky nepřiměřené vůči přínosům",
+      "Ano, zákon pro změny dokončených staveb žádné omezení nepřipouští.",
+      "Ne, požadavky na výstavbu se na takové změny nikdy nevztahují.",
+      "O neuplatnění požadavků rozhoduje výhradně zhotovitel."
     ],
     "kind": "curated",
-    "q": "Musí se požadavky na výstavbu uplatnit v celém rozsahu také na změny dokončených staveb?",
-    "sourceEdition": "2026-11-25",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "examExcluded": true,
+    "practiceExcluded": false
   },
   "A42": {
+    "q": "Podle znění od 1. 1. 2027 – Lze povolit výjimku z požadavků na výstavbu?",
+    "a": "ano, pokud se tím neohrozí bezpečnost, ochrana zdraví nebo života osob či zvířat, životní prostředí, sousední pozemky nebo stavby a řešením bude dosaženo účelu sledovaného požadavkem",
     "options": [
-      "Ano, při zachování účelu požadavku a bez ohrožení bezpečnosti, zdraví, života osob či zvířat, prostředí a sousedních nemovitostí.",
-      "Ano, z libovolného požadavku bez zákonného omezení.",
-      "Ne, výjimky nelze povolit nikdy.",
-      "Ano, pokud s výjimkou souhlasí pouze stavebník."
+      "ano, pokud se tím neohrozí bezpečnost, ochrana zdraví nebo života osob či zvířat, životní prostředí, sousední pozemky nebo stavby a řešením bude dosaženo účelu sledovaného požadavkem",
+      "Ano, vždy stačí souhlas stavebníka.",
+      "Ano, bez ohledu na účel požadavku, pokud souhlasí sousedé.",
+      "Ne, zákon možnost výjimky neupravuje."
     ],
     "kind": "curated",
-    "q": "Lze povolit výjimky z požadavků na výstavbu?",
-    "sourceEdition": "2026-11-25",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "examExcluded": true,
+    "practiceExcluded": false
   },
   "A43": {
+    "q": "Podle znění od 1. 1. 2027 – Které územní samosprávné celky mohou vydat nařízení, kterým stanoví podrobné požadavky na výstavbu odlišně od celostátního předpisu?",
+    "a": "hlavní město Praha a obce, ve kterých je sídlo kraje (krajská města)",
     "options": [
-      "Praha a krajská města",
-      "všechny obce",
-      "všechny kraje",
-      "pouze hlavní město Praha"
+      "hlavní město Praha a obce, ve kterých je sídlo kraje (krajská města)",
+      "Pouze hlavní město Praha.",
+      "Všechny obce bez omezení.",
+      "Výhradně kraje jako územní samosprávné celky."
     ],
     "kind": "curated",
-    "q": "Které územní samosprávné celky mohou vydat nařízení, v němž stanoví podrobné požadavky na výstavbu pro své území odlišně od celostátní vyhlášky?",
-    "sourceEdition": "2026-11-25",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "examExcluded": true,
+    "practiceExcluded": false
   },
   "A44": {
     "options": [
@@ -447,19 +556,25 @@
       "musí být shodné u všech kategorií staveb"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Jaký je základní požadavek na vzájemné odstupy staveb?",
+    "a": "musí umožňovat údržbu staveb",
+    "src": "§ 144 odst. 2"
   },
   "A45": {
     "options": [
-      "Ne; mimo stavební pozemek lze umístit jen parkovací stavby, zařízení staveniště a napojení na infrastrukturu a komunikace.",
+      "ne, mimo stavební pozemek lze umístit jen stavby pro parkování, zařízení staveniště a připojení staveb na sítě technické infrastruktury a pozemní komunikace",
       "Ano, pokud je stavebník vlastníkem sousedního pozemku.",
       "Ano, pokud dům nepřesahuje dvě podlaží.",
       "Ano, pokud se jedná o jednoduchou stavbu."
     ],
     "kind": "curated",
-    "q": "Lze mimo stavební pozemek umístit i stavbu rodinného domu?",
+    "q": "Podle znění od 1. 1. 2027 – Lze mimo stavební pozemek umístit i stavbu rodinného domu?",
     "sourceEdition": "2026-11-25",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "a": "ne, mimo stavební pozemek lze umístit jen stavby pro parkování, zařízení staveniště a připojení staveb na sítě technické infrastruktury a pozemní komunikace",
+    "examExcluded": true,
+    "practiceExcluded": false
   },
   "A46": {
     "options": [
@@ -467,7 +582,10 @@
       "Ne"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Patří mezi základní požadavky na stavby také přístupnost při užívání?",
+    "a": "Ano",
+    "src": "§ 145 odst. 1 písm. e)"
   },
   "A47": {
     "options": [
@@ -475,7 +593,9 @@
       "Ne"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Patří mezi vybrané činnosti ověřování výsledků zeměměřických činností ve výstavbě a výkon dozoru projektanta?",
+    "a": "Ano"
   },
   "A48": {
     "options": [
@@ -483,19 +603,24 @@
       "Ne"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Musí být územní studie vždy zpracována projektantem?",
+    "a": "Ano"
   },
   "A49": {
     "options": [
-      "Ano, kromě jednoduchých staveb pro bydlení a rodinnou rekreaci a vodních děl; stavební nebo architektonické VŠ vzdělání, případně stavební maturita v oboru pozemních staveb a pět let praxe v projektování.",
+      "ano, s výjimkou jednoduchých staveb pro bydlení a rodinnou rekreaci a vodních děl; osoba musí mít vysokoškolské vzdělání stavebního nebo architektonického směru, nebo střední vzdělání stavebního směru pro pozemní stavby s maturitní zkouškou, a alespoň 5 let praxe v projektování staveb",
       "Ne, každou dokumentaci musí zpracovat výhradně projektant.",
       "Ano, postačí libovolné vzdělání bez praxe.",
       "Ano, postačí vlastnictví pozemku."
     ],
     "kind": "curated",
-    "q": "Může dokumentaci některých jednoduchých staveb zpracovat jiná osoba než projektant?",
+    "q": "Podle znění od 1. 1. 2027 – Může dokumentaci některých jednoduchých staveb zpracovat jiná osoba než projektant?",
     "sourceEdition": "2026-11-25",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "a": "ano, s výjimkou jednoduchých staveb pro bydlení a rodinnou rekreaci a vodních děl; osoba musí mít vysokoškolské vzdělání stavebního nebo architektonického směru, nebo střední vzdělání stavebního směru pro pozemní stavby s maturitní zkouškou, a alespoň 5 let praxe v projektování staveb",
+    "examExcluded": true,
+    "practiceExcluded": false
   },
   "A50": {
     "options": [
@@ -505,7 +630,9 @@
       "Ano, ale pouze u drobných staveb."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Je vybranou činností ve výstavbě také zpracování dokumentace pro odstranění stavby?",
+    "a": "Ano, s výjimkou zpracování dokumentace pro odstranění některých jednoduchých staveb"
   },
   "A51": {
     "options": [
@@ -515,7 +642,9 @@
       "Ano, pokud je technický dozor vykonáván za úplatu."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Je výkon technického dozoru stavebníka vybranou činností?",
+    "a": "Ne, stavební zákon výkon technického dozoru stavebníka mezi vybrané činnosti nezařazuje"
   },
   "A52": {
     "options": [
@@ -523,19 +652,24 @@
       "Ne"
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Patří mezi vybrané činnosti odborné vedení provádění stavby, její změny a odborné vedení odstraňování stavby?",
+    "a": "Ano"
   },
   "A53": {
     "options": [
-      "Ne, vymezené drobné a jednoduché stavby lze provádět svépomocí s výjimkami zejména pro jednoduché bytové domy, stavby OZE a vodní díla.",
+      "Ne. Stavebník může za zákonných podmínek provádět a odstraňovat vymezené drobné a jednoduché stavby svépomocí. Výjimky pro provádění a odstraňování se liší.",
       "Ano, bez výjimky.",
       "Ne, svépomocí lze provádět libovolnou stavbu.",
       "Ne, svépomoc je vyhrazena pouze vyhrazeným stavbám."
     ],
     "kind": "curated",
-    "q": "Může stavby, zařízení a terénní úpravy provádět a odstraňovat pouze stavební podnikatel?",
+    "q": "Podle znění od 1. 1. 2027 – Může stavby, zařízení a terénní úpravy provádět a odstraňovat pouze stavební podnikatel?",
     "sourceEdition": "2026-11-25",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "a": "Ne. Stavebník může za zákonných podmínek provádět a odstraňovat vymezené drobné a jednoduché stavby svépomocí. Výjimky pro provádění a odstraňování se liší.",
+    "examExcluded": true,
+    "practiceExcluded": false
   },
   "A54": {
     "options": [
@@ -545,19 +679,24 @@
       "Ne, pokud se stavba nefinancuje z veřejných prostředků."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "q": "Má stavební podnikatel povinnost zajistit odborné vedení provádění nebo odstraňování stavby stavbyvedoucím?",
+    "a": "Ano, tuto povinnost má"
   },
   "A55": {
     "options": [
-      "Ne; povinnost se týká jednoduchých bytových domů podle přílohy 2 odst. 1 písm. b), vyhrazených a ostatních staveb.",
+      "ne, dokumentace pro provádění stavby je povinná u jednoduchých bytových domů uvedených v příloze č. 2 odst. 1 písm. b), u vyhrazených staveb a u ostatních staveb",
       "Ano, bez jakékoli výjimky.",
       "Ne, dokumentace pro provádění není povinná u žádné stavby.",
       "Ne, tuto dokumentaci je nutné zajistit až po dokončení."
     ],
     "kind": "curated",
-    "q": "Je stavebník povinen před zahájením každé stavby, která podléhá povolení, zajistit vypracování dokumentace pro provádění stavby?",
+    "q": "Podle znění od 1. 1. 2027 – Je stavebník povinen před zahájením každé stavby, která podléhá povolení, zajistit vypracování dokumentace pro provádění stavby?",
     "sourceEdition": "2026-11-25",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "a": "ne, dokumentace pro provádění stavby je povinná u jednoduchých bytových domů uvedených v příloze č. 2 odst. 1 písm. b), u vyhrazených staveb a u ostatních staveb",
+    "examExcluded": true,
+    "practiceExcluded": false
   },
   "A56": {
     "q": "U kterých staveb musí stavebník podle § 161 odst. 3 vždy zajistit dozor projektanta?",
@@ -567,23 +706,32 @@
       "výhradně u jednoduchých garáží",
       "pouze u staveb, které nevyžadují povolení"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "a": "U vyhrazených staveb",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 161 odst. 2 a 3"
   },
   "A57": {
+    "q": "Kdo musí zajistit, aby byla na stavbě nebo staveništi k dispozici ověřená dokumentace pro povolení stavby a dokumentace pro provádění stavby, je-li povinná?",
+    "a": "stavebník",
     "options": [
       "stavebník",
-      "stavební úřad",
-      "katastrální úřad",
-      "vlastník sousedního pozemku"
+      "Pouze stavbyvedoucí.",
+      "Pouze projektant.",
+      "Stavební úřad."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "A58": {
     "options": [
       "Ano",
       "Ne"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Je projektant při zpracování projektové dokumentace povinen jednat v součinnosti s dotčenými orgány a se stavebním úřadem?",
+    "a": "Ano",
+    "sourceCompared": "2026-11-25"
   },
   "A59": {
     "options": [
@@ -592,7 +740,10 @@
       "zhotovitel stavebních prací bez účasti na návrhu",
       "dodavatel stavebních výrobků"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Kdo je odpovědný při návrhu stavby za splnění požadavků na výstavbu?",
+    "a": "projektant",
+    "sourceCompared": "2026-11-25"
   },
   "A60": {
     "options": [
@@ -601,16 +752,23 @@
       "odpovídá, pokud stavba ještě nebyla kolaudována",
       "odpovídá automaticky u každé stavby pro bydlení"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Odpovídá projektant za odchylky od projektové dokumentace, ke kterým došlo při provádění stavby a které neschválil?",
+    "a": "neodpovídá",
+    "sourceCompared": "2026-11-25"
   },
   "A61": {
     "options": [
-      "Ne, stavbyvedoucí musí řídit provádění stavby podle ověřené dokumentace pro povolení stavby",
+      "Ne. Řídí se rozhodnutím a příslušnou dokumentací. Při odchylce se postupuje podle stavebního zákona.",
       "Ano, libovolně bez dalšího postupu.",
       "Ano, pokud s odchylkou souhlasí pouze zhotovitel.",
       "Ano, pokud změna nezvyšuje náklady."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Může stavbyvedoucí z vlastní vůle změnit povolené provedení stavby bez posouzení zákonného postupu?",
+    "a": "Ne. Řídí se rozhodnutím a příslušnou dokumentací. Při odchylce se postupuje podle stavebního zákona.",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 164 odst. 1 písm. b) a § 224 odst. 1–3"
   },
   "A62": {
     "options": [
@@ -619,7 +777,10 @@
       "katastrální úřad",
       "stavební úřad jako organizátor provozu staveniště"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Kdo je povinen zajistit řádné uspořádání staveniště a provozu na něm a vytyčení tras technické infrastruktury na staveništi?",
+    "a": "stavbyvedoucí",
+    "sourceCompared": "2026-11-25"
   },
   "A63": {
     "options": [
@@ -628,7 +789,10 @@
       "vlastníkovi sousedního pozemku",
       "katastrálnímu úřadu"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Komu je stavbyvedoucí povinen neprodleně oznámit závady, které se nepodařilo odstranit při vedení stavby?",
+    "a": "stavebnímu úřadu",
+    "sourceCompared": "2026-11-25"
   },
   "A64": {
     "options": [
@@ -637,7 +801,10 @@
       "stavební úřad",
       "vlastník sousední stavby"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Kdo je povinen při provádění nebo odstraňování stavby vést stavební deník nebo jednoduchý záznam o stavbě?",
+    "a": "zhotovitel",
+    "sourceCompared": "2026-11-25"
   },
   "A65": {
     "options": [
@@ -646,16 +813,23 @@
       "Ano, pokud má osoba stavební živnost.",
       "Ano, pokud jde o jednoduchou stavbu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Může fyzická osoba provádět vybrané činnosti ve výstavbě bez oprávnění podle autorizačního zákona?",
+    "a": "Ne, jedná se o přestupek",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 303 odst. 1 a § 155"
   },
   "A66": {
     "options": [
-      "nemusí, povinnost vést tyto dokumenty se vztahuje pouze na provádění staveb vyžadujících povolení",
+      "U drobných staveb bez povolení se při provádění stavební deník ani jednoduchý záznam podle § 166 odst. 1 nevyžaduje.",
       "musí, bez výjimky",
       "musí, vždy formou plného stavebního deníku",
       "nemusí u žádné stavby bez ohledu na povolení"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Musí být veden stavební deník nebo jednoduchý záznam o stavbě při provádění drobných staveb?",
+    "a": "U drobných staveb bez povolení se při provádění stavební deník ani jednoduchý záznam podle § 166 odst. 1 nevyžaduje.",
+    "sourceCompared": "2026-11-25"
   },
   "A67": {
     "options": [
@@ -664,16 +838,24 @@
       "pět let od dokončení",
       "deset let od vydání povolení"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Jak dlouho je vlastník stavby povinen uchovávat ověřenou dokumentaci pro povolení stavby a dokumentaci pro provádění stavby?",
+    "a": "po celou dobu trvání stavby",
+    "sourceCompared": "2026-11-25"
   },
   "A68": {
+    "q": "Po vzniku krajských úřadů rozvoje území 1. 1. 2028 – Který správní orgán je nadřízeným správním orgánem autorizovaného inspektora?",
+    "a": "stavební úřad, který v dané věci vydal povolení záměru; nevydal-li je, úřad rozvoje území kraje, v němž má autorizovaný inspektor sídlo",
     "options": [
-      "Ministerstvo pro místní rozvoj, Ministerstvo dopravy, Ministerstvo průmyslu a obchodu, Dopravní a energetický stavební úřad, krajské stavební úřady, obecní stavební úřady a jiné stavební úřady",
-      "pouze obecní a krajské stavební úřady",
-      "pouze Ministerstvo pro místní rozvoj a katastrální úřady",
-      "pouze Ministerstvo dopravy a obecní úřady"
+      "stavební úřad, který v dané věci vydal povolení záměru; nevydal-li je, úřad rozvoje území kraje, v němž má autorizovaný inspektor sídlo",
+      "Vždy úřad kraje podle sídla autorizovaného inspektora.",
+      "Vždy obecní úřad podle místa stavby.",
+      "Vždy ČKAIT."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "examExcluded": true,
+    "practiceExcluded": false
   },
   "A69": {
     "options": [
@@ -682,16 +864,25 @@
       "Ministerstvo dopravy, Ministerstvo zemědělství a Ministerstvo školství",
       "výhradně Ministerstvo pro místní rozvoj"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Které správní orgány jsou jinými stavebními úřady?",
+    "a": "Ministerstvo obrany, Ministerstvo vnitra a Ministerstvo spravedlnosti",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 30 odst. 6 v prosinci, § 30 odst. 2 od ledna a § 35"
   },
   "A70": {
+    "q": "Podle znění od 1. 1. 2027 – Který stavební úřad je příslušný ve věcech vyhrazených staveb?",
+    "a": "Úřad rozvoje území České republiky",
     "options": [
-      "Dopravní a energetický stavební úřad",
-      "katastrální úřad",
-      "obecní živnostenský úřad",
-      "výhradně obecní stavební úřad"
+      "Úřad rozvoje území České republiky",
+      "Obecní stavební úřad.",
+      "Stavební úřad obce s rozšířenou působností.",
+      "Stavební úřad kraje bez ohledu na druh záměru."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "examExcluded": true,
+    "practiceExcluded": false
   },
   "A71": {
     "options": [
@@ -700,7 +891,10 @@
       "každý stavebník",
       "stavební podnikatel bez ohledu na kvalifikaci k projektování"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Kdo může zpracovat dokumentaci pro povolení jednoduché stavby rodinného domu?",
+    "a": "Pouze projektant",
+    "sourceCompared": "2026-11-25"
   },
   "A72": {
     "options": [
@@ -709,293 +903,616 @@
       "každý stavební podnikatel bez projektantského oprávnění",
       "osoba bez odborného vzdělání se souhlasem vlastníka"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Kdo může zpracovat dokumentaci pro povolení stavby v případě stavební úpravy kostela, který byl prohlášen za kulturní památku za předpokladu, že při stavební úpravě dojde k zásahu do nosné konstrukce stavby?",
+    "a": "Pouze projektant",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 156 odst. 1, § 157 odst. 1 písm. a) a příloha č. 1 odst. 1 písm. e)"
   },
   "A73": {
-    "q": "Je nutná dokumentace pro povolení změny dispozice bytu, pokud se nezasahuje do nosných konstrukcí, nemění se vzhled ani způsob užívání, nedojde k negativnímu ovlivnění požární bezpečnosti a stavba není kulturní památkou?",
+    "q": "Podle znění od 1. 12. 2026 – Je nutné zpracovat dokumentaci pro povolení stavby při změně dispozice bytu, pokud není ovlivněna mechanická odolnost a stabilita stavby, významně se nemění její vzhled ani účel užívání a provedení nemůže negativně ovlivnit požární bezpečnost?",
+    "a": "ne, jde o drobnou stavební úpravu, která nevyžaduje povolení",
     "options": [
-      "Ne, jedná se o drobnou stavbu, pro kterou se dokumentace nezpracovává.",
-      "Ano, vždy i při splnění uvedených podmínek.",
-      "Ano, protože každá změna dispozice bytu vyžaduje povolení.",
-      "Ano, pokud se mění poloha nenosné příčky."
+      "ne, jde o drobnou stavební úpravu, která nevyžaduje povolení",
+      "Ano, každá změna dispozice bytu podléhá povolení.",
+      "Ano, protože byt je vždy samostatný povolovaný záměr.",
+      "Ne, přestavba bytu nikdy nevyžaduje povolení."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "examExcluded": false,
+    "practiceExcluded": false
   },
   "A74": {
+    "q": "Podle znění od 1. 1. 2027 – Je u jednoduché stavby rodinného domu obecně povinná dokumentace pro provádění stavby?",
+    "a": "ne, stavební zákon ji u jednoduchého rodinného domu obecně nevyžaduje",
     "options": [
-      "Projektant i osoba, která má vysokoškolské vzdělání stavebního nebo architektonického směru anebo střední vzdělání stavebního směru s maturitní zkouškou a alespoň 3 roky praxe v projektování staveb",
-      "výhradně projektant",
-      "každá osoba bez odborného vzdělání",
-      "výhradně autorizovaný zeměměřický inženýr"
+      "ne, stavební zákon ji u jednoduchého rodinného domu obecně nevyžaduje",
+      "Ano, u každého jednoduchého rodinného domu.",
+      "Ano, pokud má rodinný dům více než jeden byt.",
+      "Ano, dokumentaci pro provádění u každého rodinného domu ověřuje stavební úřad."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "examExcluded": true,
+    "practiceExcluded": false
   },
   "A75": {
-    "options": [
-      "Ne, pro stavbu musí být zpracována dokumentace pro provádění stavby.",
-      "Ano, vždy.",
-      "Ano, pokud se jedná o svépomoc.",
-      "Ano, pokud je stavba jednoduchá."
-    ],
-    "kind": "curated"
-  },
-  "A76": {
-    "options": [
-      "Ne, dokumentace pro provádění stavby není u této stavby povinná.",
-      "Ano, u každé garáže bez výjimky.",
-      "Ano, pokud má jedno nadzemní podlaží.",
-      "Ano, protože každá jednoduchá stavba vyžaduje prováděcí dokumentaci."
-    ],
-    "kind": "curated"
-  },
-  "A77": {
     "options": [
       "Ne",
       "Ano"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Vyžaduje dokumentace pro provádění stavby schválení stavebního úřadu?",
+    "a": "Ne",
+    "sourceCompared": "2026-11-25"
   },
-  "A78": {
+  "A76": {
+    "q": "Podle znění od 1. 1. 2027 – U kterých staveb je povinná dokumentace pro provádění stavby?",
+    "a": "u jednoduchých bytových domů uvedených v příloze č. 2 odst. 1 písm. b), u vyhrazených staveb a u ostatních staveb",
     "options": [
-      "Ne, je nutné ji vyhotovit i u ostatních staveb a jednoduchých staveb pro bydlení a rodinnou rekreaci.",
-      "Ano, ostatní stavby ji nepotřebují.",
-      "Ano, jednoduché stavby ji nikdy nepotřebují.",
-      "Ne, musí být zpracována i u všech drobných staveb bez výjimky."
+      "u jednoduchých bytových domů uvedených v příloze č. 2 odst. 1 písm. b), u vyhrazených staveb a u ostatních staveb",
+      "U všech staveb vyžadujících povolení bez výjimky.",
+      "Výhradně u vyhrazených staveb.",
+      "Pouze u jednoduchých rodinných domů."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "examExcluded": true,
+    "practiceExcluded": false
   },
-  "A79": {
+  "A77": {
     "options": [
       "drobné stavby a změny využití území, u kterých tak stanoví stavební zákon",
       "všechny jednoduché stavby",
       "všechny stavby prováděné svépomocí",
       "všechny stavby na pozemku ve vlastnictví stavebníka"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Které záměry nevyžadují povolení?",
+    "a": "drobné stavby a změny využití území, u kterých tak stanoví stavební zákon",
+    "sourceCompared": "2026-11-25"
   },
-  "A80": {
+  "A78": {
+    "q": "Vyžaduje povolení změny využití území terénní úprava do 1,5 m výšky o výměře 450 m² na pozemku, který nemá společnou hranici s veřejnou pozemní komunikací nebo veřejným prostranstvím?",
+    "a": "ano, protože výměra přesahuje 300 m²",
     "options": [
-      "Ano vyžaduje, protože má větší výměru než 300 m2",
-      "Ne, výměra nemá žádný význam.",
-      "Ne, postačí výška do 1,5 m bez ohledu na výměru.",
-      "Ne, protože pozemek nehraničí s veřejnou komunikací."
+      "ano, protože výměra přesahuje 300 m²",
+      "Ne, rozhoduje výhradně výška terénní úpravy.",
+      "Ne, pokud pozemek nehraničí s komunikací, výměra nikdy nerozhoduje.",
+      "Ne, limit výměry je 500 m²."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 213 písm. a) a příloha č. 1 odst. 1 písm. j) bod 1"
   },
-  "A81": {
-    "options": [
-      "pokud je dělení nebo scelování pozemků schváleno pozemkovými úpravami",
-      "pokud jsou všichni vlastníci téže rodiny",
-      "pokud je pozemek větší než 1 000 m²",
-      "pokud dělení navrhl stavební podnikatel"
-    ],
-    "kind": "curated"
-  },
-  "A82": {
+  "A79": {
     "options": [
       "neumožňuje, rámcové povolení není povolením záměru",
       "umožňuje provést záměr bez dalšího povolení",
       "umožňuje provést všechny stavební práce po podpisu investora",
       "nahrazuje povolení záměru vždy u vyhrazených staveb"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Umožňuje rámcové povolení provedení záměru?",
+    "a": "neumožňuje, rámcové povolení není povolením záměru",
+    "sourceCompared": "2026-11-25"
   },
-  "A83": {
+  "A80": {
+    "q": "Po vzniku krajských úřadů rozvoje území 1. 1. 2028 – Který stavební úřad vydává rámcové povolení?",
+    "a": "Úřad rozvoje území České republiky pro stavby jaderného zařízení a související stavby; úřad rozvoje území kraje pro stavby v působnosti jiného stavebního úřadu včetně souvisejících staveb",
     "options": [
-      "Dopravní a energetický stavební úřad a krajské stavební úřady",
-      "výhradně obecní stavební úřady",
-      "katastrální úřady",
-      "výhradně živnostenské úřady"
+      "Úřad rozvoje území České republiky pro stavby jaderného zařízení a související stavby; úřad rozvoje území kraje pro stavby v působnosti jiného stavebního úřadu včetně souvisejících staveb",
+      "Vždy obecní stavební úřad.",
+      "Vždy úřad rozvoje území kraje.",
+      "Rámcové povolení vydává autorizovaný inspektor."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "examExcluded": true,
+    "practiceExcluded": false
   },
-  "A84": {
+  "A81": {
     "options": [
       "žádost lze podat pouze na stanoveném formuláři",
       "pouze ústním oznámením",
       "výhradně libovolným neformálním dopisem bez formuláře",
       "pouze zápisem do stavebního deníku"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Na jakém podkladu se podle § 172 odst. 2 podává žádost o povolení záměru?",
+    "a": "žádost lze podat pouze na stanoveném formuláři",
+    "sourceCompared": "2026-11-25"
   },
-  "A85": {
+  "A82": {
+    "q": "Podle znění od 1. 1. 2027 – Jaký způsob podání stanoví přímo § 172 odst. 1, je-li součástí žádosti dokumentace pro povolení záměru?",
+    "a": "Digitální úkon včetně příloh. Ustanovení výslovně vyjímá stavby v areálu jaderného zařízení a podání vůči jinému stavebnímu úřadu.",
     "options": [
-      "Ne, musí být vložena v elektronické podobě do evidence elektronických dokumentací",
-      "Ano, projektová dokumentace musí být vždy listinná.",
-      "Ano, listinná podoba je jedinou přípustnou formou.",
-      "Ano, elektronická evidence se projektové dokumentace netýká."
+      "Digitální úkon včetně příloh. Ustanovení výslovně vyjímá stavby v areálu jaderného zařízení a podání vůči jinému stavebnímu úřadu.",
+      "Výhradně listinné podání.",
+      "Vždy lze volit mezi listinnou a digitální podobou přímo podle tohoto ustanovení.",
+      "Digitální úkon včetně příloh bez výjimek."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "examExcluded": true,
+    "practiceExcluded": false
   },
-  "A86": {
+  "A83": {
+    "q": "Podle znění od 1. 12. 2026 – Musí žadatel k žádosti znovu přikládat elektronický dokument, který je již veden v evidenci stavebních postupů?",
+    "a": "nemusí, v žádosti může na tento elektronický dokument odkázat",
+    "options": [
+      "nemusí, v žádosti může na tento elektronický dokument odkázat",
+      "Ano, vždy ji musí doložit ještě v listinné podobě.",
+      "Ano, evidence nenahrazuje přílohu ani odkazem.",
+      "Ne, ale musí místo něj požádat o závazné stanovisko."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "examExcluded": false,
+    "practiceExcluded": false
+  },
+  "A84": {
     "options": [
       "žádost o výjimku z požadavků na výstavbu je součástí žádosti o povolení záměru",
       "vždy se podává samostatně až po kolaudaci",
       "vždy se podává samostatně před žádostí o povolení",
       "žádost o výjimku se nahrazuje souhlasem projektanta"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Je žádost o výjimku z požadavků na výstavbu součástí žádosti o povolení záměru nebo ji lze podat samostatně?",
+    "a": "žádost o výjimku z požadavků na výstavbu je součástí žádosti o povolení záměru",
+    "sourceCompared": "2026-11-25"
+  },
+  "A85": {
+    "q": "Jaké doby platnosti povolení stanoví obecné pravidlo § 198 odst. 1?",
+    "a": "povolení platí 2 roky, u staveb dopravní a technické infrastruktury 4 roky; stavební úřad může v odůvodněných případech stanovit dobu delší, nejvýše 7 let; bylo-li provádění záměru včas zahájeno, prodlužuje se platnost na 10 let",
+    "options": [
+      "povolení platí 2 roky, u staveb dopravní a technické infrastruktury 4 roky; stavební úřad může v odůvodněných případech stanovit dobu delší, nejvýše 7 let; bylo-li provádění záměru včas zahájeno, prodlužuje se platnost na 10 let",
+      "Vždy 2 roky bez ohledu na druh stavby a zahájení.",
+      "Vždy 7 let, u dopravní infrastruktury 10 let.",
+      "Po zahájení vždy okamžitě zaniká."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 198 odst. 1 a 3"
+  },
+  "A86": {
+    "q": "Co se ve stavebním zákoně rozumí změnou záměru před dokončením?",
+    "a": "změna záměru oproti jeho povolení nebo oproti dokumentaci pro povolení stavby ověřené stavebním úřadem",
+    "options": [
+      "změna záměru oproti jeho povolení nebo oproti dokumentaci pro povolení stavby ověřené stavebním úřadem",
+      "Pouze změna dodavatele stavby.",
+      "Pouze změna po vydání kolaudačního rozhodnutí.",
+      "Každá změna harmonogramu bez dopadu na projekt a povolení."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "A87": {
+    "q": "Podle znění od 1. 1. 2027 – Vyžaduje změna záměru před dokončením změnu povolení?",
+    "a": "ano, změnu záměru před dokončením lze realizovat jen na základě změny povolení",
     "options": [
-      "Zpravidla 2 roky; u staveb dopravní a technické infrastruktury 4 roky. V odůvodněných případech nejvýše 7 let.",
-      "2 roky u všech staveb, nejvýše 5 let.",
-      "Vždy 4 roky, nejvýše 10 let.",
-      "Vždy 7 let bez možnosti odlišné doby."
+      "ano, změnu záměru před dokončením lze realizovat jen na základě změny povolení",
+      "Ne, stačí souhlas projektanta v deníku.",
+      "Ne, změny se vždy projednávají až při kolaudaci.",
+      "Ano, ale až po dokončení celé stavby."
     ],
     "kind": "curated",
-    "q": "Jaká je počáteční doba platnosti povolení a její horní hranice podle § 198 odst. 1 ve znění účinném od 1. 12. 2026?",
-    "a": "Zpravidla 2 roky; u staveb dopravní a technické infrastruktury 4 roky. V odůvodněných případech nejvýše 7 let.",
-    "legalVersion": "2026-12-01",
-    "note": "Vlastní aktualizovaná otázka podle zákona 215/2026 Sb.; nikoli převzatá otázka 3. vydání ČKAIT."
+    "sourceCompared": "2026-11-25",
+    "examExcluded": true,
+    "practiceExcluded": false
   },
   "A88": {
+    "q": "Podle znění od 1. 1. 2027 – Které odchylky od ověřené dokumentace pro povolení stavby se nepovažují za změnu stavby a projednají se v kolaudačním řízení?",
+    "a": "nepodstatné odchylky, při kterých se nemění půdorysný ani výškový rozsah stavby, mechanická odolnost a stabilita stavby, účel užívání ani požární bezpečnost, nebo jiné nepodstatné změny",
     "options": [
-      "Změna záměru oproti jeho povolení nebo oproti dokumentaci pro povolení stavby ověřené stavebním úřadem.",
-      "každá změna ceny stavby",
-      "výhradně změna vlastníka stavebního pozemku",
-      "pouze změna termínu dodávky materiálu"
-    ],
-    "kind": "curated"
-  },
-  "A89": {
-    "options": [
-      "Ano, změnu záměru před dokončením lze realizovat jen na základě povolení",
-      "Ne, stačí souhlas projektanta.",
-      "Ne, změnu lze vždy provést bez povolení.",
-      "Ne, pokud se změna zaznamená pouze do stavebního deníku."
-    ],
-    "kind": "curated"
-  },
-  "A90": {
-    "options": [
-      "nepodstatné odchylky, například ty, při kterých se nemění půdorysný ani výškový rozsah stavby",
-      "změna půdorysu a výškového rozsahu bez dalšího posouzení",
-      "každá odchylka bez ohledu na její dopady",
-      "výhradně odchylky měnící účel stavby"
-    ],
-    "kind": "curated"
-  },
-  "A91": {
-    "options": [
-      "Stavby pro bydlení a rodinnou rekreaci dle přílohy 2 odst. 1 písm. a) a bytové domy dle písm. b).",
-      "Všechny jednoduché stavby včetně zařízení staveniště.",
-      "Žádné jednoduché stavby, ani rodinné domy.",
-      "Pouze jednoduché stavby financované z veřejných prostředků."
+      "nepodstatné odchylky, při kterých se nemění půdorysný ani výškový rozsah stavby, mechanická odolnost a stabilita stavby, účel užívání ani požární bezpečnost, nebo jiné nepodstatné změny",
+      "Jakákoli změna půdorysu, pokud ji schválí stavbyvedoucí.",
+      "Jakákoli změna účelu užívání, pokud se nezmění výška.",
+      "Jakákoli změna požární bezpečnosti, pokud se nezmění půdorys."
     ],
     "kind": "curated",
-    "q": "Které jednoduché stavby podle § 230 odst. 2 ve znění od 1. 12. 2026 vyžadují kolaudační rozhodnutí?",
-    "a": "Stavby pro bydlení a rodinnou rekreaci dle přílohy 2 odst. 1 písm. a) a bytové domy dle písm. b).",
-    "legalVersion": "2026-12-01",
-    "note": "Vlastní aktualizovaná otázka podle zákona 215/2026 Sb.; nikoli převzatá otázka 3. vydání ČKAIT."
+    "sourceCompared": "2026-11-25",
+    "examExcluded": true,
+    "practiceExcluded": false
+  },
+  "A89": {
+    "q": "Podle jakých požadavků na výstavbu a stavu územně plánovací dokumentace se posuzuje změna záměru před dokončením?",
+    "a": "podle předpisů a územně plánovací dokumentace účinných ke dni podání žádosti o povolení původního záměru; na žádost stavebníka lze použít stav ke dni žádosti o změnu nebo ke dni rozhodnutí",
+    "options": [
+      "podle předpisů a územně plánovací dokumentace účinných ke dni podání žádosti o povolení původního záměru; na žádost stavebníka lze použít stav ke dni žádosti o změnu nebo ke dni rozhodnutí",
+      "Vždy podle stavu ke dni dokončení stavby.",
+      "Vždy podle stavu ke dni rozhodnutí o změně.",
+      "Podle stavu při zahájení stavebních prací."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 224 odst. 6"
+  },
+  "A90": {
+    "q": "Vyžadují všechny jednoduché stavby kolaudační rozhodnutí?",
+    "a": "ne; kolaudační rozhodnutí vyžadují jednoduché stavby pro bydlení a rodinnou rekreaci a jednoduché bytové domy uvedené v příloze č. 2 odst. 1 písm. b)",
+    "options": [
+      "ne; kolaudační rozhodnutí vyžadují jednoduché stavby pro bydlení a rodinnou rekreaci a jednoduché bytové domy uvedené v příloze č. 2 odst. 1 písm. b)",
+      "Ano, všechny bez výjimky.",
+      "Ne, žádná jednoduchá stavba se nekolauduje.",
+      "Ne, kolaudují se výhradně jednoduché rodinné domy nad tři byty."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 230 odst. 2 a příloha č. 2 odst. 1 písm. a) a b)"
+  },
+  "A91": {
+    "q": "Může kolaudační rozhodnutí vydat také autorizovaný inspektor?",
+    "a": "Ano. Za zákonných podmínek ho vydává stavební úřad nebo autorizovaný inspektor.",
+    "options": [
+      "Ano. Za zákonných podmínek ho vydává stavební úřad nebo autorizovaný inspektor.",
+      "Ne, kolaudu může vydat vždy pouze stavební úřad.",
+      "Ano, stejně tak může vydat libovolné povolení záměru.",
+      "Ne, rozhodnutí vydává povinně projektant."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "A92": {
+    "q": "Co musí stavebník oznámit po dokončení povolené stavby, která nevyžaduje kolaudační rozhodnutí?",
+    "a": "Neprodleně oznámit dokončení stavebnímu úřadu. Podle okolností uvést číslo geometrického plánu a identifikátor záznamu změny nebo předání podkladů pro digitální technickou mapu kraje.",
     "options": [
-      "Stavba se při kolaudaci posuzuje podle technických norem, které platily v době, kdy byla dokumentace pro její povolení ověřena stavebním úřadem.",
-      "výhradně podle norem platných v den podání žádosti o kolaudaci",
-      "výhradně podle norem platných při výběru zhotovitele",
-      "podle norem zvolených libovolně stavebníkem"
+      "Neprodleně oznámit dokončení stavebnímu úřadu. Podle okolností uvést číslo geometrického plánu a identifikátor záznamu změny nebo předání podkladů pro digitální technickou mapu kraje.",
+      "Vždy požádat o kolaudační rozhodnutí.",
+      "Oznámit dokončení až při prodeji stavby.",
+      "Oznámit dokončení výhradně katastrálnímu úřadu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 230 odst. 3 písm. a) a b)"
   },
   "A93": {
+    "q": "Podle kterých požadavků na výstavbu a norem se posuzuje kolaudovaná stavba, došlo-li během jejího provádění k jejich změně?",
+    "a": "podle požadavků na výstavbu a norem platných v době podání žádosti o povolení záměru stavebnímu úřadu",
     "options": [
-      "Nemusí, pokud to není nezbytné pro ověření skutečného provedení stavby.",
-      "Ano, vždy bez výjimky.",
-      "Ne, nikdy se nesmí provádět.",
-      "Ano, i když ověření skutečného provedení není potřebné."
+      "podle požadavků na výstavbu a norem platných v době podání žádosti o povolení záměru stavebnímu úřadu",
+      "Podle požadavků a norem ke dni kolaudace za všech okolností.",
+      "Podle stavu ke dni dokončení stavby.",
+      "Podle stavu ke dni uzavření smlouvy se zhotovitelem."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 233 odst. 3"
   },
   "A94": {
+    "q": "Musí být v rámci kolaudace stavby provedena závěrečná kontrolní prohlídka?",
+    "a": "nemusí, pokud to není nezbytné pro ověření skutečného provedení stavby",
+    "options": [
+      "nemusí, pokud to není nezbytné pro ověření skutečného provedení stavby",
+      "Ano, vždy bez výjimky.",
+      "Ne, zákon ji u kolaudace nikdy nepřipouští.",
+      "Je povinná pouze tehdy, když ji požaduje zhotovitel."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
+  },
+  "A95": {
+    "q": "Může stavební úřad upustit od závěrečné kontrolní prohlídky, je-li přiložen odborný posudek autorizovaného inspektora?",
+    "a": "ano, pokud posudek ověřuje soulad skutečného provedení stavby s jejím povolením",
+    "options": [
+      "ano, pokud posudek ověřuje soulad skutečného provedení stavby s jejím povolením",
+      "Ne, odborný posudek nemá při rozhodování žádný význam.",
+      "Ano, postačuje jakékoli vyjádření k nákladům stavby.",
+      "Ano, výroční zpráva zhotovitele jej vždy nahrazuje."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 234 odst. 2"
+  },
+  "A96": {
     "options": [
       "Ano, pokud ji lze užívat samostatně, neohrozí-li to bezpečnost a zdraví osob nebo zvířat anebo životní prostředí",
       "Ne, kolaudovat lze vždy jen celý záměr.",
       "Ano, i pokud část nelze samostatně užívat.",
       "Ano, bez ohledu na bezpečnost a zdraví."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Lze kolaudační rozhodnutí vydat i pro část stavby?",
+    "a": "Ano, pokud ji lze užívat samostatně, neohrozí-li to bezpečnost a zdraví osob nebo zvířat anebo životní prostředí",
+    "sourceCompared": "2026-11-25"
   },
-  "A95": {
+  "A97": {
+    "q": "Má odvolání proti kolaudačnímu rozhodnutí odkladný účinek?",
+    "a": "ne",
+    "options": [
+      "ne",
+      "Ano, vždy.",
+      "Ano, vždy při odvolání souseda.",
+      "Ano, pokud bylo rozhodnutí vydáno na podkladě odborného posudku."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
+  },
+  "A98": {
     "options": [
       "zkušebním provozem se ověřuje funkčnost dokončené stavby",
       "ověřit vlastnické vztahy k pozemku",
       "nahradit projektovou dokumentaci",
       "stanovit konečnou cenu stavebních prací"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Co je účelem zkušebního provozu?",
+    "a": "zkušebním provozem se ověřuje funkčnost dokončené stavby",
+    "sourceCompared": "2026-11-25"
   },
-  "A96": {
+  "A99": {
     "options": [
       "pokud je změna v užívání stavby podmíněna úpravou stavby, která vyžaduje povolení",
       "pokud jde o stavbu v soukromém vlastnictví",
       "pokud není nutná žádná stavební úprava",
       "pokud změnu navrhuje vlastník stavby"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Kdy nelze změnu v užívání stavby vyřídit samostatným povolením změny v užívání podle § 239 odst. 1?",
+    "a": "pokud je změna v užívání stavby podmíněna úpravou stavby, která vyžaduje povolení",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 239 odst. 1"
   },
-  "A97": {
+  "A100": {
     "options": [
       "stavbu, která podléhá povolení nebo obsahuje azbest",
       "pouze stavbu s číslem popisným",
       "pouze budovu ve veřejném vlastnictví",
       "každou drobnou stavbu bez ohledu na azbest"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Kterou stavbu je možné odstranit pouze na základě povolení odstranění stavby?",
+    "a": "stavbu, která podléhá povolení nebo obsahuje azbest",
+    "sourceCompared": "2026-11-25"
   },
-  "A98": {
+  "A101": {
     "options": [
       "Ano, pokud obsahují azbest",
       "Ano, všechny bez výjimky.",
       "Ne, ani pokud obsahují azbest.",
       "Ano, pouze pokud jsou zděné."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Vyžadují drobné stavby povolení odstranění?",
+    "a": "Ano, pokud obsahují azbest",
+    "sourceCompared": "2026-11-25"
   },
-  "A99": {
+  "A102": {
+    "q": "Podle znění od 1. 1. 2027 – Může autorizovaný inspektor vydat povolení odstranění stavby?",
+    "a": "ano, u jednoduchých staveb, u nichž lze povolení odstranění vydat jako první úkon v řízení",
+    "options": [
+      "ano, u jednoduchých staveb, u nichž lze povolení odstranění vydat jako první úkon v řízení",
+      "Ne, stavební zákon žádnou takovou situaci nepřipouští.",
+      "Ano, pro jakoukoli stavbu včetně stavby s azbestem.",
+      "Ano, kdykoli postačí souhlas zhotovitele."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "examExcluded": true,
+    "practiceExcluded": false
+  },
+  "A103": {
+    "q": "Podle znění od 1. 1. 2027 – Kdy lze vydat povolení odstranění stavby jako první úkon v řízení?",
+    "a": "Na základě úplné žádosti, pokud nejde o stavbu v památkové rezervaci nebo zóně, stavbu s azbestem ani vyhrazenou stavbu, nejsou dotčena příslušná věcná práva a není třeba stanovit podmínky odstranění ani ochrany veřejných zájmů.",
+    "options": [
+      "Na základě úplné žádosti, pokud nejde o stavbu v památkové rezervaci nebo zóně, stavbu s azbestem ani vyhrazenou stavbu, nejsou dotčena příslušná věcná práva a není třeba stanovit podmínky odstranění ani ochrany veřejných zájmů.",
+      "Vždy po podání žádosti vlastníkem.",
+      "Přednostně u stavby s azbestem.",
+      "U všech staveb, pokud stavba neleží v památkové rezervaci, bez dalších podmínek."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "examExcluded": true,
+    "practiceExcluded": false
+  },
+  "A107": {
     "options": [
       "Ano, je to jeden z důvodů pro nařízení odstranění stavby",
       "Ne, nedokončení v době platnosti povolení nikdy není důvodem.",
       "Ne, pokud je stavba rozestavěná.",
       "Ne, pokud bylo vydáno jakékoli povolení."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Nařídí stavební úřad odstranění stavby také proto, že nebyla dokončena v době platnosti povolení?",
+    "a": "Ano, je to jeden z důvodů pro nařízení odstranění stavby",
+    "sourceCompared": "2026-11-25"
   },
-  "A100": {
-    "options": [
-      "Ano, ale pouze pokud povinný (vlastník stavby nebo stavebník) o dodatečné povolení požádal a splnil podmínky pro jeho vydání",
-      "Ano, automaticky po dokončení bez žádosti.",
-      "Ne, dodatečné povolení není nikdy možné.",
-      "Ano, stačí zaplatit pokutu bez splnění podmínek."
-    ],
-    "kind": "curated"
-  },
-  "A101": {
+  "A108": {
     "options": [
       "Ano, pokud je prováděna nebo byla provedena v rozporu s právními předpisy",
-      "Ne, stavbu bez povolení nelze nikdy odstranit nařízením.",
+      "Ne, nařídit odstranění lze vždy jen u stavby, která vyžaduje povolení.",
       "Ano, každou takovou stavbu bez ohledu na zákonnost.",
       "Ne, pokud je stavebník vlastníkem pozemku."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Lze nařídit odstranění stavby, která nevyžaduje povolení?",
+    "a": "Ano, pokud je prováděna nebo byla provedena v rozporu s právními předpisy",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 250 odst. 1 písm. d) a § 254 odst. 3"
   },
-  "A102": {
-    "options": [
-      "stavebník, a je-li to nezbytné též další osoby uvedené ve stavebním zákoně, například projektant nebo stavbyvedoucí",
-      "výhradně vlastník sousední nemovitosti",
-      "výhradně projektant, nikoli stavebník",
-      "výhradně dodavatel materiálu"
-    ],
-    "kind": "curated"
-  },
-  "A103": {
+  "A119": {
     "options": [
       "pokud je to nezbytné k ochraně zákonem chráněného veřejného zájmu, zejména v případě nedostatečné údržby stavby",
       "kdykoli bez existence veřejného zájmu",
       "pouze na žádost zhotovitele",
       "výhradně tehdy, když vlastník plánuje prodej stavby"
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "q": "Kdy může stavební úřad nařídit vlastníku stavby provedení udržovacích prací na stavbě?",
+    "a": "pokud je to nezbytné k ochraně zákonem chráněného veřejného zájmu, zejména v případě nedostatečné údržby stavby",
+    "sourceCompared": "2026-11-25"
+  },
+  "A104": {
+    "q": "Podle znění od 1. 1. 2027 – Kdo může podat žádost o povolení odstranění stavby?",
+    "a": "vlastník stavby nebo stavebník se souhlasem vlastníka; ve stanoveném případě také stavebník vyvlastňovacího záměru bez souhlasu vlastníka odstraňované stavby",
+    "options": [
+      "vlastník stavby nebo stavebník se souhlasem vlastníka; ve stanoveném případě také stavebník vyvlastňovacího záměru bez souhlasu vlastníka odstraňované stavby",
+      "Pouze zhotovitel bouracích prací.",
+      "Kdokoli bez vztahu ke stavbě nebo vyvlastňovacímu záměru.",
+      "Výhradně vlastník pozemku bez ohledu na vlastnictví stavby."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "examExcluded": true,
+    "practiceExcluded": false
+  },
+  "A105": {
+    "q": "Podle znění od 1. 1. 2027 – Lze žádost o povolení odstranění stavby podat jako součást žádosti o povolení záměru?",
+    "a": "ano",
+    "options": [
+      "ano",
+      "Ne, žádost musí být vždy podána odděleně.",
+      "Ano, ale pouze po vydání povolení záměru.",
+      "Ano, ale výhradně po kolaudaci nového záměru."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "examExcluded": true,
+    "practiceExcluded": false
+  },
+  "A106": {
+    "q": "Podle znění od 1. 1. 2027 – Co zašle stavební úřad stavebníkovi po nabytí právní moci povolení odstranění stavby?",
+    "a": "oznámení o ověření dokumentace pro odstranění stavby spolu se štítkem s identifikačními údaji o odstraňované stavbě",
+    "options": [
+      "oznámení o ověření dokumentace pro odstranění stavby spolu se štítkem s identifikačními údaji o odstraňované stavbě",
+      "Pouze výzvu k podání žádosti.",
+      "Kolaudační rozhodnutí pro odstraňovanou stavbu.",
+      "Pouze nové číslo popisné pro plánovanou stavbu."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "examExcluded": true,
+    "practiceExcluded": false
+  },
+  "A109": {
+    "q": "Co se stane, nepředloží-li povinný ve stanovené lhůtě dokumentaci pro odstranění stavby?",
+    "a": "stavební úřad ji opatří na náklady povinného; povinný o tom musí být poučen",
+    "options": [
+      "stavební úřad ji opatří na náklady povinného; povinný o tom musí být poučen",
+      "Řízení se zastaví a stavba zůstane bez dalšího řízení.",
+      "Dokumentaci musí opatřit soused na své náklady.",
+      "Stavební úřad od dokumentace vždy upustí."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
+  },
+  "A110": {
+    "q": "Lze stavbu prováděnou nebo provedenou bez povolení nebo v rozporu s ním dodatečně povolit?",
+    "a": "ano, požádá-li povinný o dodatečné povolení a jsou-li splněny zákonné podmínky pro jeho vydání",
+    "options": [
+      "ano, požádá-li povinný o dodatečné povolení a jsou-li splněny zákonné podmínky pro jeho vydání",
+      "Ne, zákon dodatečné povolení nikdy nepřipouští.",
+      "Ano, samotné podání žádosti zakládá povolení.",
+      "Ano, vždy po zaplacení správního poplatku bez dalšího posouzení."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
+  },
+  "A111": {
+    "q": "V jaké lhůtě od zahájení řízení o odstranění stavby může povinný podat žádost o dodatečné povolení?",
+    "a": "do 30 dnů od zahájení řízení",
+    "options": [
+      "do 30 dnů od zahájení řízení",
+      "Do 15 dnů.",
+      "Do 60 dnů.",
+      "Kdykoli až do skončení bouracích prací."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
+  },
+  "A112": {
+    "q": "Podle znění od 1. 1. 2027 – Lze stavbu dodatečně povolit i bez splnění všech podmínek podle § 256 odst. 1?",
+    "a": "ano, pokud by odstranění bylo zcela zjevně nepřiměřené přínosům a ponecháním stavby nejsou dotčeny veřejné zájmy ani práva třetích osob",
+    "options": [
+      "ano, pokud by odstranění bylo zcela zjevně nepřiměřené přínosům a ponecháním stavby nejsou dotčeny veřejné zájmy ani práva třetích osob",
+      "Ne, zákon výjimku vůbec nepřipouští.",
+      "Ano, vždy když je odstranění drahé.",
+      "Ano, vždy když souhlasí stavebník bez ohledu na veřejné zájmy."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "examExcluded": true,
+    "practiceExcluded": false
+  },
+  "A113": {
+    "q": "Podle znění od 1. 12. 2026 – Lze u dokončené stavby vydat dodatečné povolení a kolaudační rozhodnutí společným rozhodnutím?",
+    "a": "Ano, na společně podanou žádost u dokončené stavby, která vyžaduje kolaudaci, jsou-li splněny zákonné podmínky.",
+    "options": [
+      "Ano, na společně podanou žádost u dokončené stavby, která vyžaduje kolaudaci, jsou-li splněny zákonné podmínky.",
+      "Ne, zákon vždy vyžaduje dvě samostatná rozhodnutí.",
+      "Ano, automaticky u každé dokončené stavby.",
+      "Ano, i bez žádosti a bez splnění podmínek kolaudace."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "examExcluded": false,
+    "practiceExcluded": false
+  },
+  "A114": {
+    "q": "Podle znění od 1. 12. 2026 – Která rozhodnutí může autorizovaný inspektor za podmínek stavebního zákona vydávat místo stavebního úřadu?",
+    "a": "kolaudační rozhodnutí, rozhodnutí o povolení zkušebního provozu, rozhodnutí o předčasném užívání stavby, rozhodnutí ve zrychleném řízení o změně v užívání stavby a rozhodnutí o povolení odstranění stavby",
+    "options": [
+      "kolaudační rozhodnutí, rozhodnutí o povolení zkušebního provozu, rozhodnutí o předčasném užívání stavby, rozhodnutí ve zrychleném řízení o změně v užívání stavby a rozhodnutí o povolení odstranění stavby",
+      "Povolení jakéhokoli záměru včetně změny záměru před dokončením.",
+      "Všechna rozhodnutí stavebního úřadu bez omezení.",
+      "Výhradně povolení dělení nebo scelování pozemků."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "examExcluded": false,
+    "practiceExcluded": false
+  },
+  "A115": {
+    "q": "Podle znění od 1. 12. 2026 – Může autorizovaný inspektor ověřit pasport stavby místo stavebního úřadu?",
+    "a": "ano, požádá-li jej o to stavebník nebo vlastník stavby",
+    "options": [
+      "ano, požádá-li jej o to stavebník nebo vlastník stavby",
+      "Ne, pasport může ověřit výhradně projektant.",
+      "Ano, a tím automaticky dodatečně povolí nepovolenou stavbu.",
+      "Ne, pasport ověřuje výhradně katastrální úřad."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "examExcluded": false,
+    "practiceExcluded": false
+  },
+  "A116": {
+    "q": "Na jakém území může autorizovaný inspektor vykonávat oprávnění v rozsahu svého oboru nebo specializace?",
+    "a": "na celém území České republiky",
+    "options": [
+      "na celém území České republiky",
+      "Pouze na území kraje sídla.",
+      "Pouze v obvodu obecního stavebního úřadu podle bydliště.",
+      "Jen v území vymezeném konkrétní smlouvou se stavebním úřadem."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
+  },
+  "A117": {
+    "q": "Pro které stavby nemůže autorizovaný inspektor vydat odborný posudek?",
+    "a": "pro vymezené hornické stavby a stavby související s dobýváním nerostů, sklady výbušnin a vodní díla",
+    "options": [
+      "pro vymezené hornické stavby a stavby související s dobýváním nerostů, sklady výbušnin a vodní díla",
+      "Pro každou stavbu rodinného domu.",
+      "Pro všechny drobné stavby bez výjimky.",
+      "Pouze pro stavby mimo kraj, v němž má sídlo."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
+  },
+  "A118": {
+    "q": "Kdo je povinen zúčastnit se na výzvu stavebního úřadu jím prováděné kontroly?",
+    "a": "stavebník; je-li to nezbytné, také vlastník stavby, hlavní projektant, projektant, zhotovitel, stavbyvedoucí a osoba vykonávající stavební dozor",
+    "options": [
+      "stavebník; je-li to nezbytné, také vlastník stavby, hlavní projektant, projektant, zhotovitel, stavbyvedoucí a osoba vykonávající stavební dozor",
+      "Pouze stavbyvedoucí bez ohledu na potřeby kontroly.",
+      "Vždy všechny osoby, které se stavbou kdy měly souvislost.",
+      "Výhradně vlastník sousedního pozemku."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25"
   },
   "K1": {
     "options": [

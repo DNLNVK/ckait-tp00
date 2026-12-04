@@ -1,14 +1,5 @@
+/* Original exam key and qualified study interpretation. */
 const legalReviewNotes = {
-  "A9": {
-    "status": "difference",
-    "checked": "2026-12-02",
-    "effective": "2026-12-01",
-    "reference": "§ 5 odst. 4 zákona č. 283/2021 Sb.",
-    "source": "https://e-sbirka.gov.cz/sb/2021/283?odkazId=214785403",
-    "exam": "Hlavní stavba určuje účel, druh stavby a příslušnost stavebního úřadu.",
-    "law": "Znění označené e-Sbírkou jako účinné od 1. 12. 2026 vymezuje hlavní stavbu podle účelu výstavby souboru.",
-    "note": "Rozdíl mezi časovými zněními; přesnou účinnost nové definice je třeba dále prověřit."
-  },
   "K21": {
     "status": "qualification",
     "checked": "2026-12-03",
@@ -201,9 +192,428 @@ const legalReviewNotes = {
     "law": "Rozmezí 1–10 let stanoví trestní zákoník pro fyzického pachatele. Zvláštní zákon pro právnické osoby stanoví 1–20 let.",
     "note": "Studijní zadání výslovně rozlišuje fyzickou osobu. Nová ustanovení trestního zákoníku vložila novela č. 270/2025 Sb. s účinností od 1. 1. 2026. Datum právního znění označuje kontrolovanou konsolidaci, nikoli nutně první účinnost pravidla.",
     "supportingSource": "https://mzd.gov.cz/wp-content/uploads/2025/10/Sb_2025_270_2026-01-01_IZ.pdf"
+  },
+  "A9": {
+    "status": "qualification",
+    "exam": "stavba, která určuje účel výstavby, druh stavby a příslušnost stavebního úřadu k celému souboru staveb",
+    "law": "Lednové vymezení přidává druh stavby a příslušnost stavebního úřadu pro celý soubor.",
+    "reference": "§ 5 odst. 4",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Prosincové vymezení hlavní stavby pracuje s účelem výstavby souboru."
+  },
+  "A21": {
+    "status": "qualification",
+    "exam": "vytváření podmínek pro samostatné a bezpečné využití pozemků a staveb podle jejich potřeby a účelu osobami s pohybovým, zrakovým nebo sluchovým postižením s cílem zajištění jejich bezpečnosti a nezbytného bezbariérového užívání",
+    "law": "Lednová definice výslovně uvádí osoby s pohybovým, zrakovým nebo sluchovým postižením.",
+    "reference": "§ 13 písm. d)",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Prosincové vymezení zahrnuje mimo jiné starší osoby, těhotné ženy a osoby doprovázející dítě v kočárku nebo dítě do tří let."
+  },
+  "A24": {
+    "status": "qualification",
+    "exam": "ne",
+    "law": "Lednový text tuto skupinu výslovně nejmenuje. Otázka se týká textu definice.",
+    "reference": "§ 13 písm. d)",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Prosincový text doprovázející osoby výslovně jmenuje."
+  },
+  "A25": {
+    "status": "qualification",
+    "exam": "ne",
+    "law": "V lednovém znění se výslovně nezapočítávají balkony ani arkýře.",
+    "reference": "§ 13 písm. o)",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Prosincový text výslovně započítává lodžie a arkýře. Balkony v tomto výčtu výslovně nejmenuje."
+  },
+  "A55": {
+    "status": "qualification",
+    "exam": "ne, dokumentace pro provádění stavby je povinná u jednoduchých bytových domů uvedených v příloze č. 2 odst. 1 písm. b), u vyhrazených staveb a u ostatních staveb",
+    "law": "Mezi jednoduchými stavbami se tato povinnost vztahuje na bytové domy podle přílohy č. 2 odst. 1 písm. b). Vyhrazené a ostatní stavby v pravidle zůstávají.",
+    "reference": "§ 160 odst. 2 písm. a)",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Povinnost zahrnuje jednoduché stavby pro bydlení a rodinnou rekreaci, vyhrazené i ostatní stavby."
+  },
+  "A74": {
+    "status": "qualification",
+    "exam": "ne, stavební zákon ji u jednoduchého rodinného domu obecně nevyžaduje",
+    "law": "Lednové znění obecnou povinnost pro tuto kategorii rodinného domu nestanoví.",
+    "reference": "§ 160 odst. 2 písm. a)",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Jednoduchý rodinný dům spadá pod prosincovou povinnost dokumentace pro provádění stavby."
+  },
+  "A76": {
+    "status": "qualification",
+    "exam": "u jednoduchých bytových domů uvedených v příloze č. 2 odst. 1 písm. b), u vyhrazených staveb a u ostatních staveb",
+    "law": "Lednový rozsah zahrnuje jednoduché bytové domy podle přílohy č. 2 odst. 1 písm. b), vyhrazené a ostatní stavby v rozsahu nezbytném pro průběh výstavby.",
+    "reference": "§ 160 odst. 2 písm. a)",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Prosincový rozsah zahrnuje jednoduché stavby pro bydlení a rodinnou rekreaci, vyhrazené a ostatní stavby."
+  },
+  "A88": {
+    "status": "qualification",
+    "exam": "nepodstatné odchylky, při kterých se nemění půdorysný ani výškový rozsah stavby, mechanická odolnost a stabilita stavby, účel užívání ani požární bezpečnost, nebo jiné nepodstatné změny",
+    "law": "Lednové znění sleduje mimo jiné změnu mechanické odolnosti a stability a připouští i jiné nepodstatné změny.",
+    "reference": "§ 224 odst. 3",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Prosincový test nepodstatné odchylky pracuje mimo jiné se zásahem do nosných konstrukcí."
+  },
+  "A104": {
+    "status": "qualification",
+    "exam": "vlastník stavby nebo stavebník se souhlasem vlastníka; ve stanoveném případě také stavebník vyvlastňovacího záměru bez souhlasu vlastníka odstraňované stavby",
+    "law": "Lednový odstavec 1 upravuje, kdo může požádat. Výjimka bez souhlasu vlastníka se pojí se zákonem stanoveným účelem vyvlastnění a s potřebou odstranit cizí stavbu pro záměr.",
+    "reference": "§ 248 odst. 1",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Prosincový odstavec 1 stanoví náležitosti žádosti."
+  },
+  "A105": {
+    "status": "qualification",
+    "exam": "ano",
+    "law": "Lednový § 248 odst. 4 výslovně řeší možnost podat žádost o odstranění jako součást žádosti o povolení záměru.",
+    "reference": "§ 248 odst. 4 a § 249 odst. 2",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Prosincový § 249 odst. 2 řeší možnost spojit rozhodnutí."
+  },
+  "A106": {
+    "status": "qualification",
+    "exam": "oznámení o ověření dokumentace pro odstranění stavby spolu se štítkem s identifikačními údaji o odstraňované stavbě",
+    "law": "Třetí odstavec v lednovém znění upravuje zaslání oznámení o ověření dokumentace a štítku po nabytí právní moci.",
+    "reference": "§ 249 odst. 3",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Prosincový § 249 má pouze dva odstavce."
+  },
+  "A43": {
+    "status": "qualification",
+    "exam": "hlavní město Praha a obce, ve kterých je sídlo kraje (krajská města)",
+    "law": "Lednové znění zmocňuje Prahu a krajská města. § 152 odst. 2 vymezuje okruhy požadavků, u nichž odchylnou úpravu nelze přijmout.",
+    "reference": "§ 152 odst. 2 a § 333 odst. 3",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "V prosincovém znění mají zmocnění Praha, Brno a Ostrava."
+  },
+  "A68": {
+    "status": "qualification",
+    "exam": "stavební úřad, který v dané věci vydal povolení záměru; nevydal-li je, úřad rozvoje území kraje, v němž má autorizovaný inspektor sídlo",
+    "law": "Ve znění od 1. 1. 2028 je nadřízeným orgánem úřad, který v dané věci vydal povolení záměru. Pokud k vydání povolení nedošlo, je jím úřad rozvoje území kraje podle sídla inspektora. Pro rok 2027 se posuzuje přechodný režim.",
+    "reference": "§ 30 odst. 4 a čl. III body 9–10 a 35 novely",
+    "checked": "2026-12-04",
+    "effective": "2028-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20280101",
+    "note": "Časové použití vychází z uvedeného ustanovení a z novely č. 215/2026 Sb."
+  },
+  "A70": {
+    "status": "qualification",
+    "exam": "Úřad rozvoje území České republiky",
+    "law": "Od 1. 1. 2027 působnost přechází na Úřad rozvoje území České republiky.",
+    "reference": "§ 32 odst. 1 písm. a) a čl. III body 1–2 novely",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Působnost ve věcech vyhrazených staveb vykonává v dosavadní soustavě DESÚ."
+  },
+  "A73": {
+    "status": "qualification",
+    "exam": "ne, jde o drobnou stavební úpravu, která nevyžaduje povolení",
+    "law": "Při splnění podmínek uvedených v zadání jde o drobnou stavební úpravu bez povolení. Změnový bod 663 nabyl účinnosti už 1. 12. 2026.",
+    "reference": "§ 171, příloha č. 1 odst. 1 písm. e), čl. I bod 663 a čl. LXXXV písm. a) novely",
+    "checked": "2026-12-04",
+    "effective": "2026-12-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+    "note": "Časové použití vychází z uvedeného ustanovení a z novely č. 215/2026 Sb."
+  },
+  "A80": {
+    "status": "qualification",
+    "exam": "Úřad rozvoje území České republiky pro stavby jaderného zařízení a související stavby; úřad rozvoje území kraje pro stavby v působnosti jiného stavebního úřadu včetně souvisejících staveb",
+    "law": "Ve znění od 1. 1. 2028 rozhoduje u jaderného zařízení a souvisejících staveb celostátní Úřad. Pro stavby v působnosti jiného stavebního úřadu a související stavby vydává rámcové povolení úřad rozvoje území kraje. Celostátní Úřad vzniká v roce 2027, krajské úřady až v roce 2028.",
+    "reference": "§ 32 odst. 1 písm. b), § 33 písm. c) a čl. III body 1, 9–10 a 35 novely",
+    "checked": "2026-12-04",
+    "effective": "2028-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20280101",
+    "note": "Časové použití vychází z uvedeného ustanovení a z novely č. 215/2026 Sb."
+  },
+  "A82": {
+    "status": "qualification",
+    "exam": "zpravidla ne; je-li součástí podání dokumentace pro povolení záměru, lze podání učinit jen jako digitální úkon, s výjimkou staveb v areálu jaderného zařízení a podání vůči jinému stavebnímu úřadu",
+    "law": "Lednový § 172 odst. 1 zavádí pravidlo digitálního podání s výslovnými výjimkami. Přípustný způsob pro konkrétní případ je třeba posoudit také podle přechodného režimu informačních systémů.",
+    "reference": "§ 172 odst. 1, § 334b a čl. III bod 49 novely",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Prosincové znění rozlišuje podobu žádosti a předávání projektové dokumentace. Je nutné přihlédnout i k přechodnému § 334b."
+  },
+  "A83": {
+    "status": "qualification",
+    "exam": "nemusí, v žádosti může na tento elektronický dokument odkázat",
+    "law": "V obou časových zněních lze na elektronický dokument vedený v zákonem uvedené evidenci odkázat.",
+    "reference": "§ 172 odst. 3",
+    "checked": "2026-12-04",
+    "effective": "2026-12-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+    "note": "Časové použití vychází z uvedeného ustanovení a z novely č. 215/2026 Sb."
+  },
+  "A87": {
+    "status": "qualification",
+    "exam": "ano, změnu záměru před dokončením lze realizovat jen na základě změny povolení",
+    "law": "Lednové znění mluví výslovně o změně povolení. Příslušný úřad posuzuje požadovaný rozsah změny.",
+    "reference": "§ 224 odst. 2",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Prosincové znění vyžaduje povolení změny záměru před dokončením."
+  },
+  "A102": {
+    "status": "qualification",
+    "exam": "ano, u jednoduchých staveb, u nichž lze povolení odstranění vydat jako první úkon v řízení",
+    "law": "Lednový § 247 umožňuje inspektorovi rozhodnout u jednoduché stavby, jsou-li splněny podmínky vydání rozhodnutí jako prvního úkonu.",
+    "reference": "§ 247 odst. 1 a 3 a § 276 odst. 1",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Prosincový § 276 pravomoc obecně uvádí, ale tehdejší § 247 podmínku pro vydání tímto inspektorem ještě výslovně nevymezuje."
+  },
+  "A103": {
+    "status": "qualification",
+    "exam": "nejde-li o stavbu v památkové rezervaci či zóně, stavbu s azbestem ani vyhrazenou stavbu, nejsou-li dotčena věcná práva a není třeba stanovit podmínky odstranění ani ochrany veřejných zájmů",
+    "law": "Lednové znění výslovně vylučuje také vyhrazené stavby. Vždy je třeba úplná žádost a splnění dalších podmínek.",
+    "reference": "§ 247 odst. 3",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Prosincové znění neuvádí vyhrazenou stavbu jako samostatnou překážku zrychleného postupu."
+  },
+  "A112": {
+    "status": "qualification",
+    "exam": "ano, pokud by odstranění bylo zcela zjevně nepřiměřené přínosům a ponecháním stavby nejsou dotčeny veřejné zájmy ani práva třetích osob",
+    "law": "Lednový odstavec 3 vyžaduje zjevnou nepřiměřenost odstranění vůči jeho přínosům a současně zachování veřejných zájmů i práv třetích osob.",
+    "reference": "§ 256 odst. 1–3",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Prosincový § 256 upravuje konkrétní posouzení výjimky z požadavků na umisťování v odstavci 2. Obecná lednová výjimka pro zjevně nepřiměřené odstranění v něm ještě není."
+  },
+  "A113": {
+    "status": "qualification",
+    "exam": "ano, požádá-li o to povinný společně se žádostí o dodatečné povolení a jsou splněny zákonné podmínky",
+    "law": "Společné rozhodnutí lze vydat na společně podanou žádost u dokončené stavby vyžadující kolaudaci, jsou-li splněny kolaudační podmínky. Novela posouvá číslování odstavce.",
+    "reference": "prosincový § 256 odst. 4 a lednový § 256 odst. 5",
+    "checked": "2026-12-04",
+    "effective": "2026-12-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+    "note": "Časové použití vychází z uvedeného ustanovení a z novely č. 215/2026 Sb."
+  },
+  "A114": {
+    "status": "qualification",
+    "exam": "kolaudační rozhodnutí, rozhodnutí o povolení zkušebního provozu, rozhodnutí o předčasném užívání stavby, rozhodnutí ve zrychleném řízení o změně v užívání stavby a rozhodnutí o povolení odstranění stavby",
+    "law": "Výčet rozhodnutí uvádí už prosincový § 276 odst. 1. K vydání konkrétního rozhodnutí musí být splněny i podmínky příslušného řízení.",
+    "reference": "§ 276 odst. 1, čl. I bod 575 a čl. LXXXV písm. a) novely",
+    "checked": "2026-12-04",
+    "effective": "2026-12-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+    "note": "Časové použití vychází z uvedeného ustanovení a z novely č. 215/2026 Sb."
+  },
+  "A115": {
+    "status": "qualification",
+    "exam": "ano, požádá-li jej o to stavebník nebo vlastník stavby",
+    "law": "Ověření pasportu na žádost stavebníka nebo vlastníka připouští už prosincové znění.",
+    "reference": "§ 276 odst. 1, čl. I bod 575 a čl. LXXXV písm. a) novely",
+    "checked": "2026-12-04",
+    "effective": "2026-12-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+    "note": "Časové použití vychází z uvedeného ustanovení a z novely č. 215/2026 Sb."
+  },
+  "A11": {
+    "status": "qualification",
+    "exam": "ne, změnou dokončené stavby se rozumí také změna účelu užívání stavby, změna doby trvání dočasné stavby, změna dočasné stavby na stavbu trvalou nebo zákonem vymezená změna činnosti",
+    "law": "Lednový odstavec 2 zahrnuje změnu účelu užívání, dobu trvání dočasné stavby, přeměnu dočasné stavby na trvalou a zákonem vymezenou změnu činnosti.",
+    "reference": "§ 6 odst. 2",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Prosincové znění řadí mezi změny dokončené stavby širší okruh změn v užívání, včetně vymezených změn zařízení a výroby."
+  },
+  "A41": {
+    "status": "qualification",
+    "exam": "nemusí; v zákonem vymezeném rozsahu se neuplatní zejména tehdy, pokud je vylučují závažné územně technické nebo stavebně technické důvody, jiný veřejný zájem nebo jsou zjevně ekonomicky nepřiměřené vůči přínosům",
+    "law": "Lednové znění rozlišuje důvody a rozsah neuplatnění požadavků. Pro mechanickou odolnost, stabilitu a požární bezpečnost je v odstavci 5 vyžadováno doložení nejméně rovnocenného výsledku a bezpečnosti. U již zahájených povolovacích řízení může podle čl. III bodu 31 postačit příznivější dřívější úprava.",
+    "reference": "§ 137 odst. 4–6 a čl. III bod 31 novely",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Prosincové znění obsahuje vlastní pravidla pro přiměřené uplatnění požadavků u vymezených případů."
+  },
+  "A42": {
+    "status": "qualification",
+    "exam": "ano, pokud se tím neohrozí bezpečnost, ochrana zdraví nebo života osob či zvířat, životní prostředí, sousední pozemky nebo stavby a řešením bude dosaženo účelu sledovaného požadavkem",
+    "law": "Lednový odstavec 1 stanoví podmínky ochrany a požadavek dosáhnout účelu sledovaného zákonnými požadavky na výstavbu.",
+    "reference": "§ 138 odst. 1",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Prosincové znění navíc vyžaduje, aby konkrétní ustanovení prováděcího předpisu výjimku výslovně umožňovalo."
+  },
+  "A45": {
+    "status": "qualification",
+    "exam": "ne, mimo stavební pozemek lze umístit jen stavby pro parkování, zařízení staveniště a připojení staveb na sítě technické infrastruktury a pozemní komunikace",
+    "law": "Lednový výčet doplňuje také stavby pro parkování. Rodinný dům v tomto výčtu není.",
+    "reference": "§ 143 odst. 4",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Prosincový výčet výslovně uvádí zařízení staveniště a připojení na infrastrukturu a komunikace."
+  },
+  "A49": {
+    "status": "qualification",
+    "exam": "ano, s výjimkou jednoduchých staveb pro bydlení a rodinnou rekreaci a vodních děl; osoba musí mít vysokoškolské vzdělání stavebního nebo architektonického směru, nebo střední vzdělání stavebního směru pro pozemní stavby s maturitní zkouškou, a alespoň 5 let praxe v projektování staveb",
+    "law": "Zákon vymezuje přípustné kategorie dokumentace, výjimky pro určité jednoduché stavby a požadovanou kvalifikaci osoby. Jde o výjimku z obecné odborné působnosti projektanta.",
+    "reference": "§ 156 odst. 2",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "U středoškolské kvalifikační cesty stanoví prosincové znění nejméně tři roky praxe v projektování staveb."
+  },
+  "A53": {
+    "status": "qualification",
+    "exam": "ne, stavebník může za podmínek stavebního zákona provádět a odstraňovat svépomocí vymezené drobné a jednoduché stavby; zákon však stanoví výjimky, zejména pro jednoduché bytové domy, stavby využívající obnovitelné zdroje energie a vodní díla",
+    "law": "Lednový § 159 odlišuje provádění svépomocí od odstraňování svépomocí. Výjimka pro vodní díla je výslovně v odstavci 2 o provádění. U odstranění stavby obsahující azbest se zajišťuje stavbyvedoucí.",
+    "reference": "§ 159 odst. 1–3",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Prosincové znění vymezuje výjimky pro svépomoc odkazy na konkrétní ustanovení příloh č. 1 a 2."
+  },
+  "A1": {
+    "status": "difference",
+    "exam": "stavba, soubor staveb, zařízení, údržba dokončené stavby, změna využití území a stanovení ochranného pásma",
+    "law": "Prosincový § 4 odst. 1 dělení nebo scelování pozemků výslovně zahrnuje. Znění od 1. 1. 2027 je z definice vypouští.",
+    "reference": "§ 4 odst. 1",
+    "checked": "2026-12-04",
+    "effective": "2026-12-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+    "note": "Studijní otázka ověřuje prosincové znění."
+  },
+  "A10": {
+    "status": "difference",
+    "exam": "ano",
+    "law": "Obecné pravidlo stanoví § 37 odst. 3. V případech podle § 34a odst. 2 se ovšem pro určení příslušnosti nepoužije.",
+    "reference": "§ 37 odst. 3 a § 34a odst. 2",
+    "checked": "2026-12-04",
+    "effective": "2026-12-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+    "note": "Studijní otázka ověřuje obecné pravidlo příslušnosti."
+  },
+  "A29": {
+    "status": "qualification",
+    "exam": "ne, postačí fyzická osoba s vysokoškolským vzděláním stavebního nebo architektonického směru nebo se středním vzděláním stavebního směru s maturitní zkouškou a alespoň 5 lety praxe při provádění staveb",
+    "law": "U středoškolské kvalifikační cesty stanoví lednové znění nejméně pět let praxe při provádění staveb. Stavební nebo architektonické vysokoškolské vzdělání je druhou kvalifikační cestou.",
+    "reference": "§ 165 odst. 1",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "U středoškolské kvalifikační cesty stanoví prosincové znění nejméně tři roky praxe při provádění staveb."
+  },
+  "A15": {
+    "status": "qualification",
+    "exam": "hranice mezi uličním prostranstvím a bloky",
+    "law": "Lednové znění vymezuje uliční čáru jako hranici mezi uličním prostranstvím a bloky.",
+    "reference": "§ 12 písm. m) v prosinci a písm. n) od ledna",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Prosincové znění vymezuje uliční čáru jako hranici mezi pozemky a veřejným prostranstvím."
+  },
+  "A8": {
+    "status": "qualification",
+    "exam": "vzájemně související stavby, jimiž se v rámci jednoho záměru, více souvisejících záměrů anebo v etapách uskutečňuje výstavba na souvislém území nebo za společným účelem",
+    "law": "Lednové znění výslovně doplňuje více souvisejících záměrů a výstavbu v etapách.",
+    "reference": "§ 5 odst. 3",
+    "checked": "2026-12-04",
+    "effective": "2027-01-01",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+    "note": "Prosincové znění popisuje vzájemně související stavby v rámci jednoho záměru na souvislém území nebo za společným účelem."
   }
 };
 const legalEdition='2026-11-25';
-function legalNote(id){const n=legalReviewNotes[id];if(!n)return '';return '<aside class="legal-note"><strong>'+ (n.status==='qualification'?'Upřesnění zkušebního podkladu':'Rozdíl mezi podkladem ČKAIT a účinným zněním')+'</strong><p><b>ČKAIT ('+esc(legalEdition)+'):</b> '+esc(n.exam)+'</p><p><b>Legislativa ('+esc(n.effective)+'):</b> '+esc(n.law)+'</p><p>'+esc(n.note)+'</p><small>'+esc(n.reference)+' · kontrola '+esc(n.checked)+'</small><p><a href="'+esc(n.source)+'" target="_blank" rel="noopener">Ověřit v e-Sbírce</a></p>'+(n.supportingSource?'<p><a href="'+esc(n.supportingSource)+'" target="_blank" rel="noopener">Čtený právní podklad</a></p>':'')+'</aside>'}
-function legalReviewOverview(){let all=bank.map(c=>({c,r:reviewedQuestions[c.id],n:legalReviewNotes[c.id]}));let compared=all.filter(x=>x.r?.sourceCompared===legalEdition).length;view('<div class="pagehead"><span class="eyebrow">ODBORNÁ REVIZE</span><h2>ČKAIT a legislativa</h2><p>Testy hodnotí podle studijního klíče, nikoli podle samostatné právní poznámky. Nepřítomnost poznámky neznamená soulad s právem.</p></div><section><p>'+compared+' / '+all.length+' otázek označeno jako porovnané s vydáním ČKAIT. Evidované poznámky: '+all.filter(x=>x.n).length+' / '+all.length+'.</p><p>Revize právní účinnosti je nedokončená.</p><label>Filtrovat <select id="legalFilter"><option value="difference">Zjištěné rozdíly</option><option value="qualification">Upřesnění</option><option value="pending">Bez evidované poznámky</option><option value="all">Všechny</option></select></label><div id="legalRows"></div></section>');const draw=()=>{let mode=$('legalFilter').value;let rows=all.filter(x=>mode==='all'||(mode==='pending'?!x.n:x.n?.status===mode));$('legalRows').innerHTML=rows.map(({c,r,n})=>'<details class="source"><summary>'+esc(c.id+' · '+(r?.q||c.q))+'</summary><p><b>Studijní klíč:</b> '+esc(r?.options?.[0]||c.a)+'</p><small>'+esc(c.src||'')+' · '+(n?(n.status==='qualification'?'Upřesnění':'Rozdíl zaznamenán'):'Bez evidované poznámky; stav kontroly viz evidence')+'</small>'+legalNote(c.id)+'</details>').join('')||'<p>Žádné položky.</p>'};$('legalFilter').onchange=draw;draw()}
-
+function legalNote(id){
+ const n=legalReviewNotes[id];
+ if(!n)return '';
+ const title=n.status==='blocked'?'Překážka odborného ověření':
+  n.status==='difference'?'Rozdíl mezi podkladem ČKAIT a právním zněním':'Upřesnění zkušebního podkladu';
+ const period=n.effective?' ('+esc(n.effective)+')':'';
+ const sourceLabel=n.source.startsWith('https://e-sbirka.gov.cz/')?'Ověřit v e-Sbírce':'Podklad kontroly';
+ return '<aside class="legal-note"><strong>'+title+'</strong>'+
+  (n.exam?'<p><b>ČKAIT ('+esc(legalEdition)+'):</b> '+esc(n.exam)+'</p>':'')+
+  (n.law?'<p><b>Legislativa'+period+':</b> '+esc(n.law)+'</p>':'')+
+  '<p>'+esc(n.note)+'</p><small>'+esc(n.reference)+' · kontrola '+esc(n.checked)+'</small>'+
+  '<p><a href="'+esc(n.source)+'" target="_blank" rel="noopener">'+sourceLabel+'</a></p>'+
+  (n.supportingSource?'<p><a href="'+esc(n.supportingSource)+'" target="_blank" rel="noopener">Čtený právní podklad</a></p>':'')+'</aside>';
+}
+function legalReviewOverview(){
+ const ledger=typeof contentReview!=='undefined'?contentReview:null;
+ const state=row=>row?.pass1?.status==='blocked'||row?.pass2?.status==='blocked'?'blocked':row?.pass1?.status==='accepted'&&row?.pass2?.status==='accepted'?'accepted':'pending';
+ const label={accepted:'Dva doložené průchody',blocked:'Ověření blokováno',pending:'Ověření nedokončeno'};
+ const all=bank.map(c=>({c,r:reviewedQuestions[c.id],n:legalReviewNotes[c.id],row:ledger?.questions?.[c.id]}));
+ const count=group=>Object.values(group||{}).filter(x=>state(x)==='accepted').length;
+ const meter=(title,done,total)=>'<div class="row"><strong>'+title+'</strong><span>'+done+' / '+total+' · '+(total?(done/total*100).toFixed(1).replace('.',','):'0,0')+' %</span></div><div class="bar"><i style="width:'+(total?done/total*100:0)+'%"></i></div>';
+ const summary=ledger?'<div class="panel">'+meter('Dvojí revize otázek',count(ledger.questions),bank.length)+meter('Dvojí revize přednášek',count(ledger.chapters),lectureData.length)+'<p>'+all.filter(x=>state(x.row)==='blocked').length+' otázek má konkrétní překážku ověření. Pokrytí učivem ani úspěšný technický test nepotvrzuje odbornou správnost.</p></div>':'<p role="status">Evidence ověření není dostupná. Počet ověřených položek nelze určit.</p>';
+ view('<div class="pagehead"><span class="eyebrow">ODBORNÁ REVIZE</span><h2>ČKAIT a legislativa</h2><p>Okruh A vychází z 3. vydání ČKAIT z 25. 11. 2026. Ostatní okruhy jsou převzaté z v47. Cvičení hodnotí podle zobrazeného studijního klíče.</p></div>'+summary+'<section><label>Filtrovat <select id="legalFilter"><option value="blocked">Překážky ověření</option><option value="pending">Nedokončené ověření</option><option value="difference">Rozdíly proti podkladu</option><option value="qualification">Upřesnění</option><option value="accepted">Dva doložené průchody</option><option value="all">Všechny otázky</option></select></label><div id="legalRows"></div></section>');
+ const evidence=row=>['pass1','pass2'].map((key,i)=>{const r=row?.[key];return '<p><b>Průchod '+(i+1)+':</b> '+(r?esc(r.status==='accepted'?'Přijatý':'Blokovaný')+' · '+esc(r.document)+' · '+esc(r.locator)+'<br>'+esc(r.version)+' · kontrola '+esc(r.checked)+'<br>'+esc(r.findings)+(r.source?.startsWith('https://')?'<br><a href="'+esc(r.source)+'" target="_blank" rel="noopener">Podklad kontroly</a>':''):'Nedoložen')+'</p>'}).join('');
+ const draw=()=>{const mode=$('legalFilter').value;const rows=all.filter(x=>mode==='all'||(['blocked','accepted','pending'].includes(mode)?state(x.row)===mode:x.n?.status===mode));$('legalRows').innerHTML=rows.map(({c,r,n,row})=>'<details class="source"><summary>'+esc(c.id+' · '+(r?.q||c.q))+'</summary><p><strong>'+esc(label[state(row)])+'</strong></p><p><b>Studijní klíč:</b> '+esc(r?.options?.[0]||c.a)+'</p><small>'+esc(c.src||'')+'</small>'+legalNote(c.id)+evidence(row)+'</details>').join('')||'<p>Žádné položky pro tento filtr.</p>'};$('legalFilter').onchange=draw;draw();
+}

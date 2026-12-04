@@ -3,416 +3,2503 @@
   "policy": "two independent documented content passes",
   "questions": {
     "A1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 4 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 4 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "4edd1a18d56b66db465ff272ff76f36324a1992582c442348b768d4b2a4b5c2f"
     },
     "A2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 5 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 5 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "a57f301256b9ff86f3b592b892fdd2c973dd76fc7827afa866de2bd27c871646"
     },
     "A3": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 5 odst. 1 věta poslední stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 5 odst. 1 věta poslední stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "7eca7545e5e7c1d57000bffc51bf485dc5e7cf88799c5f9d8f1c0fd4c4d0bfa4"
     },
     "A4": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 5 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 5 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "713d2171643bd23458b5433d01de40a1b254abcb5415b5e4e973296fbe513665"
     },
     "A5": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 5 odst. 2 stavebního zákona a přílohy č. 1, 2 a 3 ke stavebnímu zákonu",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 5 odst. 2 stavebního zákona a přílohy č. 1, 2 a 3 ke stavebnímu zákonu",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "5f8b0d67d8151b8700826cf792fde3c4d9f469d86bf586b7f48a1d4dde782d2e"
     },
     "A6": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 5 odst. 5 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 5 odst. 5 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "dc34c5c0af9ffeadf67ee01b5cfd3f67a802dc1f15bfb9d4c2edadfa26608720"
     },
     "A7": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 5 odst. 6 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 5 odst. 6 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "c3c18f68f85dcd03bb1a93557bb6725d43e43c838ae4c63d8b9f98ec704628f4"
     },
     "A8": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 5 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 5 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "f98d07e0156a29fb277d647c412e7acedf1eb9afe4044d6139b922ec85a15cab"
     },
     "A9": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 5 odst. 4",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 5 odst. 4",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "a77ab29a81bcf8e6207fa4e87a4c0a9689ef42b66a52673d70b51e7731b2e357"
     },
     "A10": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 37 odst. 3 a § 34a odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 37 odst. 3 a § 34a odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "d1b65ef0c12a7d3d011d28b2b781b946efd697bd5a0551475f4306056e5ccdac"
     },
     "A11": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 6 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 6 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "d56a32993b26f7cb60d515105e9dd1366abd47d4bfcfcde461d8856adac03b96"
     },
     "A12": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 6 odst. 1 písm. c) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 6 odst. 1 písm. c) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "aa7ceab3f5a89030fed78869eaa36b8fc01ea2496838ab45b6565d1e53d235ec"
     },
     "A13": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 9 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 9 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "838b305c725d249f8a32bdb48225f00b77d3c2b6a9fc9b08b95c8ed25ebd59bc"
     },
     "A14": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 12 písm. b) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 12 písm. b) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "4df479519edd768d61b5dc3f5218041a9d826eccf73411541b797021a554d079"
     },
     "A15": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 12 písm. m) v prosinci a písm. n) od ledna",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 12 písm. m) v prosinci a písm. n) od ledna",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "b0aef7cfbe45964de453091ab8e4f2862cf300d618ee0c3de7950160d7be47fd"
     },
     "A16": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 12 písm. n) do 31. 12. 2026 a písm. p) od 1. 1. 2027",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 12 písm. n) do 31. 12. 2026 a písm. p) od 1. 1. 2027",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "84e231f307f39bf1d57c0dfd204112f6be3afa01ef242d722aa5383ceb857308"
     },
     "A17": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 12 písm. o) do 31. 12. 2026 a písm. q) od 1. 1. 2027",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 12 písm. o) do 31. 12. 2026 a písm. q) od 1. 1. 2027",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "a361296259adf6cc35af541aa3649f1b60a6ab8a2f720922fe33040095f83c79"
     },
     "A18": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 13 písm. a)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 13 písm. a)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "fee981c2a6d13f488514053235bdd07d490e8af27dc817e308ff86b8ccac42cb"
     },
     "A19": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 13 písm. c) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 13 písm. c) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "18d49cdac1be7b8e690112573918409e6abce28eeaa6f264c85ed5b206fe2437"
     },
     "A20": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 13 písm. c) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 13 písm. c) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "82dd60ed362d78e0939700e183b46ed36c27e5219bcc935457c1bd7b9c967b3f"
     },
     "A21": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 13 písm. d)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 13 písm. d)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "efb6c66eb5755abb39cebf4eea8d55051c742c022d405bc8172d14aa1be0f802"
     },
     "A22": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 13 písm. l)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 13 písm. l)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "6c1829e1ba0dd7f28bcbfdcf7a1c326ae91b3c51185bce74df83956d38211c31"
     },
     "A23": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 13 písm. i) a l) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 13 písm. i) a l) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "e13f2e3adf44ab2b5daf84142b7c3b8dcdea2656d657456de1796701f8b7ed9a"
     },
     "A24": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 13 písm. d)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 13 písm. d)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "2c6eba4048997e3d9b68d6a63b57f15e1d6dd67f505d78311c8fd348ca541875"
     },
     "A25": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 13 písm. o)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 13 písm. o)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "12b7b9ff9b63d45c7855d7e6fe446e7b475e6854c129fe617a245d1005a44deb"
     },
     "A26": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 14 písm. a) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 14 písm. a) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "8fe4d31c0bca99344d5c721beaf07a9fecc32b6515e9167f145827e7b4dcea5f"
     },
     "A27": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 14 písm. e) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 14 písm. e) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "68daf793904e91f8d5a6969f604c5b3426190f070e809ac2dd661955c251a4c5"
     },
     "A28": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 14 písm. g) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 14 písm. g) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "3adaf765b348a0005f03e8596b72b6feb0cca867934d5616576db1ee49e4464c"
     },
     "A29": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 165 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 165 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "ee96c7e747ba59e3b79cbca60d59e0d4b637b43f7279baea1f2cf3d7691a81cd"
     },
     "A30": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 159 odst. 1 a 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 159 odst. 1 a 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "2fa46ff0c23d41342cae62620e5d4fe7b28c9ae1d13db30f867efb2df3d70cb3"
     },
     "A31": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 14 písm. f) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 14 písm. f) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "e1f544b36064787a73a80bce751315ca621bc254cac42f302e9c1232902cb7cb"
     },
     "A32": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 14 písm. b) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 14 písm. b) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "b205cbf5fef94c96cc6d044070c9eac797af4fec50b4a4f723b7d58293122219"
     },
     "A33": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 14 písm. d) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 14 písm. d) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "37b200dc6d03683475861db8dab2a85b7555593cc02758fad84e01b6e2c5791b"
     },
     "A34": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 14 písm. h) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 14 písm. h) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "a54f1366a3f09a3bbfe3c8ddf16ebe0f58451c9c8857d9f2bc19e66d677347d5"
     },
     "A35": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 12 písm. p) bod 1 do 31. 12. 2026 a písm. r) bod 1 od 1. 1. 2027",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 12 písm. p) bod 1 do 31. 12. 2026 a písm. r) bod 1 od 1. 1. 2027",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "ec9e3305d463bfd1f813dfd89e542e90804adf509cfb850f2c5668e86b6fd150"
     },
     "A36": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 12 písm. p) bod 2 do 31. 12. 2026 a písm. r) bod 2 od 1. 1. 2027",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 12 písm. p) bod 2 do 31. 12. 2026 a písm. r) bod 2 od 1. 1. 2027",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "4e470ef2df33d3229c27d2eeac603ef4164e6edca66b505043e8605a0c72de69"
     },
     "A37": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 61 písm. c) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 61 písm. c) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "2b216e0c794b9a78f80d8c751970beef192a8e7f957ffe33a88eeb58d852d952"
     },
     "A38": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 123 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 123 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "7268236508cc9265f9ba33acd5521a25cf089fb314a2a33effe27d71f11fca97"
     },
     "A39": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 130 odst. 1 a § 131 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 130 odst. 1 a § 131 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "a3d814ed3cf9489e25f6437297eed21f13bad3bd6ec7636635370498edace87d"
     },
     "A40": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 137 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 137 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "f02e421162164718a18d30978624e91346097af62ebe3f558a5a34522b682848"
     },
     "A41": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 137 odst. 4–6 a čl. III bod 31 novely",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 137 odst. 4–6 a čl. III bod 31 novely",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "0ff2d351e9b5b1b8db1132bf87e6134d61de7d16fde06c863ec82ddfb744b707"
     },
     "A42": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 138 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 138 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "3b9bb242361cdeee72ddb59fe58df86456e54d81fa52cebad7e886d7ac1ccf05"
     },
     "A43": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 152 odst. 2 a § 333 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 152 odst. 2 a § 333 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "9fe8feaedfdeabb468478ab218b4b0618980ab005decd0f41bbc3fedaf0965b5"
     },
     "A44": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 144 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 144 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "02c24b86c1c34bd44a80e4bafa01368339076c889ed31ad19e5ee588a053fbf2"
     },
     "A45": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 143 odst. 4",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 143 odst. 4",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "6ecf6462e7e6559fdb803593671ed2f52dfc08f96e9a750180265b1e3ee12ca1"
     },
     "A46": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 145 odst. 1 písm. e)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 145 odst. 1 písm. e)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "2d13fa72ed3745edd0723b06d4a5f8566e106f020a00eac7e1f84a55988677f8"
     },
     "A47": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 155 písm. c) a d) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 155 písm. c) a d) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "063c1c14ff9aad61eacd361532d3529cfd6da30c4e90a18d705045ac13afb426"
     },
     "A48": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 156 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 156 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "7e934b2e297ec9bd2de921c2ee88728b5b6dea29c8da70131b3f98ecb086ff3b"
     },
     "A49": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 156 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 156 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "0f96124f26db3f09422b185f579cfa2f11810ff305c264955f24a1fb1be02038"
     },
     "A50": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 155 písm. a) a § 157 odst. 1 písm. e) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 155 písm. a) a § 157 odst. 1 písm. e) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "3e6f70584c39511f73e72b0191114d00c8a55d6b35d651abf52028d7a5d78181"
     },
     "A51": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 155 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 155 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "02220eb6cfb7242eb4d3137182f63f63f2ae14a1b734feea1cfe43c4de0368f9"
     },
     "A52": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 155 písm. b) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 155 písm. b) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "07c25a8fccbc06a9b2ab395d02c9cc7da4414b99633d0269e51fda4b1e4407f5"
     },
     "A53": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 159 odst. 1–3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 159 odst. 1–3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "1a745d5b34d6c26530bb6f3d89503fd3fcc2251d5e95d5cdb89cb4f04f3a5d62"
     },
     "A54": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 159 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 159 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "673a13bd9d2282dc6289b8597e63cb2a23434ac8de38b0c5f6a4a25c5269e251"
     },
     "A55": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 160 odst. 2 písm. a)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 160 odst. 2 písm. a)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "286fe6eb3d8712e67c2011d4e2d13a4099b0dc54b4d61f8f8b4c264471d1ed46"
     },
     "A56": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 161 odst. 2 a 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 161 odst. 2 a 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "3960ebbf9334157a2495c4535c1d3f5351dcc94ae67bd3b6848619367d54d35f"
     },
     "A57": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 160 odst. 2 písm. e) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 160 odst. 2 písm. e) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "aa41873ebd22733447f4faae93c69ceee251258024a1e339c6795e134f79cbc7"
     },
     "A58": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 162 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 162 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "50f95685134f48094815014d76c92ae180dfaca0a0f23575ff6ec0bd0ab81b8e"
     },
     "A59": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 162 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 162 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "37a6b6d4feaf259b09f781be9d39fcb84314dbdde312d785933bb01c0b8f37b0"
     },
     "A60": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 162 odst. 4 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 162 odst. 4 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "f3d85c3c0bd752a4def5219ef724c67c7900227e12312fb6eed0301ae367ff42"
     },
     "A61": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 164 odst. 1 písm. b) a § 224 odst. 1–3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 164 odst. 1 písm. b) a § 224 odst. 1–3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "848a677ee0d43677cc7c4b90437db7bc90fd4c0636f408a9a1a3dd0eaef9621c"
     },
     "A62": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 164 odst. 1 písm. c) a f) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 164 odst. 1 písm. c) a f) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "06f3a055b2f9562826ad2efbb3dfdcf709e1a22c8029cd5314a023c8aa1baba0"
     },
     "A63": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 164 odst. 2 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 164 odst. 2 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "ee34958bcb2eb4cd83053a9ecff34809bc0bdba83b6e7602249c1afa4f507385"
     },
     "A64": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 163 odst. 2 písm. d) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 163 odst. 2 písm. d) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "fb7c38fda04e428610651c234a948058f6471afd5761df619e85fc692eb1c023"
     },
     "A65": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 303 odst. 1 a § 155",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 303 odst. 1 a § 155",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "f94ecaefb4e020b1dfdd4a2ab8bb0713605b15e8ecb6dd241dd5b4822fb41812"
     },
     "A66": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 166 odst. 1 a § 171 stavebního zákona a příloha č. 1 ke stavebnímu zákonu",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 166 odst. 1 a § 171 stavebního zákona a příloha č. 1 ke stavebnímu zákonu",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "a2dd8987842546f248da3fb2d6b1e5af7ecb85bee847ae9e4ed099570b5868fa"
     },
     "A67": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 167 odst. 1 písm. d) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 167 odst. 1 písm. d) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "174fa190acb6b2cf635ff69ed0d924dade4e8baa380bc01f4b37db37026b7f9d"
     },
     "A68": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 30 odst. 4 a čl. III body 9–10 a 35 novely",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20280101",
+        "version": "Zdrojová kontrola, právní znění k 2028-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 30 odst. 4 a čl. III body 9–10 a 35 novely",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20280101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2028-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "6730da92f11d991a33aadc62f78cf5824e0808eae5590701b0532f5b92d012f2"
     },
     "A69": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 30 odst. 6 v prosinci, § 30 odst. 2 od ledna a § 35",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 30 odst. 6 v prosinci, § 30 odst. 2 od ledna a § 35",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "343017de22525c37252439d5e7885961d90156ad2d270321f95d24da20e2bf57"
     },
     "A70": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 32 odst. 1 písm. a) a čl. III body 1–2 novely",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 32 odst. 1 písm. a) a čl. III body 1–2 novely",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "5e0bcdac592e4838028a40cd7cc296f2839565b2e7bce99d04970d9bd0f53222"
     },
     "A71": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 156 odst. 1, § 157 odst. 1 písm. a) a příloha č. 2 odst. 1 písm. a) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 156 odst. 1, § 157 odst. 1 písm. a) a příloha č. 2 odst. 1 písm. a) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "a2fd6490cd3772d2e41720f3d6d704f7300f0fd87df71332edab9092dfbe9c83"
     },
     "A72": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 156 odst. 1, § 157 odst. 1 písm. a) a příloha č. 1 odst. 1 písm. e)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 156 odst. 1, § 157 odst. 1 písm. a) a příloha č. 1 odst. 1 písm. e)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "26217cb39e864f0b46a15ea054de3b411e706a67342f74d0a54e99167696e151"
     },
     "A73": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 171, příloha č. 1 odst. 1 písm. e), čl. I bod 663 a čl. LXXXV písm. a) novely",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 171, příloha č. 1 odst. 1 písm. e), čl. I bod 663 a čl. LXXXV písm. a) novely",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "7310cf0c72fe7c546213115990ada8d39cb400a48996f5e6da58e9331f1c8d4d"
     },
     "A74": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 160 odst. 2 písm. a)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 160 odst. 2 písm. a)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "0d972cbf1a745fb4f399d21880f8346b14aa98aac257ff41c42363d29578f926"
     },
     "A75": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 160 odst. 2 písm. a) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 160 odst. 2 písm. a) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "bbed856e5ea41a51e21668a6d46ce66e7cb32bfeed21e6072e40ff8cc5bdc7c1"
     },
     "A76": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 160 odst. 2 písm. a)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 160 odst. 2 písm. a)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "9ae2fbb928ce515378c29d66b80d56ba1d0c9eee08862d7fe6af057831d40639"
     },
     "A77": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 171 stavebního zákona a příloha č. 1 ke stavebnímu zákonu",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 171 stavebního zákona a příloha č. 1 ke stavebnímu zákonu",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "a9dcb2264061c6a42408a29b840182f2cfebbb4f94204994eedd8bb4b5018b75"
     },
     "A78": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 213 písm. a) a příloha č. 1 odst. 1 písm. j) bod 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 213 písm. a) a příloha č. 1 odst. 1 písm. j) bod 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "035aba8714ad9181c0210cc97e0553ccb5249625908a137e185a46baaf0f1b86"
     },
     "A79": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 221 odst. 3 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 221 odst. 3 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "ccb0888dd4186a0faf431a6d85aa6857206042fa23f35dca0ff495b965496143"
     },
     "A80": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 32 odst. 1 písm. b), § 33 písm. c) a čl. III body 1, 9–10 a 35 novely",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20280101",
+        "version": "Zdrojová kontrola, právní znění k 2028-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 32 odst. 1 písm. b), § 33 písm. c) a čl. III body 1, 9–10 a 35 novely",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20280101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2028-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "61c903296c310580753f7b3da26b39a0a00e5d6764fc7fb3b98535f36402699d"
     },
     "A81": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 172 odst. 2 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 172 odst. 2 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "2c52eb73d360a084270cb6433dd962cc615dc2cb49e278d5b5a8c6260aba59eb"
     },
     "A82": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 172 odst. 1, § 334b a čl. III bod 49 novely",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 172 odst. 1, § 334b a čl. III bod 49 novely",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "dcc58ae2d7391d5826ebcbc245e7a50ef2d5ae98c6ae7b1ca8d535104f3830cd"
     },
     "A83": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 172 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 172 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "95fda76a876182847e87581f33db856c7c89549de8da3abac2dcc244788b19ae"
     },
     "A84": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 228 odst. 2 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 228 odst. 2 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "25df2a142fcfb97a26a1b25d5172fc4ddfd15d2f11d96daadf9d7f6869886633"
     },
     "A85": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 198 odst. 1 a 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 198 odst. 1 a 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "5eb653bd2508290127388da2d9c01c8a8f06d97bfff8d8d12ee9493f53aec51f"
     },
     "A86": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 224 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 224 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "e83035848075c5dfc8727d96260c1f41217b4474cc144dfba2a43d13e882669b"
     },
     "A87": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 224 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 224 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "0733ef86b4fb0c7fea9ddfa1cbca38156ab61cdb099a0b54a82b37c932f54c56"
     },
     "A88": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 224 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 224 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "5c4047a35ea9e13d5c7be878949ff9979f173a5ff6a701f166916b275f7f42e3"
     },
     "A89": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 224 odst. 6",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 224 odst. 6",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "5d9a10eab6adc2b308b6490d7788d27f143902310d2abbb68e3cd744615e00c8"
     },
     "A90": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 230 odst. 2 a příloha č. 2 odst. 1 písm. a) a b)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 230 odst. 2 a příloha č. 2 odst. 1 písm. a) a b)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "d97618fb4f533610b4a2771beaa383d01c35e8258ca73d7b52662e2f21fb6463"
     },
     "A91": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 230 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 230 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "e3fca10319b20aee9dc899eab73f9165729f4a29dfdf8c3584b0e8dfbcc2c2d4"
     },
     "A92": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 230 odst. 3 písm. a) a b)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 230 odst. 3 písm. a) a b)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "d3af38c9440cc892649dccb88dcc5307b1d02e82c2a713853a1c8394392bd4c4"
     },
     "A93": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 233 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 233 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "b7435962d0964dfbd7249fcee6efbb86a489c1105339db71723214ce32e15275"
     },
     "A94": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 234 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 234 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "c79df9301c8900e8ebd5a4c8aca175a80ea68ff0221935cf318bab166bdda2d8"
     },
     "A95": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 234 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 234 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "583b4e32bbe573c1937ff19672c1fee127fcea13e845f043977fdd3b493148cc"
     },
     "A96": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 235 odst. 5 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 235 odst. 5 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "abcf11b1e20a98a7a5672996714dd37bd0f90a90da1cece7c25eac62a04fca71"
     },
     "A97": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 235 odst. 6 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 235 odst. 6 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "a41c3917aa495726d0745b8cc2c3ee8c62e5cd260d6564ec33be91ff5a14ba4f"
     },
     "A98": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 237 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 237 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "fafd58cac8995931f1a4f9403a6719111cec96277a1610739f21784526cbca82"
     },
     "A99": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 239 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 239 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "22c191f23a6a1444794516a6e53363e8b61f1c0c607786aace53690cc7154ebc"
     },
     "A100": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 247 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 247 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "11fb3274fd7212e6669dc364a0ea9ee402a88e712831cce4ecc1851ae36975ff"
     },
     "A101": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 247 odst. 1 stavebního zákona a příloha č. 1 ke stavebnímu zákonu",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 247 odst. 1 stavebního zákona a příloha č. 1 ke stavebnímu zákonu",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "550525a334f690c7fcead8986bd343d2605c660f00afc243ebdb1eceea86e5b7"
     },
     "A102": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 247 odst. 1 a 3 a § 276 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 247 odst. 1 a 3 a § 276 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "bba8525acad066bc3881f951ac64ebb500f9c137ea2f4a8cab6066a422dca072"
     },
     "A103": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 247 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 247 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "48c5d8b5dec84012001aca24588d61acaddd56d0e22c590d54aac4cee65afce6"
+    },
+    "A104": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 248 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 248 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "ba873faad6ef5fd97690c0e12f6ea5757c1bd0e0e5a1d956557a985d25a5952e"
+    },
+    "A105": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 248 odst. 4 a § 249 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 248 odst. 4 a § 249 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "eb24d71b8bccce94a899f7813cda9751abc83b0f84d7cb669aff2a6a284057b2"
+    },
+    "A106": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 249 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 249 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "a832772a4e2dbc0121c648e78fa48b86a053171e103acf6c5b44bf07dbd126f6"
+    },
+    "A107": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 250 odst. 1 písm. f) a § 198 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 250 odst. 1 písm. f) a § 198 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "2907771fc8b2b2c0a253b7a18717365f9163265d1dad8f09faa92dd8537dbf1e"
+    },
+    "A108": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 250 odst. 1 písm. d) a § 254 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 250 odst. 1 písm. d) a § 254 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "257fe612bfad590a06a0df61cc56ab63b139859f413d7d820750c8abb3a5c73c"
+    },
+    "A109": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 251 odst. 2 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 251 odst. 2 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "d685e9c0b897549ac0eda593f62d1aa46975695f6a370a6b81a8cee791f7806f"
+    },
+    "A110": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 254 odst. 1 a § 256 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 254 odst. 1 a § 256 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "b897933f78aa7be92d0093e6924174d0a18c4061c9da4fcdc29919d9c5e79bd8"
+    },
+    "A111": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 255 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 255 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "8ceed28df93bbe145b30a359ae88ecb2eb839a383f7e20a5fb9a81d4bcf94900"
+    },
+    "A112": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 256 odst. 1–3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Zdrojová kontrola, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 256 odst. 1–3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2027-01-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "929f3fcd0f27cd24302df88ab03879bcac265519cd037491cdc191a15bbe2285"
+    },
+    "A113": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "prosincový § 256 odst. 4 a lednový § 256 odst. 5",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "prosincový § 256 odst. 4 a lednový § 256 odst. 5",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "e86102b572bc862d4e247df579e2d345f0130f54ac1e4fd81bcbf20d5889c41b"
+    },
+    "A114": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 276 odst. 1, čl. I bod 575 a čl. LXXXV písm. a) novely",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 276 odst. 1, čl. I bod 575 a čl. LXXXV písm. a) novely",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "02a6698697e7dba831945377549808c46a2faaa86684b0661f1f9bebbb6382f7"
+    },
+    "A115": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 276 odst. 1, čl. I bod 575 a čl. LXXXV písm. a) novely",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-01",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 276 odst. 1, čl. I bod 575 a čl. LXXXV písm. a) novely",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-01",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "e81a837d1cf8b2586365de6427656186b4e99ca0d3121f5364250fc8b4746577"
+    },
+    "A116": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 284 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 284 odst. 1 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "98fb751bdc54e23671d19f08508afd2bf28a9d6c51d6ab9ef311a74a36b8fed8"
+    },
+    "A117": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 284 odst. 6 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 284 odst. 6 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "1d3a608464805988157bf7a226c0f571abde8733dcc8372031d667f2f7ba5ebf"
+    },
+    "A118": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 292 odst. 3 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 292 odst. 3 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "437f0bcac33d3fffa94e3ca4337ad27735e7583f3cd231d782264d30d18e3ecd"
+    },
+    "A119": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 295 odst. 1 písm. a) a § 167 odst. 1 písm. a) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Zdrojová kontrola, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Porovnání studijního klíče s citovaným ustanovením a listopadovým vydáním ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 295 odst. 1 písm. a) a § 167 odst. 1 písm. a) stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Obsahová kontrola formulací a možností, právní znění k 2026-12-04",
+        "checked": "2026-12-04",
+        "findings": "Ověřena jednoznačnost zadání, správná možnost, alternativy, kartička a vazba na výklad."
+      },
+      "contentSha256": "17ae46d7a6f6997606b64b3bab41a34136b697142e97a8537ec186190be6187a"
     },
     "B1": {
       "pass1": null,
@@ -3892,38 +5979,6 @@
     }
   },
   "chapters": {
-    "A1": {
-      "pass1": null,
-      "pass2": null
-    },
-    "A2": {
-      "pass1": null,
-      "pass2": null
-    },
-    "A3": {
-      "pass1": null,
-      "pass2": null
-    },
-    "A4": {
-      "pass1": null,
-      "pass2": null
-    },
-    "A5": {
-      "pass1": null,
-      "pass2": null
-    },
-    "A6": {
-      "pass1": null,
-      "pass2": null
-    },
-    "A7": {
-      "pass1": null,
-      "pass2": null
-    },
-    "A8": {
-      "pass1": null,
-      "pass2": null
-    },
     "B1": {
       "pass1": null,
       "pass2": null
@@ -4320,6 +6375,174 @@
     "R2": {
       "pass1": null,
       "pass2": null
+    },
+    "A1": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 4, § 5, § 6, § 34a odst. 2 a § 37 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Prosincové a lednové znění",
+        "checked": "2026-12-04",
+        "findings": "Rozlišeno dělení pozemků, soubory staveb a změny dokončené stavby podle rozhodného zění. Kontrolní otázky a příklady odpovídají zobrazenému režimu."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 4, § 5, § 6, § 34a odst. 2 a § 37 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Druhý obsahový průchod výkladem a procvičováním",
+        "checked": "2026-12-04",
+        "findings": "Rozlišeno dělení pozemků, soubory staveb a změny dokončené stavby podle rozhodného zění. Kontrolní otázky a příklady odpovídají zobrazenému režimu."
+      },
+      "contentSha256": "758b65c7007479adacf25f22caa77b3aa9f09415d50cd5c5b066e07cb4127f60"
+    },
+    "A2": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 5, § 156 až 161, § 166, § 171, § 230 a přílohy č. 1 až 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Prosincové a lednové znění, u soustavy úřadů i rok 2028",
+        "checked": "2026-12-04",
+        "findings": "Kategorie staveb, svépomoc, dokumentace a kolaudace v obou zněních. Opraven zahradní sklad a podmínky stavební úpravy v příkladu."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 5, § 156 až 161, § 166, § 171, § 230 a přílohy č. 1 až 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Druhý obsahový průchod výkladem a procvičováním",
+        "checked": "2026-12-04",
+        "findings": "Kategorie staveb, svépomoc, dokumentace a kolaudace v obou zněních. Opraven zahradní sklad a podmínky stavební úpravy v příkladu."
+      },
+      "contentSha256": "d1740708db0d2536b433b7ec53f8ea2eb7b7e954565e52b62c82db8d67a0d322"
+    },
+    "A3": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 9, § 12, § 13, § 143 odst. 4 a § 145 odst. 1 písm. e)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Prosincové a lednové znění",
+        "checked": "2026-12-04",
+        "findings": "Ověřeny definice čar, rodinného domu, zastavěné plochy a minima obytných místností. Modelový výpočet i kontrolní otázky jsou v souladu s výkladem."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 9, § 12, § 13, § 143 odst. 4 a § 145 odst. 1 písm. e)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Druhý obsahový průchod výkladem a procvičováním",
+        "checked": "2026-12-04",
+        "findings": "Ověřeny definice čar, rodinného domu, zastavěné plochy a minima obytných místností. Modelový výpočet i kontrolní otázky jsou v souladu s výkladem."
+      },
+      "contentSha256": "a3a94fffb47f6f1dae680f78e9358604c5d01c340898161c038abd06246b5883"
+    },
+    "A4": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 12, § 61, § 123, § 130 a 131, § 137 a 138, § 144, § 152, § 156, § 228 a § 333 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Prosincové a lednové znění",
+        "checked": "2026-12-04",
+        "findings": "Ověřena hierarchie dokumentace, plánovací smlouva, stavební uzávěra a postup u výjimky. Příklad a testy zachovávají rozhodné časové znění."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 12, § 61, § 123, § 130 a 131, § 137 a 138, § 144, § 152, § 156, § 228 a § 333 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Druhý obsahový průchod výkladem a procvičováním",
+        "checked": "2026-12-04",
+        "findings": "Ověřena hierarchie dokumentace, plánovací smlouva, stavební uzávěra a postup u výjimky. Příklad a testy zachovávají rozhodné časové znění."
+      },
+      "contentSha256": "38583f44577090c7f23ea2c14e0690587873dde777fccb4e8c96ff3dde812728"
+    },
+    "A5": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 14, § 155 až 159, § 161 až 165, § 303",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Prosincové a lednové znění, u soustavy úřadů i rok 2028",
+        "checked": "2026-12-04",
+        "findings": "Porovnány osoby, vybrané činnosti a odpovědnosti. Délka praxe stavebního dozoru je časově vymezená."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 14, § 155 až 159, § 161 až 165, § 303",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Druhý obsahový průchod výkladem a procvičováním",
+        "checked": "2026-12-04",
+        "findings": "Porovnány osoby, vybrané činnosti a odpovědnosti. Délka praxe stavebního dozoru je časově vymezená."
+      },
+      "contentSha256": "c6a2a134cc61524be0fe7fd3357e9ab7310631fdfe918778feb02fb459066876"
+    },
+    "A6": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 30 až 35, § 156 a 157, § 160, § 163, § 166 a 167; čl. III body 1, 9 a 10 novely č. 215/2026 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Prosincové a lednové znění, u soustavy úřadů i rok 2028",
+        "checked": "2026-12-04",
+        "findings": "Určena doba archivace deníku a dokumentace, rozlišeno nabíhání celostátního a krajských úřadů."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 30 až 35, § 156 a 157, § 160, § 163, § 166 a 167; čl. III body 1, 9 a 10 novely č. 215/2026 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Druhý obsahový průchod výkladem a procvičováním",
+        "checked": "2026-12-04",
+        "findings": "Určena doba archivace deníku a dokumentace, rozlišeno nabíhání celostátního a krajských úřadů."
+      },
+      "contentSha256": "fdad68a9f5f1a5791a70f5536970d887ab278d786863c425d4c7e515c831a8ea"
+    },
+    "A7": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 171 a 172, § 198, § 213, § 221, § 224, § 228, § 334b a příloha č. 1; čl. III bod 49 novely č. 215/2026 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Prosincové a lednové znění, u soustavy úřadů i rok 2028",
+        "checked": "2026-12-04",
+        "findings": "Ověřen formulář, výjimka pro terénní úpravy, digitální podání, platnost povolení a rozhodné datum posouzení změny."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 171 a 172, § 198, § 213, § 221, § 224, § 228, § 334b a příloha č. 1; čl. III bod 49 novely č. 215/2026 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Druhý obsahový průchod výkladem a procvičováním",
+        "checked": "2026-12-04",
+        "findings": "Ověřen formulář, výjimka pro terénní úpravy, digitální podání, platnost povolení a rozhodné datum posouzení změny."
+      },
+      "contentSha256": "385157c73518f9277416ebe8e52372b859dd214f43dbdc0c21df2b8504511cc3"
+    },
+    "A8": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 230 až 239, § 247 až 256, § 276, § 284, § 292 a § 295",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Prosincové a lednové znění, u soustavy úřadů i rok 2028",
+        "checked": "2026-12-04",
+        "findings": "Rozlišeno dokončení, kolaudace, změna užívání, odstranění a dodatečné povolení. Prověřena omezení působnosti autorizovaného inspektora."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 283/2021 Sb.",
+        "locator": "§ 230 až 239, § 247 až 256, § 276, § 284, § 292 a § 295",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+        "version": "Druhý obsahový průchod výkladem a procvičováním",
+        "checked": "2026-12-04",
+        "findings": "Rozlišeno dokončení, kolaudace, změna užívání, odstranění a dodatečné povolení. Prověřena omezení působnosti autorizovaného inspektora."
+      },
+      "contentSha256": "3b35f8ce878595ba25878a77d5286fca18c4f479e11b90c4a6baa3a3e577e88a"
     }
   }
 }

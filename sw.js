@@ -1,5 +1,5 @@
-const VERSION='47', C='tp00-v'+VERSION;
-const ASSETS=['./index.html','./style.css','./app.js','./legal-review.js','./flashcards.js','./lectures.js','./learning.js','./adaptive.js','./exam.js','./manifest.json','./icon.svg','./questions.json','./reviewed-questions.json','./legislativa/index.html','./legislativa/data.js','./legislativa/app.js','./legislativa/style.css','./legislativa/snapshot.js','./legislativa/snapshot-schema.json','./legislativa/courses.js','./legislativa/training.js'];
+const VERSION='48', C='tp00-v'+VERSION;
+const ASSETS=['./index.html','./style.css','./app.js','./legal-review.js','./flashcards.js','./lectures.js','./learning.js','./adaptive.js','./exam.js','./manifest.json','./icon.svg','./questions.json','./reviewed-questions.json','./content-review.json','./legislativa/index.html','./legislativa/data.js','./legislativa/app.js','./legislativa/style.css','./legislativa/snapshot.js','./legislativa/snapshot-schema.json','./legislativa/courses.js','./legislativa/training.js'];
 const root=new URL(self.registration.scope);
 const canonical=p=>new URL(p,root).href;
 const CORE=new Set(ASSETS.map(canonical));

@@ -1,8 +1,8 @@
 [
   {
     "id": "A1",
-    "q": "Co zahrnuje záměr podle stavebního zákona?",
-    "a": "stavby a jejich soubory, zařízení, údržbu dokončených staveb, změny využití území a stanovení ochranných pásem",
+    "q": "Záměrem se podle stavebního zákona rozumí",
+    "a": "stavba, soubor staveb, zařízení, údržba dokončené stavby, změna využití území a stanovení ochranného pásma",
     "src": "§ 4 odst. 1 stavebního zákona",
     "topic": "A"
   },
@@ -16,14 +16,14 @@
   {
     "id": "A3",
     "q": "Považuje se za stavbu také výrobek plnící funkci stavby?",
-    "a": "Ano",
+    "a": "ano",
     "src": "§ 5 odst. 1 věta poslední stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A4",
     "q": "Musí být stavba pevně spojena se zemí?",
-    "a": "Ne",
+    "a": "ne",
     "src": "§ 5 odst. 1 stavebního zákona",
     "topic": "A"
   },
@@ -44,49 +44,49 @@
   {
     "id": "A7",
     "q": "Používá-li stavební zákon pojem stavba, rozumí tím podle okolností také její část nebo změna dokončené stavby?",
-    "a": "Ano",
+    "a": "ano",
     "src": "§ 5 odst. 6 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A8",
     "q": "Souborem staveb se rozumí",
-    "a": "související stavby v jednom či více navazujících záměrech nebo etapách, spojené územím nebo účelem",
+    "a": "vzájemně související stavby, jimiž se v rámci jednoho záměru, více souvisejících záměrů anebo v etapách uskutečňuje výstavba na souvislém území nebo za společným účelem",
     "src": "§ 5 odst. 3 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A9",
     "q": "Stavbou hlavní v rámci souboru staveb se rozumí",
-    "a": "stavba rozhodná pro účel výstavby, druh stavby a příslušnost stavebního úřadu celého souboru",
+    "a": "stavba, která určuje účel výstavby, druh stavby a příslušnost stavebního úřadu k celému souboru staveb",
     "src": "§ 5 odst. 4 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A10",
     "q": "Musí soubor staveb vždy obsahovat stavbu hlavní?",
-    "a": "Ano",
+    "a": "ano",
     "src": "§ 5 odst. 4 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A11",
     "q": "Rozumí se změnou dokončené stavby pouze nástavba, přístavba a stavební úprava?",
-    "a": "Ne, patří sem i změna účelu užívání, změna trvání dočasné stavby, její přeměna na trvalou nebo zákonem určená změna činnosti",
+    "a": "ne, změnou dokončené stavby se rozumí také změna účelu užívání stavby, změna doby trvání dočasné stavby, změna dočasné stavby na stavbu trvalou nebo zákonem vymezená změna činnosti",
     "src": "§ 6 odst. 2 písm. a) a b) stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A12",
     "q": "Může stavební úpravou dojít ke změně výšky stavby?",
-    "a": "Ne, v případě změny výšky stavby se jedná o nástavbu.",
+    "a": "ne, v případě změny výšky stavby se jedná o nástavbu",
     "src": "§ 6 odst. 1 písm. c) stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A13",
     "q": "Rozumí se staveništěm také místo, na kterém se stavba odstraňuje?",
-    "a": "Ano",
+    "a": "ano",
     "src": "§ 9 odst. 1 stavebního zákona",
     "topic": "A"
   },
@@ -100,20 +100,20 @@
   {
     "id": "A15",
     "q": "Uliční čarou se rozumí",
-    "a": "rozhraní uličního prostranství a bloků",
+    "a": "hranice mezi uličním prostranstvím a bloky",
     "src": "§ 12 písm. n) stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A16",
     "q": "Stavební čarou se rozumí",
-    "a": "rozhraní mezi stavbou a nezastavěnou částí pozemku, která určuje polohu hrany stavby ve výši rostlého nebo upraveného terénu",
+    "a": "rozhraní mezi stavbou a nezastavěnou částí pozemku, které určuje polohu hrany stavby ve výši rostlého nebo upraveného terénu",
     "src": "§ 12 písm. p) stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A17",
-    "q": "Stavební prolukou se rozumí",
+    "q": "Stavební prolukou se rozumí nezastavěný prostor ve stávající souvislé zástavbě, včetně nezastavěného nároží, který je určen k zastavění",
     "a": "nezastavěný prostor ve stávající souvislé zástavbě, včetně nezastavěného nároží, který je určen k zastavění",
     "src": "§ 12 písm. q) stavebního zákona",
     "topic": "A"
@@ -121,14 +121,14 @@
   {
     "id": "A18",
     "q": "Může být budova stavebně otevřená (např. přístřešek)?",
-    "a": "ne, budova musí být navenek převážně uzavřená obvodovými stěnami a střešní konstrukcí.",
+    "a": "ne, budova musí být navenek převážně uzavřená obvodovými stěnami a střešní konstrukcí",
     "src": "§ 13 písm. a) stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A19",
     "q": "Je rodinným domem stavba pro bydlení, která obsahuje i třetí nadzemní podlaží?",
-    "a": "Ano, pokud je třetí nadzemní podlaží ustoupené od vnějšího líce obvodové stěny budovy orientované k uliční čáře alespoň o 2 metry",
+    "a": "ano, pokud je třetí nadzemní podlaží ustoupené od vnějšího líce obvodové stěny budovy orientované k uliční čáře alespoň o 2 metry",
     "src": "§ 13 písm. c) stavebního zákona",
     "topic": "A"
   },
@@ -142,42 +142,42 @@
   {
     "id": "A21",
     "q": "Přístupností se rozumí",
-    "a": "podmínky umožňující osobám s pohybovým, zrakovým či sluchovým postižením bezpečně a samostatně využívat stavby a pozemky podle jejich účelu",
+    "a": "vytváření podmínek pro samostatné a bezpečné využití pozemků a staveb podle jejich potřeby a účelu osobami s pohybovým, zrakovým nebo sluchovým postižením s cílem zajištění jejich bezpečnosti a nezbytného bezbariérového užívání",
     "src": "§ 13 písm. d) stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A22",
     "q": "Jaká je nejmenší možná podlahová plocha obytné místnosti v případě, že byt tvoří více než jedna obytná místnost?",
-    "a": "8 m2",
+    "a": "8 m²",
     "src": "§ 13 písm. i) a l) stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A23",
     "q": "Jaká je nejmenší možná podlahová plocha obytné místnosti v případě, že byt tvoří pouze jedna obytná místnost?",
-    "a": "16 m2",
+    "a": "16 m²",
     "src": "§ 13 písm. i) a l) stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A24",
-    "q": "Uvádí zákonná definice přístupnosti výslovně doprovod dítěte v kočárku nebo dítěte do tří let?",
-    "a": "Ne",
+    "q": "Zahrnuje definice přístupnosti výslovně také osobu doprovázející dítě v kočárku nebo dítě do 3 let?",
+    "a": "ne",
     "src": "§ 13 písm. d) stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A25",
-    "q": "Zahrnuje zastavěná plocha stavby plochy balkonů a arkýřů?",
-    "a": "Ne",
+    "q": "Započítávají se plochy balkonů a arkýřů do zastavěné plochy stavby?",
+    "a": "ne",
     "src": "§ 13 písm. o) stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A26",
     "q": "Rozumí se stavebníkem též osoba, která pro sebe žádá vydání povolení odstranění stavby nebo stavbu odstraňuje?",
-    "a": "Ano",
+    "a": "ano",
     "src": "§ 14 písm. a) stavebního zákona",
     "topic": "A"
   },
@@ -198,14 +198,14 @@
   {
     "id": "A29",
     "q": "Musí stavební dozor vykonávat autorizovaná osoba?",
-    "a": "Ne, postačí VŠ vzdělání stavebního či architektonického směru nebo stavební SŠ s maturitou a nejméně pěti lety praxe při provádění staveb",
+    "a": "ne, postačí fyzická osoba s vysokoškolským vzděláním stavebního nebo architektonického směru nebo se středním vzděláním stavebního směru s maturitní zkouškou a alespoň 5 lety praxe při provádění staveb",
     "src": "§ 14 písm. g) a § 165 odst. 1 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A30",
     "q": "Může při provádění nástavby rodinného domu být zajištěn pouze stavební dozor?",
-    "a": "Ne, u všech staveb pro bydlení včetně jejich změn musí být vždy zajištěn stavbyvedoucí.",
+    "a": "ne, u všech staveb pro bydlení včetně jejich změn musí být vždy zajištěn stavbyvedoucí",
     "src": "§ 159 odst. 1 stavebního zákona",
     "topic": "A"
   },
@@ -239,14 +239,14 @@
   },
   {
     "id": "A35",
-    "q": "Které druhy ÚPD jsou nadřazené regulačnímu plánu?",
-    "a": "územní plán, zásady územního rozvoje i územní rozvojový plán",
+    "q": "Která územně plánovací dokumentace je nadřazená regulačnímu plánu?",
+    "a": "územní plán, zásady územního rozvoje a územní rozvojový plán",
     "src": "§ 12 písm. r) bod 1 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A36",
-    "q": "Které druhy ÚPD jsou nadřazené územnímu plánu?",
+    "q": "Která územně plánovací dokumentace je nadřazená územnímu plánu?",
     "a": "zásady územního rozvoje a územní rozvojový plán",
     "src": "§ 12 písm. r) bod 2 stavebního zákona",
     "topic": "A"
@@ -261,7 +261,7 @@
   {
     "id": "A38",
     "q": "K čemu slouží územní opatření o stavební uzávěře?",
-    "a": "omezit či zakázat nezbytný rozsah výstavby ohrožující budoucí využití území podle připravované ÚPD nebo jiného rozhodnutí či opatření o jeho využití",
+    "a": "k omezení nebo zákazu stavební činnosti v nezbytném rozsahu, pokud by mohla ztížit nebo znemožnit budoucí využití území podle připravované územně plánovací dokumentace nebo podle jiného rozhodnutí či opatření v území upravujícího jeho využití",
     "src": "§ 123 odst. 1 stavebního zákona",
     "topic": "A"
   },
@@ -281,23 +281,23 @@
   },
   {
     "id": "A41",
-    "q": "Musí se požadavky na výstavbu uplatnit v celém rozsahu také na změny dokončených staveb?",
-    "a": "Ne; zákonné výjimky zahrnují závažné technické důvody, jiný veřejný zájem nebo zjevnou ekonomickou nepřiměřenost přínosům.",
+    "q": "Musí se požadavky na výstavbu v celém rozsahu uplatnit také na změny dokončených staveb?",
+    "a": "nemusí; v zákonem vymezeném rozsahu se neuplatní zejména tehdy, pokud je vylučují závažné územně technické nebo stavebně technické důvody, jiný veřejný zájem nebo jsou zjevně ekonomicky nepřiměřené vůči přínosům",
     "src": "§ 137 odst. 4 až 6 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A42",
-    "q": "Lze povolit výjimky z požadavků na výstavbu?",
-    "a": "Ano, při zachování účelu požadavku a bez ohrožení bezpečnosti, zdraví, života osob či zvířat, prostředí a sousedních nemovitostí.",
+    "q": "Lze povolit výjimku z požadavků na výstavbu?",
+    "a": "ano, pokud se tím neohrozí bezpečnost, ochrana zdraví nebo života osob či zvířat, životní prostředí, sousední pozemky nebo stavby a řešením bude dosaženo účelu sledovaného požadavkem",
     "src": "§ 138 odst. 1 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A43",
-    "q": "Které územní samosprávné celky mohou vydat nařízení, v němž stanoví podrobné požadavky na výstavbu pro své území odlišně od celostátní vyhlášky?",
-    "a": "Praha a krajská města",
-    "src": "§ 333 odst. 3 a § 152 odst. 2 stavebního zákona",
+    "q": "Které územní samosprávné celky mohou vydat nařízení, kterým stanoví podrobné požadavky na výstavbu odlišně od celostátního předpisu?",
+    "a": "hlavní město Praha a obce, ve kterých je sídlo kraje (krajská města)",
+    "src": "§ 333 odst. 3 ve spojení s § 152 odst. 2 stavebního zákona",
     "topic": "A"
   },
   {
@@ -310,90 +310,90 @@
   {
     "id": "A45",
     "q": "Lze mimo stavební pozemek umístit i stavbu rodinného domu?",
-    "a": "Ne; mimo stavební pozemek lze umístit jen parkovací stavby, zařízení staveniště a napojení na infrastrukturu a komunikace.",
+    "a": "ne, mimo stavební pozemek lze umístit jen stavby pro parkování, zařízení staveniště a připojení staveb na sítě technické infrastruktury a pozemní komunikace",
     "src": "§ 143 odst. 4 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A46",
     "q": "Patří mezi základní požadavky na stavby také přístupnost při užívání?",
-    "a": "Ano",
+    "a": "ano",
     "src": "§ 145 odst. 1 písm. e) stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A47",
     "q": "Patří mezi vybrané činnosti ověřování výsledků zeměměřických činností ve výstavbě a výkon dozoru projektanta?",
-    "a": "Ano",
+    "a": "ano",
     "src": "§ 155 písm. c) a d) stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A48",
     "q": "Musí být územní studie vždy zpracována projektantem?",
-    "a": "Ano",
+    "a": "ano",
     "src": "§ 156 odst. 1 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A49",
     "q": "Může dokumentaci některých jednoduchých staveb zpracovat jiná osoba než projektant?",
-    "a": "Ano, kromě jednoduchých staveb pro bydlení a rodinnou rekreaci a vodních děl; stavební nebo architektonické VŠ vzdělání, případně stavební maturita v oboru pozemních staveb a pět let praxe v projektování.",
+    "a": "ano, s výjimkou jednoduchých staveb pro bydlení a rodinnou rekreaci a vodních děl; osoba musí mít vysokoškolské vzdělání stavebního nebo architektonického směru, nebo střední vzdělání stavebního směru pro pozemní stavby s maturitní zkouškou, a alespoň 5 let praxe v projektování staveb",
     "src": "§ 156 odst. 2 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A50",
     "q": "Je vybranou činností ve výstavbě také zpracování dokumentace pro odstranění stavby?",
-    "a": "Ano, s výjimkou zpracování dokumentace pro odstranění některých jednoduchých staveb",
+    "a": "ano, s výjimkou zpracování dokumentace pro odstranění některých jednoduchých staveb",
     "src": "§ 155 písm. a) a § 157 odst. 1 písm. e) stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A51",
     "q": "Je výkon technického dozoru stavebníka vybranou činností?",
-    "a": "Ne, stavební zákon výkon technického dozoru stavebníka mezi vybrané činnosti nezařazuje",
+    "a": "ne, stavební zákon výkon technického dozoru stavebníka mezi vybrané činnosti nezařazuje",
     "src": "§ 155 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A52",
     "q": "Patří mezi vybrané činnosti odborné vedení provádění stavby, její změny a odborné vedení odstraňování stavby?",
-    "a": "Ano",
+    "a": "ano",
     "src": "§ 155 písm. b) stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A53",
     "q": "Může stavby, zařízení a terénní úpravy provádět a odstraňovat pouze stavební podnikatel?",
-    "a": "Ne, vymezené drobné a jednoduché stavby lze provádět svépomocí s výjimkami zejména pro jednoduché bytové domy, stavby OZE a vodní díla.",
-    "src": "§ 159 odst. 2 a 3 a přílohy 1 a 2 stavebního zákona",
+    "a": "ne, stavebník může za podmínek stavebního zákona provádět a odstraňovat svépomocí vymezené drobné a jednoduché stavby; zákon však stanoví výjimky, zejména pro jednoduché bytové domy, stavby využívající obnovitelné zdroje energie a vodní díla",
+    "src": "§ 159 odst. 2 a 3 stavebního zákona a přílohy č. 1 a 2 ke stavebnímu zákonu",
     "topic": "A"
   },
   {
     "id": "A54",
     "q": "Má stavební podnikatel povinnost zajistit odborné vedení provádění nebo odstraňování stavby stavbyvedoucím?",
-    "a": "Ano, tuto povinnost má",
+    "a": "ano, tuto povinnost má",
     "src": "§ 159 odst. 1 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A55",
     "q": "Je stavebník povinen před zahájením každé stavby, která podléhá povolení, zajistit vypracování dokumentace pro provádění stavby?",
-    "a": "Ne; povinnost se týká jednoduchých bytových domů podle přílohy 2 odst. 1 písm. b), vyhrazených a ostatních staveb.",
+    "a": "ne, dokumentace pro provádění stavby je povinná u jednoduchých bytových domů uvedených v příloze č. 2 odst. 1 písm. b), u vyhrazených staveb a u ostatních staveb",
     "src": "§ 160 odst. 2 písm. a) a § 157 odst. 1 písm. d) stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A56",
     "q": "U kterých staveb je stavebník povinen zajistit dozor projektanta nad prováděním stavby?",
-    "a": "U vyhrazených staveb",
+    "a": "u vyhrazených staveb",
     "src": "§ 161 odst. 3 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A57",
-    "q": "Kdo má povinnost zajistit, aby na stavbě nebo na staveništi byla k dispozici ověřená dokumentace pro povolení stavby a dokumentace pro provádění stavby?",
+    "q": "Kdo musí zajistit, aby byla na stavbě nebo staveništi k dispozici ověřená dokumentace pro povolení stavby a dokumentace pro provádění stavby, je-li povinná?",
     "a": "stavebník",
     "src": "§ 160 odst. 2 písm. e) stavebního zákona",
     "topic": "A"
@@ -401,7 +401,7 @@
   {
     "id": "A58",
     "q": "Je projektant při zpracování projektové dokumentace povinen jednat v součinnosti s dotčenými orgány a se stavebním úřadem?",
-    "a": "Ano",
+    "a": "ano",
     "src": "§ 162 odst. 1 stavebního zákona",
     "topic": "A"
   },
@@ -422,8 +422,8 @@
   {
     "id": "A61",
     "q": "Může se stavbyvedoucí při provádění stavby odchýlit od ověřené dokumentace pro povolení stavby?",
-    "a": "Ne, stavbyvedoucí musí řídit provádění stavby podle ověřené dokumentace pro povolení stavby",
-    "src": "§ 161 odst. 1 písm. b) stavebního zákona",
+    "a": "ne, stavbyvedoucí musí řídit provádění stavby podle ověřené dokumentace pro povolení stavby",
+    "src": "§ 164 odst. 1 písm. b) stavebního zákona",
     "topic": "A"
   },
   {
@@ -450,7 +450,7 @@
   {
     "id": "A65",
     "q": "Může fyzická osoba provádět vybrané činnosti ve výstavbě bez oprávnění podle autorizačního zákona?",
-    "a": "Ne, jedná se o přestupek",
+    "a": "ne, jedná se o přestupek",
     "src": "§ 303 odst. 1 a 5 a § 155 stavebního zákona",
     "topic": "A"
   },
@@ -465,259 +465,371 @@
     "id": "A67",
     "q": "Jak dlouho je vlastník stavby povinen uchovávat ověřenou dokumentaci pro povolení stavby a dokumentaci pro provádění stavby?",
     "a": "po celou dobu trvání stavby",
-    "src": "§ 167 písm. d) stavebního zákona",
+    "src": "§ 167 odst. 1 písm. d) stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A68",
-    "q": "Které správní orgány jsou stavebními úřady?",
-    "a": "Ministerstvo pro místní rozvoj, Ministerstvo dopravy, Ministerstvo průmyslu a obchodu, Dopravní a energetický stavební úřad, krajské stavební úřady, obecní stavební úřady a jiné stavební úřady",
-    "src": "§ 30 odst. 1 stavebního zákona",
+    "q": "Který správní orgán je nadřízeným správním orgánem autorizovaného inspektora?",
+    "a": "stavební úřad, který v dané věci vydal povolení záměru; nevydal-li je, úřad rozvoje území kraje, v němž má autorizovaný inspektor sídlo",
+    "src": "§ 30 odst. 4 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A69",
     "q": "Které správní orgány jsou jinými stavebními úřady?",
     "a": "Ministerstvo obrany, Ministerstvo vnitra a Ministerstvo spravedlnosti",
-    "src": "§35 stavebního zákona",
+    "src": "§ 30 odst. 2 a § 35 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A70",
-    "q": "Který stavební úřad je příslušný rozhodovat o vyhrazených stavbách?",
-    "a": "Dopravní a energetický stavební úřad",
-    "src": "§ 17 a 33 stavebního zákona a příloha č. 3 ke stavebnímu zákonu",
+    "q": "Který stavební úřad je příslušný ve věcech vyhrazených staveb?",
+    "a": "Úřad rozvoje území České republiky",
+    "src": "§ 32 odst. 1 písm. a) stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A71",
     "q": "Kdo může zpracovat dokumentaci pro povolení jednoduché stavby rodinného domu?",
-    "a": "Pouze projektant",
-    "src": "§ 157 odst. 1 písm. a) stavebního zákona",
+    "a": "pouze projektant",
+    "src": "§ 156 odst. 1, § 157 odst. 1 písm. a) a příloha č. 2 odst. 1 písm. a) stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A72",
     "q": "Kdo může zpracovat dokumentaci pro povolení stavby v případě stavební úpravy kostela, který byl prohlášen za kulturní památku za předpokladu, že při stavební úpravě dojde k zásahu do nosné konstrukce stavby?",
-    "a": "Pouze projektant",
-    "src": "§ 157 odst. 1 písm. a) stavebního zákona",
+    "a": "pouze projektant",
+    "src": "§ 156 odst. 1 a § 157 odst. 1 písm. a) stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A73",
-    "q": "Je nutné zpracovat dokumentaci pro povolení stavby v případě stavební úpravy spočívající ve změně dispozice bytu, pokud se nebude zasahovat do nosných konstrukcí stavby a nebude ovlivněna požární bezpečnost?",
-    "a": "Ne, jedná se o drobnou stavbu, pro kterou se dokumentace nezpracovává.",
-    "src": "§ 171 stavebního zákona",
+    "q": "Je nutné zpracovat dokumentaci pro povolení stavby při změně dispozice bytu, pokud není ovlivněna mechanická odolnost a stabilita stavby, významně se nemění její vzhled ani účel užívání a provedení nemůže negativně ovlivnit požární bezpečnost?",
+    "a": "ne, jde o drobnou stavební úpravu, která nevyžaduje povolení",
+    "src": "§ 171 stavebního zákona a příloha č. 1 odst. 1 písm. e) ke stavebnímu zákonu",
     "topic": "A"
   },
   {
     "id": "A74",
-    "q": "Kdo může zpracovat dokumentaci pro povolení jednoduché stavby garáže do 5 m výšky s jedním nadzemním podlažím, podsklepené nejvýše do hloubky 3 m?",
-    "a": "Projektant i osoba, která má vysokoškolské vzdělání stavebního nebo architektonického směru anebo střední vzdělání stavebního směru s maturitní zkouškou a alespoň 3 roky praxe v projektování staveb",
-    "src": "§ 157 odst. 1 písm. a) stavebního zákona",
+    "q": "Je u jednoduché stavby rodinného domu obecně povinná dokumentace pro provádění stavby?",
+    "a": "ne, stavební zákon ji u jednoduchého rodinného domu obecně nevyžaduje",
+    "src": "§ 157 odst. 1 písm. d), § 160 odst. 2 písm. a) a příloha č. 2 odst. 1 písm. a) stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A75",
-    "q": "Je možné provádět jednoduchou stavbu rodinného domu pouze na základě ověřené dokumentace pro povolení stavby?",
-    "a": "Ne, pro stavbu musí být zpracována dokumentace pro provádění stavby.",
-    "src": "§ 157 odst. 1 písm. d) stavebního zákona",
-    "topic": "A"
-  },
-  {
-    "id": "A76",
-    "q": "Je nutné zpracovat pro stavbu garáže do 5 m výšky s jedním nadzemním podlažím, podsklepené nejvýše do hloubky 3 m, dokumentaci pro provádění stavby?",
-    "a": "Ne, dokumentace pro provádění stavby není u této stavby povinná.",
-    "src": "§ 157 odst. 1 písm. d) stavebního zákona",
-    "topic": "A"
-  },
-  {
-    "id": "A77",
     "q": "Vyžaduje dokumentace pro provádění stavby schválení stavebního úřadu?",
-    "a": "Ne",
+    "a": "ne",
     "src": "§ 160 odst. 2 písm. a) stavebního zákona",
     "topic": "A"
   },
   {
+    "id": "A76",
+    "q": "U kterých staveb je povinná dokumentace pro provádění stavby?",
+    "a": "u jednoduchých bytových domů uvedených v příloze č. 2 odst. 1 písm. b), u vyhrazených staveb a u ostatních staveb",
+    "src": "§ 157 odst. 1 písm. d) a § 160 odst. 2 písm. a) stavebního zákona",
+    "topic": "A"
+  },
+  {
+    "id": "A77",
+    "q": "Které záměry nevyžadují povolení?",
+    "a": "drobné stavby a změny využití území, u kterých tak stanoví stavební zákon",
+    "src": "§ 171 stavebního zákona a příloha č. 1 ke stavebnímu zákonu",
+    "topic": "A"
+  },
+  {
     "id": "A78",
-    "q": "Je nutné dokumentaci pro provádění stavby zpracovat pouze u vyhrazených staveb?",
-    "a": "Ne, je nutné ji vyhotovit i u ostatních staveb a jednoduchých staveb pro bydlení a rodinnou rekreaci.",
-    "src": "§ 157 odst. 1 písm. d) stavebního zákona",
+    "q": "Vyžaduje povolení změny využití území terénní úprava do 1,5 m výšky o výměře 450 m² na pozemku, který nemá společnou hranici s veřejnou pozemní komunikací nebo veřejným prostranstvím?",
+    "a": "ano, protože výměra přesahuje 300 m²",
+    "src": "§ 213 písm. a) stavebního zákona a příloha č. 1 odst. 1 písm. j) bod 1 ke stavebnímu zákonu",
     "topic": "A"
   },
   {
     "id": "A79",
-    "q": "Které záměry nevyžadují povolení?",
-    "a": "drobné stavby a změny využití území, u kterých tak stanoví stavební zákon",
-    "src": "§ 171 a 214 stavebního zákona",
+    "q": "Umožňuje rámcové povolení provedení záměru?",
+    "a": "neumožňuje, rámcové povolení není povolením záměru",
+    "src": "§ 221 odst. 3 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A80",
-    "q": "Vyžaduje povolení změny využití území terénní úprava do 1,5 m výšky o výměře 450 m2 na pozemku, který nemá společnou hranici s veřejnou pozemní komunikací?",
-    "a": "Ano vyžaduje, protože má větší výměru než 300 m2",
-    "src": "§ 213 písm. a) a § 214 odst. 1 písm. a) stavebního zákona",
+    "q": "Který stavební úřad vydává rámcové povolení?",
+    "a": "Úřad rozvoje území České republiky pro stavby jaderného zařízení a související stavby; úřad rozvoje území kraje pro stavby v působnosti jiného stavebního úřadu včetně souvisejících staveb",
+    "src": "§ 32 odst. 1 písm. b) a § 33 písm. c) stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A81",
-    "q": "Kdy se povolení dělení nebo scelování pozemků nevydává?",
-    "a": "pokud je dělení nebo scelování pozemků schváleno pozemkovými úpravami",
-    "src": "§ 216 odst. 3 stavebního zákona",
-    "topic": "A"
-  },
-  {
-    "id": "A82",
-    "q": "Umožňuje rámcové povolení provedení záměru?",
-    "a": "neumožňuje, rámcové povolení není povolením záměru",
-    "src": "§ 221 odst. 2 stavebního zákona",
-    "topic": "A"
-  },
-  {
-    "id": "A83",
-    "q": "Který stavební úřad rámcové povolení vydává?",
-    "a": "Dopravní a energetický stavební úřad a krajské stavební úřady",
-    "src": "§ 33 odst. 2 písm. c) a § 34 písm. b) stavebního zákona",
-    "topic": "A"
-  },
-  {
-    "id": "A84",
     "q": "Jak lze podat žádost o povolení záměru?",
     "a": "žádost lze podat pouze na stanoveném formuláři",
     "src": "§ 172 odst. 2 stavebního zákona",
     "topic": "A"
   },
   {
-    "id": "A85",
-    "q": "Je možné projektovou dokumentaci pro povolení stavby předložit stavebnímu úřadu v listinné podobě?",
-    "a": "Ne, musí být vložena v elektronické podobě do evidence elektronických dokumentací",
-    "src": "§ 172 odst. 4 stavebního zákona",
+    "id": "A82",
+    "q": "Lze projektovou dokumentaci pro povolení stavby předložit stavebnímu úřadu v listinné podobě?",
+    "a": "zpravidla ne; je-li součástí podání dokumentace pro povolení záměru, lze podání učinit jen jako digitální úkon, s výjimkou staveb v areálu jaderného zařízení a podání vůči jinému stavebnímu úřadu",
+    "src": "§ 172 odst. 1 až 3 stavebního zákona",
     "topic": "A"
   },
   {
-    "id": "A86",
+    "id": "A83",
+    "q": "Musí žadatel k žádosti znovu přikládat elektronický dokument, který je již veden v evidenci stavebních postupů?",
+    "a": "nemusí, v žádosti může na tento elektronický dokument odkázat",
+    "src": "§ 172 odst. 3 stavebního zákona",
+    "topic": "A"
+  },
+  {
+    "id": "A84",
     "q": "Je žádost o výjimku z požadavků na výstavbu součástí žádosti o povolení záměru nebo ji lze podat samostatně?",
     "a": "žádost o výjimku z požadavků na výstavbu je součástí žádosti o povolení záměru",
     "src": "§ 228 odst. 2 stavebního zákona",
     "topic": "A"
   },
   {
-    "id": "A87",
-    "q": "Jak dlouhou dobu platí povolení stavby?",
-    "a": "Povolení stavby platí 2 roky, nejdéle 5 let ode dne nabytí právní moci; bylo-li provádění stavby zahájeno v době jeho platnosti, prodlužuje se doba platnosti povolení na 10 let ode dne právní moci povolení nebo rozhodnutí o prodloužení jeho platnosti.",
+    "id": "A85",
+    "q": "Jak dlouho platí povolení?",
+    "a": "povolení platí 2 roky, u staveb dopravní a technické infrastruktury 4 roky; stavební úřad může v odůvodněných případech stanovit dobu delší, nejvýše 7 let; bylo-li provádění záměru včas zahájeno, prodlužuje se platnost na 10 let",
     "src": "§ 198 odst. 1 stavebního zákona",
     "topic": "A"
   },
   {
-    "id": "A88",
+    "id": "A86",
     "q": "Co se ve stavebním zákoně rozumí změnou záměru před dokončením?",
-    "a": "Změna záměru oproti jeho povolení nebo oproti dokumentaci pro povolení stavby ověřené stavebním úřadem.",
+    "a": "změna záměru oproti jeho povolení nebo oproti dokumentaci pro povolení stavby ověřené stavebním úřadem",
     "src": "§ 224 odst. 1 stavebního zákona",
     "topic": "A"
   },
   {
-    "id": "A89",
-    "q": "Vyžaduje změna záměru před dokončením povolení?",
-    "a": "Ano, změnu záměru před dokončením lze realizovat jen na základě povolení",
+    "id": "A87",
+    "q": "Vyžaduje změna záměru před dokončením změnu povolení?",
+    "a": "ano, změnu záměru před dokončením lze realizovat jen na základě změny povolení",
     "src": "§ 224 odst. 2 stavebního zákona",
     "topic": "A"
   },
   {
-    "id": "A90",
-    "q": "Jaké odchylky od ověřené projektové dokumentace stavby se nepovažují za změnu stavby a projednávají se v kolaudačním řízení?",
-    "a": "nepodstatné odchylky, například ty, při kterých se nemění půdorysný ani výškový rozsah stavby",
+    "id": "A88",
+    "q": "Které odchylky od ověřené dokumentace pro povolení stavby se nepovažují za změnu stavby a projednají se v kolaudačním řízení?",
+    "a": "nepodstatné odchylky, při kterých se nemění půdorysný ani výškový rozsah stavby, mechanická odolnost a stabilita stavby, účel užívání ani požární bezpečnost, nebo jiné nepodstatné změny",
     "src": "§ 224 odst. 3 stavebního zákona",
     "topic": "A"
   },
   {
-    "id": "A91",
+    "id": "A89",
+    "q": "Podle jakých požadavků na výstavbu a stavu územně plánovací dokumentace se posuzuje změna záměru před dokončením?",
+    "a": "podle předpisů a územně plánovací dokumentace účinných ke dni podání žádosti o povolení původního záměru; na žádost stavebníka lze použít stav ke dni žádosti o změnu nebo ke dni rozhodnutí",
+    "src": "§ 224 odst. 6 stavebního zákona",
+    "topic": "A"
+  },
+  {
+    "id": "A90",
     "q": "Vyžadují všechny jednoduché stavby kolaudační rozhodnutí?",
-    "a": "Ne, kolaudační rozhodnutí vyžadují pouze jednoduché stavby pro bydlení a rodinnou rekreaci",
-    "src": "§ 230 odst. 2 stavebního zákona a odstavec 1 písm. a) až c) a odstavec 2 písm. d) přílohy č. 2 ke stavebnímu zákonu",
+    "a": "ne; kolaudační rozhodnutí vyžadují jednoduché stavby pro bydlení a rodinnou rekreaci a jednoduché bytové domy uvedené v příloze č. 2 odst. 1 písm. b)",
+    "src": "§ 230 odst. 2 stavebního zákona a příloha č. 2 odst. 1 písm. a) a b) ke stavebnímu zákonu",
+    "topic": "A"
+  },
+  {
+    "id": "A91",
+    "q": "Může kolaudační rozhodnutí vydat také autorizovaný inspektor?",
+    "a": "ano",
+    "src": "§ 230 odst. 1 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A92",
-    "q": "Podle kterých technických norem se posuzuje kolaudovaná stavba, došlo-li během jejího provádění ke změně technických norem?",
-    "a": "Stavba se při kolaudaci posuzuje podle technických norem, které platily v době, kdy byla dokumentace pro její povolení ověřena stavebním úřadem.",
-    "src": "§ 233 odst. 3 stavebního zákona",
+    "q": "Co musí stavebník učinit po dokončení stavby, která nevyžaduje kolaudační rozhodnutí?",
+    "a": "neprodleně oznámit dokončení stavby stavebnímu úřadu; v oznámení uvést číslo geometrického plánu, je-li vyžadováno, a identifikátor záznamu změn digitální technické mapy kraje, jsou-li údaje o stavbě jejím obsahem",
+    "src": "§ 230 odst. 3 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A93",
-    "q": "Musí být v rámci kolaudace stavby provedena závěrečná kontrolní prohlídka?",
-    "a": "Nemusí, pokud to není nezbytné pro ověření skutečného provedení stavby.",
-    "src": "§ 234 odst. 1 a § 10 odst. 2 stavebního zákona",
+    "q": "Podle kterých požadavků na výstavbu a norem se posuzuje kolaudovaná stavba, došlo-li během jejího provádění k jejich změně?",
+    "a": "podle požadavků na výstavbu a norem platných v době podání žádosti o povolení záměru stavebnímu úřadu",
+    "src": "§ 233 odst. 3 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A94",
-    "q": "Lze kolaudační rozhodnutí vydat i pro část stavby?",
-    "a": "Ano, pokud ji lze užívat samostatně, neohrozí-li to bezpečnost a zdraví osob nebo zvířat anebo životní prostředí",
-    "src": "§ 235 odst. 5 stavebního zákona",
+    "q": "Musí být v rámci kolaudace stavby provedena závěrečná kontrolní prohlídka?",
+    "a": "nemusí, pokud to není nezbytné pro ověření skutečného provedení stavby",
+    "src": "§ 234 odst. 1 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A95",
+    "q": "Může stavební úřad upustit od závěrečné kontrolní prohlídky, je-li přiložen odborný posudek autorizovaného inspektora?",
+    "a": "ano, pokud posudek ověřuje soulad skutečného provedení stavby s jejím povolením",
+    "src": "§ 234 odst. 2 stavebního zákona",
+    "topic": "A"
+  },
+  {
+    "id": "A96",
+    "q": "Lze kolaudační rozhodnutí vydat i pro část stavby?",
+    "a": "ano, pokud ji lze užívat samostatně, neohrozí-li to bezpečnost a zdraví osob nebo zvířat anebo životní prostředí",
+    "src": "§ 235 odst. 5 stavebního zákona",
+    "topic": "A"
+  },
+  {
+    "id": "A97",
+    "q": "Má odvolání proti kolaudačnímu rozhodnutí odkladný účinek?",
+    "a": "ne",
+    "src": "§ 235 odst. 6 stavebního zákona",
+    "topic": "A"
+  },
+  {
+    "id": "A98",
     "q": "Co je účelem zkušebního provozu?",
     "a": "zkušebním provozem se ověřuje funkčnost dokončené stavby",
     "src": "§ 237 odst. 1 stavebního zákona",
     "topic": "A"
   },
   {
-    "id": "A96",
+    "id": "A99",
     "q": "Kdy nelze povolit změnu v užívání stavby (rekolaudaci)?",
     "a": "pokud je změna v užívání stavby podmíněna úpravou stavby, která vyžaduje povolení",
     "src": "§ 239 odst. 1 stavebního zákona",
     "topic": "A"
   },
   {
-    "id": "A97",
+    "id": "A100",
     "q": "Kterou stavbu je možné odstranit pouze na základě povolení odstranění stavby?",
     "a": "stavbu, která podléhá povolení nebo obsahuje azbest",
     "src": "§ 247 odst. 1 stavebního zákona",
     "topic": "A"
   },
   {
-    "id": "A98",
+    "id": "A101",
     "q": "Vyžadují drobné stavby povolení odstranění?",
-    "a": "Ano, pokud obsahují azbest",
+    "a": "ano, pokud obsahují azbest",
     "src": "§ 247 odst. 1 stavebního zákona a příloha č. 1 ke stavebnímu zákonu",
     "topic": "A"
   },
   {
-    "id": "A99",
-    "q": "Nařídí stavební úřad odstranění stavby také proto, že nebyla dokončena v době platnosti povolení?",
-    "a": "Ano, je to jeden z důvodů pro nařízení odstranění stavby",
-    "src": "§ 250 odst. 1 písm. f) a § 198 stavebního zákona",
-    "topic": "A"
-  },
-  {
-    "id": "A100",
-    "q": "Lze stavbu provedenou bez povolení nebo v rozporu s ním dodatečně povolit?",
-    "a": "Ano, ale pouze pokud povinný (vlastník stavby nebo stavebník) o dodatečné povolení požádal a splnil podmínky pro jeho vydání",
-    "src": "§ 254 odst. 1 stavebního zákona",
-    "topic": "A"
-  },
-  {
-    "id": "A101",
-    "q": "Lze nařídit odstranění stavby, která nevyžaduje povolení?",
-    "a": "Ano, pokud je prováděna nebo byla provedena v rozporu s právními předpisy",
-    "src": "§ 250 odst. 1 písm. d) stavebního zákona",
-    "topic": "A"
-  },
-  {
     "id": "A102",
-    "q": "Kdo je povinen zúčastnit se na výzvu stavebního úřadu jím prováděné kontroly?",
-    "a": "stavebník, a je-li to nezbytné též další osoby uvedené ve stavebním zákoně, například projektant nebo stavbyvedoucí",
-    "src": "§ 292 odst. 3 stavebního zákona",
+    "q": "Může autorizovaný inspektor vydat povolení odstranění stavby?",
+    "a": "ano, u jednoduchých staveb, u nichž lze povolení odstranění vydat jako první úkon v řízení",
+    "src": "§ 247 odst. 1 stavebního zákona",
     "topic": "A"
   },
   {
     "id": "A103",
+    "q": "Kdy lze vydat povolení odstranění stavby jako první úkon v řízení?",
+    "a": "nejde-li o stavbu v památkové rezervaci či zóně, stavbu s azbestem ani vyhrazenou stavbu, nejsou-li dotčena věcná práva a není třeba stanovit podmínky odstranění ani ochrany veřejných zájmů",
+    "src": "§ 247 odst. 3 stavebního zákona",
+    "topic": "A"
+  },
+  {
+    "id": "A104",
+    "q": "Kdo může podat žádost o povolení odstranění stavby?",
+    "a": "vlastník stavby nebo stavebník se souhlasem vlastníka; ve stanoveném případě také stavebník vyvlastňovacího záměru bez souhlasu vlastníka odstraňované stavby",
+    "src": "§ 248 odst. 1 stavebního zákona",
+    "topic": "A"
+  },
+  {
+    "id": "A105",
+    "q": "Lze žádost o povolení odstranění stavby podat jako součást žádosti o povolení záměru?",
+    "a": "ano",
+    "src": "§ 248 odst. 4 stavebního zákona",
+    "topic": "A"
+  },
+  {
+    "id": "A106",
+    "q": "Co zašle stavební úřad stavebníkovi po nabytí právní moci povolení odstranění stavby?",
+    "a": "oznámení o ověření dokumentace pro odstranění stavby spolu se štítkem s identifikačními údaji o odstraňované stavbě",
+    "src": "§ 249 odst. 3 stavebního zákona",
+    "topic": "A"
+  },
+  {
+    "id": "A107",
+    "q": "Nařídí stavební úřad odstranění stavby také proto, že nebyla dokončena v době platnosti povolení?",
+    "a": "ano, je to jeden z důvodů pro nařízení odstranění stavby",
+    "src": "§ 250 odst. 1 písm. f) a § 198 stavebního zákona",
+    "topic": "A"
+  },
+  {
+    "id": "A108",
+    "q": "Lze nařídit odstranění stavby, která nevyžaduje povolení?",
+    "a": "ano, pokud je prováděna nebo byla provedena v rozporu s právními předpisy",
+    "src": "§ 250 odst. 1 písm. d) stavebního zákona",
+    "topic": "A"
+  },
+  {
+    "id": "A109",
+    "q": "Co se stane, nepředloží-li povinný ve stanovené lhůtě dokumentaci pro odstranění stavby?",
+    "a": "stavební úřad ji opatří na náklady povinného; povinný o tom musí být poučen",
+    "src": "§ 251 odst. 2 stavebního zákona",
+    "topic": "A"
+  },
+  {
+    "id": "A110",
+    "q": "Lze stavbu prováděnou nebo provedenou bez povolení nebo v rozporu s ním dodatečně povolit?",
+    "a": "ano, požádá-li povinný o dodatečné povolení a jsou-li splněny zákonné podmínky pro jeho vydání",
+    "src": "§ 254 odst. 1 a § 256 stavebního zákona",
+    "topic": "A"
+  },
+  {
+    "id": "A111",
+    "q": "V jaké lhůtě od zahájení řízení o odstranění stavby může povinný podat žádost o dodatečné povolení?",
+    "a": "do 30 dnů od zahájení řízení",
+    "src": "§ 255 odst. 1 stavebního zákona",
+    "topic": "A"
+  },
+  {
+    "id": "A112",
+    "q": "Lze stavbu dodatečně povolit i bez splnění všech podmínek podle § 256 odst. 1?",
+    "a": "ano, pokud by odstranění bylo zcela zjevně nepřiměřené přínosům a ponecháním stavby nejsou dotčeny veřejné zájmy ani práva třetích osob",
+    "src": "§ 256 odst. 3 stavebního zákona",
+    "topic": "A"
+  },
+  {
+    "id": "A113",
+    "q": "Lze u dokončené stavby vydat dodatečné povolení a kolaudační rozhodnutí společným rozhodnutím?",
+    "a": "ano, požádá-li o to povinný společně se žádostí o dodatečné povolení a jsou splněny zákonné podmínky",
+    "src": "§ 256 odst. 5 stavebního zákona",
+    "topic": "A"
+  },
+  {
+    "id": "A114",
+    "q": "Která rozhodnutí může autorizovaný inspektor za podmínek stavebního zákona vydávat místo stavebního úřadu?",
+    "a": "kolaudační rozhodnutí, rozhodnutí o povolení zkušebního provozu, rozhodnutí o předčasném užívání stavby, rozhodnutí ve zrychleném řízení o změně v užívání stavby a rozhodnutí o povolení odstranění stavby",
+    "src": "§ 276 odst. 1 stavebního zákona",
+    "topic": "A"
+  },
+  {
+    "id": "A115",
+    "q": "Může autorizovaný inspektor ověřit pasport stavby místo stavebního úřadu?",
+    "a": "ano, požádá-li jej o to stavebník nebo vlastník stavby",
+    "src": "§ 276 odst. 1 stavebního zákona",
+    "topic": "A"
+  },
+  {
+    "id": "A116",
+    "q": "Na jakém území může autorizovaný inspektor vykonávat oprávnění v rozsahu svého oboru nebo specializace?",
+    "a": "na celém území České republiky",
+    "src": "§ 284 odst. 1 stavebního zákona",
+    "topic": "A"
+  },
+  {
+    "id": "A117",
+    "q": "Pro které stavby nemůže autorizovaný inspektor vydat odborný posudek?",
+    "a": "pro vymezené hornické stavby a stavby související s dobýváním nerostů, sklady výbušnin a vodní díla",
+    "src": "§ 284 odst. 6 stavebního zákona",
+    "topic": "A"
+  },
+  {
+    "id": "A118",
+    "q": "Kdo je povinen zúčastnit se na výzvu stavebního úřadu jím prováděné kontroly?",
+    "a": "stavebník; je-li to nezbytné, také vlastník stavby, hlavní projektant, projektant, zhotovitel, stavbyvedoucí a osoba vykonávající stavební dozor",
+    "src": "§ 292 odst. 3 stavebního zákona",
+    "topic": "A"
+  },
+  {
+    "id": "A119",
     "q": "Kdy může stavební úřad nařídit vlastníku stavby provedení udržovacích prací na stavbě?",
     "a": "pokud je to nezbytné k ochraně zákonem chráněného veřejného zájmu, zejména v případě nedostatečné údržby stavby",
-    "src": "§ 295 odst. 1 písm. a) a § 167 písm. a) stavebního zákona",
+    "src": "§ 295 odst. 1 písm. a) a § 167 odst. 1 písm. a) stavebního zákona",
     "topic": "A"
   },
   {

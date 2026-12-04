@@ -8,8 +8,8 @@ const lectureData = [
         "title": "Záměr není totéž co stavba",
         "intro": "Nejdřív si ujasníme, co vlastně stavební zákon posuzuje. Záměr je zastřešující pojem, pod který patří nejen samotná výstavba, ale i další činnosti a změny v území.",
         "paragraphs": [
-          "Představ si, že vlastník chce na svém pozemku postavit rodinný dům, připojit jej na infrastrukturu a změnit hranice parcel. Neřeší pouze jednotlivé stavební objekty. Řeší celkový záměr, který může zahrnovat více dílčích kroků.",
-          "Aktualizovaný podklad ČKAIT již v definici záměru samostatně neuvádí dělení ani scelování pozemků. Tyto úkony mají vlastní právní režim. Záměr zahrnuje stavby, zařízení, údržbu, změnu využití území a ochranná pásma."
+          "Podle § 4 odst. 1 ve znění k 4. 12. 2026 je záměrem například stavba, soubor staveb, změna využití území nebo dělení či scelování pozemků. Změna hranic parcel může mít vlastní postup vedle přípravy stavby.",
+          "Prosincový § 4 odst. 1 dělení nebo scelování pozemků výslovně zahrnuje. Znění od 1. 1. 2027 je z definice vypouští."
         ],
         "example": "Změna využití území může být záměrem i bez nové budovy.",
         "key": "Každá stavba je záměrem, ale ne každý záměr je stavbou.",
@@ -17,16 +17,19 @@ const lectureData = [
           "A1"
         ],
         "check": {
-          "q": "Uvádí nové vydání dělení pozemků výslovně v definici záměru?",
+          "q": "Zahrnuje definice záměru k 4. 12. 2026 také dělení nebo scelování pozemků?",
           "a": [
-            "Ano.",
-            "Ne.",
-            "Jen u rodinného domu."
+            "Ano, zákon je výslovně zahrnuje.",
+            "Ne, zahrnuje pouze nové stavební práce.",
+            "Teprve od 1. 1. 2027."
           ],
-          "correct": 1,
-          "why": "Dělení pozemků již není v této definici samostatně uvedeno."
+          "correct": 0,
+          "why": "Prosincový § 4 odst. 1 dělení nebo scelování pozemků výslovně zahrnuje. Znění od 1. 1. 2027 je z definice vypouští."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "A1 · ČKAIT 25. 11. 2026 · § 4 odst. 1 stavebního zákona",
+          "A1 · § 4 odst. 1 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
+        ]
       },
       {
         "title": "Co rozhoduje o tom, zda jde o stavbu",
@@ -53,15 +56,21 @@ const lectureData = [
           "correct": 1,
           "why": "Definice stavby zahrnuje výrobek plnící funkci stavby; pevné spojení se zemí není podmínkou."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "A2 · ČKAIT 25. 11. 2026 · § 5 odst. 1 stavebního zákona",
+          "A3 · ČKAIT 25. 11. 2026 · § 5 odst. 1 věta poslední stavebního zákona",
+          "A4 · ČKAIT 25. 11. 2026 · § 5 odst. 1 stavebního zákona",
+          "A2 · § 5 odst. 1 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
+        ]
       },
       {
         "title": "Kategorie, dočasnost a soubor staveb",
         "intro": "Nyní už víme, co stavba je. Další krok je rozlišit její právní kategorii a její vztah k ostatním objektům.",
         "paragraphs": [
           "Zákon rozlišuje čtyři kategorie: drobné, jednoduché, vyhrazené a ostatní stavby. Podrobně se jim budeme věnovat v další kapitole. Dočasnost není pátá kategorie; vyjadřuje časové omezení trvání stavby, které předem stanoví stavební úřad.",
-          "Soubor může zahrnovat vzájemně související stavby v jednom či více záměrech nebo etapách. Hlavní stavba určuje účel výstavby, druh stavby a příslušnost stavebního úřadu.",
-          "Hlavní stavba nemusí být nutně nejdražší či největší. Rozhoduje její význam pro účel celého souboru."
+          "Soubor může zahrnovat vzájemně související stavby v jednom či více záměrech nebo etapách. V prosincovém znění § 5 odst. 4 určuje hlavní stavba účel výstavby souboru. Od 1. 1. 2027 určuje také druh stavby a příslušnost stavebního úřadu pro celý soubor.",
+          "Hlavní stavba nemusí být nutně nejdražší či největší. Rozhoduje její význam pro účel celého souboru.",
+          "Obecné pravidlo stanoví § 37 odst. 3. V případech podle § 34a odst. 2 se ovšem pro určení příslušnosti nepoužije."
         ],
         "example": "U nového provozního areálu může být hlavní stavbou výrobní hala a její funkci doplňují přípojky, vrátnice a zpevněné plochy. Konkrétní zařazení závisí na záměru.",
         "key": "Kategorie, dočasnost a role v souboru jsou tři různé vlastnosti.",
@@ -73,23 +82,32 @@ const lectureData = [
           "A10"
         ],
         "check": {
-          "q": "Podle čeho se určuje hlavní stavba souboru?",
+          "q": "Podle čeho se podle § 5 odst. 4 ve znění od 1. 1. 2027 určuje hlavní stavba souboru?",
           "a": [
             "Podle největší zastavěné plochy.",
             "Podle nejvyšší ceny.",
             "Podle účelu výstavby, druhu stavby a příslušnosti úřadu."
           ],
           "correct": 2,
-          "why": "Rozhodující jsou tyto charakteristiky, nikoli cena nebo velikost."
+          "why": "Lednové vymezení přidává druh stavby a příslušnost stavebního úřadu pro celý soubor."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "A5 · ČKAIT 25. 11. 2026 · § 5 odst. 2 stavebního zákona a přílohy č. 1, 2 a 3 ke stavebnímu zákonu",
+          "A6 · ČKAIT 25. 11. 2026 · § 5 odst. 5 stavebního zákona",
+          "A8 · ČKAIT 25. 11. 2026 · § 5 odst. 3 stavebního zákona",
+          "A9 · ČKAIT 25. 11. 2026 · § 5 odst. 4 stavebního zákona",
+          "A10 · ČKAIT 25. 11. 2026 · § 5 odst. 4 stavebního zákona",
+          "A8 · § 5 odst. 3 · Prosincové znění popisuje vzájemně související stavby v rámci jednoho záměru na souvislém území nebo za společným účelem. Lednové znění výslovně doplňuje více souvisejících záměrů a výstavbu v etapách. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A9 · § 5 odst. 4 · Prosincové vymezení hlavní stavby pracuje s účelem výstavby souboru. Lednové vymezení přidává druh stavby a příslušnost stavebního úřadu pro celý soubor. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A10 · § 37 odst. 3 a § 34a odst. 2 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
+        ]
       },
       {
         "title": "Změna dokončené stavby",
         "intro": "Stavební právo se netýká pouze novostaveb. Stejně důležité je rozlišit, co se děje s již existujícím objektem.",
         "paragraphs": [
           "Podle okolností zahrnuje pojem stavba také její část nebo změnu dokončené stavby. Pro pochopení otázky A12 je důležité rozlišit nástavbu a stavební úpravu: nástavbou se stavba zvyšuje, zatímco při stavební úpravě se zachovává vnější půdorysné a výškové ohraničení. Přístavba půdorysně rozšiřuje stavbu a je s ní provozně propojena.",
-          "Aktualizovaný podklad zahrnuje také změnu účelu užívání, doby trvání dočasné stavby, přeměnu dočasné stavby na trvalou a zákonem vymezenou změnu činnosti. I bez fyzické přestavby je nutné posoudit právní režim."
+          "Změnou dokončené stavby může být i změna bez stavebních prací. Prosincový a lednový § 6 odst. 2 vymezují tyto případy odlišně. Lednové znění mezi ně řadí změnu účelu užívání, změnu doby trvání dočasné stavby, přeměnu dočasné stavby na trvalou a vymezenou změnu činnosti."
         ],
         "example": "Přidání dalšího podlaží je nástavba. Přestavba vnitřních prostor bez změny vnějšího ohraničení může být stavební úpravou. Přeměna provozovny na byt může představovat změnu v užívání.",
         "key": "Nástavba = nahoru. Přístavba = do půdorysu. Stavební úprava = zachované ohraničení.",
@@ -108,123 +126,40 @@ const lectureData = [
           "correct": 1,
           "why": "Nástavbou se stavba zvyšuje; stavební úprava výškové ohraničení zachovává."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "A7 · ČKAIT 25. 11. 2026 · § 5 odst. 6 stavebního zákona",
+          "A11 · ČKAIT 25. 11. 2026 · § 6 odst. 2 písm. a) a b) stavebního zákona",
+          "A12 · ČKAIT 25. 11. 2026 · § 6 odst. 1 písm. c) stavebního zákona",
+          "A11 · § 6 odst. 2 · Prosincové znění řadí mezi změny dokončené stavby širší okruh změn v užívání, včetně vymezených změn zařízení a výroby. Lednový odstavec 2 zahrnuje změnu účelu užívání, dobu trvání dočasné stavby, přeměnu dočasné stavby na trvalou a zákonem vymezenou změnu činnosti. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101"
+        ]
       }
     ],
     "exam": [
       {
-        "q": "Co zahrnuje pojem záměr?",
-        "a": [
-          "Jen stavby vyžadující povolení.",
-          "Stavby i další zákonem vymezené činnosti a změny v území.",
-          "Pouze novostavby."
-        ],
-        "correct": 1,
-        "why": "Viz definice záměru, A1.",
-        "block": 0
-      },
-      {
-        "q": "Je pevné spojení se zemí nezbytnou podmínkou stavby?",
-        "a": [
-          "Ano, vždy.",
-          "Ano, kromě dočasných staveb.",
-          "Ne."
-        ],
-        "correct": 2,
-        "why": "A4: pevné spojení se zemí není nezbytné.",
-        "block": 1
-      },
-      {
-        "q": "Jaké čtyři kategorie staveb zná stavební zákon?",
-        "a": [
-          "Drobné, jednoduché, vyhrazené a ostatní.",
-          "Dočasné, trvalé, veřejné a soukromé.",
-          "Bytové, občanské, průmyslové a dopravní."
-        ],
-        "correct": 0,
-        "why": "A5, § 5 odst. 2.",
-        "block": 2
-      },
-      {
-        "q": "Co je podle zákona dočasná stavba?",
-        "a": [
-          "Každá stavba bez základů.",
-          "Stavba, kterou chce stavebník někdy odstranit.",
-          "Stavba s dobou trvání předem omezenou stavebním úřadem."
-        ],
-        "correct": 2,
-        "why": "A6, § 5 odst. 5.",
-        "block": 2
-      },
-      {
-        "q": "Co určuje hlavní stavbu souboru?",
-        "a": [
-          "Účel výstavby, druh stavby a příslušnost stavebního úřadu.",
-          "Pořadí realizace.",
-          "Cena stavebních prací."
-        ],
-        "correct": 0,
-        "why": "A9, § 5 odst. 4.",
-        "block": 2
-      },
-      {
-        "q": "Může změna v užívání spadat pod změnu dokončené stavby?",
-        "a": [
-          "Ne, změna musí být vždy fyzická.",
-          "Ano.",
-          "Jen pokud dojde ke zvýšení stavby."
-        ],
-        "correct": 1,
-        "why": "A11 zahrnuje také změnu v užívání.",
-        "block": 3
-      },
-      {
-        "q": "Jak označíme zvýšení stavby dalším podlažím?",
-        "a": [
-          "Přístavba.",
-          "Údržba.",
-          "Nástavba."
-        ],
-        "correct": 2,
-        "why": "A12: stavební úprava nezvyšuje stavbu.",
-        "block": 3
-      },
-      {
-        "q": "Může výrobek plnící funkci stavby být stavbou?",
-        "a": [
-          "Ano.",
-          "Ne, výrobek nelze považovat za stavbu.",
-          "Pouze tehdy, má-li základovou desku."
-        ],
-        "correct": 0,
-        "why": "A3, § 5 odst. 1.",
-        "block": 1
-      },
-      {
         "id": "A1",
-        "q": "Co zahrnuje záměr podle stavebního zákona?",
+        "q": "Co zahrnuje záměr podle § 4 odst. 1 stavebního zákona ve znění k 4. 12. 2026?",
         "a": [
-          "stavby a jejich soubory, zařízení, údržbu dokončených staveb, změny využití území a stanovení ochranných pásem",
-          "výhradně novostavba vyžadující povolení",
-          "pouze stavba a její odstranění",
-          "pouze změna využití nezastavěného území"
+          "Stavbu, soubor staveb, zařízení, údržbu dokončené stavby, změnu využití území, dělení nebo scelování pozemků a stanovení ochranného pásma.",
+          "Pouze nové stavby a jejich přístavby.",
+          "Jen změny využití území a ochranná pásma.",
+          "Pouze stavby a zařízení vyžadující kolaudaci."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Podle studijního podkladu ČKAIT z 25. 11. 2026; § 4 odst. 1 stavebního zákona. Ověř rozhodné datum účinnosti."
+        "why": "Prosincový § 4 odst. 1 dělení nebo scelování pozemků výslovně zahrnuje. Znění od 1. 1. 2027 je z definice vypouští."
       },
       {
         "id": "A2",
-        "q": "Stavbou se rozumí…",
+        "q": "Jak stavební zákon vymezuje stavbu?",
         "a": [
-          "stavební dílo, které vzniká stavební nebo montážní činností ze stavebních výrobků, materiálů nebo konstrukcí za účelem užívání na určitém místě",
+          "Stavební nebo montážní dílo ze stavebních výrobků, materiálů nebo konstrukcí určené k užívání na určitém místě. Za stavbu se považuje také výrobek plnící její funkci.",
           "jakýkoli movitý předmět bez ohledu na účel a místo užívání",
           "výhradně budova s číslem popisným",
           "pouze stavební dílo pevně spojené se zemí"
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Funkce a okolnosti jsou důležitější než název výrobku nebo způsob založení. Právní opora: § 5 odst. 1 stavebního zákona."
+        "why": "§ 5 odst. 1 vymezuje stavbu jako stavební či montážní dílo pro užívání na určitém místě. Výslovně zahrnuje také výrobek plnící funkci stavby."
       },
       {
         "id": "A3",
@@ -250,7 +185,7 @@ const lectureData = [
       },
       {
         "id": "A5",
-        "q": "Stavební zákon dělí stavby na…",
+        "q": "Na které čtyři kategorie dělí stavební zákon stavby?",
         "a": [
           "drobné, jednoduché, vyhrazené a ostatní",
           "trvalé, dočasné, podzemní a nadzemní",
@@ -263,7 +198,7 @@ const lectureData = [
       },
       {
         "id": "A6",
-        "q": "Dočasnou stavbou se rozumí…",
+        "q": "Jak stavební zákon vymezuje dočasnou stavbu?",
         "a": [
           "stavba, u které stavební úřad předem omezí dobu jejího trvání",
           "stavba zhotovená z lehkých materiálů",
@@ -273,6 +208,45 @@ const lectureData = [
         "correct": 0,
         "block": 2,
         "why": "Princip: Kategorie, dočasnost a role v souboru jsou tři různé vlastnosti. Právní opora: § 5 odst. 5 stavebního zákona."
+      },
+      {
+        "id": "A8",
+        "q": "Podle znění od 1. 1. 2027 – Co se podle stavebního zákona rozumí souborem staveb?",
+        "a": [
+          "vzájemně související stavby, jimiž se v rámci jednoho záměru, více souvisejících záměrů anebo v etapách uskutečňuje výstavba na souvislém území nebo za společným účelem",
+          "jakékoli stavby stejného vlastníka bez vzájemné souvislosti",
+          "všechny stavby evidované v jednom katastrálním území",
+          "výhradně stavební objekty propojené nosnou konstrukcí"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Lednové znění výslovně doplňuje více souvisejících záměrů a výstavbu v etapách."
+      },
+      {
+        "id": "A9",
+        "q": "Podle znění od 1. 1. 2027 – Co je hlavní stavba v souboru staveb?",
+        "a": [
+          "stavba, která určuje účel výstavby, druh stavby a příslušnost stavebního úřadu k celému souboru staveb",
+          "stavba s největší zastavěnou plochou",
+          "stavba dokončená jako první",
+          "stavba s nejvyšší pořizovací cenou"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Lednové vymezení přidává druh stavby a příslušnost stavebního úřadu pro celý soubor."
+      },
+      {
+        "id": "A10",
+        "q": "Podle které stavby se podle obecného pravidla § 37 odst. 3 určuje příslušnost k povolení souboru staveb?",
+        "a": [
+          "Podle příslušnosti k povolení hlavní stavby souboru.",
+          "Podle nejdražší stavby.",
+          "Podle stavby dokončené jako první.",
+          "Podle sídla stavebního podnikatele."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Obecné pravidlo stanoví § 37 odst. 3. V případech podle § 34a odst. 2 se ovšem pro určení příslušnosti nepoužije."
       },
       {
         "id": "A7",
@@ -286,54 +260,17 @@ const lectureData = [
         "why": "Princip: Nástavba = nahoru. Přístavba = do půdorysu. Stavební úprava = zachované ohraničení. Právní opora: § 5 odst. 6 stavebního zákona."
       },
       {
-        "id": "A8",
-        "q": "Souborem staveb se rozumí",
-        "a": [
-          "související stavby v jednom či více navazujících záměrech nebo etapách, spojené územím nebo účelem",
-          "jakékoli stavby stejného vlastníka bez vzájemné souvislosti",
-          "všechny stavby evidované v jednom katastrálním území",
-          "výhradně stavební objekty propojené nosnou konstrukcí"
-        ],
-        "correct": 0,
-        "block": 2,
-        "why": "Podle studijního podkladu ČKAIT z 25. 11. 2026; § 5 odst. 3 stavebního zákona. Ověř rozhodné datum účinnosti."
-      },
-      {
-        "id": "A9",
-        "q": "Stavbou hlavní v rámci souboru staveb se rozumí",
-        "a": [
-          "stavba rozhodná pro účel výstavby, druh stavby a příslušnost stavebního úřadu celého souboru",
-          "stavba s největší zastavěnou plochou",
-          "stavba dokončená jako první",
-          "stavba s nejvyšší pořizovací cenou"
-        ],
-        "correct": 0,
-        "block": 2,
-        "why": "Podle studijního podkladu ČKAIT z 25. 11. 2026; § 5 odst. 4 stavebního zákona. Ověř rozhodné datum účinnosti."
-      },
-      {
-        "id": "A10",
-        "q": "Musí soubor staveb vždy obsahovat stavbu hlavní?",
-        "a": [
-          "Ano",
-          "Ne"
-        ],
-        "correct": 0,
-        "block": 2,
-        "why": "Princip: Kategorie, dočasnost a role v souboru jsou tři různé vlastnosti. Právní opora: § 5 odst. 4 stavebního zákona."
-      },
-      {
         "id": "A11",
-        "q": "Rozumí se změnou dokončené stavby pouze nástavba, přístavba a stavební úprava?",
+        "q": "Podle znění od 1. 1. 2027 – Rozumí se změnou dokončené stavby pouze nástavba, přístavba a stavební úprava?",
         "a": [
-          "Ne, patří sem i změna účelu užívání, změna trvání dočasné stavby, její přeměna na trvalou nebo zákonem určená změna činnosti",
+          "ne, změnou dokončené stavby se rozumí také změna účelu užívání stavby, změna doby trvání dočasné stavby, změna dočasné stavby na stavbu trvalou nebo zákonem vymezená změna činnosti",
           "Ano, změna v užívání mezi změny dokončené stavby nepatří.",
           "Ano, pokud stavba již byla kolaudována.",
           "Ne, zahrnuje také každou běžnou údržbu."
         ],
         "correct": 0,
         "block": 3,
-        "why": "Podle studijního podkladu ČKAIT z 25. 11. 2026; § 6 odst. 2 písm. a) a b) stavebního zákona. Ověř rozhodné datum účinnosti."
+        "why": "Lednový odstavec 2 zahrnuje změnu účelu užívání, dobu trvání dočasné stavby, přeměnu dočasné stavby na trvalou a zákonem vymezenou změnu činnosti."
       },
       {
         "id": "A12",
@@ -351,7 +288,7 @@ const lectureData = [
     ],
     "topic": "A",
     "code": "A1",
-    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář)."
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026. Výklad a testy procházejí právní revizí. Datované poznámky odkazují na konkrétní znění stavebního zákona."
   },
   {
     "title": "Drobné, jednoduché, vyhrazené a ostatní stavby",
@@ -369,8 +306,7 @@ const lectureData = [
         "example": "Dvě podobně velké stavby mohou mít odlišný právní režim kvůli svému účelu, umístění nebo dalším podmínkám.",
         "key": "Nejdříve správně zařadit, teprve potom určit povinnosti.",
         "ids": [
-          "A5",
-          "A79"
+          "A5"
         ],
         "check": {
           "q": "Co rozhoduje o právní kategorii stavby?",
@@ -383,7 +319,7 @@ const lectureData = [
           "why": "Právní kategorie se odvozuje ze zákonných kritérií."
         },
         "sourceNotes": [
-          "Novela 215/2026 Sb. — Přílohy 1 a 2 se změnily již 1. 12. 2026; klasifikace podle červencového výčtu nemusí být správná. U každé položky se ověřuje celé znění včetně výluk."
+          "A5 · ČKAIT 25. 11. 2026 · § 5 odst. 2 stavebního zákona a přílohy č. 1, 2 a 3 ke stavebnímu zákonu"
         ]
       },
       {
@@ -391,17 +327,17 @@ const lectureData = [
         "intro": "Nejdůležitější rozdíl je mezi povolováním záměru a věcnými požadavky na jeho umístění a provedení.",
         "paragraphs": [
           "Drobné stavby ve smyslu zákona nevyžadují povolení. Přesto je třeba respektovat podmínky právních předpisů a požadavky na stavbu. Z absence povolení nelze odvodit, že je možné stavět libovolně.",
-          "U změny dispozice bytu nestačí ověřit jen nosné konstrukce. Podle přílohy č. 1 odst. 1 písm. e) musí být zároveň zachován vzhled a způsob užívání, práce nesmí negativně ovlivnit požární bezpečnost a nesmí jít o kulturní památku. Teprve při splnění těchto podmínek jde o stavební úpravu v kategorii drobných staveb.",
+          "U změny dispozice bytu se podle přílohy č. 1 odst. 1 písm. e) ve znění k 4. 12. 2026 posuzuje mechanická odolnost a stabilita, významné změny vzhledu či účelu užívání a možné negativní ovlivnění požární bezpečnosti.",
           "Podle A66 se povinnost vedení stavebního deníku nebo jednoduchého záznamu vztahuje na stavby vyžadující povolení. To nevylučuje praktickou potřebu dokumentovat průběh prací.",
-          "Další konkrétní příklad z přílohy č. 1: doplňkový zahradní sklad na pozemku rodinného domu může být drobnou stavbou, pokud nepřesáhne 40 m² zastavěné plochy, 5 m výšky, jedno nadzemní podlaží a podsklepení do 3 m, souvisí s bydlením, neslouží podnikání, je nejméně 2 m od hranic pozemků a po jeho umístění zůstane alespoň 50 % plochy pozemku schopné vsakovat dešťovou vodu. Jde o souběžné podmínky, nikoli o výběr jedné z nich. Samostatně se posuzuje soulad s dalšími předpisy a územním plánem.",
-          "Spočítejme si modelový případ: pozemek rodinného domu má 600 m². Po umístění zahradního skladu o zastavěné ploše 18 m² zůstane 360 m² schopných vsakovat srážkovou vodu, tedy 60 %. Sklad má výšku 3,2 m, jedno nadzemní podlaží, není podsklepený, je 3 m od všech hranic a slouží pouze k uskladnění zahradního náčiní pro domácnost. Při splnění ostatních zákonných požadavků odpovídá uvedené položce drobných staveb. Kdyby byl stejný sklad vzdálený jen 1 m od hranice, nesplní podmínku odstupu této položky; nelze ho automaticky považovat za drobnou stavbu bez povolení. Pokud by šlo o garáž, příslušná výjimka se na ni nevztahuje."
+          "Příloha č. 1 odst. 1 písm. a) bod 1 ve znění k 4. 12. 2026 zahrnuje stavbu do 60 m² zastavěné plochy a výšky do 5 m, s nejvýše jedním nadzemním podlažím a podkrovím a se sklepem do hloubky 3 m. Musí souviset s bydlením nebo rodinnou rekreací na pozemku zázemí stavby a nesmí sloužit podnikání. Odstup od hranic je nejméně 2 m a po umístění musí zůstat nejméně 50 % plochy pozemku zázemí stavby schopné vsakovat srážkovou vodu.",
+          "Na pozemku zázemí rodinného domu o 600 m² zbude po umístění zahradního skladu 360 m² schopných vsakovat vodu, tedy 60 %. Sklad s 18 m² plochy a výškou 3,2 m je bez sklepa, má jedno nadzemní podlaží a odstup 3 m od hranic. Odstup 1 m by podmínku uvedeného bodu nesplnil."
         ],
-        "example": "Modelový případ: V běžném bytovém domě, který není kulturní památkou, se přesune nenosná vnitřní příčka. Způsob užívání i vzhled domu zůstává stejný; posouzení potvrdilo, že úprava nemá negativní dopad na požární bezpečnost. Taková úprava splňuje uvedené podmínky drobné stavby a nevyžaduje povolení. Pokud by například příčka byla nosná nebo požárně dělicí a úprava narušila její požární funkci, tento závěr už nelze automaticky použít.",
+        "example": "Při drobné úpravě dispozice ověř všechny podmínky přílohy č. 1 odst. 1 písm. e), zejména vliv na mechanickou odolnost, stabilitu a požární bezpečnost.",
         "key": "Povolení je procesní požadavek; bezpečné a zákonné provedení je jiná otázka.",
         "ids": [
           "A66",
           "A73",
-          "A79"
+          "A77"
         ],
         "check": {
           "q": "Znamená absence povolení, že drobná stavba nemusí respektovat požadavky na výstavbu?",
@@ -414,19 +350,18 @@ const lectureData = [
           "why": "Povolení není totéž jako splnění požadavků na výstavbu."
         },
         "sourceNotes": [
-          "Novela 215/2026 Sb. — Rozšíření drobných staveb: například opěrné zdi do 1,5 m v zákonném režimu, vymezené zemědělské stavby do 60 m² a 5 m, změny přípojek. Nestačí jediný rozměr; je nutné splnit celé podmínky přílohy č. 1."
+          "A66 · ČKAIT 25. 11. 2026 · § 166 odst. 1 a § 171 stavebního zákona a příloha č. 1 ke stavebnímu zákonu",
+          "A73 · ČKAIT 25. 11. 2026 · § 171 stavebního zákona a příloha č. 1 odst. 1 písm. e) ke stavebnímu zákonu",
+          "A77 · ČKAIT 25. 11. 2026 · § 171 stavebního zákona a příloha č. 1 ke stavebnímu zákonu",
+          "A73 · § 171, příloha č. 1 odst. 1 písm. e), čl. I bod 663 a čl. LXXXV písm. a) novely · Při splnění podmínek uvedených v zadání jde o drobnou stavební úpravu bez povolení. Změnový bod 663 nabyl účinnosti už 1. 12. 2026. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101"
         ]
       },
       {
         "title": "Jednoduché stavby: rodinný dům versus garáž",
         "intro": "Právě u jednoduchých staveb se nejčastěji chybuje tím, že se jejich režim zobecní na všechny objekty.",
         "paragraphs": [
-          "Otázka A71 stanoví, že dokumentaci pro povolení jednoduché stavby rodinného domu zpracovává projektant. Otázka A74 naopak uvádí příklad jednoduché garáže do 5 m výšky s jedním nadzemním podlažím a podsklepením nejvýše do hloubky 3 m, kde může dokumentaci zpracovat i osoba s předepsaným vzděláním a případnou praxí dle zákona.",
-          "Rozdíl se projevuje i v dokumentaci pro provádění stavby. A75 uvádí, že pro rodinný dům je potřeba dokumentace pro provádění stavby. U garáže popsané v A76 není povinná. Nemíchej dokumentaci pro povolení a dokumentaci pro provádění: první slouží k posouzení záměru, druhá k podrobnému provedení.",
-          "Při skutečném zařazování garáže je nutné ověřit všechny zákonné podmínky, nikoli pouze vybrané rozměry ze zkušební otázky.",
-          "Důležitý detail: garáže jsou z kategorie drobných staveb výslovně vyloučeny (příloha č. 1 odst. 2 písm. c). Nepoužívej tedy na garáž automaticky limit 40 m² platný pro některé jiné doplňkové objekty.",
-          "Nově patří mezi jednoduché stavby i bytové domy určené výlučně k bydlení: zastavěná plocha do 500 m², nejvýše čtyři nadzemní a jedno podzemní podlaží a výška do 9 m měřená dle vyhlášky 460/2021 Sb. Všechny podmínky musí být splněny současně. Označení jednoduchá stavba neznamená, že je přípustný projektant bez autorizace.",
-          "Aktualizace ČKAIT 25. 11. 2026: A49: Ano, kromě jednoduchých staveb pro bydlení a rodinnou rekreaci a vodních děl; stavební nebo architektonické VŠ vzdělání, případně stavební maturita v oboru pozemních staveb a pět let praxe v projektování. A55: Ne; povinnost se týká jednoduchých bytových domů podle přílohy 2 odst. 1 písm. b), vyhrazených a ostatních staveb. Jde o zkušební podklad; rozhodné právní znění ještě ověřujeme."
+          "Při přípravě jednoduchého rodinného domu se samostatně řeší dokumentace pro povolení, dokumentace pro provádění a způsob odborného vedení stavby. Otázka A71 se týká autora dokumentace pro povolení. U dokumentace některých jiných jednoduchých staveb může zákon připustit také osobu s předepsaným vzděláním a praxí.",
+          "Dokumentace pro povolení slouží k posouzení záměru. Dokumentace pro provádění rozpracovává jeho realizaci. Prosincové znění § 160 odst. 2 písm. a) zahrnuje jednoduché stavby pro bydlení a rodinnou rekreaci, vyhrazené a ostatní stavby. Od 1. 1. 2027 se mezi jednoduchými stavbami požadavek vztahuje na bytové domy podle přílohy č. 2 odst. 1 písm. b). Vyhrazené a ostatní stavby zůstávají v rozsahu nezbytném pro průběh výstavby."
         ],
         "example": "Dva stavebníci plánují garáž a rodinný dům. I když obě stavby patří mezi jednoduché, nelze jim automaticky předepsat stejný rozsah dokumentace ani stejné požadavky na jejího zpracovatele.",
         "key": "Jednoduchá stavba je kategorie, nikoli univerzální výjimka.",
@@ -434,22 +369,37 @@ const lectureData = [
           "A49",
           "A55",
           "A71",
+          "A72",
+          "A73",
           "A74",
           "A75",
           "A76"
         ],
         "check": {
-          "q": "Stačí podle otázky A75 při provádění jednoduché stavby rodinného domu ověřená dokumentace pro povolení?",
+          "q": "Stačí podle § 160 odst. 2 písm. a) ve znění k 4. 12. 2026 u jednoduchého rodinného domu dokumentace pro povolení?",
           "a": [
             "Ano, vždy.",
             "Ano, pokud staví stavební podnikatel.",
             "Ne, je nutná dokumentace pro provádění stavby."
           ],
           "correct": 2,
-          "why": "Rodinný dům má oproti některým jiným jednoduchým stavbám přísnější požadavky."
+          "why": "Prosincové znění vyžaduje před zahájením vypracování dokumentace pro provádění také u jednoduchých staveb pro bydlení a rodinnou rekreaci."
         },
         "sourceNotes": [
-          "Příloha 2 odst. 1 písm. b), čl. I bod 673 novely. Jde o změnu účinnou od 1. 12. 2026. Další ustanovení o dokumentaci mají vlastní datum účinnosti."
+          "A49 · ČKAIT 25. 11. 2026 · § 156 odst. 2 stavebního zákona",
+          "A55 · ČKAIT 25. 11. 2026 · § 160 odst. 2 písm. a) a § 157 odst. 1 písm. d) stavebního zákona",
+          "A71 · ČKAIT 25. 11. 2026 · § 156 odst. 1, § 157 odst. 1 písm. a) a příloha č. 2 odst. 1 písm. a) stavebního zákona",
+          "A72 · ČKAIT 25. 11. 2026 · § 156 odst. 1 a § 157 odst. 1 písm. a) stavebního zákona",
+          "A73 · ČKAIT 25. 11. 2026 · § 171 stavebního zákona a příloha č. 1 odst. 1 písm. e) ke stavebnímu zákonu",
+          "A74 · ČKAIT 25. 11. 2026 · § 157 odst. 1 písm. d), § 160 odst. 2 písm. a) a příloha č. 2 odst. 1 písm. a) stavebního zákona",
+          "A75 · ČKAIT 25. 11. 2026 · § 160 odst. 2 písm. a) stavebního zákona",
+          "A76 · ČKAIT 25. 11. 2026 · § 157 odst. 1 písm. d) a § 160 odst. 2 písm. a) stavebního zákona",
+          "A49 · § 156 odst. 2 · U středoškolské kvalifikační cesty stanoví prosincové znění nejméně tři roky praxe v projektování staveb. Zákon vymezuje přípustné kategorie dokumentace, výjimky pro určité jednoduché stavby a požadovanou kvalifikaci osoby. Jde o výjimku z obecné odborné působnosti projektanta. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A55 · § 160 odst. 2 písm. a) · Povinnost zahrnuje jednoduché stavby pro bydlení a rodinnou rekreaci, vyhrazené i ostatní stavby. Mezi jednoduchými stavbami se tato povinnost vztahuje na bytové domy podle přílohy č. 2 odst. 1 písm. b). Vyhrazené a ostatní stavby v pravidle zůstávají. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A72 · § 156 odst. 1, § 157 odst. 1 písm. a) a příloha č. 1 odst. 1 písm. e) · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+          "A73 · § 171, příloha č. 1 odst. 1 písm. e), čl. I bod 663 a čl. LXXXV písm. a) novely · Při splnění podmínek uvedených v zadání jde o drobnou stavební úpravu bez povolení. Změnový bod 663 nabyl účinnosti už 1. 12. 2026. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A74 · § 160 odst. 2 písm. a) · Jednoduchý rodinný dům spadá pod prosincovou povinnost dokumentace pro provádění stavby. Lednové znění obecnou povinnost pro tuto kategorii rodinného domu nestanoví. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A76 · § 160 odst. 2 písm. a) · Prosincový rozsah zahrnuje jednoduché stavby pro bydlení a rodinnou rekreaci, vyhrazené a ostatní stavby. Lednový rozsah zahrnuje jednoduché bytové domy podle přílohy č. 2 odst. 1 písm. b), vyhrazené a ostatní stavby v rozsahu nezbytném pro průběh výstavby. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101"
         ]
       },
       {
@@ -479,16 +429,19 @@ const lectureData = [
           "why": "A30 výslovně požaduje stavbyvedoucího."
         },
         "sourceNotes": [
-          "Novela 215/2026 Sb. — Po novelizaci seznamu drobných a jednoduchých staveb zkontroluj také konkrétní podmínky provádění a odborného vedení; historické otázky nelze bez dalšího vztáhnout na nově zařazený objekt."
+          "A30 · ČKAIT 25. 11. 2026 · § 159 odst. 1 stavebního zákona",
+          "A53 · ČKAIT 25. 11. 2026 · § 159 odst. 2 a 3 stavebního zákona a přílohy č. 1 a 2 ke stavebnímu zákonu",
+          "A54 · ČKAIT 25. 11. 2026 · § 159 odst. 1 stavebního zákona",
+          "A30 · § 159 odst. 1 a 2 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+          "A53 · § 159 odst. 1–3 · Prosincové znění vymezuje výjimky pro svépomoc odkazy na konkrétní ustanovení příloh č. 1 a 2. Lednový § 159 odlišuje provádění svépomocí od odstraňování svépomocí. Výjimka pro vodní díla je výslovně v odstavci 2 o provádění. U odstranění stavby obsahující azbest se zajišťuje stavbyvedoucí. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101"
         ]
       },
       {
         "title": "Vyhrazené a ostatní stavby, dokončení a užívání",
         "intro": "Zbývající dvě kategorie mají význam zejména pro určení příslušného úřadu a povinností stavebníka.",
         "paragraphs": [
-          "Vyhrazené stavby jsou vymezeny přílohou č. 3. Otázka A70 uvádí Dopravní a energetický stavební úřad. U vyhrazených staveb se vždy zajišťuje dozor projektanta (§ 161 odst. 3). Pozor: dozor projektanta může být povinný i u staveb financovaných z veřejných prostředků, za podmínek § 161 odst. 2, nejde-li o výjimku stanovenou tímto ustanovením.",
-          "Dokumentace pro provádění stavby není výhradní povinností vyhrazených staveb. A78 ji vyžaduje také u ostatních staveb a u jednoduchých staveb pro bydlení a rodinnou rekreaci.",
-          "Po dokončení následuje posouzení užívání. Podle novelizovaného § 230 se z jednoduchých staveb kolaudují vymezené rodinné domy, stavby pro rodinnou rekreaci a nově výslovně bytové domy podle přílohy 2 odst. 1 písm. b). Zařízení staveniště kolaudační rozhodnutí nevyžaduje bez ohledu na kategorii. U povolované stavby bez požadavku na kolaudaci se oznámí dokončení podle § 230 odst. 3."
+          "Vyhrazené stavby vymezuje příloha č. 3. Při jejich provádění zajišťuje stavebník vždy dozor projektanta podle § 161 odst. 3. Při určování příslušného úřadu je důležité datum účinnosti a druh záměru.",
+          "Podle prosincového § 230 odst. 2 mají jednoduché stavby obecně výjimku z kolaudace s uvedenými výjimkami pro bydlení, rodinnou rekreaci a vymezené bytové domy. Zařízení staveniště kolaudační rozhodnutí nevyžaduje. Povolení záměru, dokumentace pro provádění a kolaudace představují samostatné otázky."
         ],
         "example": "Zařazení objektu určuje, na který úřad se obrátit, jaké dokumenty zajistit před zahájením stavby a jak postupovat po dokončení.",
         "key": "Povolení, prováděcí dokumentace a kolaudace jsou tři samostatné otázky.",
@@ -496,7 +449,7 @@ const lectureData = [
           "A56",
           "A70",
           "A78",
-          "A91"
+          "A90"
         ],
         "check": {
           "q": "Je dokumentace pro provádění povinná výhradně u vyhrazených staveb?",
@@ -506,123 +459,161 @@ const lectureData = [
             "Ano, u ostatních staveb je vždy nepovinná."
           ],
           "correct": 1,
-          "why": "A78 výslovně zahrnuje i další kategorie."
+          "why": "Prosincový § 160 odst. 2 písm. a) zahrnuje i další kategorie."
         },
         "sourceNotes": [
-          "Novela 215/2026 Sb. — Kolaudace podle nového § 230. Příloha 3 a institucionální reforma mají vlastní datum účinnosti; nepromítej automaticky lednové změny do prosincového právního stavu."
+          "A56 · ČKAIT 25. 11. 2026 · § 161 odst. 3 stavebního zákona",
+          "A70 · ČKAIT 25. 11. 2026 · § 32 odst. 1 písm. a) stavebního zákona",
+          "A78 · ČKAIT 25. 11. 2026 · § 213 písm. a) stavebního zákona a příloha č. 1 odst. 1 písm. j) bod 1 ke stavebnímu zákonu",
+          "A90 · ČKAIT 25. 11. 2026 · § 230 odst. 2 stavebního zákona a příloha č. 2 odst. 1 písm. a) a b) ke stavebnímu zákonu",
+          "A56 · § 161 odst. 2 a 3 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+          "A70 · § 32 odst. 1 písm. a) a čl. III body 1–2 novely · Působnost ve věcech vyhrazených staveb vykonává v dosavadní soustavě DESÚ. Od 1. 1. 2027 působnost přechází na Úřad rozvoje území České republiky. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A78 · § 213 písm. a) a příloha č. 1 odst. 1 písm. j) bod 1 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+          "A90 · § 230 odst. 2 a příloha č. 2 odst. 1 písm. a) a b) · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
         ]
       }
     ],
     "exam": [
       {
-        "q": "Kde se hledají podmínky pro zařazení stavby?",
+        "id": "A5",
+        "q": "Na které čtyři kategorie dělí stavební zákon stavby?",
         "a": [
-          "V přílohách stavebního zákona.",
-          "Výhradně v katastru nemovitostí.",
-          "Pouze v rozpočtu stavby."
+          "drobné, jednoduché, vyhrazené a ostatní",
+          "trvalé, dočasné, podzemní a nadzemní",
+          "obytné, občanské, průmyslové a zemědělské",
+          "veřejné, soukromé, povolované a kolaudované"
         ],
         "correct": 0,
-        "why": "Kategorie vycházejí ze zákona a jeho příloh.",
-        "block": 0
+        "block": 0,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 5 odst. 2 stavebního zákona a přílohy č. 1, 2 a 3 ke stavebnímu zákonu"
       },
       {
-        "q": "Které záměry podle A79 nevyžadují povolení?",
+        "id": "A66",
+        "q": "Musí být veden stavební deník nebo jednoduchý záznam o stavbě při provádění drobných staveb?",
         "a": [
-          "Všechny jednoduché stavby.",
-          "Drobné stavby a zákonem určené změny využití území.",
-          "Všechny stavby realizované svépomocí."
-        ],
-        "correct": 1,
-        "why": "A79 rozlišuje drobné stavby a určité změny využití území.",
-        "block": 0
-      },
-      {
-        "q": "Kdo zpracuje dokumentaci pro povolení jednoduchého rodinného domu?",
-        "a": [
-          "Libovolná osoba se stavební praxí.",
-          "Stavebník bez ohledu na kvalifikaci.",
-          "Projektant."
-        ],
-        "correct": 2,
-        "why": "A71.",
-        "block": 2
-      },
-      {
-        "q": "Je u jednoduché garáže do 5 m výšky s jedním nadzemním podlažím, podsklepené nejvýše do hloubky 3 m, popsané v A76, povinná dokumentace pro provádění stavby?",
-        "a": [
-          "Ne.",
-          "Ano, vždy.",
-          "Pouze proto, že má jedno nadzemní podlaží."
+          "U drobných staveb bez povolení se při provádění stavební deník ani jednoduchý záznam podle § 166 odst. 1 nevyžaduje.",
+          "musí, bez výjimky",
+          "musí, vždy formou plného stavebního deníku",
+          "nemusí u žádné stavby bez ohledu na povolení"
         ],
         "correct": 0,
-        "why": "A76 uvádí výjimku pro popsanou garáž.",
-        "block": 2
+        "block": 1,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 166 odst. 1 a § 171 stavebního zákona a příloha č. 1 ke stavebnímu zákonu"
       },
       {
-        "q": "Musí být u nástavby rodinného domu zajištěn stavbyvedoucí?",
+        "id": "A73",
+        "q": "Podle znění od 1. 12. 2026 – Je nutné zpracovat dokumentaci pro povolení stavby při změně dispozice bytu, pokud není ovlivněna mechanická odolnost a stabilita stavby, významně se nemění její vzhled ani účel užívání a provedení nemůže negativně ovlivnit požární bezpečnost?",
         "a": [
-          "Ne, vždy stačí stavební dozor.",
-          "Ano.",
-          "Pouze pokud stavbu provádí více firem."
-        ],
-        "correct": 1,
-        "why": "A30.",
-        "block": 3
-      },
-      {
-        "q": "Který úřad podle A70 rozhoduje o vyhrazených stavbách?",
-        "a": [
-          "Katastrální úřad.",
-          "Živnostenský úřad.",
-          "Dopravní a energetický stavební úřad."
-        ],
-        "correct": 2,
-        "why": "A70.",
-        "block": 4
-      },
-      {
-        "q": "Musí být dokumentace pro provádění zpracována i u ostatních staveb?",
-        "a": [
-          "Ano, podle A78.",
-          "Ne, jen u vyhrazených staveb.",
-          "Ne, pokud stavbu provádí podnikatel."
+          "ne, jde o drobnou stavební úpravu, která nevyžaduje povolení",
+          "Ano, každá změna dispozice bytu podléhá povolení.",
+          "Ano, protože byt je vždy samostatný povolovaný záměr.",
+          "Ne, přestavba bytu nikdy nevyžaduje povolení."
         ],
         "correct": 0,
-        "why": "A78.",
-        "block": 4
+        "block": 1,
+        "why": "Při splnění podmínek uvedených v zadání jde o drobnou stavební úpravu bez povolení. Změnový bod 663 nabyl účinnosti už 1. 12. 2026."
       },
       {
-        "q": "Vyžaduje každá jednoduchá stavba kolaudační rozhodnutí?",
+        "id": "A77",
+        "q": "Které záměry nevyžadují povolení?",
         "a": [
-          "Ano, bez výjimky.",
-          "Ne.",
-          "Jen pokud má jedno nadzemní podlaží."
-        ],
-        "correct": 1,
-        "why": "A91: ne všechny jednoduché stavby vyžadují kolaudaci.",
-        "block": 4
-      },
-      {
-        "q": "Může dokumentaci některých jednoduchých staveb zpracovat i jiná zákonem kvalifikovaná osoba než projektant?",
-        "a": [
-          "Ne, nikdy.",
-          "Ano, bez jakéhokoli vzdělání.",
-          "Ano, při splnění zákonných podmínek."
-        ],
-        "correct": 2,
-        "why": "A49.",
-        "block": 2
-      },
-      {
-        "q": "Znamená svépomoc vždy možnost stavět bez odborného vedení?",
-        "a": [
-          "Ne.",
-          "Ano, pokud stavba není vyhrazená.",
-          "Ano, pokud stavebník vlastní pozemek."
+          "drobné stavby a změny využití území, u kterých tak stanoví stavební zákon",
+          "všechny jednoduché stavby",
+          "všechny stavby prováděné svépomocí",
+          "všechny stavby na pozemku ve vlastnictví stavebníka"
         ],
         "correct": 0,
-        "why": "A30 a A53: rozhodují zákonné podmínky.",
-        "block": 3
+        "block": 1,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 171 stavebního zákona a příloha č. 1 ke stavebnímu zákonu"
+      },
+      {
+        "id": "A49",
+        "q": "Podle znění od 1. 1. 2027 – Může dokumentaci některých jednoduchých staveb zpracovat jiná osoba než projektant?",
+        "a": [
+          "ano, s výjimkou jednoduchých staveb pro bydlení a rodinnou rekreaci a vodních děl; osoba musí mít vysokoškolské vzdělání stavebního nebo architektonického směru, nebo střední vzdělání stavebního směru pro pozemní stavby s maturitní zkouškou, a alespoň 5 let praxe v projektování staveb",
+          "Ne, každou dokumentaci musí zpracovat výhradně projektant.",
+          "Ano, postačí libovolné vzdělání bez praxe.",
+          "Ano, postačí vlastnictví pozemku."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Zákon vymezuje přípustné kategorie dokumentace, výjimky pro určité jednoduché stavby a požadovanou kvalifikaci osoby. Jde o výjimku z obecné odborné působnosti projektanta."
+      },
+      {
+        "id": "A55",
+        "q": "Podle znění od 1. 1. 2027 – Je stavebník povinen před zahájením každé stavby, která podléhá povolení, zajistit vypracování dokumentace pro provádění stavby?",
+        "a": [
+          "ne, dokumentace pro provádění stavby je povinná u jednoduchých bytových domů uvedených v příloze č. 2 odst. 1 písm. b), u vyhrazených staveb a u ostatních staveb",
+          "Ano, bez jakékoli výjimky.",
+          "Ne, dokumentace pro provádění není povinná u žádné stavby.",
+          "Ne, tuto dokumentaci je nutné zajistit až po dokončení."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Mezi jednoduchými stavbami se tato povinnost vztahuje na bytové domy podle přílohy č. 2 odst. 1 písm. b). Vyhrazené a ostatní stavby v pravidle zůstávají."
+      },
+      {
+        "id": "A71",
+        "q": "Kdo může zpracovat dokumentaci pro povolení jednoduché stavby rodinného domu?",
+        "a": [
+          "Pouze projektant",
+          "každý absolvent střední stavební školy bez praxe",
+          "každý stavebník",
+          "stavební podnikatel bez ohledu na kvalifikaci k projektování"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 156 odst. 1, § 157 odst. 1 písm. a) a příloha č. 2 odst. 1 písm. a) stavebního zákona"
+      },
+      {
+        "id": "A72",
+        "q": "Kdo může zpracovat dokumentaci pro povolení stavby v případě stavební úpravy kostela, který byl prohlášen za kulturní památku za předpokladu, že při stavební úpravě dojde k zásahu do nosné konstrukce stavby?",
+        "a": [
+          "Pouze projektant",
+          "každý vlastník kulturní památky",
+          "každý stavební podnikatel bez projektantského oprávnění",
+          "osoba bez odborného vzdělání se souhlasem vlastníka"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Zadání se týká dokumentace pro povolení. Příslušnou projektovou dokumentaci zpracovává projektant. Pro samostatné posouzení režimu drobné stavební úpravy je jedním z kritérií vliv na mechanickou odolnost a stabilitu."
+      },
+      {
+        "id": "A74",
+        "q": "Podle znění od 1. 1. 2027 – Je u jednoduché stavby rodinného domu obecně povinná dokumentace pro provádění stavby?",
+        "a": [
+          "ne, stavební zákon ji u jednoduchého rodinného domu obecně nevyžaduje",
+          "Ano, u každého jednoduchého rodinného domu.",
+          "Ano, pokud má rodinný dům více než jeden byt.",
+          "Ano, dokumentaci pro provádění u každého rodinného domu ověřuje stavební úřad."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Lednové znění obecnou povinnost pro tuto kategorii rodinného domu nestanoví."
+      },
+      {
+        "id": "A75",
+        "q": "Vyžaduje dokumentace pro provádění stavby schválení stavebního úřadu?",
+        "a": [
+          "Ne",
+          "Ano"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 160 odst. 2 písm. a) stavebního zákona"
+      },
+      {
+        "id": "A76",
+        "q": "Podle znění od 1. 1. 2027 – U kterých staveb je povinná dokumentace pro provádění stavby?",
+        "a": [
+          "u jednoduchých bytových domů uvedených v příloze č. 2 odst. 1 písm. b), u vyhrazených staveb a u ostatních staveb",
+          "U všech staveb vyžadujících povolení bez výjimky.",
+          "Výhradně u vyhrazených staveb.",
+          "Pouze u jednoduchých rodinných domů."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Lednový rozsah zahrnuje jednoduché bytové domy podle přílohy č. 2 odst. 1 písm. b), vyhrazené a ostatní stavby v rozsahu nezbytném pro průběh výstavby."
       },
       {
         "id": "A30",
@@ -635,33 +626,20 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 3,
-        "why": "Princip: Svépomoc neznamená automaticky bez odborného vedení. Právní opora: § 159 odst. 1 stavebního zákona."
-      },
-      {
-        "id": "A49",
-        "q": "Může dokumentaci některých jednoduchých staveb zpracovat jiná osoba než projektant?",
-        "a": [
-          "Ano, kromě jednoduchých staveb pro bydlení a rodinnou rekreaci a vodních děl; stavební nebo architektonické VŠ vzdělání, případně stavební maturita v oboru pozemních staveb a pět let praxe v projektování.",
-          "Ne, každou dokumentaci musí zpracovat výhradně projektant.",
-          "Ano, postačí libovolné vzdělání bez praxe.",
-          "Ano, postačí vlastnictví pozemku."
-        ],
-        "correct": 0,
-        "block": 2,
-        "why": "Studijní podklad ČKAIT, 3. vydání, str. 10. § 156 odst. 2 stavebního zákona. Účinnost konkrétní změny vyžaduje samostatnou kontrolu."
+        "why": "Podle § 159 odst. 2 se i při svépomocném provádění stavby pro bydlení vyžaduje odborné vedení stavbyvedoucím."
       },
       {
         "id": "A53",
-        "q": "Může stavby, zařízení a terénní úpravy provádět a odstraňovat pouze stavební podnikatel?",
+        "q": "Podle znění od 1. 1. 2027 – Může stavby, zařízení a terénní úpravy provádět a odstraňovat pouze stavební podnikatel?",
         "a": [
-          "Ne, vymezené drobné a jednoduché stavby lze provádět svépomocí s výjimkami zejména pro jednoduché bytové domy, stavby OZE a vodní díla.",
+          "Ne. Stavebník může za zákonných podmínek provádět a odstraňovat vymezené drobné a jednoduché stavby svépomocí. Výjimky pro provádění a odstraňování se liší.",
           "Ano, bez výjimky.",
           "Ne, svépomocí lze provádět libovolnou stavbu.",
           "Ne, svépomoc je vyhrazena pouze vyhrazeným stavbám."
         ],
         "correct": 0,
         "block": 3,
-        "why": "Studijní podklad ČKAIT, 3. vydání, str. 10. § 159 odst. 2 a 3 a přílohy 1 a 2 stavebního zákona. Účinnost konkrétní změny vyžaduje samostatnou kontrolu."
+        "why": "Lednový § 159 odlišuje provádění svépomocí od odstraňování svépomocí. Výjimka pro vodní díla je výslovně v odstavci 2 o provádění. U odstranění stavby obsahující azbest se zajišťuje stavbyvedoucí."
       },
       {
         "id": "A54",
@@ -687,12 +665,51 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 4,
-        "why": "Princip: Povolení, prováděcí dokumentace a kolaudace jsou tři samostatné otázky. Právní opora: § 161 odst. 3 stavebního zákona."
+        "why": "§ 161 odst. 3 vyžaduje dozor projektanta vždy u vyhrazených staveb. Odstavec 2 samostatně upravuje podmínky u staveb financovaných z veřejných prostředků."
+      },
+      {
+        "id": "A70",
+        "q": "Podle znění od 1. 1. 2027 – Který stavební úřad je příslušný ve věcech vyhrazených staveb?",
+        "a": [
+          "Úřad rozvoje území České republiky",
+          "Obecní stavební úřad.",
+          "Stavební úřad obce s rozšířenou působností.",
+          "Stavební úřad kraje bez ohledu na druh záměru."
+        ],
+        "correct": 0,
+        "block": 4,
+        "why": "Od 1. 1. 2027 působnost přechází na Úřad rozvoje území České republiky."
+      },
+      {
+        "id": "A78",
+        "q": "Vyžaduje povolení změny využití území terénní úprava do 1,5 m výšky o výměře 450 m² na pozemku, který nemá společnou hranici s veřejnou pozemní komunikací nebo veřejným prostranstvím?",
+        "a": [
+          "ano, protože výměra přesahuje 300 m²",
+          "Ne, rozhoduje výhradně výška terénní úpravy.",
+          "Ne, pokud pozemek nehraničí s komunikací, výměra nikdy nerozhoduje.",
+          "Ne, limit výměry je 500 m²."
+        ],
+        "correct": 0,
+        "block": 4,
+        "why": "§ 213 písm. a) upravuje povolování terénních úprav. Výjimka podle přílohy č. 1 odst. 1 písm. j) bodu 1 končí na 300 m². Plocha 450 m² tuto výjimku nesplňuje."
+      },
+      {
+        "id": "A90",
+        "q": "Vyžadují všechny jednoduché stavby kolaudační rozhodnutí?",
+        "a": [
+          "ne; kolaudační rozhodnutí vyžadují jednoduché stavby pro bydlení a rodinnou rekreaci a jednoduché bytové domy uvedené v příloze č. 2 odst. 1 písm. b)",
+          "Ano, všechny bez výjimky.",
+          "Ne, žádná jednoduchá stavba se nekolauduje.",
+          "Ne, kolaudují se výhradně jednoduché rodinné domy nad tři byty."
+        ],
+        "correct": 0,
+        "block": 4,
+        "why": "§ 230 odst. 2 vyjímá jednoduché stavby z kolaudace s výslovnými výjimkami podle přílohy č. 2 odst. 1 písm. a) a b). Stavby zařízení staveniště kolaudační rozhodnutí nevyžadují bez ohledu na kategorii."
       }
     ],
     "topic": "A",
     "code": "A2",
-    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář). Dílčí aktualizace 2. 12. 2026: zákon 215/2026 Sb.; https://www.zakonyprolidi.cz/cs/2026-215 . Nejde o kompletní revizi ani nové vydání ČKAIT."
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026. Výklad a testy procházejí právní revizí. Datované poznámky odkazují na konkrétní znění stavebního zákona."
   },
   {
     "title": "Stavební pozemek, budova a bydlení",
@@ -707,7 +724,7 @@ const lectureData = [
           "Stavební pozemek je plocha určená k zastavění. Nemusí být totožný s parcelou katastru: může zahrnovat část parcely nebo několik pozemků. Katastr popisuje evidované nemovitosti; stavební zákon pracuje i s funkčním vymezením záměru.",
           "Staveniště je naopak místo, kde se realizují nebo odstraňují stavby, zařízení či terénní úpravy, případně probíhá údržba. Proto vzniká i při demolici. Jeho rozsah může podle § 9 zahrnovat též další potřebné plochy vymezené stavebním úřadem.",
           "Rodinný dům nelze podle § 143 odst. 4 umístit mimo stavební pozemek. Výjimka pro zařízení staveniště a připojení na technickou infrastrukturu a komunikace není výjimkou pro samotný dům.",
-          "Nový studijní klíč A45 uvádí navíc stavby pro parkování."
+          "Od 1. 1. 2027 doplňuje § 143 odst. 4 do výčtu také stavby pro parkování."
         ],
         "example": "Stavebník má dvě sousední parcely, které společně tvoří stavební pozemek. Na části jedné bude dům, na druhé zahrada. Při stavbě bude navíc potřebovat dočasný pracovní prostor; jeho využití musí být právně a organizačně vyřešeno. Samotné vlastnictví sousední parcely neznamená automaticky možnost rozšířit na ni staveniště.",
         "key": "Pozemek určuje prostor záměru, staveniště prostor provádění nebo odstraňování.",
@@ -726,34 +743,46 @@ const lectureData = [
           "correct": 0,
           "why": "Definice v § 9 zahrnuje i odstraňování stavby."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "A13 · ČKAIT 25. 11. 2026 · § 9 odst. 1 stavebního zákona",
+          "A14 · ČKAIT 25. 11. 2026 · § 12 písm. b) stavebního zákona",
+          "A45 · ČKAIT 25. 11. 2026 · § 143 odst. 4 stavebního zákona",
+          "A45 · § 143 odst. 4 · Prosincový výčet výslovně uvádí zařízení staveniště a připojení na infrastrukturu a komunikace. Lednový výčet doplňuje také stavby pro parkování. Rodinný dům v tomto výčtu není. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101"
+        ]
       },
       {
         "title": "Uliční čára, stavební čára a proluka",
         "intro": "Tyto pojmy určují vztah objektu k okolnímu prostoru, nikoli jeho konstrukční systém.",
         "paragraphs": [
-          "Uliční čára odděluje uliční prostranství od bloků. Stavební čára určuje polohu hrany stavby vůči nezastavěné části pozemku.",
+          "Prosincové znění vymezuje uliční čáru jako hranici mezi pozemky a veřejným prostranstvím. Lednové znění vymezuje uliční čáru jako hranici mezi uličním prostranstvím a bloky. Stavební čára určuje polohu hrany stavby vůči nezastavěné části pozemku.",
           "Při návrhu nestačí zakreslit objekt k hranici parcely. Je nutné respektovat příslušnou regulaci umístění a charakter okolní zástavby. Stavební proluka je volný prostor uvnitř souvislé zástavby určený k zastavění; může jít i o nezastavěné nároží.",
           "Ne každý volný pozemek je prolukou. Rozhodující je jeho vztah ke stávající souvislé zástavbě a určení k zastavění."
         ],
         "example": "Předzahrádky mohou oddělovat uliční čáru od linie fasád. Přesné vymezení ověř v územně plánovací regulaci.",
-        "key": "Uliční čára odděluje uliční prostranství a bloky; stavební čára určuje polohu hrany stavby.",
+        "key": "U uliční čáry ověř prosincovou nebo lednovou definici. Stavební čára určuje polohu hrany stavby.",
         "ids": [
           "A15",
           "A16",
           "A17"
         ],
         "check": {
-          "q": "Co určuje uliční čára?",
+          "q": "Co odděluje uliční čára podle stavebního zákona ve znění od 1. 1. 2027?",
           "a": [
             "Rozhraní uličního prostranství a bloků.",
             "Vždy polohu přední fasády domu.",
             "Hranici mezi dvěma místnostmi stavby."
           ],
           "correct": 0,
-          "why": "Poloha fasády je otázkou stavební čáry; obě linie se nemusí překrývat."
+          "why": "Lednové znění vymezuje uliční čáru jako hranici mezi uličním prostranstvím a bloky."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "A15 · ČKAIT 25. 11. 2026 · § 12 písm. n) stavebního zákona",
+          "A16 · ČKAIT 25. 11. 2026 · § 12 písm. p) stavebního zákona",
+          "A17 · ČKAIT 25. 11. 2026 · § 12 písm. q) stavebního zákona",
+          "A15 · § 12 písm. m) v prosinci a písm. n) od ledna · Prosincové znění vymezuje uliční čáru jako hranici mezi pozemky a veřejným prostranstvím. Lednové znění vymezuje uliční čáru jako hranici mezi uličním prostranstvím a bloky. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A16 · § 12 písm. n) do 31. 12. 2026 a písm. p) od 1. 1. 2027 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+          "A17 · § 12 písm. o) do 31. 12. 2026 a písm. q) od 1. 1. 2027 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
+        ]
       },
       {
         "title": "Budova, rodinný dům a počet podlaží",
@@ -781,7 +810,10 @@ const lectureData = [
           "why": "Počet bytů je samostatná podmínka definice."
         },
         "sourceNotes": [
-          "Novela 215/2026 Sb. — § 5 odst. 7 nově vymezuje stavby pro hromadné bydlení. Nezaměňuj je s jednoduchými bytovými domy podle přílohy 2."
+          "A18 · ČKAIT 25. 11. 2026 · § 13 písm. a) stavebního zákona",
+          "A19 · ČKAIT 25. 11. 2026 · § 13 písm. c) stavebního zákona",
+          "A20 · ČKAIT 25. 11. 2026 · § 13 písm. c) stavebního zákona",
+          "A18 · § 13 písm. a) · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
         ]
       },
       {
@@ -789,8 +821,8 @@ const lectureData = [
         "intro": "V této části se naučíme nezaměňovat plochu místnosti, zastavěnou plochu objektu a požadavky na přístupnost.",
         "paragraphs": [
           "Obytná místnost musí splňovat požadavky na bydlení a mít alespoň 8 m², pokud byt obsahuje více obytných místností. Tvoří-li byt jediná obytná místnost, činí minimum 16 m². Samotná výměra nezaručuje splnění ostatních požadavků, například na osvětlení, větrání nebo vytápění. Kuchyň je obytnou místností, pokud má nejméně 12 m² a splní příslušné požadavky. Proto nelze osmimetrové minimum bez dalšího přenést na kuchyň.",
-          "Definice přístupnosti v novém vydání výslovně pracuje s pohybovým, zrakovým a sluchovým postižením. Doprovod dítěte není v této definici výslovně uveden; to neznamená, že bezbariérové řešení není pro rodiče užitečné.",
-          "Zastavěná plocha není součet podlahových ploch. Podle aktuálního studijního podkladu se plochy balkonů a arkýřů nezapočítávají. U dalších konstrukcí a půdorysných přesahů je nutné ověřit konkrétní zákonnou definici."
+          "Prosincová definice přístupnosti v § 13 písm. d) výslovně zahrnuje také starší osoby, těhotné ženy a osoby doprovázející dítě v kočárku nebo dítě do tří let. Lednová definice v tomto písmenu výslovně uvádí osoby s pohybovým, zrakovým nebo sluchovým postižením.",
+          "Zastavěná plocha se odvozuje od půdorysného průmětu konstrukcí. Prosincový text § 13 písm. o) výslovně započítává lodžie a arkýře. Lednový text výslovně vylučuje balkony a arkýře."
         ],
         "example": "Dvoupodlažní budova má obě podlaží o shodném vnějším obrysu 10 × 8 m a žádné přesahy ani větší podzemní část. Zastavěná plocha je 80 m², nikoli 160 m². V jednopokojovém bytě s jedinou obytnou místností o 12 m² není splněno minimum 16 m².",
         "key": "Plochy mají různé definice; obecně 8 m², kuchyň nejméně 12 m², jediná obytná místnost bytu nejméně 16 m².",
@@ -812,7 +844,19 @@ const lectureData = [
           "correct": 0,
           "why": "U jediného obytného pokoje je minimum 16 m²; další podmínky se posuzují samostatně."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "A21 · ČKAIT 25. 11. 2026 · § 13 písm. d) stavebního zákona",
+          "A22 · ČKAIT 25. 11. 2026 · § 13 písm. i) a l) stavebního zákona",
+          "A23 · ČKAIT 25. 11. 2026 · § 13 písm. i) a l) stavebního zákona",
+          "A24 · ČKAIT 25. 11. 2026 · § 13 písm. d) stavebního zákona",
+          "A25 · ČKAIT 25. 11. 2026 · § 13 písm. o) stavebního zákona",
+          "A46 · ČKAIT 25. 11. 2026 · § 145 odst. 1 písm. e) stavebního zákona",
+          "A21 · § 13 písm. d) · Prosincové vymezení zahrnuje mimo jiné starší osoby, těhotné ženy a osoby doprovázející dítě v kočárku nebo dítě do tří let. Lednová definice výslovně uvádí osoby s pohybovým, zrakovým nebo sluchovým postižením. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A22 · § 13 písm. l) · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+          "A24 · § 13 písm. d) · Prosincový text doprovázející osoby výslovně jmenuje. Lednový text tuto skupinu výslovně nejmenuje. Otázka se týká textu definice. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A25 · § 13 písm. o) · Prosincový text výslovně započítává lodžie a arkýře. Balkony v tomto výčtu výslovně nejmenuje. V lednovém znění se výslovně nezapočítávají balkony ani arkýře. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A46 · § 145 odst. 1 písm. e) · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
+        ]
       }
     ],
     "exam": [
@@ -824,12 +868,12 @@ const lectureData = [
           "Ne"
         ],
         "correct": 0,
-        "why": "Pozemek určuje prostor záměru, staveniště prostor provádění nebo odstraňování. Právní opora: § 9 odst. 1 stavebního zákona.",
-        "block": 0
+        "block": 0,
+        "why": "Pozemek určuje prostor záměru, staveniště prostor provádění nebo odstraňování. Právní opora: § 9 odst. 1 stavebního zákona."
       },
       {
         "id": "A14",
-        "q": "Stavebním pozemkem se rozumí…",
+        "q": "Co se podle stavebního zákona rozumí stavebním pozemkem?",
         "a": [
           "pozemek, jeho část nebo soubor pozemků vymezený a určený k zastavění",
           "jakýkoli pozemek ve vlastnictví stavebníka",
@@ -837,25 +881,38 @@ const lectureData = [
           "pozemek, který je vždy totožný s jednou parcelou"
         ],
         "correct": 0,
-        "why": "Pozemek určuje prostor záměru, staveniště prostor provádění nebo odstraňování. Právní opora: § 12 písm. b) stavebního zákona.",
-        "block": 0
+        "block": 0,
+        "why": "Pozemek určuje prostor záměru, staveniště prostor provádění nebo odstraňování. Právní opora: § 12 písm. b) stavebního zákona."
+      },
+      {
+        "id": "A45",
+        "q": "Podle znění od 1. 1. 2027 – Lze mimo stavební pozemek umístit i stavbu rodinného domu?",
+        "a": [
+          "ne, mimo stavební pozemek lze umístit jen stavby pro parkování, zařízení staveniště a připojení staveb na sítě technické infrastruktury a pozemní komunikace",
+          "Ano, pokud je stavebník vlastníkem sousedního pozemku.",
+          "Ano, pokud dům nepřesahuje dvě podlaží.",
+          "Ano, pokud se jedná o jednoduchou stavbu."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Lednový výčet doplňuje také stavby pro parkování. Rodinný dům v tomto výčtu není."
       },
       {
         "id": "A15",
-        "q": "Uliční čarou se rozumí",
+        "q": "Podle znění od 1. 1. 2027 – Jak stavební zákon definuje uliční čáru?",
         "a": [
-          "rozhraní uličního prostranství a bloků",
+          "hranice mezi uličním prostranstvím a bloky",
           "hranice mezi stavbou a nezastavěnou částí pozemku",
           "osa pozemní komunikace",
           "hranice zastavěného území obce"
         ],
         "correct": 0,
-        "why": "Podle studijního podkladu ČKAIT z 25. 11. 2026; § 12 písm. n) stavebního zákona. Ověř rozhodné datum účinnosti.",
-        "block": 1
+        "block": 1,
+        "why": "Lednové znění vymezuje uliční čáru jako hranici mezi uličním prostranstvím a bloky."
       },
       {
         "id": "A16",
-        "q": "Stavební čarou se rozumí…",
+        "q": "Jak stavební zákon definuje stavební čáru?",
         "a": [
           "rozhraní mezi stavbou a nezastavěnou částí pozemku, která určuje polohu hrany stavby ve výši rostlého nebo upraveného terénu",
           "hranice mezi soukromým pozemkem a veřejným prostranstvím",
@@ -863,21 +920,21 @@ const lectureData = [
           "hranice katastrálního území"
         ],
         "correct": 0,
-        "why": "Uliční čára = hranice veřejného prostranství; stavební čára = poloha hrany stavby. Právní opora: § 12 písm. p) stavebního zákona.",
-        "block": 1
+        "block": 1,
+        "why": "Definice stavební čáry určuje polohu hrany stavby vzhledem k nezastavěné části pozemku. V prosinci je v § 12 písm. n), od ledna v písm. p)."
       },
       {
         "id": "A17",
-        "q": "Stavební prolukou se rozumí…",
+        "q": "Co stavební zákon označuje jako stavební proluku?",
         "a": [
           "nezastavěný prostor ve stávající souvislé zástavbě, včetně nezastavěného nároží, který je určen k zastavění",
-          "každý nezastavěný pozemek mimo souvislou zástavbu",
-          "mezera mezi stavbami určená výhradně k zachování zeleně",
-          "prostor uvnitř již dokončené stavby"
+          "Jakýkoli nezastavěný pozemek mimo souvislou zástavbu.",
+          "Pouze mezera mezi dvěma stavbami, nikdy nezastavěné nároží.",
+          "Každý nezastavěný pozemek v obci bez ohledu na jeho určení."
         ],
         "correct": 0,
-        "why": "Uliční čára = hranice veřejného prostranství; stavební čára = poloha hrany stavby. Právní opora: § 12 písm. q) stavebního zákona.",
-        "block": 1
+        "block": 1,
+        "why": "Definice zahrnuje nezastavěné nároží určené k zastavění, je-li součástí stávající souvislé zástavby. V prosinci je v § 12 písm. o), od ledna v písm. q)."
       },
       {
         "id": "A18",
@@ -889,8 +946,8 @@ const lectureData = [
           "Ano, pokud je evidována v katastru."
         ],
         "correct": 0,
-        "why": "Maximálně tři byty a zákonné podmínky podlaží; ustoupení třetího NP alespoň 2 m na příslušné straně. Právní opora: § 13 písm. a) stavebního zákona.",
-        "block": 2
+        "block": 2,
+        "why": "Budova musí být navenek převážně uzavřená obvodovými stěnami a střechou. Přístřešek může být stavbou, ale samotná střecha kritérium převážného uzavření nesplňuje."
       },
       {
         "id": "A19",
@@ -902,8 +959,8 @@ const lectureData = [
           "Ne, rodinný dům třetí nadzemní podlaží mít nikdy nemůže."
         ],
         "correct": 0,
-        "why": "Maximálně tři byty a zákonné podmínky podlaží; ustoupení třetího NP alespoň 2 m na příslušné straně. Právní opora: § 13 písm. c) stavebního zákona.",
-        "block": 2
+        "block": 2,
+        "why": "Maximálně tři byty a zákonné podmínky podlaží; ustoupení třetího NP alespoň 2 m na příslušné straně. Právní opora: § 13 písm. c) stavebního zákona."
       },
       {
         "id": "A20",
@@ -915,25 +972,25 @@ const lectureData = [
           "čtyři"
         ],
         "correct": 0,
-        "why": "Maximálně tři byty a zákonné podmínky podlaží; ustoupení třetího NP alespoň 2 m na příslušné straně. Právní opora: § 13 písm. c) stavebního zákona.",
-        "block": 2
+        "block": 2,
+        "why": "Maximálně tři byty a zákonné podmínky podlaží; ustoupení třetího NP alespoň 2 m na příslušné straně. Právní opora: § 13 písm. c) stavebního zákona."
       },
       {
         "id": "A21",
-        "q": "Přístupností se rozumí",
+        "q": "Podle znění od 1. 1. 2027 – Jak stavební zákon vymezuje přístupnost?",
         "a": [
-          "podmínky umožňující osobám s pohybovým, zrakovým či sluchovým postižením bezpečně a samostatně využívat stavby a pozemky podle jejich účelu",
+          "vytváření podmínek pro samostatné a bezpečné využití pozemků a staveb podle jejich potřeby a účelu osobami s pohybovým, zrakovým nebo sluchovým postižením s cílem zajištění jejich bezpečnosti a nezbytného bezbariérového užívání",
           "zajištění příjezdu vozidel bez ohledu na potřeby osob",
           "pouze možnost vstupu do veřejných budov",
           "výhradně přizpůsobení stavby osobám na vozíku bez zohlednění dalších skupin"
         ],
         "correct": 0,
-        "why": "Podle studijního podkladu ČKAIT z 25. 11. 2026; § 13 písm. d) stavebního zákona. Ověř rozhodné datum účinnosti.",
-        "block": 3
+        "block": 3,
+        "why": "Lednová definice výslovně uvádí osoby s pohybovým, zrakovým nebo sluchovým postižením."
       },
       {
         "id": "A22",
-        "q": "Jaká je nejmenší možná podlahová plocha obytné místnosti v případě, že byt tvoří více než jedna obytná místnost?",
+        "q": "Jaká je obecná nejmenší podlahová plocha obytné místnosti v bytě s několika obytnými místnostmi, pokud nejde o kuchyň?",
         "a": [
           "8 m2",
           "6 m²",
@@ -941,8 +998,8 @@ const lectureData = [
           "16 m²"
         ],
         "correct": 0,
-        "why": "Plochy mají různé definice; 8 m² ve vícepokojovém bytě, 16 m² u jediné obytné místnosti. Právní opora: § 13 písm. i) a l) stavebního zákona.",
-        "block": 3
+        "block": 3,
+        "why": "§ 13 písm. l) stanoví obecné minimum 8 m², u kuchyně alespoň 12 m². Jediná obytná místnost tvořící byt musí mít nejméně 16 m²."
       },
       {
         "id": "A23",
@@ -954,43 +1011,34 @@ const lectureData = [
           "20 m²"
         ],
         "correct": 0,
-        "why": "Plochy mají různé definice; 8 m² ve vícepokojovém bytě, 16 m² u jediné obytné místnosti. Právní opora: § 13 písm. i) a l) stavebního zákona.",
-        "block": 3
+        "block": 3,
+        "why": "Plochy mají různé definice; 8 m² ve vícepokojovém bytě, 16 m² u jediné obytné místnosti. Právní opora: § 13 písm. i) a l) stavebního zákona."
       },
       {
         "id": "A24",
-        "q": "Uvádí zákonná definice přístupnosti výslovně doprovod dítěte v kočárku nebo dítěte do tří let?",
+        "q": "Podle znění od 1. 1. 2027 – Zahrnuje definice přístupnosti výslovně také osobu doprovázející dítě v kočárku nebo dítě do 3 let?",
         "a": [
-          "Ne",
-          "Ano"
+          "ne",
+          "Ano, v obou případech výslovně.",
+          "Ano, výslovně však jen u dítěte do tří let.",
+          "Ano, výslovně však jen u osoby doprovázející dítě v kočárku."
         ],
         "correct": 0,
-        "why": "Podle studijního podkladu ČKAIT z 25. 11. 2026; § 13 písm. d) stavebního zákona. Ověř rozhodné datum účinnosti.",
-        "block": 3
+        "block": 3,
+        "why": "Lednový text tuto skupinu výslovně nejmenuje. Otázka se týká textu definice."
       },
       {
         "id": "A25",
-        "q": "Zahrnuje zastavěná plocha stavby plochy balkonů a arkýřů?",
+        "q": "Podle znění od 1. 1. 2027 – Započítávají se plochy balkonů a arkýřů do zastavěné plochy stavby?",
         "a": [
-          "Ne",
-          "Ano"
+          "ne",
+          "Ano, všechny bez ohledu na jejich konstrukci.",
+          "Ano, vždy pouze balkony.",
+          "Ano, vždy pouze arkýře."
         ],
         "correct": 0,
-        "why": "Podle studijního podkladu ČKAIT z 25. 11. 2026; § 13 písm. o) stavebního zákona. Ověř rozhodné datum účinnosti.",
-        "block": 3
-      },
-      {
-        "id": "A45",
-        "q": "Lze mimo stavební pozemek umístit i stavbu rodinného domu?",
-        "a": [
-          "Ne; mimo stavební pozemek lze umístit jen parkovací stavby, zařízení staveniště a napojení na infrastrukturu a komunikace.",
-          "Ano, pokud je stavebník vlastníkem sousedního pozemku.",
-          "Ano, pokud dům nepřesahuje dvě podlaží.",
-          "Ano, pokud se jedná o jednoduchou stavbu."
-        ],
-        "correct": 0,
-        "why": "Studijní podklad ČKAIT, 3. vydání, str. 10. § 143 odst. 4 stavebního zákona. Účinnost konkrétní změny vyžaduje samostatnou kontrolu.",
-        "block": 0
+        "block": 3,
+        "why": "V lednovém znění se výslovně nezapočítávají balkony ani arkýře."
       },
       {
         "id": "A46",
@@ -1000,12 +1048,12 @@ const lectureData = [
           "Ne"
         ],
         "correct": 0,
-        "why": "Plochy mají různé definice; 8 m² ve vícepokojovém bytě, 16 m² u jediné obytné místnosti. Právní opora: § 145 odst. 1 písm. e) stavebního zákona.",
-        "block": 3
+        "block": 3,
+        "why": "§ 145 odst. 1 písm. e) výslovně řadí bezpečnost a přístupnost při užívání, provozu a údržbě mezi základní požadavky na stavby."
       }
     ],
     "code": "A3",
-    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář). Dílčí aktualizace 2. 12. 2026: zákon 215/2026 Sb.; https://www.zakonyprolidi.cz/cs/2026-215 . Nejde o kompletní revizi ani nové vydání ČKAIT."
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026. Výklad a testy procházejí právní revizí. Datované poznámky odkazují na konkrétní znění stavebního zákona."
   },
   {
     "title": "Územní plánování a požadavky na výstavbu",
@@ -1018,7 +1066,7 @@ const lectureData = [
         "intro": "Územní plánování postupuje od širších souvislostí k detailu konkrétního místa. Nejdříve se nauč rozlišovat nástroje, které tento postup zajišťují.",
         "paragraphs": [
           "Čtyři druhy územně plánovací dokumentace jsou územní rozvojový plán, zásady územního rozvoje, územní plán a regulační plán. Jejich typická posloupnost jde od celostátního a krajského měřítka k obecnímu a detailnímu řešení.",
-          "Bezprostředně nadřazený dokument regulačního plánu je územní plán. Pro územní plán jsou jím zásady územního rozvoje. Územní studie sice slouží jako plánovací podklad, není však jedním ze čtyř druhů územně plánovací dokumentace. Územní studii musí podle § 156 odst. 1 zpracovat projektant.",
+          "Nadřazený je územní plán, zásady územního rozvoje i územní rozvojový plán. Prosincové znění je uvádí v § 12 písm. p) bodě 1, lednové v písm. r) bodě 1. Nadřazené jsou zásady územního rozvoje a územní rozvojový plán. Prosincové znění je uvádí v § 12 písm. p) bodě 2, lednové v písm. r) bodě 2. Územní studie je územně plánovacím podkladem. Podle § 156 odst. 1 ji zpracovává projektant.",
           "Územní plán zpravidla řeší funkční a prostorové uspořádání obce, regulační plán řeší vymezené území podrobněji. Při posuzování záměru je třeba zjistit, jaké dokumenty a regulativy pro místo skutečně platí.",
           "Nové znění otázky ČKAIT se ptá na všechny nadřazené dokumentace, nikoli pouze na bezprostředně nadřazenou. Pro regulační plán jsou to ÚP, ZÚR a ÚRP; pro ÚP jsou to ZÚR a ÚRP."
         ],
@@ -1031,17 +1079,22 @@ const lectureData = [
           "A48"
         ],
         "check": {
-          "q": "Co je bezprostředně nadřazenou dokumentací regulačního plánu?",
+          "q": "Která územně plánovací dokumentace je nadřazená regulačnímu plánu?",
           "a": [
-            "Územní plán.",
-            "Územní studie.",
-            "Dokumentace pro povolení stavby."
+            "Územní plán, zásady územního rozvoje a územní rozvojový plán.",
+            "Pouze územní plán.",
+            "Územní studie a územní plán."
           ],
           "correct": 0,
-          "why": "Podle § 12 písm. p) je bezprostředně nadřazeným dokumentem územní plán."
+          "why": "Nadřazený je územní plán, zásady územního rozvoje i územní rozvojový plán. Prosincové znění je uvádí v § 12 písm. p) bodě 1, lednové v písm. r) bodě 1."
         },
         "sourceNotes": [
-          "Novela 215/2026 Sb. — Územní plánování a organizace úřadů se mění v dalších fázích novely; právní stav roku 2027 je nutné posoudit zvlášť."
+          "A35 · ČKAIT 25. 11. 2026 · § 12 písm. r) bod 1 stavebního zákona",
+          "A36 · ČKAIT 25. 11. 2026 · § 12 písm. r) bod 2 stavebního zákona",
+          "A37 · ČKAIT 25. 11. 2026 · § 61 písm. c) stavebního zákona",
+          "A48 · ČKAIT 25. 11. 2026 · § 156 odst. 1 stavebního zákona",
+          "A35 · § 12 písm. p) bod 1 do 31. 12. 2026 a písm. r) bod 1 od 1. 1. 2027 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+          "A36 · § 12 písm. p) bod 2 do 31. 12. 2026 a písm. r) bod 2 od 1. 1. 2027 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
         ]
       },
       {
@@ -1069,7 +1122,11 @@ const lectureData = [
           "correct": 0,
           "why": "Smluvní závazky nenahrazují potřebná správní rozhodnutí."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "A38 · ČKAIT 25. 11. 2026 · § 123 odst. 1 stavebního zákona",
+          "A39 · ČKAIT 25. 11. 2026 · § 130 odst. 1 a § 131 stavebního zákona",
+          "A38 · § 123 odst. 1 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
+        ]
       },
       {
         "title": "Požadavky, odstupy a zákonné výjimky",
@@ -1079,7 +1136,7 @@ const lectureData = [
           "U změn dokončených staveb se požadavky podle § 137 odst. 4 uplatňují v rozsahu, v němž to nevylučují závažné územně technické či stavebně technické důvody nebo jiný veřejný zájem. Jde o posouzení konkrétní situace, nikoli paušální osvobození.",
           "Výjimka je možná jen tam, kde ji prováděcí předpis výslovně připouští a jsou splněny zákonné podmínky ochrany zdraví, bezpečnosti, životního prostředí a okolních pozemků a staveb. Praha, Brno a Ostrava mají zákonné zmocnění k vlastní úpravě podrobných požadavků v příslušném rozsahu.",
           "Je-li výjimka potřebná k povolení záměru, žádost o ni se podle § 228 odst. 2 zahrnuje do žádosti o povolení záměru; nevydává se namísto povolení.",
-          "Pozor na časové znění: aktualizované otázky A41–A43 zahrnují ekonomickou přiměřenost, podmínky ochrany při výjimce a možnost vlastních pravidel Prahy a krajských měst. Starší výklad výše není potvrzením účinnosti nových ustanovení."
+          "Od 1. 1. 2027 se mění § 137 odst. 4–6, § 138 odst. 1 a zmocnění k místním stavebním předpisům. § 137 odst. 5 vyžaduje doložení nejméně rovnocenného výsledku a bezpečnosti při použití zvláštního režimu pro mechanickou odolnost, stabilitu a požární bezpečnost. Lednový § 138 odst. 1 zachovává podmínky ochrany a dosažení účelu požadavku. § 333 odst. 3 nově zmocňuje Prahu a krajská města."
         ],
         "example": "Při úpravě starého objektu se zjistí, že některý současný parametr nelze bez zásadního stavebního zásahu dodržet. Projektant musí konkrétní důvod odborně posoudit a doložit; nelze jednoduše prohlásit, že pro rekonstrukce pravidla neplatí.",
         "key": "Výjimka není automatická. Rozhoduje přípustnost v konkrétním ustanovení a splnění podmínek.",
@@ -1089,51 +1146,63 @@ const lectureData = [
           "A42",
           "A43",
           "A44",
-          "A86"
+          "A84"
         ],
         "check": {
-          "q": "Lze povolit výjimku z libovolného technického požadavku, pokud o ni stavebník požádá?",
+          "q": "Lze podle § 138 odst. 1 ve znění k 4. 12. 2026 povolit výjimku z libovolného technického požadavku, pokud o ni stavebník požádá?",
           "a": [
             "Ne, předpis ji musí výslovně umožňovat a musí být splněny další podmínky.",
             "Ano, postačí žádost.",
             "Ano, stačí souhlas projektanta."
           ],
           "correct": 0,
-          "why": "Podmínky výjimky určuje § 138."
+          "why": "Prosincový § 138 odst. 1 vyžaduje výslovné umožnění výjimky v prováděcím předpisu i splnění podmínek ochrany a dosažení účelu požadavku."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "A40 · ČKAIT 25. 11. 2026 · § 137 odst. 1 stavebního zákona",
+          "A41 · ČKAIT 25. 11. 2026 · § 137 odst. 4 až 6 stavebního zákona",
+          "A42 · ČKAIT 25. 11. 2026 · § 138 odst. 1 stavebního zákona",
+          "A43 · ČKAIT 25. 11. 2026 · § 333 odst. 3 ve spojení s § 152 odst. 2 stavebního zákona",
+          "A44 · ČKAIT 25. 11. 2026 · § 144 odst. 2 stavebního zákona",
+          "A84 · ČKAIT 25. 11. 2026 · § 228 odst. 2 stavebního zákona",
+          "A40 · § 137 odst. 1 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+          "A41 · § 137 odst. 4–6 a čl. III bod 31 novely · Prosincové znění obsahuje vlastní pravidla pro přiměřené uplatnění požadavků u vymezených případů. Lednové znění rozlišuje důvody a rozsah neuplatnění požadavků. Pro mechanickou odolnost, stabilitu a požární bezpečnost je v odstavci 5 vyžadováno doložení nejméně rovnocenného výsledku a bezpečnosti. U již zahájených povolovacích řízení může podle čl. III bodu 31 postačit příznivější dřívější úprava. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A42 · § 138 odst. 1 · Prosincové znění navíc vyžaduje, aby konkrétní ustanovení prováděcího předpisu výjimku výslovně umožňovalo. Lednový odstavec 1 stanoví podmínky ochrany a požadavek dosáhnout účelu sledovaného zákonnými požadavky na výstavbu. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A43 · § 152 odst. 2 a § 333 odst. 3 · V prosincovém znění mají zmocnění Praha, Brno a Ostrava. Lednové znění zmocňuje Prahu a krajská města. § 152 odst. 2 vymezuje okruhy požadavků, u nichž odchylnou úpravu nelze přijmout. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A44 · § 144 odst. 2 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
+        ]
       }
     ],
     "exam": [
       {
         "id": "A35",
-        "q": "Které druhy ÚPD jsou nadřazené regulačnímu plánu?",
+        "q": "Která územně plánovací dokumentace je nadřazená regulačnímu plánu?",
         "a": [
-          "územní plán, zásady územního rozvoje i územní rozvojový plán",
-          "územní rozvojový plán",
-          "zásady územního rozvoje",
-          "územní studie"
+          "územní plán, zásady územního rozvoje a územní rozvojový plán",
+          "Pouze územní plán.",
+          "Územní studie a územní plán.",
+          "Pouze zásady územního rozvoje."
         ],
         "correct": 0,
-        "why": "Studijní podklad ČKAIT, 3. vydání, str. 9. § 12 písm. r) bod 1 stavebního zákona. Účinnost konkrétní změny vyžaduje samostatnou kontrolu.",
-        "block": 0
+        "block": 0,
+        "why": "Nadřazený je územní plán, zásady územního rozvoje i územní rozvojový plán. Prosincové znění je uvádí v § 12 písm. p) bodě 1, lednové v písm. r) bodě 1."
       },
       {
         "id": "A36",
-        "q": "Které druhy ÚPD jsou nadřazené územnímu plánu?",
+        "q": "Která územně plánovací dokumentace je nadřazená územnímu plánu?",
         "a": [
           "zásady územního rozvoje a územní rozvojový plán",
-          "regulační plán",
-          "územní studie",
-          "pasport stavby"
+          "Regulační plán a územní studie.",
+          "Pouze regulační plán.",
+          "Výhradně zásady územního rozvoje."
         ],
         "correct": 0,
-        "why": "Studijní podklad ČKAIT, 3. vydání, str. 9. § 12 písm. r) bod 2 stavebního zákona. Účinnost konkrétní změny vyžaduje samostatnou kontrolu.",
-        "block": 0
+        "block": 0,
+        "why": "Nadřazené jsou zásady územního rozvoje a územní rozvojový plán. Prosincové znění je uvádí v § 12 písm. p) bodě 2, lednové v písm. r) bodě 2."
       },
       {
         "id": "A37",
-        "q": "Územně plánovací dokumentací je…",
+        "q": "Co patří mezi územně plánovací dokumentaci?",
         "a": [
           "územní rozvojový plán, zásady územního rozvoje, územní plán a regulační plán",
           "pouze územní plán a územní studie",
@@ -1141,8 +1210,19 @@ const lectureData = [
           "pouze územní rozvojový plán a pasport stavby"
         ],
         "correct": 0,
-        "why": "ÚRP → ZÚR → ÚP → RP; územní studie není územně plánovací dokumentací. Právní opora: § 61 písm. c) stavebního zákona.",
-        "block": 0
+        "block": 0,
+        "why": "ÚRP → ZÚR → ÚP → RP; územní studie není územně plánovací dokumentací. Právní opora: § 61 písm. c) stavebního zákona."
+      },
+      {
+        "id": "A48",
+        "q": "Musí být územní studie vždy zpracována projektantem?",
+        "a": [
+          "Ano",
+          "Ne"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "ÚRP → ZÚR → ÚP → RP; územní studie není územně plánovací dokumentací. Právní opora: § 156 odst. 1 stavebního zákona."
       },
       {
         "id": "A38",
@@ -1154,8 +1234,8 @@ const lectureData = [
           "k vydání kolaudačního rozhodnutí bez kontroly"
         ],
         "correct": 0,
-        "why": "Studijní podklad ČKAIT, 3. vydání, str. 9. § 123 odst. 1 stavebního zákona. Účinnost konkrétní změny vyžaduje samostatnou kontrolu.",
-        "block": 1
+        "block": 1,
+        "why": "§ 123 odst. 1 umožňuje omezit stavební činnost, která by ztížila budoucí využití území. U připravované dokumentace vyžaduje rozhodnutí o jejím pořízení nebo o pořízení její změny."
       },
       {
         "id": "A39",
@@ -1167,12 +1247,12 @@ const lectureData = [
           "výhradně stanovení ceny za projektovou dokumentaci"
         ],
         "correct": 0,
-        "why": "Uzávěra omezuje stavební činnost; plánovací smlouva sjednává vzájemnou součinnost. Právní opora: § 130 odst. 1 a § 131 stavebního zákona.",
-        "block": 1
+        "block": 1,
+        "why": "Uzávěra omezuje stavební činnost; plánovací smlouva sjednává vzájemnou součinnost. Právní opora: § 130 odst. 1 a § 131 stavebního zákona."
       },
       {
         "id": "A40",
-        "q": "Požadavky na výstavbu se rozumí…",
+        "q": "Které skupiny požadavků zahrnují požadavky na výstavbu?",
         "a": [
           "požadavky na vymezování pozemků, požadavky na umisťování staveb a technické požadavky na stavby",
           "pouze technické požadavky na nosné konstrukce",
@@ -1180,47 +1260,47 @@ const lectureData = [
           "pouze požadavky na vymezování pozemků"
         ],
         "correct": 0,
-        "why": "Výjimka není automatická. Rozhoduje přípustnost v konkrétním ustanovení a splnění podmínek. Právní opora: § 137 odst. 1 stavebního zákona.",
-        "block": 2
+        "block": 2,
+        "why": "§ 137 odst. 1 rozlišuje vymezování pozemků, umisťování staveb a technické požadavky na stavby."
       },
       {
         "id": "A41",
-        "q": "Musí se požadavky na výstavbu uplatnit v celém rozsahu také na změny dokončených staveb?",
+        "q": "Podle znění od 1. 1. 2027 – Musí se požadavky na výstavbu v celém rozsahu uplatnit také na změny dokončených staveb?",
         "a": [
-          "Ne; zákonné výjimky zahrnují závažné technické důvody, jiný veřejný zájem nebo zjevnou ekonomickou nepřiměřenost přínosům.",
-          "Ano, vždy bez výjimky.",
-          "Ne, nikdy se na změny neuplatňují.",
-          "Uplatní se výhradně na změny stavby ve vlastnictví státu."
+          "nemusí; v zákonem vymezeném rozsahu se neuplatní zejména tehdy, pokud je vylučují závažné územně technické nebo stavebně technické důvody, jiný veřejný zájem nebo jsou zjevně ekonomicky nepřiměřené vůči přínosům",
+          "Ano, zákon pro změny dokončených staveb žádné omezení nepřipouští.",
+          "Ne, požadavky na výstavbu se na takové změny nikdy nevztahují.",
+          "O neuplatnění požadavků rozhoduje výhradně zhotovitel."
         ],
         "correct": 0,
-        "why": "Studijní podklad ČKAIT, 3. vydání, str. 9. § 137 odst. 4 až 6 stavebního zákona. Účinnost konkrétní změny vyžaduje samostatnou kontrolu.",
-        "block": 2
+        "block": 2,
+        "why": "Lednové znění rozlišuje důvody a rozsah neuplatnění požadavků. Pro mechanickou odolnost, stabilitu a požární bezpečnost je v odstavci 5 vyžadováno doložení nejméně rovnocenného výsledku a bezpečnosti. U již zahájených povolovacích řízení může podle čl. III bodu 31 postačit příznivější dřívější úprava."
       },
       {
         "id": "A42",
-        "q": "Lze povolit výjimky z požadavků na výstavbu?",
+        "q": "Podle znění od 1. 1. 2027 – Lze povolit výjimku z požadavků na výstavbu?",
         "a": [
-          "Ano, při zachování účelu požadavku a bez ohrožení bezpečnosti, zdraví, života osob či zvířat, prostředí a sousedních nemovitostí.",
-          "Ano, z libovolného požadavku bez zákonného omezení.",
-          "Ne, výjimky nelze povolit nikdy.",
-          "Ano, pokud s výjimkou souhlasí pouze stavebník."
+          "ano, pokud se tím neohrozí bezpečnost, ochrana zdraví nebo života osob či zvířat, životní prostředí, sousední pozemky nebo stavby a řešením bude dosaženo účelu sledovaného požadavkem",
+          "Ano, vždy stačí souhlas stavebníka.",
+          "Ano, bez ohledu na účel požadavku, pokud souhlasí sousedé.",
+          "Ne, zákon možnost výjimky neupravuje."
         ],
         "correct": 0,
-        "why": "Studijní podklad ČKAIT, 3. vydání, str. 9. § 138 odst. 1 stavebního zákona. Účinnost konkrétní změny vyžaduje samostatnou kontrolu.",
-        "block": 2
+        "block": 2,
+        "why": "Lednový odstavec 1 stanoví podmínky ochrany a požadavek dosáhnout účelu sledovaného zákonnými požadavky na výstavbu."
       },
       {
         "id": "A43",
-        "q": "Které územní samosprávné celky mohou vydat nařízení, v němž stanoví podrobné požadavky na výstavbu pro své území odlišně od celostátní vyhlášky?",
+        "q": "Podle znění od 1. 1. 2027 – Které územní samosprávné celky mohou vydat nařízení, kterým stanoví podrobné požadavky na výstavbu odlišně od celostátního předpisu?",
         "a": [
-          "Praha a krajská města",
-          "všechny obce",
-          "všechny kraje",
-          "pouze hlavní město Praha"
+          "hlavní město Praha a obce, ve kterých je sídlo kraje (krajská města)",
+          "Pouze hlavní město Praha.",
+          "Všechny obce bez omezení.",
+          "Výhradně kraje jako územní samosprávné celky."
         ],
         "correct": 0,
-        "why": "Studijní podklad ČKAIT, 3. vydání, str. 10. § 333 odst. 3 a § 152 odst. 2 stavebního zákona. Účinnost konkrétní změny vyžaduje samostatnou kontrolu.",
-        "block": 2
+        "block": 2,
+        "why": "Lednové znění zmocňuje Prahu a krajská města. § 152 odst. 2 vymezuje okruhy požadavků, u nichž odchylnou úpravu nelze přijmout."
       },
       {
         "id": "A44",
@@ -1232,22 +1312,11 @@ const lectureData = [
           "musí být shodné u všech kategorií staveb"
         ],
         "correct": 0,
-        "why": "Výjimka není automatická. Rozhoduje přípustnost v konkrétním ustanovení a splnění podmínek. Právní opora: § 144 odst. 2 stavebního zákona.",
-        "block": 2
+        "block": 2,
+        "why": "Požadavek na vzájemný odstup podle § 144 odst. 2 zohledňuje možnost údržby staveb. Konkrétní vzdálenost se posuzuje podle použitelných pravidel."
       },
       {
-        "id": "A48",
-        "q": "Musí být územní studie vždy zpracována projektantem?",
-        "a": [
-          "Ano",
-          "Ne"
-        ],
-        "correct": 0,
-        "why": "ÚRP → ZÚR → ÚP → RP; územní studie není územně plánovací dokumentací. Právní opora: § 156 odst. 1 stavebního zákona.",
-        "block": 0
-      },
-      {
-        "id": "A86",
+        "id": "A84",
         "q": "Je žádost o výjimku z požadavků na výstavbu součástí žádosti o povolení záměru nebo ji lze podat samostatně?",
         "a": [
           "žádost o výjimku z požadavků na výstavbu je součástí žádosti o povolení záměru",
@@ -1256,12 +1325,12 @@ const lectureData = [
           "žádost o výjimku se nahrazuje souhlasem projektanta"
         ],
         "correct": 0,
-        "why": "Výjimka není automatická. Rozhoduje přípustnost v konkrétním ustanovení a splnění podmínek. Právní opora: § 228 odst. 2 stavebního zákona.",
-        "block": 2
+        "block": 2,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 228 odst. 2 stavebního zákona"
       }
     ],
     "code": "A4",
-    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář). Dílčí aktualizace 2. 12. 2026: zákon 215/2026 Sb.; https://www.zakonyprolidi.cz/cs/2026-215 . Nejde o kompletní revizi ani nové vydání ČKAIT."
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026. Výklad a testy procházejí právní revizí. Datované poznámky odkazují na konkrétní znění stavebního zákona."
   },
   {
     "title": "Účastníci výstavby a jejich odpovědnost",
@@ -1297,14 +1366,21 @@ const lectureData = [
           "correct": 0,
           "why": "§ 14 rozlišuje dodavatelské provádění a svépomoc."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "A26 · ČKAIT 25. 11. 2026 · § 14 písm. a) stavebního zákona",
+          "A27 · ČKAIT 25. 11. 2026 · § 14 písm. e) stavebního zákona",
+          "A33 · ČKAIT 25. 11. 2026 · § 14 písm. d) stavebního zákona",
+          "A53 · ČKAIT 25. 11. 2026 · § 159 odst. 2 a 3 stavebního zákona a přílohy č. 1 a 2 ke stavebnímu zákonu",
+          "A54 · ČKAIT 25. 11. 2026 · § 159 odst. 1 stavebního zákona",
+          "A53 · § 159 odst. 1–3 · Prosincové znění vymezuje výjimky pro svépomoc odkazy na konkrétní ustanovení příloh č. 1 a 2. Lednový § 159 odlišuje provádění svépomocí od odstraňování svépomocí. Výjimka pro vodní díla je výslovně v odstavci 2 o provádění. U odstranění stavby obsahující azbest se zajišťuje stavbyvedoucí. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101"
+        ]
       },
       {
         "title": "Projektant, stavbyvedoucí a různé druhy dozoru",
         "intro": "Slovo dozor se v praxi používá pro několik činností. Pro zkoušku je nutné oddělit jejich účel a kvalifikaci.",
         "paragraphs": [
           "Projektant a stavbyvedoucí jsou fyzické osoby s příslušným oprávněním podle autorizačního zákona. První odpovídá za odborný návrh v rozsahu své činnosti, druhý za odborné vedení provádění nebo odstraňování.",
-          "Stavební dozor při svépomocné výstavbě nemusí být autorizovanou osobou. Podle třetího vydání ČKAIT je požadováno stavební či architektonické VŠ vzdělání nebo stavební SŠ s maturitou a alespoň pět let praxe při provádění staveb. Stavbyvedoucího nelze zaměnit se stavebním dozorem.",
+          "Stavební dozor při svépomocné výstavbě nemusí vykonávat autorizovaná osoba. § 165 odst. 1 připouští vysokoškolské vzdělání stavebního nebo architektonického směru. U středoškolského vzdělání stavebního směru s maturitou je minimem v prosincovém znění tříletá praxe při provádění staveb. Od 1. 1. 2027 je to pět let.",
           "Dozor projektanta sleduje soulad provádění s dokumentací. Technický dozor stavebníka naopak není sám o sobě vybranou činností podle § 155; samostatné požadavky na jeho kvalifikaci mohou nastat, například u veřejného financování."
         ],
         "example": "Při stavbě rodinného domu svépomocí stavebník přizve zkušenou osobu s maturitou a praxí. Ta může splňovat požadavky na stavební dozor, avšak pro odborné vedení této stavby musí být zajištěn stavbyvedoucí s příslušnou autorizací.",
@@ -1328,7 +1404,17 @@ const lectureData = [
           "correct": 0,
           "why": "U staveb pro bydlení platí odlišná podmínka odborného vedení."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "A28 · ČKAIT 25. 11. 2026 · § 14 písm. g) stavebního zákona",
+          "A29 · ČKAIT 25. 11. 2026 · § 14 písm. g) a § 165 odst. 1 stavebního zákona",
+          "A30 · ČKAIT 25. 11. 2026 · § 159 odst. 1 stavebního zákona",
+          "A31 · ČKAIT 25. 11. 2026 · § 14 písm. f) stavebního zákona",
+          "A32 · ČKAIT 25. 11. 2026 · § 14 písm. b) stavebního zákona",
+          "A34 · ČKAIT 25. 11. 2026 · § 14 písm. h) stavebního zákona",
+          "A51 · ČKAIT 25. 11. 2026 · § 155 stavebního zákona",
+          "A29 · § 165 odst. 1 · U středoškolské kvalifikační cesty stanoví prosincové znění nejméně tři roky praxe při provádění staveb. U středoškolské kvalifikační cesty stanoví lednové znění nejméně pět let praxe při provádění staveb. Stavební nebo architektonické vysokoškolské vzdělání je druhou kvalifikační cestou. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A30 · § 159 odst. 1 a 2 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
+        ]
       },
       {
         "title": "Vybrané činnosti a odborná způsobilost",
@@ -1337,8 +1423,7 @@ const lectureData = [
           "Mezi vybrané činnosti patří projektové činnosti v zákonném rozsahu, odborné vedení stavby a jejího odstraňování, ověřování příslušných výsledků zeměměřických činností ve výstavbě a výkon dozoru projektanta. Přesný rozsah a výjimky jsou uvedeny v § 155 až 157.",
           "Dokumentace pro odstranění stavby do tohoto rámce patří s výjimkami pro zákonem stanovené jednoduché stavby. U některých jednoduchých staveb smí příslušnou dokumentaci zpracovat i osoba s vymezenou kvalifikací bez autorizace. Tento režim nelze rozšířit na jakoukoli projektovou práci.",
           "Výkon vybraných činností bez požadovaného oprávnění může představovat přestupek. Samotná zkušenost s prováděním staveb nenahrazuje zákonné oprávnění.",
-          "U jednoduché stavby rodinného domu je projektant požadován. Totéž platí pro příklad stavební úpravy kostela prohlášeného za kulturní památku, při níž se zasahuje do nosné konstrukce. Pro jednoduchou garáž do 5 m výšky s jedním nadzemním podlažím a podsklepením nejvýše do 3 m se podle podkladu uplatní výjimka: dokumentaci pro povolení může zpracovat i osoba s příslušným vysokoškolským vzděláním nebo stavební maturitou a nejméně tříletou praxí v projektování.",
-          "Aktualizace ČKAIT 25. 11. 2026: A49: Ano, kromě jednoduchých staveb pro bydlení a rodinnou rekreaci a vodních děl; stavební nebo architektonické VŠ vzdělání, případně stavební maturita v oboru pozemních staveb a pět let praxe v projektování. Jde o zkušební podklad; rozhodné právní znění ještě ověřujeme."
+          "Podle lednového § 156 odst. 2 mohou dokumentaci některých jednoduchých staveb zpracovat i osoby s vymezeným vzděláním a praxí. Výjimka se nevztahuje na jednoduché stavby pro bydlení, rodinnou rekreaci nebo vodní díla. Jedna z kvalifikačních cest pracuje se stavební maturitou v oboru pozemních staveb a alespoň pěti lety praxe v projektování. U jednoduchého rodinného domu je třeba projektant."
         ],
         "example": "Technik se stavebním vzděláním a praxí připravuje dokumentaci jednoduché garáže spadající do zákonné výjimky. To mu nedává právo automaticky zpracovat projekt rodinného domu nebo působit jako stavbyvedoucí bez příslušného oprávnění.",
         "key": "U vybrané činnosti ověř konkrétní zákonný rozsah, oprávnění a případnou výjimku.",
@@ -1349,8 +1434,7 @@ const lectureData = [
           "A52",
           "A65",
           "A71",
-          "A72",
-          "A74"
+          "A72"
         ],
         "check": {
           "q": "Opravňuje výjimka pro zpracování dokumentace některé jednoduché garáže k projektování všech staveb?",
@@ -1362,7 +1446,18 @@ const lectureData = [
           "correct": 0,
           "why": "Výjimky nelze přenášet mimo jejich zákonné vymezení."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "A47 · ČKAIT 25. 11. 2026 · § 155 písm. c) a d) stavebního zákona",
+          "A49 · ČKAIT 25. 11. 2026 · § 156 odst. 2 stavebního zákona",
+          "A50 · ČKAIT 25. 11. 2026 · § 155 písm. a) a § 157 odst. 1 písm. e) stavebního zákona",
+          "A52 · ČKAIT 25. 11. 2026 · § 155 písm. b) stavebního zákona",
+          "A65 · ČKAIT 25. 11. 2026 · § 303 odst. 1 a 5 a § 155 stavebního zákona",
+          "A71 · ČKAIT 25. 11. 2026 · § 156 odst. 1, § 157 odst. 1 písm. a) a příloha č. 2 odst. 1 písm. a) stavebního zákona",
+          "A72 · ČKAIT 25. 11. 2026 · § 156 odst. 1 a § 157 odst. 1 písm. a) stavebního zákona",
+          "A49 · § 156 odst. 2 · U středoškolské kvalifikační cesty stanoví prosincové znění nejméně tři roky praxe v projektování staveb. Zákon vymezuje přípustné kategorie dokumentace, výjimky pro určité jednoduché stavby a požadovanou kvalifikaci osoby. Jde o výjimku z obecné odborné působnosti projektanta. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A65 · § 303 odst. 1 a § 155 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+          "A72 · § 156 odst. 1, § 157 odst. 1 písm. a) a příloha č. 1 odst. 1 písm. e) · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
+        ]
       },
       {
         "title": "Odpovědnost na staveništi",
@@ -1394,7 +1489,16 @@ const lectureData = [
           "correct": 0,
           "why": "§ 164 odst. 2 výslovně určuje stavební úřad."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "A57 · ČKAIT 25. 11. 2026 · § 160 odst. 2 písm. e) stavebního zákona",
+          "A58 · ČKAIT 25. 11. 2026 · § 162 odst. 1 stavebního zákona",
+          "A59 · ČKAIT 25. 11. 2026 · § 162 odst. 1 stavebního zákona",
+          "A60 · ČKAIT 25. 11. 2026 · § 162 odst. 4 stavebního zákona",
+          "A61 · ČKAIT 25. 11. 2026 · § 164 odst. 1 písm. b) stavebního zákona",
+          "A62 · ČKAIT 25. 11. 2026 · § 164 odst. 1 písm. c) a f) stavebního zákona",
+          "A63 · ČKAIT 25. 11. 2026 · § 164 odst. 2 stavebního zákona",
+          "A61 · § 164 odst. 1 písm. b) a § 224 odst. 1–3 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
+        ]
       }
     ],
     "exam": [
@@ -1406,12 +1510,12 @@ const lectureData = [
           "Ne"
         ],
         "correct": 0,
-        "why": "Stavebník zajišťuje záměr, zhotovitel jej provádí, stavbyvedoucí odborně vede provádění. Právní opora: § 14 písm. a) stavebního zákona.",
-        "block": 0
+        "block": 0,
+        "why": "Stavebník zajišťuje záměr, zhotovitel jej provádí, stavbyvedoucí odborně vede provádění. Právní opora: § 14 písm. a) stavebního zákona."
       },
       {
         "id": "A27",
-        "q": "Zhotovitelem se rozumí…",
+        "q": "Kdo je podle stavebního zákona zhotovitelem?",
         "a": [
           "stavební podnikatel a v případě svépomocné formy výstavby se zhotovitelem rozumí stavebník",
           "výhradně osoba, která stavbu vlastní",
@@ -1419,12 +1523,51 @@ const lectureData = [
           "pouze stavební podnikatel, i při svépomocné výstavbě"
         ],
         "correct": 0,
-        "why": "Stavebník zajišťuje záměr, zhotovitel jej provádí, stavbyvedoucí odborně vede provádění. Právní opora: § 14 písm. e) stavebního zákona.",
-        "block": 0
+        "block": 0,
+        "why": "Stavebník zajišťuje záměr, zhotovitel jej provádí, stavbyvedoucí odborně vede provádění. Právní opora: § 14 písm. e) stavebního zákona."
+      },
+      {
+        "id": "A33",
+        "q": "Kdo je podle stavebního zákona stavebním podnikatelem?",
+        "a": [
+          "osoba oprávněná k provádění stavebních nebo montážních prací jako předmětu své činnosti podle živnostenského zákona",
+          "každá osoba vlastnící stavební pozemek",
+          "výhradně autorizovaný projektant",
+          "osoba, která pouze financuje stavbu"
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Princip: Stavebník zajišťuje záměr, zhotovitel jej provádí, stavbyvedoucí odborně vede provádění. Právní opora: § 14 písm. d) stavebního zákona."
+      },
+      {
+        "id": "A53",
+        "q": "Podle znění od 1. 1. 2027 – Může stavby, zařízení a terénní úpravy provádět a odstraňovat pouze stavební podnikatel?",
+        "a": [
+          "Ne. Stavebník může za zákonných podmínek provádět a odstraňovat vymezené drobné a jednoduché stavby svépomocí. Výjimky pro provádění a odstraňování se liší.",
+          "Ano, bez výjimky.",
+          "Ne, svépomocí lze provádět libovolnou stavbu.",
+          "Ne, svépomoc je vyhrazena pouze vyhrazeným stavbám."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Lednový § 159 odlišuje provádění svépomocí od odstraňování svépomocí. Výjimka pro vodní díla je výslovně v odstavci 2 o provádění. U odstranění stavby obsahující azbest se zajišťuje stavbyvedoucí."
+      },
+      {
+        "id": "A54",
+        "q": "Má stavební podnikatel povinnost zajistit odborné vedení provádění nebo odstraňování stavby stavbyvedoucím?",
+        "a": [
+          "Ano, tuto povinnost má",
+          "Ne, pokud má stavebník dokumentaci.",
+          "Ne, odborné vedení zajišťuje vždy projektant.",
+          "Ne, pokud se stavba nefinancuje z veřejných prostředků."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 159 odst. 1 stavebního zákona"
       },
       {
         "id": "A28",
-        "q": "Stavebním dozorem se rozumí…",
+        "q": "Co je stavební dozor?",
         "a": [
           "odborný dozor nad prováděním nebo odstraňováním stavby, zařízení anebo terénní úpravy svépomocí",
           "kontrola stavebním úřadem v průběhu správního řízení",
@@ -1432,25 +1575,38 @@ const lectureData = [
           "kontrola plnění smlouvy investorem bez ohledu na způsob výstavby"
         ],
         "correct": 0,
-        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 14 písm. g) stavebního zákona.",
-        "block": 1
+        "block": 1,
+        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 14 písm. g) stavebního zákona."
       },
       {
         "id": "A29",
-        "q": "Musí stavební dozor vykonávat autorizovaná osoba?",
+        "q": "Podle znění od 1. 1. 2027 – Musí stavební dozor vykonávat autorizovaná osoba?",
         "a": [
-          "Ne, postačí VŠ vzdělání stavebního či architektonického směru nebo stavební SŠ s maturitou a nejméně pěti lety praxe při provádění staveb",
+          "ne, postačí fyzická osoba s vysokoškolským vzděláním stavebního nebo architektonického směru nebo se středním vzděláním stavebního směru s maturitní zkouškou a alespoň 5 lety praxe při provádění staveb",
           "Ano, vždy.",
           "Ne, postačí jakékoli základní vzdělání bez praxe.",
           "Ne, postačí živnostenské oprávnění bez odborného vzdělání."
         ],
         "correct": 0,
-        "why": "Podle studijního podkladu ČKAIT z 25. 11. 2026; § 14 písm. g) a § 165 odst. 1 stavebního zákona. Ověř rozhodné datum účinnosti.",
-        "block": 1
+        "block": 1,
+        "why": "U středoškolské kvalifikační cesty stanoví lednové znění nejméně pět let praxe při provádění staveb. Stavební nebo architektonické vysokoškolské vzdělání je druhou kvalifikační cestou."
+      },
+      {
+        "id": "A30",
+        "q": "Může při provádění nástavby rodinného domu být zajištěn pouze stavební dozor?",
+        "a": [
+          "Ne, u všech staveb pro bydlení včetně jejich změn musí být vždy zajištěn stavbyvedoucí.",
+          "Ano, pokud je stavba prováděna svépomocí.",
+          "Ano, pokud je rodinný dům jednoduchou stavbou.",
+          "Ano, pokud nástavba nepřesáhne jedno podlaží."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Podle § 159 odst. 2 se i při svépomocném provádění stavby pro bydlení vyžaduje odborné vedení stavbyvedoucím."
       },
       {
         "id": "A31",
-        "q": "Stavbyvedoucím se rozumí…",
+        "q": "Kdo je podle stavebního zákona stavbyvedoucím?",
         "a": [
           "fyzická osoba oprávněná podle autorizačního zákona k odbornému vedení provádění nebo odstraňování stavby",
           "každý zaměstnanec stavebního podnikatele",
@@ -1458,12 +1614,12 @@ const lectureData = [
           "osoba pověřená výhradně kontrolou nákladů stavebníka"
         ],
         "correct": 0,
-        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 14 písm. f) stavebního zákona.",
-        "block": 1
+        "block": 1,
+        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 14 písm. f) stavebního zákona."
       },
       {
         "id": "A32",
-        "q": "Projektantem se rozumí…",
+        "q": "Kdo je podle stavebního zákona projektantem?",
         "a": [
           "fyzická osoba oprávněná podle autorizačního zákona ke zpracování územně plánovací dokumentace, územní studie a projektové dokumentace",
           "každý absolvent stavební školy bez ohledu na oprávnění",
@@ -1471,12 +1627,12 @@ const lectureData = [
           "jakýkoli vlastník stavby"
         ],
         "correct": 0,
-        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 14 písm. b) stavebního zákona.",
-        "block": 1
+        "block": 1,
+        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 14 písm. b) stavebního zákona."
       },
       {
         "id": "A34",
-        "q": "Dozorem projektanta se rozumí…",
+        "q": "Co je dozor projektanta?",
         "a": [
           "průběžný odborný dozor nad souladem realizace dokumentace pro provádění záměru s dokumentací o povolení záměru a nad prováděním záměru v souladu s dokumentací pro provedení záměru",
           "kontrola výhradně účetních dokladů",
@@ -1484,32 +1640,8 @@ const lectureData = [
           "výhradně kontrola bezpečnosti práce bez vazby na dokumentaci"
         ],
         "correct": 0,
-        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 14 písm. h) stavebního zákona.",
-        "block": 1
-      },
-      {
-        "id": "A47",
-        "q": "Patří mezi vybrané činnosti ověřování výsledků zeměměřických činností ve výstavbě a výkon dozoru projektanta?",
-        "a": [
-          "Ano",
-          "Ne"
-        ],
-        "correct": 0,
-        "why": "U vybrané činnosti ověř konkrétní zákonný rozsah, oprávnění a případnou výjimku. Právní opora: § 155 písm. c) a d) stavebního zákona.",
-        "block": 2
-      },
-      {
-        "id": "A50",
-        "q": "Je vybranou činností ve výstavbě také zpracování dokumentace pro odstranění stavby?",
-        "a": [
-          "Ano, s výjimkou zpracování dokumentace pro odstranění některých jednoduchých staveb",
-          "Ne, odstranění stavby nikdy není vybranou činností.",
-          "Ano, bez jakékoli výjimky.",
-          "Ano, ale pouze u drobných staveb."
-        ],
-        "correct": 0,
-        "why": "U vybrané činnosti ověř konkrétní zákonný rozsah, oprávnění a případnou výjimku. Právní opora: § 155 písm. a) a § 157 odst. 1 písm. e) stavebního zákona.",
-        "block": 2
+        "block": 1,
+        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 14 písm. h) stavebního zákona."
       },
       {
         "id": "A51",
@@ -1521,8 +1653,45 @@ const lectureData = [
           "Ano, pokud je technický dozor vykonáván za úplatu."
         ],
         "correct": 0,
-        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 155 stavebního zákona.",
-        "block": 1
+        "block": 1,
+        "why": "Stavební dozor ≠ stavbyvedoucí ≠ dozor projektanta ≠ technický dozor stavebníka. Právní opora: § 155 stavebního zákona."
+      },
+      {
+        "id": "A47",
+        "q": "Patří mezi vybrané činnosti ověřování výsledků zeměměřických činností ve výstavbě a výkon dozoru projektanta?",
+        "a": [
+          "Ano",
+          "Ne"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "U vybrané činnosti ověř konkrétní zákonný rozsah, oprávnění a případnou výjimku. Právní opora: § 155 písm. c) a d) stavebního zákona."
+      },
+      {
+        "id": "A49",
+        "q": "Podle znění od 1. 1. 2027 – Může dokumentaci některých jednoduchých staveb zpracovat jiná osoba než projektant?",
+        "a": [
+          "ano, s výjimkou jednoduchých staveb pro bydlení a rodinnou rekreaci a vodních děl; osoba musí mít vysokoškolské vzdělání stavebního nebo architektonického směru, nebo střední vzdělání stavebního směru pro pozemní stavby s maturitní zkouškou, a alespoň 5 let praxe v projektování staveb",
+          "Ne, každou dokumentaci musí zpracovat výhradně projektant.",
+          "Ano, postačí libovolné vzdělání bez praxe.",
+          "Ano, postačí vlastnictví pozemku."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Zákon vymezuje přípustné kategorie dokumentace, výjimky pro určité jednoduché stavby a požadovanou kvalifikaci osoby. Jde o výjimku z obecné odborné působnosti projektanta."
+      },
+      {
+        "id": "A50",
+        "q": "Je vybranou činností ve výstavbě také zpracování dokumentace pro odstranění stavby?",
+        "a": [
+          "Ano, s výjimkou zpracování dokumentace pro odstranění některých jednoduchých staveb",
+          "Ne, odstranění stavby nikdy není vybranou činností.",
+          "Ano, bez jakékoli výjimky.",
+          "Ano, ale pouze u drobných staveb."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "U vybrané činnosti ověř konkrétní zákonný rozsah, oprávnění a případnou výjimku. Právní opora: § 155 písm. a) a § 157 odst. 1 písm. e) stavebního zákona."
       },
       {
         "id": "A52",
@@ -1532,73 +1701,8 @@ const lectureData = [
           "Ne"
         ],
         "correct": 0,
-        "why": "U vybrané činnosti ověř konkrétní zákonný rozsah, oprávnění a případnou výjimku. Právní opora: § 155 písm. b) stavebního zákona.",
-        "block": 2
-      },
-      {
-        "id": "A57",
-        "q": "Kdo má povinnost zajistit, aby na stavbě nebo na staveništi byla k dispozici ověřená dokumentace pro povolení stavby a dokumentace pro provádění stavby?",
-        "a": [
-          "stavebník",
-          "stavební úřad",
-          "katastrální úřad",
-          "vlastník sousedního pozemku"
-        ],
-        "correct": 0,
-        "why": "Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 160 odst. 2 písm. e) stavebního zákona.",
-        "block": 3
-      },
-      {
-        "id": "A59",
-        "q": "Kdo je odpovědný při návrhu stavby za splnění požadavků na výstavbu?",
-        "a": [
-          "projektant",
-          "stavební úřad",
-          "zhotovitel stavebních prací bez účasti na návrhu",
-          "dodavatel stavebních výrobků"
-        ],
-        "correct": 0,
-        "why": "Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 162 odst. 1 stavebního zákona.",
-        "block": 3
-      },
-      {
-        "id": "A60",
-        "q": "Odpovídá projektant za odchylky od projektové dokumentace, ke kterým došlo při provádění stavby a které neschválil?",
-        "a": [
-          "neodpovídá",
-          "odpovídá vždy bez ohledu na souhlas",
-          "odpovídá, pokud stavba ještě nebyla kolaudována",
-          "odpovídá automaticky u každé stavby pro bydlení"
-        ],
-        "correct": 0,
-        "why": "Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 162 odst. 4 stavebního zákona.",
-        "block": 3
-      },
-      {
-        "id": "A62",
-        "q": "Kdo je povinen zajistit řádné uspořádání staveniště a provozu na něm a vytyčení tras technické infrastruktury na staveništi?",
-        "a": [
-          "stavbyvedoucí",
-          "projektant, který se nepodílí na provádění stavby",
-          "katastrální úřad",
-          "stavební úřad jako organizátor provozu staveniště"
-        ],
-        "correct": 0,
-        "why": "Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 164 odst. 1 písm. c) a f) stavebního zákona.",
-        "block": 3
-      },
-      {
-        "id": "A63",
-        "q": "Komu je stavbyvedoucí povinen neprodleně oznámit závady, které se nepodařilo odstranit při vedení stavby?",
-        "a": [
-          "stavebnímu úřadu",
-          "dodavateli stavebních výrobků",
-          "vlastníkovi sousedního pozemku",
-          "katastrálnímu úřadu"
-        ],
-        "correct": 0,
-        "why": "Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 164 odst. 2 stavebního zákona.",
-        "block": 3
+        "block": 2,
+        "why": "U vybrané činnosti ověř konkrétní zákonný rozsah, oprávnění a případnou výjimku. Právní opora: § 155 písm. b) stavebního zákona."
       },
       {
         "id": "A65",
@@ -1610,21 +1714,47 @@ const lectureData = [
           "Ano, pokud jde o jednoduchou stavbu."
         ],
         "correct": 0,
-        "why": "U vybrané činnosti ověř konkrétní zákonný rozsah, oprávnění a případnou výjimku. Právní opora: § 303 odst. 1 a 5 a § 155 stavebního zákona.",
-        "block": 2
+        "block": 2,
+        "why": "Podle § 303 odst. 1 jde o přestupek fyzické osoby, pokud v rozporu s § 155 vykonává vybranou činnost bez oprávnění podle autorizačního zákona."
       },
       {
-        "id": "A33",
-        "q": "Stavebním podnikatelem se rozumí…",
+        "id": "A71",
+        "q": "Kdo může zpracovat dokumentaci pro povolení jednoduché stavby rodinného domu?",
         "a": [
-          "osoba oprávněná k provádění stavebních nebo montážních prací jako předmětu své činnosti podle živnostenského zákona",
-          "každá osoba vlastnící stavební pozemek",
-          "výhradně autorizovaný projektant",
-          "osoba, která pouze financuje stavbu"
+          "Pouze projektant",
+          "každý absolvent střední stavební školy bez praxe",
+          "každý stavebník",
+          "stavební podnikatel bez ohledu na kvalifikaci k projektování"
         ],
         "correct": 0,
-        "block": 0,
-        "why": "Princip: Stavebník zajišťuje záměr, zhotovitel jej provádí, stavbyvedoucí odborně vede provádění. Právní opora: § 14 písm. d) stavebního zákona."
+        "block": 2,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 156 odst. 1, § 157 odst. 1 písm. a) a příloha č. 2 odst. 1 písm. a) stavebního zákona"
+      },
+      {
+        "id": "A72",
+        "q": "Kdo může zpracovat dokumentaci pro povolení stavby v případě stavební úpravy kostela, který byl prohlášen za kulturní památku za předpokladu, že při stavební úpravě dojde k zásahu do nosné konstrukce stavby?",
+        "a": [
+          "Pouze projektant",
+          "každý vlastník kulturní památky",
+          "každý stavební podnikatel bez projektantského oprávnění",
+          "osoba bez odborného vzdělání se souhlasem vlastníka"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Zadání se týká dokumentace pro povolení. Příslušnou projektovou dokumentaci zpracovává projektant. Pro samostatné posouzení režimu drobné stavební úpravy je jedním z kritérií vliv na mechanickou odolnost a stabilitu."
+      },
+      {
+        "id": "A57",
+        "q": "Kdo musí zajistit, aby byla na stavbě nebo staveništi k dispozici ověřená dokumentace pro povolení stavby a dokumentace pro provádění stavby, je-li povinná?",
+        "a": [
+          "stavebník",
+          "Pouze stavbyvedoucí.",
+          "Pouze projektant.",
+          "Stavební úřad."
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 160 odst. 2 písm. e) stavebního zákona"
       },
       {
         "id": "A58",
@@ -1638,21 +1768,73 @@ const lectureData = [
         "why": "Princip: Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 162 odst. 1 stavebního zákona."
       },
       {
-        "id": "A61",
-        "q": "Může se stavbyvedoucí při provádění stavby odchýlit od ověřené dokumentace pro povolení stavby?",
+        "id": "A59",
+        "q": "Kdo je odpovědný při návrhu stavby za splnění požadavků na výstavbu?",
         "a": [
-          "Ne, stavbyvedoucí musí řídit provádění stavby podle ověřené dokumentace pro povolení stavby",
+          "projektant",
+          "stavební úřad",
+          "zhotovitel stavebních prací bez účasti na návrhu",
+          "dodavatel stavebních výrobků"
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 162 odst. 1 stavebního zákona."
+      },
+      {
+        "id": "A60",
+        "q": "Odpovídá projektant za odchylky od projektové dokumentace, ke kterým došlo při provádění stavby a které neschválil?",
+        "a": [
+          "neodpovídá",
+          "odpovídá vždy bez ohledu na souhlas",
+          "odpovídá, pokud stavba ještě nebyla kolaudována",
+          "odpovídá automaticky u každé stavby pro bydlení"
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 162 odst. 4 stavebního zákona."
+      },
+      {
+        "id": "A61",
+        "q": "Může stavbyvedoucí z vlastní vůle změnit povolené provedení stavby bez posouzení zákonného postupu?",
+        "a": [
+          "Ne. Řídí se rozhodnutím a příslušnou dokumentací. Při odchylce se postupuje podle stavebního zákona.",
           "Ano, libovolně bez dalšího postupu.",
           "Ano, pokud s odchylkou souhlasí pouze zhotovitel.",
           "Ano, pokud změna nezvyšuje náklady."
         ],
         "correct": 0,
         "block": 3,
-        "why": "Princip: Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 161 odst. 1 písm. b) stavebního zákona."
+        "why": "Stavbyvedoucí řídí provádění podle rozhodnutí a příslušné dokumentace. Zamýšlenou odchylku je třeba vyhodnotit podle § 224, který rozlišuje povolovanou změnu a nepodstatnou odchylku."
+      },
+      {
+        "id": "A62",
+        "q": "Kdo je povinen zajistit řádné uspořádání staveniště a provozu na něm a vytyčení tras technické infrastruktury na staveništi?",
+        "a": [
+          "stavbyvedoucí",
+          "projektant, který se nepodílí na provádění stavby",
+          "katastrální úřad",
+          "stavební úřad jako organizátor provozu staveniště"
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 164 odst. 1 písm. c) a f) stavebního zákona."
+      },
+      {
+        "id": "A63",
+        "q": "Komu je stavbyvedoucí povinen neprodleně oznámit závady, které se nepodařilo odstranit při vedení stavby?",
+        "a": [
+          "stavebnímu úřadu",
+          "dodavateli stavebních výrobků",
+          "vlastníkovi sousedního pozemku",
+          "katastrálnímu úřadu"
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Odpovědnost projektanta za návrh a stavbyvedoucího za odborné vedení se doplňují. Právní opora: § 164 odst. 2 stavebního zákona."
       }
     ],
     "code": "A5",
-    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář)."
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026. Výklad a testy procházejí právní revizí. Datované poznámky odkazují na konkrétní znění stavebního zákona."
   },
   {
     "title": "Dokumentace, stavební deník a stavební úřady",
@@ -1664,13 +1846,10 @@ const lectureData = [
         "title": "Dokumentace pro povolení a pro provádění",
         "intro": "Projekt pro správní posouzení záměru a podrobný podklad pro realizaci nemají totožný účel.",
         "paragraphs": [
-          "Dokumentace pro povolení vymezuje záměr v rozsahu potřebném pro jeho posouzení. Dokumentace pro provádění podrobněji řeší realizaci, konstrukce a technické vazby. U zákonem vymezených staveb musí stavebník tuto dokumentaci zajistit před zahájením prací.",
-          "Rodinný dům vyžaduje dokumentaci pro provádění; u vymezené jednoduché garáže zákon tuto povinnost nestanoví. Ověřená povolovací dokumentace sama o sobě nenahrazuje povinnou prováděcí dokumentaci. U nepovinné dokumentace může být podrobnější technický podklad přesto užitečný.",
-          "Prováděcí dokumentace nepodléhá schválení stavebním úřadem tak jako povolovací dokumentace. Nesmí však sloužit jako způsob, jak bez potřebného povolení změnit povolený záměr. U stavby musí být dostupné požadované podklady.",
-          "Zopakujme otázky A71 až A74: dokumentaci pro povolení rodinného domu i popsaného zásahu do nosné konstrukce kulturní památky zpracuje projektant. U zákonem vymezené jednoduché garáže se připouští i příslušně kvalifikovaná osoba. U drobné stavební úpravy bytu, která splňuje všechny podmínky vysvětlené v A2, se dokumentace pro povolení nezpracovává, protože povolení není potřeba.",
-          "Aktualizace ČKAIT 25. 11. 2026: A55: Ne; povinnost se týká jednoduchých bytových domů podle přílohy 2 odst. 1 písm. b), vyhrazených a ostatních staveb. Jde o zkušební podklad; rozhodné právní znění ještě ověřujeme."
+          "Dokumentace pro povolení slouží k posouzení záměru. Dokumentace pro provádění rozpracovává jeho realizaci. Prosincové znění § 160 odst. 2 písm. a) zahrnuje jednoduché stavby pro bydlení a rodinnou rekreaci, vyhrazené a ostatní stavby. Od 1. 1. 2027 se mezi jednoduchými stavbami požadavek vztahuje na bytové domy podle přílohy č. 2 odst. 1 písm. b). Vyhrazené a ostatní stavby zůstávají v rozsahu nezbytném pro průběh výstavby.",
+          "Stavebník zajišťuje dostupnost ověřené dokumentace pro povolení a dokumentace pro provádění, je-li povinná, na stavbě nebo staveništi. A72 řeší kvalifikaci autora dokumentace pro povolení zásahu do nosné konstrukce kulturní památky."
         ],
-        "example": "Rodinný dům má povolené základní rozměry a konstrukční řešení. Před realizací stavebník zajistí prováděcí dokumentaci obsahující potřebné podrobnosti. Pokud prováděcí návrh mění povolený rozsah domu, musí se samostatně vyřešit příslušný postup změny.",
+        "example": "Při zahájení jednoduchého rodinného domu v prosinci 2026 vyžaduje § 160 odst. 2 písm. a) dokumentaci pro provádění. Pro lednové znění si znovu ověř dotčené kategorie staveb a rozhodný režim konkrétní stavby.",
         "key": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci.",
         "ids": [
           "A55",
@@ -1680,12 +1859,10 @@ const lectureData = [
           "A73",
           "A74",
           "A75",
-          "A76",
-          "A77",
-          "A78"
+          "A76"
         ],
         "check": {
-          "q": "Musí stavebník zajistit dokumentaci pro provádění jednoduché stavby rodinného domu?",
+          "q": "Musí stavebník podle znění k 4. 12. 2026 zajistit dokumentaci pro provádění jednoduché stavby rodinného domu?",
           "a": [
             "Ano, samotná ověřená dokumentace pro povolení nestačí.",
             "Ne, jednoduché stavby ji nikdy nepotřebují.",
@@ -1694,7 +1871,21 @@ const lectureData = [
           "correct": 0,
           "why": "§ 157 a § 160 rozlišují povolovací a prováděcí dokumentaci."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "A55 · ČKAIT 25. 11. 2026 · § 160 odst. 2 písm. a) a § 157 odst. 1 písm. d) stavebního zákona",
+          "A57 · ČKAIT 25. 11. 2026 · § 160 odst. 2 písm. e) stavebního zákona",
+          "A71 · ČKAIT 25. 11. 2026 · § 156 odst. 1, § 157 odst. 1 písm. a) a příloha č. 2 odst. 1 písm. a) stavebního zákona",
+          "A72 · ČKAIT 25. 11. 2026 · § 156 odst. 1 a § 157 odst. 1 písm. a) stavebního zákona",
+          "A73 · ČKAIT 25. 11. 2026 · § 171 stavebního zákona a příloha č. 1 odst. 1 písm. e) ke stavebnímu zákonu",
+          "A74 · ČKAIT 25. 11. 2026 · § 157 odst. 1 písm. d), § 160 odst. 2 písm. a) a příloha č. 2 odst. 1 písm. a) stavebního zákona",
+          "A75 · ČKAIT 25. 11. 2026 · § 160 odst. 2 písm. a) stavebního zákona",
+          "A76 · ČKAIT 25. 11. 2026 · § 157 odst. 1 písm. d) a § 160 odst. 2 písm. a) stavebního zákona",
+          "A55 · § 160 odst. 2 písm. a) · Povinnost zahrnuje jednoduché stavby pro bydlení a rodinnou rekreaci, vyhrazené i ostatní stavby. Mezi jednoduchými stavbami se tato povinnost vztahuje na bytové domy podle přílohy č. 2 odst. 1 písm. b). Vyhrazené a ostatní stavby v pravidle zůstávají. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A72 · § 156 odst. 1, § 157 odst. 1 písm. a) a příloha č. 1 odst. 1 písm. e) · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+          "A73 · § 171, příloha č. 1 odst. 1 písm. e), čl. I bod 663 a čl. LXXXV písm. a) novely · Při splnění podmínek uvedených v zadání jde o drobnou stavební úpravu bez povolení. Změnový bod 663 nabyl účinnosti už 1. 12. 2026. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A74 · § 160 odst. 2 písm. a) · Jednoduchý rodinný dům spadá pod prosincovou povinnost dokumentace pro provádění stavby. Lednové znění obecnou povinnost pro tuto kategorii rodinného domu nestanoví. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A76 · § 160 odst. 2 písm. a) · Prosincový rozsah zahrnuje jednoduché stavby pro bydlení a rodinnou rekreaci, vyhrazené a ostatní stavby. Lednový rozsah zahrnuje jednoduché bytové domy podle přílohy č. 2 odst. 1 písm. b), vyhrazené a ostatní stavby v rozsahu nezbytném pro průběh výstavby. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101"
+        ]
       },
       {
         "title": "Deník, záznamy a archivace",
@@ -1708,6 +1899,7 @@ const lectureData = [
         "key": "Povinnost vést záznam má zhotovitel; dokumentaci stavby uchovává vlastník po dobu jejího trvání.",
         "ids": [
           "A64",
+          "A65",
           "A66",
           "A67"
         ],
@@ -1721,130 +1913,80 @@ const lectureData = [
           "correct": 0,
           "why": "Desetiletou lhůtu deníku nezaměňuj s dobou uchovávání dokumentace."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "A64 · ČKAIT 25. 11. 2026 · § 163 odst. 2 písm. d) stavebního zákona",
+          "A65 · ČKAIT 25. 11. 2026 · § 303 odst. 1 a 5 a § 155 stavebního zákona",
+          "A66 · ČKAIT 25. 11. 2026 · § 166 odst. 1 a § 171 stavebního zákona a příloha č. 1 ke stavebnímu zákonu",
+          "A67 · ČKAIT 25. 11. 2026 · § 167 odst. 1 písm. d) stavebního zákona",
+          "A65 · § 303 odst. 1 a § 155 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
+        ]
       },
       {
         "title": "Příslušnost stavebních úřadů",
         "intro": "U každého záměru je třeba vědět, který správní orgán jej projednává. Ne každý stavební úřad má stejnou věcnou působnost.",
         "paragraphs": [
-          "Podklad ČKAIT rozlišuje ministerstva pro místní rozvoj, dopravy a průmyslu a obchodu, Dopravní a energetický stavební úřad (DESÚ), krajské, obecní a jiné stavební úřady. Jinými stavebními úřady jsou podle zkouškového podkladu ministerstva obrany, vnitra a spravedlnosti.",
-          "Vyhrazené stavby spadají podle podkladu do působnosti DESÚ; konkrétní věcnou příslušnost je vždy nutné posoudit včetně zvláštních ustanovení. Rámcová povolení vydávají DESÚ a krajské stavební úřady v jejich působnosti.",
-          "Pozor na změny organizačního uspořádání stavební správy. Pro tuto výuku platí zkušební podklad V4 z 30. 7. 2026; před zkouškou je potřeba ověřit aktuální znění a nová vydání otázek."
+          "Věcnou příslušnost určuje druh záměru a rozhodné znění. Úřad rozvoje území ČR vzniká 1. 1. 2027 a přebírá působnost DESÚ. Krajské a obecní stavební úřady působí do konce roku 2027. Jejich působnost od 1. 1. 2028 převezmou úřady rozvoje území krajů a jejich územní pracoviště. Pro rozběhnutá řízení je rozhodný také čl. III novely, zejména body 32–35.",
+          "Jinými stavebními úřady zůstávají ministerstva obrany, vnitra a spravedlnosti. Při určování nadřízeného orgánu autorizovaného inspektora je nutné zohlednit přechod na novou soustavu."
         ],
-        "example": "Pro plánovaný objekt investor nejprve určí právní kategorii a druh stavby, teprve poté příslušný úřad. Nelze automaticky podávat všechny žádosti na nejbližší obecní úřad.",
-        "key": "Příslušnost vyplývá z druhu záměru a zákonných kompetencí, ne pouze z místa stavby.",
+        "example": "Při přípravě záměru s více souvisejícími stavbami je potřeba nejprve určit druh záměru a posoudit pravidla pro příslušnost k celému souboru staveb.",
+        "key": "Urči druh záměru, rozhodné znění a působnost příslušného orgánu.",
         "ids": [
           "A68",
           "A69",
           "A70",
+          "A80",
           "A83"
         ],
         "check": {
-          "q": "Který úřad podle studijního podkladu obecně rozhoduje o vyhrazených stavbách?",
+          "q": "Co ověříš před určením věcně příslušného stavebního úřadu?",
           "a": [
-            "Dopravní a energetický stavební úřad.",
-            "Katastrální úřad.",
-            "Živnostenský úřad."
+            "Druh záměru a rozhodné znění ustanovení o příslušnosti.",
+            "Pouze počet pracovníků na stavbě.",
+            "Pouze sídlo stavební firmy."
           ],
           "correct": 0,
-          "why": "Otázka A70 vychází z § 17 a § 33 a přílohy č. 3."
+          "why": "Rozdělení působnosti vychází ze stavebního zákona a může se měnit s účinností jeho novel."
         },
         "sourceNotes": [
-          "Novela 215/2026 Sb. — Institucionální reforma je postupná. U právní příslušnosti úřadu ověř ustanovení účinné v dané době a přechodná pravidla, zejména změny od 1. 1. 2027 a 1. 1. 2028."
+          "A68 · ČKAIT 25. 11. 2026 · § 30 odst. 4 stavebního zákona",
+          "A69 · ČKAIT 25. 11. 2026 · § 30 odst. 2 a § 35 stavebního zákona",
+          "A70 · ČKAIT 25. 11. 2026 · § 32 odst. 1 písm. a) stavebního zákona",
+          "A80 · ČKAIT 25. 11. 2026 · § 32 odst. 1 písm. b) a § 33 písm. c) stavebního zákona",
+          "A83 · ČKAIT 25. 11. 2026 · § 172 odst. 3 stavebního zákona",
+          "A68 · § 30 odst. 4 a čl. III body 9–10 a 35 novely · Ve znění od 1. 1. 2028 je nadřízeným orgánem úřad, který v dané věci vydal povolení záměru. Pokud k vydání povolení nedošlo, je jím úřad rozvoje území kraje podle sídla inspektora. Pro rok 2027 se posuzuje přechodný režim. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A69 · § 30 odst. 6 v prosinci, § 30 odst. 2 od ledna a § 35 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+          "A70 · § 32 odst. 1 písm. a) a čl. III body 1–2 novely · Působnost ve věcech vyhrazených staveb vykonává v dosavadní soustavě DESÚ. Od 1. 1. 2027 působnost přechází na Úřad rozvoje území České republiky. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A80 · § 32 odst. 1 písm. b), § 33 písm. c) a čl. III body 1, 9–10 a 35 novely · Ve znění od 1. 1. 2028 rozhoduje u jaderného zařízení a souvisejících staveb celostátní Úřad. Pro stavby v působnosti jiného stavebního úřadu a související stavby vydává rámcové povolení úřad rozvoje území kraje. Celostátní Úřad vzniká v roce 2027, krajské úřady až v roce 2028. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A83 · § 172 odst. 3 · V obou časových zněních lze na elektronický dokument vedený v zákonem uvedené evidenci odkázat. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101"
         ]
       }
     ],
     "exam": [
       {
         "id": "A55",
-        "q": "Je stavebník povinen před zahájením každé stavby, která podléhá povolení, zajistit vypracování dokumentace pro provádění stavby?",
+        "q": "Podle znění od 1. 1. 2027 – Je stavebník povinen před zahájením každé stavby, která podléhá povolení, zajistit vypracování dokumentace pro provádění stavby?",
         "a": [
-          "Ne; povinnost se týká jednoduchých bytových domů podle přílohy 2 odst. 1 písm. b), vyhrazených a ostatních staveb.",
+          "ne, dokumentace pro provádění stavby je povinná u jednoduchých bytových domů uvedených v příloze č. 2 odst. 1 písm. b), u vyhrazených staveb a u ostatních staveb",
           "Ano, bez jakékoli výjimky.",
           "Ne, dokumentace pro provádění není povinná u žádné stavby.",
           "Ne, tuto dokumentaci je nutné zajistit až po dokončení."
         ],
         "correct": 0,
-        "why": "Studijní podklad ČKAIT, 3. vydání, str. 10. § 160 odst. 2 písm. a) a § 157 odst. 1 písm. d) stavebního zákona. Účinnost konkrétní změny vyžaduje samostatnou kontrolu.",
-        "block": 0
+        "block": 0,
+        "why": "Mezi jednoduchými stavbami se tato povinnost vztahuje na bytové domy podle přílohy č. 2 odst. 1 písm. b). Vyhrazené a ostatní stavby v pravidle zůstávají."
       },
       {
-        "id": "A64",
-        "q": "Kdo je povinen při provádění nebo odstraňování stavby vést stavební deník nebo jednoduchý záznam o stavbě?",
+        "id": "A57",
+        "q": "Kdo musí zajistit, aby byla na stavbě nebo staveništi k dispozici ověřená dokumentace pro povolení stavby a dokumentace pro provádění stavby, je-li povinná?",
         "a": [
-          "zhotovitel",
-          "projektant",
-          "stavební úřad",
-          "vlastník sousední stavby"
+          "stavebník",
+          "Pouze stavbyvedoucí.",
+          "Pouze projektant.",
+          "Stavební úřad."
         ],
         "correct": 0,
-        "why": "Povinnost vést záznam má zhotovitel; dokumentaci stavby uchovává vlastník po dobu jejího trvání. Právní opora: § 163 odst. 2 písm. d) stavebního zákona.",
-        "block": 1
-      },
-      {
-        "id": "A66",
-        "q": "Musí být veden stavební deník nebo jednoduchý záznam o stavbě při provádění drobných staveb?",
-        "a": [
-          "nemusí, povinnost vést tyto dokumenty se vztahuje pouze na provádění staveb vyžadujících povolení",
-          "musí, bez výjimky",
-          "musí, vždy formou plného stavebního deníku",
-          "nemusí u žádné stavby bez ohledu na povolení"
-        ],
-        "correct": 0,
-        "why": "Povinnost vést záznam má zhotovitel; dokumentaci stavby uchovává vlastník po dobu jejího trvání. Právní opora: § 166 odst. 1 a § 171 stavebního zákona a příloha č. 1 ke stavebnímu zákonu.",
-        "block": 1
-      },
-      {
-        "id": "A67",
-        "q": "Jak dlouho je vlastník stavby povinen uchovávat ověřenou dokumentaci pro povolení stavby a dokumentaci pro provádění stavby?",
-        "a": [
-          "po celou dobu trvání stavby",
-          "do kolaudace",
-          "pět let od dokončení",
-          "deset let od vydání povolení"
-        ],
-        "correct": 0,
-        "why": "Povinnost vést záznam má zhotovitel; dokumentaci stavby uchovává vlastník po dobu jejího trvání. Právní opora: § 167 písm. d) stavebního zákona.",
-        "block": 1
-      },
-      {
-        "id": "A68",
-        "q": "Které správní orgány jsou stavebními úřady?",
-        "a": [
-          "Ministerstvo pro místní rozvoj, Ministerstvo dopravy, Ministerstvo průmyslu a obchodu, Dopravní a energetický stavební úřad, krajské stavební úřady, obecní stavební úřady a jiné stavební úřady",
-          "pouze obecní a krajské stavební úřady",
-          "pouze Ministerstvo pro místní rozvoj a katastrální úřady",
-          "pouze Ministerstvo dopravy a obecní úřady"
-        ],
-        "correct": 0,
-        "why": "Příslušnost vyplývá z druhu záměru a zákonných kompetencí, ne pouze z místa stavby. Právní opora: § 30 odst. 1 stavebního zákona.",
-        "block": 2
-      },
-      {
-        "id": "A69",
-        "q": "Které správní orgány jsou jinými stavebními úřady?",
-        "a": [
-          "Ministerstvo obrany, Ministerstvo vnitra a Ministerstvo spravedlnosti",
-          "Ministerstvo financí, Ministerstvo kultury a Ministerstvo zdravotnictví",
-          "Ministerstvo dopravy, Ministerstvo zemědělství a Ministerstvo školství",
-          "výhradně Ministerstvo pro místní rozvoj"
-        ],
-        "correct": 0,
-        "why": "Příslušnost vyplývá z druhu záměru a zákonných kompetencí, ne pouze z místa stavby. Právní opora: §35 stavebního zákona.",
-        "block": 2
-      },
-      {
-        "id": "A70",
-        "q": "Který stavební úřad je příslušný rozhodovat o vyhrazených stavbách?",
-        "a": [
-          "Dopravní a energetický stavební úřad",
-          "katastrální úřad",
-          "obecní živnostenský úřad",
-          "výhradně obecní stavební úřad"
-        ],
-        "correct": 0,
-        "why": "Příslušnost vyplývá z druhu záměru a zákonných kompetencí, ne pouze z místa stavby. Právní opora: § 17 a 33 stavebního zákona a příloha č. 3 ke stavebnímu zákonu.",
-        "block": 2
+        "block": 0,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 160 odst. 2 písm. e) stavebního zákona"
       },
       {
         "id": "A71",
@@ -1856,8 +1998,8 @@ const lectureData = [
           "stavební podnikatel bez ohledu na kvalifikaci k projektování"
         ],
         "correct": 0,
-        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 157 odst. 1 písm. a) stavebního zákona.",
-        "block": 0
+        "block": 0,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 156 odst. 1, § 157 odst. 1 písm. a) a příloha č. 2 odst. 1 písm. a) stavebního zákona"
       },
       {
         "id": "A72",
@@ -1869,101 +2011,179 @@ const lectureData = [
           "osoba bez odborného vzdělání se souhlasem vlastníka"
         ],
         "correct": 0,
-        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 157 odst. 1 písm. a) stavebního zákona.",
-        "block": 0
+        "block": 0,
+        "why": "Zadání se týká dokumentace pro povolení. Příslušnou projektovou dokumentaci zpracovává projektant. Pro samostatné posouzení režimu drobné stavební úpravy je jedním z kritérií vliv na mechanickou odolnost a stabilitu."
       },
       {
         "id": "A73",
-        "q": "Je nutná dokumentace pro povolení změny dispozice bytu, pokud se nezasahuje do nosných konstrukcí, nemění se vzhled ani způsob užívání, nedojde k negativnímu ovlivnění požární bezpečnosti a stavba není kulturní památkou?",
+        "q": "Podle znění od 1. 12. 2026 – Je nutné zpracovat dokumentaci pro povolení stavby při změně dispozice bytu, pokud není ovlivněna mechanická odolnost a stabilita stavby, významně se nemění její vzhled ani účel užívání a provedení nemůže negativně ovlivnit požární bezpečnost?",
         "a": [
-          "Ne, jedná se o drobnou stavbu, pro kterou se dokumentace nezpracovává.",
-          "Ano, vždy i při splnění uvedených podmínek.",
-          "Ano, protože každá změna dispozice bytu vyžaduje povolení.",
-          "Ano, pokud se mění poloha nenosné příčky."
+          "ne, jde o drobnou stavební úpravu, která nevyžaduje povolení",
+          "Ano, každá změna dispozice bytu podléhá povolení.",
+          "Ano, protože byt je vždy samostatný povolovaný záměr.",
+          "Ne, přestavba bytu nikdy nevyžaduje povolení."
         ],
         "correct": 0,
-        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 171 stavebního zákona.",
-        "block": 0
+        "block": 0,
+        "why": "Při splnění podmínek uvedených v zadání jde o drobnou stavební úpravu bez povolení. Změnový bod 663 nabyl účinnosti už 1. 12. 2026."
       },
       {
         "id": "A74",
-        "q": "Kdo může zpracovat dokumentaci pro povolení jednoduché stavby garáže do 5 m výšky s jedním nadzemním podlažím, podsklepené nejvýše do hloubky 3 m?",
+        "q": "Podle znění od 1. 1. 2027 – Je u jednoduché stavby rodinného domu obecně povinná dokumentace pro provádění stavby?",
         "a": [
-          "Projektant i osoba, která má vysokoškolské vzdělání stavebního nebo architektonického směru anebo střední vzdělání stavebního směru s maturitní zkouškou a alespoň 3 roky praxe v projektování staveb",
-          "výhradně projektant",
-          "každá osoba bez odborného vzdělání",
-          "výhradně autorizovaný zeměměřický inženýr"
+          "ne, stavební zákon ji u jednoduchého rodinného domu obecně nevyžaduje",
+          "Ano, u každého jednoduchého rodinného domu.",
+          "Ano, pokud má rodinný dům více než jeden byt.",
+          "Ano, dokumentaci pro provádění u každého rodinného domu ověřuje stavební úřad."
         ],
         "correct": 0,
-        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 157 odst. 1 písm. a) stavebního zákona.",
-        "block": 0
+        "block": 0,
+        "why": "Lednové znění obecnou povinnost pro tuto kategorii rodinného domu nestanoví."
       },
       {
         "id": "A75",
-        "q": "Je možné provádět jednoduchou stavbu rodinného domu pouze na základě ověřené dokumentace pro povolení stavby?",
-        "a": [
-          "Ne, pro stavbu musí být zpracována dokumentace pro provádění stavby.",
-          "Ano, vždy.",
-          "Ano, pokud se jedná o svépomoc.",
-          "Ano, pokud je stavba jednoduchá."
-        ],
-        "correct": 0,
-        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 157 odst. 1 písm. d) stavebního zákona.",
-        "block": 0
-      },
-      {
-        "id": "A76",
-        "q": "Je nutné zpracovat pro stavbu garáže do 5 m výšky s jedním nadzemním podlažím, podsklepené nejvýše do hloubky 3 m, dokumentaci pro provádění stavby?",
-        "a": [
-          "Ne, dokumentace pro provádění stavby není u této stavby povinná.",
-          "Ano, u každé garáže bez výjimky.",
-          "Ano, pokud má jedno nadzemní podlaží.",
-          "Ano, protože každá jednoduchá stavba vyžaduje prováděcí dokumentaci."
-        ],
-        "correct": 0,
-        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 157 odst. 1 písm. d) stavebního zákona.",
-        "block": 0
-      },
-      {
-        "id": "A77",
         "q": "Vyžaduje dokumentace pro provádění stavby schválení stavebního úřadu?",
         "a": [
           "Ne",
           "Ano"
         ],
         "correct": 0,
-        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 160 odst. 2 písm. a) stavebního zákona.",
-        "block": 0
+        "block": 0,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 160 odst. 2 písm. a) stavebního zákona"
       },
       {
-        "id": "A78",
-        "q": "Je nutné dokumentaci pro provádění stavby zpracovat pouze u vyhrazených staveb?",
+        "id": "A76",
+        "q": "Podle znění od 1. 1. 2027 – U kterých staveb je povinná dokumentace pro provádění stavby?",
         "a": [
-          "Ne, je nutné ji vyhotovit i u ostatních staveb a jednoduchých staveb pro bydlení a rodinnou rekreaci.",
-          "Ano, ostatní stavby ji nepotřebují.",
-          "Ano, jednoduché stavby ji nikdy nepotřebují.",
-          "Ne, musí být zpracována i u všech drobných staveb bez výjimky."
+          "u jednoduchých bytových domů uvedených v příloze č. 2 odst. 1 písm. b), u vyhrazených staveb a u ostatních staveb",
+          "U všech staveb vyžadujících povolení bez výjimky.",
+          "Výhradně u vyhrazených staveb.",
+          "Pouze u jednoduchých rodinných domů."
         ],
         "correct": 0,
-        "why": "Povolovací dokumentace vymezuje schválený záměr; prováděcí dokumentace slouží k realizaci. Právní opora: § 157 odst. 1 písm. d) stavebního zákona.",
-        "block": 0
+        "block": 0,
+        "why": "Lednový rozsah zahrnuje jednoduché bytové domy podle přílohy č. 2 odst. 1 písm. b), vyhrazené a ostatní stavby v rozsahu nezbytném pro průběh výstavby."
+      },
+      {
+        "id": "A64",
+        "q": "Kdo je povinen při provádění nebo odstraňování stavby vést stavební deník nebo jednoduchý záznam o stavbě?",
+        "a": [
+          "zhotovitel",
+          "projektant",
+          "stavební úřad",
+          "vlastník sousední stavby"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Povinnost vést záznam má zhotovitel; dokumentaci stavby uchovává vlastník po dobu jejího trvání. Právní opora: § 163 odst. 2 písm. d) stavebního zákona."
+      },
+      {
+        "id": "A65",
+        "q": "Může fyzická osoba provádět vybrané činnosti ve výstavbě bez oprávnění podle autorizačního zákona?",
+        "a": [
+          "Ne, jedná se o přestupek",
+          "Ano, stačí souhlas stavebníka.",
+          "Ano, pokud má osoba stavební živnost.",
+          "Ano, pokud jde o jednoduchou stavbu."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Podle § 303 odst. 1 jde o přestupek fyzické osoby, pokud v rozporu s § 155 vykonává vybranou činnost bez oprávnění podle autorizačního zákona."
+      },
+      {
+        "id": "A66",
+        "q": "Musí být veden stavební deník nebo jednoduchý záznam o stavbě při provádění drobných staveb?",
+        "a": [
+          "U drobných staveb bez povolení se při provádění stavební deník ani jednoduchý záznam podle § 166 odst. 1 nevyžaduje.",
+          "musí, bez výjimky",
+          "musí, vždy formou plného stavebního deníku",
+          "nemusí u žádné stavby bez ohledu na povolení"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Povinnost vést záznam má zhotovitel; dokumentaci stavby uchovává vlastník po dobu jejího trvání. Právní opora: § 166 odst. 1 a § 171 stavebního zákona a příloha č. 1 ke stavebnímu zákonu."
+      },
+      {
+        "id": "A67",
+        "q": "Jak dlouho je vlastník stavby povinen uchovávat ověřenou dokumentaci pro povolení stavby a dokumentaci pro provádění stavby?",
+        "a": [
+          "po celou dobu trvání stavby",
+          "do kolaudace",
+          "pět let od dokončení",
+          "deset let od vydání povolení"
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Povinnost vést záznam má zhotovitel; dokumentaci stavby uchovává vlastník po dobu jejího trvání. Právní opora: § 167 písm. d) stavebního zákona."
+      },
+      {
+        "id": "A68",
+        "q": "Po vzniku krajských úřadů rozvoje území 1. 1. 2028 – Který správní orgán je nadřízeným správním orgánem autorizovaného inspektora?",
+        "a": [
+          "stavební úřad, který v dané věci vydal povolení záměru; nevydal-li je, úřad rozvoje území kraje, v němž má autorizovaný inspektor sídlo",
+          "Vždy úřad kraje podle sídla autorizovaného inspektora.",
+          "Vždy obecní úřad podle místa stavby.",
+          "Vždy ČKAIT."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Ve znění od 1. 1. 2028 je nadřízeným orgánem úřad, který v dané věci vydal povolení záměru. Pokud k vydání povolení nedošlo, je jím úřad rozvoje území kraje podle sídla inspektora. Pro rok 2027 se posuzuje přechodný režim."
+      },
+      {
+        "id": "A69",
+        "q": "Které správní orgány jsou jinými stavebními úřady?",
+        "a": [
+          "Ministerstvo obrany, Ministerstvo vnitra a Ministerstvo spravedlnosti",
+          "Ministerstvo financí, Ministerstvo kultury a Ministerstvo zdravotnictví",
+          "Ministerstvo dopravy, Ministerstvo zemědělství a Ministerstvo školství",
+          "výhradně Ministerstvo pro místní rozvoj"
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Jinými stavebními úřady jsou ministerstva obrany, vnitra a spravedlnosti. Prosincové znění je uvádí v § 30 odst. 6, lednové v § 30 odst. 2. Rozsah působnosti upravuje § 35."
+      },
+      {
+        "id": "A70",
+        "q": "Podle znění od 1. 1. 2027 – Který stavební úřad je příslušný ve věcech vyhrazených staveb?",
+        "a": [
+          "Úřad rozvoje území České republiky",
+          "Obecní stavební úřad.",
+          "Stavební úřad obce s rozšířenou působností.",
+          "Stavební úřad kraje bez ohledu na druh záměru."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Od 1. 1. 2027 působnost přechází na Úřad rozvoje území České republiky."
+      },
+      {
+        "id": "A80",
+        "q": "Po vzniku krajských úřadů rozvoje území 1. 1. 2028 – Který stavební úřad vydává rámcové povolení?",
+        "a": [
+          "Úřad rozvoje území České republiky pro stavby jaderného zařízení a související stavby; úřad rozvoje území kraje pro stavby v působnosti jiného stavebního úřadu včetně souvisejících staveb",
+          "Vždy obecní stavební úřad.",
+          "Vždy úřad rozvoje území kraje.",
+          "Rámcové povolení vydává autorizovaný inspektor."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Ve znění od 1. 1. 2028 rozhoduje u jaderného zařízení a souvisejících staveb celostátní Úřad. Pro stavby v působnosti jiného stavebního úřadu a související stavby vydává rámcové povolení úřad rozvoje území kraje. Celostátní Úřad vzniká v roce 2027, krajské úřady až v roce 2028."
       },
       {
         "id": "A83",
-        "q": "Který stavební úřad rámcové povolení vydává?",
+        "q": "Podle znění od 1. 12. 2026 – Musí žadatel k žádosti znovu přikládat elektronický dokument, který je již veden v evidenci stavebních postupů?",
         "a": [
-          "Dopravní a energetický stavební úřad a krajské stavební úřady",
-          "výhradně obecní stavební úřady",
-          "katastrální úřady",
-          "výhradně živnostenské úřady"
+          "nemusí, v žádosti může na tento elektronický dokument odkázat",
+          "Ano, vždy ji musí doložit ještě v listinné podobě.",
+          "Ano, evidence nenahrazuje přílohu ani odkazem.",
+          "Ne, ale musí místo něj požádat o závazné stanovisko."
         ],
         "correct": 0,
-        "why": "Příslušnost vyplývá z druhu záměru a zákonných kompetencí, ne pouze z místa stavby. Právní opora: § 33 odst. 2 písm. c) a § 34 písm. b) stavebního zákona.",
-        "block": 2
+        "block": 2,
+        "why": "V obou časových zněních lze na elektronický dokument vedený v zákonem uvedené evidenci odkázat."
       }
     ],
     "code": "A6",
-    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář). Dílčí aktualizace 2. 12. 2026: zákon 215/2026 Sb.; https://www.zakonyprolidi.cz/cs/2026-215 . Nejde o kompletní revizi ani nové vydání ČKAIT."
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026. Výklad a testy procházejí právní revizí. Datované poznámky odkazují na konkrétní znění stavebního zákona."
   },
   {
     "title": "Povolení záměru a změny během realizace",
@@ -1975,17 +2195,17 @@ const lectureData = [
         "title": "Kdy je povolení potřeba",
         "intro": "Záměr obvykle vyžaduje povolení, pokud zákon nestanoví výjimku. Nejdřív se musí správně určit jeho druh.",
         "paragraphs": [
-          "Drobné stavby a některé změny využití území povolení nevyžadují. Výjimky jsou vymezené konkrétními podmínkami. U terénních úprav podle § 214 není rozhodující jen výška nebo hloubka, ale i plocha a další podmínky.",
-          "Podklad A80 uvádí terénní úpravu do 1,5 m na ploše 450 m² bez společné hranice s veřejnou komunikací. Přesto vyžaduje povolení, protože překračuje plošný limit 300 m² příslušné výjimky. U konkrétního záměru ověř také charakter pozemku a nakládání s odpady.",
+          "Drobné stavby a některé změny využití území povolení nevyžadují. Výjimky jsou vymezené konkrétními podmínkami. U terénních úprav podle § 213 a přílohy č. 1 není rozhodující jen výška nebo hloubka, ale i plocha a další podmínky.",
+          "Podklad A78 uvádí terénní úpravu do 1,5 m na ploše 450 m² bez společné hranice s veřejnou komunikací. Přesto vyžaduje povolení, protože překračuje plošný limit 300 m² příslušné výjimky. U konkrétního záměru ověř také charakter pozemku a nakládání s odpady.",
           "Povolení dělení nebo scelování pozemků se nevydává, pokud bylo schváleno pozemkovými úpravami. Rámcové povolení není povolením provedení záměru."
         ],
         "example": "Majitel upravuje terén na ploše 450 m², maximální výška navážky je 1,2 m. Pozemek nehraničí s veřejnou komunikací. Menší výška sama nestačí: uvedená plocha překračuje limit 300 m². Než začne pracovat, musí vyřešit příslušné povolení.",
         "key": "Podmínky výjimek se posuzují současně; rámcové povolení samo k realizaci neopravňuje.",
         "ids": [
+          "A77",
+          "A78",
           "A79",
-          "A80",
-          "A81",
-          "A82"
+          "A80"
         ],
         "check": {
           "q": "Terénní úprava splňuje výškový limit, ale překračuje plošný limit příslušné výjimky. Lze se spolehnout na tuto výjimku?",
@@ -1995,10 +2215,15 @@ const lectureData = [
             "Ano, pokud stavebník pozemek vlastní."
           ],
           "correct": 0,
-          "why": "§ 214 stanoví souběžné podmínky výjimek."
+          "why": "Zvolená výjimka má několik podmínek. Dodržení výškového limitu samo o sobě nestačí, pokud je překročen limit výměry."
         },
         "sourceNotes": [
-          "Novela 215/2026 Sb. — § 212 se mění v prosinci; nový § 212a (fikce povolení ve vymezených případech) má jiné datum účinnosti. Nelze považovat každý záměr za povolený pouhým uplynutím lhůty."
+          "A77 · ČKAIT 25. 11. 2026 · § 171 stavebního zákona a příloha č. 1 ke stavebnímu zákonu",
+          "A78 · ČKAIT 25. 11. 2026 · § 213 písm. a) stavebního zákona a příloha č. 1 odst. 1 písm. j) bod 1 ke stavebnímu zákonu",
+          "A79 · ČKAIT 25. 11. 2026 · § 221 odst. 3 stavebního zákona",
+          "A80 · ČKAIT 25. 11. 2026 · § 32 odst. 1 písm. b) a § 33 písm. c) stavebního zákona",
+          "A78 · § 213 písm. a) a příloha č. 1 odst. 1 písm. j) bod 1 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+          "A80 · § 32 odst. 1 písm. b), § 33 písm. c) a čl. III body 1, 9–10 a 35 novely · Ve znění od 1. 1. 2028 rozhoduje u jaderného zařízení a souvisejících staveb celostátní Úřad. Pro stavby v působnosti jiného stavebního úřadu a související stavby vydává rámcové povolení úřad rozvoje území kraje. Celostátní Úřad vzniká v roce 2027, krajské úřady až v roce 2028. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101"
         ]
       },
       {
@@ -2007,14 +2232,16 @@ const lectureData = [
         "paragraphs": [
           "Žádost o povolení záměru se podle podkladu podává na stanoveném formuláři. Projektová dokumentace pro povolení se vkládá elektronicky do evidence elektronických dokumentací. Přechodná pravidla a praktické postupy digitálního stavebního řízení je vhodné před zkouškou znovu ověřit.",
           "Je-li k povolení záměru nutná výjimka z požadavků na výstavbu, žádost o ni tvoří podle § 228 součást žádosti o povolení. Výjimku může úřad povolit pouze za zákonných podmínek.",
-          "Před podáním musí být správně vymezen záměr a připraveny potřebné podklady. Samotná žádost neopravňuje zahájit práce, které vyžadují povolení."
+          "Před podáním musí být správně vymezen záměr a připraveny potřebné podklady. Samotná žádost neopravňuje zahájit práce, které vyžadují povolení.",
+          "Od 1. 1. 2027 vyžaduje § 172 odst. 1 digitální úkon mimo jiné u podání s dokumentací pro povolení, s výjimkami pro stavby v areálu jaderného zařízení a podání vůči jinému stavebnímu úřadu. Způsob předávání podkladů ovlivňuje i přechodný režim informačních systémů podle § 334b a čl. III bodu 49 novely."
         ],
         "example": "Projektant zjistí, že řešení vyžaduje přípustnou výjimku z konkrétního technického požadavku. Stavebník žádost o výjimku zahrne do žádosti o povolení a doloží její podmínky. Není správné realizovat řešení s tím, že se výjimka vyřeší až při kolaudaci.",
         "key": "Předepsaný formulář, elektronická projektová dokumentace a případná žádost o výjimku mají vlastní pravidla.",
         "ids": [
-          "A84",
-          "A85",
-          "A86"
+          "A81",
+          "A82",
+          "A83",
+          "A84"
         ],
         "check": {
           "q": "Kdy se podle § 228 uplatňuje žádost o výjimku potřebnou k povolení záměru?",
@@ -2027,7 +2254,12 @@ const lectureData = [
           "why": "Výjimka je součástí povolovacího řízení."
         },
         "sourceNotes": [
-          "Novela 215/2026 Sb. — § 184, 187–189 a 193: změny řízení včetně souhlasu vlastníka a možnosti přiložit návrh rozhodnutí. U konkrétního řízení posuď přechodná ustanovení."
+          "A81 · ČKAIT 25. 11. 2026 · § 172 odst. 2 stavebního zákona",
+          "A82 · ČKAIT 25. 11. 2026 · § 172 odst. 1 až 3 stavebního zákona",
+          "A83 · ČKAIT 25. 11. 2026 · § 172 odst. 3 stavebního zákona",
+          "A84 · ČKAIT 25. 11. 2026 · § 228 odst. 2 stavebního zákona",
+          "A82 · § 172 odst. 1, § 334b a čl. III bod 49 novely · Prosincové znění rozlišuje podobu žádosti a předávání projektové dokumentace. Je nutné přihlédnout i k přechodnému § 334b. Lednový § 172 odst. 1 zavádí pravidlo digitálního podání s výslovnými výjimkami. Přípustný způsob pro konkrétní případ je třeba posoudit také podle přechodného režimu informačních systémů. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A83 · § 172 odst. 3 · V obou časových zněních lze na elektronický dokument vedený v zákonem uvedené evidenci odkázat. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101"
         ]
       },
       {
@@ -2038,10 +2270,10 @@ const lectureData = [
           "Při včasném zahájení provádění se podle obecného pravidla platnost prodlužuje na deset let od právní moci povolení nebo rozhodnutí o prodloužení jeho platnosti. U veřejně prospěšných a vyhrazených staveb včetně souvisejících staveb platí zvláštní pravidlo § 198 odst. 3: povolení nepozbývá platnosti, pokud bylo provádění zahájeno včas.",
           "Stavebník může před skončením platnosti požádat o prodloužení; běžně vždy nejvýše o další dva roky, u vyhrazených staveb o dalších pět let. Pro dříve vydaná povolení je třeba posoudit přechodná ustanovení."
         ],
-        "example": "Model: běžná stavba mimo zvláštní režim. Povolení nabude právní moci 1. 2. 2027, počáteční platnost je dva roky, provádění začne 1. 9. 2028. Desetiletá platnost se počítá od 1. 2. 2027, nikoli od září 2028. Pokud by šlo o stavbu dopravní nebo technické infrastruktury, základní počáteční doba by byla čtyři roky. U veřejně prospěšné nebo vyhrazené stavby se ověří zvláštní pravidlo.",
+        "example": "Model podle prosincového § 198 odst. 1: běžné povolení nabude právní moci 5. 12. 2026 a stavba začne v době jeho původní platnosti. Pokud platnost nebyla prodloužena rozhodnutím a nejde o zvláštní režim, desetiletá doba se počítá od právní moci povolení.",
         "key": "Počáteční platnost: 2 / 4 roky, odůvodněné maximum 7 let. Obecně 10 let při včasném zahájení; zvláštní režim § 198 odst. 3.",
         "ids": [
-          "A87"
+          "A85"
         ],
         "check": {
           "q": "Jaká je od 1. 12. 2026 nejdelší počáteční platnost, kterou smí stavební úřad určit v odůvodněném případě?",
@@ -2054,7 +2286,8 @@ const lectureData = [
           "why": "Novela č. 215/2026 Sb., čl. I bod 456: základ 2 roky (dopravní a technická infrastruktura 4 roky), odůvodněné maximum 7 let. Jde o počáteční platnost, nikoli desetiletou dobu po zahájení."
         },
         "sourceNotes": [
-          "Novela 215/2026 Sb. — § 198 odst. 1–4, čl. I body 456–459. Původní A87 je ponechána ve zdrojovém přehledu; cvičná otázka a výklad byly aktualizovány."
+          "A85 · ČKAIT 25. 11. 2026 · § 198 odst. 1 stavebního zákona",
+          "A85 · § 198 odst. 1 a 3 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
         ]
       },
       {
@@ -2062,35 +2295,44 @@ const lectureData = [
         "intro": "Skutečnost na stavbě se může lišit od projektu. Rozhodující je, jaký druh změny nastává a jaké má důsledky.",
         "paragraphs": [
           "Změna oproti povolení nebo ověřené dokumentaci je změnou záměru před dokončením, pro kterou se obecně vyžaduje povolení. Pouhý zápis do deníku ani odsouhlasení rozpočtové změny nenahrazuje požadované správní rozhodnutí.",
-          "§ 224 odst. 3 odlišuje nepodstatné odchylky: nesmí měnit půdorysný ani výškový rozsah, zasahovat do nosných konstrukcí, měnit užívání ani ovlivňovat požární bezpečnost. Všechny podmínky se posuzují společně. Takové odchylky se řeší v kolaudačním řízení v příslušném rozsahu.",
+          "V prosincovém § 224 odst. 3 se pro nepodstatnou odchylku posuzuje půdorysný a výškový rozsah, zásah do nosných konstrukcí, způsob užívání a požární bezpečnost. Lednové znění místo kritéria zásahu do nosných konstrukcí pracuje se změnou mechanické odolnosti a stability. Výslovně zmiňuje i jiné nepodstatné změny.",
           "Důležité je změnu nejprve odborně vyhodnotit a právně zařadit. Nelze automaticky tvrdit, že drobná změna rozměru je nepodstatná jen proto, že má malý vliv na cenu."
         ],
         "example": "Investor chce během výstavby prodloužit budovu o 1 m. Tím se mění půdorysný rozsah, takže nejde o nepodstatnou odchylku podle uvedeného ustanovení. Před realizací se musí vyřešit povolení změny. Naproti tomu přesun nenosné příčky může být nepodstatný, pokud splní i ostatní podmínky.",
         "key": "Nepodstatnost není otázka ceny ani centimetrové tolerance; musí být splněna všechna kritéria § 224 odst. 3.",
         "ids": [
+          "A86",
+          "A87",
           "A88",
           "A89",
-          "A90",
           "A61"
         ],
         "check": {
-          "q": "Je prodloužení budovy o 1 m nepodstatnou odchylkou podle § 224 odst. 3?",
+          "q": "Je prodloužení budovy o 1 m nepodstatnou odchylkou podle § 224 odst. 3 ve znění k 4. 12. 2026?",
           "a": [
             "Ne, mění půdorysný rozsah stavby.",
             "Ano, pokud jde o méně než 2 m.",
             "Ano, pokud je změna zapsána v deníku."
           ],
           "correct": 0,
-          "why": "Změna půdorysného rozsahu vylučuje tento režim."
+          "why": "V prosincovém znění je zachování půdorysného rozsahu jednou z výslovných podmínek."
         },
         "sourceNotes": [
-          "Novela 215/2026 Sb. — § 224 odst. 6 od 1. 12. 2026 stanoví výchozí rozhodné požadavky na výstavbu a územně plánovací dokumentaci ke dni podání žádosti o povolení původního záměru; stavebník může požádat o použití stavu ke dni žádosti o změnu nebo rozhodnutí. Zohledni přechodná pravidla."
+          "A86 · ČKAIT 25. 11. 2026 · § 224 odst. 1 stavebního zákona",
+          "A87 · ČKAIT 25. 11. 2026 · § 224 odst. 2 stavebního zákona",
+          "A88 · ČKAIT 25. 11. 2026 · § 224 odst. 3 stavebního zákona",
+          "A89 · ČKAIT 25. 11. 2026 · § 224 odst. 6 stavebního zákona",
+          "A61 · ČKAIT 25. 11. 2026 · § 164 odst. 1 písm. b) stavebního zákona",
+          "A87 · § 224 odst. 2 · Prosincové znění vyžaduje povolení změny záměru před dokončením. Lednové znění mluví výslovně o změně povolení. Příslušný úřad posuzuje požadovaný rozsah změny. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A88 · § 224 odst. 3 · Prosincový test nepodstatné odchylky pracuje mimo jiné se zásahem do nosných konstrukcí. Lednové znění sleduje mimo jiné změnu mechanické odolnosti a stability a připouští i jiné nepodstatné změny. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A89 · § 224 odst. 6 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+          "A61 · § 164 odst. 1 písm. b) a § 224 odst. 1–3 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
         ]
       }
     ],
     "exam": [
       {
-        "id": "A79",
+        "id": "A77",
         "q": "Které záměry nevyžadují povolení?",
         "a": [
           "drobné stavby a změny využití území, u kterých tak stanoví stavební zákon",
@@ -2099,37 +2341,24 @@ const lectureData = [
           "všechny stavby na pozemku ve vlastnictví stavebníka"
         ],
         "correct": 0,
-        "why": "Podmínky výjimek se posuzují současně; rámcové povolení samo k realizaci neopravňuje. Právní opora: § 171 a 214 stavebního zákona.",
-        "block": 0
+        "block": 0,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 171 stavebního zákona a příloha č. 1 ke stavebnímu zákonu"
       },
       {
-        "id": "A80",
-        "q": "Vyžaduje povolení změny využití území terénní úprava do 1,5 m výšky o výměře 450 m2 na pozemku, který nemá společnou hranici s veřejnou pozemní komunikací?",
+        "id": "A78",
+        "q": "Vyžaduje povolení změny využití území terénní úprava do 1,5 m výšky o výměře 450 m² na pozemku, který nemá společnou hranici s veřejnou pozemní komunikací nebo veřejným prostranstvím?",
         "a": [
-          "Ano vyžaduje, protože má větší výměru než 300 m2",
-          "Ne, výměra nemá žádný význam.",
-          "Ne, postačí výška do 1,5 m bez ohledu na výměru.",
-          "Ne, protože pozemek nehraničí s veřejnou komunikací."
+          "ano, protože výměra přesahuje 300 m²",
+          "Ne, rozhoduje výhradně výška terénní úpravy.",
+          "Ne, pokud pozemek nehraničí s komunikací, výměra nikdy nerozhoduje.",
+          "Ne, limit výměry je 500 m²."
         ],
         "correct": 0,
-        "why": "Podmínky výjimek se posuzují současně; rámcové povolení samo k realizaci neopravňuje. Právní opora: § 213 písm. a) a § 214 odst. 1 písm. a) stavebního zákona.",
-        "block": 0
+        "block": 0,
+        "why": "§ 213 písm. a) upravuje povolování terénních úprav. Výjimka podle přílohy č. 1 odst. 1 písm. j) bodu 1 končí na 300 m². Plocha 450 m² tuto výjimku nesplňuje."
       },
       {
-        "id": "A81",
-        "q": "Kdy se povolení dělení nebo scelování pozemků nevydává?",
-        "a": [
-          "pokud je dělení nebo scelování pozemků schváleno pozemkovými úpravami",
-          "pokud jsou všichni vlastníci téže rodiny",
-          "pokud je pozemek větší než 1 000 m²",
-          "pokud dělení navrhl stavební podnikatel"
-        ],
-        "correct": 0,
-        "why": "Podmínky výjimek se posuzují současně; rámcové povolení samo k realizaci neopravňuje. Právní opora: § 216 odst. 3 stavebního zákona.",
-        "block": 0
-      },
-      {
-        "id": "A82",
+        "id": "A79",
         "q": "Umožňuje rámcové povolení provedení záměru?",
         "a": [
           "neumožňuje, rámcové povolení není povolením záměru",
@@ -2138,12 +2367,25 @@ const lectureData = [
           "nahrazuje povolení záměru vždy u vyhrazených staveb"
         ],
         "correct": 0,
-        "why": "Podmínky výjimek se posuzují současně; rámcové povolení samo k realizaci neopravňuje. Právní opora: § 221 odst. 2 stavebního zákona.",
-        "block": 0
+        "block": 0,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 221 odst. 3 stavebního zákona"
       },
       {
-        "id": "A84",
-        "q": "Jak lze podat žádost o povolení záměru?",
+        "id": "A80",
+        "q": "Po vzniku krajských úřadů rozvoje území 1. 1. 2028 – Který stavební úřad vydává rámcové povolení?",
+        "a": [
+          "Úřad rozvoje území České republiky pro stavby jaderného zařízení a související stavby; úřad rozvoje území kraje pro stavby v působnosti jiného stavebního úřadu včetně souvisejících staveb",
+          "Vždy obecní stavební úřad.",
+          "Vždy úřad rozvoje území kraje.",
+          "Rámcové povolení vydává autorizovaný inspektor."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Ve znění od 1. 1. 2028 rozhoduje u jaderného zařízení a souvisejících staveb celostátní Úřad. Pro stavby v působnosti jiného stavebního úřadu a související stavby vydává rámcové povolení úřad rozvoje území kraje. Celostátní Úřad vzniká v roce 2027, krajské úřady až v roce 2028."
+      },
+      {
+        "id": "A81",
+        "q": "Na jakém podkladu se podle § 172 odst. 2 podává žádost o povolení záměru?",
         "a": [
           "žádost lze podat pouze na stanoveném formuláři",
           "pouze ústním oznámením",
@@ -2151,24 +2393,37 @@ const lectureData = [
           "pouze zápisem do stavebního deníku"
         ],
         "correct": 0,
-        "why": "Předepsaný formulář, elektronická projektová dokumentace a případná žádost o výjimku mají vlastní pravidla. Právní opora: § 172 odst. 2 stavebního zákona.",
-        "block": 1
+        "block": 1,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 172 odst. 2 stavebního zákona"
       },
       {
-        "id": "A85",
-        "q": "Je možné projektovou dokumentaci pro povolení stavby předložit stavebnímu úřadu v listinné podobě?",
+        "id": "A82",
+        "q": "Podle znění od 1. 1. 2027 – Jaký způsob podání stanoví přímo § 172 odst. 1, je-li součástí žádosti dokumentace pro povolení záměru?",
         "a": [
-          "Ne, musí být vložena v elektronické podobě do evidence elektronických dokumentací",
-          "Ano, projektová dokumentace musí být vždy listinná.",
-          "Ano, listinná podoba je jedinou přípustnou formou.",
-          "Ano, elektronická evidence se projektové dokumentace netýká."
+          "Digitální úkon včetně příloh. Ustanovení výslovně vyjímá stavby v areálu jaderného zařízení a podání vůči jinému stavebnímu úřadu.",
+          "Výhradně listinné podání.",
+          "Vždy lze volit mezi listinnou a digitální podobou přímo podle tohoto ustanovení.",
+          "Digitální úkon včetně příloh bez výjimek."
         ],
         "correct": 0,
-        "why": "Předepsaný formulář, elektronická projektová dokumentace a případná žádost o výjimku mají vlastní pravidla. Právní opora: § 172 odst. 4 stavebního zákona.",
-        "block": 1
+        "block": 1,
+        "why": "Lednový § 172 odst. 1 zavádí pravidlo digitálního podání s výslovnými výjimkami. Přípustný způsob pro konkrétní případ je třeba posoudit také podle přechodného režimu informačních systémů."
       },
       {
-        "id": "A86",
+        "id": "A83",
+        "q": "Podle znění od 1. 12. 2026 – Musí žadatel k žádosti znovu přikládat elektronický dokument, který je již veden v evidenci stavebních postupů?",
+        "a": [
+          "nemusí, v žádosti může na tento elektronický dokument odkázat",
+          "Ano, vždy ji musí doložit ještě v listinné podobě.",
+          "Ano, evidence nenahrazuje přílohu ani odkazem.",
+          "Ne, ale musí místo něj požádat o závazné stanovisko."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "V obou časových zněních lze na elektronický dokument vedený v zákonem uvedené evidenci odkázat."
+      },
+      {
+        "id": "A84",
         "q": "Je žádost o výjimku z požadavků na výstavbu součástí žádosti o povolení záměru nebo ji lze podat samostatně?",
         "a": [
           "žádost o výjimku z požadavků na výstavbu je součástí žádosti o povolení záměru",
@@ -2177,64 +2432,90 @@ const lectureData = [
           "žádost o výjimku se nahrazuje souhlasem projektanta"
         ],
         "correct": 0,
-        "why": "Předepsaný formulář, elektronická projektová dokumentace a případná žádost o výjimku mají vlastní pravidla. Právní opora: § 228 odst. 2 stavebního zákona.",
-        "block": 1
+        "block": 1,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 228 odst. 2 stavebního zákona"
+      },
+      {
+        "id": "A85",
+        "q": "Jaké doby platnosti povolení stanoví obecné pravidlo § 198 odst. 1?",
+        "a": [
+          "povolení platí 2 roky, u staveb dopravní a technické infrastruktury 4 roky; stavební úřad může v odůvodněných případech stanovit dobu delší, nejvýše 7 let; bylo-li provádění záměru včas zahájeno, prodlužuje se platnost na 10 let",
+          "Vždy 2 roky bez ohledu na druh stavby a zahájení.",
+          "Vždy 7 let, u dopravní infrastruktury 10 let.",
+          "Po zahájení vždy okamžitě zaniká."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Dva nebo čtyři roky běží od právní moci povolení. U obecného pravidla se deset let při včasném zahájení počítá od právní moci povolení nebo rozhodnutí o jeho prodloužení. Zvláštní režim upravuje § 198 odst. 3."
+      },
+      {
+        "id": "A86",
+        "q": "Co se ve stavebním zákoně rozumí změnou záměru před dokončením?",
+        "a": [
+          "změna záměru oproti jeho povolení nebo oproti dokumentaci pro povolení stavby ověřené stavebním úřadem",
+          "Pouze změna dodavatele stavby.",
+          "Pouze změna po vydání kolaudačního rozhodnutí.",
+          "Každá změna harmonogramu bez dopadu na projekt a povolení."
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 224 odst. 1 stavebního zákona"
       },
       {
         "id": "A87",
-        "q": "Jaká je počáteční doba platnosti povolení a její horní hranice podle § 198 odst. 1 ve znění účinném od 1. 12. 2026?",
+        "q": "Podle znění od 1. 1. 2027 – Vyžaduje změna záměru před dokončením změnu povolení?",
         "a": [
-          "Zpravidla 2 roky; u staveb dopravní a technické infrastruktury 4 roky. V odůvodněných případech nejvýše 7 let.",
-          "2 roky u všech staveb, nejvýše 5 let.",
-          "Vždy 4 roky, nejvýše 10 let.",
-          "Vždy 7 let bez možnosti odlišné doby."
+          "ano, změnu záměru před dokončením lze realizovat jen na základě změny povolení",
+          "Ne, stačí souhlas projektanta v deníku.",
+          "Ne, změny se vždy projednávají až při kolaudaci.",
+          "Ano, ale až po dokončení celé stavby."
         ],
         "correct": 0,
-        "why": "Novela č. 215/2026 Sb., čl. I bod 456: základ 2 roky (dopravní a technická infrastruktura 4 roky), odůvodněné maximum 7 let. Jde o počáteční platnost, nikoli desetiletou dobu po zahájení.",
-        "block": 2
+        "block": 3,
+        "why": "Lednové znění mluví výslovně o změně povolení. Příslušný úřad posuzuje požadovaný rozsah změny."
       },
       {
         "id": "A88",
-        "q": "Co se ve stavebním zákoně rozumí změnou záměru před dokončením?",
+        "q": "Podle znění od 1. 1. 2027 – Které odchylky od ověřené dokumentace pro povolení stavby se nepovažují za změnu stavby a projednají se v kolaudačním řízení?",
         "a": [
-          "Změna záměru oproti jeho povolení nebo oproti dokumentaci pro povolení stavby ověřené stavebním úřadem.",
-          "každá změna ceny stavby",
-          "výhradně změna vlastníka stavebního pozemku",
-          "pouze změna termínu dodávky materiálu"
+          "nepodstatné odchylky, při kterých se nemění půdorysný ani výškový rozsah stavby, mechanická odolnost a stabilita stavby, účel užívání ani požární bezpečnost, nebo jiné nepodstatné změny",
+          "Jakákoli změna půdorysu, pokud ji schválí stavbyvedoucí.",
+          "Jakákoli změna účelu užívání, pokud se nezmění výška.",
+          "Jakákoli změna požární bezpečnosti, pokud se nezmění půdorys."
         ],
         "correct": 0,
-        "why": "Nepodstatnost není otázka ceny ani centimetrové tolerance; musí být splněna všechna kritéria § 224 odst. 3. Právní opora: § 224 odst. 1 stavebního zákona.",
-        "block": 3
+        "block": 3,
+        "why": "Lednové znění sleduje mimo jiné změnu mechanické odolnosti a stability a připouští i jiné nepodstatné změny."
       },
       {
         "id": "A89",
-        "q": "Vyžaduje změna záměru před dokončením povolení?",
+        "q": "Podle jakých požadavků na výstavbu a stavu územně plánovací dokumentace se posuzuje změna záměru před dokončením?",
         "a": [
-          "Ano, změnu záměru před dokončením lze realizovat jen na základě povolení",
-          "Ne, stačí souhlas projektanta.",
-          "Ne, změnu lze vždy provést bez povolení.",
-          "Ne, pokud se změna zaznamená pouze do stavebního deníku."
+          "podle předpisů a územně plánovací dokumentace účinných ke dni podání žádosti o povolení původního záměru; na žádost stavebníka lze použít stav ke dni žádosti o změnu nebo ke dni rozhodnutí",
+          "Vždy podle stavu ke dni dokončení stavby.",
+          "Vždy podle stavu ke dni rozhodnutí o změně.",
+          "Podle stavu při zahájení stavebních prací."
         ],
         "correct": 0,
-        "why": "Nepodstatnost není otázka ceny ani centimetrové tolerance; musí být splněna všechna kritéria § 224 odst. 3. Právní opora: § 224 odst. 2 stavebního zákona.",
-        "block": 3
+        "block": 3,
+        "why": "Výchozím dnem je den podání žádosti o povolení původního záměru. Na žádost stavebníka lze použít stav ke dni podání žádosti o změnu nebo ke dni rozhodnutí."
       },
       {
-        "id": "A90",
-        "q": "Jaké odchylky od ověřené projektové dokumentace stavby se nepovažují za změnu stavby a projednávají se v kolaudačním řízení?",
+        "id": "A61",
+        "q": "Může stavbyvedoucí z vlastní vůle změnit povolené provedení stavby bez posouzení zákonného postupu?",
         "a": [
-          "nepodstatné odchylky, například ty, při kterých se nemění půdorysný ani výškový rozsah stavby",
-          "změna půdorysu a výškového rozsahu bez dalšího posouzení",
-          "každá odchylka bez ohledu na její dopady",
-          "výhradně odchylky měnící účel stavby"
+          "Ne. Řídí se rozhodnutím a příslušnou dokumentací. Při odchylce se postupuje podle stavebního zákona.",
+          "Ano, libovolně bez dalšího postupu.",
+          "Ano, pokud s odchylkou souhlasí pouze zhotovitel.",
+          "Ano, pokud změna nezvyšuje náklady."
         ],
         "correct": 0,
-        "why": "Nepodstatnost není otázka ceny ani centimetrové tolerance; musí být splněna všechna kritéria § 224 odst. 3. Právní opora: § 224 odst. 3 stavebního zákona.",
-        "block": 3
+        "block": 3,
+        "why": "Stavbyvedoucí řídí provádění podle rozhodnutí a příslušné dokumentace. Zamýšlenou odchylku je třeba vyhodnotit podle § 224, který rozlišuje povolovanou změnu a nepodstatnou odchylku."
       }
     ],
     "code": "A7",
-    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář). Dílčí aktualizace 2. 12. 2026: zákon 215/2026 Sb.; https://www.zakonyprolidi.cz/cs/2026-215 . Nejde o kompletní revizi ani nové vydání ČKAIT."
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026. Výklad a testy procházejí právní revizí. Datované poznámky odkazují na konkrétní znění stavebního zákona."
   },
   {
     "title": "Kolaudace, užívání, odstranění a kontrola",
@@ -2248,14 +2529,18 @@ const lectureData = [
         "paragraphs": [
           "Od 1. 12. 2026 vydává kolaudační rozhodnutí na žádost stavebníka nebo vlastníka stavební úřad či autorizovaný inspektor v zákonném rozsahu. U jednoduchých staveb jej vyžadují rodinné domy a stavby pro rodinnou rekreaci uvedené v příloze 2 odst. 1 písm. a) a vymezené bytové domy podle písm. b). Zařízení staveniště je výslovně vyňato z kolaudace bez ohledu na kategorii.",
           "U povolené stavby, která kolaudační rozhodnutí nepotřebuje, je možné užívání po dokončení v souladu s povoleným účelem; dokončení se neprodleně oznámí stavebnímu úřadu. Kolaudace ověřuje soulad skutečného provedení a způsobilost k užívání v zákonném rozsahu.",
-          "Pokud se během provádění změnily technické normy, posuzuje se stavba podle norem platných při ověření dokumentace pro povolení (§ 233 odst. 3). Závěrečná kontrolní prohlídka se provádí, je-li pro ověření skutečného stavu nezbytná."
+          "Pokud se požadavky na výstavbu nebo normy změní za provádění stavby, § 233 odst. 3 vychází z jejich stavu v době podání žádosti o povolení záměru. Závěrečná kontrolní prohlídka podle § 234 se provádí, je-li nezbytná pro ověření skutečného provedení stavby."
         ],
         "example": "Dva stavebníci dokončili rodinný dům a jednoduchou garáž, která nepodléhá kolaudaci. První musí řešit kolaudační rozhodnutí, druhý oznámení dokončení. V obou případech je rozhodující konkrétní právní kategorie a účel.",
         "key": "Povolení záměru a kolaudační rozhodnutí jsou odlišné fáze; ne každá jednoduchá stavba se kolauduje.",
         "ids": [
+          "A90",
           "A91",
           "A92",
-          "A93"
+          "A93",
+          "A94",
+          "A95",
+          "A97"
         ],
         "check": {
           "q": "Musí být u každé kolaudace bez výjimky provedena závěrečná kontrolní prohlídka?",
@@ -2268,7 +2553,17 @@ const lectureData = [
           "why": "§ 234 odst. 1 váže prohlídku na potřebu ověřit skutečné provedení."
         },
         "sourceNotes": [
-          "§ 230 odst. 1 a 2 od 1. 12. 2026: rozšíření působnosti autorizovaných inspektorů a úprava výjimek z kolaudace; čl. I body 496–498 zákona 215/2026 Sb."
+          "A90 · ČKAIT 25. 11. 2026 · § 230 odst. 2 stavebního zákona a příloha č. 2 odst. 1 písm. a) a b) ke stavebnímu zákonu",
+          "A91 · ČKAIT 25. 11. 2026 · § 230 odst. 1 stavebního zákona",
+          "A92 · ČKAIT 25. 11. 2026 · § 230 odst. 3 stavebního zákona",
+          "A93 · ČKAIT 25. 11. 2026 · § 233 odst. 3 stavebního zákona",
+          "A94 · ČKAIT 25. 11. 2026 · § 234 odst. 1 stavebního zákona",
+          "A95 · ČKAIT 25. 11. 2026 · § 234 odst. 2 stavebního zákona",
+          "A97 · ČKAIT 25. 11. 2026 · § 235 odst. 6 stavebního zákona",
+          "A90 · § 230 odst. 2 a příloha č. 2 odst. 1 písm. a) a b) · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+          "A92 · § 230 odst. 3 písm. a) a b) · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+          "A93 · § 233 odst. 3 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+          "A95 · § 234 odst. 2 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
         ]
       },
       {
@@ -2282,9 +2577,9 @@ const lectureData = [
         "example": "Dokončený trakt objektu má samostatný bezpečný přístup, funkční technické systémy a bezpečné oddělení od nedokončené části. Může připadat v úvahu kolaudace samostatné části, ale musí být splněny zákonné podmínky. Při zkušebním provozu dokončené technologie se naopak ověřuje její funkčnost.",
         "key": "Kolaudace části = samostatná bezpečná uživatelnost. Zkušební provoz = ověření funkčnosti.",
         "ids": [
-          "A94",
-          "A95",
-          "A96"
+          "A96",
+          "A98",
+          "A99"
         ],
         "check": {
           "q": "Co je účelem zkušebního provozu?",
@@ -2297,7 +2592,10 @@ const lectureData = [
           "why": "§ 237 vymezuje účel zkušebního provozu."
         },
         "sourceNotes": [
-          "Novela 215/2026 Sb. — § 230–245 se mění včetně možnosti autorizovaného inspektora rozhodovat v zákonném rozsahu o zkušebním provozu, předčasném užívání a změně v užívání."
+          "A96 · ČKAIT 25. 11. 2026 · § 235 odst. 5 stavebního zákona",
+          "A98 · ČKAIT 25. 11. 2026 · § 237 odst. 1 stavebního zákona",
+          "A99 · ČKAIT 25. 11. 2026 · § 239 odst. 1 stavebního zákona",
+          "A99 · § 239 odst. 1 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
         ]
       },
       {
@@ -2306,16 +2604,27 @@ const lectureData = [
         "paragraphs": [
           "Povolení odstranění se podle § 247 vyžaduje u staveb podléhajících povolení nebo obsahujících azbest. U drobné stavby s azbestem tedy nestačí argument, že k jejímu postavení nebylo potřeba povolení.",
           "Stavební úřad může nařídit odstranění z důvodů uvedených v § 250, například při nedokončení stavby v době platnosti povolení či pro rozpor s právními předpisy. I nepovolovaná stavba může být v rozporu s právem; pokud povinný uvede takovou stavbu do souladu, zákon v § 254 odst. 3 stanoví, že ji úřad nenařídí odstranit.",
-          "Dodatečné povolení stavby provedené bez potřebného povolení nebo v rozporu s ním je možné jen po podání žádosti a splnění zákonných podmínek. Zaplacení pokuty samo o sobě stavbu nelegalizuje."
+          "Dodatečné povolení stavby provedené bez potřebného povolení nebo v rozporu s ním je možné jen po podání žádosti a splnění zákonných podmínek. Zaplacení pokuty samo o sobě stavbu nelegalizuje.",
+          "V řízení o nařízení odstranění se podle prosincového § 251 odst. 2 při marném uplynutí lhůty k předložení dokumentace opatří dokumentace na náklady povinného. Povinný musí být o tomto důsledku poučen.",
+          "Lednový § 256 odst. 3 umožňuje výjimečně dodatečné povolení při zjevné nepřiměřenosti odstranění, pokud se ponecháním stavby nedotknou veřejné zájmy ani práva třetích osob. Odpovědnost za případný přestupek zůstává."
         ],
         "example": "Na pozemku je starý drobný objekt se střešní krytinou obsahující azbest. Před jeho odstraněním je nutné zajistit povolení odstranění a splnit další pravidla bezpečného nakládání s azbestem. Nejde o práci, kterou lze posoudit jen podle velikosti objektu.",
         "key": "Azbest zakládá povinnost povolení odstranění; dodatečné povolení není automatické.",
         "ids": [
-          "A97",
-          "A98",
-          "A99",
           "A100",
-          "A101"
+          "A101",
+          "A102",
+          "A103",
+          "A104",
+          "A105",
+          "A106",
+          "A107",
+          "A108",
+          "A109",
+          "A110",
+          "A111",
+          "A112",
+          "A113"
         ],
         "check": {
           "q": "Potřebuje drobná stavba obsahující azbest povolení odstranění?",
@@ -2328,7 +2637,28 @@ const lectureData = [
           "why": "§ 247 výslovně zahrnuje stavby obsahující azbest."
         },
         "sourceNotes": [
-          "Novela 215/2026 Sb. — Autorizovaný inspektor může v zákonem vymezeném případě jednoduché stavby vydat povolení odstranění jako první úkon v řízení. Nejde o obecné oprávnění k legalizaci nepovolených staveb."
+          "A100 · ČKAIT 25. 11. 2026 · § 247 odst. 1 stavebního zákona",
+          "A101 · ČKAIT 25. 11. 2026 · § 247 odst. 1 stavebního zákona a příloha č. 1 ke stavebnímu zákonu",
+          "A102 · ČKAIT 25. 11. 2026 · § 247 odst. 1 stavebního zákona",
+          "A103 · ČKAIT 25. 11. 2026 · § 247 odst. 3 stavebního zákona",
+          "A104 · ČKAIT 25. 11. 2026 · § 248 odst. 1 stavebního zákona",
+          "A105 · ČKAIT 25. 11. 2026 · § 248 odst. 4 stavebního zákona",
+          "A106 · ČKAIT 25. 11. 2026 · § 249 odst. 3 stavebního zákona",
+          "A107 · ČKAIT 25. 11. 2026 · § 250 odst. 1 písm. f) a § 198 stavebního zákona",
+          "A108 · ČKAIT 25. 11. 2026 · § 250 odst. 1 písm. d) stavebního zákona",
+          "A109 · ČKAIT 25. 11. 2026 · § 251 odst. 2 stavebního zákona",
+          "A110 · ČKAIT 25. 11. 2026 · § 254 odst. 1 a § 256 stavebního zákona",
+          "A111 · ČKAIT 25. 11. 2026 · § 255 odst. 1 stavebního zákona",
+          "A112 · ČKAIT 25. 11. 2026 · § 256 odst. 3 stavebního zákona",
+          "A113 · ČKAIT 25. 11. 2026 · § 256 odst. 5 stavebního zákona",
+          "A102 · § 247 odst. 1 a 3 a § 276 odst. 1 · Prosincový § 276 pravomoc obecně uvádí, ale tehdejší § 247 podmínku pro vydání tímto inspektorem ještě výslovně nevymezuje. Lednový § 247 umožňuje inspektorovi rozhodnout u jednoduché stavby, jsou-li splněny podmínky vydání rozhodnutí jako prvního úkonu. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A103 · § 247 odst. 3 · Prosincové znění neuvádí vyhrazenou stavbu jako samostatnou překážku zrychleného postupu. Lednové znění výslovně vylučuje také vyhrazené stavby. Vždy je třeba úplná žádost a splnění dalších podmínek. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A104 · § 248 odst. 1 · Prosincový odstavec 1 stanoví náležitosti žádosti. Lednový odstavec 1 upravuje, kdo může požádat. Výjimka bez souhlasu vlastníka se pojí se zákonem stanoveným účelem vyvlastnění a s potřebou odstranit cizí stavbu pro záměr. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A105 · § 248 odst. 4 a § 249 odst. 2 · Prosincový § 249 odst. 2 řeší možnost spojit rozhodnutí. Lednový § 248 odst. 4 výslovně řeší možnost podat žádost o odstranění jako součást žádosti o povolení záměru. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A106 · § 249 odst. 3 · Prosincový § 249 má pouze dva odstavce. Třetí odstavec v lednovém znění upravuje zaslání oznámení o ověření dokumentace a štítku po nabytí právní moci. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A108 · § 250 odst. 1 písm. d) a § 254 odst. 3 · https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+          "A112 · § 256 odst. 1–3 · Prosincový § 256 upravuje konkrétní posouzení výjimky z požadavků na umisťování v odstavci 2. Obecná lednová výjimka pro zjevně nepřiměřené odstranění v něm ještě není. Lednový odstavec 3 vyžaduje zjevnou nepřiměřenost odstranění vůči jeho přínosům a současně zachování veřejných zájmů i práv třetích osob. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A113 · prosincový § 256 odst. 4 a lednový § 256 odst. 5 · Společné rozhodnutí lze vydat na společně podanou žádost u dokončené stavby vyžadující kolaudaci, jsou-li splněny kolaudační podmínky. Novela posouvá číslování odstavce. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101"
         ]
       },
       {
@@ -2337,13 +2667,18 @@ const lectureData = [
         "paragraphs": [
           "Na výzvu stavebního úřadu se kontroly účastní stavebník; je-li to nezbytné, také další osoby podle zákona, například projektant nebo stavbyvedoucí. Kontrola není náhradou jejich průběžných povinností.",
           "Je-li to nezbytné k ochraně zákonem chráněného veřejného zájmu, může stavební úřad nařídit opatření k nápravě, včetně udržovacích prací při nedostatečné údržbě. Rozhodující je zákonný důvod, nikoli jen subjektivní estetický názor úřadu.",
-          "Vlastník musí udržovat stavbu po dobu její existence. Zjištěné bezpečnostní závady je třeba řešit včas; samotné stáří stavby nezbavuje vlastníka povinnosti údržby."
+          "Vlastník musí udržovat stavbu po dobu její existence. Zjištěné bezpečnostní závady je třeba řešit včas; samotné stáří stavby nezbavuje vlastníka povinnosti údržby.",
+          "Nové otázky A114–A117 se věnují oprávněním autorizovaného inspektora. Rozlišuj konkrétní rozhodnutí, ověření pasportu, odborný posudek a územní působnost. Samotná celostátní působnost neřeší, zda inspektor může provést konkrétní úkon u dané stavby."
         ],
         "example": "Z fasády objektu u veřejného chodníku se uvolňují části omítky a hrozí jejich pád. Vlastník musí nebezpečí řešit. Je-li potřebná ochrana veřejného zájmu, může stavební úřad uložit opatření k nápravě.",
         "key": "Kontrola zjišťuje stav; opatření k nápravě ukládá konkrétní povinnost k ochraně veřejného zájmu.",
         "ids": [
-          "A102",
-          "A103"
+          "A114",
+          "A115",
+          "A116",
+          "A117",
+          "A118",
+          "A119"
         ],
         "check": {
           "q": "Může stavební úřad nařídit udržovací práce při nebezpečném zanedbání stavby?",
@@ -2355,51 +2690,112 @@ const lectureData = [
           "correct": 0,
           "why": "§ 295 stanoví možnost opatření k nápravě."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "A114 · ČKAIT 25. 11. 2026 · § 276 odst. 1 stavebního zákona",
+          "A115 · ČKAIT 25. 11. 2026 · § 276 odst. 1 stavebního zákona",
+          "A116 · ČKAIT 25. 11. 2026 · § 284 odst. 1 stavebního zákona",
+          "A117 · ČKAIT 25. 11. 2026 · § 284 odst. 6 stavebního zákona",
+          "A118 · ČKAIT 25. 11. 2026 · § 292 odst. 3 stavebního zákona",
+          "A119 · ČKAIT 25. 11. 2026 · § 295 odst. 1 písm. a) a § 167 odst. 1 písm. a) stavebního zákona",
+          "A114 · § 276 odst. 1, čl. I bod 575 a čl. LXXXV písm. a) novely · Výčet rozhodnutí uvádí už prosincový § 276 odst. 1. K vydání konkrétního rozhodnutí musí být splněny i podmínky příslušného řízení. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
+          "A115 · § 276 odst. 1, čl. I bod 575 a čl. LXXXV písm. a) novely · Ověření pasportu na žádost stavebníka nebo vlastníka připouští už prosincové znění. https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201 https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101"
+        ]
       }
     ],
     "exam": [
       {
-        "id": "A91",
-        "q": "Které jednoduché stavby podle § 230 odst. 2 ve znění od 1. 12. 2026 vyžadují kolaudační rozhodnutí?",
+        "id": "A90",
+        "q": "Vyžadují všechny jednoduché stavby kolaudační rozhodnutí?",
         "a": [
-          "Stavby pro bydlení a rodinnou rekreaci dle přílohy 2 odst. 1 písm. a) a bytové domy dle písm. b).",
-          "Všechny jednoduché stavby včetně zařízení staveniště.",
-          "Žádné jednoduché stavby, ani rodinné domy.",
-          "Pouze jednoduché stavby financované z veřejných prostředků."
+          "ne; kolaudační rozhodnutí vyžadují jednoduché stavby pro bydlení a rodinnou rekreaci a jednoduché bytové domy uvedené v příloze č. 2 odst. 1 písm. b)",
+          "Ano, všechny bez výjimky.",
+          "Ne, žádná jednoduchá stavba se nekolauduje.",
+          "Ne, kolaudují se výhradně jednoduché rodinné domy nad tři byty."
         ],
         "correct": 0,
-        "why": "Čl. I body 496–498 novely 215/2026 Sb. upravují § 230. Kolaudaci vyžadují i uvedené jednoduché bytové domy; stavby zařízení staveniště ji nevyžadují bez ohledu na kategorii.",
-        "block": 0
+        "block": 0,
+        "why": "§ 230 odst. 2 vyjímá jednoduché stavby z kolaudace s výslovnými výjimkami podle přílohy č. 2 odst. 1 písm. a) a b). Stavby zařízení staveniště kolaudační rozhodnutí nevyžadují bez ohledu na kategorii."
+      },
+      {
+        "id": "A91",
+        "q": "Může kolaudační rozhodnutí vydat také autorizovaný inspektor?",
+        "a": [
+          "Ano. Za zákonných podmínek ho vydává stavební úřad nebo autorizovaný inspektor.",
+          "Ne, kolaudu může vydat vždy pouze stavební úřad.",
+          "Ano, stejně tak může vydat libovolné povolení záměru.",
+          "Ne, rozhodnutí vydává povinně projektant."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 230 odst. 1 stavebního zákona"
       },
       {
         "id": "A92",
-        "q": "Podle kterých technických norem se posuzuje kolaudovaná stavba, došlo-li během jejího provádění ke změně technických norem?",
+        "q": "Co musí stavebník oznámit po dokončení povolené stavby, která nevyžaduje kolaudační rozhodnutí?",
         "a": [
-          "Stavba se při kolaudaci posuzuje podle technických norem, které platily v době, kdy byla dokumentace pro její povolení ověřena stavebním úřadem.",
-          "výhradně podle norem platných v den podání žádosti o kolaudaci",
-          "výhradně podle norem platných při výběru zhotovitele",
-          "podle norem zvolených libovolně stavebníkem"
+          "Neprodleně oznámit dokončení stavebnímu úřadu. Podle okolností uvést číslo geometrického plánu a identifikátor záznamu změny nebo předání podkladů pro digitální technickou mapu kraje.",
+          "Vždy požádat o kolaudační rozhodnutí.",
+          "Oznámit dokončení až při prodeji stavby.",
+          "Oznámit dokončení výhradně katastrálnímu úřadu."
         ],
         "correct": 0,
-        "why": "Povolení záměru a kolaudační rozhodnutí jsou odlišné fáze; ne každá jednoduchá stavba se kolauduje. Právní opora: § 233 odst. 3 stavebního zákona.",
-        "block": 0
+        "block": 0,
+        "why": "§ 230 odst. 3 vyžaduje neprodlené oznámení. Číslo geometrického plánu patří do oznámení u evidované stavby nebo při dělení pozemku. Identifikátor záznamu patří do oznámení, pokud jsou údaje o stavbě součástí digitální technické mapy kraje."
       },
       {
         "id": "A93",
-        "q": "Musí být v rámci kolaudace stavby provedena závěrečná kontrolní prohlídka?",
+        "q": "Podle kterých požadavků na výstavbu a norem se posuzuje kolaudovaná stavba, došlo-li během jejího provádění k jejich změně?",
         "a": [
-          "Nemusí, pokud to není nezbytné pro ověření skutečného provedení stavby.",
-          "Ano, vždy bez výjimky.",
-          "Ne, nikdy se nesmí provádět.",
-          "Ano, i když ověření skutečného provedení není potřebné."
+          "podle požadavků na výstavbu a norem platných v době podání žádosti o povolení záměru stavebnímu úřadu",
+          "Podle požadavků a norem ke dni kolaudace za všech okolností.",
+          "Podle stavu ke dni dokončení stavby.",
+          "Podle stavu ke dni uzavření smlouvy se zhotovitelem."
         ],
         "correct": 0,
-        "why": "Povolení záměru a kolaudační rozhodnutí jsou odlišné fáze; ne každá jednoduchá stavba se kolauduje. Právní opora: § 234 odst. 1 a § 10 odst. 2 stavebního zákona.",
-        "block": 0
+        "block": 0,
+        "why": "Pokud se požadavky na výstavbu nebo normy změní za provádění stavby, § 233 odst. 3 vychází z jejich stavu v době podání žádosti o povolení záměru."
       },
       {
         "id": "A94",
+        "q": "Musí být v rámci kolaudace stavby provedena závěrečná kontrolní prohlídka?",
+        "a": [
+          "nemusí, pokud to není nezbytné pro ověření skutečného provedení stavby",
+          "Ano, vždy bez výjimky.",
+          "Ne, zákon ji u kolaudace nikdy nepřipouští.",
+          "Je povinná pouze tehdy, když ji požaduje zhotovitel."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 234 odst. 1 stavebního zákona"
+      },
+      {
+        "id": "A95",
+        "q": "Může stavební úřad upustit od závěrečné kontrolní prohlídky, je-li přiložen odborný posudek autorizovaného inspektora?",
+        "a": [
+          "ano, pokud posudek ověřuje soulad skutečného provedení stavby s jejím povolením",
+          "Ne, odborný posudek nemá při rozhodování žádný význam.",
+          "Ano, postačuje jakékoli vyjádření k nákladům stavby.",
+          "Ano, výroční zpráva zhotovitele jej vždy nahrazuje."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Pokud je k žádosti přiložen příslušný odborný posudek autorizovaného inspektora, § 234 odst. 2 dává stavebnímu úřadu možnost od prohlídky upustit."
+      },
+      {
+        "id": "A97",
+        "q": "Má odvolání proti kolaudačnímu rozhodnutí odkladný účinek?",
+        "a": [
+          "ne",
+          "Ano, vždy.",
+          "Ano, vždy při odvolání souseda.",
+          "Ano, pokud bylo rozhodnutí vydáno na podkladě odborného posudku."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 235 odst. 6 stavebního zákona"
+      },
+      {
+        "id": "A96",
         "q": "Lze kolaudační rozhodnutí vydat i pro část stavby?",
         "a": [
           "Ano, pokud ji lze užívat samostatně, neohrozí-li to bezpečnost a zdraví osob nebo zvířat anebo životní prostředí",
@@ -2408,11 +2804,11 @@ const lectureData = [
           "Ano, bez ohledu na bezpečnost a zdraví."
         ],
         "correct": 0,
-        "why": "Kolaudace části = samostatná bezpečná uživatelnost. Zkušební provoz = ověření funkčnosti. Právní opora: § 235 odst. 5 stavebního zákona.",
-        "block": 1
+        "block": 1,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 235 odst. 5 stavebního zákona"
       },
       {
-        "id": "A95",
+        "id": "A98",
         "q": "Co je účelem zkušebního provozu?",
         "a": [
           "zkušebním provozem se ověřuje funkčnost dokončené stavby",
@@ -2421,12 +2817,12 @@ const lectureData = [
           "stanovit konečnou cenu stavebních prací"
         ],
         "correct": 0,
-        "why": "Kolaudace části = samostatná bezpečná uživatelnost. Zkušební provoz = ověření funkčnosti. Právní opora: § 237 odst. 1 stavebního zákona.",
-        "block": 1
+        "block": 1,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 237 odst. 1 stavebního zákona"
       },
       {
-        "id": "A96",
-        "q": "Kdy nelze povolit změnu v užívání stavby (rekolaudaci)?",
+        "id": "A99",
+        "q": "Kdy nelze změnu v užívání stavby vyřídit samostatným povolením změny v užívání podle § 239 odst. 1?",
         "a": [
           "pokud je změna v užívání stavby podmíněna úpravou stavby, která vyžaduje povolení",
           "pokud jde o stavbu v soukromém vlastnictví",
@@ -2434,11 +2830,11 @@ const lectureData = [
           "pokud změnu navrhuje vlastník stavby"
         ],
         "correct": 0,
-        "why": "Kolaudace části = samostatná bezpečná uživatelnost. Zkušební provoz = ověření funkčnosti. Právní opora: § 239 odst. 1 stavebního zákona.",
-        "block": 1
+        "block": 1,
+        "why": "Postup podle § 239 odst. 1 se použije, pokud změna užívání není podmíněna stavební úpravou vyžadující povolení."
       },
       {
-        "id": "A97",
+        "id": "A100",
         "q": "Kterou stavbu je možné odstranit pouze na základě povolení odstranění stavby?",
         "a": [
           "stavbu, která podléhá povolení nebo obsahuje azbest",
@@ -2447,11 +2843,11 @@ const lectureData = [
           "každou drobnou stavbu bez ohledu na azbest"
         ],
         "correct": 0,
-        "why": "Azbest zakládá povinnost povolení odstranění; dodatečné povolení není automatické. Právní opora: § 247 odst. 1 stavebního zákona.",
-        "block": 2
+        "block": 2,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 247 odst. 1 stavebního zákona"
       },
       {
-        "id": "A98",
+        "id": "A101",
         "q": "Vyžadují drobné stavby povolení odstranění?",
         "a": [
           "Ano, pokud obsahují azbest",
@@ -2460,11 +2856,76 @@ const lectureData = [
           "Ano, pouze pokud jsou zděné."
         ],
         "correct": 0,
-        "why": "Azbest zakládá povinnost povolení odstranění; dodatečné povolení není automatické. Právní opora: § 247 odst. 1 stavebního zákona a příloha č. 1 ke stavebnímu zákonu.",
-        "block": 2
+        "block": 2,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 247 odst. 1 stavebního zákona a příloha č. 1 ke stavebnímu zákonu"
       },
       {
-        "id": "A99",
+        "id": "A102",
+        "q": "Podle znění od 1. 1. 2027 – Může autorizovaný inspektor vydat povolení odstranění stavby?",
+        "a": [
+          "ano, u jednoduchých staveb, u nichž lze povolení odstranění vydat jako první úkon v řízení",
+          "Ne, stavební zákon žádnou takovou situaci nepřipouští.",
+          "Ano, pro jakoukoli stavbu včetně stavby s azbestem.",
+          "Ano, kdykoli postačí souhlas zhotovitele."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Lednový § 247 umožňuje inspektorovi rozhodnout u jednoduché stavby, jsou-li splněny podmínky vydání rozhodnutí jako prvního úkonu."
+      },
+      {
+        "id": "A103",
+        "q": "Podle znění od 1. 1. 2027 – Kdy lze vydat povolení odstranění stavby jako první úkon v řízení?",
+        "a": [
+          "Na základě úplné žádosti, pokud nejde o stavbu v památkové rezervaci nebo zóně, stavbu s azbestem ani vyhrazenou stavbu, nejsou dotčena příslušná věcná práva a není třeba stanovit podmínky odstranění ani ochrany veřejných zájmů.",
+          "Vždy po podání žádosti vlastníkem.",
+          "Přednostně u stavby s azbestem.",
+          "U všech staveb, pokud stavba neleží v památkové rezervaci, bez dalších podmínek."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Lednové znění výslovně vylučuje také vyhrazené stavby. Vždy je třeba úplná žádost a splnění dalších podmínek."
+      },
+      {
+        "id": "A104",
+        "q": "Podle znění od 1. 1. 2027 – Kdo může podat žádost o povolení odstranění stavby?",
+        "a": [
+          "vlastník stavby nebo stavebník se souhlasem vlastníka; ve stanoveném případě také stavebník vyvlastňovacího záměru bez souhlasu vlastníka odstraňované stavby",
+          "Pouze zhotovitel bouracích prací.",
+          "Kdokoli bez vztahu ke stavbě nebo vyvlastňovacímu záměru.",
+          "Výhradně vlastník pozemku bez ohledu na vlastnictví stavby."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Lednový odstavec 1 upravuje, kdo může požádat. Výjimka bez souhlasu vlastníka se pojí se zákonem stanoveným účelem vyvlastnění a s potřebou odstranit cizí stavbu pro záměr."
+      },
+      {
+        "id": "A105",
+        "q": "Podle znění od 1. 1. 2027 – Lze žádost o povolení odstranění stavby podat jako součást žádosti o povolení záměru?",
+        "a": [
+          "ano",
+          "Ne, žádost musí být vždy podána odděleně.",
+          "Ano, ale pouze po vydání povolení záměru.",
+          "Ano, ale výhradně po kolaudaci nového záměru."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Lednový § 248 odst. 4 výslovně řeší možnost podat žádost o odstranění jako součást žádosti o povolení záměru."
+      },
+      {
+        "id": "A106",
+        "q": "Podle znění od 1. 1. 2027 – Co zašle stavební úřad stavebníkovi po nabytí právní moci povolení odstranění stavby?",
+        "a": [
+          "oznámení o ověření dokumentace pro odstranění stavby spolu se štítkem s identifikačními údaji o odstraňované stavbě",
+          "Pouze výzvu k podání žádosti.",
+          "Kolaudační rozhodnutí pro odstraňovanou stavbu.",
+          "Pouze nové číslo popisné pro plánovanou stavbu."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Třetí odstavec v lednovém znění upravuje zaslání oznámení o ověření dokumentace a štítku po nabytí právní moci."
+      },
+      {
+        "id": "A107",
         "q": "Nařídí stavební úřad odstranění stavby také proto, že nebyla dokončena v době platnosti povolení?",
         "a": [
           "Ano, je to jeden z důvodů pro nařízení odstranění stavby",
@@ -2473,50 +2934,154 @@ const lectureData = [
           "Ne, pokud bylo vydáno jakékoli povolení."
         ],
         "correct": 0,
-        "why": "Azbest zakládá povinnost povolení odstranění; dodatečné povolení není automatické. Právní opora: § 250 odst. 1 písm. f) a § 198 stavebního zákona.",
-        "block": 2
+        "block": 2,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 250 odst. 1 písm. f) a § 198 stavebního zákona"
       },
       {
-        "id": "A100",
-        "q": "Lze stavbu provedenou bez povolení nebo v rozporu s ním dodatečně povolit?",
-        "a": [
-          "Ano, ale pouze pokud povinný (vlastník stavby nebo stavebník) o dodatečné povolení požádal a splnil podmínky pro jeho vydání",
-          "Ano, automaticky po dokončení bez žádosti.",
-          "Ne, dodatečné povolení není nikdy možné.",
-          "Ano, stačí zaplatit pokutu bez splnění podmínek."
-        ],
-        "correct": 0,
-        "why": "Azbest zakládá povinnost povolení odstranění; dodatečné povolení není automatické. Právní opora: § 254 odst. 1 stavebního zákona.",
-        "block": 2
-      },
-      {
-        "id": "A101",
+        "id": "A108",
         "q": "Lze nařídit odstranění stavby, která nevyžaduje povolení?",
         "a": [
           "Ano, pokud je prováděna nebo byla provedena v rozporu s právními předpisy",
-          "Ne, stavbu bez povolení nelze nikdy odstranit nařízením.",
+          "Ne, nařídit odstranění lze vždy jen u stavby, která vyžaduje povolení.",
           "Ano, každou takovou stavbu bez ohledu na zákonnost.",
           "Ne, pokud je stavebník vlastníkem pozemku."
         ],
         "correct": 0,
-        "why": "Azbest zakládá povinnost povolení odstranění; dodatečné povolení není automatické. Právní opora: § 250 odst. 1 písm. d) stavebního zákona.",
-        "block": 2
+        "block": 2,
+        "why": "§ 250 odst. 1 písm. d) zahrnuje i nepovolovanou stavbu v rozporu s předpisy. Pokud ji povinný uvede do souladu s předpisy, § 254 odst. 3 brání nařízení odstranění z tohoto důvodu."
       },
       {
-        "id": "A102",
-        "q": "Kdo je povinen zúčastnit se na výzvu stavebního úřadu jím prováděné kontroly?",
+        "id": "A109",
+        "q": "Co se stane, nepředloží-li povinný ve stanovené lhůtě dokumentaci pro odstranění stavby?",
         "a": [
-          "stavebník, a je-li to nezbytné též další osoby uvedené ve stavebním zákoně, například projektant nebo stavbyvedoucí",
-          "výhradně vlastník sousední nemovitosti",
-          "výhradně projektant, nikoli stavebník",
-          "výhradně dodavatel materiálu"
+          "stavební úřad ji opatří na náklady povinného; povinný o tom musí být poučen",
+          "Řízení se zastaví a stavba zůstane bez dalšího řízení.",
+          "Dokumentaci musí opatřit soused na své náklady.",
+          "Stavební úřad od dokumentace vždy upustí."
         ],
         "correct": 0,
-        "why": "Kontrola zjišťuje stav; opatření k nápravě ukládá konkrétní povinnost k ochraně veřejného zájmu. Právní opora: § 292 odst. 3 stavebního zákona.",
-        "block": 3
+        "block": 2,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 251 odst. 2 stavebního zákona"
       },
       {
-        "id": "A103",
+        "id": "A110",
+        "q": "Lze stavbu prováděnou nebo provedenou bez povolení nebo v rozporu s ním dodatečně povolit?",
+        "a": [
+          "ano, požádá-li povinný o dodatečné povolení a jsou-li splněny zákonné podmínky pro jeho vydání",
+          "Ne, zákon dodatečné povolení nikdy nepřipouští.",
+          "Ano, samotné podání žádosti zakládá povolení.",
+          "Ano, vždy po zaplacení správního poplatku bez dalšího posouzení."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 254 odst. 1 a § 256 stavebního zákona"
+      },
+      {
+        "id": "A111",
+        "q": "V jaké lhůtě od zahájení řízení o odstranění stavby může povinný podat žádost o dodatečné povolení?",
+        "a": [
+          "do 30 dnů od zahájení řízení",
+          "Do 15 dnů.",
+          "Do 60 dnů.",
+          "Kdykoli až do skončení bouracích prací."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 255 odst. 1 stavebního zákona"
+      },
+      {
+        "id": "A112",
+        "q": "Podle znění od 1. 1. 2027 – Lze stavbu dodatečně povolit i bez splnění všech podmínek podle § 256 odst. 1?",
+        "a": [
+          "ano, pokud by odstranění bylo zcela zjevně nepřiměřené přínosům a ponecháním stavby nejsou dotčeny veřejné zájmy ani práva třetích osob",
+          "Ne, zákon výjimku vůbec nepřipouští.",
+          "Ano, vždy když je odstranění drahé.",
+          "Ano, vždy když souhlasí stavebník bez ohledu na veřejné zájmy."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Lednový odstavec 3 vyžaduje zjevnou nepřiměřenost odstranění vůči jeho přínosům a současně zachování veřejných zájmů i práv třetích osob."
+      },
+      {
+        "id": "A113",
+        "q": "Podle znění od 1. 12. 2026 – Lze u dokončené stavby vydat dodatečné povolení a kolaudační rozhodnutí společným rozhodnutím?",
+        "a": [
+          "Ano, na společně podanou žádost u dokončené stavby, která vyžaduje kolaudaci, jsou-li splněny zákonné podmínky.",
+          "Ne, zákon vždy vyžaduje dvě samostatná rozhodnutí.",
+          "Ano, automaticky u každé dokončené stavby.",
+          "Ano, i bez žádosti a bez splnění podmínek kolaudace."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Společné rozhodnutí lze vydat na společně podanou žádost u dokončené stavby vyžadující kolaudaci, jsou-li splněny kolaudační podmínky. Novela posouvá číslování odstavce."
+      },
+      {
+        "id": "A114",
+        "q": "Podle znění od 1. 12. 2026 – Která rozhodnutí může autorizovaný inspektor za podmínek stavebního zákona vydávat místo stavebního úřadu?",
+        "a": [
+          "kolaudační rozhodnutí, rozhodnutí o povolení zkušebního provozu, rozhodnutí o předčasném užívání stavby, rozhodnutí ve zrychleném řízení o změně v užívání stavby a rozhodnutí o povolení odstranění stavby",
+          "Povolení jakéhokoli záměru včetně změny záměru před dokončením.",
+          "Všechna rozhodnutí stavebního úřadu bez omezení.",
+          "Výhradně povolení dělení nebo scelování pozemků."
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Výčet rozhodnutí uvádí už prosincový § 276 odst. 1. K vydání konkrétního rozhodnutí musí být splněny i podmínky příslušného řízení."
+      },
+      {
+        "id": "A115",
+        "q": "Podle znění od 1. 12. 2026 – Může autorizovaný inspektor ověřit pasport stavby místo stavebního úřadu?",
+        "a": [
+          "ano, požádá-li jej o to stavebník nebo vlastník stavby",
+          "Ne, pasport může ověřit výhradně projektant.",
+          "Ano, a tím automaticky dodatečně povolí nepovolenou stavbu.",
+          "Ne, pasport ověřuje výhradně katastrální úřad."
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Ověření pasportu na žádost stavebníka nebo vlastníka připouští už prosincové znění."
+      },
+      {
+        "id": "A116",
+        "q": "Na jakém území může autorizovaný inspektor vykonávat oprávnění v rozsahu svého oboru nebo specializace?",
+        "a": [
+          "na celém území České republiky",
+          "Pouze na území kraje sídla.",
+          "Pouze v obvodu obecního stavebního úřadu podle bydliště.",
+          "Jen v území vymezeném konkrétní smlouvou se stavebním úřadem."
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 284 odst. 1 stavebního zákona"
+      },
+      {
+        "id": "A117",
+        "q": "Pro které stavby nemůže autorizovaný inspektor vydat odborný posudek?",
+        "a": [
+          "pro vymezené hornické stavby a stavby související s dobýváním nerostů, sklady výbušnin a vodní díla",
+          "Pro každou stavbu rodinného domu.",
+          "Pro všechny drobné stavby bez výjimky.",
+          "Pouze pro stavby mimo kraj, v němž má sídlo."
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 284 odst. 6 stavebního zákona"
+      },
+      {
+        "id": "A118",
+        "q": "Kdo je povinen zúčastnit se na výzvu stavebního úřadu jím prováděné kontroly?",
+        "a": [
+          "stavebník; je-li to nezbytné, také vlastník stavby, hlavní projektant, projektant, zhotovitel, stavbyvedoucí a osoba vykonávající stavební dozor",
+          "Pouze stavbyvedoucí bez ohledu na potřeby kontroly.",
+          "Vždy všechny osoby, které se stavbou kdy měly souvislost.",
+          "Výhradně vlastník sousedního pozemku."
+        ],
+        "correct": 0,
+        "block": 3,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 292 odst. 3 stavebního zákona"
+      },
+      {
+        "id": "A119",
         "q": "Kdy může stavební úřad nařídit vlastníku stavby provedení udržovacích prací na stavbě?",
         "a": [
           "pokud je to nezbytné k ochraně zákonem chráněného veřejného zájmu, zejména v případě nedostatečné údržby stavby",
@@ -2525,12 +3090,12 @@ const lectureData = [
           "výhradně tehdy, když vlastník plánuje prodej stavby"
         ],
         "correct": 0,
-        "why": "Kontrola zjišťuje stav; opatření k nápravě ukládá konkrétní povinnost k ochraně veřejného zájmu. Právní opora: § 295 odst. 1 písm. a) a § 167 písm. a) stavebního zákona.",
-        "block": 3
+        "block": 3,
+        "why": "Zdroj studijního klíče: ČKAIT, 25. 11. 2026 · § 295 odst. 1 písm. a) a § 167 odst. 1 písm. a) stavebního zákona"
       }
     ],
     "code": "A8",
-    "source": "ČKAIT, V4, 30. 7. 2026; zákon č. 283/2021 Sb. (výukový komentář). Dílčí aktualizace 2. 12. 2026: zákon 215/2026 Sb.; https://www.zakonyprolidi.cz/cs/2026-215 . Nejde o kompletní revizi ani nové vydání ČKAIT."
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026. Výklad a testy procházejí právní revizí. Datované poznámky odkazují na konkrétní znění stavebního zákona."
   },
   {
     "code": "B1",
