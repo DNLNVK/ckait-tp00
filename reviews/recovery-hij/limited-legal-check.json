@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-04",
+  "status": "limited-reconstruction-with-fresh-targeted-checks",
+  "hostDisclosure": "Čten reprodukovaný zákonný text na Zákony pro lidi; nečtena e-Sbírka. EU odkaz pro identifikaci: https://eur-lex.europa.eu/eli/reg/2024/3110/oj",
+  "scope": "Pouze6 nových otázek a4 konkrétní bezpečné korekce známé z vlastní historie; nejde o obnovení celé dvojí revize.",
+  "entries": [
+    {
+      "id": "H47",
+      "status": "statement-confirmed-not-fullpass",
+      "checked": "Limited question/answer legal statement only; not distractors, cards, lectures or final test.",
+      "locator": "Čl.1",
+      "source": "https://www.zakonyprolidi.cz/pravoeu/dokument?celex=32024R3110",
+      "version": "Vyhlášené znění2024/3110; kontrola4.12.2026",
+      "findings": [
+        "Předmět nového nařízení odpovídá zdrojové odpovědi."
+      ],
+      "candidateStudyAnswer": "nové evropské nařízení pro uvádění a dodávání stavebních výrobků na trh",
+      "evidenceRefs": [
+        "turn269717785view1"
+      ]
+    },
+    {
+      "id": "H48",
+      "status": "requires-study-correction",
+      "checked": "Limited question/answer legal statement only; not distractors, cards, lectures or final test.",
+      "locator": "Čl.94; čl.95 odst.3,4,8–10; čl.96",
+      "source": "https://www.zakonyprolidi.cz/pravoeu/dokument?celex=32024R3110",
+      "version": "Vyhlášené znění2024/3110; kontrola4.12.2026",
+      "findings": [
+        "Odpověď o souběhu obou předpisů do2039 je příliš obecná. Čl.94 zachovává jen vymezená ustanovení305/2011; čl.95 omezuje výrobkovou působnost."
+      ],
+      "candidateStudyAnswer": "Vybraná ustanovení CPR2011 zůstávají použitelná na výrobky vymezené přechodnými pravidly; jejich zrušení nastává8.1.2040. Nejde o plošný souběh celých nařízení.",
+      "evidenceRefs": [
+        "turn269717785view0"
+      ]
+    },
+    {
+      "id": "H49",
+      "status": "requires-study-qualification",
+      "checked": "Limited question/answer legal statement only; not distractors, cards, lectures or final test.",
+      "locator": "Čl.95 odst.3,8–10",
+      "source": "https://www.zakonyprolidi.cz/pravoeu/dokument?celex=32024R3110",
+      "version": "Vyhlášené znění2024/3110; kontrola4.12.2026",
+      "findings": [
+        "Zdrojový čl.95 odst.3 řeší zachování starých harmonizovaných norem. Nové povinnosti aktivuje pravidlo odst.9; nezaměňovat vytvoření normy a použitelnost povinností."
+      ],
+      "candidateStudyAnswer": "Přechod probíhá po skupinách výrobků prostřednictvím prováděcích aktů k harmonizovaným specifikacím; nové povinnosti zpravidla nastupují po roce, není-li určen pozdější termín.",
+      "evidenceRefs": [
+        "turn269717785view0"
+      ]
+    },
+    {
+      "id": "I4",
+      "status": "statement-confirmed-not-fullpass",
+      "checked": "Limited question/answer legal statement only; not distractors, cards, lectures or final test.",
+      "locator": "§4; §5 odst.1; §10 NV322/2025",
+      "source": "https://www.zakonyprolidi.cz/cs/2025-322",
+      "version": "Verze1,od1.1.2026",
+      "findings": [
+        "Ohlášení závažného/smrtelného úrazu příslušnému OIP/OBÚ bezodkladně přes portál SÚIP potvrzeno. Příslušnost závisí na zákonné působnosti. §10 vyjímá úrazy před1.1.2026 do starého režimu."
+      ],
+      "candidateStudyAnswer": "prostřednictvím portálu Státního úřadu inspekce práce vedeného podle zákona o inspekci práce",
+      "evidenceRefs": [
+        "turn269717785view4"
+      ]
+    },
+    {
+      "id": "I42",
+      "status": "statement-confirmed-with-scope-not-fullpass",
+      "checked": "Limited question/answer legal statement only; not distractors, cards, lectures or final test.",
+      "locator": "§41 odst.1,3,5 zákona258/2000",
+      "source": "https://www.zakonyprolidi.cz/cs/2000-258",
+      "version": "Verze72,1.11.–31.12.2026",
+      "findings": [
+        "Potvrzena30denní lhůta, ohlášení rizikových změn, výjimka ojedinělé/krátkodobé expozice i obdobná působnost na odkazované osoby. Úplný postup obsahuje rovněž školení a povolení práce; otázka na samotnou lhůtu jej nenahrazuje."
+      ],
+      "candidateStudyAnswer": "nejméně 30 dnů před zahájením práce a dále vždy, když dojde ke změně pracovních podmínek, které pravděpodobně budou mít za následek zvýšení expozice azbestového prachu nebo prachu z materiálů, které azbest obsahují; náležitosti hlášení stanoví prováděcí právní předpis",
+      "evidenceRefs": [
+        "turn110167642view0"
+      ]
+    },
+    {
+      "id": "J2",
+      "status": "blocked-norm-fulltext-unavailable",
+      "checked": "Limited question/answer legal statement only; not distractors, cards, lectures or final test.",
+      "locator": "ČSN730810 čl.3.2.1",
+      "source": null,
+      "version": "Edice a změny nejsou v importované citaci uvedeny; nepotvrzeny",
+      "findings": [
+        "DP1/DP2/DP3 zachováno jako původní zdrojová odpověď, nikoli nově potvrzená znalost normy."
+      ],
+      "candidateStudyAnswer": null,
+      "evidenceRefs": []
+    },
+    {
+      "id": "H9",
+      "status": "requires-study-correction",
+      "checked": "Limited question/answer legal statement only; not distractors, cards, lectures or final test.",
+      "locator": "§5 odst.2 zákona22/1997",
+      "source": "https://www.zakonyprolidi.cz/cs/1997-22",
+      "version": "Verze26,1.10.2025–31.12.2026",
+      "findings": [
+        "Baseline správná možnost uvádí ÚNMZ; aktuální zákon i listopadový originál uvádějí Českou agenturu pro standardizaci."
+      ],
+      "candidateStudyAnswer": "Česká agentura pro standardizaci",
+      "evidenceRefs": [
+        "turn848965827view1"
+      ]
+    },
+    {
+      "id": "I41",
+      "status": "requires-study-correction",
+      "checked": "Limited question/answer legal statement only; not distractors, cards, lectures or final test.",
+      "locator": "§4 odst.1 písm.a)–c),odst.2 písm.a) NV193/2022",
+      "source": "https://www.zakonyprolidi.cz/cs/2022-193",
+      "version": "Verze2,od1.7.2024",
+      "findings": [
+        "Změnit inkluzivní od3200/od5000 na přesahující3200/přesahující5000. Motorický jeřáb přesně3200kg podle §4 odst.2 písm.a) patří doII.třídy. Ostatní zákonné typy I.třídy zachovat."
+      ],
+      "candidateStudyAnswer": "Jeřáby a zdvihadla včetně kladkostrojů s motorickým pohonem o nosnosti přesahující3200kg nebo ručním pohonem přesahující5000kg; dále typy podle §4 odst.1 písm.b) a c).",
+      "evidenceRefs": [
+        "turn110167642view4"
+      ]
+    },
+    {
+      "id": "J10",
+      "status": "requires-study-qualification",
+      "checked": "Limited question/answer legal statement only; not distractors, cards, lectures or final test.",
+      "locator": "§5 odst.2 vyhlášky23/2008",
+      "source": "https://www.zakonyprolidi.cz/cs/2008-23",
+      "version": "Verze4,od1.1.2026",
+      "findings": [
+        "Doplnit druhou větu: konstrukce posledního nadzemního podlaží a požárního úseku bez požárního rizika se posuzuje podle příslušných ČSN. Zákonná výjimka potvrzena; konkrétní normové hodnoty zde neověřeny."
+      ],
+      "candidateStudyAnswer": "Základ je nejméně30minut, pokud norma nepožaduje více; zvláštní pravidlo pro poslední nadzemní podlaží a úsek bez požárního rizika odkazuje na ČSN.",
+      "evidenceRefs": [
+        "turn785791018view1"
+      ]
+    },
+    {
+      "id": "I29",
+      "status": "requires-study-correction",
+      "checked": "Limited question/answer legal statement only; not distractors, cards, lectures or final test.",
+      "locator": "§12 odst.1–2 NV361/2007",
+      "source": "https://www.zakonyprolidi.cz/cs/2007-361",
+      "version": "Verze21,od1.9.2026",
+      "findings": [
+        "Samotná1/3NPK neuvádí zákonnou alternativu PEL. Zachovat výjimečný kontext mimořádné události a nedostatečných technických opatření."
+      ],
+      "candidateStudyAnswer": "Snížení expozice nejvýše na přípustný expoziční limit, nebo u chemické látky či směsi na třetinu nejvyšší přípustné koncentrace.",
+      "evidenceRefs": [
+        "turn988465262view0"
+      ]
+    }
+  ],
+  "normBlockers": [
+    {
+      "id": "J1",
+      "sourceCitation": "čl. 3.1 ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty",
+      "edition": "NOT_AVAILABLE: zdroj ČKAIT neuvádí rok edice ani aplikované změny; nepřiřazovat odhadem aktuální edici k původnímu číslu článku.",
+      "status": "blocked",
+      "releaseConditions": [
+        "Získat oprávněný přístup k úplnému znění příslušné ČSN.",
+        "Identifikovat edici a všechny použitelné změny pro otázku i datum revize.",
+        "Ověřit citovaný článek a související podmínky/výjimky v této edici.",
+        "Nezávisle zkontrolovat všechny distractory, kartu, blok a kontrolní/závěrečnou otázku."
+      ]
+    },
+    {
+      "id": "J2",
+      "sourceCitation": "čl. 3.2.1 ČSN 73 0810 Požární bezpečnost staveb - společná ustanovení",
+      "edition": "NOT_AVAILABLE: zdroj ČKAIT neuvádí rok edice ani aplikované změny; nepřiřazovat odhadem aktuální edici k původnímu číslu článku.",
+      "status": "blocked",
+      "releaseConditions": [
+        "Získat oprávněný přístup k úplnému znění příslušné ČSN.",
+        "Identifikovat edici a všechny použitelné změny pro otázku i datum revize.",
+        "Ověřit citovaný článek a související podmínky/výjimky v této edici.",
+        "Nezávisle zkontrolovat všechny distractory, kartu, blok a kontrolní/závěrečnou otázku."
+      ]
+    },
+    {
+      "id": "J3",
+      "sourceCitation": "čl. 7.1 ČSN 73 0802 - Požární bezpečnost staveb - nevýrobní objekty",
+      "edition": "NOT_AVAILABLE: zdroj ČKAIT neuvádí rok edice ani aplikované změny; nepřiřazovat odhadem aktuální edici k původnímu číslu článku.",
+      "status": "blocked",
+      "releaseConditions": [
+        "Získat oprávněný přístup k úplnému znění příslušné ČSN.",
+        "Identifikovat edici a všechny použitelné změny pro otázku i datum revize.",
+        "Ověřit citovaný článek a související podmínky/výjimky v této edici.",
+        "Nezávisle zkontrolovat všechny distractory, kartu, blok a kontrolní/závěrečnou otázku."
+      ]
+    },
+    {
+      "id": "J4",
+      "sourceCitation": "čl. 9.11.2 ČSN 73 0802 Požární bezpečnost staveb - nevýrobní objekty",
+      "edition": "NOT_AVAILABLE: zdroj ČKAIT neuvádí rok edice ani aplikované změny; nepřiřazovat odhadem aktuální edici k původnímu číslu článku.",
+      "status": "blocked",
+      "releaseConditions": [
+        "Získat oprávněný přístup k úplnému znění příslušné ČSN.",
+        "Identifikovat edici a všechny použitelné změny pro otázku i datum revize.",
+        "Ověřit citovaný článek a související podmínky/výjimky v této edici.",
+        "Nezávisle zkontrolovat všechny distractory, kartu, blok a kontrolní/závěrečnou otázku."
+      ]
+    },
+    {
+      "id": "J6",
+      "sourceCitation": "čl. 3.1 ČSN 73 0831 Požární bezpečnost staveb - shromažďovací prostory",
+      "edition": "NOT_AVAILABLE: zdroj ČKAIT neuvádí rok edice ani aplikované změny; nepřiřazovat odhadem aktuální edici k původnímu číslu článku.",
+      "status": "blocked",
+      "releaseConditions": [
+        "Získat oprávněný přístup k úplnému znění příslušné ČSN.",
+        "Identifikovat edici a všechny použitelné změny pro otázku i datum revize.",
+        "Ověřit citovaný článek a související podmínky/výjimky v této edici.",
+        "Nezávisle zkontrolovat všechny distractory, kartu, blok a kontrolní/závěrečnou otázku."
+      ]
+    },
+    {
+      "id": "J8",
+      "sourceCitation": "čl. 3.22 ČSN 73 0802 Požární bezpečnost staveb - nevýrobní objekty",
+      "edition": "NOT_AVAILABLE: zdroj ČKAIT neuvádí rok edice ani aplikované změny; nepřiřazovat odhadem aktuální edici k původnímu číslu článku.",
+      "status": "blocked",
+      "releaseConditions": [
+        "Získat oprávněný přístup k úplnému znění příslušné ČSN.",
+        "Identifikovat edici a všechny použitelné změny pro otázku i datum revize.",
+        "Ověřit citovaný článek a související podmínky/výjimky v této edici.",
+        "Nezávisle zkontrolovat všechny distractory, kartu, blok a kontrolní/závěrečnou otázku."
+      ]
+    },
+    {
+      "id": "J37",
+      "sourceCitation": "čl. 9.1.1 ČSN 73 0802 - Požární bezpečnost staveb - nevýrobní objekty",
+      "edition": "NOT_AVAILABLE: zdroj ČKAIT neuvádí rok edice ani aplikované změny; nepřiřazovat odhadem aktuální edici k původnímu číslu článku.",
+      "status": "blocked",
+      "releaseConditions": [
+        "Získat oprávněný přístup k úplnému znění příslušné ČSN.",
+        "Identifikovat edici a všechny použitelné změny pro otázku i datum revize.",
+        "Ověřit citovaný článek a související podmínky/výjimky v této edici.",
+        "Nezávisle zkontrolovat všechny distractory, kartu, blok a kontrolní/závěrečnou otázku."
+      ]
+    },
+    {
+      "id": "J38",
+      "sourceCitation": "čl. 3.24 ČSN 73 0802 - Požární bezpečnost staveb - nevýrobní objekty",
+      "edition": "NOT_AVAILABLE: zdroj ČKAIT neuvádí rok edice ani aplikované změny; nepřiřazovat odhadem aktuální edici k původnímu číslu článku.",
+      "status": "blocked",
+      "releaseConditions": [
+        "Získat oprávněný přístup k úplnému znění příslušné ČSN.",
+        "Identifikovat edici a všechny použitelné změny pro otázku i datum revize.",
+        "Ověřit citovaný článek a související podmínky/výjimky v této edici.",
+        "Nezávisle zkontrolovat všechny distractory, kartu, blok a kontrolní/závěrečnou otázku."
+      ]
+    },
+    {
+      "id": "J39",
+      "sourceCitation": "čl. 9.4.1 ČSN 73 0802 - Požární bezpečnost staveb - nevýrobní objekty",
+      "edition": "NOT_AVAILABLE: zdroj ČKAIT neuvádí rok edice ani aplikované změny; nepřiřazovat odhadem aktuální edici k původnímu číslu článku.",
+      "status": "blocked",
+      "releaseConditions": [
+        "Získat oprávněný přístup k úplnému znění příslušné ČSN.",
+        "Identifikovat edici a všechny použitelné změny pro otázku i datum revize.",
+        "Ověřit citovaný článek a související podmínky/výjimky v této edici.",
+        "Nezávisle zkontrolovat všechny distractory, kartu, blok a kontrolní/závěrečnou otázku."
+      ]
+    }
+  ],
+  "otherHistoricalBlocker": {
+    "id": "H33",
+    "status": "blocked-web-not-rechecked",
+    "source": "Informace: https://www.nlfnorm.cz/normy/70/prehled-harmonizovanych-noremk-cpr -",
+    "reason": "Původní web nlfnorm nedostupný při včerejší kontrole. Dnes nekontrolováno."
+  },
+  "historicalBlockedChapters": [
+    "H4",
+    "J1",
+    "J2"
+  ],
+  "remainingLimitations": [
+    "Původní úplný seznam18oprav a jeho evidence nedochován.",
+    "Žádná otázka nemá tímto dokončený current fullpass.",
+    "Chybí rekonstrukce dalších kapitol, kontrolních otázek a distractorů.",
+    "Nové právní změny2027 nebyly systematicky revidovány.",
+    "Nepokračovat širokou kontrolou placených ČSN; čeká se na autorizovaný úplný text s edicí."
+  ]
+}

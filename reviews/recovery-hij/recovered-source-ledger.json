@@ -1,0 +1,3993 @@
+{
+  "schema": 1,
+  "date": "2026-12-04",
+  "status": "recovered-source-inventory-not-restored-legal-review",
+  "provenance": {
+    "preservedExact": [
+      "officialPayload is copied byte-for-byte as parsed values from the available canonical608 JSON",
+      "baselinePayload/baselineReviewed are copied from available v47 files"
+    ],
+    "reconstructed": [
+      "Only the prose recovery notes and remembered correction checklist were reconstructed from agent conversation summary.",
+      "Original patch-h-i-j.cjs, original per-ID h-i-j-review.json and exact full 18-patch list are unavailable in this environment."
+    ],
+    "notClaimed": [
+      "No legal acceptance carried over",
+      "No original distractors or source-note strings reconstructed as exact",
+      "No runtime patch applied"
+    ]
+  },
+  "inputs": {
+    "reviews/official-ps-2026-11-25.json": {
+      "sha256": "40ea1e3b3d76f3ee8d4173920da173015815d210fa144dda46aca99cb15d2a75"
+    },
+    "questions.json": {
+      "sha256": "1b77059ea303f4a6649454dd9a5083917e63a70f626ac7d9e8dd0d9d755ae853"
+    },
+    "reviewed-questions.json": {
+      "sha256": "6def0962142a35b64f2a7ce4ac5934062af0154275b50397d9e2463a411491b3"
+    }
+  },
+  "counts": {
+    "officialHIJ": 141,
+    "baselineHIJ": 135
+  },
+  "requestedNewQuestions": [
+    {
+      "id": "H47",
+      "officialPayload": {
+        "id": "H47",
+        "q": "Co je nařízení Evropského parlamentu a Rady (EU) č. 2024/3110, kterým se stanoví harmonizovaná pravidla pro uvádění stavebních výrobků na trh a zrušuje nařízení (EU) č. 305/2011 (CPR-2024)",
+        "a": "nové evropské nařízení pro uvádění a dodávání stavebních výrobků na trh",
+        "src": "nařízení Evropského parlamentu a Rady (EU) č. 2024/3110, článek 1",
+        "topic": "H"
+      },
+      "baselinePayload": null,
+      "baselineReviewed": null,
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H48",
+      "officialPayload": {
+        "id": "H48",
+        "q": "Jak dlouhé je přechodné období mezi starým nařízením CPR-2011 a novým nařízením CPR-2024",
+        "a": "oba předpisy platí souběžně do roku 2039",
+        "src": "nařízení Evropského parlamentu a Rady (EU) č. 2024/3110, článek 94",
+        "topic": "H"
+      },
+      "baselinePayload": null,
+      "baselineReviewed": null,
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H49",
+      "officialPayload": {
+        "id": "H49",
+        "q": "Jak bude probíhat přechodné období mezi starým nařízením CPR-2011 a novým nařízením CPR-2024",
+        "a": "stavební výrobky budou přecházet pod CPR-2024 postupně tak, jak budou vznikat harmonizované normy vytvořené podle nových normalizačních požadavků",
+        "src": "nařízení Evropského parlamentu a Rady (EU) č. 2024/3110, článek 95 bod 3",
+        "topic": "H"
+      },
+      "baselinePayload": null,
+      "baselineReviewed": null,
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I4",
+      "officialPayload": {
+        "id": "I4",
+        "q": "Zaměstnavatel ohlásí závažný nebo smrtelný pracovní úraz bez zbytečného odkladu příslušnému oblastnímu inspektorátu práce nebo příslušnému obvodnímu báňskému úřadu",
+        "a": "prostřednictvím portálu Státního úřadu inspekce práce vedeného podle zákona o inspekci práce",
+        "src": "§ 4 a § 5 nařízení vlády č. 322/2025 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": null,
+      "baselineReviewed": null,
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I42",
+      "officialPayload": {
+        "id": "I42",
+        "q": "Zaměstnavatel, osoba samostatně výdělečně činná a spolupracující člen rodinného závodu podle § 12 písm. a) až c) zákona č. 309/2006 Sb. jsou povinni ohlásit příslušnému orgánu ochrany veřejného zdraví, že budou poprvé používány takové práce, při nichž jsou nebo mohou být zaměstnanci exponováni azbestu, nejde-li o práci s ojedinělou a krátkodobou expozicí azbestu",
+        "a": "nejméně 30 dnů před zahájením práce a dále vždy, když dojde ke změně pracovních podmínek, které pravděpodobně budou mít za následek zvýšení expozice azbestového prachu nebo prachu z materiálů, které azbest obsahují; náležitosti hlášení stanoví prováděcí právní předpis",
+        "src": "§ 41 zákona č. 258/2000 Sb., ve znění pozdějších předpisů",
+        "topic": "I"
+      },
+      "baselinePayload": null,
+      "baselineReviewed": null,
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J2",
+      "officialPayload": {
+        "id": "J2",
+        "q": "Konstrukční části (dílce, prvky) se podle ČSN 73 0810 - Požární bezpečnost staveb - společná ustanovení třídí v závislosti na teple uvolňovaném z těchto částí při požáru, vlivu na stabilitu a únosnost konstrukčních částí na druhy",
+        "a": "DP1, DP2 a DP3",
+        "src": "čl. 3.2.1 ČSN 73 0810 Požární bezpečnost staveb - společná ustanovení",
+        "topic": "J"
+      },
+      "baselinePayload": null,
+      "baselineReviewed": null,
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": true
+    }
+  ],
+  "entries": [
+    {
+      "id": "H1",
+      "officialPayload": {
+        "id": "H1",
+        "q": "Platné české technické normy",
+        "a": "musí být v souladu s právními předpisy",
+        "src": "§ 6 písm. b) zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H1",
+        "q": "Platné české technické normy",
+        "a": "musí být v souladu s právními předpisy",
+        "src": "§ 6 písm. b) zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "musí být v souladu s právními předpisy",
+          "mohou libovolně odporovat zákonům",
+          "nahrazují veškeré právní předpisy",
+          "jsou nadřazené zákonům"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H2",
+      "officialPayload": {
+        "id": "H2",
+        "q": "Česká technická norma",
+        "a": "je dokument schválený Úřadem pro technickou normalizaci, metrologii a státní zkušebnictví (ÚNMZ), označený ČSN a oznámený ve Věstníku ÚNMZ",
+        "src": "§ 4 odst. 1 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H2",
+        "q": "Česká technická norma",
+        "a": "je dokument schválený Úřadem pro technickou normalizaci, metrologii a státní zkušebnictví (ÚNMZ), označený ČSN a oznámený ve Věstníku ÚNMZ",
+        "src": "§ 4 odst. 1 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "je dokument schválený Úřadem pro technickou normalizaci, metrologii a státní zkušebnictví (ÚNMZ), označený ČSN a oznámený ve Věstníku ÚNMZ",
+          "každý technický katalog výrobce",
+          "každá evropská norma bez převzetí či oznámení",
+          "libovolný návod k použití"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H3",
+      "officialPayload": {
+        "id": "H3",
+        "q": "Česká technická norma",
+        "a": "není obecně závazná",
+        "src": "§ 4 odst. 1 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H3",
+        "q": "Česká technická norma",
+        "a": "není obecně závazná",
+        "src": "§ 4 odst. 1 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "není obecně závazná",
+          "je vždy obecně závazná jako zákon",
+          "má právní sílu ústavního zákona",
+          "je vždy závazná pro všechny bez ohledu na právní vztah"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H4",
+      "officialPayload": {
+        "id": "H4",
+        "q": "Určená česká technická norma je norma",
+        "a": "oznámená ve Věstníku Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví (ÚNMZ) k příslušnému nařízení vlády",
+        "src": "§ 4a odst. 1 a 2 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H4",
+        "q": "Určená česká technická norma je norma",
+        "a": "oznámená ve Věstníku Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví (ÚNMZ) k příslušnému nařízení vlády",
+        "src": "§ 4a odst. 1 a 2 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "oznámená ve Věstníku Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví (ÚNMZ) k příslušnému nařízení vlády",
+          "vydaná pouze výrobcem konkrétního výrobku",
+          "zveřejněná výhradně na webu stavební firmy",
+          "určená výhradně dohodou mezi zhotovitelem a investorem"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H5",
+      "officialPayload": {
+        "id": "H5",
+        "q": "Harmonizovaná česká technická norma je norma,",
+        "a": "která plně přejímá požadavky harmonizované evropské normy",
+        "src": "§ 4a odst. 1 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H5",
+        "q": "Harmonizovaná česká technická norma je norma,",
+        "a": "která plně přejímá požadavky harmonizované evropské normy",
+        "src": "§ 4a odst. 1 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "která plně přejímá požadavky harmonizované evropské normy",
+          "která přejímá pouze náhodnou část evropské normy",
+          "která je vydaná výhradně výrobcem",
+          "která nemá žádnou vazbu na harmonizované evropské normy"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H6",
+      "officialPayload": {
+        "id": "H6",
+        "q": "Soustavu českých technických norem tvoří",
+        "a": "původní české technické normy, evropské či mezinárodní normy přejaté překladem nebo přejaté v původním jazyce nebo přejaté schválením k přímému používání",
+        "src": "§ 4 odst. 2 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H6",
+        "q": "Soustavu českých technických norem tvoří",
+        "a": "původní české technické normy, evropské či mezinárodní normy přejaté překladem nebo přejaté v původním jazyce nebo přejaté schválením k přímému používání",
+        "src": "§ 4 odst. 2 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "původní české technické normy, evropské či mezinárodní normy přejaté překladem nebo přejaté v původním jazyce nebo přejaté schválením k přímému používání",
+          "pouze původní české normy",
+          "výhradně normy vydané ve Spojených státech",
+          "všechny zahraniční normy bez jakéhokoli převzetí"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H7",
+      "officialPayload": {
+        "id": "H7",
+        "q": "Sponzorovaný přístup k českým technickým normám (ČSN) a jiným technickým dokumentům",
+        "a": "je bezplatný přístup k ČSN nebo jiným technickým dokumentům, které jsou závazné pro účely uvedené ve zvláštním právním předpisu",
+        "src": "§ 6c odst. 1 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H7",
+        "q": "Sponzorovaný přístup k českým technickým normám (ČSN) a jiným technickým dokumentům",
+        "a": "je bezplatný přístup k ČSN nebo jiným technickým dokumentům, které jsou závazné pro účely uvedené ve zvláštním právním předpisu",
+        "src": "§ 6c odst. 1 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "je bezplatný přístup k ČSN nebo jiným technickým dokumentům, které jsou závazné pro účely uvedené ve zvláštním právním předpisu",
+          "je vždy placeným přístupem bez ohledu na právní závaznost",
+          "je bezplatným přístupem ke všem světovým normám",
+          "je výhradně soukromou licencí pro výrobce"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H8",
+      "officialPayload": {
+        "id": "H8",
+        "q": "Tvorbu, vydávání a distribuci českých technických norem a datového standardu stavby podle zákona č. 330/2025 Sb., jejich změny a zrušení zaručuje",
+        "a": "stát",
+        "src": "§ 5 odst. 1 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H8",
+        "q": "Tvorbu, vydávání a distribuci českých technických norem, jejich změny a zrušení zaručuje",
+        "a": "stát",
+        "src": "§ 5 odst. 1 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "stát",
+          "výhradně jednotlivý stavební podnikatel",
+          "výhradně ČKAIT",
+          "výhradně obecní stavební úřad"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H9",
+      "officialPayload": {
+        "id": "H9",
+        "q": "Úkoly národního normalizačního orgánu pro tvorbu, vydávání, distribuci českých technických norem prostřednictvím sponzorovaného přístupu a tvorbu, správu, rozvoj a zveřejnění datového standardu stavby podle zákona č. 330/2025 Sb. zajišťuje",
+        "a": "Česká agentura pro standardizaci",
+        "src": "§ 5 odst. 2 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H9",
+        "q": "Národním normalizačním orgánem, který zabezpečuje tvorbu, vydávání a distribuci českých technických norem, jejich změny a zrušení je",
+        "a": "Úřad pro technickou normalizaci, metrologii a státní zkušebnictví",
+        "src": "§ 5 odst. 1 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "Úřad pro technickou normalizaci, metrologii a státní zkušebnictví",
+          "Česká obchodní inspekce",
+          "Český statistický úřad",
+          "Ministerstvo financí"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H10",
+      "officialPayload": {
+        "id": "H10",
+        "q": "Česká agentura pro standardizaci je",
+        "a": "státní příspěvková organizace podřízená Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví",
+        "src": "§ 5 odst. 3 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H10",
+        "q": "Česká agentura pro standardizaci je",
+        "a": "příspěvková organizace podřízená Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví, která zajišťuje tvorbu, vydávání a distribuci českých technických norem",
+        "src": "§ 5 odst. 2 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "příspěvková organizace podřízená Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví, která zajišťuje tvorbu, vydávání a distribuci českých technických norem",
+          "soukromý výrobce stavebních materiálů",
+          "orgán vydávající stavební povolení",
+          "profesní komora autorizující stavbyvedoucí"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H11",
+      "officialPayload": {
+        "id": "H11",
+        "q": "Výrobky pro stavby, které mají rozhodující význam pro výslednou kvalitu stavby a představují zvýšenou míru ohrožení oprávněných zájmů, jsou stanoveny a posuzovány podle jiných právních předpisů:",
+        "a": "zákona č. 22/1997 Sb., o technických požadavcích na výrobky, nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky, nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS",
+        "src": "§ 153 stavebního zákona",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H11",
+        "q": "Výrobky pro stavby, které mají rozhodující význam pro výslednou kvalitu stavby a představují zvýšenou míru ohrožení oprávněných zájmů, jsou stanoveny a posuzovány podle jiných právních předpisů:",
+        "a": "zákona č. 22/1997 Sb., o technických požadavcích na výrobky, nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky, nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS",
+        "src": "§ 153 stavebního zákona",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "zákona č. 22/1997 Sb., o technických požadavcích na výrobky, nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky, nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS",
+          "výhradně občanského zákoníku",
+          "pouze katastrálního zákona",
+          "výhradně zákona o zadávání veřejných zakázek"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H12",
+      "officialPayload": {
+        "id": "H12",
+        "q": "Stanovený výrobek podle zákona o technických požadavcích na výrobky je výrobek, který",
+        "a": "představuje zvýšenou míru ohrožení oprávněného zájmu, je stanoven příslušným nařízením vlády a musí být u něj posouzena shoda",
+        "src": "§ 12 odst. 1 písm. a) zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H12",
+        "q": "Stanovený výrobek podle zákona o technických požadavcích na výrobky je výrobek, který",
+        "a": "představuje zvýšenou míru ohrožení oprávněného zájmu, je stanoven příslušným nařízením vlády a musí být u něj posouzena shoda",
+        "src": "§ 12 odst. 1 písm. a) zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "představuje zvýšenou míru ohrožení oprávněného zájmu, je stanoven příslušným nařízením vlády a musí být u něj posouzena shoda",
+          "je každý výrobek bez ohledu na vymezení předpisem",
+          "není nikdy nutné posoudit z hlediska shody",
+          "je stanoven výhradně ceníkem výrobce"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H13",
+      "officialPayload": {
+        "id": "H13",
+        "q": "Seznam stanovených stavebních výrobků s vyznačením postupů posuzování shody obsahuje",
+        "a": "příloha č. 2 nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky",
+        "src": "příloha č. 2 nařízení vlády č. 163/2002 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H13",
+        "q": "Seznam stanovených stavebních výrobků s vyznačením postupů posuzování shody obsahuje",
+        "a": "příloha č. 2 nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky",
+        "src": "příloha č. 2 nařízení vlády č. 163/2002 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "příloha č. 2 nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky",
+          "příloha č. 1 občanského zákoníku",
+          "příloha č. 3 stavebního zákona",
+          "příloha č. 1 katastrálního zákona"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H14",
+      "officialPayload": {
+        "id": "H14",
+        "q": "Stanovený stavební výrobek",
+        "a": "je určený pro trvalé zabudování do stavby, vyjmutím nebo výměnou výrobku se trvale mění vlastnosti stavby, přičemž vyjmutí nebo výměna výrobku je stavební i montážní činností",
+        "src": "§ 1 odst. 1 písm. a), c) nařízení vlády č. 163/2002 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H14",
+        "q": "Stanovený stavební výrobek",
+        "a": "je určený pro trvalé zabudování do stavby, vyjmutím nebo výměnou výrobku se trvale mění vlastnosti stavby, přičemž vyjmutí nebo výměna výrobku je stavební i montážní činností",
+        "src": "§ 1 odst. 1 písm. a), c) nařízení vlády č. 163/2002 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "je určený pro trvalé zabudování do stavby, vyjmutím nebo výměnou výrobku se trvale mění vlastnosti stavby, přičemž vyjmutí nebo výměna výrobku je stavební i montážní činností",
+          "je určen výhradně k dočasnému uložení na staveništi",
+          "je každá movitá věc bez souvislosti s vlastnostmi stavby",
+          "je výrobek, jehož výměna nikdy nemění vlastnosti stavby"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H15",
+      "officialPayload": {
+        "id": "H15",
+        "q": "Postupy posuzování shody pro vybrané stavební výrobky se rozumí",
+        "a": "certifikace, posouzení systému řízení výroby, ověření shody, posouzení shody výrobcem",
+        "src": "§ 5 až 8 nařízení vlády č. 163/2002 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H15",
+        "q": "Postupy posuzování shody pro vybrané stavební výrobky se rozumí",
+        "a": "certifikace, posouzení systému řízení výroby, ověření shody, posouzení shody výrobcem",
+        "src": "§ 5 až 8 nařízení vlády č. 163/2002 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "certifikace, posouzení systému řízení výroby, ověření shody, posouzení shody výrobcem",
+          "pouze stanovení prodejní ceny",
+          "výhradně registrace stavby v katastru",
+          "pouze převzetí výrobku stavebníkem bez technického posouzení"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H16",
+      "officialPayload": {
+        "id": "H16",
+        "q": "Autorizací podle zákona č. 22/1997 Sb., o technických požadavcích na výrobky, se rozumí",
+        "a": "pověření právnické osoby k činnostem při posuzování shody výrobků, včetně posuzování činností souvisejících s jejich výrobou, popř. s jejich opakovaným použitím (autorizovaná osoba)",
+        "src": "§ 11 odst. 1 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H16",
+        "q": "Autorizací podle zákona č. 22/1997 Sb., o technických požadavcích na výrobky, se rozumí",
+        "a": "pověření právnické osoby k činnostem při posuzování shody výrobků, včetně posuzování činností souvisejících s jejich výrobou, popř. s jejich opakovaným použitím (autorizovaná osoba)",
+        "src": "§ 11 odst. 1 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "pověření právnické osoby k činnostem při posuzování shody výrobků, včetně posuzování činností souvisejících s jejich výrobou, popř. s jejich opakovaným použitím (autorizovaná osoba)",
+          "udělení oprávnění fyzické osobě k vedení staveb podle autorizačního zákona",
+          "vydání stavebního povolení",
+          "povolení provozovny výrobce"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H17",
+      "officialPayload": {
+        "id": "H17",
+        "q": "Certifikace podle zákona o technických požadavcích na výrobky je",
+        "a": "činnost autorizované nebo akreditované osoby, při níž se vydáním certifikátu osvědčí, že příslušný výrobek nebo činnosti související s jeho výrobou, popř. s jeho opakovaným použitím, jsou v souladu s technickými požadavky v tomto certifikátu uvedenými",
+        "src": "§ 10 odst. 1 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H17",
+        "q": "Certifikace podle zákona o technických požadavcích na výrobky je",
+        "a": "činnost autorizované nebo akreditované osoby, při níž se vydáním certifikátu osvědčí, že příslušný výrobek nebo činnosti související s jeho výrobou, popř. s jeho opakovaným použitím, jsou v souladu s technickými požadavky v tomto certifikátu uvedenými",
+        "src": "§ 10 odst. 1 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "činnost autorizované nebo akreditované osoby, při níž se vydáním certifikátu osvědčí, že příslušný výrobek nebo činnosti související s jeho výrobou, popř. s jeho opakovaným použitím, jsou v souladu s technickými požadavky v tomto certifikátu uvedenými",
+          "činnost kupujícího spočívající ve stanovení kupní ceny",
+          "každé ústní prohlášení prodejce bez posouzení",
+          "pouhé označení výrobku názvem bez certifikátu"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H18",
+      "officialPayload": {
+        "id": "H18",
+        "q": "Autorizovaná osoba podle zákona č. 22/1997 Sb., o technických požadavcích na výrobky,",
+        "a": "je právnická osoba, která zajišťuje činnosti v rozsahu vymezeném v rozhodnutí o autorizaci",
+        "src": "§ 11a odst. 1 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H18",
+        "q": "Autorizovaná osoba podle zákona č. 22/1997 Sb., o technických požadavcích na výrobky,",
+        "a": "je právnická osoba, která zajišťuje činnosti v rozsahu vymezeném v rozhodnutí o autorizaci",
+        "src": "§ 11a odst. 1 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "je právnická osoba, která zajišťuje činnosti v rozsahu vymezeném v rozhodnutí o autorizaci",
+          "je každý autorizovaný stavbyvedoucí bez dalšího oprávnění",
+          "je libovolná fyzická osoba určená výrobcem",
+          "je každý vlastník stavby"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H19",
+      "officialPayload": {
+        "id": "H19",
+        "q": "Oznámeným subjektem je",
+        "a": "právnická osoba, která získala oprávnění provádět úkoly třetích stran v postupu posuzování a ověřování stálosti vlastností podle nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS a byla oznámena Evropské komisi a ostatním členským státům Evropské unie",
+        "src": "čl. 39 nařízení EP a Rady (EU) č. 305/2011, § 17 zákona č. 90/2016 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H19",
+        "q": "Oznámeným subjektem je",
+        "a": "právnická osoba, která získala oprávnění provádět úkoly třetích stran v postupu posuzování a ověřování stálosti vlastností podle nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS a byla oznámena Evropské komisi a ostatním členským státům Evropské unie",
+        "src": "čl. 39 nařízení EP a Rady (EU) č. 305/2011, § 17 zákona č. 90/2016 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "právnická osoba, která získala oprávnění provádět úkoly třetích stran v postupu posuzování a ověřování stálosti vlastností podle nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS a byla oznámena Evropské komisi a ostatním členským státům Evropské unie",
+          "každý distributor bez oznámení orgánům EU",
+          "každý autorizovaný technik ČKAIT bez zvláštního oprávnění",
+          "libovolný výrobce bez oprávnění k úkolům třetích stran"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H20",
+      "officialPayload": {
+        "id": "H20",
+        "q": "Harmonizovanými technickými specifikacemi jsou",
+        "a": "harmonizované normy a evropské dokumenty pro posuzování",
+        "src": "čl. 2 bod 10. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H20",
+        "q": "Harmonizovanými technickými specifikacemi jsou",
+        "a": "harmonizované normy a evropské dokumenty pro posuzování",
+        "src": "čl. 2 bod 10. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "harmonizované normy a evropské dokumenty pro posuzování",
+          "výhradně soukromé technické listy výrobce",
+          "pouze územní plány",
+          "výhradně normy, které nejsou harmonizované, bez evropských dokumentů"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H21",
+      "officialPayload": {
+        "id": "H21",
+        "q": "Pojmem základní charakteristiky stavebního výrobku se rozumí",
+        "a": "charakteristiky (např. pevnost v tlaku, mrazuvzdornost, neprůzvučnost, vodotěsnost), které se vztahují k základním požadavkům na stavby",
+        "src": "čl. 2 bod 4. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H21",
+        "q": "Pojmem základní charakteristiky stavebního výrobku se rozumí",
+        "a": "charakteristiky (např. pevnost v tlaku, mrazuvzdornost, neprůzvučnost, vodotěsnost), které se vztahují k základním požadavkům na stavby",
+        "src": "čl. 2 bod 4. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "charakteristiky (např. pevnost v tlaku, mrazuvzdornost, neprůzvučnost, vodotěsnost), které se vztahují k základním požadavkům na stavby",
+          "pouze cena výrobku a jeho obchodní název",
+          "výhradně stáří výrobní linky",
+          "pouze adresa dodavatele"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H22",
+      "officialPayload": {
+        "id": "H22",
+        "q": "Nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS stanoví",
+        "a": "podmínky pro uvádění a dodávání stavebních výrobků na trh Evropské unie a stanoví pravidla pro používání označení CE u těchto výrobků",
+        "src": "čl. 1 nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H22",
+        "q": "Nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS stanoví",
+        "a": "podmínky pro uvádění a dodávání stavebních výrobků na trh Evropské unie a stanoví pravidla pro používání označení CE u těchto výrobků",
+        "src": "čl. 1 nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "podmínky pro uvádění a dodávání stavebních výrobků na trh Evropské unie a stanoví pravidla pro používání označení CE u těchto výrobků",
+          "podmínky zápisu vlastnictví v katastru",
+          "pravidla výlučně pro zadávání veřejných zakázek",
+          "podmínky udělování autorizace stavebním technikům"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H23",
+      "officialPayload": {
+        "id": "H23",
+        "q": "Pro právní předpis EU, jehož předmětem je stanovení pravidel pro uvádění a dodávání stavebních výrobků s označením CE na trh EU, je zákonem č. 22/1997 Sb., o technických požadavcích na výrobky, zaveden pojem „přímo použitelný předpis pro stavební výrobky“ a jedná se o",
+        "a": "nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS",
+        "src": "§ 1 odst. 3 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H23",
+        "q": "Pro právní předpis EU, jehož předmětem je stanovení pravidel pro uvádění a dodávání stavebních výrobků s označením CE na trh EU, je zákonem č. 22/1997 Sb., o technických požadavcích na výrobky, zaveden pojem „přímo použitelný předpis pro stavební výrobky“ a jedná se o",
+        "a": "nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS",
+        "src": "§ 1 odst. 3 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS",
+          "směrnici 2014/24/EU o zadávání veřejných zakázek",
+          "nařízení EU o ochraně osobních údajů",
+          "zákon č. 256/2013 Sb., o katastru nemovitostí"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H24",
+      "officialPayload": {
+        "id": "H24",
+        "q": "Prohlášení o vlastnostech",
+        "a": "uvádí vlastnosti stavebních výrobků ve vztahu k základním charakteristikám dotčených výrobků v souladu s příslušnými harmonizovanými technickými specifikacemi a opravňuje jejich označení CE",
+        "src": "čl. 6 bod 1. a čl. 8 bod 2. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H24",
+        "q": "Prohlášení o vlastnostech",
+        "a": "uvádí vlastnosti stavebních výrobků ve vztahu k základním charakteristikám dotčených výrobků v souladu s příslušnými harmonizovanými technickými specifikacemi a opravňuje jejich označení CE",
+        "src": "čl. 6 bod 1. a čl. 8 bod 2. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "uvádí vlastnosti stavebních výrobků ve vztahu k základním charakteristikám dotčených výrobků v souladu s příslušnými harmonizovanými technickými specifikacemi a opravňuje jejich označení CE",
+          "je pouze fakturou za dodávku výrobku",
+          "neobsahuje žádné informace o vlastnostech",
+          "nahrazuje stavební povolení"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H25",
+      "officialPayload": {
+        "id": "H25",
+        "q": "Nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky, se vztahuje na výrobky,",
+        "a": "pro které neexistují harmonizované technické specifikace a jsou stanoveny v příloze č. 2 tohoto nařízení vlády",
+        "src": "§ 1 odst. 3 nařízení vlády č. 163/2002 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H25",
+        "q": "Nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky, se vztahuje na výrobky,",
+        "a": "pro které neexistují harmonizované technické specifikace a jsou stanoveny v příloze č. 2 tohoto nařízení vlády",
+        "src": "§ 1 odst. 3 nařízení vlády č. 163/2002 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "pro které neexistují harmonizované technické specifikace a jsou stanoveny v příloze č. 2 tohoto nařízení vlády",
+          "výhradně na všechny výrobky označené CE podle harmonizované normy",
+          "na všechny výrobky bez ohledu na přílohu č. 2",
+          "pouze na výrobky vyrobené mimo EU"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H26",
+      "officialPayload": {
+        "id": "H26",
+        "q": "Prohlášení o shodě vypracovává výrobce nebo dovozce v rozsahu náležitostí",
+        "a": "stanovených v nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky",
+        "src": "§ 13 odst. 1 nařízení vlády č. 163/2002 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H26",
+        "q": "Prohlášení o shodě vypracovává výrobce nebo dovozce v rozsahu náležitostí",
+        "a": "stanovených v nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky",
+        "src": "§ 13 odst. 1 nařízení vlády č. 163/2002 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "stanovených v nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky",
+          "stanovených výhradně kupní smlouvou",
+          "stanovených v katastrálním zákoně",
+          "stanovených libovolně prodejcem"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H27",
+      "officialPayload": {
+        "id": "H27",
+        "q": "Výrobcem",
+        "a": "je osoba, která vyrábí nebo i jen navrhla výrobek, za který odpovídá podle zákona a který hodlá uvést na trh pod svým jménem",
+        "src": "§ 2 písm. d) zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H27",
+        "q": "Výrobcem",
+        "a": "je osoba, která vyrábí nebo i jen navrhla výrobek, za který odpovídá podle zákona a který hodlá uvést na trh pod svým jménem",
+        "src": "§ 2 písm. d) zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "je osoba, která vyrábí nebo i jen navrhla výrobek, za který odpovídá podle zákona a který hodlá uvést na trh pod svým jménem",
+          "je vždy poslední zákazník, který výrobek zakoupil",
+          "je výhradně celní úřad",
+          "je každý distributor bez ohledu na uvedení pod vlastním jménem"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H28",
+      "officialPayload": {
+        "id": "H28",
+        "q": "Dovozcem",
+        "a": "je osoba usazená v členském státě Evropské unie, která uvede na trh výrobek z jiného než členského státu Evropské unie",
+        "src": "§ 2 písm. e) zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H28",
+        "q": "Dovozcem",
+        "a": "je osoba usazená v členském státě Evropské unie, která uvede na trh výrobek z jiného než členského státu Evropské unie",
+        "src": "§ 2 písm. e) zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "je osoba usazená v členském státě Evropské unie, která uvede na trh výrobek z jiného než členského státu Evropské unie",
+          "je výhradně výrobce sídlící v zemi mimo EU",
+          "je osoba kupující výrobek v jiném členském státě EU bez dovozu ze třetí země",
+          "je každá osoba používající výrobek na stavbě"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H29",
+      "officialPayload": {
+        "id": "H29",
+        "q": "Distributorem",
+        "a": "je ten, kdo v dodavatelském řetězci dodává výrobky na trh",
+        "src": "§ 2 písm. g) zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H29",
+        "q": "Distributorem",
+        "a": "je ten, kdo v dodavatelském řetězci dodává výrobky na trh",
+        "src": "§ 2 písm. g) zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "je ten, kdo v dodavatelském řetězci dodává výrobky na trh",
+          "je výhradně orgán dozoru nad trhem",
+          "je osoba, která výrobek pouze používá pro vlastní potřebu",
+          "je každý stavebník, i když výrobky na trh nedodává"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H30",
+      "officialPayload": {
+        "id": "H30",
+        "q": "Uvedením výrobku na trh se rozumí",
+        "a": "první dodání výrobku na trh v rámci obchodní činnosti, kterým se rozumí předání za účelem jeho distribuce, používání nebo spotřeby na trhu Evropské unie",
+        "src": "§ 2 písm. b) zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H30",
+        "q": "Uvedením výrobku na trh se rozumí",
+        "a": "první dodání výrobku na trh v rámci obchodní činnosti, kterým se rozumí předání za účelem jeho distribuce, používání nebo spotřeby na trhu Evropské unie",
+        "src": "§ 2 písm. b) zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "první dodání výrobku na trh v rámci obchodní činnosti, kterým se rozumí předání za účelem jeho distribuce, používání nebo spotřeby na trhu Evropské unie",
+          "každé další předání výrobku po jeho prvním uvedení",
+          "pouze výroba prototypu bez dodání na trh",
+          "výhradně konečná likvidace výrobku"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H31",
+      "officialPayload": {
+        "id": "H31",
+        "q": "Prohlášení o vlastnostech podle nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS, může vypracovat pouze",
+        "a": "výrobce",
+        "src": "čl. 4 bod 1. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H31",
+        "q": "Prohlášení o vlastnostech podle nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS, může vypracovat pouze",
+        "a": "výrobce",
+        "src": "čl. 4 bod 1. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "výrobce",
+          "výhradně konečný zákazník",
+          "výhradně stavební úřad",
+          "výhradně projektant stavby"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H32",
+      "officialPayload": {
+        "id": "H32",
+        "q": "Výrobce vypracovává prohlášení o vlastnostech podle nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS, v případě, že",
+        "a": "se na stavební výrobek vztahuje harmonizovaná norma nebo je výrobek v souladu s evropským technickým posouzením (ETA), které pro něj bylo vydáno",
+        "src": "čl. 4 bod 1. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H32",
+        "q": "Výrobce vypracovává prohlášení o vlastnostech podle nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS, v případě, že",
+        "a": "se na stavební výrobek vztahuje harmonizovaná norma nebo je výrobek v souladu s evropským technickým posouzením (ETA), které pro něj bylo vydáno",
+        "src": "čl. 4 bod 1. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "se na stavební výrobek vztahuje harmonizovaná norma nebo je výrobek v souladu s evropským technickým posouzením (ETA), které pro něj bylo vydáno",
+          "vždy u každého výrobku bez ohledu na technické specifikace",
+          "pouze na žádost stavebního úřadu",
+          "výhradně u výrobků bez harmonizované normy a bez ETA"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H33",
+      "officialPayload": {
+        "id": "H33",
+        "q": "Nezávazný přehled harmonizovaných norem k nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS, je zveřejněn na webových stránkách",
+        "a": "Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví, informačním portálu pro stavební výrobky",
+        "src": "Informace: https://www.nlfnorm.cz/normy/70/prehled-harmonizovanych-noremk-cpr -",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H33",
+        "q": "Nezávazný přehled harmonizovaných norem k nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS, je zveřejněn na webových stránkách",
+        "a": "Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví, informačním portálu pro stavební výrobky",
+        "src": "Informace: https://www.nlfnorm.cz/normy/70/prehled-harmonizovanych-norem-kcpr",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví, informačním portálu pro stavební výrobky",
+          "Českého statistického úřadu",
+          "Ministerstva kultury",
+          "katastrálního úřadu"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H34",
+      "officialPayload": {
+        "id": "H34",
+        "q": "Je-li stavební výrobek s označením CE uváděn nebo dodáván na trh v České republice, musí být prohlášení o vlastnostech a pokyny a bezpečnostní informace k tomuto výrobku",
+        "a": "v českém jazyce",
+        "src": "§ 13c zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H34",
+        "q": "Je-li stavební výrobek s označením CE uváděn nebo dodáván na trh v České republice, musí být prohlášení o vlastnostech a pokyny a bezpečnostní informace k tomuto výrobku",
+        "a": "v českém jazyce",
+        "src": "§ 13c zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "v českém jazyce",
+          "výhradně v anglickém jazyce",
+          "výhradně v jazyce země výroby bez češtiny",
+          "v libovolném jazyce bez požadavku češtiny"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H35",
+      "officialPayload": {
+        "id": "H35",
+        "q": "Kopie prohlášení o vlastnostech stavebních výrobků, které jsou uváděny na trh se poskytne",
+        "a": "buď v tištěné podobě nebo elektronickými prostředky",
+        "src": "čl. 7 bod 1. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H35",
+        "q": "Kopie prohlášení o vlastnostech stavebních výrobků, které jsou uváděny na trh se poskytne",
+        "a": "buď v tištěné podobě nebo elektronickými prostředky",
+        "src": "čl. 7 bod 1. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "buď v tištěné podobě nebo elektronickými prostředky",
+          "výhradně ústně",
+          "výhradně v tištěné podobě bez možnosti elektronické formy",
+          "výhradně elektronicky bez možnosti tištěné podoby"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H36",
+      "officialPayload": {
+        "id": "H36",
+        "q": "Na požádání se příjemci stavebního výrobku poskytne prohlášení o vlastnostech",
+        "a": "v tištěné podobě",
+        "src": "čl. 7 bod 2. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H36",
+        "q": "Na požádání se příjemci stavebního výrobku poskytne prohlášení o vlastnostech",
+        "a": "v tištěné podobě",
+        "src": "čl. 7 bod 2. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "v tištěné podobě",
+          "pouze formou ústního sdělení",
+          "výhradně na fyzickém nosiči bez tištěné kopie",
+          "nikdy v tištěné podobě"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H37",
+      "officialPayload": {
+        "id": "H37",
+        "q": "Výrobci uchovávají technickou dokumentaci a prohlášení o vlastnostech od uvedení stavebního výrobku na trh",
+        "a": "po dobu 10 let",
+        "src": "čl. 11 bod 2. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H37",
+        "q": "Výrobci uchovávají technickou dokumentaci a prohlášení o vlastnostech od uvedení stavebního výrobku na trh",
+        "a": "po dobu 10 let",
+        "src": "čl. 11 bod 2. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "po dobu 10 let",
+          "po dobu 1 roku",
+          "po dobu 3 let",
+          "po dobu 5 let"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H38",
+      "officialPayload": {
+        "id": "H38",
+        "q": "Označení CE u stavebního výrobku musí být viditelně, čitelně a nesmazatelně připojeno",
+        "a": "k výrobku nebo k jeho štítku. Pokud to vzhledem k povaze výrobku není možné nebo odůvodněné, připojí se k obalu nebo k průvodní dokumentaci",
+        "src": "čl. 9 bod 1. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H38",
+        "q": "Označení CE u stavebního výrobku musí být viditelně, čitelně a nesmazatelně připojeno",
+        "a": "k výrobku nebo k jeho štítku. Pokud to vzhledem k povaze výrobku není možné nebo odůvodněné, připojí se k obalu nebo k průvodní dokumentaci",
+        "src": "čl. 9 bod 1. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "k výrobku nebo k jeho štítku. Pokud to vzhledem k povaze výrobku není možné nebo odůvodněné, připojí se k obalu nebo k průvodní dokumentaci",
+          "výhradně k faktuře, i když je označení výrobku možné",
+          "pouze na web výrobce bez průvodní dokumentace",
+          "výhradně na prodejní regál"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H39",
+      "officialPayload": {
+        "id": "H39",
+        "q": "Výjimky z povinnosti vypracovat prohlášení o vlastnostech ke stavebnímu výrobku, na který se vztahuje harmonizovaná norma, jsou uvedeny",
+        "a": "v článku 5 nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS",
+        "src": "čl. 5 nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H39",
+        "q": "Výjimky z povinnosti vypracovat prohlášení o vlastnostech ke stavebnímu výrobku, na který se vztahuje harmonizovaná norma, jsou uvedeny",
+        "a": "v článku 5 nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS",
+        "src": "čl. 5 nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "v článku 5 nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS",
+          "v článku 1 uvedeného nařízení",
+          "v článku 10 uvedeného nařízení",
+          "v katastrálním zákoně"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H40",
+      "officialPayload": {
+        "id": "H40",
+        "q": "Pokud není ke stavebnímu výrobku vypracováno prohlášení o vlastnostech podle nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS",
+        "a": "nesmí být ke stavebnímu výrobku připojeno označení CE",
+        "src": "čl. 8 bod 2. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H40",
+        "q": "Pokud není ke stavebnímu výrobku vypracováno prohlášení o vlastnostech podle nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS",
+        "a": "nesmí být ke stavebnímu výrobku připojeno označení CE",
+        "src": "čl. 8 bod 2. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "nesmí být ke stavebnímu výrobku připojeno označení CE",
+          "musí být označení CE připojeno vždy",
+          "označení CE se připojí pouze na základě kupní smlouvy",
+          "označení CE lze připojit libovolně bez prohlášení"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H41",
+      "officialPayload": {
+        "id": "H41",
+        "q": "Posouzení stavebního výrobku pro jeho uvedení na trh EU podle harmonizované normy je pro výrobce",
+        "a": "povinné",
+        "src": "čl. 4 bod 1. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H41",
+        "q": "Posouzení stavebního výrobku pro jeho uvedení na trh EU podle harmonizované normy je pro výrobce",
+        "a": "povinné",
+        "src": "čl. 4 bod 1. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "Ano.",
+          "Ne."
+        ],
+        "kind": "curated",
+        "q": "Je v režimu nařízení EU č. 305/2011 pro výrobce obecně povinné posouzení výrobku podle použitelné harmonizované normy, pokud se neuplatní zákonná výjimka?"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H42",
+      "officialPayload": {
+        "id": "H42",
+        "q": "Posouzení stavebního výrobku pro jeho uvedení na trh EU podle evropského dokumentu pro posuzování (EAD) je pro výrobce",
+        "a": "dobrovolné",
+        "src": "čl. 4 bod 1. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H42",
+        "q": "Posouzení stavebního výrobku pro jeho uvedení na trh EU podle evropského dokumentu pro posuzování (EAD) je pro výrobce",
+        "a": "dobrovolné",
+        "src": "čl. 4 bod 1. nařízení EP a Rady (EU) č. 305/2011",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "Ano.",
+          "Ne."
+        ],
+        "kind": "curated",
+        "q": "Je v režimu nařízení EU č. 305/2011 cesta k evropskému technickému posouzení (ETA) na základě evropského dokumentu pro posuzování (EAD) obecně dobrovolná?"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H43",
+      "officialPayload": {
+        "id": "H43",
+        "q": "Dozor nad tím, zda jsou stanovené stavební výrobky a stavební výrobky s označením CE uváděny a dodávány na trh v České republice v souladu se zákonem č. 22/1997 Sb., o technických požadavcích na výrobky a nařízením EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS, provádí",
+        "a": "Česká obchodní inspekce",
+        "src": "§ 18 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H43",
+        "q": "Dozor nad tím, zda jsou stanovené stavební výrobky a stavební výrobky s označením CE uváděny a dodávány na trh v České republice v souladu se zákonem č. 22/1997 Sb., o technických požadavcích na výrobky a nařízením EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS, provádí",
+        "a": "Česká obchodní inspekce",
+        "src": "§ 18 zákona č. 22/1997 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "Česká obchodní inspekce",
+          "Český statistický úřad",
+          "katastrální úřad",
+          "Česká komora autorizovaných inženýrů a techniků"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H44",
+      "officialPayload": {
+        "id": "H44",
+        "q": "Na základě posuzování shody vydá výrobce nebo dovozce prohlášení o shodě podle § 13 nařízení vlády č. 163/2002 Sb. a",
+        "a": "připojí českou značku shody CCZ k výrobku",
+        "src": "§ 2 odst. 3 nařízení vlády č. 163/2002 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H44",
+        "q": "Na základě posuzování shody vydá výrobce nebo dovozce prohlášení o shodě podle § 13 nařízení vlády č. 163/2002 Sb. a",
+        "a": "připojí českou značku shody CCZ k výrobku",
+        "src": "§ 2 odst. 3 nařízení vlády č. 163/2002 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "připojí českou značku shody CCZ k výrobku",
+          "připojí vždy označení CE bez harmonizovaného postupu",
+          "připojí pouze vlastní obchodní značku bez CCZ",
+          "nepřipojí nikdy žádnou značku shody"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H45",
+      "officialPayload": {
+        "id": "H45",
+        "q": "Výrobce nebo dovozce označení českou značkou shody CCZ nemusí připojit v případě",
+        "a": "posouzení shody při kusové výrobě podle § 9",
+        "src": "§ 2 odst. 3 nařízení vlády č. 163/2002 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H45",
+        "q": "Výrobce nebo dovozce označení českou značkou shody CCZ nemusí připojit v případě",
+        "a": "posouzení shody při kusové výrobě podle § 9",
+        "src": "§ 2 odst. 3 nařízení vlády č. 163/2002 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "posouzení shody při kusové výrobě podle § 9",
+          "výhradně při sériové výrobě bez ohledu na postup posouzení",
+          "vždy, pokud si to přeje kupující",
+          "výhradně při dovozu z jiného státu"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H46",
+      "officialPayload": {
+        "id": "H46",
+        "q": "Označení českou značkou shody CCZ musí být viditelně, čitelně a nesmazatelně připojeno",
+        "a": "k výrobku. Pokud to vzhledem k povaze výrobku není možné nebo odůvodněné, připojí se k obalu nebo k průvodní dokumentaci",
+        "src": "§ 2 odst. 4 nařízení vlády č. 163/2002 Sb.",
+        "topic": "H"
+      },
+      "baselinePayload": {
+        "id": "H46",
+        "q": "Označení českou značkou shody CCZ musí být viditelně, čitelně a nesmazatelně připojeno",
+        "a": "k výrobku. Pokud to vzhledem k povaze výrobku není možné nebo odůvodněné, připojí se k obalu nebo k průvodní dokumentaci.",
+        "src": "§ 2 odst. 4 nařízení vlády č. 163/2002 Sb.",
+        "topic": "H"
+      },
+      "baselineReviewed": {
+        "options": [
+          "k výrobku. Pokud to vzhledem k povaze výrobku není možné nebo odůvodněné, připojí se k obalu nebo k průvodní dokumentaci.",
+          "výhradně na webové stránky prodejce",
+          "pouze na cenovku bez vazby na výrobek či dokumentaci",
+          "výhradně na fakturu, i když lze označit výrobek"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H47",
+      "officialPayload": {
+        "id": "H47",
+        "q": "Co je nařízení Evropského parlamentu a Rady (EU) č. 2024/3110, kterým se stanoví harmonizovaná pravidla pro uvádění stavebních výrobků na trh a zrušuje nařízení (EU) č. 305/2011 (CPR-2024)",
+        "a": "nové evropské nařízení pro uvádění a dodávání stavebních výrobků na trh",
+        "src": "nařízení Evropského parlamentu a Rady (EU) č. 2024/3110, článek 1",
+        "topic": "H"
+      },
+      "baselinePayload": null,
+      "baselineReviewed": null,
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H48",
+      "officialPayload": {
+        "id": "H48",
+        "q": "Jak dlouhé je přechodné období mezi starým nařízením CPR-2011 a novým nařízením CPR-2024",
+        "a": "oba předpisy platí souběžně do roku 2039",
+        "src": "nařízení Evropského parlamentu a Rady (EU) č. 2024/3110, článek 94",
+        "topic": "H"
+      },
+      "baselinePayload": null,
+      "baselineReviewed": null,
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "H49",
+      "officialPayload": {
+        "id": "H49",
+        "q": "Jak bude probíhat přechodné období mezi starým nařízením CPR-2011 a novým nařízením CPR-2024",
+        "a": "stavební výrobky budou přecházet pod CPR-2024 postupně tak, jak budou vznikat harmonizované normy vytvořené podle nových normalizačních požadavků",
+        "src": "nařízení Evropského parlamentu a Rady (EU) č. 2024/3110, článek 95 bod 3",
+        "topic": "H"
+      },
+      "baselinePayload": null,
+      "baselineReviewed": null,
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I1",
+      "officialPayload": {
+        "id": "I1",
+        "q": "Zaměstnavatel",
+        "a": "je povinen zajišťovat bezpečnost a ochranu zdraví při práci všech osob, které se s jeho vědomím zdržují na jeho pracovišti",
+        "src": "§ 101 odst. 5 zákoníku práce",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I1",
+        "q": "Zaměstnavatel",
+        "a": "je povinen zajišťovat bezpečnost a ochranu zdraví při práci všech osob, které se s jeho vědomím zdržují na jeho pracovišti",
+        "src": "§ 101 odst. 5 zákoníku práce",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "je povinen zajišťovat bezpečnost a ochranu zdraví při práci všech osob, které se s jeho vědomím zdržují na jeho pracovišti",
+          "zajišťuje BOZP jen pro vlastní zaměstnance bez ohledu na ostatní osoby",
+          "zajišťuje BOZP pouze během kontrol inspekce práce",
+          "přenáší odpovědnost za BOZP výhradně na přítomné osoby"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I2",
+      "officialPayload": {
+        "id": "I2",
+        "q": "Zaměstnavatelé",
+        "a": "jsou povinni vzájemně se písemně informovat o rizicích a vzájemně spolupracovat při zajišťování bezpečnosti a ochrany zdraví při práci, plní-li na jednom pracovišti úkoly zaměstnanci dvou a více zaměstnavatelů",
+        "src": "§ 101 odst. 3 zákoníku práce",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I2",
+        "q": "Zaměstnavatelé",
+        "a": "jsou povinni vzájemně se písemně informovat o rizicích a vzájemně spolupracovat při zajišťování bezpečnosti a ochrany zdraví při práci, plní-li na jednom pracovišti úkoly zaměstnanci dvou a více zaměstnavatelů",
+        "src": "§ 101 odst. 3 zákoníku práce",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "jsou povinni vzájemně se písemně informovat o rizicích a vzájemně spolupracovat při zajišťování bezpečnosti a ochrany zdraví při práci, plní-li na jednom pracovišti úkoly zaměstnanci dvou a více zaměstnavatelů",
+          "se nemusí vzájemně informovat o rizicích, pokud mají různé zakázky",
+          "spolupracují jen na základě dobrovolné ústní dohody",
+          "informují o rizicích pouze své vlastní zaměstnance, nikoli ostatní zaměstnavatele na pracovišti"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I3",
+      "officialPayload": {
+        "id": "I3",
+        "q": "Zaměstnavatel",
+        "a": "vyhotovuje záznamy a vede dokumentaci o všech pracovních úrazech, jejichž následkem došlo ke zranění zaměstnance s pracovní neschopností delší než tři kalendářní dny, nebo k úmrtí zaměstnance",
+        "src": "§ 105 odst. 3 zákoníku práce",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I3",
+        "q": "Zaměstnavatel",
+        "a": "vyhotovuje záznamy a vede dokumentaci o všech pracovních úrazech, jejichž následkem došlo ke zranění zaměstnance s pracovní neschopností delší než tři kalendářní dny, nebo k úmrtí zaměstnance",
+        "src": "§ 105 odst. 3 zákoníku práce",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "U úrazů s pracovní neschopností delší než tři kalendářní dny nebo s následkem smrti.",
+          "Jen u úrazů s neschopností delší než 30 dnů.",
+          "Jen u nesmrtelných úrazů.",
+          "Jen na žádost zaměstnance."
+        ],
+        "kind": "curated",
+        "q": "U kterých pracovních úrazů vyhotovuje zaměstnavatel podle studijního podkladu záznam a vede dokumentaci?"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I4",
+      "officialPayload": {
+        "id": "I4",
+        "q": "Zaměstnavatel ohlásí závažný nebo smrtelný pracovní úraz bez zbytečného odkladu příslušnému oblastnímu inspektorátu práce nebo příslušnému obvodnímu báňskému úřadu",
+        "a": "prostřednictvím portálu Státního úřadu inspekce práce vedeného podle zákona o inspekci práce",
+        "src": "§ 4 a § 5 nařízení vlády č. 322/2025 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": null,
+      "baselineReviewed": null,
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I5",
+      "officialPayload": {
+        "id": "I5",
+        "q": "Příklady druhu prací velmi nečistých jsou",
+        "a": "lakýrníci",
+        "src": "příloha č. 4 nařízení vlády č. 390/2021 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I5",
+        "q": "Příklady druhu prací velmi nečistých jsou",
+        "a": "lakýrníci",
+        "src": "příloha č. 4 nařízení vlády č. 390/2021 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "Práce lakýrníků.",
+          "pracovníci provádějící výhradně administrativní práce v kanceláři",
+          "telefonní operátoři v čistém prostředí",
+          "pracovníci knihovny při běžné výpůjční činnosti"
+        ],
+        "kind": "curated",
+        "q": "Který z uvedených druhů práce je v předpisu uveden jako příklad velmi nečisté práce?"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I6",
+      "officialPayload": {
+        "id": "I6",
+        "q": "Zhotovitel je povinen",
+        "a": "poskytovat koordinátorovi součinnost potřebnou pro plnění jeho úkolů po celou dobu svého zapojení do přípravy a realizace stavby",
+        "src": "§ 16 zákona č. 309/2006 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I6",
+        "q": "Zhotovitel je povinen",
+        "a": "poskytovat koordinátorovi součinnost potřebnou pro plnění jeho úkolů po celou dobu svého zapojení do přípravy a realizace stavby.",
+        "src": "§ 16 zákona č. 309/2006 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "poskytovat koordinátorovi součinnost potřebnou pro plnění jeho úkolů po celou dobu svého zapojení do přípravy a realizace stavby.",
+          "poskytnout součinnost koordinátorovi pouze před zahájením stavby",
+          "poskytovat součinnost pouze na závěr stavby",
+          "poskytovat součinnost výhradně při pracovním úrazu"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I7",
+      "officialPayload": {
+        "id": "I7",
+        "q": "Pod vystupujícími konstrukčními prvky nad komunikacemi, zejména pod zavěšeným vedením, kabelovými lávkami, svítidly apod., musí být ve všech prostorech, kde se zdržují nebo procházejí osoby, dodržena alespoň minimální podchodná výška od podlahy",
+        "a": "2,1 m",
+        "src": "příloha nařízení vlády č. 101/2005 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I7",
+        "q": "Pod vystupujícími konstrukčními prvky nad komunikacemi, zejména pod zavěšeným vedením, kabelovými lávkami, svítidly apod., musí být ve všech prostorech, kde se zdržují nebo procházejí osoby, dodržena alespoň minimální podchodná výška od podlahy",
+        "a": "2,1 m",
+        "src": "příloha nařízení vlády č. 101/2005 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "2,1 m",
+          "1,8 m",
+          "2,0 m",
+          "2,5 m"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I8",
+      "officialPayload": {
+        "id": "I8",
+        "q": "Staveniště v zastavěném území obce nebo organizace musí být z důvodu zajištění ochrany stavby, zařízení a osob souvisle oploceno do výšky nejméně",
+        "a": "1,8 m",
+        "src": "příloha č. 1 nařízení vlády č. 591/2006 Sb",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I8",
+        "q": "Staveniště v zastavěném území obce nebo organizace musí být z důvodu zajištění ochrany stavby, zařízení a osob souvisle oploceno do výšky nejméně",
+        "a": "1,8 m",
+        "src": "příloha č. 1 nařízení vlády č. 591/2006 Sb",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "1,8 m",
+          "1,2 m",
+          "1,5 m",
+          "2,5 m"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I9",
+      "officialPayload": {
+        "id": "I9",
+        "q": "Dojde-li v průběhu prací ke změně povětrnostní situace nebo geologických, hydrogeologických, popř. provozních podmínek, které by mohly nepříznivě ovlivnit bezpečnost práce zejména při používání a provozu strojů, zajistí zhotovitel bez zbytečného odkladu",
+        "a": "provedení nezbytné změny technologických postupů tak, aby byla zajištěna bezpečnost práce a ochrana zdraví fyzických osob a se změnou technologických postupů neprodleně seznámí příslušné fyzické osoby",
+        "src": "příloha č. 1 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I9",
+        "q": "Dojde-li v průběhu prací ke změně povětrnostní situace nebo geologických, hydrogeologických, popř. provozních podmínek, které by mohly nepříznivě ovlivnit bezpečnost práce zejména při používání a provozu strojů, zajistí zhotovitel bez zbytečného odkladu",
+        "a": "provedení nezbytné změny technologických postupů tak, aby byla zajištěna bezpečnost práce a ochrana zdraví fyzických osob a se změnou technologických postupů neprodleně seznámí příslušné fyzické osoby",
+        "src": "příloha č. 1 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "provedení nezbytné změny technologických postupů tak, aby byla zajištěna bezpečnost práce a ochrana zdraví fyzických osob a se změnou technologických postupů neprodleně seznámí příslušné fyzické osoby",
+          "pokračování podle původních postupů bez ohledu na změnu rizik",
+          "pouze dodatečný zápis po dokončení prací",
+          "pouze změnu harmonogramu bez přehodnocení bezpečnosti"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I10",
+      "officialPayload": {
+        "id": "I10",
+        "q": "Zhotovitel zajišťuje provádění odborných prohlídek pracoviště",
+        "a": "způsobem a v intervalech stanovených v průvodní dokumentaci, vždy však po změně polohy a po mimořádných událostech, které mohly ovlivnit jeho stabilitu a pevnost",
+        "src": "příloha č. 1 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I10",
+        "q": "Zhotovitel zajišťuje provádění odborných prohlídek pracoviště",
+        "a": "způsobem a v intervalech stanovených v průvodní dokumentaci, vždy však po změně polohy a po mimořádných událostech, které mohly ovlivnit jeho stabilitu a pevnost",
+        "src": "příloha č. 1 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "způsobem a v intervalech stanovených v průvodní dokumentaci, vždy však po změně polohy a po mimořádných událostech, které mohly ovlivnit jeho stabilitu a pevnost",
+          "jen před prvním použitím pracoviště",
+          "výhradně jednou za kalendářní rok",
+          "pouze na žádost pracovníků po dokončení stavby"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I11",
+      "officialPayload": {
+        "id": "I11",
+        "q": "Sypké materiály v pytlích se mohou ručně skladovat do výšky",
+        "a": "1,5 m",
+        "src": "příloha č. 3 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I11",
+        "q": "Sypké materiály v pytlích se mohou ručně skladovat do výšky",
+        "a": "1,5 m",
+        "src": "příloha č. 3 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "1,5 m",
+          "1,0 m",
+          "2,0 m",
+          "3,0 m"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I12",
+      "officialPayload": {
+        "id": "I12",
+        "q": "V místech s nebezpečím výbuchu, zasypání, otravy, utonutí, pádu z výšky nebo do hloubky zajišťuje zhotovitel, aby fyzické osoby pracující na takovém pracovišti osamoceně byly seznámeny s pravidly dorozumívání pro případ nehody, a stanoví účinnou formu dohledu",
+        "a": "pro potřebu včasného poskytnutí první pomoci",
+        "src": "příloha č. 1 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I12",
+        "q": "V místech s nebezpečím výbuchu, zasypání, otravy, utonutí, pádu z výšky nebo do hloubky zajišťuje zhotovitel, aby fyzické osoby pracující na takovém pracovišti osamoceně byly seznámeny s pravidly dorozumívání pro případ nehody, a stanoví účinnou formu dohledu",
+        "a": "pro potřebu včasného poskytnutí první pomoci",
+        "src": "příloha č. 1 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "pro potřebu včasného poskytnutí první pomoci",
+          "pouze pro kontrolu docházky",
+          "výhradně pro výpočet výkonové odměny",
+          "pouze pro evidenci spotřeby materiálu"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I13",
+      "officialPayload": {
+        "id": "I13",
+        "q": "Zábradlí, není-li bezpečnost osob zajištěna jiným způsobem, například parapety, zdivem nebo jinou konstrukcí, musí být zřízena na volných okrajích mostů, lávek, ochozů, galerií, na schodištích a vyrovnávacích rampách a u pracovišť a komunikací o nestejné úrovni, je-li rozdíl úrovní vyšší než",
+        "a": "0,5 m",
+        "src": "příloha nařízení vlády č. 101/2005 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I13",
+        "q": "Zábradlí, není-li bezpečnost osob zajištěna jiným způsobem, například parapety, zdivem nebo jinou konstrukcí, musí být zřízena na volných okrajích mostů, lávek, ochozů, galerií, na schodištích a vyrovnávacích rampách a u pracovišť a komunikací o nestejné úrovni, je-li rozdíl úrovní vyšší než",
+        "a": "0,5 m",
+        "src": "příloha nařízení vlády č. 101/2005 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "0,5 m",
+          "0,3 m",
+          "1,0 m",
+          "1,5 m"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I14",
+      "officialPayload": {
+        "id": "I14",
+        "q": "Výkopové práce na odlehlých pracovištích nesmí provádět pracovník osamoceně od hloubky",
+        "a": "1,3 m",
+        "src": "příloha č. 3 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I14",
+        "q": "Výkopové práce na odlehlých pracovištích nesmí provádět pracovník osamoceně od hloubky",
+        "a": "1,3 m",
+        "src": "příloha č. 3 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "1,3 m",
+          "0,5 m",
+          "1,5 m",
+          "2,0 m"
+        ],
+        "kind": "curated",
+        "q": "Od jaké hloubky nesmí pracovník na odlehlém pracovišti, kde není zajištěn dohled, provádět výkopové práce osamoceně?"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I15",
+      "officialPayload": {
+        "id": "I15",
+        "q": "Svislé stěny (boky) ručních výkopů musí být v zastavěném území zajištěny pažením při hloubce větší než",
+        "a": "1,3 m",
+        "src": "příloha č. 3 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I15",
+        "q": "Svislé stěny (boky) ručních výkopů musí být v zastavěném území zajištěny pažením při hloubce větší než",
+        "a": "1,3 m",
+        "src": "příloha č. 3 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "Při hloubce větší než 1,3 m.",
+          "Při hloubce větší než 1,0 m.",
+          "Při hloubce větší než 1,5 m.",
+          "Při hloubce větší než 2,0 m."
+        ],
+        "kind": "curated",
+        "q": "Při jaké hloubce musí být svislé boční stěny ručně kopaného výkopu v zastavěném území zajištěny pažením podle základního pravidla (bez zvláštních rizik vyžadujících dřívější zajištění)?"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I16",
+      "officialPayload": {
+        "id": "I16",
+        "q": "Svislé stěny (boky) ručních výkopů musí být v nezastavěném území zajištěny pažením při hloubce větší než",
+        "a": "1,5 m",
+        "src": "příloha č. 3 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I16",
+        "q": "Svislé stěny (boky) ručních výkopů musí být v nezastavěném území zajištěny pažením při hloubce větší než",
+        "a": "1,5 m",
+        "src": "příloha č. 3 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "Při hloubce větší než 1,5 m.",
+          "Při hloubce větší než 1,0 m.",
+          "Při hloubce větší než 1,3 m.",
+          "Při hloubce větší než 2,0 m."
+        ],
+        "kind": "curated",
+        "q": "Při jaké hloubce musí být svislé boční stěny ručně kopaného výkopu v nezastavěném území zajištěny pažením podle základního pravidla (bez zvláštních rizik vyžadujících dřívější zajištění)?"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I17",
+      "officialPayload": {
+        "id": "I17",
+        "q": "Pro přepravu zeminy kolečkem musí být zřízena dostatečně široká a únosná komunikace bez prudkých přechodů; její povrch nesmí být kluzký a podle okolností musí být zpevněn a musí být ve sklonu nejvýše",
+        "a": "1:5",
+        "src": "příloha č. 3 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I17",
+        "q": "Pro přepravu zeminy kolečkem musí být zřízena dostatečně široká a únosná komunikace bez prudkých přechodů; její povrch nesmí být kluzký a podle okolností musí být zpevněn a musí být ve sklonu nejvýše",
+        "a": "1:5",
+        "src": "příloha č. 3 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "1:5",
+          "1:2",
+          "1:3",
+          "1:4"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I18",
+      "officialPayload": {
+        "id": "I18",
+        "q": "Nechráněné otvory ve stěnách, s výjimkou otvorů, jejichž dolní okraj leží výše než 1,1 m nad podlahou, nebo otvorů o šířce menší než 0,30 m a výšce menší než 0,75 m, musí být zabezpečeny proti vypadnutí osob, pokud by mohlo dojít k pádu do hloubky větší než",
+        "a": "1,5 m",
+        "src": "příloha nařízení vlády č. 101/2005 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I18",
+        "q": "Nechráněné otvory ve stěnách, s výjimkou otvorů, jejichž dolní okraj leží výše než 1,1 m nad podlahou, nebo otvorů o šířce menší než 0,30 m a výšce menší než 0,75 m, musí být zabezpečeny proti vypadnutí osob, pokud by mohlo dojít k pádu do hloubky větší než",
+        "a": "1,5 m",
+        "src": "příloha nařízení vlády č. 101/2005 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "1,5 m",
+          "0,5 m",
+          "1,0 m",
+          "2,5 m"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I19",
+      "officialPayload": {
+        "id": "I19",
+        "q": "Únosnost podpěrných konstrukcí a bednění musí být doložena",
+        "a": "statickým výpočtem v dodavatelské dokumentaci s výjimkou prvků bez konstrukčního rizika",
+        "src": "příloha č. 3 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I19",
+        "q": "Únosnost podpěrných konstrukcí a bednění musí být doložena",
+        "a": "statickým výpočtem v dodavatelské dokumentaci s výjimkou prvků bez konstrukčního rizika",
+        "src": "příloha č. 3 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "statickým výpočtem v dodavatelské dokumentaci s výjimkou prvků bez konstrukčního rizika",
+          "pouze vizuálním odhadem montážníka",
+          "výhradně cenou použitého bednění",
+          "pouze fotografií sestavené konstrukce"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I20",
+      "officialPayload": {
+        "id": "I20",
+        "q": "Při odbedňovacích pracích, kdy se neuvolňují nebo neodstraňují nosné části bednění a stabilita žebříku není závislá na demontovaných částech bednění a podpěr, lze použít pouze žebříku do výše odbedňovací konstrukce nad pracovní podlahou",
+        "a": "3 m",
+        "src": "příloha č. 3 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I20",
+        "q": "Při odbedňovacích pracích, kdy se neuvolňují nebo neodstraňují nosné části bednění a stabilita žebříku není závislá na demontovaných částech bednění a podpěr, lze použít pouze žebříku do výše odbedňovací konstrukce nad pracovní podlahou",
+        "a": "3 m",
+        "src": "příloha č. 3 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "3 m",
+          "2 m",
+          "4 m",
+          "5 m"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I21",
+      "officialPayload": {
+        "id": "I21",
+        "q": "Pokud nařízení vlády č. 362/2005 Sb., o bližších požadavcích na bezpečnost a ochranu zdraví při práci na pracovištích s nebezpečím pádu z výšky nebo do hloubky, nestanoví jinak, musí být zabezpečení proti pádu osob provedeno na pracovištích a přístupových komunikacích v libovolné výšce nad vodou nebo nad látkami ohrožujícími v případě pádu život nebo zdraví osob například popálením, poleptáním, akutní otravou, zadušením a na všech ostatních pracovištích a přístupových komunikacích, pokud leží ve výšce nad okolní úrovní, případně pokud pod nimi volná hloubka přesahuje",
+        "a": "1,5 m",
+        "src": "§ 3 odst. 1 nařízení vlády č. 362/2005 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I21",
+        "q": "Pokud nařízení vlády č. 362/2005 Sb., o bližších požadavcích na bezpečnost a ochranu zdraví při práci na pracovištích s nebezpečím pádu z výšky nebo do hloubky, nestanoví jinak, musí být zabezpečení proti pádu osob provedeno na pracovištích a přístupových komunikacích v libovolné výšce nad vodou nebo nad látkami ohrožujícími v případě pádu život nebo zdraví osob například popálením, poleptáním, akutní otravou, zadušením a na všech ostatních pracovištích a přístupových komunikacích, pokud leží ve výšce nad okolní úrovní, případně pokud pod nimi volná hloubka přesahuje",
+        "a": "1,5 m",
+        "src": "§ 3 odst. 1 nařízení vlády č. 362/2005 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "1,5 m",
+          "0,5 m",
+          "1,0 m",
+          "2,0 m"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I22",
+      "officialPayload": {
+        "id": "I22",
+        "q": "Pokud zvláštní předpis nestanoví jinak, považuje se za dostatečnou výška horní tyče (madla) zábradlí",
+        "a": "1,1 m",
+        "src": "příloha nařízení vlády č. 362/2005 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I22",
+        "q": "Pokud zvláštní předpis nestanoví jinak, považuje se za dostatečnou výška horní tyče (madla) zábradlí",
+        "a": "1,1 m",
+        "src": "příloha nařízení vlády č. 362/2005 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "1,1 m",
+          "0,8 m",
+          "0,9 m",
+          "1,3 m"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I23",
+      "officialPayload": {
+        "id": "I23",
+        "q": "Pokud nařízení vlády č. 362/2005 Sb., o bližších požadavcích na bezpečnost a ochranu zdraví při práci na pracovištích s nebezpečím pádu z výšky nebo do hloubky, nestanoví jinak, není nutné provádět ochranu proti pádu na souvislé ploše, jejíž sklon od vodorovné roviny nepřesahuje 10 stupňů, pokud pracoviště, popř. přístupová komunikace, jsou vymezeny vhodnou ochranou proti pádu, například zábranou umístěnou ve vzdálenosti od okraje",
+        "a": "nejméně 1,5 m",
+        "src": "§ 3 odst. 3 nařízení vlády č. 362/2005 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I23",
+        "q": "Pokud nařízení vlády č. 362/2005 Sb., o bližších požadavcích na bezpečnost a ochranu zdraví při práci na pracovištích s nebezpečím pádu z výšky nebo do hloubky, nestanoví jinak, není nutné provádět ochranu proti pádu na souvislé ploše, jejíž sklon od vodorovné roviny nepřesahuje 10 stupňů, pokud pracoviště, popř. přístupová komunikace, jsou vymezeny vhodnou ochranou proti pádu, například zábranou umístěnou ve vzdálenosti od okraje",
+        "a": "nejméně 1,5 m",
+        "src": "§ 3 odst. 3 nařízení vlády č. 362/2005 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "nejméně 1,5 m",
+          "nejméně 0,5 m",
+          "nejméně 1,0 m",
+          "nejméně 2,5 m"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I24",
+      "officialPayload": {
+        "id": "I24",
+        "q": "Ochranu proti pádu zajišťuje zaměstnavatel přednostně pomocí",
+        "a": "prostředků kolektivní ochrany",
+        "src": "§ 3 nařízení vlády č. 362/2005 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I24",
+        "q": "Ochranu proti pádu zajišťuje zaměstnavatel přednostně pomocí",
+        "a": "prostředků kolektivní ochrany",
+        "src": "§ 3 nařízení vlády č. 362/2005 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "prostředků kolektivní ochrany",
+          "výhradně osobních ochranných prostředků bez posouzení kolektivní ochrany",
+          "pouze výstražných tabulek",
+          "výhradně ústního poučení"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I25",
+      "officialPayload": {
+        "id": "I25",
+        "q": "Zhotovitel zajistí,",
+        "a": "aby při provádění bouracích prací bylo provedeno statické zajištění okolních staveb tak, aby nebyla ohrožena jejich stabilita",
+        "src": "příloha č. 3 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I25",
+        "q": "Zhotovitel zajistí,",
+        "a": "aby při provádění bouracích prací bylo provedeno statické zajištění okolních staveb tak, aby nebyla ohrožena jejich stabilita",
+        "src": "příloha č. 3 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "aby při provádění bouracích prací bylo provedeno statické zajištění okolních staveb tak, aby nebyla ohrožena jejich stabilita",
+          "aby se stabilita okolních staveb řešila až po demolici",
+          "aby se posuzovala pouze demolovaná stavba bez ohledu na okolní stavby",
+          "aby se ochrana sousedních staveb nechala výhradně na jejich vlastníkovi"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I26",
+      "officialPayload": {
+        "id": "I26",
+        "q": "Konstrukční prvky mohou být při ručním bourání odstraněny jen tehdy,",
+        "a": "nejsou-li zatíženy",
+        "src": "příloha č. 3 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I26",
+        "q": "Konstrukční prvky mohou být při ručním bourání odstraněny jen tehdy,",
+        "a": "nejsou-li zatíženy",
+        "src": "příloha č. 3 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "nejsou-li zatíženy",
+          "jsou-li plně zatíženy",
+          "pokud jejich únosnost ještě nebyla posouzena",
+          "bez ohledu na zatížení"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I27",
+      "officialPayload": {
+        "id": "I27",
+        "q": "Při lepení krytin z plastových, pryžových, korkových a obdobných materiálů je třeba zajistit intenzivní nepřerušované větrání vymezeného pracoviště k předcházení vzniku výbušné atmosféry, a to po celou dobu lepení a po jeho ukončení nejméně",
+        "a": "24 hodin",
+        "src": "příloha č. 3 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I27",
+        "q": "Při lepení krytin z plastových, pryžových, korkových a obdobných materiálů je třeba zajistit intenzivní nepřerušované větrání vymezeného pracoviště k předcházení vzniku výbušné atmosféry, a to po celou dobu lepení a po jeho ukončení nejméně",
+        "a": "24 hodin",
+        "src": "příloha č. 3 nařízení vlády č. 591/2006 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "24 hodin",
+          "6 hodin",
+          "12 hodin",
+          "48 hodin"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I28",
+      "officialPayload": {
+        "id": "I28",
+        "q": "Ochranný nápoj chránící před zátěží chladem se poskytuje při práci na nevenkovním pracovišti, na němž musí být udržována operativní nebo výsledná teplota jako technologický požadavek, nebo na venkovním pracovišti, na němž je korigovaná teplota vzduchu, pokud je tato teplota nižší než",
+        "a": "4 °C",
+        "src": "§ 8 nařízení vlády č. 361/2007 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I28",
+        "q": "Ochranný nápoj chránící před zátěží chladem se poskytuje při práci na nevenkovním pracovišti, na němž musí být udržována operativní nebo výsledná teplota jako technologický požadavek, nebo na venkovním pracovišti, na němž je korigovaná teplota vzduchu, pokud je tato teplota nižší než",
+        "a": "4 °C",
+        "src": "§ 8 nařízení vlády č. 361/2007 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "4 °C",
+          "0 °C",
+          "8 °C",
+          "12 °C"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I29",
+      "officialPayload": {
+        "id": "I29",
+        "q": "Přijatelnou mírou snížení expozice chemické látce nebo prachu, pokud v případě mimořádné události nepostačují dostupná technická opatření k omezení nadměrné expozice zaměstnance chemické látce nebo prachu na přijatelnou míru, jde-li o chemickou látku nebo směs, se rozumí",
+        "a": "1/3 její nejvyšší přípustné koncentrace",
+        "src": "§ 12 nařízení vlády č. 361/2007 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I29",
+        "q": "Přijatelnou mírou snížení expozice chemické látce nebo prachu, pokud v případě mimořádné události nepostačují dostupná technická opatření k omezení nadměrné expozice zaměstnance chemické látce nebo prachu na přijatelnou míru, jde-li o chemickou látku nebo směs, se rozumí",
+        "a": "1/3 její nejvyšší přípustné koncentrace",
+        "src": "§ 12 nařízení vlády č. 361/2007 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "1/3 její nejvyšší přípustné koncentrace",
+          "1/2 její nejvyšší přípustné koncentrace",
+          "celé její nejvyšší přípustné koncentrace",
+          "dvojnásobek její nejvyšší přípustné koncentrace"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I30",
+      "officialPayload": {
+        "id": "I30",
+        "q": "Fyzická osoba se dopustí přestupku na úseku bezpečnosti práce tím, že nezajistí s ohledem na možné ohrožení života nebo zdraví bezpečnost",
+        "a": "fyzických osob zdržujících se s jejím vědomím na jejích pracovištích",
+        "src": "§17 zákona č. 251/2005 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I30",
+        "q": "Fyzická osoba se dopustí přestupku na úseku bezpečnosti práce tím, že nezajistí s ohledem na možné ohrožení života nebo zdraví bezpečnost",
+        "a": "fyzických osob zdržujících se s jejím vědomím na jejích pracovištích",
+        "src": "§17 zákona č. 251/2005 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "fyzických osob zdržujících se s jejím vědomím na jejích pracovištích",
+          "pouze fyzických osob v pracovním poměru k ní, bez ohledu na ostatní osoby",
+          "výhradně osob zdržujících se mimo pracoviště",
+          "pouze zaměstnanců kontrolního orgánu"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I31",
+      "officialPayload": {
+        "id": "I31",
+        "q": "Fyzická osoba se dopustí přestupku na úseku bezpečnosti práce tím, že",
+        "a": "neplní povinnost zhotovitele poskytovat koordinátorovi bezpečnosti a ochrany zdraví při práci na staveništi součinnost, ačkoli k tomu má povinnost podle zákona o zajištění dalších podmínek bezpečnosti a ochrany zdraví při práci",
+        "src": "§17 zákona č. 251/2005 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I31",
+        "q": "Fyzická osoba se dopustí přestupku na úseku bezpečnosti práce tím, že",
+        "a": "neplní povinnost zhotovitele poskytovat koordinátorovi bezpečnosti a ochrany zdraví při práci na staveništi součinnost, ačkoli k tomu má povinnost podle zákona o zajištění dalších podmínek bezpečnosti a ochrany zdraví při práci",
+        "src": "§17 zákona č. 251/2005 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "neplní povinnost zhotovitele poskytovat koordinátorovi bezpečnosti a ochrany zdraví při práci na staveništi součinnost, ačkoli k tomu má povinnost podle zákona o zajištění dalších podmínek bezpečnosti a ochrany zdraví při práci",
+          "poskytuje koordinátorovi zákonem požadovanou součinnost",
+          "splní všechny zákonné povinnosti zhotovitele",
+          "předá koordinátorovi požadované podklady včas a v potřebném rozsahu"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I32",
+      "officialPayload": {
+        "id": "I32",
+        "q": "Státní správu v oblasti bezpečnosti provozu vyhrazených technických zařízení vykonávají",
+        "a": "Ministerstvo práce a sociálních věcí, Státní úřad inspekce práce a oblastní inspektoráty práce",
+        "src": "§ 4 zákona č. 250/2021 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I32",
+        "q": "Státní správu v oblasti bezpečnosti provozu vyhrazených technických zařízení vykonávají",
+        "a": "Ministerstvo práce a sociálních věcí, Státní úřad inspekce práce a oblastní inspektoráty práce.",
+        "src": "§ 4 zákona č. 250/2021 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "Ministerstvo práce a sociálních věcí, Státní úřad inspekce práce a oblastní inspektoráty práce.",
+          "Ministerstvo financí a celní úřady",
+          "Ministerstvo dopravy a katastrální úřady",
+          "výhradně obecní stavební úřady"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I33",
+      "officialPayload": {
+        "id": "I33",
+        "q": "Kdo je pověřenou organizací k plnění úkolů v oblasti bezpečnosti provozu vyhrazených technických zařízení?",
+        "a": "Technická inspekce ČR",
+        "src": "§ 24 odst. 3 zákona č. 250/2021 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I33",
+        "q": "Kdo je pověřenou organizací k plnění úkolů v oblasti bezpečnosti provozu vyhrazených technických zařízení?",
+        "a": "Technická inspekce ČR",
+        "src": "§ 24 odst. 3 zákona č. 250/2021 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "Technická inspekce ČR",
+          "Česká obchodní inspekce",
+          "Česká komora autorizovaných inženýrů a techniků",
+          "Český statistický úřad"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I34",
+      "officialPayload": {
+        "id": "I34",
+        "q": "Vyhrazeným technickým zařízením podle zákona č. 250/2021 Sb. se rozumí",
+        "a": "tlakové, zdvihací, elektrické nebo plynové zařízení, které při provozu svým charakterem nebo akumulovanou energií, v důsledku nesprávného použití, výskytem provozních rizik vyvolávajících nebezpečné situace nebo nedodržením podmínek bezpečného provozu představuje závažné riziko ohrožení života, zdraví a bezpečnosti fyzických osob",
+        "src": "§ 2, odst. 1 písm. a) zákona č. 250/2021 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I34",
+        "q": "Vyhrazeným technickým zařízením podle zákona č. 250/2021 Sb. se rozumí",
+        "a": "tlakové, zdvihací, elektrické nebo plynové zařízení, které při provozu svým charakterem nebo akumulovanou energií, v důsledku nesprávného použití, výskytem provozních rizik vyvolávajících nebezpečné situace nebo nedodržením podmínek bezpečného provozu představuje závažné riziko ohrožení života, zdraví a bezpečnosti fyzických osob.",
+        "src": "§ 2, odst. 1 písm. a) zákona č. 250/2021 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "tlakové, zdvihací, elektrické nebo plynové zařízení, které při provozu svým charakterem nebo akumulovanou energií, v důsledku nesprávného použití, výskytem provozních rizik vyvolávajících nebezpečné situace nebo nedodržením podmínek bezpečného provozu představuje závažné riziko ohrožení života, zdraví a bezpečnosti fyzických osob.",
+          "jakékoli ruční nářadí bez ohledu na jeho rizika",
+          "pouze zařízení určené k administrativní práci",
+          "každý stavební výrobek bez ohledu na charakter provozu"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I35",
+      "officialPayload": {
+        "id": "I35",
+        "q": "Revizí se podle zákona č. 250/2021 Sb. rozumí",
+        "a": "posouzení provozní a technické bezpečnosti vyhrazeného technického zařízení uváděného do provozu nebo již provozovaného, při kterém se prohlídkou, zkouškou nebo měřením ověřuje, zda zařízení odpovídá právním a ostatním předpisům k zajištění bezpečnosti a ochrany zdraví při práci, popřípadě posouzení technické dokumentace a odborné způsobilosti obsluhy a provádí ji revizní technik",
+        "src": "§ 2, odst. 1 písm. b) a c) zákona č. 250/2021 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I35",
+        "q": "Revizí se podle zákona č. 250/2021 Sb. rozumí",
+        "a": "posouzení provozní a technické bezpečnosti vyhrazeného technického zařízení uváděného do provozu nebo již provozovaného, při kterém se prohlídkou, zkouškou nebo měřením ověřuje, zda zařízení odpovídá právním a ostatním předpisům k zajištění bezpečnosti a ochrany zdraví při práci, popřípadě posouzení technické dokumentace a odborné způsobilosti obsluhy a provádí ji revizní technik",
+        "src": "§ 2, odst. 1 písm. b) a c) zákona č. 250/2021 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "posouzení provozní a technické bezpečnosti vyhrazeného technického zařízení uváděného do provozu nebo již provozovaného, při kterém se prohlídkou, zkouškou nebo měřením ověřuje, zda zařízení odpovídá právním a ostatním předpisům k zajištění bezpečnosti a ochrany zdraví při práci, popřípadě posouzení technické dokumentace a odborné způsobilosti obsluhy a provádí ji revizní technik",
+          "pouhé vizuální posouzení vzhledu zařízení jeho vlastníkem",
+          "výhradně stanovení pořizovací ceny zařízení",
+          "pouze evidence výrobního čísla bez ověření bezpečnosti"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I36",
+      "officialPayload": {
+        "id": "I36",
+        "q": "Provozovatel je povinen bez zbytečného odkladu ohlásit oblastnímu inspektorátu havárii, která vznikla v souvislosti s provozem vyhrazených technických zařízení, nebo kdy jsou příčinou vzniku této události vyhrazená technická zařízení a v jejímž důsledku došlo ke škodě na majetku zjevně přesahující částku",
+        "a": "5 000 000 Kč",
+        "src": "§ 22 zákona č. 250/2021 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I36",
+        "q": "Provozovatel je povinen bez zbytečného odkladu ohlásit oblastnímu inspektorátu havárii, která vznikla v souvislosti s provozem vyhrazených technických zařízení, nebo kdy jsou příčinou vzniku této události vyhrazená technická zařízení a v jejímž důsledku došlo ke škodě na majetku zjevně přesahující částku",
+        "a": "5 000 000 Kč",
+        "src": "§ 22 zákona č. 250/2021 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "5 000 000 Kč",
+          "500 000 Kč",
+          "1 000 000 Kč",
+          "10 000 000 Kč"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I37",
+      "officialPayload": {
+        "id": "I37",
+        "q": "Kdo může projektovat vyhrazená elektrická zařízení, která nejsou předmětem autorizace podle autorizačního zákona?",
+        "a": "vedoucí elektrotechnik",
+        "src": "§ 7 nařízení vlády č. 194/2022 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I37",
+        "q": "Kdo může projektovat vyhrazená elektrická zařízení, která nejsou předmětem autorizace podle autorizačního zákona?",
+        "a": "Vedoucí elektrotechnik",
+        "src": "§ 7 nařízení vlády č. 194/2022 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "Vedoucí elektrotechnik",
+          "každý zaměstnanec bez elektrotechnické kvalifikace",
+          "pouze administrativní pracovník",
+          "každý majitel elektrického zařízení bez další způsobilosti"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I38",
+      "officialPayload": {
+        "id": "I38",
+        "q": "Za vyhrazená technická elektrická zařízení se považují",
+        "a": "elektrická zařízení pro výrobu, přeměnu, přenos, rozvod, distribuci a odběr elektrické energie a elektrické instalace staveb a technologií, zařízení určená k ochraně před účinky atmosférické a statické elektřiny",
+        "src": "§ 3 odst. 1 nařízení vlády č. 190/2022 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I38",
+        "q": "Za vyhrazená technická elektrická zařízení se považují",
+        "a": "elektrická zařízení pro výrobu, přeměnu, přenos, rozvod, distribuci a odběr elektrické energie a elektrické instalace staveb a technologií, zařízení určená k ochraně před účinky atmosférické a statické elektřiny",
+        "src": "§ 3 odst. 1 nařízení vlády č. 190/2022 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "elektrická zařízení pro výrobu, přeměnu, přenos, rozvod, distribuci a odběr elektrické energie a elektrické instalace staveb a technologií, zařízení určená k ochraně před účinky atmosférické a statické elektřiny",
+          "výhradně elektrické spotřebiče bez ohledu na druh a zákonné výjimky",
+          "výhradně zařízení mechanické ochrany bez elektrických částí",
+          "pouze plynové kotle bez jakéhokoli elektrického zařízení"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I39",
+      "officialPayload": {
+        "id": "I39",
+        "q": "Osobu odpovědnou za provoz vyhrazeného technického plynového zařízení určí",
+        "a": "provozovatel tohoto plynového zařízení, který odpovídá za její seznámení s požadavky právních a ostatních předpisů k zajištění bezpečnosti a ochrany zdraví při práci pro příslušné zařízení",
+        "src": "§ 15 nařízení vlády č. 191/2022 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I39",
+        "q": "Osobu odpovědnou za provoz vyhrazeného technického plynového zařízení určí",
+        "a": "provozovatel tohoto plynového zařízení, který odpovídá za její seznámení s požadavky právních a ostatních předpisů k zajištění bezpečnosti a ochrany zdraví při práci pro příslušné zařízení",
+        "src": "§ 15 nařízení vlády č. 191/2022 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "provozovatel tohoto plynového zařízení, který odpovídá za její seznámení s požadavky právních a ostatních předpisů k zajištění bezpečnosti a ochrany zdraví při práci pro příslušné zařízení",
+          "výhradně dodavatel plynu bez ohledu na provozovatele",
+          "výhradně výrobce zařízení",
+          "výhradně vlastník sousedního objektu"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I40",
+      "officialPayload": {
+        "id": "I40",
+        "q": "Za vyhrazená technická tlaková zařízení se považují",
+        "a": "tlakové nádoby a kotle s nejvyšším pracovním tlakem vyšším než 0,5 bar, a to parní a kapalinové kotle, jejichž nejvyšší pracovní tlak přesahuje 0,5 bar a teplota pracovní tekutiny převyšuje při tomto tlaku bod varu pracovní tekutiny, tlakové nádoby, jejichž nejvyšší pracovní tlak přesahuje 0,5 bar a které obsahují plyny, páry nebo žíravé, toxické a výbušné kapaliny skupiny 1 o jakékoliv teplotě nebo jakékoliv kapaliny o teplotě převyšující jejich bod varu při tlaku 0,5 bar; za tlakovou nádobu jsou považovány též vyvíječe páry typu pára/pára a typu horká voda/pára a vyvíječe páry bez nebezpečí přehřátí, nádoby na plyny sloužící k dopravě plynů, jejichž kritická teplota je nižší než + 50 °C nebo u nichž při teplotě + 50 °C je absolutní tlak par vyšší než 3 bar od zdroje na místo spotřeby",
+        "src": "§ 4 odst. 1 nařízení vlády č. 192/2022 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I40",
+        "q": "Za vyhrazená technická tlaková zařízení se považují",
+        "a": "tlakové nádoby a kotle s nejvyšším pracovním tlakem vyšším než 0,5 bar, a to parní a kapalinové kotle, jejichž nejvyšší pracovní tlak přesahuje 0,5 bar a teplota pracovní tekutiny převyšuje při tomto tlaku bod varu pracovní tekutiny, tlakové nádoby, jejichž nejvyšší pracovní tlak přesahuje 0,5 bar a které obsahují plyny, páry nebo žíravé, toxické a výbušné kapaliny skupiny 1 o jakékoliv teplotě nebo jakékoliv kapaliny o teplotě převyšující jejich bod varu při tlaku 0,5 bar; za tlakovou nádobu jsou považovány též vyvíječe páry typu pára/pára a typu horká voda/pára a vyvíječe páry bez nebezpečí přehřátí, nádoby na plyny sloužící k dopravě plynů, jejichž kritická teplota je nižší než + 50 °C nebo u nichž při teplotě + 50 °C je absolutní tlak par vyšší než 3 bar od zdroje na místo spotřeby",
+        "src": "§ 4 odst. 1 nařízení vlády č. 192/2022 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "tlakové nádoby a kotle s nejvyšším pracovním tlakem vyšším než 0,5 bar, a to parní a kapalinové kotle, jejichž nejvyšší pracovní tlak přesahuje 0,5 bar a teplota pracovní tekutiny převyšuje při tomto tlaku bod varu pracovní tekutiny, tlakové nádoby, jejichž nejvyšší pracovní tlak přesahuje 0,5 bar a které obsahují plyny, páry nebo žíravé, toxické a výbušné kapaliny skupiny 1 o jakékoliv teplotě nebo jakékoliv kapaliny o teplotě převyšující jejich bod varu při tlaku 0,5 bar; za tlakovou nádobu jsou považovány též vyvíječe páry typu pára/pára a typu horká voda/pára a vyvíječe páry bez nebezpečí přehřátí, nádoby na plyny sloužící k dopravě plynů, jejichž kritická teplota je nižší než + 50 °C nebo u nichž při teplotě + 50 °C je absolutní tlak par vyšší než 3 bar od zdroje na místo spotřeby",
+          "všechny nádoby bez ohledu na pracovní tlak a obsah",
+          "pouze nádoby bez přetlaku",
+          "pouze kotle s nejvyšším pracovním tlakem do 0,5 bar"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I41",
+      "officialPayload": {
+        "id": "I41",
+        "q": "Vyhrazenými technickými zdvihacími zařízeními I. třídy jsou",
+        "a": "jeřáby a zdvihadla včetně kladkostrojů s motorickým pohonem o nosnosti od 3 200 kg a jeřáby a zdvihadla včetně kladkostrojů s ručním pohonem o nosnosti od 5 000 kg, včetně trvale instalovaného zařízení pro uchopení a zavěšení břemene, stavební výtahy pro přepravu osob a nákladu, regálové zakladače se svisle pohyblivými stanovišti obsluhy a jejich přesuvny",
+        "src": "§ 4 nařízení vlády č. 193/2022 Sb.",
+        "topic": "I"
+      },
+      "baselinePayload": {
+        "id": "I41",
+        "q": "Vyhrazenými technickými zdvihacími zařízeními I. třídy jsou",
+        "a": "jeřáby a zdvihadla včetně kladkostrojů s motorickým pohonem o nosnosti od 3 200 kg a jeřáby a zdvihadla včetně kladkostrojů s ručním pohonem o nosnosti od 5 000 kg, včetně trvale instalovaného zařízení pro uchopení a zavěšení břemene, stavební výtahy pro přepravu osob a nákladu, regálové zakladače se svisle pohyblivými stanovišti obsluhy a jejich přesuvny",
+        "src": "§ 4 nařízení vlády č. 193/2022 Sb.",
+        "topic": "I"
+      },
+      "baselineReviewed": {
+        "options": [
+          "jeřáby a zdvihadla včetně kladkostrojů s motorickým pohonem o nosnosti od 3 200 kg a jeřáby a zdvihadla včetně kladkostrojů s ručním pohonem o nosnosti od 5 000 kg, včetně trvale instalovaného zařízení pro uchopení a zavěšení břemene, stavební výtahy pro přepravu osob a nákladu, regálové zakladače se svisle pohyblivými stanovišti obsluhy a jejich přesuvny",
+          "Pouze ruční kladkostroje o nosnosti od 500 kg.",
+          "Všechny motorické kladkostroje od 1 000 kg bez ohledu na další podmínky.",
+          "Výhradně ruční jeřáby bez ohledu na nosnost."
+        ],
+        "kind": "curated",
+        "q": "Které z uvedených zdvihacích zařízení patří podle podkladu do I. třídy?"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "I42",
+      "officialPayload": {
+        "id": "I42",
+        "q": "Zaměstnavatel, osoba samostatně výdělečně činná a spolupracující člen rodinného závodu podle § 12 písm. a) až c) zákona č. 309/2006 Sb. jsou povinni ohlásit příslušnému orgánu ochrany veřejného zdraví, že budou poprvé používány takové práce, při nichž jsou nebo mohou být zaměstnanci exponováni azbestu, nejde-li o práci s ojedinělou a krátkodobou expozicí azbestu",
+        "a": "nejméně 30 dnů před zahájením práce a dále vždy, když dojde ke změně pracovních podmínek, které pravděpodobně budou mít za následek zvýšení expozice azbestového prachu nebo prachu z materiálů, které azbest obsahují; náležitosti hlášení stanoví prováděcí právní předpis",
+        "src": "§ 41 zákona č. 258/2000 Sb., ve znění pozdějších předpisů",
+        "topic": "I"
+      },
+      "baselinePayload": null,
+      "baselineReviewed": null,
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J1",
+      "officialPayload": {
+        "id": "J1",
+        "q": "Pod pojmem požární bezpečnost staveb pro účely ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty, se rozumí",
+        "a": "schopnost stavebních objektů bránit v případě požáru ztrátám na životech a zdraví osob, popř. zvířat a ztrátám majetku",
+        "src": "čl. 3.1 ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J1",
+        "q": "Pod pojmem požární bezpečnost staveb pro účely ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty, se rozumí",
+        "a": "schopnost stavebních objektů bránit v případě požáru ztrátám na životech a zdraví osob, popř. zvířat a ztrátám majetku",
+        "src": "čl. 3.1 ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "schopnost stavebních objektů bránit v případě požáru ztrátám na životech a zdraví osob, popř. zvířat a ztrátám majetku",
+          "schopnost objektu zabránit vzniku všech požárů za všech okolností",
+          "výhradně schopnost ochránit nosné konstrukce bez ohledu na životy osob",
+          "pouze schopnost zajistit ekonomický provoz stavby"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": true
+    },
+    {
+      "id": "J2",
+      "officialPayload": {
+        "id": "J2",
+        "q": "Konstrukční části (dílce, prvky) se podle ČSN 73 0810 - Požární bezpečnost staveb - společná ustanovení třídí v závislosti na teple uvolňovaném z těchto částí při požáru, vlivu na stabilitu a únosnost konstrukčních částí na druhy",
+        "a": "DP1, DP2 a DP3",
+        "src": "čl. 3.2.1 ČSN 73 0810 Požární bezpečnost staveb - společná ustanovení",
+        "topic": "J"
+      },
+      "baselinePayload": null,
+      "baselineReviewed": null,
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": true
+    },
+    {
+      "id": "J3",
+      "officialPayload": {
+        "id": "J3",
+        "q": "Požární bezpečnost stavebního objektu je podle ČSN 73 0802 - Požární bezpečnost staveb - nevýrobní objekty charakterizována",
+        "a": "stupněm požární bezpečnosti jednotlivých požárních úseků, na které je stavební objekt rozdělen",
+        "src": "čl. 7.1 ČSN 73 0802 - Požární bezpečnost staveb - nevýrobní objekty",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J3",
+        "q": "Požární bezpečnost stavebního objektu je podle ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty charakterizována",
+        "a": "stupněm požární bezpečnosti jednotlivých požárních úseků, na které je stavební objekt rozdělen",
+        "src": "čl. 7.1 ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "stupněm požární bezpečnosti jednotlivých požárních úseků, na které je stavební objekt rozdělen",
+          "pouze počtem podlaží objektu",
+          "pouze třídou reakce na oheň nejpoužívanějšího materiálu",
+          "výhradně vzdáleností objektu od hasičské stanice"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": true
+    },
+    {
+      "id": "J4",
+      "officialPayload": {
+        "id": "J4",
+        "q": "Základní jednotkou šířky únikových cest podle ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty je",
+        "a": "únikový pruh o průchozí šířce 550 mm (měří se podle ČSN 73 4130 - Schodiště a šikmé rampy - Základní požadavky)",
+        "src": "čl. 9.11.2 ČSN 73 0802 Požární bezpečnost staveb - nevýrobní objekty",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J4",
+        "q": "Základní jednotkou šířky únikových cest podle ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty je",
+        "a": "únikový pruh o průchozí šířce 550 mm (měří se podle ČSN 73 4130 - Schodiště a šikmé rampy – Základní požadavky)",
+        "src": "čl. 9.11.2 ČSN 73 0802 Požární bezpečnost staveb – nevýrobní objekty",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "únikový pruh o průchozí šířce 550 mm (měří se podle ČSN 73 4130 - Schodiště a šikmé rampy – Základní požadavky)",
+          "450 mm",
+          "600 mm",
+          "900 mm"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": true
+    },
+    {
+      "id": "J5",
+      "officialPayload": {
+        "id": "J5",
+        "q": "Musí být stavba podle nařízení Evropského parlamentu a Rady (EU) 2024/3110, kterým se stanoví harmonizovaná pravidla pro uvádění stavebních výrobků na trh a zrušuje nařízení (EU) č. 305/2011, navržena a provedena tak, aby v případě požáru bylo omezeno šíření požáru na sousední stavby?",
+        "a": "musí",
+        "src": "příloha I, bod 2 „Požární bezpečnost staveb“ nařízení Evropského parlamentu a Rady (EU) 2024/3110.",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J5",
+        "q": "Musí být stavba podle nařízení Evropského parlamentu a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS, navržena a postavena takovým způsobem, aby v případě požáru bylo omezeno šíření požáru na sousední stavby?",
+        "a": "musí",
+        "src": "příloha 1, bod 2c) k nařízení Evropského parlamentu a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS\"",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "musí",
+          "nemusí",
+          "musí pouze při požáru uvnitř sousední stavby",
+          "nemusí, pokud jsou sousední stavby jiného vlastníka"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J6",
+      "officialPayload": {
+        "id": "J6",
+        "q": "Jako shromažďovací prostor se ve smyslu ČSN 73 0831 - Požární bezpečnost staveb - shromažďovací prostory posuzuje každý prostor,",
+        "a": "určený pro shromáždění většího počtu osob, ve kterém počet a hustota osob převyšují mezní normové hodnoty",
+        "src": "čl. 3.1 ČSN 73 0831 Požární bezpečnost staveb - shromažďovací prostory",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J6",
+        "q": "Jako shromažďovací prostor se ve smyslu ČSN 73 0831 - Požární bezpečnost staveb – shromažďovací prostory posuzuje každý prostor,",
+        "a": "určený pro shromáždění většího počtu osob, ve kterém počet a hustota osob převyšují mezní normové hodnoty",
+        "src": "čl. 3.1 ČSN 73 0831 Požární bezpečnost staveb – shromažďovací prostory",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "určený pro shromáždění většího počtu osob, ve kterém počet a hustota osob převyšují mezní normové hodnoty",
+          "určený pro každé shromáždění nejméně dvou osob bez ohledu na hustotu",
+          "výhradně prostor bez stálého pobytu osob",
+          "určený k uskladnění materiálů bez shromažďování osob"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": true
+    },
+    {
+      "id": "J7",
+      "officialPayload": {
+        "id": "J7",
+        "q": "Ministerstvo vnitra vykonává státní požární dozor podle § 31 odst. 1 písm. b) a c) zákona č. 133/1985 Sb., o požární ochraně u staveb",
+        "a": "které se mají uskutečnit na území dvou nebo více krajů, nebo u staveb, které si vyhradí",
+        "src": "§ 32 a), b) zákona č. 133/1985 Sb., o požární ochraně",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J7",
+        "q": "Ministerstvo vnitra vykonává státní požární dozor podle § 31 odst. 1 písm. b) a c) zákona č. 133/1985 Sb., o požární ochraně u staveb",
+        "a": "které se mají uskutečnit na území dvou nebo více krajů, nebo u staveb, které si vyhradí",
+        "src": "§ 32 a), b) zákona č. 133/1985 Sb., o požární ochraně",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "které se mají uskutečnit na území dvou nebo více krajů, nebo u staveb, které si vyhradí",
+          "výhradně u staveb drobných",
+          "u všech staveb bez ohledu na jejich územní působnost a vyhrazení",
+          "pouze u staveb v soukromém vlastnictví"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J8",
+      "officialPayload": {
+        "id": "J8",
+        "q": "Únikovou cestou se ve smyslu ČSN 73 0802 - Požární bezpečnost staveb - nevýrobní objekty rozumí",
+        "a": "komunikace v objektu nebo na objektu umožňující bezpečnou evakuaci osob z objektu ohroženého požárem nebo z jeho části na volné prostranství, popř. přístup požárních jednotek do prostorů napadených požárem",
+        "src": "čl. 3.22 ČSN 73 0802 Požární bezpečnost staveb - nevýrobní objekty",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J8",
+        "q": "Únikovou cestou se ve smyslu ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty rozumí",
+        "a": "komunikace v objektu nebo na objektu umožňující bezpečnou evakuaci osob z objektu ohroženého požárem nebo z jeho části na volné prostranství, popř. přístup požárních jednotek do prostorů napadených požárem",
+        "src": "čl. 3.22 ČSN 73 0802 Požární bezpečnost staveb – nevýrobní objekty",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "komunikace v objektu nebo na objektu umožňující bezpečnou evakuaci osob z objektu ohroženého požárem nebo z jeho části na volné prostranství, popř. přístup požárních jednotek do prostorů napadených požárem",
+          "výhradně příjezdová komunikace pro vozidla mimo objekt",
+          "pouze nejkratší chodba bez posouzení bezpečnosti evakuace",
+          "libovolná komunikace bez ohledu na to, kam vede"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": true
+    },
+    {
+      "id": "J9",
+      "officialPayload": {
+        "id": "J9",
+        "q": "Při změně dokončené stavby, změně v užívání stavby nebo při udržovacích pracích se podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, postupuje",
+        "a": "podle ČSN 73 0834 Požární bezpečnost staveb – změny staveb",
+        "src": "§ 31 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, ve znění pozdějších předpisů, ČSN 73 0834 Požární bezpečnost staveb – Změny staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J9",
+        "q": "Při změně dokončené stavby, změně v užívání stavby nebo při udržovacích pracích se podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, postupuje",
+        "a": "podle ČSN 73 0834 Požární bezpečnost staveb – změny staveb",
+        "src": "§ 31 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, ve znění pozdějších předpisů, ČSN 73 0834 Požární bezpečnost staveb – Změny staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "podle ČSN 73 0834 Požární bezpečnost staveb – změny staveb",
+          "výhradně podle normy pro akustiku budov",
+          "výhradně podle normy pro zakládání staveb",
+          "pouze podle normy ČSN 73 4130"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J10",
+      "officialPayload": {
+        "id": "J10",
+        "q": "Požárně dělicí a nosná stavební konstrukce u stavby se 3 a více nadzemními podlažími musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, navržena s požární odolností",
+        "a": "nejméně 30 minut, nestanoví-li české technické normy zde uvedené požární odolnost vyšší",
+        "src": "§ 5 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J10",
+        "q": "Požárně dělicí a nosná stavební konstrukce u stavby se 3 a více nadzemními podlažími musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, navržena s požární odolností",
+        "a": "nejméně 30 minut, nestanoví-li české technické normy zde uvedené požární odolnost vyšší",
+        "src": "§ 5 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "nejméně 30 minut, nestanoví-li české technické normy zde uvedené požární odolnost vyšší",
+          "nejméně 15 minut, bez ohledu na případné vyšší normové požadavky",
+          "nejméně 20 minut, pokud zvláštní norma nestanoví jinak",
+          "nejméně 10 minut"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J11",
+      "officialPayload": {
+        "id": "J11",
+        "q": "Nášlapná vrstva podlahy v chráněné únikové cestě musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, navržena z hmot třídy reakce na oheň",
+        "a": "nejméně Cfl-s1",
+        "src": "§ 10 odst. 3 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J11",
+        "q": "Nášlapná vrstva podlahy v chráněné únikové cestě musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, navržena z hmot třídy reakce na oheň",
+        "a": "nejméně Cfl-s1",
+        "src": "§ 10 odst. 3 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "nejméně Cfl-s1",
+          "nejméně Dfl-s1",
+          "nejméně Efl",
+          "nejméně Ffl"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J12",
+      "officialPayload": {
+        "id": "J12",
+        "q": "Normativním požadavkem se podle vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci), rozumí",
+        "a": "konkrétní technický požadavek obsažený v české technické normě, jehož dodržením se považuje požadavek příslušného ustanovení vyhlášky za splněný; neexistuje-li pro příslušnou oblast platná česká technická norma, považuje se za normativní požadavek konkrétní technická specifikace obsažená ve veřejně dostupném uznávaném normativním dokumentu",
+        "src": "§ 1 písm. f) vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J12",
+        "q": "Normativním požadavkem se podle vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci), rozumí",
+        "a": "konkrétní technický požadavek obsažený v české technické normě, jehož dodržením se považuje požadavek příslušného ustanovení vyhlášky za splněný; neexistuje-li pro příslušnou oblast platná česká technická norma, považuje se za normativní požadavek konkrétní technická specifikace obsažená ve veřejně dostupném uznávaném normativním dokumentu",
+        "src": "§ 1 písm. f) vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "konkrétní technický požadavek obsažený v české technické normě, jehož dodržením se považuje požadavek příslušného ustanovení vyhlášky za splněný; neexistuje-li pro příslušnou oblast platná česká technická norma, považuje se za normativní požadavek konkrétní technická specifikace obsažená ve veřejně dostupném uznávaném normativním dokumentu",
+          "libovolné doporučení dodavatele bez vazby na předpis",
+          "každý požadavek uvedený v cenové nabídce",
+          "výhradně pokyn stavebníka bez vztahu k technické normě"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J13",
+      "officialPayload": {
+        "id": "J13",
+        "q": "Odstupová vzdálenost se podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, musí porovnat s bezpečnostní vzdáleností. Pro vymezení požárně nebezpečného prostoru se použije",
+        "a": "větší z těchto vzdáleností",
+        "src": "§ 11 odst. 3 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J13",
+        "q": "Odstupová vzdálenost se podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, musí porovnat s bezpečnostní vzdáleností. Pro vymezení požárně nebezpečného prostoru se použije",
+        "a": "větší z těchto vzdáleností",
+        "src": "§ 11 odst. 3 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "větší z těchto vzdáleností",
+          "menší z těchto vzdáleností",
+          "aritmetický průměr vzdáleností",
+          "vždy pouze odstupová vzdálenost bez porovnání"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J14",
+      "officialPayload": {
+        "id": "J14",
+        "q": "Jednotlivá garáž nebo přístřešek pro osobní, dodávková nebo jednostopá vozidla mohou být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, součástí požárního úseku rodinného domu nebo stavby pro rodinnou rekreaci,",
+        "a": "není-li plocha požárního úseku rodinného domu nebo stavby pro rodinnou rekreaci větší než 600 m2",
+        "src": "§ 15 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J14",
+        "q": "Jednotlivá garáž nebo přístřešek pro osobní, dodávková nebo jednostopá vozidla mohou být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, součástí požárního úseku rodinného domu nebo stavby pro rodinnou rekreaci,",
+        "a": "není-li plocha požárního úseku rodinného domu nebo stavby pro rodinnou rekreaci větší než 600 m2",
+        "src": "§ 15 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "600 m²",
+          "300 m²",
+          "1 200 m²",
+          "Bez omezení plochy."
+        ],
+        "kind": "curated",
+        "q": "Jaká největší plocha požárního úseku rodinného domu nebo stavby pro rodinnou rekreaci umožňuje podle uvedeného předpisu začlenit jednotlivou garáž či přístřešek pro vozidla do tohoto požárního úseku?"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J15",
+      "officialPayload": {
+        "id": "J15",
+        "q": "Rodinný dům a každý byt v rodinném a bytovém domě musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, vybaven",
+        "a": "zařízením autonomní detekce a signalizace uvedeným v příloze č. 5",
+        "src": "§ 15 odst. 5 a§ 16 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J15",
+        "q": "Rodinný dům a každý byt v rodinném a bytovém domě musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, vybaven",
+        "a": "zařízením autonomní detekce a signalizace uvedeným v příloze č. 5",
+        "src": "§ 15 odst. 5 a § 16 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "zařízením autonomní detekce a signalizace uvedeným v příloze č. 5",
+          "výhradně ručním hlásičem napojeným na pult centrální ochrany",
+          "pouze běžným zvonkem",
+          "výhradně detektorem oxidu uhličitého bez požární signalizace"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J16",
+      "officialPayload": {
+        "id": "J16",
+        "q": "Požárně nebezpečný prostor musí být vymezen podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, rovněž u",
+        "a": "volného skladu hořlavých látek, technologického zařízení, klece na skladování tlakových láhví, a výrobků a zařízení, které jsou považovány za stavbu podle zvláštního právního předpisu",
+        "src": "§ 11 odst. 4 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J16",
+        "q": "Požárně nebezpečný prostor musí být vymezen podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, rovněž u",
+        "a": "volného skladu hořlavých látek, technologického zařízení, klece na skladování tlakových láhví, a výrobků a zařízení, které jsou považovány za stavbu podle zvláštního právního předpisu",
+        "src": "§ 11 odst. 4 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "volného skladu hořlavých látek, technologického zařízení, klece na skladování tlakových láhví, a výrobků a zařízení, které jsou považovány za stavbu podle zvláštního právního předpisu",
+          "pouze obytných místností bez ohledu na druh stavby",
+          "výhradně podzemních komunikací",
+          "pouze pozemků bez staveb a zařízení"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J17",
+      "officialPayload": {
+        "id": "J17",
+        "q": "Požární úseky stavby s vnitřním shromažďovacím prostorem a navazující únikové cesty musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, vybaveny",
+        "a": "nouzovým osvětlením",
+        "src": "§ 19 odst. 6 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J17",
+        "q": "Požární úseky stavby s vnitřním shromažďovacím prostorem a navazující únikové cesty musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, vybaveny",
+        "a": "nouzovým osvětlením",
+        "src": "§ 19 odst. 6 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "nouzovým osvětlením",
+          "pouze běžným osvětlením bez nouzové funkce",
+          "výhradně venkovním osvětlením fasády",
+          "pouze zásuvkami pro přenosná svítidla"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J18",
+      "officialPayload": {
+        "id": "J18",
+        "q": "Na povrchovou stavební úpravu stěny, stropu a podhledu vnitřního shromažďovacího prostoru musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, použity stavební výrobky třídy reakce na oheň",
+        "a": "nejméně B-s1-d0, které splňují požadavek na šíření plamene podle české technické normy uvedené v příloze č. 1 části 11 bodu 2",
+        "src": "§ 19 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J18",
+        "q": "Na povrchovou stavební úpravu stěny, stropu a podhledu vnitřního shromažďovacího prostoru musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, použity stavební výrobky třídy reakce na oheň",
+        "a": "nejméně B-s1-d0, které splňují požadavek na šíření plamene podle české technické normy uvedené v příloze č. 1 části 11 bodu 2",
+        "src": "§ 19 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "nejméně B-s1-d0, které splňují požadavek na šíření plamene podle české technické normy uvedené v příloze č. 1 části 11 bodu 2",
+          "nejméně C-s1-d0",
+          "nejméně D-s2-d2",
+          "nejméně E"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J19",
+      "officialPayload": {
+        "id": "J19",
+        "q": "Stavba musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, umístěna a navržena tak, aby podle druhu splňovala technické podmínky požární ochrany, například na",
+        "a": "odstupové vzdálenosti a požárně nebezpečný prostor, stanovené v českých technických normách uvedených v příloze č. 1 části 1, pokud zvláštní právní předpis nestanoví jinak",
+        "src": "§ 2 odst. 1 písm. a) vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J19",
+        "q": "Stavba musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, umístěna a navržena tak, aby podle druhu splňovala technické podmínky požární ochrany, například na",
+        "a": "odstupové vzdálenosti a požárně nebezpečný prostor, stanovené v českých technických normách uvedených v příloze č. 1 části 1, pokud zvláštní právní předpis nestanoví jinak",
+        "src": "§ 2 odst. 1 písm. a) vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "odstupové vzdálenosti a požárně nebezpečný prostor, stanovené v českých technických normách uvedených v příloze č. 1 části 1, pokud zvláštní právní předpis nestanoví jinak",
+          "výhradně barevné provedení fasády",
+          "pouze cenu pozemku",
+          "pouze počet parkovacích stání bez ohledu na požární bezpečnost"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J20",
+      "officialPayload": {
+        "id": "J20",
+        "q": "Při navrhování stavby musí být ve smyslu vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, podle druhu stavby dále splněny technické podmínky požární ochrany na",
+        "a": "stavební konstrukce, technologická zařízení, evakuaci osob a zvířat, stanovené v českých technických normách uvedených v příloze č. 1 části 1, pokud zvláštní právní předpis nestanoví jinak",
+        "src": "§ 2 odst. 2 písm. a) a b) vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J20",
+        "q": "Při navrhování stavby musí být ve smyslu vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, podle druhu stavby dále splněny technické podmínky požární ochrany na",
+        "a": "stavební konstrukce, technologická zařízení, evakuaci osob a zvířat, stanovené v českých technických normách uvedených v příloze č. 1 části 1, pokud zvláštní právní předpis nestanoví jinak",
+        "src": "§ 2 odst. 2 písm. a) a b) vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "stavební konstrukce, technologická zařízení, evakuaci osob a zvířat, stanovené v českých technických normách uvedených v příloze č. 1 části 1, pokud zvláštní právní předpis nestanoví jinak",
+          "výhradně estetické řešení fasády",
+          "pouze termín dokončení stavby",
+          "výhradně způsob financování evakuace bez technických podmínek"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J21",
+      "officialPayload": {
+        "id": "J21",
+        "q": "Střešní plášť, který se nachází v požárně nebezpečném prostoru, musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, navržen s klasifikací",
+        "a": "BROOF (t3) pro požadovaný sklon",
+        "src": "§ 7 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J21",
+        "q": "Střešní plášť, který se nachází v požárně nebezpečném prostoru, musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, navržen s klasifikací",
+        "a": "BROOF (t3) pro požadovaný sklon",
+        "src": "§ 7 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "BROOF (t3) pro požadovaný sklon",
+          "BROOF (t1) bez ohledu na požadavek t3",
+          "CROOF (t3)",
+          "FROOF (t3)"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J22",
+      "officialPayload": {
+        "id": "J22",
+        "q": "Ve stavbě mateřské školy, základní školy, základní nebo střední školy určené pro žáky nebo děti se zdravotním postižením a ve stavbě, ve které jsou prostory určené pro poskytování služby péče o dítě v dětské skupině, nesmí být na únikové cestě v souladu s vyhláškou č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, použity:",
+        "a": "kývavé nebo turniketové dveře",
+        "src": "§ 23 odst. 4 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J22",
+        "q": "Ve stavbě mateřské školy, základní školy, základní nebo střední školy určené pro žáky nebo děti se zdravotním postižením a ve stavbě, ve které jsou prostory určené pro poskytování služby péče o dítě v dětské skupině, nesmí být na únikové cestě v souladu s vyhláškou č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, použity:",
+        "a": "kývavé nebo turniketové dveře",
+        "src": "§ 23 odst. 4 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "kývavé nebo turniketové dveře",
+          "všechny běžné otočné dveře bez výjimky",
+          "veškeré dveře otevírané ve směru úniku",
+          "všechny dveře vybavené panikovým kováním"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J23",
+      "officialPayload": {
+        "id": "J23",
+        "q": "Pro účely vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci), je požární nebezpečí definováno jako",
+        "a": "pravděpodobnost vzniku požáru nebo výbuchu s následným požárem",
+        "src": "§ 1 písm. h) vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J23",
+        "q": "Pro účely vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci), je požární nebezpečí definováno jako",
+        "a": "pravděpodobnost vzniku požáru nebo výbuchu s následným požárem",
+        "src": "§ 1 písm. h) vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "pravděpodobnost vzniku požáru nebo výbuchu s následným požárem",
+          "počet hasicích přístrojů v objektu",
+          "výhradně výše škody po již vzniklém požáru",
+          "pouze doba příjezdu hasičů"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J24",
+      "officialPayload": {
+        "id": "J24",
+        "q": "Při projektování požárně bezpečnostních zařízení se ve smyslu vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci), postupuje",
+        "a": "podle normativních požadavků, návrhy požárně bezpečnostních zařízení jsou nedílnou součástí požárně bezpečnostního řešení stavby",
+        "src": "§ 5 odst. 1 vyhlášky č. 246/2001 Sb.., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J24",
+        "q": "Při projektování požárně bezpečnostních zařízení se ve smyslu vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci), postupuje",
+        "a": "Podle normativních požadavků, návrhy požárně bezpečnostních zařízení jsou nedílnou součástí požárně bezpečnostního řešení stavby.",
+        "src": "§ 5 odst. 1 vyhlášky č. 246/2001 Sb.., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "Podle normativních požadavků, návrhy požárně bezpečnostních zařízení jsou nedílnou součástí požárně bezpečnostního řešení stavby.",
+          "pouze podle pokynů dodavatele bez normativních požadavků",
+          "bez začlenění návrhu zařízení do požárně bezpečnostního řešení",
+          "výhradně podle rozpočtu stavby"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J25",
+      "officialPayload": {
+        "id": "J25",
+        "q": "Podle vyhlášky o požární prevenci č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci), zabezpečuje při projektování dvou a více vzájemně se ovlivňujících požárně bezpečnostních zařízení koordinaci funkcí těchto zařízení",
+        "a": "zpracovatel požárně bezpečnostního řešení stavby",
+        "src": "§ 5 odst. 2 vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J25",
+        "q": "Podle vyhlášky o požární prevenci č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci), zabezpečuje při projektování dvou a více vzájemně se ovlivňujících požárně bezpečnostních zařízení koordinaci funkcí těchto zařízení",
+        "a": "zpracovatel požárně bezpečnostního řešení stavby",
+        "src": "§ 5 odst. 2 vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "zpracovatel požárně bezpečnostního řešení stavby",
+          "výhradně výrobce jednoho zařízení bez koordinace ostatních",
+          "výhradně stavební úřad",
+          "výhradně vlastník sousedního objektu"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J26",
+      "officialPayload": {
+        "id": "J26",
+        "q": "Zařízení tvořící systém ochrany stavby a jejího uživatele před bleskem nebo jinými atmosférickými elektrickými výboji musí být navrženo z výrobků",
+        "a": "třídy reakce na oheň nejméně A2",
+        "src": "§ 9 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J26",
+        "q": "Zařízení tvořící systém ochrany stavby a jejího uživatele před bleskem nebo jinými atmosférickými elektrickými výboji musí být navrženo z výrobků",
+        "a": "třídy reakce na oheň nejméně A2",
+        "src": "§ 9 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "třídy reakce na oheň nejméně A2",
+          "třídy reakce na oheň nejméně B",
+          "třídy reakce na oheň nejméně D",
+          "třídy reakce na oheň nejméně E"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J27",
+      "officialPayload": {
+        "id": "J27",
+        "q": "Ve stavbě s výškou 45 m a větší musí být nízkotlaká plynová kotelna umístěna",
+        "a": "na střeše nebo v posledním nadzemním podlaží a s plynovými rozvody vně obvodové konstrukce",
+        "src": "§ 9 odst. 3 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J27",
+        "q": "Ve stavbě s výškou 45 m a větší musí být nízkotlaká plynová kotelna umístěna",
+        "a": "na střeše nebo v posledním nadzemním podlaží a s plynovými rozvody vně obvodové konstrukce",
+        "src": "§ 9 odst. 3 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "na střeše nebo v posledním nadzemním podlaží a s plynovými rozvody vně obvodové konstrukce",
+          "výhradně v nejnižším podzemním podlaží",
+          "v libovolném podlaží bez dalších požadavků",
+          "výhradně v přízemí s plynovým rozvodem v chráněné únikové cestě"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J28",
+      "officialPayload": {
+        "id": "J28",
+        "q": "Nouzovým osvětlením musí být vybavena",
+        "a": "chráněná úniková cesta a částečně chráněná úniková cesta, pokud nahrazuje chráněnou únikovou cestu",
+        "src": "§ 10 odst. 1 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J28",
+        "q": "Nouzovým osvětlením musí být vybavena",
+        "a": "chráněná úniková cesta a částečně chráněná úniková cesta, pokud nahrazuje chráněnou únikovou cestu",
+        "src": "§ 10 odst. 1 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "chráněná úniková cesta a částečně chráněná úniková cesta, pokud nahrazuje chráněnou únikovou cestu",
+          "výhradně nechráněná úniková cesta bez ohledu na ostatní požadavky",
+          "pouze příjezdová komunikace k objektu",
+          "výhradně venkovní parkoviště"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J29",
+      "officialPayload": {
+        "id": "J29",
+        "q": "Stavba ubytovacího zařízení s projektovanou kapacitou nad 75 ubytovaných osob musí být vybavena",
+        "a": "domácím rozhlasem s nuceným poslechem",
+        "src": "§ 17 odst. 5 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J29",
+        "q": "Stavba ubytovacího zařízení s projektovanou kapacitou nad 75 ubytovaných osob musí být vybavena",
+        "a": "domácím rozhlasem s nuceným poslechem",
+        "src": "§ 17 odst. 5 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "domácím rozhlasem s nuceným poslechem",
+          "pouze běžným domovním zvonkem",
+          "výhradně ruční megafonovou soupravou bez rozhlasu",
+          "pouze signalizací v recepci bez možnosti vyrozumět ubytované"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J30",
+      "officialPayload": {
+        "id": "J30",
+        "q": "Ve stavbě ubytovacího zařízení s třemi a více nadzemními podlažími sloužící pro ubytování s projektovanou kapacitou 20 a více osob musí být na každém podlaží navrženy",
+        "a": "hadicové systémy pro prvotní zásah, a to v blízkosti přístupů ke schodištím nebo k východům, na únikových cestách a v místech s nebezpečím vzniku požáru, ve vzdálenosti nejvýše 25 m od sebe",
+        "src": "§ 17 odst. 9 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J30",
+        "q": "Ve stavbě ubytovacího zařízení s třemi a více nadzemními podlažími sloužící pro ubytování s projektovanou kapacitou 20 a více osob musí být na každém podlaží navrženy",
+        "a": "hadicové systémy pro prvotní zásah, a to v blízkosti přístupů ke schodištím nebo k východům, na únikových cestách a v místech s nebezpečím vzniku požáru, ve vzdálenosti nejvýše 25 m od sebe",
+        "src": "§ 17 odst. 9 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "hadicové systémy pro prvotní zásah, a to v blízkosti přístupů ke schodištím nebo k východům, na únikových cestách a v místech s nebezpečím vzniku požáru, ve vzdálenosti nejvýše 25 m od sebe",
+          "výhradně jeden hadicový systém v přízemí",
+          "hadicové systémy ve vzdálenosti nejvýše 50 m od sebe",
+          "hadicové systémy pouze v nejvyšším podlaží"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J31",
+      "officialPayload": {
+        "id": "J31",
+        "q": "Požárně dělicí a nosná stavební konstrukce stavby zdravotnického zařízení a zařízení sociální péče musí být navržena",
+        "a": "s požární odolností 30 minut, nestanoví-li česká technická norma požární odolnost vyšší",
+        "src": "§ 18 odst. 3 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J31",
+        "q": "Požárně dělicí a nosná stavební konstrukce stavby zdravotnického zařízení a zařízení sociální péče musí být navržena",
+        "a": "s požární odolností 30 minut, nestanoví-li česká technická norma požární odolnost vyšší",
+        "src": "§ 18 odst. 3 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "s požární odolností 30 minut, nestanoví-li česká technická norma požární odolnost vyšší",
+          "s požární odolností 15 minut",
+          "s požární odolností 20 minut",
+          "bez požadavku na požární odolnost"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J32",
+      "officialPayload": {
+        "id": "J32",
+        "q": "Servis nebo opravna sloužící i pro vozidla s pohonem na plynná paliva musí být vybaveny",
+        "a": "detektory úniku plynu a účinným větráním",
+        "src": "§ 22 odst. 3 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J32",
+        "q": "Servis nebo opravna sloužící i pro vozidla s pohonem na plynná paliva musí být vybaveny",
+        "a": "detektory úniku plynu a účinným větráním",
+        "src": "§ 22 odst. 3 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "detektory úniku plynu a účinným větráním",
+          "pouze teplotním čidlem bez detekce plynu a větrání",
+          "výhradně hasicím přístrojem bez detekce a větrání",
+          "pouze běžným osvětlením bez detekce plynu"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J33",
+      "officialPayload": {
+        "id": "J33",
+        "q": "Nosná konstrukce střechy nad shromažďovacím prostorem (sloužícím maximálně pro 2500 osob) a nosná konstrukce zajišťující stabilitu stavby musí být navržena",
+        "a": "s požární odolností odpovídající dvojnásobné hodnotě předpokládané doby evakuace osob, nejméně však 15 minut",
+        "src": "§ 19 odst. 8 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J33",
+        "q": "Nosná konstrukce střechy nad shromažďovacím prostorem (sloužícím maximálně pro 2500 osob) a nosná konstrukce zajišťující stabilitu stavby musí být navržena",
+        "a": "s požární odolností odpovídající dvojnásobné hodnotě předpokládané doby evakuace osob, nejméně však 15 minut",
+        "src": "§ 19 odst. 8 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "s požární odolností odpovídající dvojnásobné hodnotě předpokládané doby evakuace osob, nejméně však 15 minut",
+          "s požární odolností odpovídající polovině předpokládané doby evakuace",
+          "minimálně 5 minut bez ohledu na dobu evakuace",
+          "s požární odolností rovnou době evakuace bez dalšího bezpečnostního požadavku"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J34",
+      "officialPayload": {
+        "id": "J34",
+        "q": "Ve stavbě s vnitřním shromažďovacím prostorem druhu VP2 a VP3 podle české technické normy ČSN 73 0831 - Požární bezpečnost staveb - shromažďovací prostory musí být",
+        "a": "zřízen evakuační výtah, kromě případů, kde je z podlaží shromažďovacího prostoru umožněn únik na volné prostranství po rovině nebo rampě",
+        "src": "§ 19 odst. 9 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J34",
+        "q": "Ve stavbě s vnitřním shromažďovacím prostorem druhu VP2 a VP3 podle české technické normy ČSN 73 0831 - Požární bezpečnost staveb – shromažďovací prostory musí být",
+        "a": "zřízen evakuační výtah, kromě případů, kde je z podlaží shromažďovacího prostoru umožněn únik na volné prostranství po rovině nebo rampě",
+        "src": "§ 19 odst. 9 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "zřízen evakuační výtah, kromě případů, kde je z podlaží shromažďovacího prostoru umožněn únik na volné prostranství po rovině nebo rampě",
+          "výhradně běžný nákladní výtah bez evakuační funkce",
+          "vždy pouze eskalátor",
+          "žádný evakuační výtah bez ohledu na způsob úniku"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J35",
+      "officialPayload": {
+        "id": "J35",
+        "q": "Dřevěná vyhlídková věž bez obvodových stěn musí být navržena",
+        "a": "s výškou nejvíce 30 m a s nechráněnou únikovou cestou",
+        "src": "§ 20 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J35",
+        "q": "Dřevěná vyhlídková věž bez obvodových stěn musí být navržena",
+        "a": "s výškou nejvíce 30 m a s nechráněnou únikovou cestou",
+        "src": "§ 20 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "s výškou nejvíce 30 m a s nechráněnou únikovou cestou",
+          "s výškou nejvýše 15 m a s chráněnou únikovou cestou",
+          "s výškou nejvýše 60 m a bez únikové cesty",
+          "bez omezení výšky a bez požadavku na únikovou cestu"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J36",
+      "officialPayload": {
+        "id": "J36",
+        "q": "Požární úsek garáže se zakladačovým systémem, který nesplňuje podmínky pro rychlý a účinný zásah jednotky požární ochrany, musí být vybaven",
+        "a": "stabilním hasicím zařízením alespoň s jednoduchým zásobováním vodou podle české technické normy uvedené v příloze č. 1 části 12",
+        "src": "§ 21 odst. 4 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J36",
+        "q": "Požární úsek garáže se zakladačovým systémem, který nesplňuje podmínky pro rychlý a účinný zásah jednotky požární ochrany, musí být vybaven",
+        "a": "stabilním hasicím zařízením alespoň s jednoduchým zásobováním vodou podle české technické normy uvedené v příloze č. 1 části 12",
+        "src": "§ 21 odst. 4 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "stabilním hasicím zařízením alespoň s jednoduchým zásobováním vodou podle české technické normy uvedené v příloze č. 1 části 12",
+          "pouze přenosným hasicím přístrojem bez stabilního zařízení",
+          "výhradně běžným osvětlením",
+          "pouze výstražnou tabulkou bez stabilního hasicího zařízení"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J37",
+      "officialPayload": {
+        "id": "J37",
+        "q": "Podle stupně ochrany, kterou únikové cesty poskytují unikajícím osobám, se ve smyslu ČSN 73 0802 - Požární bezpečnost staveb - nevýrobní objekty rozlišují únikové cesty na",
+        "a": "nechráněné a chráněné",
+        "src": "čl. 9.1.1 ČSN 73 0802 - Požární bezpečnost staveb - nevýrobní objekty",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J37",
+        "q": "Podle stupně ochrany, kterou únikové cesty poskytují unikajícím osobám, se ve smyslu ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty rozlišují únikové cesty na",
+        "a": "nechráněné a chráněné",
+        "src": "čl. 9.1.1 ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "nechráněné a chráněné",
+          "vnitřní a vnější bez ohledu na stupeň ochrany",
+          "osobní a nákladní",
+          "krátké a dlouhé podle délky"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": true
+    },
+    {
+      "id": "J38",
+      "officialPayload": {
+        "id": "J38",
+        "q": "Chráněnou únikovou cestou se ve smyslu ČSN 73 0802 - Požární bezpečnost staveb - nevýrobní objekty rozumí",
+        "a": "trvale volný komunikační prostor, vedoucí k východu na volné prostranství, chráněný proti účinkům požáru",
+        "src": "čl. 3.24 ČSN 73 0802 - Požární bezpečnost staveb - nevýrobní objekty",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J38",
+        "q": "Chráněnou únikovou cestou se ve smyslu ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty rozumí",
+        "a": "trvale volný komunikační prostor, vedoucí k východu na volné prostranství, chráněný proti účinkům požáru",
+        "src": "čl. 3.24 ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "trvale volný komunikační prostor, vedoucí k východu na volné prostranství, chráněný proti účinkům požáru",
+          "každá chodba s dveřmi bez požární ochrany",
+          "pouze prostor před vstupem do objektu",
+          "libovolný schodišťový prostor bez ochrany proti účinkům požáru"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": true
+    },
+    {
+      "id": "J39",
+      "officialPayload": {
+        "id": "J39",
+        "q": "Chráněné únikové cesty se podle ČSN 73 0802 - Požární bezpečnost staveb - nevýrobní objekty typově člení na",
+        "a": "chráněné únikové cesty typu A, B a C",
+        "src": "čl. 9.4.1 ČSN 73 0802 - Požární bezpečnost staveb - nevýrobní objekty",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J39",
+        "q": "Chráněné únikové cesty se podle ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty typově člení na",
+        "a": "chráněné únikové cesty typu A, B a C",
+        "src": "čl. 9.4.1 ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "chráněné únikové cesty typu A, B a C",
+          "typy 1, 2 a 3",
+          "typy A, B, C a D",
+          "typy X a Y"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": true
+    },
+    {
+      "id": "J40",
+      "officialPayload": {
+        "id": "J40",
+        "q": "Obsah a rozsah požárně bezpečnostního řešení stanoví",
+        "a": "§ 41 vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)",
+        "src": "§ 41 vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J40",
+        "q": "Obsah a rozsah požárně bezpečnostního řešení stanoví",
+        "a": "§ 41 vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)",
+        "src": "§ 41 vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "§ 41 vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)",
+          "§ 52 katastrálního zákona",
+          "§ 6 občanského zákoníku",
+          "příloha č. 2 živnostenského zákona"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J41",
+      "officialPayload": {
+        "id": "J41",
+        "q": "Státní požární dozor se, v rozsahu podle § 31 odst. 1 písm. b) a c) zákona č. 133/1985 Sb., o požární ochraně, nevykonává u stavby kategorie",
+        "a": "kategorie 0 a I",
+        "src": "§ 40 odst. 1 zákona č. 133/1985 Sb., o požární ochraně",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J41",
+        "q": "Státní požární dozor se, v rozsahu podle § 31 odst. 1 písm. b) a c) zákona č. 133/1985 Sb., o požární ochraně, nevykonává u stavby kategorie",
+        "a": "kategorie 0 a I",
+        "src": "§ 40 odst. 1 zákona č. 133/1985 Sb., o požární ochraně",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "Kategorie 0 a I.",
+          "Kategorie II a III.",
+          "Pouze kategorie III.",
+          "Všechny kategorie."
+        ],
+        "kind": "curated",
+        "q": "U staveb kterých kategorií se nevykonává státní požární dozor v rozsahu § 31 odst. 1 písm. b) a c) zákona o požární ochraně?"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J42",
+      "officialPayload": {
+        "id": "J42",
+        "q": "Požárně bezpečnostní řešení se zpracovává pro stavby",
+        "a": "kategorie I, II a III",
+        "src": "§ 40 odst. 2 zákona č. 133/1985 Sb., o požární ochraně",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J42",
+        "q": "Požárně bezpečnostní řešení se zpracovává pro stavby",
+        "a": "kategorie I, II a III",
+        "src": "§ 40 odst. 2 zákona č. 133/1985 Sb., o požární ochraně",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "kategorie I, II a III",
+          "pouze kategorie 0",
+          "pouze kategorie III",
+          "všechny stavby včetně kategorie 0 bez výjimky"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J43",
+      "officialPayload": {
+        "id": "J43",
+        "q": "Z hlediska požární bezpečnosti a ochrany obyvatelstva se stavba člení na",
+        "a": "stavbu kategorie 0 – nepředstavující zvláštní nebezpečí, stavbu kategorie I – představující mírné nebezpečí, stavbu kategorie II – představující vyšší nebezpečí a stavbu kategorie III – představující vysoké nebezpečí",
+        "src": "§ 39 odst. 1 zákona č. 133/1985 Sb., o požární ochraně",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J43",
+        "q": "Z hlediska požární bezpečnosti a ochrany obyvatelstva se stavba člení na",
+        "a": "stavbu kategorie 0 – nepředstavující zvláštní nebezpečí, stavbu kategorie I – představující mírné nebezpečí, stavbu kategorie II – představující vyšší nebezpečí a stavbu kategorie III – představující vysoké nebezpečí",
+        "src": "§ 39 odst. 1 zákona č. 133/1985 Sb., o požární ochraně",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "stavbu kategorie 0 – nepředstavující zvláštní nebezpečí, stavbu kategorie I – představující mírné nebezpečí, stavbu kategorie II – představující vyšší nebezpečí a stavbu kategorie III – představující vysoké nebezpečí",
+          "stavby pouze kategorie A a B",
+          "stavby pouze drobné a vyhrazené podle stavebního zákona",
+          "stavby pouze kategorie 0 a I"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J44",
+      "officialPayload": {
+        "id": "J44",
+        "q": "Kdo je nadřízeným správním orgánem příslušným ke zrušení, potvrzení nebo změně vyjádření vydaného hasičským záchranným sborem kraje u stavby v rozsahu § 39 odst. 1 písm. c) zákona o požární ochraně?",
+        "a": "ředitel Hasičského záchranného sboru kraje",
+        "src": "§ 31 odst. 6 písm. a) zákona č. 133/1985 Sb., o požární ochraně",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J44",
+        "q": "Nadřízeným správním orgánem příslušným ke zrušení, potvrzení nebo změně závazného stanoviska na úseku požární ochrany vydaného hasičským záchranným sborem kraje je u stavby kategorie II",
+        "a": "ředitel hasičského záchranného sboru kraje",
+        "src": "§ 31 odst. 6 písm. a) zákona č. 133/1985 Sb., o požární ochraně",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "ředitel hasičského záchranného sboru kraje",
+          "Ministerstvo financí",
+          "katastrální úřad",
+          "Ministerstvo vnitra – generální ředitelství HZS ČR jako orgán příslušný pro každou kategorii bez rozdílu"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J45",
+      "officialPayload": {
+        "id": "J45",
+        "q": "Nadřízeným správním orgánem příslušným ke zrušení, potvrzení nebo změně závazného stanoviska na úseku požární ochrany vydaného hasičským záchranným sborem kraje je u stavby kategorie III",
+        "a": "Ministerstvo vnitra – generální ředitelství hasičského záchranného sboru České republiky",
+        "src": "§ 31 odst. 6 písm. b) zákona č. 133/1985 Sb., o požární ochraně",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J45",
+        "q": "Nadřízeným správním orgánem příslušným ke zrušení, potvrzení nebo změně závazného stanoviska na úseku požární ochrany vydaného hasičským záchranným sborem kraje je u stavby kategorie III",
+        "a": "Ministerstvo vnitra – generální ředitelství hasičského záchranného sboru České republiky",
+        "src": "§ 31 odst. 6 písm. b) zákona č. 133/1985 Sb., o požární ochraně",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "Ministerstvo vnitra – generální ředitelství hasičského záchranného sboru České republiky",
+          "ředitel hasičského záchranného sboru kraje",
+          "katastrální úřad",
+          "Ministerstvo dopravy"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J46",
+      "officialPayload": {
+        "id": "J46",
+        "q": "Kritéria a charakteristiku stavby pro její zařazení do kategorie z hlediska požární bezpečnosti a ochrany obyvatelstva stanoví",
+        "a": "vyhláška č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva",
+        "src": "Vyhláška č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J46",
+        "q": "Kritéria a charakteristiku stavby pro její zařazení do kategorie z hlediska požární bezpečnosti a ochrany obyvatelstva stanoví",
+        "a": "vyhláška č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva",
+        "src": "Vyhláška č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "vyhláška č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva",
+          "vyhláška č. 146/2024 Sb. o požadavcích na výstavbu",
+          "zákon č. 256/2013 Sb. o katastru nemovitostí",
+          "vyhláška č. 131/2024 Sb. o dokumentaci staveb"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J47",
+      "officialPayload": {
+        "id": "J47",
+        "q": "Třídou využití se pro potřeby kategorizace staveb z hlediska požární bezpečnosti a ochrany obyvatelstva rozumí",
+        "a": "kritérium, podle kterého se hodnotí stavba na základě podmínek objektové evakuace, a to s ohledem na využití stavby nebo její části pro spánek osob, pro veřejnost, nebo pro užívání osobami, jejichž evakuace při požáru je podmíněna asistencí dalších osob",
+        "src": "§ 2 písm. e) vyhlášky č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J47",
+        "q": "Třídou využití se pro potřeby kategorizace staveb z hlediska požární bezpečnosti a ochrany obyvatelstva rozumí",
+        "a": "kritérium, podle kterého se hodnotí stavba na základě podmínek objektové evakuace, a to s ohledem na využití stavby nebo její části pro spánek osob, pro veřejnost, nebo pro užívání osobami, jejichž evakuace při požáru je podmíněna asistencí dalších osob",
+        "src": "§ 2 písm. e) vyhlášky č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "kritérium, podle kterého se hodnotí stavba na základě podmínek objektové evakuace, a to s ohledem na využití stavby nebo její části pro spánek osob, pro veřejnost, nebo pro užívání osobami, jejichž evakuace při požáru je podmíněna asistencí dalších osob",
+          "kritérium podle ceny pozemku",
+          "kritérium podle použitého druhu základů",
+          "kritérium výhradně podle počtu parkovacích míst"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J48",
+      "officialPayload": {
+        "id": "J48",
+        "q": "Výškou stavby u stavby, která není budovou podle vyhlášky č. 460/2021 Sb., o kategorizaci staveb, z hlediska požární bezpečnosti a ochrany obyvatelstva je:",
+        "a": "výška nadzemní části stavby, ve které se předpokládá pobyt osob nebo vedení požárního zásahu",
+        "src": "§ 2 písm. d) vyhlášky č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J48",
+        "q": "Výškou stavby u stavby, která není budovou podle vyhlášky č. 460/2021 Sb., o kategorizaci staveb, z hlediska požární bezpečnosti a ochrany obyvatelstva je:",
+        "a": "výška nadzemní části stavby, ve které se předpokládá pobyt osob nebo vedení požárního zásahu",
+        "src": "§ 2 písm. d) vyhlášky č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "výška nadzemní části stavby, ve které se předpokládá pobyt osob nebo vedení požárního zásahu",
+          "hloubka základové spáry pod terénem",
+          "výhradně výška nejvyššího technického stožáru bez souvislosti s pobytem či zásahem",
+          "pouze výška nejnižšího podzemního podlaží"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J49",
+      "officialPayload": {
+        "id": "J49",
+        "q": "Nejvyšší třídou využití podle vyhlášky č. 460/2021 Sb., o kategorizaci staveb, z hlediska požární bezpečnosti a ochrany obyvatelstva je",
+        "a": "pátá třída využití",
+        "src": "§ 5 odst. 4 vyhlášky č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J49",
+        "q": "Nejvyšší třídou využití podle vyhlášky č. 460/2021 Sb., o kategorizaci staveb, z hlediska požární bezpečnosti a ochrany obyvatelstva je",
+        "a": "pátá třída využití",
+        "src": "§ 5 odst. 4 vyhlášky č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "pátá třída využití",
+          "třetí třída využití",
+          "čtvrtá třída využití",
+          "šestá třída využití"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    },
+    {
+      "id": "J50",
+      "officialPayload": {
+        "id": "J50",
+        "q": "Stavba je podle vyhlášky č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva zařazena do příslušné kategorie:",
+        "a": "vždycky jako celek, každá jednotlivá stavba",
+        "src": "§ 3 odst. 1 vyhlášky č. 460/2021 Sb., o kategorizaci staveb z hlediska",
+        "topic": "J"
+      },
+      "baselinePayload": {
+        "id": "J50",
+        "q": "Stavba je podle vyhlášky č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva zařazena do příslušné kategorie:",
+        "a": "vždycky jako celek, každá jednotlivá stavba",
+        "src": "§ 3 odst. 1 vyhlášky č. 460/2021 Sb., o kategorizaci staveb z hlediska",
+        "topic": "J"
+      },
+      "baselineReviewed": {
+        "options": [
+          "vždycky jako celek, každá jednotlivá stavba",
+          "výhradně po jednotlivých požárních úsecích",
+          "vždy podle nejmenší místnosti stavby",
+          "pouze podle nejnižšího podlaží"
+        ],
+        "kind": "curated"
+      },
+      "recoveryStatus": "requires-current-payload-and-source-review",
+      "normAccessBlocked": false
+    }
+  ]
+}

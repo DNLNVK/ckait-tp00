@@ -1,0 +1,1064 @@
+{
+  "schema": 1,
+  "date": "2026-12-04",
+  "origin": "new-reconstruction-not-original-artifact",
+  "runtimeModified": false,
+  "originalWindowsArtifactsRecovered": false,
+  "acceptance": "blocked-no-two-pass-claim",
+  "sourceArtefacts": [
+    "reviews/official-ps-2026-11-25.json",
+    "reviews/official-edition-2026-11-25.json"
+  ],
+  "additions": [
+    {
+      "id": "O32",
+      "status": "blocked",
+      "canonical": {
+        "id": "O32",
+        "q": "Co se v elektroenergetice rozumí flexibilitou?",
+        "a": "schopnost řízené změny dodávky elektřiny do nebo z přenosové nebo distribuční soustavy v určitém časovém úseku oproti sjednanému nebo předpokládanému průběhu dodávky, v reakci na změny cen elektřiny nebo poptávku po takové změně",
+        "src": "§ 2 odst. 2 písm. a) bod 26 zákona č. 458/2000 Sb.",
+        "topic": "O"
+      },
+      "proposal": {
+        "q": "Co se v elektroenergetice rozumí flexibilitou?",
+        "options": [
+          "schopnost řízené změny dodávky elektřiny do nebo z přenosové nebo distribuční soustavy v určitém časovém úseku oproti sjednanému nebo předpokládanému průběhu dodávky, v reakci na změny cen elektřiny nebo poptávku po takové změně",
+          "Pouhá změna dodavatele elektřiny bez změny dodávky či odběru.",
+          "Každé přerušení dodávky způsobené poruchou bez možnosti řízení.",
+          "Schopnost ukládat pouze teplo bez vazby na dodávku elektřiny."
+        ],
+        "studySource": "§ 2 odst. 2 písm. a) bod 26 zákona č. 458/2000 Sb.",
+        "kind": "curated",
+        "flashcard": [
+          "Co se v elektroenergetice rozumí flexibilitou?",
+          "schopnost řízené změny dodávky elektřiny do nebo z přenosové nebo distribuční soustavy v určitém časovém úseku oproti sjednanému nebo předpokládanému průběhu dodávky, v reakci na změny cen elektřiny nebo poptávku po takové změně"
+        ],
+        "exam": {
+          "id": "O32",
+          "q": "Co se v elektroenergetice rozumí flexibilitou?",
+          "a": [
+            "schopnost řízené změny dodávky elektřiny do nebo z přenosové nebo distribuční soustavy v určitém časovém úseku oproti sjednanému nebo předpokládanému průběhu dodávky, v reakci na změny cen elektřiny nebo poptávku po takové změně",
+            "Pouhá změna dodavatele elektřiny bez změny dodávky či odběru.",
+            "Každé přerušení dodávky způsobené poruchou bez možnosti řízení.",
+            "Schopnost ukládat pouze teplo bez vazby na dodávku elektřiny."
+          ],
+          "correct": 0,
+          "why": "Studijní odpověď vychází z oficiálního podkladu: § 2 odst. 2 písm. a) bod 26 zákona č. 458/2000 Sb.. Účinnost a všechny výjimky vyžadují dokončení nové nezávislé revize."
+        }
+      },
+      "chapterPlacement": "O1",
+      "findings": "Canonical source question/answer preserved exactly; teaching layers are reconstructed and unaccepted."
+    },
+    {
+      "id": "O34",
+      "status": "blocked",
+      "canonical": {
+        "id": "O34",
+        "q": "Co je zařízení pro ukládání elektřiny?",
+        "a": "zařízení pro ukládání energie, které umožňuje odložení konečného užití elektřiny nebo její přeměnu do uložitelné formy a následnou zpětnou přeměnu na elektřinu; přečerpávací vodní elektrárna se za zařízení pro ukládání elektřiny nepovažuje",
+        "src": "§ 2 odst. 2 písm. a) bod 30 zákona č. 458/2000 Sb.",
+        "topic": "O"
+      },
+      "proposal": {
+        "q": "Co je zařízení pro ukládání elektřiny?",
+        "options": [
+          "zařízení pro ukládání energie, které umožňuje odložení konečného užití elektřiny nebo její přeměnu do uložitelné formy a následnou zpětnou přeměnu na elektřinu; přečerpávací vodní elektrárna se za zařízení pro ukládání elektřiny nepovažuje",
+          "Každá přečerpávací vodní elektrárna bez zákonné výjimky.",
+          "Zařízení umožňující jen nevratnou přeměnu elektřiny na teplo bez zpětné přeměny.",
+          "Výhradně elektroměr bez schopnosti uchovat energii."
+        ],
+        "studySource": "§ 2 odst. 2 písm. a) bod 30 zákona č. 458/2000 Sb.",
+        "kind": "curated",
+        "flashcard": [
+          "Co je zařízení pro ukládání elektřiny?",
+          "zařízení pro ukládání energie, které umožňuje odložení konečného užití elektřiny nebo její přeměnu do uložitelné formy a následnou zpětnou přeměnu na elektřinu; přečerpávací vodní elektrárna se za zařízení pro ukládání elektřiny nepovažuje"
+        ],
+        "exam": {
+          "id": "O34",
+          "q": "Co je zařízení pro ukládání elektřiny?",
+          "a": [
+            "zařízení pro ukládání energie, které umožňuje odložení konečného užití elektřiny nebo její přeměnu do uložitelné formy a následnou zpětnou přeměnu na elektřinu; přečerpávací vodní elektrárna se za zařízení pro ukládání elektřiny nepovažuje",
+            "Každá přečerpávací vodní elektrárna bez zákonné výjimky.",
+            "Zařízení umožňující jen nevratnou přeměnu elektřiny na teplo bez zpětné přeměny.",
+            "Výhradně elektroměr bez schopnosti uchovat energii."
+          ],
+          "correct": 0,
+          "why": "Studijní odpověď vychází z oficiálního podkladu: § 2 odst. 2 písm. a) bod 30 zákona č. 458/2000 Sb.. Účinnost a všechny výjimky vyžadují dokončení nové nezávislé revize."
+        }
+      },
+      "chapterPlacement": "O1",
+      "findings": "Canonical source question/answer preserved exactly; teaching layers are reconstructed and unaccepted."
+    },
+    {
+      "id": "O35",
+      "status": "blocked",
+      "canonical": {
+        "id": "O35",
+        "q": "Co je podružné měřicí zařízení podle energetického zákona?",
+        "a": "měřicí zařízení umístěné za měřicím zařízením provozovatele přenosové nebo distribuční soustavy, kterým se měří výroba, dodávka nebo odběr elektřiny jedné či více výroben, zařízení pro ukládání elektřiny nebo jiných elektrických zařízení",
+        "src": "§ 2 odst. 2 písm. a) bod 31 zákona č. 458/2000 Sb.",
+        "topic": "O"
+      },
+      "proposal": {
+        "q": "Co je podružné měřicí zařízení podle energetického zákona?",
+        "options": [
+          "měřicí zařízení umístěné za měřicím zařízením provozovatele přenosové nebo distribuční soustavy, kterým se měří výroba, dodávka nebo odběr elektřiny jedné či více výroben, zařízení pro ukládání elektřiny nebo jiných elektrických zařízení",
+          "Výhradně hlavní měření provozovatele distribuční soustavy před jeho měřicím bodem.",
+          "Jakýkoliv plynoměr bez vztahu k elektřině.",
+          "Pouze odhad spotřeby bez měřicího zařízení."
+        ],
+        "studySource": "§ 2 odst. 2 písm. a) bod 31 zákona č. 458/2000 Sb.",
+        "kind": "curated",
+        "flashcard": [
+          "Co je podružné měřicí zařízení podle energetického zákona?",
+          "měřicí zařízení umístěné za měřicím zařízením provozovatele přenosové nebo distribuční soustavy, kterým se měří výroba, dodávka nebo odběr elektřiny jedné či více výroben, zařízení pro ukládání elektřiny nebo jiných elektrických zařízení"
+        ],
+        "exam": {
+          "id": "O35",
+          "q": "Co je podružné měřicí zařízení podle energetického zákona?",
+          "a": [
+            "měřicí zařízení umístěné za měřicím zařízením provozovatele přenosové nebo distribuční soustavy, kterým se měří výroba, dodávka nebo odběr elektřiny jedné či více výroben, zařízení pro ukládání elektřiny nebo jiných elektrických zařízení",
+            "Výhradně hlavní měření provozovatele distribuční soustavy před jeho měřicím bodem.",
+            "Jakýkoliv plynoměr bez vztahu k elektřině.",
+            "Pouze odhad spotřeby bez měřicího zařízení."
+          ],
+          "correct": 0,
+          "why": "Studijní odpověď vychází z oficiálního podkladu: § 2 odst. 2 písm. a) bod 31 zákona č. 458/2000 Sb.. Účinnost a všechny výjimky vyžadují dokončení nové nezávislé revize."
+        }
+      },
+      "chapterPlacement": "O1",
+      "findings": "Canonical source question/answer preserved exactly; teaching layers are reconstructed and unaccepted."
+    },
+    {
+      "id": "O37",
+      "status": "blocked",
+      "canonical": {
+        "id": "O37",
+        "q": "Na jaké měření má právo osoba, pro jejíž předávací místo byla podána žádost o registraci přiřazení do skupiny sdílení u datového centra?",
+        "a": "na instalaci průběhového měření provozovatelem distribuční soustavy ve lhůtě 3 měsíců ode dne podání žádosti",
+        "src": "§ 49 odst. 8 zákona č. 458/2000 Sb.",
+        "topic": "O"
+      },
+      "proposal": {
+        "q": "Na jaké měření má právo osoba, pro jejíž předávací místo byla podána žádost o registraci přiřazení do skupiny sdílení u datového centra?",
+        "options": [
+          "na instalaci průběhového měření provozovatelem distribuční soustavy ve lhůtě 3 měsíců ode dne podání žádosti",
+          "Na průběhové měření až po pěti letech od podání žádosti.",
+          "Pouze na roční odhad bez instalace průběhového měření.",
+          "Na instalaci měření výhradně vlastními silami bez účasti distributora."
+        ],
+        "studySource": "§ 49 odst. 8 zákona č. 458/2000 Sb.",
+        "kind": "curated",
+        "flashcard": [
+          "Na jaké měření má právo osoba, pro jejíž předávací místo byla podána žádost o registraci přiřazení do skupiny sdílení u datového centra?",
+          "na instalaci průběhového měření provozovatelem distribuční soustavy ve lhůtě 3 měsíců ode dne podání žádosti"
+        ],
+        "exam": {
+          "id": "O37",
+          "q": "Na jaké měření má právo osoba, pro jejíž předávací místo byla podána žádost o registraci přiřazení do skupiny sdílení u datového centra?",
+          "a": [
+            "na instalaci průběhového měření provozovatelem distribuční soustavy ve lhůtě 3 měsíců ode dne podání žádosti",
+            "Na průběhové měření až po pěti letech od podání žádosti.",
+            "Pouze na roční odhad bez instalace průběhového měření.",
+            "Na instalaci měření výhradně vlastními silami bez účasti distributora."
+          ],
+          "correct": 0,
+          "why": "Studijní odpověď vychází z oficiálního podkladu: § 49 odst. 8 zákona č. 458/2000 Sb.. Účinnost a všechny výjimky vyžadují dokončení nové nezávislé revize."
+        }
+      },
+      "chapterPlacement": "O1",
+      "findings": "Canonical source question/answer preserved exactly; teaching layers are reconstructed and unaccepted."
+    },
+    {
+      "id": "O38",
+      "status": "blocked",
+      "canonical": {
+        "id": "O38",
+        "q": "Jaké měření se standardně požaduje u odběrného místa, jehož předávací místo je přiřazeno do skupiny sdílení?",
+        "a": "alespoň měření typu C kategorie C1 nebo C2; není-li technicky možné nebo ekonomicky únosné, lze použít C3 nebo měření typu B",
+        "src": "§ 5 odst. 2 písm. d) a odst. 3 vyhlášky č. 359/2020 Sb.",
+        "topic": "O"
+      },
+      "proposal": {
+        "q": "Jaké měření se standardně požaduje u odběrného místa, jehož předávací místo je přiřazeno do skupiny sdílení?",
+        "options": [
+          "alespoň měření typu C kategorie C1 nebo C2; není-li technicky možné nebo ekonomicky únosné, lze použít C3 nebo měření typu B",
+          "Pouze roční neprůběhové měření bez zákonných výjimek.",
+          "Výhradně měření typu A, jiné typy nejsou přípustné.",
+          "Žádné měření, při sdílení se spotřeba pouze odhaduje."
+        ],
+        "studySource": "§ 5 odst. 2 písm. d) a odst. 3 vyhlášky č. 359/2020 Sb.",
+        "kind": "curated",
+        "flashcard": [
+          "Jaké měření se standardně požaduje u odběrného místa, jehož předávací místo je přiřazeno do skupiny sdílení?",
+          "alespoň měření typu C kategorie C1 nebo C2; není-li technicky možné nebo ekonomicky únosné, lze použít C3 nebo měření typu B"
+        ],
+        "exam": {
+          "id": "O38",
+          "q": "Jaké měření se standardně požaduje u odběrného místa, jehož předávací místo je přiřazeno do skupiny sdílení?",
+          "a": [
+            "alespoň měření typu C kategorie C1 nebo C2; není-li technicky možné nebo ekonomicky únosné, lze použít C3 nebo měření typu B",
+            "Pouze roční neprůběhové měření bez zákonných výjimek.",
+            "Výhradně měření typu A, jiné typy nejsou přípustné.",
+            "Žádné měření, při sdílení se spotřeba pouze odhaduje."
+          ],
+          "correct": 0,
+          "why": "Studijní odpověď vychází z oficiálního podkladu: § 5 odst. 2 písm. d) a odst. 3 vyhlášky č. 359/2020 Sb.. Účinnost a všechny výjimky vyžadují dokončení nové nezávislé revize."
+        }
+      },
+      "chapterPlacement": "O1",
+      "findings": "Canonical source question/answer preserved exactly; teaching layers are reconstructed and unaccepted."
+    },
+    {
+      "id": "R20",
+      "status": "blocked",
+      "canonical": {
+        "id": "R20",
+        "q": "Co se považuje za budovu podle zákona o hospodaření energií?",
+        "a": "nadzemní stavba a její podzemní části uzavřené obvodovými stěnami a střechou, kde se používá energie k úpravě vnitřního prostředí",
+        "src": "§ 2 odst. 1 písm. p) zákona o hospodaření energií",
+        "topic": "R"
+      },
+      "proposal": {
+        "q": "Co se považuje za budovu podle zákona o hospodaření energií?",
+        "options": [
+          "nadzemní stavba a její podzemní části uzavřené obvodovými stěnami a střechou, kde se používá energie k úpravě vnitřního prostředí",
+          "Každá nezastřešená venkovní konstrukce, i bez úpravy vnitřního prostředí.",
+          "Výhradně obytný bytový dům, nikdy ne administrativní budova.",
+          "Pouze pozemek vedený v katastru jako stavební parcela."
+        ],
+        "studySource": "§ 2 odst. 1 písm. p) zákona o hospodaření energií",
+        "kind": "curated",
+        "flashcard": [
+          "Co se považuje za budovu podle zákona o hospodaření energií?",
+          "nadzemní stavba a její podzemní části uzavřené obvodovými stěnami a střechou, kde se používá energie k úpravě vnitřního prostředí"
+        ],
+        "exam": {
+          "id": "R20",
+          "q": "Co se považuje za budovu podle zákona o hospodaření energií?",
+          "a": [
+            "nadzemní stavba a její podzemní části uzavřené obvodovými stěnami a střechou, kde se používá energie k úpravě vnitřního prostředí",
+            "Každá nezastřešená venkovní konstrukce, i bez úpravy vnitřního prostředí.",
+            "Výhradně obytný bytový dům, nikdy ne administrativní budova.",
+            "Pouze pozemek vedený v katastru jako stavební parcela."
+          ],
+          "correct": 0,
+          "why": "Studijní odpověď vychází z oficiálního podkladu: § 2 odst. 1 písm. p) zákona o hospodaření energií. Účinnost a všechny výjimky vyžadují dokončení nové nezávislé revize."
+        }
+      },
+      "chapterPlacement": "R1",
+      "findings": "Canonical source question/answer preserved exactly; teaching layers are reconstructed and unaccepted."
+    },
+    {
+      "id": "R21",
+      "status": "blocked",
+      "canonical": {
+        "id": "R21",
+        "q": "Co je budova s téměř nulovou spotřebou energie?",
+        "a": "budova s velmi nízkou energetickou náročností, jejíž spotřeba je ve značném rozsahu pokryta z obnovitelných zdrojů",
+        "src": "§ 2 odst. 1 písm. w) zákona o hospodaření energií",
+        "topic": "R"
+      },
+      "proposal": {
+        "q": "Co je budova s téměř nulovou spotřebou energie?",
+        "options": [
+          "budova s velmi nízkou energetickou náročností, jejíž spotřeba je ve značném rozsahu pokryta z obnovitelných zdrojů",
+          "Budova, která za žádných okolností nesmí odebírat energii ze sítě.",
+          "Budova bez jakéhokoliv požadavku na energetickou náročnost.",
+          "Výhradně budova vyrábějící více elektřiny, než sama spotřebuje."
+        ],
+        "studySource": "§ 2 odst. 1 písm. w) zákona o hospodaření energií",
+        "kind": "curated",
+        "flashcard": [
+          "Co je budova s téměř nulovou spotřebou energie?",
+          "budova s velmi nízkou energetickou náročností, jejíž spotřeba je ve značném rozsahu pokryta z obnovitelných zdrojů"
+        ],
+        "exam": {
+          "id": "R21",
+          "q": "Co je budova s téměř nulovou spotřebou energie?",
+          "a": [
+            "budova s velmi nízkou energetickou náročností, jejíž spotřeba je ve značném rozsahu pokryta z obnovitelných zdrojů",
+            "Budova, která za žádných okolností nesmí odebírat energii ze sítě.",
+            "Budova bez jakéhokoliv požadavku na energetickou náročnost.",
+            "Výhradně budova vyrábějící více elektřiny, než sama spotřebuje."
+          ],
+          "correct": 0,
+          "why": "Studijní odpověď vychází z oficiálního podkladu: § 2 odst. 1 písm. w) zákona o hospodaření energií. Účinnost a všechny výjimky vyžadují dokončení nové nezávislé revize."
+        }
+      },
+      "chapterPlacement": "R1",
+      "findings": "Canonical source question/answer preserved exactly; teaching layers are reconstructed and unaccepted."
+    },
+    {
+      "id": "R22",
+      "status": "blocked",
+      "canonical": {
+        "id": "R22",
+        "q": "Co je větší změna dokončené budovy?",
+        "a": "změna více než 25 % plochy obálky budovy.",
+        "src": "§ 2 odst. 1 písm. s) zákona o hospodaření energií",
+        "topic": "R"
+      },
+      "proposal": {
+        "q": "Co je větší změna dokončené budovy?",
+        "options": [
+          "změna více než 25 % plochy obálky budovy.",
+          "Změna právě 25 % plochy obálky budovy bez překročení této hranice.",
+          "Každá výměna jedné vnitřní nenosné příčky bez změny obálky.",
+          "Pouze změna více než 75 % podlahové plochy."
+        ],
+        "studySource": "§ 2 odst. 1 písm. s) zákona o hospodaření energií",
+        "kind": "curated",
+        "flashcard": [
+          "Co je větší změna dokončené budovy?",
+          "změna více než 25 % plochy obálky budovy."
+        ],
+        "exam": {
+          "id": "R22",
+          "q": "Co je větší změna dokončené budovy?",
+          "a": [
+            "změna více než 25 % plochy obálky budovy.",
+            "Změna právě 25 % plochy obálky budovy bez překročení této hranice.",
+            "Každá výměna jedné vnitřní nenosné příčky bez změny obálky.",
+            "Pouze změna více než 75 % podlahové plochy."
+          ],
+          "correct": 0,
+          "why": "Studijní odpověď vychází z oficiálního podkladu: § 2 odst. 1 písm. s) zákona o hospodaření energií. Účinnost a všechny výjimky vyžadují dokončení nové nezávislé revize."
+        }
+      },
+      "chapterPlacement": "R1",
+      "findings": "Canonical source question/answer preserved exactly; teaching layers are reconstructed and unaccepted."
+    },
+    {
+      "id": "R23",
+      "status": "blocked",
+      "canonical": {
+        "id": "R23",
+        "q": "Co je ucelená část budovy?",
+        "a": "podlaží, byt nebo jiná část budovy, která je určena k samostatnému používání nebo byla za tímto účelem upravena",
+        "src": "§ 2 odst. 1 písm. q) zákona o hospodaření energií",
+        "topic": "R"
+      },
+      "proposal": {
+        "q": "Co je ucelená část budovy?",
+        "options": [
+          "podlaží, byt nebo jiná část budovy, která je určena k samostatnému používání nebo byla za tímto účelem upravena",
+          "Jen celá budova, žádná její část.",
+          "Pouze část pozemku mimo obvodové stěny budovy.",
+          "Každý samostatný kus technického zařízení bez stavebního prostoru."
+        ],
+        "studySource": "§ 2 odst. 1 písm. q) zákona o hospodaření energií",
+        "kind": "curated",
+        "flashcard": [
+          "Co je ucelená část budovy?",
+          "podlaží, byt nebo jiná část budovy, která je určena k samostatnému používání nebo byla za tímto účelem upravena"
+        ],
+        "exam": {
+          "id": "R23",
+          "q": "Co je ucelená část budovy?",
+          "a": [
+            "podlaží, byt nebo jiná část budovy, která je určena k samostatnému používání nebo byla za tímto účelem upravena",
+            "Jen celá budova, žádná její část.",
+            "Pouze část pozemku mimo obvodové stěny budovy.",
+            "Každý samostatný kus technického zařízení bez stavebního prostoru."
+          ],
+          "correct": 0,
+          "why": "Studijní odpověď vychází z oficiálního podkladu: § 2 odst. 1 písm. q) zákona o hospodaření energií. Účinnost a všechny výjimky vyžadují dokončení nové nezávislé revize."
+        }
+      },
+      "chapterPlacement": "R1",
+      "findings": "Canonical source question/answer preserved exactly; teaching layers are reconstructed and unaccepted."
+    },
+    {
+      "id": "R24",
+      "status": "blocked",
+      "canonical": {
+        "id": "R24",
+        "q": "Co je obálka budovy",
+        "a": "soubor všech teplosměnných konstrukcí na systémové hranici celé budovy, které jsou vystaveny přilehlému prostředí, jež tvoří venkovní vzduch, přilehlá zemina, vnitřní vzduch v přilehlém nevytápěném prostoru nebo sousední budově",
+        "src": "§ 2 odst. 1 písm. t) zákona o hospodaření energií",
+        "topic": "R"
+      },
+      "proposal": {
+        "q": "Co je obálka budovy",
+        "options": [
+          "soubor všech teplosměnných konstrukcí na systémové hranici celé budovy, které jsou vystaveny přilehlému prostředí, jež tvoří venkovní vzduch, přilehlá zemina, vnitřní vzduch v přilehlém nevytápěném prostoru nebo sousední budově",
+          "Jen viditelná vrstva venkovní fasády bez střechy a podlah.",
+          "Pouze konstrukce vnitřních nenosných příček mezi stejně vytápěnými místnostmi.",
+          "Jen soubor otopných těles a potrubí."
+        ],
+        "studySource": "§ 2 odst. 1 písm. t) zákona o hospodaření energií",
+        "kind": "curated",
+        "flashcard": [
+          "Co je obálka budovy",
+          "soubor všech teplosměnných konstrukcí na systémové hranici celé budovy, které jsou vystaveny přilehlému prostředí, jež tvoří venkovní vzduch, přilehlá zemina, vnitřní vzduch v přilehlém nevytápěném prostoru nebo sousední budově"
+        ],
+        "exam": {
+          "id": "R24",
+          "q": "Co je obálka budovy",
+          "a": [
+            "soubor všech teplosměnných konstrukcí na systémové hranici celé budovy, které jsou vystaveny přilehlému prostředí, jež tvoří venkovní vzduch, přilehlá zemina, vnitřní vzduch v přilehlém nevytápěném prostoru nebo sousední budově",
+            "Jen viditelná vrstva venkovní fasády bez střechy a podlah.",
+            "Pouze konstrukce vnitřních nenosných příček mezi stejně vytápěnými místnostmi.",
+            "Jen soubor otopných těles a potrubí."
+          ],
+          "correct": 0,
+          "why": "Studijní odpověď vychází z oficiálního podkladu: § 2 odst. 1 písm. t) zákona o hospodaření energií. Účinnost a všechny výjimky vyžadují dokončení nové nezávislé revize."
+        }
+      },
+      "chapterPlacement": "R1",
+      "findings": "Canonical source question/answer preserved exactly; teaching layers are reconstructed and unaccepted."
+    },
+    {
+      "id": "R25",
+      "status": "blocked",
+      "canonical": {
+        "id": "R25",
+        "q": "Čím a kdy se prokazuje splnění požadavků na energetickou náročnost při výstavbě nové budovy?",
+        "a": "splnění požadavků na energetickou náročnost při výstavbě nové budovy se prokazuje průkazem energetické náročnosti budovy zpracovaným podle skutečného provedení stavby, který dokládá stavebník k žádosti o vydání kolaudačního rozhodnutí.",
+        "src": "§ 7 odst. 1 zákona o hospodaření energií",
+        "topic": "R"
+      },
+      "proposal": {
+        "q": "Čím a kdy se prokazuje splnění požadavků na energetickou náročnost při výstavbě nové budovy?",
+        "options": [
+          "splnění požadavků na energetickou náročnost při výstavbě nové budovy se prokazuje průkazem energetické náročnosti budovy zpracovaným podle skutečného provedení stavby, který dokládá stavebník k žádosti o vydání kolaudačního rozhodnutí.",
+          "Pouze fakturou za spotřebu elektřiny po prvním roce provozu.",
+          "Výhradně geometrickým plánem před zahájením stavby.",
+          "Pouze průkazem sousední budovy, bez vazby na skutečné provedení."
+        ],
+        "studySource": "§ 7 odst. 1 zákona o hospodaření energií",
+        "kind": "curated",
+        "flashcard": [
+          "Čím a kdy se prokazuje splnění požadavků na energetickou náročnost při výstavbě nové budovy?",
+          "splnění požadavků na energetickou náročnost při výstavbě nové budovy se prokazuje průkazem energetické náročnosti budovy zpracovaným podle skutečného provedení stavby, který dokládá stavebník k žádosti o vydání kolaudačního rozhodnutí."
+        ],
+        "exam": {
+          "id": "R25",
+          "q": "Čím a kdy se prokazuje splnění požadavků na energetickou náročnost při výstavbě nové budovy?",
+          "a": [
+            "splnění požadavků na energetickou náročnost při výstavbě nové budovy se prokazuje průkazem energetické náročnosti budovy zpracovaným podle skutečného provedení stavby, který dokládá stavebník k žádosti o vydání kolaudačního rozhodnutí.",
+            "Pouze fakturou za spotřebu elektřiny po prvním roce provozu.",
+            "Výhradně geometrickým plánem před zahájením stavby.",
+            "Pouze průkazem sousední budovy, bez vazby na skutečné provedení."
+          ],
+          "correct": 0,
+          "why": "Studijní odpověď vychází z oficiálního podkladu: § 7 odst. 1 zákona o hospodaření energií. Účinnost a všechny výjimky vyžadují dokončení nové nezávislé revize."
+        }
+      },
+      "chapterPlacement": "R1",
+      "findings": "Canonical source question/answer preserved exactly; teaching layers are reconstructed and unaccepted."
+    },
+    {
+      "id": "R26",
+      "status": "blocked",
+      "canonical": {
+        "id": "R26",
+        "q": "Kdy je stavebník povinen plnit požadavky na budovu s téměř nulovou spotřebou energie?",
+        "a": "při výstavbě nové budovy",
+        "src": "§ 7 odst. 1 zákona o hospodaření energií",
+        "topic": "R"
+      },
+      "proposal": {
+        "q": "Kdy je stavebník povinen plnit požadavky na budovu s téměř nulovou spotřebou energie?",
+        "options": [
+          "při výstavbě nové budovy",
+          "Pouze při prodeji pozemku bez stavby.",
+          "Až při první výměně zdroje tepla, nikdy při nové výstavbě.",
+          "Pouze při převodu vlastnictví budovy starší než sto let."
+        ],
+        "studySource": "§ 7 odst. 1 zákona o hospodaření energií",
+        "kind": "curated",
+        "flashcard": [
+          "Kdy je stavebník povinen plnit požadavky na budovu s téměř nulovou spotřebou energie?",
+          "při výstavbě nové budovy"
+        ],
+        "exam": {
+          "id": "R26",
+          "q": "Kdy je stavebník povinen plnit požadavky na budovu s téměř nulovou spotřebou energie?",
+          "a": [
+            "při výstavbě nové budovy",
+            "Pouze při prodeji pozemku bez stavby.",
+            "Až při první výměně zdroje tepla, nikdy při nové výstavbě.",
+            "Pouze při převodu vlastnictví budovy starší než sto let."
+          ],
+          "correct": 0,
+          "why": "Studijní odpověď vychází z oficiálního podkladu: § 7 odst. 1 zákona o hospodaření energií. Účinnost a všechny výjimky vyžadují dokončení nové nezávislé revize."
+        }
+      },
+      "chapterPlacement": "R1",
+      "findings": "Canonical source question/answer preserved exactly; teaching layers are reconstructed and unaccepted."
+    },
+    {
+      "id": "R27",
+      "status": "blocked",
+      "canonical": {
+        "id": "R27",
+        "q": "Kdy lze zpracovat průkaz pro ucelenou část budovy?",
+        "a": "pokud má vlastní zdroj tepla/chladu nebo samostatně měřenou a centrálně regulovanou dodávku energie.",
+        "src": "§ 7a odst. 9 zákona o hospodaření energií",
+        "topic": "R"
+      },
+      "proposal": {
+        "q": "Kdy lze zpracovat průkaz pro ucelenou část budovy?",
+        "options": [
+          "pokud má vlastní zdroj tepla/chladu nebo samostatně měřenou a centrálně regulovanou dodávku energie.",
+          "Vždy pro libovolnou místnost bez ohledu na zdroj a měření energie.",
+          "Pouze pokud ucelená část nemá žádný přívod energie.",
+          "Nikdy, průkaz nelze za žádných podmínek zpracovat pro část budovy."
+        ],
+        "studySource": "§ 7a odst. 9 zákona o hospodaření energií",
+        "kind": "curated",
+        "flashcard": [
+          "Kdy lze zpracovat průkaz pro ucelenou část budovy?",
+          "pokud má vlastní zdroj tepla/chladu nebo samostatně měřenou a centrálně regulovanou dodávku energie."
+        ],
+        "exam": {
+          "id": "R27",
+          "q": "Kdy lze zpracovat průkaz pro ucelenou část budovy?",
+          "a": [
+            "pokud má vlastní zdroj tepla/chladu nebo samostatně měřenou a centrálně regulovanou dodávku energie.",
+            "Vždy pro libovolnou místnost bez ohledu na zdroj a měření energie.",
+            "Pouze pokud ucelená část nemá žádný přívod energie.",
+            "Nikdy, průkaz nelze za žádných podmínek zpracovat pro část budovy."
+          ],
+          "correct": 0,
+          "why": "Studijní odpověď vychází z oficiálního podkladu: § 7a odst. 9 zákona o hospodaření energií. Účinnost a všechny výjimky vyžadují dokončení nové nezávislé revize."
+        }
+      },
+      "chapterPlacement": "R1",
+      "findings": "Canonical source question/answer preserved exactly; teaching layers are reconstructed and unaccepted."
+    },
+    {
+      "id": "R28",
+      "status": "blocked",
+      "canonical": {
+        "id": "R28",
+        "q": "Jak dlouho platí průkaz energetické náročnosti?",
+        "a": "průkaz platí 10 let ode dne jeho vyhotovení nebo do provedení větší změny dokončené budovy, pro kterou byl zpracován, anebo do provedení změny způsobu vytápění, chlazení nebo přípravy teplé vody v této budově.",
+        "src": "§ 7a odst. 4 zákona o hospodaření energií",
+        "topic": "R"
+      },
+      "proposal": {
+        "q": "Jak dlouho platí průkaz energetické náročnosti?",
+        "options": [
+          "průkaz platí 10 let ode dne jeho vyhotovení nebo do provedení větší změny dokončené budovy, pro kterou byl zpracován, anebo do provedení změny způsobu vytápění, chlazení nebo přípravy teplé vody v této budově.",
+          "Vždy neomezeně, i po větší změně dokončené budovy.",
+          "Pouze jeden rok bez ohledu na změny budovy.",
+          "Vždy dvacet let a žádná změna vytápění platnost neovlivní."
+        ],
+        "studySource": "§ 7a odst. 4 zákona o hospodaření energií",
+        "kind": "curated",
+        "flashcard": [
+          "Jak dlouho platí průkaz energetické náročnosti?",
+          "průkaz platí 10 let ode dne jeho vyhotovení nebo do provedení větší změny dokončené budovy, pro kterou byl zpracován, anebo do provedení změny způsobu vytápění, chlazení nebo přípravy teplé vody v této budově."
+        ],
+        "exam": {
+          "id": "R28",
+          "q": "Jak dlouho platí průkaz energetické náročnosti?",
+          "a": [
+            "průkaz platí 10 let ode dne jeho vyhotovení nebo do provedení větší změny dokončené budovy, pro kterou byl zpracován, anebo do provedení změny způsobu vytápění, chlazení nebo přípravy teplé vody v této budově.",
+            "Vždy neomezeně, i po větší změně dokončené budovy.",
+            "Pouze jeden rok bez ohledu na změny budovy.",
+            "Vždy dvacet let a žádná změna vytápění platnost neovlivní."
+          ],
+          "correct": 0,
+          "why": "Studijní odpověď vychází z oficiálního podkladu: § 7a odst. 4 zákona o hospodaření energií. Účinnost a všechny výjimky vyžadují dokončení nové nezávislé revize."
+        }
+      },
+      "chapterPlacement": "R1",
+      "findings": "Canonical source question/answer preserved exactly; teaching layers are reconstructed and unaccepted."
+    },
+    {
+      "id": "R29",
+      "status": "blocked",
+      "canonical": {
+        "id": "R29",
+        "q": "Od jaké velikosti energeticky vztažné plochy budovy se musí plnit požadavky na energetickou náročnost?",
+        "a": "u budov s celkovou energeticky vztažnou plochou rovno nebo větší než 50 m2",
+        "src": "7 odst. 5 písm. a) zákona o hospodaření energií",
+        "topic": "R"
+      },
+      "proposal": {
+        "q": "Od jaké velikosti energeticky vztažné plochy budovy se musí plnit požadavky na energetickou náročnost?",
+        "options": [
+          "u budov s celkovou energeticky vztažnou plochou rovno nebo větší než 50 m2",
+          "Hranice je vždy 500 m², menší budovy nikdy nepodléhají požadavkům.",
+          "Požadavky se týkají jen budov s plochou menší než 50 m².",
+          "Hranice je výhradně podle zastavěné plochy pozemku, nikoli energeticky vztažné plochy."
+        ],
+        "studySource": "7 odst. 5 písm. a) zákona o hospodaření energií",
+        "kind": "curated",
+        "flashcard": [
+          "Od jaké velikosti energeticky vztažné plochy budovy se musí plnit požadavky na energetickou náročnost?",
+          "u budov s celkovou energeticky vztažnou plochou rovno nebo větší než 50 m2"
+        ],
+        "exam": {
+          "id": "R29",
+          "q": "Od jaké velikosti energeticky vztažné plochy budovy se musí plnit požadavky na energetickou náročnost?",
+          "a": [
+            "u budov s celkovou energeticky vztažnou plochou rovno nebo větší než 50 m2",
+            "Hranice je vždy 500 m², menší budovy nikdy nepodléhají požadavkům.",
+            "Požadavky se týkají jen budov s plochou menší než 50 m².",
+            "Hranice je výhradně podle zastavěné plochy pozemku, nikoli energeticky vztažné plochy."
+          ],
+          "correct": 0,
+          "why": "Studijní odpověď vychází z oficiálního podkladu: 7 odst. 5 písm. a) zákona o hospodaření energií. Účinnost a všechny výjimky vyžadují dokončení nové nezávislé revize."
+        }
+      },
+      "chapterPlacement": "R1",
+      "findings": "Canonical source question/answer preserved exactly; teaching layers are reconstructed and unaccepted."
+    },
+    {
+      "id": "R30",
+      "status": "blocked",
+      "canonical": {
+        "id": "R30",
+        "q": "U jakých rekreačních objektů se požadavky na snižování energetické náročnosti nevyžadují?",
+        "a": "u staveb pro rodinnou rekreaci užívaných jen část roku s odhadovanou spotřebou pod 25 % celoroční",
+        "src": "§ 7 odst. 5 písm. d) zákona o hospodaření energií",
+        "topic": "R"
+      },
+      "proposal": {
+        "q": "U jakých rekreačních objektů se požadavky na snižování energetické náročnosti nevyžadují?",
+        "options": [
+          "u staveb pro rodinnou rekreaci užívaných jen část roku s odhadovanou spotřebou pod 25 % celoroční",
+          "U všech staveb pro rodinnou rekreaci bez ohledu na dobu užívání a spotřebu.",
+          "Pouze u rekreačních objektů s odhadovanou spotřebou nad 75 % celoročního užívání.",
+          "U každé trvale celoročně užívané budovy, stačí ji nazvat rekreační."
+        ],
+        "studySource": "§ 7 odst. 5 písm. d) zákona o hospodaření energií",
+        "kind": "curated",
+        "flashcard": [
+          "U jakých rekreačních objektů se požadavky na snižování energetické náročnosti nevyžadují?",
+          "u staveb pro rodinnou rekreaci užívaných jen část roku s odhadovanou spotřebou pod 25 % celoroční"
+        ],
+        "exam": {
+          "id": "R30",
+          "q": "U jakých rekreačních objektů se požadavky na snižování energetické náročnosti nevyžadují?",
+          "a": [
+            "u staveb pro rodinnou rekreaci užívaných jen část roku s odhadovanou spotřebou pod 25 % celoroční",
+            "U všech staveb pro rodinnou rekreaci bez ohledu na dobu užívání a spotřebu.",
+            "Pouze u rekreačních objektů s odhadovanou spotřebou nad 75 % celoročního užívání.",
+            "U každé trvale celoročně užívané budovy, stačí ji nazvat rekreační."
+          ],
+          "correct": 0,
+          "why": "Studijní odpověď vychází z oficiálního podkladu: § 7 odst. 5 písm. d) zákona o hospodaření energií. Účinnost a všechny výjimky vyžadují dokončení nové nezávislé revize."
+        }
+      },
+      "chapterPlacement": "R1",
+      "findings": "Canonical source question/answer preserved exactly; teaching layers are reconstructed and unaccepted."
+    },
+    {
+      "id": "R31",
+      "status": "blocked",
+      "canonical": {
+        "id": "R31",
+        "q": "Za jakých podmínek lze změnit způsob vytápění budovy připojené na soustavu zásobování tepelnou energií (SZTE)?",
+        "a": "změna způsobu vytápění budovy připojené na SZTE je možná pouze na základě povolení podle stavebního zákona a jen tehdy, pokud nedojde ke zvýšení ukazatele energetické náročnosti budovy, tedy celkové dodané energie nebo primární energie z neobnovitelných zdrojů.",
+        "src": "§ 7 odst. 9 zákona o hospodaření energií",
+        "topic": "R"
+      },
+      "proposal": {
+        "q": "Za jakých podmínek lze změnit způsob vytápění budovy připojené na soustavu zásobování tepelnou energií (SZTE)?",
+        "options": [
+          "změna způsobu vytápění budovy připojené na SZTE je možná pouze na základě povolení podle stavebního zákona a jen tehdy, pokud nedojde ke zvýšení ukazatele energetické náročnosti budovy, tedy celkové dodané energie nebo primární energie z neobnovitelných zdrojů.",
+          "Vždy jen jednostranným oznámením dodavateli tepla bez dalších podmínek.",
+          "Vždy bez povolení, i když se ukazatel energetické náročnosti zvýší.",
+          "Pouze se souhlasem sousedů bez posouzení energetické náročnosti."
+        ],
+        "studySource": "§ 7 odst. 9 zákona o hospodaření energií",
+        "kind": "curated",
+        "flashcard": [
+          "Za jakých podmínek lze změnit způsob vytápění budovy připojené na soustavu zásobování tepelnou energií (SZTE)?",
+          "změna způsobu vytápění budovy připojené na SZTE je možná pouze na základě povolení podle stavebního zákona a jen tehdy, pokud nedojde ke zvýšení ukazatele energetické náročnosti budovy, tedy celkové dodané energie nebo primární energie z neobnovitelných zdrojů."
+        ],
+        "exam": {
+          "id": "R31",
+          "q": "Za jakých podmínek lze změnit způsob vytápění budovy připojené na soustavu zásobování tepelnou energií (SZTE)?",
+          "a": [
+            "změna způsobu vytápění budovy připojené na SZTE je možná pouze na základě povolení podle stavebního zákona a jen tehdy, pokud nedojde ke zvýšení ukazatele energetické náročnosti budovy, tedy celkové dodané energie nebo primární energie z neobnovitelných zdrojů.",
+            "Vždy jen jednostranným oznámením dodavateli tepla bez dalších podmínek.",
+            "Vždy bez povolení, i když se ukazatel energetické náročnosti zvýší.",
+            "Pouze se souhlasem sousedů bez posouzení energetické náročnosti."
+          ],
+          "correct": 0,
+          "why": "Studijní odpověď vychází z oficiálního podkladu: § 7 odst. 9 zákona o hospodaření energií. Účinnost a všechny výjimky vyžadují dokončení nové nezávislé revize."
+        }
+      },
+      "chapterPlacement": "R1",
+      "findings": "Canonical source question/answer preserved exactly; teaching layers are reconstructed and unaccepted."
+    },
+    {
+      "id": "R32",
+      "status": "blocked",
+      "canonical": {
+        "id": "R32",
+        "q": "Kdo má povinnost zajistit kontrolu systému vytápění a kombinovaného systému vytápění a větrání a kdo může kontrolu provést?",
+        "a": "povinnost zajistit tuto kontrolu má vlastník budovy, společenství vlastníků jednotek, nebo – pokud SVJ nevzniklo – správce budovy. Kontrolu může provést pouze energetický specialista s příslušným oprávněním pro tuto kontrolu.",
+        "src": "§ 6a odst. 1 a § 6a odst. 4 písm. a) zákona o hospodaření energií",
+        "topic": "R"
+      },
+      "proposal": {
+        "q": "Kdo má povinnost zajistit kontrolu systému vytápění a kombinovaného systému vytápění a větrání a kdo může kontrolu provést?",
+        "options": [
+          "povinnost zajistit tuto kontrolu má vlastník budovy, společenství vlastníků jednotek, nebo – pokud SVJ nevzniklo – správce budovy. Kontrolu může provést pouze energetický specialista s příslušným oprávněním pro tuto kontrolu.",
+          "Kontrolu smí provést každý vlastník bez odborného oprávnění.",
+          "Povinnost má výhradně dodavatel paliva a kontroluje ji katastrální úřad.",
+          "Kontrolu může provést libovolný obchodník s elektřinou bez oprávnění specialisty."
+        ],
+        "studySource": "§ 6a odst. 1 a § 6a odst. 4 písm. a) zákona o hospodaření energií",
+        "kind": "curated",
+        "flashcard": [
+          "Kdo má povinnost zajistit kontrolu systému vytápění a kombinovaného systému vytápění a větrání a kdo může kontrolu provést?",
+          "povinnost zajistit tuto kontrolu má vlastník budovy, společenství vlastníků jednotek, nebo – pokud SVJ nevzniklo – správce budovy. Kontrolu může provést pouze energetický specialista s příslušným oprávněním pro tuto kontrolu."
+        ],
+        "exam": {
+          "id": "R32",
+          "q": "Kdo má povinnost zajistit kontrolu systému vytápění a kombinovaného systému vytápění a větrání a kdo může kontrolu provést?",
+          "a": [
+            "povinnost zajistit tuto kontrolu má vlastník budovy, společenství vlastníků jednotek, nebo – pokud SVJ nevzniklo – správce budovy. Kontrolu může provést pouze energetický specialista s příslušným oprávněním pro tuto kontrolu.",
+            "Kontrolu smí provést každý vlastník bez odborného oprávnění.",
+            "Povinnost má výhradně dodavatel paliva a kontroluje ji katastrální úřad.",
+            "Kontrolu může provést libovolný obchodník s elektřinou bez oprávnění specialisty."
+          ],
+          "correct": 0,
+          "why": "Studijní odpověď vychází z oficiálního podkladu: § 6a odst. 1 a § 6a odst. 4 písm. a) zákona o hospodaření energií. Účinnost a všechny výjimky vyžadují dokončení nové nezávislé revize."
+        }
+      },
+      "chapterPlacement": "R2",
+      "findings": "Canonical source question/answer preserved exactly; teaching layers are reconstructed and unaccepted."
+    }
+  ],
+  "existingProposals": {
+    "O27": {
+      "status": "blocked-pending-independent-review",
+      "baseline": {
+        "id": "O27",
+        "q": "Co se rozumí pod pojmem kritická infrastruktura?",
+        "a": "prvek, popř. systém prvků, jehož narušení funkce by mělo závažný dopad na bezpečnost státu, zabezpečení základních životních potřeb obyvatelstva, zdraví osob nebo ekonomiku státu",
+        "src": "§ 2 písm. g) zákona č. 240/2000 Sb.",
+        "topic": "O"
+      },
+      "reviewBefore": {
+        "options": [
+          "prvek, popř. systém prvků, jehož narušení funkce by mělo závažný dopad na bezpečnost státu, zabezpečení základních životních potřeb obyvatelstva, zdraví osob nebo ekonomiku státu",
+          "Každá infrastruktura bez ohledu na dopady jejího narušení.",
+          "Výhradně soukromé zařízení bez významu pro základní potřeby.",
+          "Pouze kulturní památky."
+        ],
+        "kind": "curated",
+        "q": "Jak kritickou infrastrukturu vymezoval krizový zákon podle starší formulace otázky O27 v podkladu ČKAIT?"
+      },
+      "change": {
+        "q": "Co se rozumí pod pojmem kritická infrastruktura?",
+        "options": [
+          "aktivum, zařízení, vybavení, síť nebo systém anebo jejich část, které jsou nezbytné pro poskytování základní služby",
+          "Každá věc bez vazby na poskytování základní služby.",
+          "Pouze kulturní památky.",
+          "Výhradně pozemky ve vlastnictví státu."
+        ],
+        "studySource": "§ 2 odst. 1 písm. c) zákona č. 266/2025 Sb."
+      },
+      "evidence": {
+        "kind": "canonical-source-and-surviving-historical-finding",
+        "source": "reviews/official-ps-2026-11-25.json",
+        "locator": "O27",
+        "notFreshPrimaryPass": true
+      }
+    },
+    "P5": {
+      "status": "blocked-pending-independent-review",
+      "baseline": {
+        "id": "P5",
+        "q": "Které činnosti elektronických komunikací se mj. uskutečňují ve veřejném zájmu?",
+        "a": "zajišťování veřejné komunikační sítě, poskytování veřejně dostupné služby elektronických komunikací a zavádění vysokorychlostních sítí elektronických komunikací",
+        "src": "§ 7 odst. 2 zákona č. 127/2005 Sb.",
+        "topic": "P"
+      },
+      "reviewBefore": {
+        "options": [
+          "zajišťování veřejné komunikační sítě, poskytování veřejně dostupné služby elektronických komunikací a zavádění vysokorychlostních sítí elektronických komunikací",
+          "výhradně prodej mobilních telefonů",
+          "pouze výroba soukromých počítačů",
+          "výhradně provoz interní sítě bez veřejných služeb"
+        ],
+        "kind": "curated"
+      },
+      "change": {
+        "q": "Které činnosti se podle § 7 odst. 2 zákona o elektronických komunikacích ve znění účinném od 3. 12. 2026 uskutečňují ve veřejném zájmu?",
+        "options": [
+          "Zajišťování veřejné komunikační sítě, poskytování veřejně dostupné služby elektronických komunikací, budování gigabitových sítí podle uvedených předpisů a zajišťování sítí pro účely bezpečnosti státu.",
+          "výhradně prodej mobilních telefonů",
+          "pouze výroba soukromých počítačů",
+          "výhradně provoz interní sítě bez veřejných služeb"
+        ],
+        "studySource": "§ 7 odst. 2 zákona č. 127/2005 Sb., znění od 3. 12. 2026"
+      },
+      "evidence": {
+        "kind": "fresh-primary-statutory-text-read-consolidated-host",
+        "source": "https://www.zakonyprolidi.cz/cs/2005-127",
+        "locator": "§ 7 odst. 2",
+        "version": "verze 54 od 2026-12-03",
+        "checked": "2026-12-04",
+        "secondPass": false
+      }
+    },
+    "P18": {
+      "status": "blocked-pending-independent-review",
+      "baseline": {
+        "id": "P18",
+        "q": "Který orgán zabezpečuje činnost Jednotného informačního místa?",
+        "a": "Český telekomunikační úřad",
+        "src": "§ 3 odst. 1 zákona č. 194/2017 Sb.",
+        "topic": "P"
+      },
+      "reviewBefore": {
+        "options": [
+          "Český telekomunikační úřad",
+          "Český statistický úřad",
+          "katastrální úřad",
+          "Česká obchodní inspekce"
+        ],
+        "kind": "curated"
+      },
+      "change": {
+        "q": "Který orgán je jednotným vnitrostátním digitálním kontaktním místem podle § 2 odst. 1 zákona č. 218/2026 Sb.?",
+        "options": [
+          "Český telekomunikační úřad",
+          "Český statistický úřad",
+          "katastrální úřad",
+          "Česká obchodní inspekce"
+        ],
+        "studySource": "§ 2 odst. 1 zákona č. 218/2026 Sb.",
+        "note": "Nezaměňovat s rozdělenými jednotnými informačními místy podle §2 odst2: ČTÚ, MMR a ČÚZK podle agendy."
+      },
+      "evidence": {
+        "kind": "fresh-primary-statutory-text-read-consolidated-host",
+        "source": "https://www.zakonyprolidi.cz/cs/2026-218",
+        "locator": "§2 odst.1–2, §20 bod1, §21",
+        "version": "od 2026-12-03",
+        "checked": "2026-12-04",
+        "secondPass": false
+      }
+    },
+    "P17": {
+      "status": "blocked-pending-independent-review",
+      "baseline": {
+        "id": "P17",
+        "q": "Co rozumíme přípojkou elektronických komunikací?",
+        "a": "jedná se o část sítě elektronických komunikací, která umožňuje připojení koncového bodu vstupu komunikačního vedení do budovy nebo na pozemek s koncovým bodem",
+        "src": "§ 2 písm. i) zákona č. 194/2017 Sb.",
+        "topic": "P"
+      },
+      "reviewBefore": {
+        "options": [
+          "jedná se o část sítě elektronických komunikací, která umožňuje připojení koncového bodu vstupu komunikačního vedení do budovy nebo na pozemek s koncovým bodem",
+          "výhradně část vodovodní sítě",
+          "výhradně kabel uvnitř koncového spotřebiče bez připojení k síti",
+          "výhradně zařízení k výrobě elektřiny"
+        ],
+        "kind": "curated"
+      },
+      "change": {
+        "q": "Co rozumíme přípojkou elektronických komunikací? (Historická otázka podle části první zákona č. 194/2017 Sb., zrušené od 3. 12. 2026.)",
+        "options": [
+          "jedná se o část sítě elektronických komunikací, která umožňuje připojení koncového bodu vstupu komunikačního vedení do budovy nebo na pozemek s koncovým bodem",
+          "výhradně část vodovodní sítě",
+          "výhradně kabel uvnitř koncového spotřebiče bez připojení k síti",
+          "výhradně zařízení k výrobě elektřiny"
+        ],
+        "studySource": "§ 2 písm. i) zákona č. 194/2017 Sb.; historické znění do 2. 12. 2026",
+        "legalDifference": "Část první zákona194/2017 byla zrušena zákonem218/2026. Toto znění je pouze historický exam klíč. Nový aktuální výklad GIA nelze ztotožnit bez jeho přečtení.",
+        "simulationEligible": false
+      },
+      "evidence": {
+        "kind": "fresh-repeal-read-only-not-full-new-regime-review",
+        "source": "https://www.zakonyprolidi.cz/cs/2026-218",
+        "locator": "§20 bod1; §19 odst6–7 přechodná pravidla",
+        "version": "od 2026-12-03",
+        "checked": "2026-12-04",
+        "EUtext": "EUR-Lex returned robot/JavaScript wall; no claim to have read GIA text in this recovery"
+      }
+    },
+    "P19": {
+      "status": "blocked-pending-independent-review",
+      "baseline": {
+        "id": "P19",
+        "q": "Za jakých podmínek umožní povinná osoba oprávněné osobě přístup k fyzické infrastruktuře podle zákona č. 194/2017 Sb., o opatřeních ke snížení nákladů na zavádění vysokorychlostních sítí elektronických komunikací?",
+        "a": "za spravedlivých, přiměřených a nediskriminačních podmínek na základě žádosti a na její náklady",
+        "src": "§ 4 odst. 1 zákona č. 194/2017 Sb.",
+        "topic": "P"
+      },
+      "reviewBefore": {
+        "options": [
+          "za spravedlivých, přiměřených a nediskriminačních podmínek na základě žádosti a na její náklady",
+          "za libovolných diskriminačních podmínek",
+          "výhradně bez žádosti a zdarma",
+          "pouze na základě příbuzenského vztahu mezi osobami"
+        ],
+        "kind": "curated"
+      },
+      "change": {
+        "q": "Za jakých podmínek umožní povinná osoba oprávněné osobě přístup k fyzické infrastruktuře podle zákona č. 194/2017 Sb., o koordinaci staveb a opatřeních ke snížení nákladů na zavádění vysokorychlostních sítí elektronických komunikací? (Historická otázka podle části první zákona č. 194/2017 Sb., zrušené od 3. 12. 2026.)",
+        "options": [
+          "za spravedlivých, přiměřených a nediskriminačních podmínek na základě žádosti a na její náklady",
+          "za libovolných diskriminačních podmínek",
+          "výhradně bez žádosti a zdarma",
+          "pouze na základě příbuzenského vztahu mezi osobami"
+        ],
+        "studySource": "§ 4 odst. 1 zákona č. 194/2017 Sb.; historické znění do 2. 12. 2026",
+        "legalDifference": "Část první zákona194/2017 byla zrušena zákonem218/2026. Toto znění je pouze historický exam klíč. Nový aktuální výklad GIA nelze ztotožnit bez jeho přečtení.",
+        "simulationEligible": false
+      },
+      "evidence": {
+        "kind": "fresh-repeal-read-only-not-full-new-regime-review",
+        "source": "https://www.zakonyprolidi.cz/cs/2026-218",
+        "locator": "§20 bod1; §19 odst6–7 přechodná pravidla",
+        "version": "od 2026-12-03",
+        "checked": "2026-12-04",
+        "EUtext": "EUR-Lex returned robot/JavaScript wall; no claim to have read GIA text in this recovery"
+      }
+    },
+    "P21": {
+      "status": "blocked-pending-independent-review",
+      "baseline": {
+        "id": "P21",
+        "q": "Co rozumíme pod pojmem přístupový bod budovy?",
+        "a": "fyzický bod, jehož prostřednictvím je více operátorům současně umožněno připojení k fyzické infrastruktuře uvnitř budovy připravené pro připojení o rychlosti nejméně 30 Mb/s",
+        "src": "§ 2 písm. f) zákona č. 194/2017 Sb.",
+        "topic": "P"
+      },
+      "reviewBefore": {
+        "options": [
+          "fyzický bod, jehož prostřednictvím je více operátorům současně umožněno připojení k fyzické infrastruktuře uvnitř budovy připravené pro připojení o rychlosti nejméně 30 Mb/s",
+          "výhradně bod určený pro jediného operátora bez sdílení",
+          "pouze elektrická zásuvka bez komunikační infrastruktury",
+          "bod určený výhradně pro připojení o rychlosti nižší než 1 Mb/s"
+        ],
+        "kind": "curated",
+        "q": "Jak je přístupový bod budovy vymezen v otázce P21 podle zákona č. 194/2017 Sb. (nikoli podle nového GIA)?"
+      },
+      "change": {
+        "q": "Co rozumíme pod pojmem přístupový bod budovy? (Historická otázka podle části první zákona č. 194/2017 Sb., zrušené od 3. 12. 2026.)",
+        "options": [
+          "fyzický bod, jehož prostřednictvím je více operátorům současně umožněno připojení k fyzické infrastruktuře uvnitř budovy připravené pro připojení o rychlosti nejméně 30 Mb/s",
+          "výhradně bod určený pro jediného operátora bez sdílení",
+          "pouze elektrická zásuvka bez komunikační infrastruktury",
+          "bod určený výhradně pro připojení o rychlosti nižší než 1 Mb/s"
+        ],
+        "studySource": "§ 2 písm. f) zákona č. 194/2017 Sb.; historické znění do 2. 12. 2026",
+        "legalDifference": "Část první zákona194/2017 byla zrušena zákonem218/2026. Toto znění je pouze historický exam klíč. Nový aktuální výklad GIA nelze ztotožnit bez jeho přečtení.",
+        "simulationEligible": false
+      },
+      "evidence": {
+        "kind": "fresh-repeal-read-only-not-full-new-regime-review",
+        "source": "https://www.zakonyprolidi.cz/cs/2026-218",
+        "locator": "§20 bod1; §19 odst6–7 přechodná pravidla",
+        "version": "od 2026-12-03",
+        "checked": "2026-12-04",
+        "EUtext": "EUR-Lex returned robot/JavaScript wall; no claim to have read GIA text in this recovery"
+      }
+    },
+    "L42": {
+      "status": "blocked-pending-independent-review",
+      "baseline": {
+        "id": "L42",
+        "q": "Připojení sousední nemovitosti ke stavbě pozemní komunikace sjezdem nebo nájezdem povolení stavebního úřadu",
+        "a": "nevyžaduje",
+        "src": "§ 159 odst. 2 písm. a) stavebního zákona a příloha 1, bod 1 písm. a) bod 16",
+        "topic": "L"
+      },
+      "reviewBefore": {
+        "options": [
+          "nevyžaduje",
+          "vyžaduje vždy jako samostatnou stavbu",
+          "vyžaduje vždy bez ohledu na způsob připojení",
+          "vyžaduje výhradně v případě připojení rodinného domu"
+        ],
+        "kind": "curated"
+      },
+      "change": {
+        "q": "Vyžaduje samotný sjezd nebo nájezd připojující sousední nemovitost k pozemní komunikaci povolení záměru podle stavebního zákona (bez dotčení povolení připojení podle silničního zákona)?",
+        "options": [
+          "Nevyžaduje povolení záměru jako drobná stavba; podmínky připojení podle zákona o pozemních komunikacích se posuzují zvlášť.",
+          "Vždy vyžaduje povolení záměru jako samostatná jednoduchá stavba.",
+          "Vyžaduje povolení záměru pouze proto, že připojuje rodinný dům.",
+          "Nevyžaduje žádný správní úkon ani posouzení připojení podle silničního zákona."
+        ],
+        "studySource": "§171 a příloha1 odst1 písm.a) bod17 zákona283/2021; §10 zákona13/1997"
+      },
+      "evidence": {
+        "kind": "independent-reviewer-finding-transmitted-by-root-2026-12-04",
+        "notFreshPrimaryPass": true,
+        "reason": "Old §159 source is about svépomoc. Complete distractor sentences and distinguish building permission from road connection."
+      }
+    },
+    "L43": {
+      "status": "blocked-pending-independent-review",
+      "baseline": {
+        "id": "L43",
+        "q": "K dálnici, silnici podle § 5 odst. 3 zákona o pozemních komunikacích nebo místní komunikaci podle § 6 odst. 3 zákona o pozemních komunikacích lze připojit přes odpočívku",
+        "a": "jen stavbu, která svým účelem slouží výlučně uživatelům těchto pozemních komunikací",
+        "src": "§ 10 odst. 3 zákona o pozemních komunikacích",
+        "topic": "L"
+      },
+      "reviewBefore": {
+        "options": [
+          "jen stavbu, která svým účelem slouží výlučně uživatelům těchto pozemních komunikací",
+          "libovolnou stavbu bez ohledu na její účel",
+          "každou soukromou stavbu, která má zájem o zkratku",
+          "výhradně stavbu nesouvisející s potřebami uživatelů komunikace"
+        ],
+        "kind": "curated"
+      },
+      "change": {
+        "q": "Jak lze připojit sousední nemovitost k místní komunikaci označené jako silnice pro motorová vozidla a jaké omezení účelu připojené stavby platí?",
+        "options": [
+          "Pouze přes odpočívku; připojená stavba musí svým účelem sloužit výlučně uživatelům těchto komunikací.",
+          "Přímo kdekoliv, pokud vlastník sousední nemovitosti souhlasí.",
+          "Přes odpočívku bez omezení účelu připojené stavby.",
+          "Pouze přes běžný sjezd mimo odpočívku pro jakýkoliv soukromý účel."
+        ],
+        "studySource": "§10 odst3 zákona13/1997 a §6 odst3 vyhlášky104/1997"
+      },
+      "evidence": {
+        "kind": "independent-reviewer-finding-transmitted-by-root-2026-12-04",
+        "notFreshPrimaryPass": true
+      }
+    }
+  },
+  "chapterProposals": [
+    {
+      "chapter": "N2",
+      "block": 0,
+      "paragraph": 0,
+      "before": "Činnost prováděná hornickým způsobem je taxativně vymezena zákonem č. 61/1988 Sb. Podklad uvádí např. vrty hlubší než 30 m, vymezené podzemní práce a ražení tunelů. Příslušné oprávnění organizace a kvalifikace osob se ověřují u báňské správy; otázka N12 používá pojem osvědčení, v praxi je třeba rozlišit oprávnění organizace a osvědčení fyzické osoby.",
+      "after": "Činnost prováděná hornickým způsobem je taxativně vymezena zákonem č. 61/1988 Sb. Podklad uvádí např. vrty hlubší než 30 m, vymezené podzemní práce a ražení tunelů. Příslušné oprávnění organizace a kvalifikace osob se ověřují u báňské správy; je třeba rozlišit oprávnění organizace a osvědčení fyzické osoby.",
+      "status": "blocked-awaiting-integration-review",
+      "evidence": "Root-transmitted independent reviewer finding; removes stale claim about N12 rather than changing technical/legal thresholds elsewhere in paragraph."
+    }
+  ],
+  "retireCanonicalIds": [
+    "O20"
+  ],
+  "historicalBlocked": [
+    "M1",
+    "M2"
+  ],
+  "limitations": [
+    "Correct answers copied from available canonical source artefact, not recovered from former scoped patch.",
+    "All distractors, flashcards and exam feedback below are newly authored candidates and require independent full content review.",
+    "No content-review ledger promotion, no old hash recovery, no blanket 2027 acceptance.",
+    "This file is a proposal, not an executable runtime integration."
+  ],
+  "integrationNotes": [
+    "Do not replace root canonical bank here; root owns 608 integration and O20 retirement.",
+    "Add the 18 reconstructed teaching entries only after review; ensure O20 is also removed from chapter ids/exam.",
+    "Update all matching exam items/cards/sourceNotes together; changing content invalidates earlier passes.",
+    "O1 new flexibility/storage/share material requires an authored reviewed block, not just attaching IDs to unrelated baseline blocks. R1/R2 also need dedicated reviewed blocks/checks for new IDs.",
+    "P1/P2 paragraphs/examples/checks must be revised consistently with historical/modern distinction; do not mark whole chapters reviewed from these narrow edits.",
+    "Historical independent acceptance list supplied by root: L3,L5,L6,L8,L14,L17,M9,M10,M19,N2-question only. This reconstruction does not recreate or promote those reviews."
+  ]
+}
