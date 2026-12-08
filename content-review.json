@@ -5976,6 +5976,90 @@
         "findings": "Nová otázka listopadového vydání. Fyzická osoba 1–10 let při zákonných podmínkách, právnická osoba 1–20 let. Zákonná účinnost vložených paragrafů ověřena od 1. 1. 2026. Zkontrolovány také všechny alternativní odpovědi, výsledná samostatná kartička, příslušný výklad a zpětná vazba. Jde o nezávislý AI průchod zákonného textu; nikoli lidskou revizi ani tvrzení, že byl přímo čten strojově nedostupný text e-Sbírky."
       },
       "contentSha256": "20cc28d3bef5b62a09c77168d02ff7b1d989a92bded076cae1f8db7f46699a59"
+    },
+    "B21": {
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a vyhláška č. 146/2024 Sb.",
+        "locator": "Pozemní stavby, str. 17, B21; § 19 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní znění 1. 7.–31. 12. 2026",
+        "checked": "2026-12-08",
+        "findings": "B21 uvádí účel, tři způsoby větrání, kvalitu vzduchu a regulaci. Odpovídá § 19 odst. 1. Porovnáno s konsolidovaným zněním na Zákonech pro lidi (https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701)."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 97/2026 Sb. a znění vyhlášky č. 146/2024 Sb. po novele",
+        "locator": "Čl. I bod 20 vyhlášky č. 97/2026 Sb.; § 19 odst. 1 novelizovaného znění",
+        "source": "https://www.zakonyprolidi.cz/cs/2026-97",
+        "version": "Samostatný druhý průchod nad účinným zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-08",
+        "findings": "Přirozené, nucené i kombinované větrání je přípustné. Otevření okna samo neprokazuje splnění u všech provozů a požadavek na kvalitu platí i bez chlazení. Karta i minitest zachovávají regulaci množství. Studijní zadání a kartička uvádějí období. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "d12c8926230ad7f2fc206e172e18baeefd2b51b577653cf3080c855c159a2922"
+    },
+    "B22": {
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a vyhláška č. 146/2024 Sb.",
+        "locator": "Pozemní stavby, str. 17, B22; § 19 odst. 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní znění 1. 7.–31. 12. 2026",
+        "checked": "2026-12-08",
+        "findings": "B22 připisuje množství venkovního vzduchu počtu osob, činnosti a dalším předpisům. Odpovídá § 19 odst. 3. Porovnáno s konsolidovaným zněním na Zákonech pro lidi (https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701)."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 97/2026 Sb. a znění vyhlášky č. 146/2024 Sb. po novele",
+        "locator": "Čl. I bod 20 vyhlášky č. 97/2026 Sb.; § 19 odst. 3 novelizovaného znění",
+        "source": "https://www.zakonyprolidi.cz/cs/2026-97",
+        "version": "Samostatný druhý průchod nad účinným zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-08",
+        "findings": "Samotná plocha, parapet ani teplota neurčují požadovaný průtok. Příklad dvou různě obsazených prostor je hypotetický. Pro vzdělávací stavby odkazuje odst. 4 na další předpis. Studijní zadání a kartička uvádějí období. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "1032fadf4ce75a4bdeabd72fde211a4931bf0991eae902bbf893c81c5e6a2186"
+    },
+    "B48": {
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a vyhláška č. 146/2024 Sb.",
+        "locator": "Pozemní stavby, str. 19, B48; § 19 odst. 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní znění 1. 7.–31. 12. 2026",
+        "checked": "2026-12-08",
+        "findings": "B48 správně uvádí obě alternativní minima po dobu pobytu osob. Porovnáno s konsolidovaným zněním na Zákonech pro lidi (https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701)."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 97/2026 Sb. a znění vyhlášky č. 146/2024 Sb. po novele",
+        "locator": "Čl. I bod 20 vyhlášky č. 97/2026 Sb.; § 19 odst. 2 novelizovaného znění",
+        "source": "https://www.zakonyprolidi.cz/cs/2026-97",
+        "version": "Samostatný druhý průchod nad účinným zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-08",
+        "findings": "Spojka nebo v § 19 odst. 2 vyvrací souběžné minimum. 25 m³ je hodinový průtok na osobu a 0,5 h⁻¹ je intenzita výměny. Denní objem a pět výměn neodpovídají ustanovení. Studijní zadání a kartička uvádějí období. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "bbe0dfec2a8dc5f6d456c447e870b1a5207907c88d73f059b03685ce8fa31dff"
+    },
+    "B52": {
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a vyhláška č. 146/2024 Sb.",
+        "locator": "Pozemní stavby, str. 19, B52; § 52 odst. 5",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní znění 1. 7.–31. 12. 2026",
+        "checked": "2026-12-08",
+        "findings": "ČKAIT uvádí správný objem na osobu, ale § 52 odst. 6 je odkaz na starší číslování. Správný odkaz pro toto období je § 52 odst. 5. Porovnáno s konsolidovaným zněním na Zákonech pro lidi (https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701)."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 97/2026 Sb. a znění vyhlášky č. 146/2024 Sb. po novele",
+        "locator": "Čl. I body 56 a 57 vyhlášky č. 97/2026 Sb.; § 52 odst. 5 novelizovaného znění",
+        "source": "https://www.zakonyprolidi.cz/cs/2026-97",
+        "version": "Samostatný druhý průchod nad účinným zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-08",
+        "findings": "Novela přečíslovala dřívější odst. 6 na odst. 5. Plocha a hodinový průtok jsou jiné veličiny. Hodnota 12 m³ patří jiné skupině. Příklad 20 osob dává 106 m³; kontrolní možnosti se liší veličinou. Studijní zadání a kartička uvádějí období. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "2868599e4aaed79841afc419000912dd8d28079a216d89a05e256afbb3c7825b"
     }
   },
   "chapters": {

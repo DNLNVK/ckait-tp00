@@ -3457,6 +3457,36 @@ const lectureData = [
           "why": "Konstrukční přenos je jiná cesta než přenos zvuku vzduchem."
         },
         "sourceNotes": []
+      },
+      {
+        "title": "Větrání místnosti a její objem",
+        "intro": "V projektu učebny mohou být vedle sebe dva údaje s jednotkou m³. Jeden popisuje samotnou místnost, druhý vyjadřuje množství vyměněného vzduchu za určitý čas. Blok vychází ze znění vyhlášky č. 146/2024 Sb. od 1. 7. do 31. 12. 2026.",
+        "paragraphs": [
+          "Počet lidí a jejich činnost patří k výchozím údajům pro větrání pobytové místnosti. Podle účelu stavby lze využít přirozené nebo nucené větrání i jejich kombinaci. Pro vzdělávací stavby se navíc uplatní pravidla určená pro tento provoz.",
+          "Obytná místnost má po dobu pobytu osob dvě alternativy podle § 19 odst. 2. Jedna vychází z výměny jejího objemu za hodinu, druhá z přívodu venkovního vzduchu na osobu. Bez znalosti počtu lidí a objemu nelze obě veličiny libovolně zaměňovat.",
+          "U pobytové místnosti základní školy, střední školy nebo konzervatoře řeší § 52 odst. 5 jinou veličinu. Předepisuje minimální kubaturu na osobu. Dostatečně velká učebna stále potřebuje vyřešené větrání."
+        ],
+        "example": "V modelové učebně základní školy bude 20 osob. Čistě pro ověření minima 5,3 m³ na osobu vychází objem 106 m³. Tento údaj se v projektu neuvádí jako průtok 106 m³/h.",
+        "key": "Rozlišuj objem v m³, průtok v m³/h a intenzitu výměny v h⁻¹.",
+        "ids": [
+          "B21",
+          "B22",
+          "B48",
+          "B52"
+        ],
+        "check": {
+          "q": "Co podle § 52 odst. 5 vyjadřuje výpočet 20 × 5,3 = 106 m³ pro 20 osob v modelové učebně základní školy?",
+          "a": [
+            "Minimální kubaturu pro daný počet osob.",
+            "Požadovaný hodinový průtok čerstvého vzduchu.",
+            "Počet výměn za hodinu."
+          ],
+          "correct": 0,
+          "why": "Výsledek je objem. K určení průtoku nebo intenzity by musel výpočet zahrnovat i čas."
+        },
+        "sourceNotes": [
+          "Vyhláška č. 146/2024 Sb., § 19 odst. 1–4 a § 52 odst. 5. Znění od 1. 7. do 31. 12. 2026. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+        ]
       }
     ],
     "exam": [
@@ -3615,8 +3645,61 @@ const lectureData = [
         "correct": 0,
         "block": 3,
         "why": "Bezpečný přístup pro budoucí údržbu se navrhuje už při přípravě stavby. Právní opora: § 36 PV."
+      },
+      {
+        "id": "B21",
+        "q": "Jak vyhláška váže návrh větrání stavby na její užívání podle vyhlášky č. 146/2024 Sb. ve znění od 1. 7. do 31. 12. 2026?",
+        "a": [
+          "Podle účelu stavby se zajistí vhodný způsob větrání, kvalita vzduchu a regulace přiváděného množství.",
+          "Každá stavba musí mít výhradně nucené větrání.",
+          "Otevřené okno splňuje všechny požadavky u každého provozu.",
+          "Požadavek na kvalitu vzduchu platí jen při chlazení."
+        ],
+        "correct": 0,
+        "block": 4,
+        "why": "Vyhláška připouští přirozené, nucené i kombinované větrání. Rozhodující je výsledek pro daný účel stavby. Znění od 1. 7. do 31. 12. 2026."
+      },
+      {
+        "id": "B22",
+        "q": "Co určuje potřebné množství přiváděného venkovního vzduchu v pobytové místnosti podle vyhlášky č. 146/2024 Sb. ve znění od 1. 7. do 31. 12. 2026?",
+        "a": [
+          "Počet osob, jejich činnost a požadavky dalších použitelných právních předpisů.",
+          "Jen půdorysná plocha bez ohledu na obsazenost.",
+          "Výhradně minimální výška parapetu.",
+          "Pouze venkovní teplota."
+        ],
+        "correct": 0,
+        "block": 4,
+        "why": "Učebna a pohybová místnost se stejnou podlahovou plochou mohou mít rozdílné obsazení i činnost. Ustanovení neudává jeden univerzální průtok pro všechny pobytové místnosti. Znění od 1. 7. do 31. 12. 2026."
+      },
+      {
+        "id": "B48",
+        "q": "Jaká dvě alternativní minima větrání platí pro obytnou místnost v době pobytu osob podle vyhlášky č. 146/2024 Sb. ve znění od 1. 7. do 31. 12. 2026?",
+        "a": [
+          "Intenzita 0,5 h⁻¹ nebo přívod venkovního vzduchu 25 m³ za hodinu na osobu.",
+          "0,5 h⁻¹ a současně 25 m³ za hodinu na osobu v každém případě.",
+          "25 m³ za den na celou místnost.",
+          "Pět výměn za hodinu bez ohledu na zvolený způsob průkazu."
+        ],
+        "correct": 0,
+        "block": 4,
+        "why": "Intenzita vyjadřuje výměnu vzduchu vztaženou k objemu místnosti. Druhá cesta vyjadřuje průtok na osobu. Ustanovení je spojuje slovem „nebo“. Znění od 1. 7. do 31. 12. 2026."
+      },
+      {
+        "id": "B52",
+        "q": "Jaký minimální objem vzduchu připadá na jednu osobu v pobytové místnosti základní školy, střední školy nebo konzervatoře podle vyhlášky č. 146/2024 Sb. ve znění od 1. 7. do 31. 12. 2026?",
+        "a": [
+          "5,3 m³ na osobu.",
+          "5,3 m² na osobu.",
+          "5,3 m³ za hodinu na osobu.",
+          "12 m³ pro všechny uvedené školy."
+        ],
+        "correct": 0,
+        "block": 4,
+        "why": "Jde o objem místnosti připadající na osobu. U 20 osob odpovídá hodnotě 106 m³. Výpočet kubatury neříká, jaký průtok čerstvého vzduchu učebna potřebuje. Znění od 1. 7. do 31. 12. 2026."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "B3",

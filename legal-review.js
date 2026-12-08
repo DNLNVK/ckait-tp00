@@ -588,6 +588,46 @@ const legalReviewNotes = {
     "source": "https://e-sbirka.gov.cz/sb/2021/283",
     "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20270101",
     "note": "Prosincové znění popisuje vzájemně související stavby v rámci jednoho záměru na souvislém území nebo za společným účelem."
+  },
+  "B21": {
+    "status": "qualification",
+    "checked": "2026-12-08",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 19 odst. 1 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "podle jejího účelu užívání zajištěno dostatečné přirozené, nucené nebo kombinované větrání a zajištěnu požadovanou kvalitu vnitřního vzduchu s možností regulace množství větracího vzduchu",
+    "law": "Podle účelu stavby se zajistí vhodný způsob větrání, kvalita vzduchu a regulace přiváděného množství.",
+    "note": "Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027. Otázka je dostupná ve výuce a procvičování."
+  },
+  "B22": {
+    "status": "qualification",
+    "checked": "2026-12-08",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 19 odst. 3 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "se stanovuje s ohledem na množství osob a vykonávanou činnost a musí být navrženo a provedeno tak, aby splňovalo požadavky jiných právních předpisů",
+    "law": "Počet osob, jejich činnost a požadavky dalších použitelných právních předpisů.",
+    "note": "Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027. Otázka je dostupná ve výuce a procvičování."
+  },
+  "B48": {
+    "status": "qualification",
+    "checked": "2026-12-08",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 19 odst. 2 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "mít zajištěnu minimální intenzitu větrání 0,5 h-1 nebo minimální množství vyměňovaného venkovního vzduchu 25 m3 /h/osoba, a to instalovaným vzduchotechnickým zařízením, přirozeným větráním nebo jejich kombinací",
+    "law": "Intenzita 0,5 h⁻¹ nebo přívod venkovního vzduchu 25 m³ za hodinu na osobu.",
+    "note": "Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027. Otázka je dostupná ve výuce a procvičování."
+  },
+  "B52": {
+    "status": "qualification",
+    "checked": "2026-12-08",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 52 odst. 5 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "byla dodržena kubatura vzduchu minimálně 5,3 m3 na jednu pobývající osobu",
+    "law": "5,3 m³ na osobu.",
+    "note": "Hodnota v klíči ČKAIT je správná. Pro tyto školy ji v prosincovém znění uvádí odstavec 5. Odstavec 6 citovaný v podkladu řeší jinou kategorii prostor. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027. Otázka je dostupná ve výuce a procvičování."
   }
 };
 const legalEdition='2026-11-25';

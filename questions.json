@@ -938,6 +938,20 @@
     "topic": "B"
   },
   {
+    "id": "B21",
+    "q": "Stavba musí mít",
+    "a": "podle jejího účelu užívání zajištěno dostatečné přirozené, nucené nebo kombinované větrání a zajištěnu požadovanou kvalitu vnitřního vzduchu s možností regulace množství větracího vzduchu",
+    "src": "§ 19 odst. 1 PV",
+    "topic": "B"
+  },
+  {
+    "id": "B22",
+    "q": "Množství větracího vzduchu přiváděného venkovního vzduchu do pobytové místnosti",
+    "a": "se stanovuje s ohledem na množství osob a vykonávanou činnost a musí být navrženo a provedeno tak, aby splňovalo požadavky jiných právních předpisů",
+    "src": "§ 19 odst. 3 PV",
+    "topic": "B"
+  },
+  {
     "id": "B24",
     "q": "Pobytové místnosti ve stavbě pro sociální služby a herna mateřské školy",
     "a": "musí být navrženy a provedeny tak, aby bylo zajištěno jejich proslunění",
@@ -1092,6 +1106,13 @@
     "topic": "B"
   },
   {
+    "id": "B48",
+    "q": "Obytná místnost v době pobytu osob musí",
+    "a": "mít zajištěnu minimální intenzitu větrání 0,5 h-1 nebo minimální množství vyměňovaného venkovního vzduchu 25 m3 /h/osoba, a to instalovaným vzduchotechnickým zařízením, přirozeným větráním nebo jejich kombinací",
+    "src": "§ 19 odst. 2 PV",
+    "topic": "B"
+  },
+  {
     "id": "B49",
     "q": "Ke spalinové cestě, která se kontroluje a čistí jejím ústím,",
     "a": "musí být zabezpečen trvalý přístup budovou, otvorem ve střeše, komínovou lávkou, popřípadě střešními stupni nebo vnější přístupovou cestou",
@@ -1110,6 +1131,13 @@
     "q": "Ubytovací jednotka ve stavbě pro sociální služby a byt v domě s pečovatelskou službou",
     "a": "musí splňovat požadavky na byt s univerzálním standardem nebo požadavky na byt zvláštního určení",
     "src": "§ 51 odst. 1 PV",
+    "topic": "B"
+  },
+  {
+    "id": "B52",
+    "q": "Pobytová místnost základní školy, střední školy a konzervatoře musí být navržena a provedena tak, aby",
+    "a": "byla dodržena kubatura vzduchu minimálně 5,3 m3 na jednu pobývající osobu",
+    "src": "§ 52 odst. 6 PV",
     "topic": "B"
   },
   {

@@ -5807,5 +5807,57 @@
     ],
     "sourceCompared": "2026-11-25",
     "sourceEdition": "2026-11-25"
+  },
+  "B21": {
+    "q": "Jak vyhláška váže návrh větrání stavby na její užívání podle vyhlášky č. 146/2024 Sb. ve znění od 1. 7. do 31. 12. 2026?",
+    "options": [
+      "Podle účelu stavby se zajistí vhodný způsob větrání, kvalita vzduchu a regulace přiváděného množství.",
+      "Každá stavba musí mít výhradně nucené větrání.",
+      "Otevřené okno splňuje všechny požadavky u každého provozu.",
+      "Požadavek na kvalitu vzduchu platí jen při chlazení."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 19 odst. 1 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
+  },
+  "B22": {
+    "q": "Co určuje potřebné množství přiváděného venkovního vzduchu v pobytové místnosti podle vyhlášky č. 146/2024 Sb. ve znění od 1. 7. do 31. 12. 2026?",
+    "options": [
+      "Počet osob, jejich činnost a požadavky dalších použitelných právních předpisů.",
+      "Jen půdorysná plocha bez ohledu na obsazenost.",
+      "Výhradně minimální výška parapetu.",
+      "Pouze venkovní teplota."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 19 odst. 3 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
+  },
+  "B48": {
+    "q": "Jaká dvě alternativní minima větrání platí pro obytnou místnost v době pobytu osob podle vyhlášky č. 146/2024 Sb. ve znění od 1. 7. do 31. 12. 2026?",
+    "options": [
+      "Intenzita 0,5 h⁻¹ nebo přívod venkovního vzduchu 25 m³ za hodinu na osobu.",
+      "0,5 h⁻¹ a současně 25 m³ za hodinu na osobu v každém případě.",
+      "25 m³ za den na celou místnost.",
+      "Pět výměn za hodinu bez ohledu na zvolený způsob průkazu."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 19 odst. 2 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
+  },
+  "B52": {
+    "q": "Jaký minimální objem vzduchu připadá na jednu osobu v pobytové místnosti základní školy, střední školy nebo konzervatoře podle vyhlášky č. 146/2024 Sb. ve znění od 1. 7. do 31. 12. 2026?",
+    "options": [
+      "5,3 m³ na osobu.",
+      "5,3 m² na osobu.",
+      "5,3 m³ za hodinu na osobu.",
+      "12 m³ pro všechny uvedené školy."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 52 odst. 5 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   }
 }
