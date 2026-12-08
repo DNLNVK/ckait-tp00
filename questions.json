@@ -875,6 +875,13 @@
     "topic": "B"
   },
   {
+    "id": "B8",
+    "q": "Požadavky na zastínění jsou splněny",
+    "a": "dodržením odstupového úhlu stínění 45 stupňů od okna stávající obytné nebo pobytové místnosti podle přílohy č. 4 vyhlášky o požadavcích na výstavbu",
+    "src": "§ 20 odst. 4 PV",
+    "topic": "B"
+  },
+  {
     "id": "B9",
     "q": "Parkovací stání musí být navržena a provedena",
     "a": "jako součást stavby, a to jako provozně neoddělitelná část stavby nebo na pozemku stavby, pokud tomu nebrání omezení vyplývající ze stanovených ochranných opatření podle jiného právního předpisu (např. lázeňského zákona)",
@@ -949,6 +956,13 @@
     "q": "Množství větracího vzduchu přiváděného venkovního vzduchu do pobytové místnosti",
     "a": "se stanovuje s ohledem na množství osob a vykonávanou činnost a musí být navrženo a provedeno tak, aby splňovalo požadavky jiných právních předpisů",
     "src": "§ 19 odst. 3 PV",
+    "topic": "B"
+  },
+  {
+    "id": "B23",
+    "q": "Požadavky na denní osvětlení jsou splněny, pokud obytný a pobytový prostor je navržen a proveden tak,",
+    "a": "aby součet ploch stavebních otvorů, kterými se tyto prostory osvětlují, byl alespoň jedna desetina podlahové plochy osvětlovaného prostoru",
+    "src": "§ 20 odst. 1 PV",
     "topic": "B"
   },
   {

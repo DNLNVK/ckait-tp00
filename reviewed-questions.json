@@ -1941,23 +1941,30 @@
     "kind": "curated"
   },
   "B24": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Který požadavek platí pro pobytovou místnost ve stavbě pro sociální služby a hernu mateřské školy, s výjimkou zázemí a výdejny lesní mateřské školy?",
     "options": [
-      "musí být navrženy a provedeny tak, aby bylo zajištěno jejich proslunění",
-      "nemusí splňovat žádný požadavek na proslunění",
-      "musí být navrženy výhradně bez oken",
-      "musí být prosluněny pouze v době letních prázdnin"
+      "Zajistit proslunění.",
+      "Zajistit pouze elektrické osvětlení.",
+      "Zajistit proslunění pouze o letních prázdninách.",
+      "Zajistit pouze denní osvětlení podle poměru ploch otvorů a podlahy."
     ],
     "kind": "curated",
-    "q": "Pobytové místnosti ve stavbě pro sociální služby a herna mateřské školy (s výjimkou zázemí lesní mateřské školy a výdejny lesní mateřské školy)…"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 20 odst. 3 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B25": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Které místnosti stávající budovy spadají do posouzení zastínění navrhovanou stavbou mimo stavební proluku?",
     "options": [
-      "s ohledem na zastínění obytných a pobytových místností stávající budovy ovlivněné navrhovanou stavbou, s výjimkou pobytové místnosti ve stavbě pro bydlení a bytu v podzemním podlaží",
-      "bez ohledu na zastínění existujících sousedních budov",
-      "výhradně podle zastínění vlastního objektu",
-      "pouze s ohledem na zastínění parkovacích ploch"
+      "Dotčené obytné a pobytové místnosti, s výjimkou pobytových místností ve stavbách pro bydlení a bytů v podzemním podlaží.",
+      "Pouze obytné místnosti navrhované budovy.",
+      "Všechny místnosti v okolních budovách bez rozlišení účelu.",
+      "Pouze místnosti, jejichž okna směřují na pozemek stejného vlastníka."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 20 odst. 4 a 5 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B26": {
     "options": [
@@ -5858,6 +5865,32 @@
     "kind": "curated",
     "sourceCompared": "2026-11-25",
     "src": "§ 52 odst. 5 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
+  },
+  "B8": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Jaký svislý odstupový úhel se používá při posouzení stínění od okna stávající budovy podle § 20 odst. 4?",
+    "options": [
+      "45° od kontrolního bodu v posuzovaném okně.",
+      "25° od kontrolního bodu v posuzovaném okně.",
+      "45° od hřebene navrhované budovy.",
+      "60° od hranice pozemku."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 20 odst. 4 a příloha č. 4 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
+  },
+  "B23": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Jak velký musí být součet ploch osvětlovacích stavebních otvorů podle obecného pravidla § 20 odst. 1?",
+    "options": [
+      "Alespoň 10 % podlahové plochy osvětlovaného prostoru.",
+      "Nejvýše 10 % podlahové plochy osvětlovaného prostoru.",
+      "Alespoň 10 % plochy celé fasády.",
+      "Přesně jeden metr čtvereční na každý otvor."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 20 odst. 1 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
     "examExcluded": true
   }
 }

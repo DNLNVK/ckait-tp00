@@ -628,6 +628,46 @@ const legalReviewNotes = {
     "exam": "byla dodržena kubatura vzduchu minimálně 5,3 m3 na jednu pobývající osobu",
     "law": "5,3 m³ na osobu.",
     "note": "Hodnota v klíči ČKAIT je správná. Pro tyto školy ji v prosincovém znění uvádí odstavec 5. Odstavec 6 citovaný v podkladu řeší jinou kategorii prostor. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027. Otázka je dostupná ve výuce a procvičování."
+  },
+  "B8": {
+    "status": "qualification",
+    "checked": "2026-12-08",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 20 odst. 4 a příloha č. 4 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "dodržením odstupového úhlu stínění 45 stupňů od okna stávající obytné nebo pobytové místnosti podle přílohy č. 4 vyhlášky o požadavcích na výstavbu",
+    "law": "45° od kontrolního bodu v posuzovaném okně.",
+    "note": "Příloha č. 4 pracuje se svislým úhlem 45° a současně s volným souvislým vodorovným sektorem alespoň 45°. Hranice 25° se vztahuje k započítávání vodorovného úhlu od fasády. V proluce se použije § 20 odst. 5. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B23": {
+    "status": "qualification",
+    "checked": "2026-12-08",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 20 odst. 1 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "aby součet ploch stavebních otvorů, kterými se tyto prostory osvětlují, byl alespoň jedna desetina podlahové plochy osvětlovaného prostoru",
+    "law": "Alespoň 10 % podlahové plochy osvětlovaného prostoru.",
+    "note": "Sčítají se plochy stavebních otvorů, jimiž se prostor osvětluje. Podlahové ploše 30 m² odpovídají alespoň 3 m² otvorů. Pro pobytové místnosti staveb pro výchovu a vzdělávání stanoví požadavky jiný předpis. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B24": {
+    "status": "qualification",
+    "checked": "2026-12-08",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 20 odst. 3 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "musí být navrženy a provedeny tak, aby bylo zajištěno jejich proslunění",
+    "law": "Zajistit proslunění.",
+    "note": "Odstavec 3 stanoví proslunění pro vyjmenované prostory a výslovně řeší výjimky pro zázemí a výdejnu lesní mateřské školy. Denní a elektrické osvětlení mají v § 20 vlastní ustanovení. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B25": {
+    "status": "qualification",
+    "checked": "2026-12-08",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 20 odst. 4 a 5 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "s ohledem na zastínění obytných a pobytových místností stávající budovy ovlivněné navrhovanou stavbou, s výjimkou pobytové místnosti ve stavbě pro bydlení a bytu v podzemním podlaží",
+    "law": "Dotčené obytné a pobytové místnosti, s výjimkou pobytových místností ve stavbách pro bydlení a bytů v podzemním podlaží.",
+    "note": "Rozsah určuje § 20 odst. 4 podle účelu místnosti a jejího ovlivnění záměrem. U proluky stanoví § 20 odst. 5 porovnání se stíněním odpovídající souvislé okolní zástavby. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
   }
 };
 const legalEdition='2026-11-25';

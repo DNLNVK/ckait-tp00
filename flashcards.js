@@ -204,14 +204,6 @@ const flashcardOverrides = {
     "Čemu musí odpovídat návrh a provedení základů stavby?",
     null
   ],
-  "B24": [
-    "Jaký požadavek na proslunění platí pro pobytové místnosti sociálních služeb a herny MŠ mimo uvedené výjimky?",
-    null
-  ],
-  "B25": [
-    "Jak se při návrhu stavby zohledňuje zastínění stávající budovy?",
-    null
-  ],
   "B26": [
     "Jaké požadavky platí pro zabudovaná technická zařízení způsobující hluk a vibrace?",
     null

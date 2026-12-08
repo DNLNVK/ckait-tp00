@@ -2562,12 +2562,46 @@
       "pass2": null
     },
     "B24": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a vyhláška č. 146/2024 Sb.",
+        "locator": "Pozemní stavby, str. 17, B24; § 20 odst. 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní znění 1. 7.–31. 12. 2026",
+        "checked": "2026-12-08",
+        "findings": "Zkouškový klíč uvádí proslunění. Studijní zadání doplňuje obě výjimky přímo z odstavce 3. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb. a novela č. 97/2026 Sb.",
+        "locator": "§ 20 odst. 3 v původním a novelizovaném znění",
+        "source": "https://sagit.cz/info/sb26097",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-08",
+        "findings": "Odstavec 3 zůstal při novele 97/2026 beze změny. Povinnost se týká uvedených prostor. Pouhé elektrické či denní osvětlení požadavek nenahrazuje a prázdninová podmínka v textu není. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "8a8f03d3c1b0f2989c860da2bfd00b4275ca6b14858429f03b94ddccb408259b"
     },
     "B25": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a vyhláška č. 146/2024 Sb.",
+        "locator": "Pozemní stavby, str. 17, B25; § 20 odst. 4 a 5",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní znění 1. 7.–31. 12. 2026",
+        "checked": "2026-12-08",
+        "findings": "ČKAIT uvádí posuzované prostory i obě výjimky. Zadání výslovně vylučuje proluku, pro niž platí odstavec 5. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb. a novela č. 97/2026 Sb.",
+        "locator": "§ 20 odst. 4 a 5 před novelou a po ní; čl. I bod 22 vyhlášky č. 97/2026 Sb.",
+        "source": "https://sagit.cz/info/sb26097",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-08",
+        "findings": "Zařazení plyne z charakteru dotčených místností ve stávající stavbě, bez podmínky shodného vlastnictví. Novela odstavci 4 přidala kritérium úhlu, zachovala vymezení místností i režim proluky. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "3572d94bae7719cfd6dd1f7340eb1f23665f4836efa35798739ca23d54655274"
     },
     "B26": {
       "pass1": null,
@@ -6060,6 +6094,48 @@
         "findings": "Novela přečíslovala dřívější odst. 6 na odst. 5. Plocha a hodinový průtok jsou jiné veličiny. Hodnota 12 m³ patří jiné skupině. Příklad 20 osob dává 106 m³; kontrolní možnosti se liší veličinou. Studijní zadání a kartička uvádějí období. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
       },
       "contentSha256": "2868599e4aaed79841afc419000912dd8d28079a216d89a05e256afbb3c7825b"
+    },
+    "B8": {
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a vyhláška č. 146/2024 Sb.",
+        "locator": "Pozemní stavby, str. 16, B8; § 20 odst. 4 a příloha č. 4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní znění 1. 7.–31. 12. 2026",
+        "checked": "2026-12-08",
+        "findings": "Klíč správně uvádí 45° a přílohu č. 4. Výukové zadání ověřuje svislý úhel a bod měření. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb. a novela č. 97/2026 Sb.",
+        "locator": "§ 20 odst. 4 a příloha č. 4; čl. I bod 22 vyhlášky č. 97/2026 Sb.",
+        "source": "https://sagit.cz/info/sb26097",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-08",
+        "findings": "Kontrolní bod leží v posuzovaném okně stávající stavby. Ověřeno rozlišení obou úhlů, souvislost sektoru, role 25° a zvláštní pravidlo pro proluku. Hřeben ani hranice pozemku nejsou bodem měření. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "d6fe462fa635314cc1e3f16e5a8763ce63b343cca44070bb852669708742cb71"
+    },
+    "B23": {
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a vyhláška č. 146/2024 Sb.",
+        "locator": "Pozemní stavby, str. 17, B23; § 20 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní znění 1. 7.–31. 12. 2026",
+        "checked": "2026-12-08",
+        "findings": "Klíč odpovídá první větě odstavce 1. Druhá věta odděluje požadavky na pobytové místnosti staveb pro výchovu a vzdělávání. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb. a novela č. 97/2026 Sb.",
+        "locator": "§ 20 odst. 1; čl. I bod 21 vyhlášky č. 97/2026 Sb.",
+        "source": "https://sagit.cz/info/sb26097",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-08",
+        "findings": "Novela stanoví dolní mez vztaženou k podlahové ploše. Odmítnut je obrácený limit, plocha fasády i pevná velikost každého otvoru. Modelový výpočet 30 × 0,10 = 3 m² je správný. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "e48a6f46ac6d50e9aea380f7f325fef14952c60e403047938b152d00021bda3c"
     }
   },
   "chapters": {

@@ -3405,30 +3405,34 @@ const lectureData = [
         "sourceNotes": []
       },
       {
-        "title": "Denní světlo, proslunění a stínění",
-        "intro": "Denní osvětlení a proslunění nejsou synonyma. První se týká přístupu denního světla, druhé přímých slunečních paprsků.",
+        "title": "Denní osvětlení, proslunění a stínění",
+        "intro": "V jedné dokumentaci můžeš řešit tři odlišné věci. Jak se denní světlo dostane do navrhované místnosti, kde se vyžaduje přímé slunce a jak nová stavba ovlivní světlo u stávajících sousedů. Tento blok používá znění vyhlášky č. 146/2024 Sb. od 1. 7. do 31. 12. 2026.",
         "paragraphs": [
-          "Vyhláška stanoví proslunění pobytových místností ve stavbách sociálních služeb a heren mateřských škol, s výjimkou zázemí lesní mateřské školy a výdejny lesní mateřské školy. Nejde o všeobecnou povinnost proslunit každou místnost každé budovy.",
-          "Při nové výstavbě se řeší i dopad na denní podmínky ve stávající sousední budově. Zkoušková otázka B25 výslovně uvádí výjimku pro pobytovou místnost ve stavbě pro bydlení a byt v podzemním podlaží. U stavební proluky stanoví § 20 odst. 5 samostatné porovnání se souvislou zástavbou.",
-          "Příloha 4 vyhlášky konkretizuje odstupový úhel stínění 45°. Názorně lze princip vysvětlit výškovým rozdílem a vodorovnou vzdáleností; skutečné normové posouzení ale vyžaduje správnou geometrii a referenční body podle přílohy."
+          "U denního osvětlení se podle obecného pravidla § 20 odst. 1 sečtou plochy stavebních otvorů, které prostor osvětlují. Součet musí dosáhnout alespoň desetiny podlahové plochy. Pro denní osvětlení pobytových místností staveb pro výchovu a vzdělávání stanoví požadavky jiný předpis.",
+          "Proslunění znamená přístup přímého slunečního světla. § 20 odst. 3 ho požaduje u pobytových místností ve stavbách pro sociální služby a u heren mateřských škol. U lesní mateřské školy jsou výslovně vyňaty její zázemí a výdejna.",
+          "Při posouzení zastínění podle § 20 odst. 4 se vychází z dotčených obytných a pobytových místností stávající budovy. Odstavec vyjímá pobytové místnosti ve stavbách pro bydlení a byty v podzemním podlaží. Od okna se podle přílohy č. 4 sleduje volný prostor nad svislým úhlem 45° v souvislém půdorysném sektoru širokém alespoň 45°. Do tohoto sektoru se nevkládá pás do 25° od fasády. Pro stavbu ve stavební proluce § 20 odst. 5 místo toho vyžaduje porovnání se stíněním odpovídající souvislé okolní zástavby."
         ],
-        "example": "Nový vyšší dům má vzniknout naproti oknům sousedního domu. Posuzuje se vliv na dotčené obytné místnosti. Nelze se spokojit s tím, že nová stavba sama má velká okna. U proluky je navíc nutné použít příslušné zvláštní pravidlo.",
-        "key": "Proslunění = přímé slunce; denní osvětlení = denní světlo; zastínění = vliv okolní překážky.",
+        "example": "V modelovém prostoru s podlahovou plochou 30 m² vychází podle obecného pravidla minimální celková plocha osvětlovacích stavebních otvorů 3 m². Případné zastínění okna sousední budovy se posuzuje samostatně podle rozsahu a postupu v § 20 odst. 4 nebo 5.",
+        "key": "U denního osvětlení sleduj poměr ploch, u proslunění přímé slunce a u zastínění dopad nové stavby na okolní místnosti.",
         "ids": [
+          "B8",
+          "B23",
           "B24",
           "B25"
         ],
         "check": {
-          "q": "Je při návrhu vyšší stavby relevantní zastínění obytných místností existující sousední budovy?",
+          "q": "Kolik m² osvětlovacích stavebních otvorů potřebuje modelový prostor o ploše 30 m², pokud se použije obecné pravidlo jedné desetiny podlahové plochy?",
           "a": [
-            "Ano, s ohledem na zákonný rozsah a výjimky.",
-            "Ne, řeší se výhradně okna nového domu.",
-            "Ne, pokud nová stavba leží na vlastním pozemku."
+            "Alespoň 3 m².",
+            "Alespoň 0,3 m².",
+            "Alespoň 10 m²."
           ],
           "correct": 0,
-          "why": "§ 20 řeší rovněž vliv navrhované stavby na okolní budovy."
+          "why": "Jedna desetina z 30 m² jsou 3 m². Jde o součet ploch otvorů, jimiž se místnost osvětluje."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Vyhláška č. 146/2024 Sb., § 20 odst. 1 a 3–5 a příloha č. 4. Znění od 1. 7. do 31. 12. 2026. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+        ]
       },
       {
         "title": "Hluk, vibrace, pochozí plochy a údržba",
@@ -3570,29 +3574,29 @@ const lectureData = [
       },
       {
         "id": "B24",
-        "q": "Pobytové místnosti ve stavbě pro sociální služby a herna mateřské školy (s výjimkou zázemí lesní mateřské školy a výdejny lesní mateřské školy)…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Který požadavek platí pro pobytovou místnost ve stavbě pro sociální služby a hernu mateřské školy, s výjimkou zázemí a výdejny lesní mateřské školy?",
         "a": [
-          "musí být navrženy a provedeny tak, aby bylo zajištěno jejich proslunění",
-          "nemusí splňovat žádný požadavek na proslunění",
-          "musí být navrženy výhradně bez oken",
-          "musí být prosluněny pouze v době letních prázdnin"
+          "Zajistit proslunění.",
+          "Zajistit pouze elektrické osvětlení.",
+          "Zajistit proslunění pouze o letních prázdninách.",
+          "Zajistit pouze denní osvětlení podle poměru ploch otvorů a podlahy."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Proslunění je výslovně požadováno u uvedených prostor sociálních služeb a heren mateřských škol. Právní opora: § 20 odst. 3 PV."
+        "why": "Odstavec 3 stanoví proslunění pro vyjmenované prostory a výslovně řeší výjimky pro zázemí a výdejnu lesní mateřské školy. Denní a elektrické osvětlení mají v § 20 vlastní ustanovení."
       },
       {
         "id": "B25",
-        "q": "Stavba se navrhuje a provádí…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Které místnosti stávající budovy spadají do posouzení zastínění navrhovanou stavbou mimo stavební proluku?",
         "a": [
-          "s ohledem na zastínění obytných a pobytových místností stávající budovy ovlivněné navrhovanou stavbou, s výjimkou pobytové místnosti ve stavbě pro bydlení a bytu v podzemním podlaží",
-          "bez ohledu na zastínění existujících sousedních budov",
-          "výhradně podle zastínění vlastního objektu",
-          "pouze s ohledem na zastínění parkovacích ploch"
+          "Dotčené obytné a pobytové místnosti, s výjimkou pobytových místností ve stavbách pro bydlení a bytů v podzemním podlaží.",
+          "Pouze obytné místnosti navrhované budovy.",
+          "Všechny místnosti v okolních budovách bez rozlišení účelu.",
+          "Pouze místnosti, jejichž okna směřují na pozemek stejného vlastníka."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Posuzuje se vliv na okolní stávající místnosti, nikoli pouze na nový objekt. Právní opora: § 20 odst. 4 PV."
+        "why": "Rozsah určuje § 20 odst. 4 podle účelu místnosti a jejího ovlivnění záměrem. U proluky stanoví § 20 odst. 5 porovnání se stíněním odpovídající souvislé okolní zástavby."
       },
       {
         "id": "B26",
@@ -3697,9 +3701,35 @@ const lectureData = [
         "correct": 0,
         "block": 4,
         "why": "Jde o objem místnosti připadající na osobu. U 20 osob odpovídá hodnotě 106 m³. Výpočet kubatury neříká, jaký průtok čerstvého vzduchu učebna potřebuje. Znění od 1. 7. do 31. 12. 2026."
+      },
+      {
+        "id": "B8",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Jaký svislý odstupový úhel se používá při posouzení stínění od okna stávající budovy podle § 20 odst. 4?",
+        "a": [
+          "45° od kontrolního bodu v posuzovaném okně.",
+          "25° od kontrolního bodu v posuzovaném okně.",
+          "45° od hřebene navrhované budovy.",
+          "60° od hranice pozemku."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Příloha č. 4 pracuje se svislým úhlem 45° a současně s volným souvislým vodorovným sektorem alespoň 45°. Hranice 25° se vztahuje k započítávání vodorovného úhlu od fasády. V proluce se použije § 20 odst. 5."
+      },
+      {
+        "id": "B23",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Jak velký musí být součet ploch osvětlovacích stavebních otvorů podle obecného pravidla § 20 odst. 1?",
+        "a": [
+          "Alespoň 10 % podlahové plochy osvětlovaného prostoru.",
+          "Nejvýše 10 % podlahové plochy osvětlovaného prostoru.",
+          "Alespoň 10 % plochy celé fasády.",
+          "Přesně jeden metr čtvereční na každý otvor."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Sčítají se plochy stavebních otvorů, jimiž se prostor osvětluje. Podlahové ploše 30 m² odpovídají alespoň 3 m² otvorů. Pro pobytové místnosti staveb pro výchovu a vzdělávání stanoví požadavky jiný předpis."
       }
     ],
-    "masteryRevision": 1
+    "masteryRevision": 2
   },
   {
     "code": "B3",
