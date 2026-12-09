@@ -4071,7 +4071,7 @@ const lectureData = [
     "subtitle": "Vodovod, kanalizace, studny, elektro, plyn a spalinové cesty",
     "minutes": 30,
     "topic": "B",
-    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k vyhlášce č. 146/2024 Sb., ve znění od 1. 7. 2026 (https://e-sbirka.gov.cz/sb/2024/146), a stavebnímu zákonu.",
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026; vyhláška č. 146/2024 Sb. ve znění od 1. 7. do 31. 12. 2026.",
     "blocks": [
       {
         "title": "Zpětný tok: pitná voda a kanalizace",
@@ -4100,20 +4100,22 @@ const lectureData = [
         },
         "figure": "backflow",
         "figureCaption": "Princip zpětného vzdutí: při zvýšené hladině ve stoce může voda směřovat k níže položené vnitřní kanalizaci. Schéma není instalační návod.",
-        "sourceNotes": []
+        "sourceNotes": [
+          "Vyhláška č. 146/2024 Sb., § 28 odst. 3, § 40 odst. 3 a § 41 odst. 3. Znění od 1. 7. do 31. 12. 2026."
+        ]
       },
       {
         "title": "Studna a zdroje možného znečištění",
         "intro": "U ochrany studny rozhoduje druh zdroje znečištění a propustnost prostředí. Jedna univerzální vzdálenost neexistuje.",
         "paragraphs": [
-          "Otázka B85 odkazuje na část 10 přílohy 8 vyhlášky. Podle ní se odlišuje málo propustné a propustné prostředí a konkrétní zdroj možného znečištění. Čím snadněji může znečištění pronikat podložím, tím větší odstupy jsou pro některé zdroje stanoveny.",
+          "Otázka B86 odkazuje na část 10 přílohy 8 vyhlášky. Podle ní se odlišuje málo propustné a propustné prostředí a konkrétní zdroj možného znečištění. Čím snadněji může znečištění pronikat podložím, tím větší odstupy jsou pro některé zdroje stanoveny.",
           "Například u žumpy, čistírny odpadních vod do 50 EO nebo kanalizační přípojky činí základní minimum 12 m v málo propustném prostředí a 30 m v propustném. Podobně se řeší veřejná komunikace. Hodnota se ale nedá přenést na jakýkoli zdroj znečištění.",
           "Ve znění od 1. 7. 2026 platí tyto vzdálenosti i opačně při umisťování nového zdroje znečištění vůči existující studni. Skutečné podmínky místa posuzuje odborník; pouhý vizuální odhad zeminy nestačí."
         ],
         "example": "Nová žumpa má být umístěna 18 m od studny. Pokud odborné posouzení určí propustné prostředí, základní požadavek 30 m není splněn. V málo propustném prostředí by 18 m překračovalo minimum 12 m, ale stále je nutné ověřit ostatní podmínky. Příklad neřeší individuální výjimku.",
         "key": "Příloha 8 část 10: druh zdroje + propustnost = rozhodný minimální odstup.",
         "ids": [
-          "B85"
+          "B86"
         ],
         "check": {
           "q": "Jaký základní odstup je stanoven pro žumpu od studny v propustném prostředí?",
@@ -4138,7 +4140,7 @@ const lectureData = [
               "30 m"
             ],
             [
-              "Nádrž tekutých paliv pro individuální vytápění",
+              "Nádrž tekutých paliv pro individuální vytápění v obytné nebo samostatné pomocné budově",
               "7 m",
               "20 m"
             ],
@@ -4160,14 +4162,17 @@ const lectureData = [
           ],
           "caption": "Výukový přehled základních odstupů podle přílohy 8 části 10; nikoli kompletní posouzení konkrétní studny."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Vyhláška č. 146/2024 Sb., § 79 odst. 2 a příloha č. 8 body 10.1–10.3. Znění od 1. 7. do 31. 12. 2026."
+        ]
       },
       {
-        "title": "Šachty, silnoproud a dobíjení",
+        "title": "Šachty, silnoproud, elektronické komunikace a dobíjení",
         "intro": "Technická zařízení potřebují vlastní bezpečný prostor a koordinaci s ostatními profesemi.",
         "paragraphs": [
           "Ve výtahových, větracích a shozových šachtách nesmí být nesouvisející vedení nebo zařízení. Důvodem je zejména bezpečnost provozu, přístup pro údržbu a omezení nežádoucích interakcí. Šachta není automaticky univerzální volný prostor pro rozvody.",
           "U stavby se silnoproudým rozvodem se zřizuje hlavní ochranná přípojnice, zpravidla uzemněná na základový zemnič. Ochranné pospojování pomáhá omezit nebezpečné rozdíly potenciálů. Návrh ochrany před úrazem elektrickým proudem je odborná elektrotechnická úloha.",
+          "Stavba pro bydlení má být podle § 43 odst. 5 připojena přípojkou elektronických komunikací nebo fyzickou infrastrukturou propojující stavbu s uličním prostranstvím.",
           "Běžný AC dobíjecí bod musí mít alespoň zásuvku nebo vozidlovou zásuvkovou přípojku typu 2 podle přílohy 7. To je požadavek na rozhraní, nikoli návod k zapojení ani požadavek na počet bodů; ten se posuzuje zvlášť."
         ],
         "example": "V realizační dokumentaci se objeví návrh vést nesouvisející rozvod výtahovou šachtou jen kvůli nedostatku místa v instalační šachtě. Návrh je třeba přepracovat; prostorová úspora sama neodůvodňuje porušení požadavku. Současně se koordinuje základový zemnič a elektroinstalace s odpovědnou profesí.",
@@ -4175,6 +4180,7 @@ const lectureData = [
         "ids": [
           "B35",
           "B45",
+          "B46",
           "B53"
         ],
         "check": {
@@ -4187,7 +4193,9 @@ const lectureData = [
           "correct": 0,
           "why": "§ 33 zakazuje nesouvisející vedení a zařízení."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Vyhláška č. 146/2024 Sb., § 33 odst. 1 a 2, § 43 odst. 1 a 5 a příloha č. 7 bod 1. Znění od 1. 7. do 31. 12. 2026."
+        ]
       },
       {
         "title": "Plynové spotřebiče a spalinové cesty",
@@ -4213,128 +4221,144 @@ const lectureData = [
           "correct": 0,
           "why": "§ 48 odst. 7 řeší přístup pro budoucí kontrolu a čištění."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Vyhláška č. 146/2024 Sb., § 45 odst. 2 a § 48 odst. 7. Znění od 1. 7. do 31. 12. 2026."
+        ]
       }
     ],
     "exam": [
       {
         "id": "B28",
-        "q": "V záplavovém území a tam, kde je třeba území nebo stavby chránit proti zpětnému vzdutí v kanalizaci při povodni nebo při přívalovém dešti, musí být…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Jaká ochrana se požaduje u kanalizační přípojky nebo vnitřní kanalizace v záplavovém území a na místech s rizikem zpětného vzdutí při povodni nebo přívalovém dešti?",
         "a": [
-          "kanalizační přípojka, popřípadě vnitřní kanalizace, vybavena zařízením proti zpětnému toku nebo uzávěrem",
-          "kanalizační přípojka provedena bez jakéhokoli zpětného uzávěru",
-          "výhradně zřízena větší světlost potrubí",
-          "výhradně zvýšena kapacita vodovodní přípojky"
+          "Zařízení proti zpětnému toku nebo uzávěr.",
+          "Pouze zvětšit průměr přípojky.",
+          "Pouze zvýšit sklon potrubí.",
+          "Pouze osadit čisticí tvarovku."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Zpětné vzdutí může zaplavit vnitřní kanalizaci; požaduje se ochranné zařízení nebo uzávěr v určených situacích. Právní opora: § 28 odst. 3 PV."
+        "why": "Ustanovení míří na zpětný tok z kanalizace. Větší průtočnost potrubí jeho návratu sama nezabrání."
       },
       {
         "id": "B43",
-        "q": "Vodovodní přípojka…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Před jakým rizikem musí být chráněna vodovodní přípojka u vnitřního vodovodu?",
         "a": [
-          "musí být vybavena zařízením proti možnému zpětnému průtoku znečištěné vody z vnitřního vodovodu",
-          "nesmí obsahovat ochranu proti zpětnému toku",
-          "musí být chráněna pouze proti mechanickému poškození",
-          "musí umožnit zpětný průtok znečištěné vody do veřejného vodovodu"
+          "Před možným zpětným průtokem znečištěné vody z vnitřního vodovodu.",
+          "Pouze před zanesením zvenčí mechanickými nečistotami.",
+          "Před vzestupem hladiny v kanalizaci pouze uzávěrem na kanalizační přípojce.",
+          "Pouze před poklesem tlaku na veřejném vodovodu."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Ochrana vodovodní přípojky brání návratu kontaminované vody. Právní opora: § 40 odst. 3 PV."
+        "why": "Vyhláška požaduje zařízení proti zpětnému průtoku znečištěné vody. Ochrana kanalizace před vzdutím je samostatný požadavek."
       },
       {
         "id": "B44",
-        "q": "Čistící tvarovka se nesmí osadit v místnosti,…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Kde se nesmí osadit čisticí tvarovka vnitřní kanalizace?",
         "a": [
-          "ve které by únik odpadní vody mohl ohrozit požadavky na bezpečné užívání stavby",
-          "která je umístěna v podzemním podlaží, bez ohledu na její účel",
-          "ve které je jakékoli okno",
-          "která má více než 10 m² bez ohledu na účel"
+          "V místnosti, kde by únik odpadní vody mohl ohrozit bezpečné užívání stavby.",
+          "V každém suterénu bez ohledu na jeho využití.",
+          "Pouze v místnosti bez přirozeného osvětlení.",
+          "Pouze tam, kde ještě není podlahová vpusť."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Případný únik z čisticí tvarovky nesmí ohrozit bezpečné užívání místnosti. Právní opora: § 41 odst. 3 PV."
+        "why": "Rozhodující je důsledek možného úniku pro bezpečné užívání stavby. Označení prostoru, patro nebo samotná vpusť o něm nerozhodují."
       },
       {
-        "id": "B85",
-        "q": "Minimální vzdálenost studny od zdrojů možného znečištění…",
+        "id": "B86",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Podle čeho se určuje základní nejmenší vzájemný odstup studny a možného zdroje znečištění?",
         "a": [
-          "je stanovena v části 10 přílohy č. 8 vyhlášky o požadavcích na výstavbu",
-          "je stanovena jednotně na 2 m bez ohledu na zdroj znečištění",
-          "je stanovena v příloze 1 vyhlášky",
-          "není právními předpisy vůbec stanovena"
+          "Podle druhu zdroje a propustnosti prostředí v části 10 přílohy č. 8.",
+          "Vždy se použije jediná hodnota 12 m.",
+          "Pouze podle hloubky studny.",
+          "Podle vzdálenosti od hranice obce."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Minimální vzdálenost určuje příloha 8 část 10 podle zdroje a propustnosti. Právní opora: § 79 odst. 2 PV."
+        "why": "Pro žumpu stanoví tabulka 12 m v málo propustném a 30 m v propustném prostředí. Stejné tabulky se použijí i při umisťování zdroje vůči studni."
       },
       {
         "id": "B35",
-        "q": "Ve výtahové šachtě, větrací a shozové šachtě…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Jaká vedení a technická zařízení smějí být umístěna ve výtahové, větrací nebo shozové šachtě?",
         "a": [
-          "nesmí být umístěno žádné vedení nebo jiné technické zařízení, které nesouvisí s provozem výtahu a šachty",
-          "lze umístit libovolné cizí rozvody bez omezení",
-          "musí být vedena všechna plynová potrubí domu",
-          "musí být vedeny veškeré elektrické rozvody stavby"
+          "Pouze ta, která souvisejí s provozem příslušného výtahu nebo šachty.",
+          "Jakákoli, pokud je v šachtě místo.",
+          "Jakákoli, pokud jsou mechanicky oddělená.",
+          "Nesouvisející vedení je vždy možné v šachtě mimo obytné místnosti."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Šachta nesmí obsahovat zařízení nesouvisející s jejím provozem. Právní opora: § 33 odst. 1 a 2 PV."
+        "why": "U výtahové šachty se posuzuje souvislost s provozem výtahu. U větrací a shozové šachty se posuzuje souvislost s jejich provozem."
       },
       {
         "id": "B45",
-        "q": "Pokud je stavba vybavena silnoproudým rozvodem,…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Jaké vybavení se zřizuje u stavby se silnoproudým rozvodem a s čím se zpravidla spojuje jeho uzemnění?",
         "a": [
-          "zřizuje se hlavní ochranná přípojnice uzemněná zpravidla na základový zemnič",
-          "ochranná přípojnice se nesmí uzemnit",
-          "hlavní ochranná přípojnice se nikdy nezřizuje",
-          "ochranná přípojnice se připojuje pouze k neuzemněnému vodiči"
+          "Hlavní ochranná přípojnice, zpravidla uzemněná na základový zemnič.",
+          "Pouze elektroměr bez souvislosti s uzemněním.",
+          "Hlavní ochranná přípojnice jen u staveb s výtahem.",
+          "Pouze hlavní jistič, přípojnice se nevyžaduje."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Hlavní ochranná přípojnice je zpravidla uzemněna na základový zemnič. Právní opora: § 43 odst. 1 PV."
+        "why": "Povinnost se váže na silnoproudý rozvod. Slovo „zpravidla“ popisuje uzemnění na základový zemnič."
       },
       {
         "id": "B53",
-        "q": "Běžný dobíjecí bod na střídavý proud pro elektrická vozidla…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Jaké rozhraní vyžaduje příloha č. 7 u běžného dobíjecího bodu na střídavý proud pro elektrická vozidla?",
         "a": [
-          "musí být vybaven alespoň zásuvkou nebo vozidlovou zásuvkovou přípojkou typu 2",
-          "výhradně konektorem typu 1",
-          "výhradně konektorem CHAdeMO",
-          "pouze běžnou zásuvkou bez požadavku na typ 2"
+          "Alespoň zásuvku nebo vozidlovou zásuvkovou přípojku typu 2.",
+          "Výhradně přípojku Combo 2 pro vysoce výkonné stejnosměrné dobíjení.",
+          "Výhradně typ 3 A pro všechna vozidla.",
+          "Pouze palubní zásuvku 12 V."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Pro běžný střídavý dobíjecí bod se požaduje alespoň rozhraní typu 2. Právní opora: příloha 7 bod 1. PV."
+        "why": "Bod 1 řeší běžný střídavý dobíjecí bod. Pro jiné kategorie má příloha vlastní body."
       },
       {
         "id": "B47",
-        "q": "Plynovodní přípojka a rozvod plynu…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Pro které plynové spotřebiče musí návrh přípojky a rozvodu zajistit potřebný provozní přetlak?",
         "a": [
-          "musí být navrženy a provedeny tak, aby byl zajištěn potřebný provozní přetlak pro všechny plynové spotřebiče",
-          "musí zajišťovat přetlak pouze prvnímu spotřebiči",
-          "se navrhují bez ohledu na potřebný provozní tlak",
-          "musí být dimenzovány výhradně podle délky přípojky"
+          "Pro všechny plynové spotřebiče.",
+          "Pouze pro spotřebič nejblíže přípojce.",
+          "Pouze pro spotřebič s nejmenším odběrem.",
+          "Pouze pro spotřebič, který se používá nejčastěji."
         ],
         "correct": 0,
         "block": 3,
-        "why": "Potřebný provozní přetlak musí být zajištěn u všech spotřebičů. Právní opora: § 45 odst. 2 PV."
+        "why": "Požadavek se vztahuje na všechny spotřebiče, pro něž se přípojka a rozvod navrhují a provádějí."
       },
       {
         "id": "B49",
-        "q": "Ke spalinové cestě, která se kontroluje a čistí jejím ústím,…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Jaký přístup se vyžaduje ke spalinové cestě kontrolované a čištěné ústím?",
         "a": [
-          "musí být zabezpečen trvalý přístup budovou, otvorem ve střeše, komínovou lávkou, popřípadě střešními stupni nebo vnější přístupovou cestou",
-          "stačí dočasný přístup pouze při dokončování stavby",
-          "nemusí být zabezpečen žádný přístup",
-          "postačuje přístup jen ke spotřebiči, nikoli k ústí"
+          "Trvalý přístup, například budovou, otvorem ve střeše, komínovou lávkou, střešními stupni nebo vnější přístupovou cestou.",
+          "Pouze přístup použitý během výstavby.",
+          "Pouze přístup pro první kontrolu.",
+          "Pouze přístup k samotnému spotřebiči."
         ],
         "correct": 0,
         "block": 3,
-        "why": "Přístup k ústí čištěné spalinové cesty musí být trvalý. Právní opora: § 48 odst. 7 PV."
+        "why": "Podmínkou je kontrola a čištění ústím. Vyhláška vypočítává možnosti, jak k němu zajistit trvalý přístup."
+      },
+      {
+        "id": "B46",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Jaké dvě možnosti vyhláška uvádí pro připojení stavby pro bydlení k infrastruktuře elektronických komunikací?",
+        "a": [
+          "Přípojku elektronických komunikací nebo fyzickou infrastrukturu propojující stavbu s uličním prostranstvím.",
+          "Výhradně aktivní optickou službu.",
+          "Výhradně bezdrátovou službu sjednanou obyvatelem.",
+          "Pouze vnitřní rozvody bez propojení s uličním prostranstvím."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Odstavec připouští dvě řešení. Z požadavku nelze odvodit povinnost uzavřít smlouvu s konkrétním operátorem."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "C1",

@@ -8,7 +8,7 @@ const route=(page,name)=>page.locator('#nav button').filter({hasText:name}).clic
 try{
  for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
   const ctx=await browser.newContext({viewport});const page=await ctx.newPage();page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>d.accept());
-  await page.goto(base);await ready(page);await page.locator('#updateApp').waitFor();assert.match(await page.locator('#appVersion').innerText(),/^v\d+$/);
+  await page.goto(base);await ready(page);await page.locator('#updateApp').waitFor();assert.match(await page.locator('#appVersion').innerText(),/^v\d+\.\d+\.\d+$/);
   if(viewport.width<=700){
    // Test both endpoints and middle routes without relying on Playwright auto-scrolling the nav.
    for(const name of ['Nastavení','Kartičky','Zkouška','Domů','Můj pokrok','Domů']){

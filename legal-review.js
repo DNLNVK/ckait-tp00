@@ -1038,6 +1038,106 @@ const legalReviewNotes = {
     "exam": "musí splňovat požadavky na byt s univerzálním standardem nebo požadavky na byt zvláštního určení",
     "law": "Požadavky na byt s univerzálním standardem nebo na byt zvláštního určení podle § 49.",
     "note": "§ 51 odst. 1 používá alternativu a odkazuje na § 49. Zvláštní pravidlo pro podíl jednotek či bytů řeší § 29 odst. 6. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B28": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 28 odst. 3 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "kanalizační přípojka, popřípadě vnitřní kanalizace, vybavena zařízením proti zpětnému toku nebo uzávěrem",
+    "law": "Zařízení proti zpětnému toku nebo uzávěr.",
+    "note": "Ustanovení míří na zpětný tok z kanalizace. Větší průtočnost potrubí jeho návratu sama nezabrání. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B35": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 33 odst. 1 a 2 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "nesmí být umístěno žádné vedení nebo jiné technické zařízení, které nesouvisí s provozem výtahu a šachty",
+    "law": "Pouze ta, která souvisejí s provozem příslušného výtahu nebo šachty.",
+    "note": "U výtahové šachty se posuzuje souvislost s provozem výtahu. U větrací a shozové šachty se posuzuje souvislost s jejich provozem. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B43": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 40 odst. 3 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "musí být vybavena zařízením proti možnému zpětnému průtoku znečištěné vody z vnitřního vodovodu",
+    "law": "Před možným zpětným průtokem znečištěné vody z vnitřního vodovodu.",
+    "note": "Vyhláška požaduje zařízení proti zpětnému průtoku znečištěné vody. Ochrana kanalizace před vzdutím je samostatný požadavek. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B44": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 41 odst. 3 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "ve které by únik odpadní vody mohl ohrozit požadavky na bezpečné užívání stavby",
+    "law": "V místnosti, kde by únik odpadní vody mohl ohrozit bezpečné užívání stavby.",
+    "note": "Rozhodující je důsledek možného úniku pro bezpečné užívání stavby. Označení prostoru, patro nebo samotná vpusť o něm nerozhodují. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B45": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 43 odst. 1 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "zřizuje se hlavní ochranná přípojnice uzemněná zpravidla na základový zemnič",
+    "law": "Hlavní ochranná přípojnice, zpravidla uzemněná na základový zemnič.",
+    "note": "Povinnost se váže na silnoproudý rozvod. Slovo „zpravidla“ popisuje uzemnění na základový zemnič. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B46": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 43 odst. 5 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "musí být připojena přípojkou elektronických komunikací nebo musí být připojena fyzickou infrastrukturou propojující stavbu pro bydlení s uličním prostranstvím",
+    "law": "Přípojku elektronických komunikací nebo fyzickou infrastrukturu propojující stavbu s uličním prostranstvím.",
+    "note": "Odstavec připouští dvě řešení. Z požadavku nelze odvodit povinnost uzavřít smlouvu s konkrétním operátorem. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B47": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 45 odst. 2 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "musí být navrženy a provedeny tak, aby byl zajištěn potřebný provozní přetlak pro všechny plynové spotřebiče",
+    "law": "Pro všechny plynové spotřebiče.",
+    "note": "Požadavek se vztahuje na všechny spotřebiče, pro něž se přípojka a rozvod navrhují a provádějí. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B49": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 48 odst. 7 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "musí být zabezpečen trvalý přístup budovou, otvorem ve střeše, komínovou lávkou, popřípadě střešními stupni nebo vnější přístupovou cestou",
+    "law": "Trvalý přístup, například budovou, otvorem ve střeše, komínovou lávkou, střešními stupni nebo vnější přístupovou cestou.",
+    "note": "Podmínkou je kontrola a čištění ústím. Vyhláška vypočítává možnosti, jak k němu zajistit trvalý přístup. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B53": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "Příloha č. 7 bod 1 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "musí být vybaven alespoň zásuvkou nebo vozidlovou zásuvkovou přípojkou typu 2",
+    "law": "Alespoň zásuvku nebo vozidlovou zásuvkovou přípojku typu 2.",
+    "note": "Bod 1 řeší běžný střídavý dobíjecí bod. Pro jiné kategorie má příloha vlastní body. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B86": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 79 odst. 2 a příloha č. 8 část 10 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "je stanovena v části 10 přílohy č. 8 vyhlášky o požadavcích na výstavbu",
+    "law": "Podle druhu zdroje a propustnosti prostředí v části 10 přílohy č. 8.",
+    "note": "Pro žumpu stanoví tabulka 12 m v málo propustném a 30 m v propustném prostředí. Stejné tabulky se použijí i při umisťování zdroje vůči studni. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
   }
 };
 const legalEdition='2026-11-25';

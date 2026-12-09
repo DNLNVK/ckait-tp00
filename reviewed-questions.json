@@ -2050,13 +2050,17 @@
     "examExcluded": true
   },
   "B28": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Jaká ochrana se požaduje u kanalizační přípojky nebo vnitřní kanalizace v záplavovém území a na místech s rizikem zpětného vzdutí při povodni nebo přívalovém dešti?",
     "options": [
-      "kanalizační přípojka, popřípadě vnitřní kanalizace, vybavena zařízením proti zpětnému toku nebo uzávěrem",
-      "kanalizační přípojka provedena bez jakéhokoli zpětného uzávěru",
-      "výhradně zřízena větší světlost potrubí",
-      "výhradně zvýšena kapacita vodovodní přípojky"
+      "Zařízení proti zpětnému toku nebo uzávěr.",
+      "Pouze zvětšit průměr přípojky.",
+      "Pouze zvýšit sklon potrubí.",
+      "Pouze osadit čisticí tvarovku."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 28 odst. 3 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B30": {
     "q": "Znění od 1. 7. do 31. 12. 2026. Jak se řeší příchod z veřejného prostranství do části občanského vybavení určené veřejnosti?",
@@ -2124,13 +2128,17 @@
     "examExcluded": true
   },
   "B35": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Jaká vedení a technická zařízení smějí být umístěna ve výtahové, větrací nebo shozové šachtě?",
     "options": [
-      "nesmí být umístěno žádné vedení nebo jiné technické zařízení, které nesouvisí s provozem výtahu a šachty",
-      "lze umístit libovolné cizí rozvody bez omezení",
-      "musí být vedena všechna plynová potrubí domu",
-      "musí být vedeny veškeré elektrické rozvody stavby"
+      "Pouze ta, která souvisejí s provozem příslušného výtahu nebo šachty.",
+      "Jakákoli, pokud je v šachtě místo.",
+      "Jakákoli, pokud jsou mechanicky oddělená.",
+      "Nesouvisející vedení je vždy možné v šachtě mimo obytné místnosti."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 33 odst. 1 a 2 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B36": {
     "q": "Znění od 1. 7. do 31. 12. 2026. Kde se vyžaduje protiskluzová úprava a kde vyhláška stanoví její parametry?",
@@ -2224,49 +2232,69 @@
     "examExcluded": true
   },
   "B43": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Před jakým rizikem musí být chráněna vodovodní přípojka u vnitřního vodovodu?",
     "options": [
-      "musí být vybavena zařízením proti možnému zpětnému průtoku znečištěné vody z vnitřního vodovodu",
-      "nesmí obsahovat ochranu proti zpětnému toku",
-      "musí být chráněna pouze proti mechanickému poškození",
-      "musí umožnit zpětný průtok znečištěné vody do veřejného vodovodu"
+      "Před možným zpětným průtokem znečištěné vody z vnitřního vodovodu.",
+      "Pouze před zanesením zvenčí mechanickými nečistotami.",
+      "Před vzestupem hladiny v kanalizaci pouze uzávěrem na kanalizační přípojce.",
+      "Pouze před poklesem tlaku na veřejném vodovodu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 40 odst. 3 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B44": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Kde se nesmí osadit čisticí tvarovka vnitřní kanalizace?",
     "options": [
-      "ve které by únik odpadní vody mohl ohrozit požadavky na bezpečné užívání stavby",
-      "která je umístěna v podzemním podlaží, bez ohledu na její účel",
-      "ve které je jakékoli okno",
-      "která má více než 10 m² bez ohledu na účel"
+      "V místnosti, kde by únik odpadní vody mohl ohrozit bezpečné užívání stavby.",
+      "V každém suterénu bez ohledu na jeho využití.",
+      "Pouze v místnosti bez přirozeného osvětlení.",
+      "Pouze tam, kde ještě není podlahová vpusť."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 41 odst. 3 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B45": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Jaké vybavení se zřizuje u stavby se silnoproudým rozvodem a s čím se zpravidla spojuje jeho uzemnění?",
     "options": [
-      "zřizuje se hlavní ochranná přípojnice uzemněná zpravidla na základový zemnič",
-      "ochranná přípojnice se nesmí uzemnit",
-      "hlavní ochranná přípojnice se nikdy nezřizuje",
-      "ochranná přípojnice se připojuje pouze k neuzemněnému vodiči"
+      "Hlavní ochranná přípojnice, zpravidla uzemněná na základový zemnič.",
+      "Pouze elektroměr bez souvislosti s uzemněním.",
+      "Hlavní ochranná přípojnice jen u staveb s výtahem.",
+      "Pouze hlavní jistič, přípojnice se nevyžaduje."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 43 odst. 1 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B47": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Pro které plynové spotřebiče musí návrh přípojky a rozvodu zajistit potřebný provozní přetlak?",
     "options": [
-      "musí být navrženy a provedeny tak, aby byl zajištěn potřebný provozní přetlak pro všechny plynové spotřebiče",
-      "musí zajišťovat přetlak pouze prvnímu spotřebiči",
-      "se navrhují bez ohledu na potřebný provozní tlak",
-      "musí být dimenzovány výhradně podle délky přípojky"
+      "Pro všechny plynové spotřebiče.",
+      "Pouze pro spotřebič nejblíže přípojce.",
+      "Pouze pro spotřebič s nejmenším odběrem.",
+      "Pouze pro spotřebič, který se používá nejčastěji."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 45 odst. 2 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B49": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Jaký přístup se vyžaduje ke spalinové cestě kontrolované a čištěné ústím?",
     "options": [
-      "musí být zabezpečen trvalý přístup budovou, otvorem ve střeše, komínovou lávkou, popřípadě střešními stupni nebo vnější přístupovou cestou",
-      "stačí dočasný přístup pouze při dokončování stavby",
-      "nemusí být zabezpečen žádný přístup",
-      "postačuje přístup jen ke spotřebiči, nikoli k ústí"
+      "Trvalý přístup, například budovou, otvorem ve střeše, komínovou lávkou, střešními stupni nebo vnější přístupovou cestou.",
+      "Pouze přístup použitý během výstavby.",
+      "Pouze přístup pro první kontrolu.",
+      "Pouze přístup k samotnému spotřebiči."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 48 odst. 7 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B50": {
     "q": "Znění od 1. 7. do 31. 12. 2026. Jaké vybavení musí mít bytový dům pro úklid společných částí?",
@@ -2295,13 +2323,17 @@
     "examExcluded": true
   },
   "B53": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Jaké rozhraní vyžaduje příloha č. 7 u běžného dobíjecího bodu na střídavý proud pro elektrická vozidla?",
     "options": [
-      "musí být vybaven alespoň zásuvkou nebo vozidlovou zásuvkovou přípojkou typu 2",
-      "výhradně konektorem typu 1",
-      "výhradně konektorem CHAdeMO",
-      "pouze běžnou zásuvkou bez požadavku na typ 2"
+      "Alespoň zásuvku nebo vozidlovou zásuvkovou přípojku typu 2.",
+      "Výhradně přípojku Combo 2 pro vysoce výkonné stejnosměrné dobíjení.",
+      "Výhradně typ 3 A pro všechna vozidla.",
+      "Pouze palubní zásuvku 12 V."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Příloha č. 7 bod 1 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B55": {
     "q": "Znění od 1. 7. do 31. 12. 2026. Za jakých podmínek lze povolit individuální výjimku z požadavku na výstavbu?",
@@ -2315,15 +2347,6 @@
     "sourceCompared": "2026-11-25",
     "src": "§ 95 odst. 1 a 2 vyhlášky a § 138 odst. 1 stavebního zákona (2026-07-01 až 2026-12-31)",
     "examExcluded": true
-  },
-  "B85": {
-    "options": [
-      "je stanovena v části 10 přílohy č. 8 vyhlášky o požadavcích na výstavbu",
-      "je stanovena jednotně na 2 m bez ohledu na zdroj znečištění",
-      "je stanovena v příloze 1 vyhlášky",
-      "není právními předpisy vůbec stanovena"
-    ],
-    "kind": "curated"
   },
   "C1": {
     "options": [
@@ -6076,6 +6099,32 @@
     "kind": "curated",
     "sourceCompared": "2026-11-25",
     "src": "§ 29 odst. 1 a příloha č. 14 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
+  },
+  "B46": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Jaké dvě možnosti vyhláška uvádí pro připojení stavby pro bydlení k infrastruktuře elektronických komunikací?",
+    "options": [
+      "Přípojku elektronických komunikací nebo fyzickou infrastrukturu propojující stavbu s uličním prostranstvím.",
+      "Výhradně aktivní optickou službu.",
+      "Výhradně bezdrátovou službu sjednanou obyvatelem.",
+      "Pouze vnitřní rozvody bez propojení s uličním prostranstvím."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 43 odst. 5 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
+  },
+  "B86": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Podle čeho se určuje základní nejmenší vzájemný odstup studny a možného zdroje znečištění?",
+    "options": [
+      "Podle druhu zdroje a propustnosti prostředí v části 10 přílohy č. 8.",
+      "Vždy se použije jediná hodnota 12 m.",
+      "Pouze podle hloubky studny.",
+      "Podle vzdálenosti od hranice obce."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 79 odst. 2 a příloha č. 8 část 10 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
     "examExcluded": true
   }
 }

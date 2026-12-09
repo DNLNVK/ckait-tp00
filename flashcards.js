@@ -152,42 +152,6 @@ const flashcardOverrides = {
     null,
     "Ano, podle uvedeného studijního podkladu musí být šíření požáru na sousední stavby omezeno."
   ],
-  "B28": [
-    "Jak musí být chráněna kanalizace při hrozbě zpětného vzdutí?",
-    null
-  ],
-  "B35": [
-    "Jaká vedení a zařízení nesmějí být umístěna ve výtahové, větrací nebo shozové šachtě?",
-    null
-  ],
-  "B43": [
-    "Jak musí být vodovodní přípojka chráněna proti zpětnému toku?",
-    null
-  ],
-  "B44": [
-    "Ve které místnosti se nesmí osadit čistící tvarovka?",
-    null
-  ],
-  "B45": [
-    "Co se zřizuje u stavby vybavené silnoproudým rozvodem?",
-    null
-  ],
-  "B47": [
-    "Jaký provozní požadavek musí splňovat plynovodní přípojka a rozvod plynu?",
-    null
-  ],
-  "B49": [
-    "Jak musí být zajištěn přístup ke spalinové cestě čištěné jejím ústím?",
-    null
-  ],
-  "B53": [
-    "Jakou zásuvkou musí být vybaven běžný AC dobíjecí bod pro elektromobily?",
-    null
-  ],
-  "B85": [
-    "Kde jsou stanoveny minimální vzdálenosti studny od zdrojů znečištění?",
-    null
-  ],
   "C1": [
     "Co upravuje autorizační zákon?",
     null

@@ -1148,6 +1148,13 @@
     "topic": "B"
   },
   {
+    "id": "B46",
+    "q": "Stavba pro bydlení",
+    "a": "musí být připojena přípojkou elektronických komunikací nebo musí být připojena fyzickou infrastrukturou propojující stavbu pro bydlení s uličním prostranstvím",
+    "src": "§ 43 odst. 5 PV",
+    "topic": "B"
+  },
+  {
     "id": "B47",
     "q": "Plynovodní přípojka a rozvod plynu",
     "a": "musí být navrženy a provedeny tak, aby byl zajištěn potřebný provozní přetlak pro všechny plynové spotřebiče",
@@ -1204,7 +1211,7 @@
     "topic": "B"
   },
   {
-    "id": "B85",
+    "id": "B86",
     "q": "Minimální vzdálenost studny od zdrojů možného znečištění",
     "a": "je stanovena v části 10 přílohy č. 8 vyhlášky o požadavcích na výstavbu",
     "src": "§ 79 odst. 2 PV",

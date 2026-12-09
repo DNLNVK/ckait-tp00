@@ -2901,8 +2901,25 @@
       "contentSha256": "a16e0ebd96c915e4b0836a65bed201faa6e6619f5dd06a8c52bc9e0b3c189347"
     },
     "B28": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 17, B28; § 28 odst. 3 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno proti otázce a klíči ČKAIT. Ustanovení míří na zpětný tok z kanalizace. Větší průtočnost potrubí jeho návratu sama nezabrání. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb.",
+        "locator": "§ 28 odst. 3 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřen rozsah ustanovení, všechny možnosti, kartička a minitest. Ustanovení míří na zpětný tok z kanalizace. Větší průtočnost potrubí jeho návratu sama nezabrání. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "87c7151717e1c582d4c40090941992d2c0370755757dbec89e2f71855841f592"
     },
     "B30": {
       "pass1": {
@@ -3010,8 +3027,25 @@
       "contentSha256": "3b6a2203dfeac6cff0abc118d5581c0dda89371f8641af43a59a2f5c8ad397f2"
     },
     "B35": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 18, B35; § 33 odst. 1 a 2 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno proti otázce a klíči ČKAIT. U výtahové šachty se posuzuje souvislost s provozem výtahu. U větrací a shozové šachty se posuzuje souvislost s jejich provozem. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb.",
+        "locator": "§ 33 odst. 1 a 2 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřen rozsah ustanovení, všechny možnosti, kartička a minitest. U výtahové šachty se posuzuje souvislost s provozem výtahu. U větrací a shozové šachty se posuzuje souvislost s jejich provozem. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "2f5203107e044fa8d6609d9b46b9165fa48bf8ab70fe8bec33104d1c394ba415"
     },
     "B36": {
       "pass1": {
@@ -3161,24 +3195,109 @@
       "contentSha256": "94cef089ed60f0293d5b2fd5133c024657280ff77b51c485e105b9d88ef37203"
     },
     "B43": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 19, B43; § 40 odst. 3 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno proti otázce a klíči ČKAIT. Vyhláška požaduje zařízení proti zpětnému průtoku znečištěné vody. Ochrana kanalizace před vzdutím je samostatný požadavek. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb.",
+        "locator": "§ 40 odst. 3 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřen rozsah ustanovení, všechny možnosti, kartička a minitest. Vyhláška požaduje zařízení proti zpětnému průtoku znečištěné vody. Ochrana kanalizace před vzdutím je samostatný požadavek. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "52bd24a204cb4cc268531150aa2ea4f79337f5f69484237aedf556a11f1f34fd"
     },
     "B44": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 19, B44; § 41 odst. 3 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno proti otázce a klíči ČKAIT. Rozhodující je důsledek možného úniku pro bezpečné užívání stavby. Označení prostoru, patro nebo samotná vpusť o něm nerozhodují. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb.",
+        "locator": "§ 41 odst. 3 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřen rozsah ustanovení, všechny možnosti, kartička a minitest. Rozhodující je důsledek možného úniku pro bezpečné užívání stavby. Označení prostoru, patro nebo samotná vpusť o něm nerozhodují. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "c39f4a3d97cac7b5ad4c3a9041d1486958c862524b89d6fa4ea61df12f18122d"
     },
     "B45": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 19, B45; § 43 odst. 1 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno proti otázce a klíči ČKAIT. Povinnost se váže na silnoproudý rozvod. Slovo „zpravidla“ popisuje uzemnění na základový zemnič. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb.",
+        "locator": "§ 43 odst. 1 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřen rozsah ustanovení, všechny možnosti, kartička a minitest. Povinnost se váže na silnoproudý rozvod. Slovo „zpravidla“ popisuje uzemnění na základový zemnič. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "71f08f1c52e4af43a50b2780078067051a619d57d3e77782a1adb4291bb411d2"
     },
     "B47": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 19, B47; § 45 odst. 2 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno proti otázce a klíči ČKAIT. Požadavek se vztahuje na všechny spotřebiče, pro něž se přípojka a rozvod navrhují a provádějí. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb.",
+        "locator": "§ 45 odst. 2 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřen rozsah ustanovení, všechny možnosti, kartička a minitest. Požadavek se vztahuje na všechny spotřebiče, pro něž se přípojka a rozvod navrhují a provádějí. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "db2ad3287b741ad2a4a86cc8b65e2a146dba5211c3c3f83eaf35fecc4fa49117"
     },
     "B49": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 19, B49; § 48 odst. 7 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno proti otázce a klíči ČKAIT. Podmínkou je kontrola a čištění ústím. Vyhláška vypočítává možnosti, jak k němu zajistit trvalý přístup. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb.",
+        "locator": "§ 48 odst. 7 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřen rozsah ustanovení, všechny možnosti, kartička a minitest. Podmínkou je kontrola a čištění ústím. Vyhláška vypočítává možnosti, jak k němu zajistit trvalý přístup. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "1e3e90b125c7a8789c952d06a63b3fa9092db9b0d16a308b28614d3ae0fb6d56"
     },
     "B50": {
       "pass1": {
@@ -3223,8 +3342,25 @@
       "contentSha256": "4fca9691be33cf98f5965fcac7cd24d533ffdee34b0fd82fbd713f47c7277f52"
     },
     "B53": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 19, B53; Příloha č. 7 bod 1 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno proti otázce a klíči ČKAIT. Bod 1 řeší běžný střídavý dobíjecí bod. Pro jiné kategorie má příloha vlastní body. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb.",
+        "locator": "Příloha č. 7 bod 1 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřen rozsah ustanovení, všechny možnosti, kartička a minitest. Bod 1 řeší běžný střídavý dobíjecí bod. Pro jiné kategorie má příloha vlastní body. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "65647d733c3d9bf44ed80de647e239a467415b0f5ce6b9444ede7845733673d8"
     },
     "B55": {
       "pass1": {
@@ -3246,10 +3382,6 @@
         "findings": "§ 138 odst. 1 současně vyžaduje ochranu dotčených zájmů i dosažení účelu. § 95 upravuje výčet včetně doplnění pro velká sídla. Souhlas či úspora samy nestačí. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
       },
       "contentSha256": "9cbc497357365c0144a53c56d703fe37c77466c21cf7994519bdf2cdf4c8e28f"
-    },
-    "B85": {
-      "pass1": null,
-      "pass2": null
     },
     "C1": {
       "pass1": {
@@ -6785,6 +6917,48 @@
         "findings": "Ověřen rozsah ustanovení, všechny možnosti, kartička a minitest. Vyhláška odkazuje na konkrétní normu a současně připouští vlastní odchylné požadavky. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
       },
       "contentSha256": "1c44198533b7458f56872cda6cc1351a81169a8955a3a9868bb939fb03329e6d"
+    },
+    "B46": {
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 19, B46; § 43 odst. 5 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno proti otázce a klíči ČKAIT. Odstavec připouští dvě řešení. Z požadavku nelze odvodit povinnost uzavřít smlouvu s konkrétním operátorem. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb.",
+        "locator": "§ 43 odst. 5 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřen rozsah ustanovení, všechny možnosti, kartička a minitest. Odstavec připouští dvě řešení. Z požadavku nelze odvodit povinnost uzavřít smlouvu s konkrétním operátorem. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "443f184f792ba31329b3e900610c3f7a2c6a810532382699459c49f9580f6f75"
+    },
+    "B86": {
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 19, B86; § 79 odst. 2 a příloha č. 8 část 10 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno proti otázce a klíči ČKAIT. Pro žumpu stanoví tabulka 12 m v málo propustném a 30 m v propustném prostředí. Stejné tabulky se použijí i při umisťování zdroje vůči studni. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb.",
+        "locator": "§ 79 odst. 2 a příloha č. 8 část 10 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřen rozsah ustanovení, všechny možnosti, kartička a minitest. Pro žumpu stanoví tabulka 12 m v málo propustném a 30 m v propustném prostředí. Stejné tabulky se použijí i při umisťování zdroje vůči studni. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "760a8832e3a89432e9bc3d7c6db5d29fe99dd4aed408e0087e27ec489825aff2"
     }
   },
   "chapters": {
@@ -6852,8 +7026,25 @@
       "contentSha256": "75c6c32b98b6bbeb5edbaa947fba978d18842e64d4d3a22debd3ec5328ec7b89"
     },
     "B4": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb.",
+        "locator": "§ 28, 33, 40, 41, 43, 45, 48, 79 a přílohy č. 7 a 8",
+        "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+        "version": "Znění 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Porovnán výklad čtyř bloků a klíče pro deset otázek s předpisem a aktuálním vydáním ČKAIT. B86 nahrazuje starší identifikátor B85."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb.",
+        "locator": "§ 28, 33, 40, 41, 43, 45, 48, 79 a přílohy č. 7 a 8",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf",
+        "version": "Znění 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Znovu ověřeny všechny možnosti, příklady, tabulka odstupů včetně jejího rozsahu a čtyři kontrolní otázky. Ověřen rozdíl mezi ochranou pitné vody a ochranou před vzdutím kanalizace."
+      },
+      "contentSha256": "8068a4d4054f9729a42e83348773d47d4224c4e07cc4e2206f79f0988391ebdf"
     },
     "C1": {
       "pass1": {
