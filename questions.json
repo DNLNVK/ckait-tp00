@@ -1029,6 +1029,13 @@
     "topic": "B"
   },
   {
+    "id": "B29",
+    "q": "Stavba podle druhu a účelu musí být navržena a provedena tak, aby",
+    "a": "splnila požadavky na přístupnost podle normy uvedené v příloze č. 14 vyhlášky o požadavcích na výstavbu, pokud tato vyhláška nestanoví jinak.",
+    "src": "§ 29 odst. 1 PV",
+    "topic": "B"
+  },
+  {
     "id": "B30",
     "q": "Příchod z veřejného prostranství do stavby občanského vybavení v částech určených pro užívání veřejností musí být",
     "a": "vytyčen přirozenými nebo umělými vodícími liniemi a navržen a proveden bez schodů a vyrovnávacích stupňů",

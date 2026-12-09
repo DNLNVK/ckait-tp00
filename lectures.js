@@ -3810,19 +3810,20 @@ const lectureData = [
     "subtitle": "Bezbariérové užívání, kapacity, sociální služby a hygienické zázemí",
     "minutes": 25,
     "topic": "B",
-    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k vyhlášce č. 146/2024 Sb., ve znění od 1. 7. 2026 (https://e-sbirka.gov.cz/sb/2024/146), a stavebnímu zákonu.",
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026; vyhláška č. 146/2024 Sb. ve znění od 1. 7. do 31. 12. 2026.",
     "blocks": [
       {
         "title": "Přístupná cesta a orientace",
-        "intro": "Přístupnost neznamená jen odstranit schod u vchodu. Důležitá je celá cesta i schopnost zorientovat se.",
+        "intro": "Přístupnost neznamená jen odstranit schod u vchodu. Důležitá je celá cesta i schopnost zorientovat se. Tento výklad používá znění vyhlášky od 1. 7. do 31. 12. 2026.",
         "paragraphs": [
-          "Příchod do veřejně užívaných částí občanského vybavení se řeší bez schodů a vyrovnávacích stupňů, s přirozenými nebo umělými vodicími liniemi. Výškový rozdíl může řešit přístupná pěší komunikace, bezbariérová rampa nebo výtah. Od 1. 7. 2026 je pravidlo v § 29 odst. 3 a zahrnuje i další vymezené stavby.",
-          "Vodicí linie usnadňuje orientaci nevidomým a slabozrakým osobám. U vyjmenovaných vstupů, například úřadů, nemocnic či bank, se požaduje akustický prvek; nyní § 29 odst. 4. Veřejné pohyblivé schody a chodníky mají akusticky signalizovat polohu a směr jízdy.",
-          "Přístupnost se neposuzuje pouze podle existence rampy. Záleží na návaznosti tras, prostorovém uspořádání, dosažitelnosti ovládacích prvků a dalších požadavcích podle předpisu a odkazované normy. Rampa ani výtah bez odpovídajícího napojení nemusí řešit celou cestu."
+          "Podle § 29 odst. 1 se přístupnost posuzuje podle druhu a účelu stavby a normy z přílohy č. 14, pokud vyhláška nestanoví jinak. Odstavec 3 vyžaduje přirozené nebo umělé vodicí linie a bezschodový příchod. U výškového rozdílu připouští pěší komunikaci, bezbariérovou rampu nebo výtah.",
+          "U staveb uvedených v § 29 odst. 4, například nemocnice, banky nebo soudu, se pro osoby se zrakovým postižením vyžaduje akustický prvek při příchodu. Veřejné pohyblivé schody a chodníky mají akusticky signalizovat chod, polohu a směr jízdy podle § 32 odst. 6.",
+          "Při návaznosti trasy posuzuj samostatně překonání výškového rozdílu a orientaci. Přesné technické parametry stanoví příslušné ustanovení a odkazovaná norma."
         ],
         "example": "Veřejná budova má bezschodový vstup, ale před dveřmi jsou překážky a chybí vhodná orientace pro osoby se zrakovým postižením. Přístupnost není zajištěna pouhou nulovou výškou prahu. Návrh musí řešit vodicí trasu i další požadavky na daný typ budovy.",
         "key": "Přístupnost = pohyb, orientace a bezpečné užívání, nejen bezbariérový práh.",
         "ids": [
+          "B29",
           "B30",
           "B33",
           "B34"
@@ -3838,8 +3839,7 @@ const lectureData = [
           "why": "§ 29 zahrnuje vodicí linie i překonání výškových rozdílů."
         },
         "sourceNotes": [
-          "B30: § 29 odst. 3 vyhlášky (od 1. 7. 2026; původní odkaz ČKAIT: odst. 4)",
-          "B34: § 29 odst. 4 vyhlášky (od 1. 7. 2026; původní odkaz ČKAIT: odst. 5)"
+          "Vyhláška č. 146/2024 Sb., § 29 odst. 1, 3 a 4, § 32 odst. 6 a příloha č. 14. Znění od 1. 7. do 31. 12. 2026."
         ]
       },
       {
@@ -3847,7 +3847,7 @@ const lectureData = [
         "intro": "Při určování přístupné kapacity je nutné vědět, co se počítá. Hosté nejsou totéž co ubytovací jednotky.",
         "paragraphs": [
           "Vybrané stavby sociálních a zdravotních služeb, školská ubytovací zařízení a turistická ubytovací zařízení pro více než 20 hostů musí mít alespoň 5 % ubytovacích jednotek odpovídajících požadavkům na byt zvláštního určení pro osoby s těžkým pohybovým postižením. Výsledek se zaokrouhluje nahoru. Od 1. 7. 2026 je ustanovení v § 29 odst. 6; zahrnuje také 5 % bytů v domě s pečovatelskou službou.",
-          "U veřejné šatny se podle § 30 posuzuje nejméně 5 % její kapacity a výsledek se zaokrouhluje nahoru. Pokud je veřejných převlékacích nebo zkoušecích kabin více, řeší se obdobný požadavek na jejich počet.",
+          "U šatny pro veřejnost má podle § 30 odst. 2 požadavky na přístupnost splnit alespoň 5 % kapacity a výsledek se zaokrouhlí nahoru. Odstavec 3 stanoví stejné procento a způsob zaokrouhlení pro převlékací a zkoušecí kabiny pro veřejnost.",
           "Hlediště a posluchárny mají samostatnou stupnici podle celkové kapacity, nikoli univerzální pětiprocentní pravidlo. Například při 76 až 100 místech jsou požadována nejméně čtyři místa pro osoby na vozíku."
         ],
         "example": "Hotel se 42 ubytovacími jednotkami má kapacitu přes 20 hostů. Pět procent ze 42 je 2,1; zaokrouhlení nahoru znamená nejméně tři odpovídající jednotky. Ve veřejné šatně s kapacitou 61 osob se obdobně počítá 3,05, tedy nejméně čtyři přístupná místa. U hlediště o 90 místech jsou podle jeho vlastní stupnice potřeba čtyři místa pro osoby na vozíku.",
@@ -3870,7 +3870,7 @@ const lectureData = [
         "figure": "capacity",
         "figureCaption": "Výpočet přístupné kapacity: 61 × 0,05 = 3,05 → 4.",
         "sourceNotes": [
-          "B31: § 29 odst. 6 vyhlášky (od 1. 7. 2026; původní odkaz ČKAIT: odst. 7)"
+          "Vyhláška č. 146/2024 Sb., § 29 odst. 6, § 30 odst. 2 a 3 a § 37 odst. 4 a 5. Znění od 1. 7. do 31. 12. 2026."
         ]
       },
       {
@@ -3878,7 +3878,7 @@ const lectureData = [
         "intro": "Některé stavby mají konkrétní požadavky na velikost místností a vybavení, protože způsob užívání klade odlišné nároky.",
         "paragraphs": [
           "Pokoj pro ubytování ve stavbě sociálních služeb má minimální plochu 8 m² pro jedno lůžko a 14 m² pro dvě lůžka. U vícelůžkových pokojů se plocha stanoví přiměřeně. Tyto hodnoty nezaměňuj s požadavkem na jedinou obytnou místnost bytu.",
-          "Ubytovací jednotky ve stavbě sociálních služeb a byty v domě s pečovatelskou službou musí splnit požadavky na byt s univerzálním standardem nebo na byt zvláštního určení. Univerzální standard zohledňuje potřeby osob používajících kompenzační pomůcky k chůzi; zvláštní určení řeší konkrétní potřeby ve stanoveném rozsahu.",
+          "Ubytovací jednotky ve stavbě sociálních služeb a byty v domě s pečovatelskou službou musí podle § 51 odst. 1 splnit požadavky na byt s univerzálním standardem nebo na byt zvláštního určení podle § 49. U vymezeného podílu jednotek či bytů platí navíc požadavek podle § 29 odst. 6.",
           "Příloha 3 stanoví požadavky na počty hygienických zařizovacích předmětů u vybraných typů staveb. Příloha 6 se věnuje umělým koupalištím a saunám. Bytový dům musí mít i prostor nebo místnost s výlevkou pro úklid společných částí."
         ],
         "example": "Dvoulůžkový pokoj v zařízení sociálních služeb má 12 m². Nesplňuje uvedené minimum 14 m², byť by jako jiný druh místnosti mohl mít dostatečnou výměru. Při změně účelu stavby nelze bez dalšího použít kritéria původního provozu.",
@@ -3900,154 +3900,170 @@ const lectureData = [
           "correct": 0,
           "why": "§ 37 odst. 1 rozlišuje jednolůžkový a dvoulůžkový pokoj."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Vyhláška č. 146/2024 Sb., § 37 odst. 1, § 49 odst. 2, § 51 odst. 1, § 55 odst. 2 a přílohy č. 3 a 6. Znění od 1. 7. do 31. 12. 2026."
+        ]
       }
     ],
     "exam": [
       {
         "id": "B30",
-        "q": "Příchod z veřejného prostranství do stavby občanského vybavení v částech určených pro užívání veřejností musí být…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Jak se řeší příchod z veřejného prostranství do části občanského vybavení určené veřejnosti?",
         "a": [
-          "vytyčen přirozenými nebo umělými vodícími liniemi a navržen a proveden bez schodů a vyrovnávacích stupňů",
-          "zajištěn výhradně schodištěm",
-          "vytyčen pouze barevnými značkami bez vodicích linií",
-          "navržen bez požadavků na překonání výškových rozdílů"
+          "Vodicí linií a bez schodů či vyrovnávacích stupňů. Výškový rozdíl lze řešit pěší komunikací, bezbariérovou rampou nebo výtahem.",
+          "Pouze směrovou tabulí a schody.",
+          "Jen bez schodů. Vodicí linie se neřeší.",
+          "Výhradně výtahem bez ohledu na výškový rozdíl."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Bezschodový přístup a vodicí linie jsou součástí společného řešení přístupnosti. Právní opora: § 29 odst. 3 vyhlášky (od 1. 7. 2026; původní odkaz ČKAIT: odst. 4)."
+        "why": "Odstavec vyžaduje současně vedení trasy a bezschodový příchod. Vodicí linie může být přirozená nebo umělá."
       },
       {
         "id": "B33",
-        "q": "Pohyblivé schody a pohyblivé chodníky určené pro užívání veřejností…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Jak mají pohyblivé schody a chodníky pro veřejnost signalizovat chod, polohu a směr jízdy osobám se zrakovým postižením?",
         "a": [
-          "musí být navrženy a provedeny tak, aby byl jejich chod s určením polohy a směru jízdy signalizován akustickým prvkem pro osoby se zrakovým postižením",
-          "musí signalizovat směr jízdy pouze světelným ukazatelem",
-          "nemusí signalizovat směr jízdy ani polohu",
-          "musí být přizpůsobeny pouze osobám bez omezení pohybu a orientace"
+          "Akustickým prvkem.",
+          "Výhradně blikajícím světlem.",
+          "Pouze barevným označením podlahy.",
+          "Pouze písemným upozorněním."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Akustická signalizace umožní osobám se zrakovým postižením určit polohu a směr pohybu. Právní opora: § 32 odst. 6 PV."
+        "why": "Akustická signalizace je výslovný požadavek. Akustický prvek i hřeben na vstupu a výstupu musí splnit požadavky na přístupnost."
       },
       {
         "id": "B34",
-        "q": "Příchod do stavby se specializovanými službami pro osoby se zrakovým postižením, stavby veřejné správy, nemocnice, polikliniky, pošty, banky, zdravotní pojišťovny, soudu, stavby pro výchovu a vzdělávání a vysoké školy, veřejné části výpravní budovy, odbavovacího terminálu veřejné dopravy a stanice metra musí být zajištěn…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Jak se pro osoby se zrakovým postižením zajišťuje příchod například do nemocnice, na úřad nebo k soudu?",
         "a": [
-          "akustickým prvkem pro osoby se zrakovým postižením",
-          "výhradně barevným označením vstupu",
-          "pouze běžným osvětlením bez zvukového prvku",
-          "výhradně textovým nápisem nad dveřmi"
+          "Akustickým prvkem.",
+          "Výhradně vyhrazeným stáním.",
+          "Pouze vizuální šipkou.",
+          "Pouze instalací výtahu."
         ],
         "correct": 0,
         "block": 0,
-        "why": "U vyjmenovaných staveb je akustická orientace při příchodu výslovným požadavkem. Právní opora: § 29 odst. 4 vyhlášky (od 1. 7. 2026; původní odkaz ČKAIT: odst. 5)."
+        "why": "Odstavec 4 určuje akustický prvek pro příchod do staveb uvedených ve výčtu. Vedení pěší trasy řeší samostatně odstavec 3."
       },
       {
         "id": "B31",
-        "q": "Kolik procent ubytovacích jednotek musí minimálně splňovat požadavky na byt zvláštního určení pro osoby s těžkým pohybovým postižením v turistickém ubytovacím zařízení pro více než 20 hostů?",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Hotel pro více než 20 hostů má 42 ubytovacích jednotek. Kolik z nich musí nejméně splnit požadavky pro osoby s těžkým pohybovým postižením?",
         "a": [
-          "5 %",
-          "1 %",
-          "10 %",
-          "20 %"
+          "3 jednotky.",
+          "2 jednotky.",
+          "4 jednotky.",
+          "5 jednotek."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Pět procent se počítá z ubytovacích jednotek, nikoli z počtu hostů; zaokrouhluje se nahoru. Právní opora: § 29 odst. 6 vyhlášky (od 1. 7. 2026; původní odkaz ČKAIT: odst. 7)."
+        "why": "Počet hostů určuje působnost pravidla. Počítá se 5 % jednotek a 2,1 se zaokrouhlí nahoru na 3."
       },
       {
         "id": "B32",
-        "q": "Jaký minimální podíl kapacity šatny určené pro užívání veřejností musí splňovat požadavky na přístupnost?",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Jaký nejmenší podíl kapacity šatny určené veřejnosti musí splnit požadavky na přístupnost?",
         "a": [
-          "5 %",
-          "1 %",
-          "10 %",
-          "25 %"
+          "Alespoň 5 % kapacity, po zaokrouhlení na celé číslo nahoru.",
+          "Alespoň 5 % kapacity, zaokrouhleno dolů.",
+          "Přesně jedno místo bez ohledu na kapacitu.",
+          "Alespoň 3 % a vždy bez zaokrouhlení."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Veřejná šatna musí mít nejméně pět procent přístupné kapacity. Právní opora: § 30 odst. 2 PV."
+        "why": "Odstavec 2 vztahuje požadavek ke kapacitě šatny. Pro převlékací a zkoušecí kabiny má odstavec 3 samostatné pravidlo."
       },
       {
         "id": "B39",
-        "q": "Co stanoví vyhláška pro hlediště a posluchárny, které jsou součástí stavby?",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Kolik míst pro osoby na vozíku musí mít nejméně hlediště o celkové kapacitě 90 míst?",
         "a": [
-          "vyhláška o požadavcích na výstavbu stanoví minimální počet míst pro osoby na vozíku",
-          "vyhláška nestanoví žádná vyhrazená místa pro osoby na vozíku",
-          "vyhláška stanoví pouze maximální počet sedadel",
-          "vyhláška stanoví místa pro osoby na vozíku pouze u venkovních hledišť"
+          "4 místa.",
+          "2 místa.",
+          "3 místa.",
+          "5 míst."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Hlediště a posluchárny mají vlastní stupnici počtu míst pro vozíky. Právní opora: § 37 odst. 4 PV."
+        "why": "Hlediště a posluchárny mají stupnici podle celkové kapacity. Pro 76–100 míst jsou předepsána nejméně čtyři."
       },
       {
         "id": "B38",
-        "q": "Jaká je minimální plocha pokoje pro ubytování ve stavbě pro sociální služby?",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Jaké jsou nejmenší plochy pokoje pro ubytování ve stavbě pro sociální služby?",
         "a": [
-          "8 m² pro jednolůžkový, 14 m² pro dvoulůžkový pokoj; u vícelůžkových přiměřeně.",
-          "6 m² a 10 m².",
-          "10 m² a 18 m².",
-          "Vždy 8 m² bez ohledu na počet lůžek."
+          "8 m² pro jednolůžkový a 14 m² pro dvoulůžkový pokoj. U vícelůžkového se plocha stanoví přiměřeně.",
+          "8 m² pro každý pokoj.",
+          "12 m² pro jednolůžkový a 12 m² pro dvoulůžkový pokoj.",
+          "14 m² pro jednolůžkový a 8 m² pro dvoulůžkový pokoj."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Minimální plochy pokojů sociálních služeb jsou 8 m² pro jedno lůžko a 14 m² pro dvě. Právní opora: § 37 odst. 1 PV."
+        "why": "Jde o plochu ubytovacího pokoje, s vlastními hodnotami pro jedno a dvě lůžka."
       },
       {
         "id": "B40",
-        "q": "Vyhláška o požadavcích na výstavbu…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Kde jsou stanoveny požadavky na hygienická zařízení a šatny, včetně počtů zařizovacích předmětů pro vybrané stavby?",
         "a": [
-          "stanoví požadavky na počty zařizovacích předmětů v některých stavbách (např. ke kulturním, sportovním nebo obdobným účelům, stavba pro bydlení, ubytovacího zařízení)",
-          "nestanoví žádné požadavky na počty zařizovacích předmětů",
-          "stanoví výhradně jeden záchod pro každou stavbu bez ohledu na účel",
-          "ponechává počty předmětů vždy výhradně na vlastníkovi"
+          "V příloze č. 3.",
+          "V příloze č. 1 o parkování.",
+          "V příloze č. 4 o odstupovém úhlu.",
+          "V příloze č. 5 o protiskluznosti."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Počty sanitárních předmětů řeší příloha 3 podle účelu a kapacity. Právní opora: Příloha č. 3 PV."
+        "why": "§ 30 odst. 1 odkazuje na přílohu č. 3. Počty se odvozují podle typu stavby a podmínek přílohy."
       },
       {
         "id": "B42",
-        "q": "Požadavky na umělé koupaliště a saunu…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Ve které příloze vyhlášky jsou požadavky na umělé koupaliště a saunu?",
         "a": [
-          "jsou stanoveny v příloze 6",
-          "jsou stanoveny v příloze 1",
-          "jsou stanoveny v příloze 5",
-          "nejsou ve vyhlášce vůbec stanoveny"
+          "V příloze č. 6.",
+          "V příloze č. 1.",
+          "V příloze č. 4.",
+          "V příloze č. 5."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Umělá koupaliště a sauny upravuje příloha 6. Právní opora: Příloha č. 6 PV."
+        "why": "Na přílohu č. 6 odkazuje § 55 odst. 2. Příloha zahrnuje umělá koupaliště i sauny."
       },
       {
         "id": "B50",
-        "q": "Bytové domy musí být vybaveny…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Jaké vybavení musí mít bytový dům pro úklid společných částí?",
         "a": [
-          "místností nebo prostorem s výlevkou pro úklid společných částí domu",
-          "výhradně samostatnou prádelnou pro každý byt",
-          "pouze úklidovým skladem bez výlevky",
-          "výhradně technickou místností bez možnosti úklidu společných částí"
+          "Místnost nebo prostor s výlevkou.",
+          "Pouze sklad bez výlevky.",
+          "Výhradně technickou místnost na každém podlaží.",
+          "Postačí úklidové pomůcky v každém bytě."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Výlevka ve společném úklidovém prostoru slouží k provozu bytového domu. Právní opora: § 49 odst. 2 PV."
+        "why": "Vyhláška připouští místnost i prostor. Výlevka přitom slouží k úklidu společných částí domu."
       },
       {
         "id": "B51",
-        "q": "Ubytovací jednotka ve stavbě pro sociální služby a byt v domě s pečovatelskou službou…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Jaký standard je požadován u ubytovací jednotky ve stavbě pro sociální služby a u bytu v domě s pečovatelskou službou?",
         "a": [
-          "musí splňovat požadavky na byt s univerzálním standardem nebo požadavky na byt zvláštního určení",
-          "nemusí splňovat žádný požadavek na přístupnost",
-          "musí splňovat výhradně požadavky na běžný hotelový pokoj",
-          "musí být vždy navrženy výhradně pro osoby bez pohybového omezení"
+          "Požadavky na byt s univerzálním standardem nebo na byt zvláštního určení podle § 49.",
+          "Pouze požadavky na běžný byt bez dalšího standardu.",
+          "Vždy současně oba standardy.",
+          "Pouze požadavky na ubytování pro cestovní ruch."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Byt s univerzálním standardem nebo zvláštního určení respektuje potřeby uživatelů. Právní opora: § 51 odst. 1 PV."
+        "why": "§ 51 odst. 1 používá alternativu a odkazuje na § 49. Zvláštní pravidlo pro podíl jednotek či bytů řeší § 29 odst. 6."
+      },
+      {
+        "id": "B29",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Z čeho se podle druhu a účelu stavby odvozují požadavky na přístupnost?",
+        "a": [
+          "Z normy uvedené v příloze č. 14, pokud vyhláška nestanoví jinak.",
+          "Pouze z rozhodnutí provozovatele.",
+          "Pouze z počtu podlaží.",
+          "Z libovolné normy vybrané stavebníkem."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Vyhláška odkazuje na konkrétní normu a současně připouští vlastní odchylné požadavky."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "B4",

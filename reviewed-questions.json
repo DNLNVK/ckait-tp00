@@ -2059,51 +2059,69 @@
     "kind": "curated"
   },
   "B30": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Jak se řeší příchod z veřejného prostranství do části občanského vybavení určené veřejnosti?",
     "options": [
-      "vytyčen přirozenými nebo umělými vodícími liniemi a navržen a proveden bez schodů a vyrovnávacích stupňů",
-      "zajištěn výhradně schodištěm",
-      "vytyčen pouze barevnými značkami bez vodicích linií",
-      "navržen bez požadavků na překonání výškových rozdílů"
+      "Vodicí linií a bez schodů či vyrovnávacích stupňů. Výškový rozdíl lze řešit pěší komunikací, bezbariérovou rampou nebo výtahem.",
+      "Pouze směrovou tabulí a schody.",
+      "Jen bez schodů. Vodicí linie se neřeší.",
+      "Výhradně výtahem bez ohledu na výškový rozdíl."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 29 odst. 3 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B31": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Hotel pro více než 20 hostů má 42 ubytovacích jednotek. Kolik z nich musí nejméně splnit požadavky pro osoby s těžkým pohybovým postižením?",
     "options": [
-      "5 %",
-      "1 %",
-      "10 %",
-      "20 %"
+      "3 jednotky.",
+      "2 jednotky.",
+      "4 jednotky.",
+      "5 jednotek."
     ],
     "kind": "curated",
-    "q": "Kolik procent ubytovacích jednotek musí minimálně splňovat požadavky na byt zvláštního určení pro osoby s těžkým pohybovým postižením v turistickém ubytovacím zařízení pro více než 20 hostů?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 29 odst. 6 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B32": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Jaký nejmenší podíl kapacity šatny určené veřejnosti musí splnit požadavky na přístupnost?",
     "options": [
-      "5 %",
-      "1 %",
-      "10 %",
-      "25 %"
+      "Alespoň 5 % kapacity, po zaokrouhlení na celé číslo nahoru.",
+      "Alespoň 5 % kapacity, zaokrouhleno dolů.",
+      "Přesně jedno místo bez ohledu na kapacitu.",
+      "Alespoň 3 % a vždy bez zaokrouhlení."
     ],
     "kind": "curated",
-    "q": "Jaký minimální podíl kapacity šatny určené pro užívání veřejností musí splňovat požadavky na přístupnost?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 30 odst. 2 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B33": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Jak mají pohyblivé schody a chodníky pro veřejnost signalizovat chod, polohu a směr jízdy osobám se zrakovým postižením?",
     "options": [
-      "musí být navrženy a provedeny tak, aby byl jejich chod s určením polohy a směru jízdy signalizován akustickým prvkem pro osoby se zrakovým postižením",
-      "musí signalizovat směr jízdy pouze světelným ukazatelem",
-      "nemusí signalizovat směr jízdy ani polohu",
-      "musí být přizpůsobeny pouze osobám bez omezení pohybu a orientace"
+      "Akustickým prvkem.",
+      "Výhradně blikajícím světlem.",
+      "Pouze barevným označením podlahy.",
+      "Pouze písemným upozorněním."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 32 odst. 6 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B34": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Jak se pro osoby se zrakovým postižením zajišťuje příchod například do nemocnice, na úřad nebo k soudu?",
     "options": [
-      "akustickým prvkem pro osoby se zrakovým postižením",
-      "výhradně barevným označením vstupu",
-      "pouze běžným osvětlením bez zvukového prvku",
-      "výhradně textovým nápisem nad dveřmi"
+      "Akustickým prvkem.",
+      "Výhradně vyhrazeným stáním.",
+      "Pouze vizuální šipkou.",
+      "Pouze instalací výtahu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 29 odst. 4 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B35": {
     "options": [
@@ -2141,33 +2159,43 @@
     "examExcluded": true
   },
   "B38": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Jaké jsou nejmenší plochy pokoje pro ubytování ve stavbě pro sociální služby?",
     "options": [
-      "8 m² pro jednolůžkový, 14 m² pro dvoulůžkový pokoj; u vícelůžkových přiměřeně.",
-      "6 m² a 10 m².",
-      "10 m² a 18 m².",
-      "Vždy 8 m² bez ohledu na počet lůžek."
+      "8 m² pro jednolůžkový a 14 m² pro dvoulůžkový pokoj. U vícelůžkového se plocha stanoví přiměřeně.",
+      "8 m² pro každý pokoj.",
+      "12 m² pro jednolůžkový a 12 m² pro dvoulůžkový pokoj.",
+      "14 m² pro jednolůžkový a 8 m² pro dvoulůžkový pokoj."
     ],
     "kind": "curated",
-    "q": "Jaká je minimální plocha pokoje pro ubytování ve stavbě pro sociální služby?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 37 odst. 1 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B39": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Kolik míst pro osoby na vozíku musí mít nejméně hlediště o celkové kapacitě 90 míst?",
     "options": [
-      "vyhláška o požadavcích na výstavbu stanoví minimální počet míst pro osoby na vozíku",
-      "vyhláška nestanoví žádná vyhrazená místa pro osoby na vozíku",
-      "vyhláška stanoví pouze maximální počet sedadel",
-      "vyhláška stanoví místa pro osoby na vozíku pouze u venkovních hledišť"
+      "4 místa.",
+      "2 místa.",
+      "3 místa.",
+      "5 míst."
     ],
     "kind": "curated",
-    "q": "Co stanoví vyhláška pro hlediště a posluchárny, které jsou součástí stavby?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 37 odst. 4 a 5 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B40": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Kde jsou stanoveny požadavky na hygienická zařízení a šatny, včetně počtů zařizovacích předmětů pro vybrané stavby?",
     "options": [
-      "stanoví požadavky na počty zařizovacích předmětů v některých stavbách (např. ke kulturním, sportovním nebo obdobným účelům, stavba pro bydlení, ubytovacího zařízení)",
-      "nestanoví žádné požadavky na počty zařizovacích předmětů",
-      "stanoví výhradně jeden záchod pro každou stavbu bez ohledu na účel",
-      "ponechává počty předmětů vždy výhradně na vlastníkovi"
+      "V příloze č. 3.",
+      "V příloze č. 1 o parkování.",
+      "V příloze č. 4 o odstupovém úhlu.",
+      "V příloze č. 5 o protiskluznosti."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 30 odst. 1 a příloha č. 3 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B41": {
     "q": "Znění od 1. 7. do 31. 12. 2026. Jaká je základní nejmenší světlá výška obytné nebo pobytové místnosti stavby pro bydlení a jak ji lze snížit u běžné obytné místnosti?",
@@ -2183,13 +2211,17 @@
     "examExcluded": true
   },
   "B42": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Ve které příloze vyhlášky jsou požadavky na umělé koupaliště a saunu?",
     "options": [
-      "jsou stanoveny v příloze 6",
-      "jsou stanoveny v příloze 1",
-      "jsou stanoveny v příloze 5",
-      "nejsou ve vyhlášce vůbec stanoveny"
+      "V příloze č. 6.",
+      "V příloze č. 1.",
+      "V příloze č. 4.",
+      "V příloze č. 5."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 55 odst. 2 a příloha č. 6 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B43": {
     "options": [
@@ -2237,22 +2269,30 @@
     "kind": "curated"
   },
   "B50": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Jaké vybavení musí mít bytový dům pro úklid společných částí?",
     "options": [
-      "místností nebo prostorem s výlevkou pro úklid společných částí domu",
-      "výhradně samostatnou prádelnou pro každý byt",
-      "pouze úklidovým skladem bez výlevky",
-      "výhradně technickou místností bez možnosti úklidu společných částí"
+      "Místnost nebo prostor s výlevkou.",
+      "Pouze sklad bez výlevky.",
+      "Výhradně technickou místnost na každém podlaží.",
+      "Postačí úklidové pomůcky v každém bytě."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 49 odst. 2 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B51": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Jaký standard je požadován u ubytovací jednotky ve stavbě pro sociální služby a u bytu v domě s pečovatelskou službou?",
     "options": [
-      "musí splňovat požadavky na byt s univerzálním standardem nebo požadavky na byt zvláštního určení",
-      "nemusí splňovat žádný požadavek na přístupnost",
-      "musí splňovat výhradně požadavky na běžný hotelový pokoj",
-      "musí být vždy navrženy výhradně pro osoby bez pohybového omezení"
+      "Požadavky na byt s univerzálním standardem nebo na byt zvláštního určení podle § 49.",
+      "Pouze požadavky na běžný byt bez dalšího standardu.",
+      "Vždy současně oba standardy.",
+      "Pouze požadavky na ubytování pro cestovní ruch."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 51 odst. 1 a § 49 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B53": {
     "options": [
@@ -6023,6 +6063,19 @@
     "kind": "curated",
     "sourceCompared": "2026-11-25",
     "src": "§ 3 písm. a) vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
+  },
+  "B29": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Z čeho se podle druhu a účelu stavby odvozují požadavky na přístupnost?",
+    "options": [
+      "Z normy uvedené v příloze č. 14, pokud vyhláška nestanoví jinak.",
+      "Pouze z rozhodnutí provozovatele.",
+      "Pouze z počtu podlaží.",
+      "Z libovolné normy vybrané stavebníkem."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 29 odst. 1 a příloha č. 14 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
     "examExcluded": true
   }
 }

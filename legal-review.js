@@ -918,6 +918,126 @@ const legalReviewNotes = {
     "exam": "navržena a provedena stavebně technická opatření umožňující práci ve výškách a zajištění bezpečného provádění prací",
     "law": "Stavebně technická opatření, která umožní práci ve výškách a její bezpečné provádění.",
     "note": "Bezpečné provádění údržby se řeší už při návrhu a provedení stavby. § 36 stanoví cíl opatření. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B29": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 29 odst. 1 a příloha č. 14 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "splnila požadavky na přístupnost podle normy uvedené v příloze č. 14 vyhlášky o požadavcích na výstavbu, pokud tato vyhláška nestanoví jinak.",
+    "law": "Z normy uvedené v příloze č. 14, pokud vyhláška nestanoví jinak.",
+    "note": "Vyhláška odkazuje na konkrétní normu a současně připouští vlastní odchylné požadavky. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B30": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 29 odst. 3 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "vytyčen přirozenými nebo umělými vodícími liniemi a navržen a proveden bez schodů a vyrovnávacích stupňů",
+    "law": "Vodicí linií a bez schodů či vyrovnávacích stupňů. Výškový rozdíl lze řešit pěší komunikací, bezbariérovou rampou nebo výtahem.",
+    "note": "Odstavec vyžaduje současně vedení trasy a bezschodový příchod. Vodicí linie může být přirozená nebo umělá. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B31": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 29 odst. 6 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "minimálně 5 % ubytovacích jednotek splňovat požadavky bytu zvláštního určení pro osoby s těžkým pohybovým postižením",
+    "law": "3 jednotky.",
+    "note": "Počet hostů určuje působnost pravidla. Počítá se 5 % jednotek a 2,1 se zaokrouhlí nahoru na 3. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B32": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 30 odst. 2 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "minimálně 5 % kapacity splňovat požadavky na přístupnost",
+    "law": "Alespoň 5 % kapacity, po zaokrouhlení na celé číslo nahoru.",
+    "note": "Odstavec 2 vztahuje požadavek ke kapacitě šatny. Pro převlékací a zkoušecí kabiny má odstavec 3 samostatné pravidlo. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B33": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 32 odst. 6 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "musí být navrženy a provedeny tak, aby byl jejich chod s určením polohy a směru jízdy signalizován akustickým prvkem pro osoby se zrakovým postižením",
+    "law": "Akustickým prvkem.",
+    "note": "Akustická signalizace je výslovný požadavek. Akustický prvek i hřeben na vstupu a výstupu musí splnit požadavky na přístupnost. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B34": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 29 odst. 4 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "akustickým prvkem pro osoby se zrakovým postižením",
+    "law": "Akustickým prvkem.",
+    "note": "Odstavec 4 určuje akustický prvek pro příchod do staveb uvedených ve výčtu. Vedení pěší trasy řeší samostatně odstavec 3. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B38": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 37 odst. 1 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "musí být 8 m2 pro jednolůžkový pokoj, 14 m2 pro dvoulůžkový pokoj a pro vícelůžkové pokoje se plocha stanoví přiměřeně",
+    "law": "8 m² pro jednolůžkový a 14 m² pro dvoulůžkový pokoj. U vícelůžkového se plocha stanoví přiměřeně.",
+    "note": "Jde o plochu ubytovacího pokoje, s vlastními hodnotami pro jedno a dvě lůžka. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B39": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 37 odst. 4 a 5 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "vyhláška o požadavcích na výstavbu stanoví minimální počet míst pro osoby na vozíku",
+    "law": "4 místa.",
+    "note": "Hlediště a posluchárny mají stupnici podle celkové kapacity. Pro 76–100 míst jsou předepsána nejméně čtyři. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B40": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 30 odst. 1 a příloha č. 3 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "stanoví požadavky na počty zařizovacích předmětů v některých stavbách (např. ke kulturním, sportovním nebo obdobným účelům, stavba pro bydlení, ubytovacího zařízení)",
+    "law": "V příloze č. 3.",
+    "note": "§ 30 odst. 1 odkazuje na přílohu č. 3. Počty se odvozují podle typu stavby a podmínek přílohy. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B42": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 55 odst. 2 a příloha č. 6 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "jsou stanoveny v příloze 6",
+    "law": "V příloze č. 6.",
+    "note": "Na přílohu č. 6 odkazuje § 55 odst. 2. Příloha zahrnuje umělá koupaliště i sauny. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B50": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 49 odst. 2 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "místností nebo prostorem s výlevkou pro úklid společných částí domu",
+    "law": "Místnost nebo prostor s výlevkou.",
+    "note": "Vyhláška připouští místnost i prostor. Výlevka přitom slouží k úklidu společných částí domu. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B51": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 51 odst. 1 a § 49 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "musí splňovat požadavky na byt s univerzálním standardem nebo požadavky na byt zvláštního určení",
+    "law": "Požadavky na byt s univerzálním standardem nebo na byt zvláštního určení podle § 49.",
+    "note": "§ 51 odst. 1 používá alternativu a odkazuje na § 49. Zvláštní pravidlo pro podíl jednotek či bytů řeší § 29 odst. 6. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
   }
 };
 const legalEdition='2026-11-25';

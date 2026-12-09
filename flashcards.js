@@ -156,28 +156,8 @@ const flashcardOverrides = {
     "Jak musí být chráněna kanalizace při hrozbě zpětného vzdutí?",
     null
   ],
-  "B30": [
-    "Jak se řeší přístup z veřejného prostranství do veřejných částí občanského vybavení?",
-    null
-  ],
-  "B33": [
-    "Jak musí být signalizován chod veřejných pohyblivých schodů a chodníků?",
-    null
-  ],
-  "B34": [
-    "Jaký prvek zajišťuje přístup osob se zrakovým postižením k vyjmenovaným veřejným stavbám?",
-    null
-  ],
   "B35": [
     "Jaká vedení a zařízení nesmějí být umístěna ve výtahové, větrací nebo shozové šachtě?",
-    null
-  ],
-  "B40": [
-    "Co stanoví vyhláška o požadavcích na výstavbu ohledně počtu zařizovacích předmětů?",
-    null
-  ],
-  "B42": [
-    "Kde jsou stanoveny požadavky na umělé koupaliště a saunu?",
     null
   ],
   "B43": [
@@ -198,14 +178,6 @@ const flashcardOverrides = {
   ],
   "B49": [
     "Jak musí být zajištěn přístup ke spalinové cestě čištěné jejím ústím?",
-    null
-  ],
-  "B50": [
-    "Jaký prostor pro úklid musí být v bytovém domě?",
-    null
-  ],
-  "B51": [
-    "Jaký standard musí splňovat ubytovací jednotka sociálních služeb a byt v domě s pečovatelskou službou?",
     null
   ],
   "B53": [
@@ -823,14 +795,6 @@ const flashcardOverrides = {
   "H46": [
     "Kam se připojuje značka CCZ?",
     null
-  ],
-  "B31": [
-    null,
-    "Nejméně 5 % ubytovacích jednotek."
-  ],
-  "B32": [
-    null,
-    "Nejméně 5 % kapacity šatny."
   ],
   "H41": [
     null,
