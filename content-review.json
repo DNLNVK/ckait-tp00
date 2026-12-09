@@ -2522,8 +2522,25 @@
       "pass2": null
     },
     "B7": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 16, B7; § 144 odst. 1 a 2 stavebního zákona",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Zadání a klíč ČKAIT porovnány s právním ustanovením. § 144 řeší vzdálenost mezi stavbami. Samostatně se posuzuje i odstup stavby od hranice pozemku. Právní text: https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Stavební zákon č. 283/2021 Sb.",
+        "locator": "§ 144 odst. 1 a 2 stavebního zákona",
+        "source": "https://e-sbirka.gov.cz/sb/2021/283?odkazId=215247737&predmetneDatum=2026-11-30",
+        "version": "Druhý průchod nad zněním k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Odstavec 1 stanoví souběh požadavků, odstavec 2 vyžaduje možnost údržby. Odstup od hranice ani souhlas vlastníků nenahradí celé posouzení. Ověřen výklad, kartička, kontrolní otázka i minitest. "
+      },
+      "contentSha256": "d560162ce58bbdd5ca77f54a756b27b16462b5e2b5409d6ea341b4512641958b"
     },
     "B9": {
       "pass1": null,
@@ -2534,24 +2551,109 @@
       "pass2": null
     },
     "B12": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 16, B12; § 9 odst. 4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Zadání a klíč ČKAIT porovnány s právním ustanovením. Koordinace je oboustranná. Síť zohledňuje ochranu zeleně a návrh výsadbového pásu respektuje uspořádání sítí. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb. a související předpisy",
+        "locator": "§ 9 odst. 4",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf#page=5",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Odstavec vyjmenovává všechny tři druhy zeleně; neomezuje povinnost na nadzemní vedení. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "d785b723afb55af8a581633467da96ead49f5a5ee0b3bcae30b59ebb6d857e5b"
     },
     "B15": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 16, B15; § 10 odst. 1 a 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Zadání a klíč ČKAIT porovnány s právním ustanovením. ČKAIT se ptá na rodinný dům. Odstavec 3 po novele zahrnuje i rodinnou rekreaci. Jde o pravidlo umístění, povolovací režim se posuzuje zvlášť. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb. a související předpisy",
+        "locator": "§ 10 odst. 1 a 3",
+        "source": "https://sagit.cz/info/sb26097",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Body 10 a 11 novely přečíslovaly původní odst. 2 na odst. 3 a rozšířily jej na rodinnou rekreaci. Ověřena zastavěná plocha, výška a podlaží. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "109ca9c70ba555e988384c39d248126a2091e968868e9f063fabdcdd49e5f350"
     },
     "B16": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 16, B16; § 11 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Zadání a klíč ČKAIT porovnány s právním ustanovením. Vedle stavební čáry § 11 odst. 1 chrání stávající i budoucí zástavbu sousedního pozemku. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb. a související předpisy",
+        "locator": "§ 11 odst. 1",
+        "source": "https://sagit.cz/info/sb26097",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Novela bod 12 doplnila ochranu sousední zástavby. Zachovala vazbu stavební čáry na převažující charakter zástavby a veřejné prostranství. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "fdc3a9cff396f10264ab3e55922750635b910b970676495756164fb9ce130905"
     },
     "B17": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 16, B17; § 11 odst. 2, 3 a 7",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Zadání a klíč ČKAIT porovnány s právním ustanovením. Jde o vzdálenost k hranici. Při měření se podle § 11 odst. 7 zohledňují také balkony, terasy nebo lodžie. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb. a související předpisy",
+        "locator": "§ 11 odst. 2, 3 a 7",
+        "source": "https://sagit.cz/info/sb26097",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno minimum, nikoli pevná vzdálenost, výluka veřejného prostranství, případy odstavce 3 a způsob měření doplněný bodem 15 novely. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "3ce3895349d1dea40e41554bc758af863bd9b27e09d63d3c36acef544294dc9c"
     },
     "B18": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 17, B18; § 11 odst. 4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Zadání a klíč ČKAIT porovnány s právním ustanovením. Výslovná výjimka pro hranici veřejného prostranství se týká zákazu otvorů. Při umístění na soukromé hranici se bez individuální výjimky uplatní obě povinnosti. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb. a související předpisy",
+        "locator": "§ 11 odst. 4",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf#page=5",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "První věta upravuje otvory a veřejné prostranství. Druhá řeší vodu a sníh. § 95 odst. 1 mezi ustanoveními pro individuální výjimku uvádí i § 11 odst. 4. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "b24350610d294d03895c434e1cb887d975b07ee23bfc18f6592cc6aef159781f"
     },
     "B19": {
       "pass1": null,
@@ -2700,8 +2802,25 @@
       "pass2": null
     },
     "B55": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 19, B55; § 95 odst. 1 a 2 vyhlášky a § 138 odst. 1 stavebního zákona",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Zadání a klíč ČKAIT porovnány s právním ustanovením. Je nutné ověřit jak výslovné umožnění výjimky, tak podmínky stavebního zákona. Příkladem je § 11 odst. 2, který § 95 odst. 1 výslovně uvádí. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701 a https://e-sbirka.gov.cz/sb/2021/283?odkazId=214785403"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb. a související předpisy",
+        "locator": "§ 95 odst. 1 a 2 vyhlášky a § 138 odst. 1 stavebního zákona",
+        "source": "https://e-sbirka.gov.cz/sb/2021/283?odkazId=214785403",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "§ 138 odst. 1 současně vyžaduje ochranu dotčených zájmů i dosažení účelu. § 95 upravuje výčet včetně doplnění pro velká sídla. Souhlas či úspora samy nestačí. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "9cbc497357365c0144a53c56d703fe37c77466c21cf7994519bdf2cdf4c8e28f"
     },
     "B85": {
       "pass1": null,
@@ -6136,6 +6255,69 @@
         "findings": "Novela stanoví dolní mez vztaženou k podlahové ploše. Odmítnut je obrácený limit, plocha fasády i pevná velikost každého otvoru. Modelový výpočet 30 × 0,10 = 3 m² je správný. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
       },
       "contentSha256": "e48a6f46ac6d50e9aea380f7f325fef14952c60e403047938b152d00021bda3c"
+    },
+    "B11": {
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 16, B11; § 11 odst. 4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Zadání a klíč ČKAIT porovnány s právním ustanovením. Stékání vody a spad sněhu řeší § 11 odst. 4 samostatně vedle pravidla o stavebních otvorech. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb. a související předpisy",
+        "locator": "§ 11 odst. 4",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf#page=5",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Druhá věta zahrnuje vodu i sníh. Stěna bez otvorů sama neřeší ani jednu z těchto povinností. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "c31294dc359c79166ba2db478f423dff3bddc6e08538805f90d7d333a977eaf3"
+    },
+    "B13": {
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 16, B13; § 12 odst. 4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Zadání a klíč ČKAIT porovnány s právním ustanovením. V situaci se sleduje souběh. Při křížení je třeba znát i výšky vedení a samostatně ověřit krytí. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb. a související předpisy",
+        "locator": "§ 12 odst. 4",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf#page=5",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Srovnání s druhým zobrazením § 12 odst. 4 potvrzuje přiřazení vodorovného a svislého odstupu. Vyhláška v tomto odstavci neurčuje univerzální hodnoty odstupů. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "ef3d44a9bccbb976a18f34ef2204e3d4d8d89adb647ab6022daf3711735cb4d2"
+    },
+    "B14": {
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 16, B14; § 12 odst. 1 a 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Zadání a klíč ČKAIT porovnány s právním ustanovením. Podzemní vedení je výchozí pravidlo. K dalším výjimkám patří nadzemní stožáry a zařízení veřejné komunikační sítě. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb. a související předpisy",
+        "locator": "§ 12 odst. 1 a 2",
+        "source": "https://sagit.cz/info/sb26097",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Novela bod 16 nahradila výčet výjimek. Ověřen práh včetně 110 kV i výjimka pro uvedená komunikační zařízení. Obecný režim se váže k uvedeným dvěma typům území. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "69ec4c736293c749539b7b53ed8be6245ef6e1226a8237106e310c15ad101f6d"
     }
   },
   "chapters": {

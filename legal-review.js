@@ -668,6 +668,106 @@ const legalReviewNotes = {
     "exam": "s ohledem na zastínění obytných a pobytových místností stávající budovy ovlivněné navrhovanou stavbou, s výjimkou pobytové místnosti ve stavbě pro bydlení a bytu v podzemním podlaží",
     "law": "Dotčené obytné a pobytové místnosti, s výjimkou pobytových místností ve stavbách pro bydlení a bytů v podzemním podlaží.",
     "note": "Rozsah určuje § 20 odst. 4 podle účelu místnosti a jejího ovlivnění záměrem. U proluky stanoví § 20 odst. 5 porovnání se stíněním odpovídající souvislé okolní zástavby. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B7": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-12-01",
+    "reference": "§ 144 odst. 1 a 2 stavebního zákona (stav k 9. 12. 2026)",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283?odkazId=215247737&predmetneDatum=2026-11-30",
+    "exam": "splňovat požadavky urbanistické, architektonické a požadavky stanovené prováděcím právním předpisem a jinými právními předpisy, musí umožňovat údržbu staveb",
+    "law": "Mají vyhovět urbanistickým, architektonickým a příslušným právním požadavkům a umožnit údržbu obou staveb.",
+    "note": "§ 144 řeší vzdálenost mezi stavbami. Samostatně se posuzuje i odstup stavby od hranice pozemku."
+  },
+  "B11": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 11 odst. 4 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "bylo zamezeno stékání srážkových vod a spadu sněhu ze stavby na sousední pozemek",
+    "law": "Zabránit stékání vody a spadu sněhu ze stavby na sousední pozemek.",
+    "note": "Stékání vody a spad sněhu řeší § 11 odst. 4 samostatně vedle pravidla o stavebních otvorech. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B12": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 9 odst. 4 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "navrženy a provedeny tak, aby respektovaly ochranu stromů, porostů a vegetačních ploch",
+    "law": "Ochranu stromů, porostů a vegetačních ploch.",
+    "note": "Koordinace je oboustranná. Síť zohledňuje ochranu zeleně a návrh výsadbového pásu respektuje uspořádání sítí. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B13": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 12 odst. 4 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "splňovalo vodorovné vzdálenosti při souběhu, svislé vzdálenosti při křížení a úroveň krytí tak, aby nedošlo ke vzniku bezpečnostních nebo jiných rizik",
+    "law": "Vodorovná vzdálenost při souběhu, svislá při křížení a úroveň krytí.",
+    "note": "V situaci se sleduje souběh. Při křížení je třeba znát i výšky vedení a samostatně ověřit krytí. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B14": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 12 odst. 1 a 2 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "v zastavitelné ploše a v zastavěném území umisťují pod terénem. To neplatí mimo jiné při umístění elektroenergetického vedení o napěťové hladině 110 kV a vyšší a pro nadzemní stožáry a zařízení veřejné komunikační sítě",
+    "law": "Pod terénem. Mezi výjimky patří elektrické vedení o napětí 110 kV a vyšším.",
+    "note": "Podzemní vedení je výchozí pravidlo. K dalším výjimkám patří nadzemní stožáry a zařízení veřejné komunikační sítě. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B15": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 10 odst. 1 a 3 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "jednu stavbu pro podnikatelskou činnost do 40 m2zastavěné plochy a 5 m výšky s nejvýše 1 nadzemním podlažím a s 1 podzemním podlažím",
+    "law": "Do 40 m² zastavěné plochy a výšky 5 m, nejvýše jedno nadzemní podlaží a možnost jednoho podzemního podlaží.",
+    "note": "ČKAIT se ptá na rodinný dům. Odstavec 3 po novele zahrnuje i rodinnou rekreaci. Jde o pravidlo umístění, povolovací režim se posuzuje zvlášť. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B16": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 11 odst. 1 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "v souladu se stavební čárou stanovenou podle převažujícího charakteru zástavby a jejího vztahu k veřejnému prostranství",
+    "law": "Z převažujícího charakteru zástavby a jejího vztahu k veřejnému prostranství.",
+    "note": "Vedle stavební čáry § 11 odst. 1 chrání stávající i budoucí zástavbu sousedního pozemku. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B17": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 11 odst. 2, 3 a 7 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "minimálně 2 m od hranice pozemku vyjma pozemku veřejného prostranství",
+    "law": "Alespoň 2 m od hranice pozemku.",
+    "note": "Jde o vzdálenost k hranici. Při měření se podle § 11 odst. 7 zohledňují také balkony, terasy nebo lodžie. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B18": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 11 odst. 4 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "nesmí být ve stěně stavby orientované k hranici pozemku žádné stavební otvory; to neplatí při umístění stavby na hranici s pozemkem veřejného prostranství, a musí být umístěna tak, aby bylo zamezeno stékání srážkových vod a spadu sněhu ze stavby na sousední pozemek",
+    "law": "Stěna k hranici je bez stavebních otvorů a řešení brání stékání vody i spadu sněhu ze stavby k sousedovi.",
+    "note": "Výslovná výjimka pro hranici veřejného prostranství se týká zákazu otvorů. Při umístění na soukromé hranici se bez individuální výjimky uplatní obě povinnosti. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B55": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 95 odst. 1 a 2 vyhlášky a § 138 odst. 1 stavebního zákona (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "obsahuje ustanovení, ze kterých lze za podmínek stanovených v § 138 odst. 1 stavebního zákona povolit výjimku",
+    "law": "Předpis ji pro dané ustanovení výslovně umožňuje, jsou splněny podmínky ochrany podle § 138 odst. 1 a řešení dosáhne účelu požadavku.",
+    "note": "Je nutné ověřit jak výslovné umožnění výjimky, tak podmínky stavebního zákona. Příkladem je § 11 odst. 2, který § 95 odst. 1 výslovně uvádí. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
   }
 };
 const legalEdition='2026-11-25';

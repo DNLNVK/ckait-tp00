@@ -172,28 +172,8 @@ const flashcardOverrides = {
     "Jaké jsou základní požadavky na stavby?",
     null
   ],
-  "B7": [
-    "Jaké požadavky musí splňovat vzájemné odstupy staveb?",
-    null
-  ],
   "B10": [
     "Podle čeho se stanoví celkový počet parkovacích stání?",
-    null
-  ],
-  "B12": [
-    "Jak musí být navrženy prostorové parametry sítí technické infrastruktury ve vztahu k zeleni?",
-    null
-  ],
-  "B15": [
-    "Jakou další stavbu pro podnikání lze umístit na pozemku rodinného domu podle uvedeného podkladu?",
-    null
-  ],
-  "B16": [
-    "Jak se při umisťování stavby uplatní stavební čára?",
-    null
-  ],
-  "B18": [
-    "Jaké podmínky platí při umístění stavby na hranici pozemku?",
     null
   ],
   "B19": [
@@ -279,10 +259,6 @@ const flashcardOverrides = {
   "B53": [
     "Jakou zásuvkou musí být vybaven běžný AC dobíjecí bod pro elektromobily?",
     null
-  ],
-  "B55": [
-    "Umožňuje vyhláška o požadavcích na výstavbu povolit výjimky z některých ustanovení?",
-    "Ano, z výslovně uvedených ustanovení a při splnění zákonných podmínek."
   ],
   "B85": [
     "Kde jsou stanoveny minimální vzdálenosti studny od zdrojů znečištění?",

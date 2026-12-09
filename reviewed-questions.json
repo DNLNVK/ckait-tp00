@@ -1849,13 +1849,17 @@
     "kind": "curated"
   },
   "B7": {
+    "q": "Znění stavebního zákona k 9. 12. 2026. Jaké požadavky stavební zákon klade na vzájemné odstupy staveb?",
     "options": [
-      "splňovat požadavky urbanistické, architektonické a požadavky stanovené prováděcím právním předpisem a jinými právními předpisy, musí umožňovat údržbu staveb",
-      "být vždy přesně 2 m bez ohledu na okolnosti",
-      "umožňovat pouze příjezd vozidel",
-      "splňovat jen požadavky stavebníka bez ohledu na ostatní předpisy"
+      "Mají vyhovět urbanistickým, architektonickým a příslušným právním požadavkům a umožnit údržbu obou staveb.",
+      "Stačí, aby každá stavba byla 2 m od hranice bez ohledu na vzájemný odstup.",
+      "Stačí, aby vyhověly vlastníkům staveb.",
+      "Stačí splnit požadavky na údržbu, urbanistické požadavky se nezkoumají."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 144 odst. 1 a 2 stavebního zákona (stav k 9. 12. 2026)",
+    "examExcluded": true
   },
   "B9": {
     "options": [
@@ -1877,50 +1881,69 @@
     "kind": "curated"
   },
   "B12": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Co musí při návrhu prostorových parametrů technických sítí respektovat řešení ve veřejném prostranství?",
     "options": [
-      "navrženy a provedeny tak, aby respektovaly ochranu stromů, porostů a vegetačních ploch",
-      "navrženy bez ohledu na existující vegetaci",
-      "navrženy vždy v ose veřejné komunikace",
-      "navrženy pouze s ohledem na nejkratší délku sítě"
-    ],
-    "kind": "curated"
-  },
-  "B15": {
-    "options": [
-      "jednu stavbu pro podnikatelskou činnost do 40 m2 zastavěné plochy a 5 m výšky s nejvýše 1 nadzemním podlažím a s 1 podzemním podlažím",
-      "libovolný počet staveb pro podnikání bez omezení rozměrů",
-      "jednu stavbu pro podnikání do 100 m² a 10 m výšky",
-      "pouze dvě stavby pro podnikání, každou do 40 m²"
-    ],
-    "kind": "curated"
-  },
-  "B16": {
-    "options": [
-      "v souladu se stavební čárou stanovenou podle převažujícího charakteru zástavby a jejího vztahu k veřejnému prostranství",
-      "výhradně uprostřed každého stavebního pozemku",
-      "vždy přímo na uliční čáře bez ohledu na zástavbu",
-      "podle libovolné polohy zvolené investorem bez ohledu na stavební čáru"
-    ],
-    "kind": "curated"
-  },
-  "B17": {
-    "options": [
-      "Minimálně 2 m, vyjma hranice s pozemkem veřejného prostranství.",
-      "Minimálně 1 m od každé hranice.",
-      "Minimálně 5 m od každé hranice.",
-      "Vždy přímo na hranici."
+      "Ochranu stromů, porostů a vegetačních ploch.",
+      "Pouze polohu stromů, porosty a vegetační plochy jsou bez významu.",
+      "Pouze polohu stávajících staveb.",
+      "Ochranu zeleně jen při nadzemním vedení."
     ],
     "kind": "curated",
-    "q": "Jaký je základní odstup stavby od hranice pozemku, pokud se neuplatní výjimka?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 9 odst. 4 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
+  },
+  "B15": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Jaké meze stanoví § 10 odst. 3 pro jednu stavbu k podnikání na pozemku rodinného domu nebo stavby pro rodinnou rekreaci?",
+    "options": [
+      "Do 40 m² zastavěné plochy a výšky 5 m, nejvýše jedno nadzemní podlaží a možnost jednoho podzemního podlaží.",
+      "Do 40 m² zastavěné plochy a výšky 5 m se dvěma nadzemními podlažími.",
+      "Do 50 m² zastavěné plochy a výšky 5 m bez omezení podlaží.",
+      "Do 40 m² podlahové plochy a výšky 6 m, vždy bez podzemního podlaží."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 10 odst. 1 a 3 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
+  },
+  "B16": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Z čeho vychází stavební čára, s níž má být umístění stavby v souladu?",
+    "options": [
+      "Z převažujícího charakteru zástavby a jejího vztahu k veřejnému prostranství.",
+      "Výhradně z průběhu vlastnické hranice parcely.",
+      "Výhradně ze vzdálenosti stavby od protějšího domu.",
+      "Pouze z polohy stávajících inženýrských sítí."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 11 odst. 1 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
+  },
+  "B17": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Jaký je základní odstup stavby od hranice pozemku, když nejde o hranici veřejného prostranství a neuplatní se výjimka?",
+    "options": [
+      "Alespoň 2 m od hranice pozemku.",
+      "Alespoň 1 m od hranice pozemku.",
+      "Přesně 2 m od hranice bez možnosti většího odstupu.",
+      "Alespoň 2 m pouze mezi fasádami obou sousedních staveb."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 11 odst. 2, 3 a 7 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B18": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Jaké pravidlo platí pro otvory, vodu a sníh u stavby na hranici se soukromým sousedním pozemkem bez povolené výjimky?",
     "options": [
-      "nesmí být ve stěně stavby orientované k hranici pozemku žádné stavební otvory; to neplatí při umístění stavby na hranici s pozemkem veřejného prostranství, a musí být umístěna tak, aby bylo zamezeno stékání srážkových vod a spadu sněhu ze stavby na sousední pozemek",
-      "lze zřídit libovolné otvory směrem k sousednímu pozemku",
-      "lze svádět srážkovou vodu na sousední pozemek bez omezení",
-      "musí být stěna vždy vybavena okny bez ohledu na sousední pozemek"
+      "Stěna k hranici je bez stavebních otvorů a řešení brání stékání vody i spadu sněhu ze stavby k sousedovi.",
+      "Stěna může mít libovolné otvory, pokud je vyřešen odvod vody.",
+      "Stěna musí být bez otvorů, vodu a sníh lze svést na sousední pozemek.",
+      "Zákaz otvorů platí jen na hranici s veřejným prostranstvím."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 11 odst. 4 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B19": {
     "options": [
@@ -2188,13 +2211,17 @@
     "kind": "curated"
   },
   "B55": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Za jakých podmínek lze povolit individuální výjimku z požadavku na výstavbu?",
     "options": [
-      "obsahuje ustanovení, ze kterých lze za podmínek stanovených v § 138 odst. 1 stavebního zákona povolit výjimku",
-      "neumožňuje výjimku z žádného svého ustanovení",
-      "umožňuje libovolné výjimky bez zákonných podmínek",
-      "umožňuje výjimku ze všech ustanovení jen na žádost stavebníka"
+      "Předpis ji pro dané ustanovení výslovně umožňuje, jsou splněny podmínky ochrany podle § 138 odst. 1 a řešení dosáhne účelu požadavku.",
+      "Stačí písemný souhlas sousedů bez dalšího posouzení.",
+      "Výjimku lze povolit od každého ustanovení, pokud je řešení levnější.",
+      "Stačí odkaz na § 95, účel požadavku se už neověřuje."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 95 odst. 1 a 2 vyhlášky a § 138 odst. 1 stavebního zákona (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B85": {
     "options": [
@@ -5891,6 +5918,45 @@
     "kind": "curated",
     "sourceCompared": "2026-11-25",
     "src": "§ 20 odst. 1 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
+  },
+  "B11": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Co musí při umístění stavby na hranici pozemku bez povolené výjimky splnit řešení srážkové vody a sněhu?",
+    "options": [
+      "Zabránit stékání vody a spadu sněhu ze stavby na sousední pozemek.",
+      "Zadržet sníh, vodu je možné ze stavby odvést k sousedovi.",
+      "Zadržet vodu, požadavek na sníh platí jen při jiné vzdálenosti od hranice.",
+      "Stačí, aby stěna k sousedovi byla bez otvorů."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 11 odst. 4 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
+  },
+  "B13": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Které tři prostorové údaje se sledují u souběhu a křížení vedení technické infrastruktury?",
+    "options": [
+      "Vodorovná vzdálenost při souběhu, svislá při křížení a úroveň krytí.",
+      "Svislá vzdálenost při souběhu, vodorovná při křížení a úroveň krytí.",
+      "Pouze šířka výkopu a jeho délka.",
+      "Pouze vzdálenost sítí od hranice parcely."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 12 odst. 4 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
+  },
+  "B14": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Kde se obecně umisťují technické sítě v zastavěném území a zastavitelné ploše a kterou výjimku vyhláška uvádí?",
+    "options": [
+      "Pod terénem. Mezi výjimky patří elektrické vedení o napětí 110 kV a vyšším.",
+      "Pod terénem bez výjimek.",
+      "Nad terénem. Jedinou výjimkou jsou přípojky k rodinným domům.",
+      "Pod terénem. Výjimka platí pro libovolné nové elektrické vedení."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 12 odst. 1 a 2 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
     "examExcluded": true
   }
 }

@@ -896,6 +896,13 @@
     "topic": "B"
   },
   {
+    "id": "B11",
+    "q": "Umisťuje-li se stavba na hranici pozemku, musí být umístěna tak, aby mimo jiné",
+    "a": "bylo zamezeno stékání srážkových vod a spadu sněhu ze stavby na sousední pozemek",
+    "src": "§ 11 odst. 4 PV",
+    "topic": "B"
+  },
+  {
     "id": "B12",
     "q": "Prostorové parametry sítí technické infrastruktury musí být",
     "a": "navrženy a provedeny tak, aby respektovaly ochranu stromů, porostů a vegetačních ploch",
@@ -903,10 +910,24 @@
     "topic": "B"
   },
   {
+    "id": "B13",
+    "q": "Prostorové uspořádání sítí technické infrastruktury musí být navrženo a provedeno tak, aby",
+    "a": "splňovalo vodorovné vzdálenosti při souběhu, svislé vzdálenosti při křížení a úroveň krytí tak, aby nedošlo ke vzniku bezpečnostních nebo jiných rizik",
+    "src": "§ 12 odst. 4 PV",
+    "topic": "B"
+  },
+  {
+    "id": "B14",
+    "q": "Sítě technické infrastruktury se",
+    "a": "v zastavitelné ploše a v zastavěném území umisťují pod terénem. To neplatí mimo jiné při umístění elektroenergetického vedení o napěťové hladině 110 kV a vyšší a pro nadzemní stožáry a zařízení veřejné komunikační sítě",
+    "src": "§ 12 odst. 1 a 2 PV",
+    "topic": "B"
+  },
+  {
     "id": "B15",
     "q": "Na pozemku rodinného domu lze kromě staveb a zařízení souvisejících a podmiňujících funkci bydlení umístit",
-    "a": "jednu stavbu pro podnikatelskou činnost do 40 m2 zastavěné plochy a 5 m výšky s nejvýše 1 nadzemním podlažím a s 1 podzemním podlažím",
-    "src": "§ 10 odst. 2 PV",
+    "a": "jednu stavbu pro podnikatelskou činnost do 40 m2zastavěné plochy a 5 m výšky s nejvýše 1 nadzemním podlažím a s 1 podzemním podlažím",
+    "src": "§ 10 odst. 1 a 3 PV",
     "topic": "B"
   },
   {

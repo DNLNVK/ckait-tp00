@@ -3135,16 +3135,20 @@ const lectureData = [
       },
       {
         "title": "Technická infrastruktura, zeleň a doplňkové podnikání",
-        "intro": "Trasy sítí a výsadba se musí koordinovat už v situaci. Pozdější kolize se obtížně napravují.",
+        "intro": "Trasy sítí a výsadbové pásy se koordinují v situaci. Blok vychází ze znění vyhlášky č. 146/2024 Sb. od 1. 7. do 31. 12. 2026.",
         "paragraphs": [
-          "Prostorové řešení sítí musí zohledňovat stromy, porosty a vegetační plochy. Současně musí návrh výsadby respektovat stávající a plánované sítě. Kořenový prostor, servisní přístup a ochrana vedení jsou rozdílné požadavky, které je nutné koordinovat.",
+          "Podle § 9 odst. 4 se při návrhu sítí respektují stromy, porosty a vegetační plochy. Při návrhu výsadbového pásu se současně zohlední prostorové uspořádání sítí.",
+          "Podle § 12 odst. 1 se sítě v zastavěném území a zastavitelné ploše obecně ukládají pod zem. Odstavec 2 vyjímá mimo jiné vedení od 110 kV včetně a nadzemní stožáry a zařízení veřejné komunikační sítě. Odstavec 3 má samostatné pravidlo pro vyjmenované dočasné sítě.",
+          "Podle § 12 odst. 4 ověř při souběhu vodorovnou vzdálenost, při křížení svislou vzdálenost a samostatně krytí. Jestliže se vedení v půdorysu kříží, samotný půdorys neukáže svislý odstup.",
           "Na pozemku rodinného domu je podle otázky B15 možné umístit jednu doplňkovou stavbu pro podnikání do 40 m² zastavěné plochy a výšky 5 m, s nejvýše jedním nadzemním podlažím a jedním podzemním podlažím. Ve znění vyhlášky od 1. 7. 2026 je pravidlo v § 10 odst. 3 a zahrnuje i pozemek stavby pro rodinnou rekreaci.",
           "Tento parametr není automatickou výjimkou z povolení. V A2 jsme řešili jinou položku: drobný doplňkový objekt nesloužící podnikání. Pro podnikatelský objekt je nutné zvlášť posoudit kategorii, územní regulaci, vliv provozu, dopravu a další požadavky."
         ],
         "example": "Na pozemku rodinného domu je plánovaná samostatná dílna o ploše 32 m², výšce 4,2 m a jednom nadzemním podlaží. Rozměrově odpovídá uvedenému limitu pro jednu stavbu k podnikání. Z toho samotného ale neplyne, že ji lze postavit bez povolení nebo provozovat libovolný druh činnosti.",
-        "key": "40 m² a 5 m u podnikání je pravidlo umístění; nezaměňuj je s režimem drobné stavby.",
+        "key": "Při souběhu vodorovný odstup, při křížení svislý odstup. Krytí je samostatný údaj. Rozměry podnikatelského objektu řeší umístění, povolení posuzuj zvlášť.",
         "ids": [
           "B12",
+          "B13",
+          "B14",
           "B15"
         ],
         "check": {
@@ -3158,22 +3162,23 @@ const lectureData = [
           "why": "Pravidla umístění a povolování jsou samostatná."
         },
         "sourceNotes": [
-          "B15: § 10 odst. 3 vyhlášky (od 1. 7. 2026; původní odkaz ČKAIT: odst. 2)"
+          "Vyhláška č. 146/2024 Sb., § 9 odst. 4, § 10 odst. 1 a 3 a § 12 odst. 1–4. Znění od 1. 7. do 31. 12. 2026. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
         ]
       },
       {
         "title": "Stavební čára, odstup a hranice parcely",
-        "intro": "Rozlišuj odstup od hranice pozemku, vzájemný odstup dvou staveb a stavební čáru.",
+        "intro": "Rozlišuj odstup od hranice pozemku, vzájemný odstup dvou staveb a stavební čáru. Ustanovení vyhlášky vycházejí ze znění od 1. 7. do 31. 12. 2026.",
         "paragraphs": [
-          "Základní odstup podle § 11 odst. 2 je 2 m od hranice pozemku mimo hranici s veřejným prostranstvím. Stavební čára se stanoví podle převládajícího charakteru zástavby. Vzájemný odstup musí zároveň umožnit údržbu a respektovat další požadavky, například požární bezpečnost.",
-          "Základní dvoumetrové pravidlo se nepoužije u staveb do 2 m výšky, vyjmenované infrastruktury a zpevněných ploch ani tam, kde je menší odstup obvyklý nebo vyplývá z charakteru území či parcelace. Zákonná výjimka z tohoto pravidla není totéž jako individuálně povolená výjimka podle § 138.",
-          "Při přípustném umístění na hranici se v příslušné stěně nesmějí zřizovat stavební otvory, kromě hranice s veřejným prostranstvím. Je potřeba zabránit odtoku srážek a spadu sněhu na sousední pozemek. Odstup se měří k vnějšímu povrchu stěny, případně balkonu, terasy či lodžie podle § 11 odst. 7.",
+          "Základní odstup podle § 11 odst. 2 je 2 m od hranice pozemku mimo hranici s veřejným prostranstvím. Stavební čára vychází z převažujícího charakteru zástavby a jejího vztahu k veřejnému prostranství. Umístění nesmí znemožnit budoucí zástavbu ani ohrozit stávající zástavbu sousedního pozemku. Vzájemný odstup staveb se posuzuje také podle § 144 stavebního zákona.",
+          "Základní dvoumetrové pravidlo se nepoužije u staveb do 2 m výšky, vyjmenované infrastruktury a zpevněných ploch ani tam, kde je menší odstup obvyklý nebo vyplývá z charakteru území či parcelace. Výluka přímo ve vyhlášce z tohoto pravidla není totéž jako individuálně povolená výjimka podle § 138.",
+          "Při přípustném umístění na soukromé hranici bez individuální výjimky musí být stěna k hranici bez stavebních otvorů a stavba musí bránit stékání vody a spadu sněhu ze stavby k sousedovi. Na hranici s veřejným prostranstvím se zákaz otvorů neuplatní. Odstup se měří nejkratší spojnicí podle § 11 odst. 7. U běžné budovy se zohlední vnější povrch stěny i případný balkon, terasa či lodžie.",
           "§ 95 vyhlášky vyjmenovává ustanovení, u nichž je za podmínek § 138 odst. 1 stavebního zákona možné povolit výjimku. Nejdříve ověř, zda jde o některé z nich; například u odstupu podle § 11 odst. 2 je možnost individuální výjimky výslovně uvedena."
         ],
         "example": "Mezi fasádou domu a hranicí souseda jsou 2,4 m. Balkon vystupuje směrem k sousedovi o 0,7 m; pokud jde o nejbližší výstupek, rozhodný odstup je 1,7 m. Bez použitelné výjimky tím není splněno základní dvoumetrové pravidlo, přestože samotná fasáda je vzdálena více než 2 m.",
         "key": "Odstup posuzuj k rozhodné části stavby a ověř všechny souběžné podmínky.",
         "ids": [
           "B7",
+          "B11",
           "B16",
           "B17",
           "B18",
@@ -3191,7 +3196,10 @@ const lectureData = [
         },
         "figure": "setback",
         "figureCaption": "Schematický půdorys – vzdálenost fasády 2,4 m, balkon 0,7 m, zbývající odstup 1,7 m.",
-        "sourceNotes": []
+        "sourceNotes": [
+          "Vyhláška č. 146/2024 Sb., § 11 odst. 1–4 a 7 a § 95. Znění od 1. 7. do 31. 12. 2026. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027.",
+          "Zákon č. 283/2021 Sb., § 138 odst. 1 a § 144 odst. 1 a 2."
+        ]
       }
     ],
     "exam": [
@@ -3249,96 +3257,136 @@ const lectureData = [
       },
       {
         "id": "B12",
-        "q": "Prostorové parametry sítí technické infrastruktury musí být…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Co musí při návrhu prostorových parametrů technických sítí respektovat řešení ve veřejném prostranství?",
         "a": [
-          "navrženy a provedeny tak, aby respektovaly ochranu stromů, porostů a vegetačních ploch",
-          "navrženy bez ohledu na existující vegetaci",
-          "navrženy vždy v ose veřejné komunikace",
-          "navrženy pouze s ohledem na nejkratší délku sítě"
+          "Ochranu stromů, porostů a vegetačních ploch.",
+          "Pouze polohu stromů, porosty a vegetační plochy jsou bez významu.",
+          "Pouze polohu stávajících staveb.",
+          "Ochranu zeleně jen při nadzemním vedení."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Koordinace sítí se zelení předchází kolizím kořenů, výkopů a údržby. Právní opora: § 9 odst. 4 PV."
+        "why": "Koordinace je oboustranná. Síť zohledňuje ochranu zeleně a návrh výsadbového pásu respektuje uspořádání sítí."
       },
       {
         "id": "B15",
-        "q": "Na pozemku rodinného domu lze kromě staveb a zařízení souvisejících a podmiňujících funkci bydlení umístit…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Jaké meze stanoví § 10 odst. 3 pro jednu stavbu k podnikání na pozemku rodinného domu nebo stavby pro rodinnou rekreaci?",
         "a": [
-          "jednu stavbu pro podnikatelskou činnost do 40 m2 zastavěné plochy a 5 m výšky s nejvýše 1 nadzemním podlažím a s 1 podzemním podlažím",
-          "libovolný počet staveb pro podnikání bez omezení rozměrů",
-          "jednu stavbu pro podnikání do 100 m² a 10 m výšky",
-          "pouze dvě stavby pro podnikání, každou do 40 m²"
+          "Do 40 m² zastavěné plochy a výšky 5 m, nejvýše jedno nadzemní podlaží a možnost jednoho podzemního podlaží.",
+          "Do 40 m² zastavěné plochy a výšky 5 m se dvěma nadzemními podlažími.",
+          "Do 50 m² zastavěné plochy a výšky 5 m bez omezení podlaží.",
+          "Do 40 m² podlahové plochy a výšky 6 m, vždy bez podzemního podlaží."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Limit jedné podnikatelské stavby je 40 m² a 5 m; její povolovací režim se posuzuje odděleně. Právní opora: § 10 odst. 3 vyhlášky (od 1. 7. 2026; původní odkaz ČKAIT: odst. 2)."
+        "why": "ČKAIT se ptá na rodinný dům. Odstavec 3 po novele zahrnuje i rodinnou rekreaci. Jde o pravidlo umístění, povolovací režim se posuzuje zvlášť."
       },
       {
         "id": "B7",
-        "q": "Vzájemné odstupy staveb musí…",
+        "q": "Znění stavebního zákona k 9. 12. 2026. Jaké požadavky stavební zákon klade na vzájemné odstupy staveb?",
         "a": [
-          "splňovat požadavky urbanistické, architektonické a požadavky stanovené prováděcím právním předpisem a jinými právními předpisy, musí umožňovat údržbu staveb",
-          "být vždy přesně 2 m bez ohledu na okolnosti",
-          "umožňovat pouze příjezd vozidel",
-          "splňovat jen požadavky stavebníka bez ohledu na ostatní předpisy"
+          "Mají vyhovět urbanistickým, architektonickým a příslušným právním požadavkům a umožnit údržbu obou staveb.",
+          "Stačí, aby každá stavba byla 2 m od hranice bez ohledu na vzájemný odstup.",
+          "Stačí, aby vyhověly vlastníkům staveb.",
+          "Stačí splnit požadavky na údržbu, urbanistické požadavky se nezkoumají."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Odstup musí umožnit údržbu a splnit urbanistické, architektonické i další právní požadavky. Právní opora: § 144 odst. 1 a 2 nového stavebního zákona."
+        "why": "§ 144 řeší vzdálenost mezi stavbami. Samostatně se posuzuje i odstup stavby od hranice pozemku."
       },
       {
         "id": "B16",
-        "q": "Stavba se umisťuje…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Z čeho vychází stavební čára, s níž má být umístění stavby v souladu?",
         "a": [
-          "v souladu se stavební čárou stanovenou podle převažujícího charakteru zástavby a jejího vztahu k veřejnému prostranství",
-          "výhradně uprostřed každého stavebního pozemku",
-          "vždy přímo na uliční čáře bez ohledu na zástavbu",
-          "podle libovolné polohy zvolené investorem bez ohledu na stavební čáru"
+          "Z převažujícího charakteru zástavby a jejího vztahu k veřejnému prostranství.",
+          "Výhradně z průběhu vlastnické hranice parcely.",
+          "Výhradně ze vzdálenosti stavby od protějšího domu.",
+          "Pouze z polohy stávajících inženýrských sítí."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Stavební čára vychází z převažujícího charakteru zástavby. Právní opora: § 11 odst. 1 PV."
+        "why": "Vedle stavební čáry § 11 odst. 1 chrání stávající i budoucí zástavbu sousedního pozemku."
       },
       {
         "id": "B17",
-        "q": "Jaký je základní odstup stavby od hranice pozemku, pokud se neuplatní výjimka?",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Jaký je základní odstup stavby od hranice pozemku, když nejde o hranici veřejného prostranství a neuplatní se výjimka?",
         "a": [
-          "Minimálně 2 m, vyjma hranice s pozemkem veřejného prostranství.",
-          "Minimálně 1 m od každé hranice.",
-          "Minimálně 5 m od každé hranice.",
-          "Vždy přímo na hranici."
+          "Alespoň 2 m od hranice pozemku.",
+          "Alespoň 1 m od hranice pozemku.",
+          "Přesně 2 m od hranice bez možnosti většího odstupu.",
+          "Alespoň 2 m pouze mezi fasádami obou sousedních staveb."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Dva metry jsou základní pravidlo, nikoli univerzální hodnota bez výjimek. Právní opora: § 11 odst. 2 PV."
+        "why": "Jde o vzdálenost k hranici. Při měření se podle § 11 odst. 7 zohledňují také balkony, terasy nebo lodžie."
       },
       {
         "id": "B18",
-        "q": "Umisťuje-li se stavba na hranici pozemku…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Jaké pravidlo platí pro otvory, vodu a sníh u stavby na hranici se soukromým sousedním pozemkem bez povolené výjimky?",
         "a": [
-          "nesmí být ve stěně stavby orientované k hranici pozemku žádné stavební otvory; to neplatí při umístění stavby na hranici s pozemkem veřejného prostranství, a musí být umístěna tak, aby bylo zamezeno stékání srážkových vod a spadu sněhu ze stavby na sousední pozemek",
-          "lze zřídit libovolné otvory směrem k sousednímu pozemku",
-          "lze svádět srážkovou vodu na sousední pozemek bez omezení",
-          "musí být stěna vždy vybavena okny bez ohledu na sousední pozemek"
+          "Stěna k hranici je bez stavebních otvorů a řešení brání stékání vody i spadu sněhu ze stavby k sousedovi.",
+          "Stěna může mít libovolné otvory, pokud je vyřešen odvod vody.",
+          "Stěna musí být bez otvorů, vodu a sníh lze svést na sousední pozemek.",
+          "Zákaz otvorů platí jen na hranici s veřejným prostranstvím."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Stěna na hranici má omezení otvorů a stavba nesmí odvádět srážky či sníh k sousedovi. Právní opora: § 11 odst. 4 PV."
+        "why": "Výslovná výjimka pro hranici veřejného prostranství se týká zákazu otvorů. Při umístění na soukromé hranici se bez individuální výjimky uplatní obě povinnosti."
       },
       {
         "id": "B55",
-        "q": "Vyhláška o požadavcích na výstavbu…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Za jakých podmínek lze povolit individuální výjimku z požadavku na výstavbu?",
         "a": [
-          "obsahuje ustanovení, ze kterých lze za podmínek stanovených v § 138 odst. 1 stavebního zákona povolit výjimku",
-          "neumožňuje výjimku z žádného svého ustanovení",
-          "umožňuje libovolné výjimky bez zákonných podmínek",
-          "umožňuje výjimku ze všech ustanovení jen na žádost stavebníka"
+          "Předpis ji pro dané ustanovení výslovně umožňuje, jsou splněny podmínky ochrany podle § 138 odst. 1 a řešení dosáhne účelu požadavku.",
+          "Stačí písemný souhlas sousedů bez dalšího posouzení.",
+          "Výjimku lze povolit od každého ustanovení, pokud je řešení levnější.",
+          "Stačí odkaz na § 95, účel požadavku se už neověřuje."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Výjimku lze povolit pouze z výslovně vymezených ustanovení při splnění podmínek § 138. Právní opora: § 95 PV."
+        "why": "Je nutné ověřit jak výslovné umožnění výjimky, tak podmínky stavebního zákona. Příkladem je § 11 odst. 2, který § 95 odst. 1 výslovně uvádí."
+      },
+      {
+        "id": "B11",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Co musí při umístění stavby na hranici pozemku bez povolené výjimky splnit řešení srážkové vody a sněhu?",
+        "a": [
+          "Zabránit stékání vody a spadu sněhu ze stavby na sousední pozemek.",
+          "Zadržet sníh, vodu je možné ze stavby odvést k sousedovi.",
+          "Zadržet vodu, požadavek na sníh platí jen při jiné vzdálenosti od hranice.",
+          "Stačí, aby stěna k sousedovi byla bez otvorů."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Stékání vody a spad sněhu řeší § 11 odst. 4 samostatně vedle pravidla o stavebních otvorech."
+      },
+      {
+        "id": "B13",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Které tři prostorové údaje se sledují u souběhu a křížení vedení technické infrastruktury?",
+        "a": [
+          "Vodorovná vzdálenost při souběhu, svislá při křížení a úroveň krytí.",
+          "Svislá vzdálenost při souběhu, vodorovná při křížení a úroveň krytí.",
+          "Pouze šířka výkopu a jeho délka.",
+          "Pouze vzdálenost sítí od hranice parcely."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "V situaci se sleduje souběh. Při křížení je třeba znát i výšky vedení a samostatně ověřit krytí."
+      },
+      {
+        "id": "B14",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Kde se obecně umisťují technické sítě v zastavěném území a zastavitelné ploše a kterou výjimku vyhláška uvádí?",
+        "a": [
+          "Pod terénem. Mezi výjimky patří elektrické vedení o napětí 110 kV a vyšším.",
+          "Pod terénem bez výjimek.",
+          "Nad terénem. Jedinou výjimkou jsou přípojky k rodinným domům.",
+          "Pod terénem. Výjimka platí pro libovolné nové elektrické vedení."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Podzemní vedení je výchozí pravidlo. K dalším výjimkám patří nadzemní stožáry a zařízení veřejné komunikační sítě."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "B2",
