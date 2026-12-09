@@ -1803,13 +1803,17 @@
     "kind": "binary"
   },
   "B1": {
+    "q": "Znění stavebního zákona k 9. 12. 2026. Jaké okruhy musí být podle § 140 odst. 3 vyřešeny při vymezení stavebního pozemku?",
     "options": [
-      "umístění odstavných a parkovacích stání pro účel využití pozemku a užívání staveb na něm umístěných, nakládání s odpady a zneškodňování odpadních vod podle jiných právních předpisů, které na pozemku vznikají jeho užíváním nebo užíváním staveb na něm umístěných, hospodaření se srážkovými vodami",
-      "pouze umístění hlavní stavby bez řešení dopravy a odpadů",
-      "pouze odstavná stání, vždy bez řešení srážkových vod",
-      "pouze připojení k elektrické síti"
+      "Stání pro užívání pozemku a staveb, nakládání s odpady, odpadní vody a hospodaření se srážkovými vodami.",
+      "Pouze srážkové vody a napojení na elektřinu.",
+      "Pouze parkovací stání a dopravní napojení.",
+      "Pouze odpady a odpadní vody, pokud stavba není rodinným domem."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 140 odst. 2–4 stavebního zákona (stav k 9. 12. 2026)",
+    "examExcluded": true
   },
   "B2": {
     "options": [
@@ -1840,13 +1844,17 @@
     "q": "Pobytovou místností se pro účely stavebního zákona rozumí…"
   },
   "B6": {
+    "q": "Znění stavebního zákona k 9. 12. 2026. Který výčet vystihuje základní požadavky na stavby podle § 145 odst. 1?",
     "options": [
-      "mechanická odolnost a stabilita, požární bezpečnost, ochrana zdraví, ochrana životního prostředí, bezpečnost a přístupnost při užívání, provozu a údržbě, úspora energie, udržitelné využívání přírodních zdrojů",
-      "pouze mechanická odolnost, stabilita a požární bezpečnost",
-      "výhradně estetický vzhled, cena a provozní výnosnost",
-      "pouze tepelná ochrana, akustika a energetická náročnost"
+      "Stabilita a odolnost, požární bezpečnost, ochrana zdraví a životního prostředí, bezpečný a přístupný provoz, užívání a údržba, úspora energie a šetrné využívání zdrojů.",
+      "Stabilita, požární bezpečnost a úspora energie. Ochrana zdraví a životního prostředí se do výčtu nepočítá.",
+      "Stabilita a hospodárnost stavby. Přístupnost i požární bezpečnost závisí pouze na dohodě se stavebníkem.",
+      "Ochrana životního prostředí a úspora energie. Udržitelné využití přírodních zdrojů ve výčtu není."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 145 odst. 1 stavebního zákona (stav k 9. 12. 2026)",
+    "examExcluded": true
   },
   "B7": {
     "q": "Znění stavebního zákona k 9. 12. 2026. Jaké požadavky stavební zákon klade na vzájemné odstupy staveb?",
@@ -1862,23 +1870,30 @@
     "examExcluded": true
   },
   "B9": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Kde se parkovací stání řeší přednostně a jak se měří vzdálenost při náhradním umístění?",
     "options": [
-      "jako součást stavby, a to jako provozně neoddělitelná část stavby nebo na pozemku stavby, pokud tomu nebrání omezení vyplývající ze stanovených ochranných opatření podle jiného právního předpisu (např. lázeňského zákona)",
-      "výhradně na vzdáleném veřejném parkovišti",
-      "pouze jako samostatná stavba na jiném pozemku",
-      "vždy mimo pozemek stavby"
+      "Ve stavbě jako její provozně neoddělitelná část nebo na jejím pozemku. Není-li to možné, na jiném pozemku do 300 m měřených nejkratší spojnicí od stavby.",
+      "Vždy na kterémkoli pozemku do 300 m pěší chůze od vstupu.",
+      "Pouze uvnitř budovy. Náhradní umístění na jiném pozemku není možné.",
+      "Vždy pouze na veřejné komunikaci do 300 m od hranice parcely."
     ],
     "kind": "curated",
-    "q": "Jaké je základní pravidlo pro umístění parkovacích stání podle § 7 odst. 2 vyhlášky?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 7 odst. 2 a 3 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B10": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Jaký je postup pro určení celkového počtu parkovacích stání podle přílohy č. 1?",
     "options": [
-      "podle přílohy č. 1 vyhlášky o požadavcích na výstavbu",
-      "výhradně podle počtu podlaží stavby",
-      "podle uvážení stavebníka bez dalších kritérií",
-      "podle přílohy č. 6 vyhlášky o požadavcích na výstavbu"
+      "Sečíst základní počty podle účelů stavby, případně použít stanovenou procentní korekci a zaokrouhlit až konečný počet.",
+      "Nejdřív zaokrouhlit počet pro každý účel stavby a teprve potom sečíst.",
+      "Vždy zaokrouhlit výsledek nahoru bez ohledu na desetinnou část.",
+      "Použít počet podlaží a vynechat případnou korekci podle územní regulace."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Příloha č. 1 body 1.1–1.3 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B12": {
     "q": "Znění od 1. 7. do 31. 12. 2026. Co musí při návrhu prostorových parametrů technických sítí respektovat řešení ve veřejném prostranství?",

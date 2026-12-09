@@ -152,10 +152,6 @@ const flashcardOverrides = {
     null,
     "Ano, podle uvedeného studijního podkladu musí být šíření požáru na sousední stavby omezeno."
   ],
-  "B1": [
-    "Co musí být vyřešeno při vymezení stavebního pozemku?",
-    null
-  ],
   "B2": [
     "Co je byt pro účely stavebního zákona?",
     null
@@ -166,14 +162,6 @@ const flashcardOverrides = {
   ],
   "B4": [
     "Co je pobytová místnost?",
-    null
-  ],
-  "B6": [
-    "Jaké jsou základní požadavky na stavby?",
-    null
-  ],
-  "B10": [
-    "Podle čeho se stanoví celkový počet parkovacích stání?",
     null
   ],
   "B19": [

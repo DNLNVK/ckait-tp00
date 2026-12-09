@@ -768,6 +768,46 @@ const legalReviewNotes = {
     "exam": "obsahuje ustanovení, ze kterých lze za podmínek stanovených v § 138 odst. 1 stavebního zákona povolit výjimku",
     "law": "Předpis ji pro dané ustanovení výslovně umožňuje, jsou splněny podmínky ochrany podle § 138 odst. 1 a řešení dosáhne účelu požadavku.",
     "note": "Je nutné ověřit jak výslovné umožnění výjimky, tak podmínky stavebního zákona. Příkladem je § 11 odst. 2, který § 95 odst. 1 výslovně uvádí. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B1": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-12-01",
+    "reference": "§ 140 odst. 2–4 stavebního zákona (stav k 9. 12. 2026)",
+    "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+    "exam": "umístění odstavných a parkovacích stání pro účel využití pozemku a užívání staveb na něm umístěných, nakládání s odpady a zneškodňování odpadních vod podle jiných právních předpisů, které na pozemku vznikají jeho užíváním nebo užíváním staveb na něm umístěných, hospodaření se srážkovými vodami",
+    "law": "Stání pro užívání pozemku a staveb, nakládání s odpady, odpadní vody a hospodaření se srážkovými vodami.",
+    "note": "Odstavec 3 řeší uvedené okruhy. Dopravní napojení upravuje odstavec 2 a odstavec 4 připouští za stanovených podmínek prokázat splnění také s využitím dalších pozemků."
+  },
+  "B6": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-12-01",
+    "reference": "§ 145 odst. 1 stavebního zákona (stav k 9. 12. 2026)",
+    "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+    "exam": "mechanická odolnost a stabilita, požární bezpečnost, ochrana zdraví, ochrana životního prostředí, bezpečnost a přístupnost při užívání, provozu a údržbě, úspora energie, udržitelné využívání přírodních zdrojů",
+    "law": "Stabilita a odolnost, požární bezpečnost, ochrana zdraví a životního prostředí, bezpečný a přístupný provoz, užívání a údržba, úspora energie a šetrné využívání zdrojů.",
+    "note": "Zákon vyžaduje plnění základních požadavků při běžné údržbě a předvídatelných vlivech po dobu trvání stavby."
+  },
+  "B9": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 7 odst. 2 a 3 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "jako součást stavby, a to jako provozně neoddělitelná část stavby nebo na pozemku stavby, pokud tomu nebrání omezení vyplývající ze stanovených ochranných opatření podle jiného právního předpisu (např. lázeňského zákona)",
+    "law": "Ve stavbě jako její provozně neoddělitelná část nebo na jejím pozemku. Není-li to možné, na jiném pozemku do 300 m měřených nejkratší spojnicí od stavby.",
+    "note": "Základní umístění podle odst. 2 zohledňuje případná zákonná ochranná opatření. Pro náhradní umístění odst. 3 měří vzdálenost mezi stavbou a pozemkem parkování, nikoli délku pěší trasy. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B10": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "Příloha č. 1 body 1.1–1.3 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "se stanoví podle přílohy č. 1 vyhlášky o požadavcích na výstavbu",
+    "law": "Sečíst základní počty podle účelů stavby, případně použít stanovenou procentní korekci a zaokrouhlit až konečný počet.",
+    "note": "Příloha vychází z účelu a kapacity. Po případné korekci se konečný počet zaokrouhlí, od poloviny stání nahoru. Modelových 7,6 tedy znamená 8. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
   }
 };
 const legalEdition='2026-11-25';

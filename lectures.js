@@ -3103,18 +3103,18 @@ const lectureData = [
     "subtitle": "Od situace k prostorovým požadavkům",
     "minutes": 30,
     "topic": "B",
-    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k vyhlášce č. 146/2024 Sb., ve znění od 1. 7. 2026 (https://e-sbirka.gov.cz/sb/2024/146), a stavebnímu zákonu.",
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026; zákon č. 283/2021 Sb. ve znění od 1. 12. 2026 a vyhláška č. 146/2024 Sb. ve znění od 1. 7. do 31. 12. 2026.",
     "blocks": [
       {
         "title": "Stavební pozemek jako fungující celek",
-        "intro": "Při návrhu situace nejde pouze o to, zda se dům na pozemek geometricky vejde. Musí fungovat i prostor kolem něj.",
+        "intro": "Stavební pozemek musí umožnit umístění, realizaci i užívání stavby. V situaci proto vedle stavby řeš také její dopravní a provozní zázemí. Blok používá právní stav k 9. 12. 2026.",
         "paragraphs": [
-          "Základní požadavky na stavby podle § 145 zahrnují stabilitu, požární bezpečnost, zdraví, životní prostředí, bezpečnost a přístupnost při používání a údržbě, energetickou úspornost a udržitelné nakládání se zdroji. Jedno dobře vyřešené hledisko nevyváží automaticky závadu v jiném.",
-          "Při vymezení stavebního pozemku se podle § 140 řeší parkování odpovídající jeho využití, odpady, odpadní vody a srážková voda. V situaci proto koordinuj polohu domu, dopravní obsluhu, přípojky, případné retenční nebo vsakovací zařízení i prostor pro údržbu.",
-          "Počet parkovacích stání určuje příloha 1 vyhlášky podle účelu a kapacity stavby; výsledný počet může ovlivnit regulace v územně plánovací dokumentaci. Základní pravidlo je umístit stání do stavby nebo na její pozemek. Pokud to není možné, § 7 odst. 3 připouští jiný pozemek do 300 m. Tato vzdálenost se měří nejkratší spojnicí, nikoli délkou pěší trasy. Je třeba ověřit i vyhrazená stání a další podmínky."
+          "Stavební zákon v § 140 odst. 2 požaduje, aby vlastnosti pozemku odpovídaly navrženému účelu a aby byl napojen na kapacitně vyhovující veřejně přístupnou komunikaci. Podle odst. 3 se řeší stání, odpady, odpadní vody a hospodaření se srážkovou vodou. Odstavec 4 umožňuje při vymezení nebo změně využití zastavěného stavebního pozemku prokázat splnění i s využitím dalších pozemků prostřednictvím regulačního plánu nebo dokumentace pro povolení.",
+          "Podle § 7 odst. 2 vyhlášky se parkování řeší ve stavbě nebo na jejím pozemku, pokud tomu nebrání stanovená ochranná opatření. Není-li takové umístění možné, odst. 3 stanoví náhradní umístění do 300 m. Měří se nejkratší spojnice mezi stavbou a pozemkem parkování. Podle přílohy č. 1 urči základní počet podle účelu a kapacity, použij případnou procentní korekci a teprve konečný počet zaokrouhli. Podle okolností se řeší i vyhrazená stání.",
+          "Vlastnosti pozemku a základní požadavky na stavbu jsou různé části posouzení. Podle § 145 odst. 1 musí stavba splňovat požadavky na odolnost a stabilitu, požární bezpečnost, zdraví, životní prostředí, bezpečné a přístupné užívání, provoz a údržbu, úsporu energie a udržitelné využití zdrojů."
         ],
-        "example": "V modelové situaci vychází po aplikaci přílohy a případné korekci 7,6 parkovacího stání. Až konečný výsledek se zaokrouhlí na osm. Návrh nesmí opomenout vyhrazená stání, pokud se vyžadují. Pokud na vlastním pozemku stání nelze řešit, prověří se podmínky náhradního umístění do 300 m.",
-        "key": "Parkování, odpady, odpadní voda a srážky řeš společně se stavbou; počet stání se neurčuje odhadem.",
+        "example": "Po zohlednění účelů stavby a případné procentní korekci vychází v modelovém příkladu 7,6 stání. Po zaokrouhlení je to 8. Pokud je třeba náhradní pozemek, do vzdálenosti 300 m se počítá nejkratší spojnice od stavby.",
+        "key": "Samostatně řeš funkci pozemku, umístění stání i jejich počet. Konečný počet zaokrouhli až po případné korekci.",
         "ids": [
           "B1",
           "B6",
@@ -3131,7 +3131,10 @@ const lectureData = [
           "correct": 0,
           "why": "Příloha 1 pracuje se základním počtem a případnou procentní korekcí."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 283/2021 Sb., § 140 odst. 2–4 a § 145 odst. 1 ve znění od 1. 12. 2026.",
+          "Vyhláška č. 146/2024 Sb., § 7 odst. 2–4 a příloha č. 1 body 1.1–1.3. Znění od 1. 7. do 31. 12. 2026. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+        ]
       },
       {
         "title": "Technická infrastruktura, zeleň a doplňkové podnikání",
@@ -3205,55 +3208,55 @@ const lectureData = [
     "exam": [
       {
         "id": "B1",
-        "q": "Stavební pozemek se vymezuje tak, aby na něm bylo vyřešeno…",
+        "q": "Znění stavebního zákona k 9. 12. 2026. Jaké okruhy musí být podle § 140 odst. 3 vyřešeny při vymezení stavebního pozemku?",
         "a": [
-          "umístění odstavných a parkovacích stání pro účel využití pozemku a užívání staveb na něm umístěných, nakládání s odpady a zneškodňování odpadních vod podle jiných právních předpisů, které na pozemku vznikají jeho užíváním nebo užíváním staveb na něm umístěných, hospodaření se srážkovými vodami",
-          "pouze umístění hlavní stavby bez řešení dopravy a odpadů",
-          "pouze odstavná stání, vždy bez řešení srážkových vod",
-          "pouze připojení k elektrické síti"
+          "Stání pro užívání pozemku a staveb, nakládání s odpady, odpadní vody a hospodaření se srážkovými vodami.",
+          "Pouze srážkové vody a napojení na elektřinu.",
+          "Pouze parkovací stání a dopravní napojení.",
+          "Pouze odpady a odpadní vody, pokud stavba není rodinným domem."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Funkční vymezení pozemku zahrnuje dopravu, odpadové hospodářství a nakládání s vodami. Právní opora: § 140 odst. 3 nového stavebního zákona."
+        "why": "Odstavec 3 řeší uvedené okruhy. Dopravní napojení upravuje odstavec 2 a odstavec 4 připouští za stanovených podmínek prokázat splnění také s využitím dalších pozemků."
       },
       {
         "id": "B6",
-        "q": "Základní požadavky na stavby jsou…",
+        "q": "Znění stavebního zákona k 9. 12. 2026. Který výčet vystihuje základní požadavky na stavby podle § 145 odst. 1?",
         "a": [
-          "mechanická odolnost a stabilita, požární bezpečnost, ochrana zdraví, ochrana životního prostředí, bezpečnost a přístupnost při užívání, provozu a údržbě, úspora energie, udržitelné využívání přírodních zdrojů",
-          "pouze mechanická odolnost, stabilita a požární bezpečnost",
-          "výhradně estetický vzhled, cena a provozní výnosnost",
-          "pouze tepelná ochrana, akustika a energetická náročnost"
+          "Stabilita a odolnost, požární bezpečnost, ochrana zdraví a životního prostředí, bezpečný a přístupný provoz, užívání a údržba, úspora energie a šetrné využívání zdrojů.",
+          "Stabilita, požární bezpečnost a úspora energie. Ochrana zdraví a životního prostředí se do výčtu nepočítá.",
+          "Stabilita a hospodárnost stavby. Přístupnost i požární bezpečnost závisí pouze na dohodě se stavebníkem.",
+          "Ochrana životního prostředí a úspora energie. Udržitelné využití přírodních zdrojů ve výčtu není."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Základní požadavky pokrývají nejen konstrukční bezpečnost, ale i užívání, životní prostředí a zdroje. Právní opora: § 145 odst. 1 nového stavebního zákona."
+        "why": "Zákon vyžaduje plnění základních požadavků při běžné údržbě a předvídatelných vlivech po dobu trvání stavby."
       },
       {
         "id": "B9",
-        "q": "Jaké je základní pravidlo pro umístění parkovacích stání podle § 7 odst. 2 vyhlášky?",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Kde se parkovací stání řeší přednostně a jak se měří vzdálenost při náhradním umístění?",
         "a": [
-          "jako součást stavby, a to jako provozně neoddělitelná část stavby nebo na pozemku stavby, pokud tomu nebrání omezení vyplývající ze stanovených ochranných opatření podle jiného právního předpisu (např. lázeňského zákona)",
-          "výhradně na vzdáleném veřejném parkovišti",
-          "pouze jako samostatná stavba na jiném pozemku",
-          "vždy mimo pozemek stavby"
+          "Ve stavbě jako její provozně neoddělitelná část nebo na jejím pozemku. Není-li to možné, na jiném pozemku do 300 m měřených nejkratší spojnicí od stavby.",
+          "Vždy na kterémkoli pozemku do 300 m pěší chůze od vstupu.",
+          "Pouze uvnitř budovy. Náhradní umístění na jiném pozemku není možné.",
+          "Vždy pouze na veřejné komunikaci do 300 m od hranice parcely."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Přednost má parkování jako součást stavby nebo na jejím pozemku; alternativu upravuje § 7 odst. 3. Právní opora: § 7 odst. 2 PV."
+        "why": "Základní umístění podle odst. 2 zohledňuje případná zákonná ochranná opatření. Pro náhradní umístění odst. 3 měří vzdálenost mezi stavbou a pozemkem parkování, nikoli délku pěší trasy."
       },
       {
         "id": "B10",
-        "q": "Celkový počet parkovacích stání se stanoví…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Jaký je postup pro určení celkového počtu parkovacích stání podle přílohy č. 1?",
         "a": [
-          "podle přílohy č. 1 vyhlášky o požadavcích na výstavbu",
-          "výhradně podle počtu podlaží stavby",
-          "podle uvážení stavebníka bez dalších kritérií",
-          "podle přílohy č. 6 vyhlášky o požadavcích na výstavbu"
+          "Sečíst základní počty podle účelů stavby, případně použít stanovenou procentní korekci a zaokrouhlit až konečný počet.",
+          "Nejdřív zaokrouhlit počet pro každý účel stavby a teprve potom sečíst.",
+          "Vždy zaokrouhlit výsledek nahoru bez ohledu na desetinnou část.",
+          "Použít počet podlaží a vynechat případnou korekci podle územní regulace."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Výpočet určuje příloha 1, nikoli libovolný počet zvolený investorem. Právní opora: Příloha č. 1 PV."
+        "why": "Příloha vychází z účelu a kapacity. Po případné korekci se konečný počet zaokrouhlí, od poloviny stání nahoru. Modelových 7,6 tedy znamená 8."
       },
       {
         "id": "B12",
@@ -3386,7 +3389,7 @@ const lectureData = [
         "why": "Podzemní vedení je výchozí pravidlo. K dalším výjimkám patří nadzemní stožáry a zařízení veřejné komunikační sítě."
       }
     ],
-    "masteryRevision": 1
+    "masteryRevision": 2
   },
   {
     "code": "B2",
