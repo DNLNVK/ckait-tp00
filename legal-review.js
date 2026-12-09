@@ -808,6 +808,76 @@ const legalReviewNotes = {
     "exam": "se stanoví podle přílohy č. 1 vyhlášky o požadavcích na výstavbu",
     "law": "Sečíst základní počty podle účelů stavby, případně použít stanovenou procentní korekci a zaokrouhlit až konečný počet.",
     "note": "Příloha vychází z účelu a kapacity. Po případné korekci se konečný počet zaokrouhlí, od poloviny stání nahoru. Modelových 7,6 tedy znamená 8. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B2": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-12-01",
+    "reference": "§ 13 písm. i) stavebního zákona (stav k 9. 12. 2026)",
+    "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+    "exam": "soubor místností, popřípadě jedna obytná místnost, který svým stavebně technickým uspořádáním a vybavením splňuje požadavky na trvalé bydlení",
+    "law": "Soubor místností nebo jedna obytná místnost, které stavebním řešením a vybavením vyhovují k trvalému bydlení.",
+    "note": "Účelem je trvalé bydlení. Zákon připouští i byt s jedinou obytnou místností, pro kterou stanoví další podmínky."
+  },
+  "B3": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-12-01",
+    "reference": "§ 13 písm. l) stavebního zákona (stav k 9. 12. 2026)",
+    "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+    "exam": "část bytu, která je určena k bydlení, splňuje požadavky na bydlení z hlediska velikosti, denního osvětlení, větrání, vytápění a hluku a má podlahovou plochu nejméně 8 m2",
+    "law": "Postupně 8 m², 12 m² a 16 m².",
+    "note": "Klíč ČKAIT uvádí obecné minimum. Zákon doplňuje samostatné hodnoty pro kuchyň a byt s jedinou obytnou místností. Vedle velikosti se posuzuje také denní osvětlení, větrání, vytápění a hluk."
+  },
+  "B4": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-12-01",
+    "reference": "§ 13 písm. m) stavebního zákona (stav k 9. 12. 2026)",
+    "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+    "exam": "místnost, která svou polohou, velikostí a stavebním uspořádáním splňuje požadavky na to, aby se v ní zdržovaly osoby",
+    "law": "Je to místnost, která polohou, velikostí a stavebním uspořádáním vyhovuje tomu, aby se v ní zdržovaly osoby.",
+    "note": "Pobytová místnost může sloužit i jinému účelu než bydlení. Rozhodují podmínky pro pobyt osob."
+  },
+  "B5": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 3 písm. a) vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "ohraničený vnitřní prostor převážně vymezený konstrukcí šikmé střechy",
+    "law": "Vnitřní prostor je ohraničený převážně konstrukcí šikmé střechy.",
+    "note": "Rozhodující je ohraničení vnitřního prostoru. Způsob užívání sám neurčuje, zda jde o podkroví. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B19": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 14 odst. 3 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "musí být zabezpečeny proti pádu osob s omezenou schopností pohybu nebo orientace",
+    "law": "Výkop zabezpečit proti pádu i osob s omezením pohybu nebo orientace. Lávka i obchozí trasa musí vyhovět požadavkům na přístupnost.",
+    "note": "§ 14 odst. 3 řeší ochranu před pádem a samostatně přístupnost lávky i obchozí trasy. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B20": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 17 odst. 1 a 2 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "způsobem odpovídajícím základovým poměrům zjištěným průzkumem základových poměrů v místě stavby",
+    "law": "Ze základových poměrů zjištěných průzkumem v místě stavby.",
+    "note": "Návrh a provedení musí odpovídat místním zjištěným poměrům. Založení zároveň nesmí ohrozit stabilitu stavby ani okolní pozemky a stavby. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B41": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 38 odst. 1 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "musí být minimálně 2,5 m. Světlá výška může být snížena až na 2,2 m, nejvýše nad polovinou podlahové plochy obytné místnosti",
+    "law": "Základ je 2,5 m. U běžné obytné místnosti lze snížit výšku nejvýše na polovině podlahové plochy, nejméně na 2,2 m.",
+    "note": "Obecné minimum a omezená plocha snížení se posuzují společně. Pro obytnou místnost v podkroví a místnost se šikmým stropem obsahuje odstavec zvláštní pravidla. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
   }
 };
 const legalEdition='2026-11-25';

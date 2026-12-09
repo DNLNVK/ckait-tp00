@@ -2523,16 +2523,67 @@
       "contentSha256": "4cdc62b153d25084bae42c11262457bc002f576f9ffc76f94b6d960ff79c91aa"
     },
     "B2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 15, B2; § 13 písm. i) stavebního zákona",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno proti otázce a klíči ČKAIT. Účelem je trvalé bydlení. Zákon připouští i byt s jedinou obytnou místností, pro kterou stanoví další podmínky. Právní text: https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Stavební zákon č. 283/2021 Sb.",
+        "locator": "§ 13 písm. i) stavebního zákona",
+        "source": "https://e-sbirka.gov.cz/sb/2021/283?odkazId=214785403",
+        "version": "Druhý průchod nad zněním k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Písmeno i) připouští jedinou obytnou místnost a vyžaduje vybavení i stavební uspořádání. Přechodné ubytování ani obecný pobyt jeho podmínky nenahrazují. Ověřen výklad, kartička, kontrolní otázka i minitest. "
+      },
+      "contentSha256": "eb2df79b45c230dcb2849b149958df7028847aa11efbc9a4a345779749d8a6fb"
     },
     "B3": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 15, B3; § 13 písm. l) stavebního zákona",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno proti otázce a klíči ČKAIT. Klíč ČKAIT uvádí obecné minimum. Zákon doplňuje samostatné hodnoty pro kuchyň a byt s jedinou obytnou místností. Vedle velikosti se posuzuje také denní osvětlení, větrání, vytápění a hluk. Právní text: https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Stavební zákon č. 283/2021 Sb.",
+        "locator": "§ 13 písm. l) stavebního zákona",
+        "source": "https://e-sbirka.gov.cz/sb/2021/283?odkazId=214785403",
+        "version": "Druhý průchod nad zněním k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Písmeno l) potvrzuje všechny tři hodnoty a účel bydlení. Žádné z uvedených plošných minim samo o sobě neprokazuje splnění dalších požadavků. Ověřen výklad, kartička, kontrolní otázka i minitest. "
+      },
+      "contentSha256": "1f67a53360ea1dbdddb636b85e9a53313005545168ccc3edeffe19b71ed34ffa"
     },
     "B4": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 16, B4; § 13 písm. m) stavebního zákona",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno proti otázce a klíči ČKAIT. Pobytová místnost může sloužit i jinému účelu než bydlení. Rozhodují podmínky pro pobyt osob. Právní text: https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Stavební zákon č. 283/2021 Sb.",
+        "locator": "§ 13 písm. m) stavebního zákona",
+        "source": "https://e-sbirka.gov.cz/sb/2021/283?odkazId=214785403",
+        "version": "Druhý průchod nad zněním k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Písmeno m) uvádí tři vlastnosti místnosti a podmínku pobytu. Chybné možnosti opomíjejí některou z nich nebo ji zaměňují za obytnou místnost. Ověřen výklad, kartička, kontrolní otázka i minitest. "
+      },
+      "contentSha256": "1c71393757949f6dc01c812aaf10b8303cb3073bb046b571e3bc1b28563b5fd9"
     },
     "B6": {
       "pass1": {
@@ -2724,12 +2775,46 @@
       "contentSha256": "b24350610d294d03895c434e1cb887d975b07ee23bfc18f6592cc6aef159781f"
     },
     "B19": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 17, B19; § 14 odst. 3 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno proti otázce a klíči ČKAIT. § 14 odst. 3 řeší ochranu před pádem a samostatně přístupnost lávky i obchozí trasy. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb.",
+        "locator": "§ 14 odst. 3 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeny obě věty odstavce 3. Pouhé zakreslení ani ochrana před vjezdem nezajistí požadovanou ochranu před pádem. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "3ff4d3d5c07d7cfadafb516cb9635867f18582a96669b9bf02524802d1c286fc"
     },
     "B20": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 17, B20; § 17 odst. 1 a 2 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno proti otázce a klíči ČKAIT. Návrh a provedení musí odpovídat místním zjištěným poměrům. Založení zároveň nesmí ohrozit stabilitu stavby ani okolní pozemky a stavby. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb.",
+        "locator": "§ 17 odst. 1 a 2 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "§ 17 odst. 1 váže návrh i provedení na průzkum v místě. Jiný objekt ani plánovaný čas tuto podmínku nenahrazují. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "18208d24b8a35633e29081c06995aa422052a2df57a9e740b95648719c3a86a3"
     },
     "B24": {
       "pass1": {
@@ -2830,8 +2915,25 @@
       "pass2": null
     },
     "B41": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 18, B41; § 38 odst. 1 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno proti otázce a klíči ČKAIT. Obecné minimum a omezená plocha snížení se posuzují společně. Pro obytnou místnost v podkroví a místnost se šikmým stropem obsahuje odstavec zvláštní pravidla. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb.",
+        "locator": "§ 38 odst. 1 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeny základní výška 2,5 m, hranice 2,2 m a nejvýše polovina podlahové plochy. Počet metrů v příkladu odpovídá 40 % plochy. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "2aa64005a6bf136bfa0fbc7dcb041fa832f699c0ef7687eb5b77b190258ce54b"
     },
     "B42": {
       "pass1": null,
@@ -6386,6 +6488,27 @@
         "findings": "Novela bod 16 nahradila výčet výjimek. Ověřen práh včetně 110 kV i výjimka pro uvedená komunikační zařízení. Obecný režim se váže k uvedeným dvěma typům území. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
       },
       "contentSha256": "69ec4c736293c749539b7b53ed8be6245ef6e1226a8237106e310c15ad101f6d"
+    },
+    "B5": {
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 16, B5; § 3 písm. a) vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno proti otázce a klíči ČKAIT. Rozhodující je ohraničení vnitřního prostoru. Způsob užívání sám neurčuje, zda jde o podkroví. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb.",
+        "locator": "§ 3 písm. a) vyhlášky č. 146/2024 Sb.",
+        "source": "https://e-sbirka.gov.cz/sb/2026/97",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Novela č. 97/2026 Sb. v čl. I bodě 1 potvrzuje převahu šikmé střešní konstrukce. Ostatní možnosti tento znak vynechávají. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "62e45c28bb4f1481580bdefb88379c987b36031466a7ccbb50ef574ed61cf942"
     }
   },
   "chapters": {

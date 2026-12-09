@@ -861,6 +861,13 @@
     "topic": "B"
   },
   {
+    "id": "B5",
+    "q": "Podkrovím se pro účely vyhlášky o požadavcích na výstavbu rozumí",
+    "a": "ohraničený vnitřní prostor převážně vymezený konstrukcí šikmé střechy",
+    "src": "§ 3 písm. a) PV",
+    "topic": "B"
+  },
+  {
     "id": "B6",
     "q": "Základní požadavky na stavby jsou",
     "a": "mechanická odolnost a stabilita, požární bezpečnost, ochrana zdraví, ochrana životního prostředí, bezpečnost a přístupnost při užívání, provozu a údržbě, úspora energie, udržitelné využívání přírodních zdrojů",

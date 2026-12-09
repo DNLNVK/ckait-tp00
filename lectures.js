@@ -3401,13 +3401,12 @@ const lectureData = [
     "blocks": [
       {
         "title": "Základové poměry a bezpečnost výkopu",
-        "intro": "Nosná konstrukce přenáší zatížení do základové půdy. Bez znalosti podloží nelze spolehlivě rozhodnout o založení.",
+        "intro": "Založení musí odpovídat průzkumu v místě. Při výkopu u veřejného chodníku se samostatně řeší bezpečnost a přístupnost trasy. Tento výklad vychází ze znění vyhlášky od 1. 7. do 31. 12. 2026.",
         "paragraphs": [
-          "Průzkum základových poměrů poskytuje informace o skladbě zemin, únosnosti, deformacích a podle situace o podzemní vodě. Způsob založení musí odpovídat zjištěným poměrům. Volba pasů, desky nebo hlubinného založení vychází z odborného návrhu, nikoli jen z typu stavby.",
-          "Založení posuzujeme nejen na únosnost, ale také na sedání a rozdíly v sedání. Rozdílné deformace mohou poškodit i konstrukci, která má z hlediska samotné únosnosti rezervu.",
-          "Při provádění výkopu je nutné řešit bezpečnost okolí. Výkop u chodníku musí být zabezpečen také s ohledem na osoby se zrakovým či pohybovým omezením. Pouhá výstražná páska nemusí představovat dostatečnou fyzickou ochranu."
+          "Podle § 17 odst. 1 se založení navrhuje a provádí podle poměrů zjištěných průzkumem v místě stavby. Odstavec 2 vyžaduje řešení, které neohrozí stabilitu stavby ani okolní pozemky a stavby.",
+          "Podle § 14 odst. 3 mají být výkopy u veřejných prostranství a komunikací pro pěší zabezpečeny proti pádu i s ohledem na osoby, které mají omezenou schopnost pohybu nebo orientace. Případná lávka a obchozí trasa musí splnit požadavky na přístupnost."
         ],
-        "example": "Průzkum zjistí pod částí objektu mocnou vrstvu navážky a pod druhou částí únosnou zeminu. Stejná základová spára po celé ploše nemusí zajistit rovnoměrné chování. Projektant musí posoudit vhodné založení a sedání. U navazujícího chodníku se samostatně vyřeší bezpečné oddělení výkopu.",
+        "example": "U modelové stavby průzkum ukáže různé základové poměry v jednotlivých částech pozemku. Návrh založení proto vychází z místního zjištění. Jestliže výkop zároveň zasáhne pěší trasu, projekt a organizace staveniště řeší odděleně ochranu proti pádu i přístupnost obchůzky.",
         "key": "Průzkum → posouzení základových poměrů → návrh založení; výkop musí být bezpečný i pro veřejnost.",
         "ids": [
           "B19",
@@ -3423,22 +3422,26 @@ const lectureData = [
           "correct": 0,
           "why": "§ 17 váže návrh založení na průzkum základových poměrů."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Vyhláška č. 146/2024 Sb., § 14 odst. 3 a § 17 odst. 1 a 2. Znění od 1. 7. do 31. 12. 2026. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+        ]
       },
       {
         "title": "Byt, obytná a pobytová místnost",
         "intro": "Stejné slovo pokoj může v běžné řeči označovat odlišné prostory. Stavební právo rozlišuje účel a technické podmínky.",
         "paragraphs": [
-          "Byt je soubor místností, případně jedna obytná místnost, uspořádaný a vybavený pro trvalé bydlení. Obytná místnost je část bytu určená k bydlení; kromě obecného minima 8 m² musí splňovat i požadavky na osvětlení, větrání, vytápění a hluk.",
+          "Byt je uspořádaný a vybavený pro trvalé bydlení. Může jej tvořit soubor místností nebo jediná obytná místnost. Obytná místnost je část bytu určená k bydlení, která vyhoví velikostí, denním osvětlením, větráním, vytápěním i z hlediska hluku. Obecné plošné minimum je 8 m². U kuchyně pro započtení jako obytné místnosti platí alespoň 12 m² a u jediné obytné místnosti bytu alespoň 16 m².",
           "Pobytová místnost je širší pojem odvozený od možnosti pobytu osob. Například učebna nebo kancelář může být pobytovou místností, aniž je obytnou místností bytu. Při posuzování je důležitý konkrétní účel prostoru.",
-          "Podle § 38 je běžná minimální světlá výška obytné nebo pobytové místnosti stavby pro bydlení 2,5 m. V obytné místnosti ji lze snížit až na 2,2 m nejvýše nad polovinou podlahové plochy. U podkroví je minimální světlá výška obytné místnosti 2,2 m; pro šikmé stropy platí pravidlo poloviny podlahové plochy a plocha pod 1,2 m se do plochy obytné místnosti nezapočítává. Světlou výškou rozumíme volnou výšku mezi dokončenou podlahou a stropem."
+          "Podkroví je podle § 3 písm. a) vnitřní prostor, který převážně vymezuje konstrukce šikmé střechy. Tato definice se odlišuje od požadavků na světlou výšku obytné místnosti uvnitř tohoto prostoru.",
+          "Podle § 38 odst. 1 je základní světlá výška obytné nebo pobytové místnosti stavby pro bydlení 2,5 m. Běžnou obytnou místnost lze snížit až na 2,2 m nejvýše nad polovinou podlahové plochy. Obytná místnost v podkroví má minimum 2,2 m. Se šikmým stropem musí být nejmenší výška dosažena alespoň nad polovinou podlahové plochy prostoru a plocha nižší než 1,2 m se do plochy obytné místnosti nezapočítá."
         ],
         "example": "Obytná místnost o ploše 20 m² má po dokončení světlou výšku 2,5 m na 12 m² a 2,2 m na 8 m². V rámci uvedeného základního pravidla může snížená část vyhovovat, protože zaujímá 40 % plochy. Kdyby měla 12 m², překročila by polovinu. Ostatní požadavky se posuzují samostatně.",
-        "key": "Obytná místnost patří k bytu; běžná světlá výška 2,5 m, omezené snížení na 2,2 m.",
+        "key": "Plošná minima 8, 12 a 16 m² patří k různým případům. Plochu, světlou výšku a účel místnosti zkoumej samostatně.",
         "ids": [
           "B2",
           "B3",
           "B4",
+          "B5",
           "B41"
         ],
         "check": {
@@ -3453,7 +3456,10 @@ const lectureData = [
         },
         "figure": "height",
         "figureCaption": "Schematický řez běžnou obytnou místností: snížený podhled nad 40 % plochy. Nejde o detail podkroví.",
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 283/2021 Sb., § 13 písm. i), l) a m), znění od 1. 12. 2026.",
+          "Vyhláška č. 146/2024 Sb., § 3 písm. a) a § 38 odst. 1. Znění od 1. 7. do 31. 12. 2026. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+        ]
       },
       {
         "title": "Denní osvětlení, proslunění a stínění",
@@ -3547,81 +3553,81 @@ const lectureData = [
     "exam": [
       {
         "id": "B19",
-        "q": "Výkopy přiléhající k veřejným prostranstvím a komunikacím pro chodce…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Jaké požadavky platí pro výkop u veřejného chodníku, případnou lávku přes něj a obchozí trasu?",
         "a": [
-          "musí být zabezpečeny proti pádu osob s omezenou schopností pohybu nebo orientace",
-          "stačí zabezpečit pouze v noci",
-          "nemusí být zabezpečeny, jsou-li označeny ve výkresu",
-          "musí být zabezpečeny výhradně proti vjezdu automobilů"
+          "Výkop zabezpečit proti pádu i osob s omezením pohybu nebo orientace. Lávka i obchozí trasa musí vyhovět požadavkům na přístupnost.",
+          "Výkop stačí označit v situaci stavby.",
+          "Zabezpečuje se pouze proti vjezdu aut.",
+          "Přístupnost se týká jen lávky, žádná podmínka pro obchozí trasu není."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Zajištění u veřejných ploch musí chránit i osoby s omezením orientace a pohybu. Právní opora: § 14 odst. 3 PV."
+        "why": "§ 14 odst. 3 řeší ochranu před pádem a samostatně přístupnost lávky i obchozí trasy."
       },
       {
         "id": "B20",
-        "q": "Založení stavby musí být navrženo a provedeno…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Z čeho musí vycházet návrh a provedení založení stavby?",
         "a": [
-          "způsobem odpovídajícím základovým poměrům zjištěným průzkumem základových poměrů v místě stavby",
-          "výhradně podle typového projektu bez průzkumu",
-          "vždy na základové desce bez ohledu na geologii",
-          "pouze podle požadavků na cenu stavby"
+          "Ze základových poměrů zjištěných průzkumem v místě stavby.",
+          "Pouze z výšky a počtu podlaží stavby.",
+          "Ze způsobu založení nejbližšího domu bez místního průzkumu.",
+          "Pouze z požadované doby výstavby."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Založení vychází ze zjištěných podmínek konkrétního místa. Právní opora: § 17 odst. 1 PV."
+        "why": "Návrh a provedení musí odpovídat místním zjištěným poměrům. Založení zároveň nesmí ohrozit stabilitu stavby ani okolní pozemky a stavby."
       },
       {
         "id": "B2",
-        "q": "Bytem se pro účely stavebního zákona rozumí…",
+        "q": "Znění stavebního zákona k 9. 12. 2026. Co je byt pro účely stavebního zákona?",
         "a": [
-          "soubor místností, popřípadě jedna obytná místnost, který svým stavebně technickým uspořádáním a vybavením splňuje požadavky na trvalé bydlení",
-          "každá jednotlivá místnost bez ohledu na vybavení a účel",
-          "výhradně soubor nejméně dvou obytných místností",
-          "každý prostor určený k přechodnému ubytování"
+          "Soubor místností nebo jedna obytná místnost, které stavebním řešením a vybavením vyhovují k trvalému bydlení.",
+          "Výhradně soubor alespoň dvou obytných místností.",
+          "Jakýkoli prostor určený k přechodnému ubytování.",
+          "Každá místnost, ve které mohou pobývat osoby."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Byt musí být technicky uspořádán a vybaven pro trvalé bydlení. Právní opora: § 13 písm. i) nového stavebního zákona."
+        "why": "Účelem je trvalé bydlení. Zákon připouští i byt s jedinou obytnou místností, pro kterou stanoví další podmínky."
       },
       {
         "id": "B3",
-        "q": "Obytnou místností se pro účely stavebního zákona rozumí…",
+        "q": "Znění stavebního zákona k 9. 12. 2026. Jaká podlahová minima platí pro obytnou místnost obecně, kuchyň posuzovanou jako obytná místnost a jedinou obytnou místnost bytu?",
         "a": [
-          "část bytu, která je určena k bydlení, splňuje požadavky na bydlení z hlediska velikosti, denního osvětlení, větrání, vytápění a hluku a má podlahovou plochu nejméně 8 m2",
-          "každá část bytu s plochou alespoň 4 m² bez dalších požadavků",
-          "jakákoli místnost určená výhradně k uskladnění věcí",
-          "část bytu určená k bydlení s minimální plochou 6 m²"
+          "Postupně 8 m², 12 m² a 16 m².",
+          "Pro všechny tři případy 8 m².",
+          "Postupně 12 m², 8 m² a 12 m².",
+          "Postupně 8 m², 10 m² a 10 m²."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Obecné minimum 8 m² není jedinou podmínkou obytné místnosti. Právní opora: § 13 písm. l) nového stavebního zákona."
+        "why": "Klíč ČKAIT uvádí obecné minimum. Zákon doplňuje samostatné hodnoty pro kuchyň a byt s jedinou obytnou místností. Vedle velikosti se posuzuje také denní osvětlení, větrání, vytápění a hluk."
       },
       {
         "id": "B4",
-        "q": "Pobytovou místností se pro účely stavebního zákona rozumí…",
+        "q": "Znění stavebního zákona k 9. 12. 2026. Jak stavební zákon vymezuje pobytovou místnost?",
         "a": [
-          "místnost, která svou polohou, velikostí a stavebním uspořádáním splňuje požadavky na to, aby se v ní zdržovaly osoby",
-          "výhradně místnost sloužící k trvalému bydlení",
-          "výhradně místnost s plochou nejméně 16 m²",
-          "každý uzavřený skladovací prostor bez ohledu na podmínky pobytu"
+          "Je to místnost, která polohou, velikostí a stavebním uspořádáním vyhovuje tomu, aby se v ní zdržovaly osoby.",
+          "Musí být vždy součástí bytu a určena výhradně k bydlení.",
+          "Jde o každou místnost dosažitelnou z chodby bez dalších podmínek.",
+          "Rozhoduje pouze podlahová plocha, poloha a stavební uspořádání nehrají roli."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Pobytová místnost není omezena na místnost bytu. Právní opora: § 13 písm. m) nového stavebního zákona."
+        "why": "Pobytová místnost může sloužit i jinému účelu než bydlení. Rozhodují podmínky pro pobyt osob."
       },
       {
         "id": "B41",
-        "q": "Jaký je základní požadavek na světlou výšku obytné místnosti stavby pro bydlení mimo podkroví (včetně přípustného snížení)?",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Jaká je základní nejmenší světlá výška obytné nebo pobytové místnosti stavby pro bydlení a jak ji lze snížit u běžné obytné místnosti?",
         "a": [
-          "musí být minimálně 2,5 m. Světlá výška může být snížena až na 2,2 m, nejvýše nad polovinou podlahové plochy obytné místnosti",
-          "musí být vždy minimálně 2,0 m",
-          "musí být minimálně 3,0 m bez možnosti snížení",
-          "může být po celé podlahové ploše pouze 2,2 m"
+          "Základ je 2,5 m. U běžné obytné místnosti lze snížit výšku nejvýše na polovině podlahové plochy, nejméně na 2,2 m.",
+          "Základ je 2,5 m, ale všude v obytné místnosti stačí 2,2 m.",
+          "Základ je 2,2 m pro každou takovou místnost.",
+          "Základ je 2,5 m a snížení je vždy možné na 2,0 m."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Běžná výška 2,5 m; snížení na 2,2 m pouze v zákonném rozsahu. Podkroví má zvláštní pravidla. Právní opora: § 38 odst. 1 PV."
+        "why": "Obecné minimum a omezená plocha snížení se posuzují společně. Pro obytnou místnost v podkroví a místnost se šikmým stropem obsahuje odstavec zvláštní pravidla."
       },
       {
         "id": "B24",
@@ -3778,9 +3784,22 @@ const lectureData = [
         "correct": 0,
         "block": 2,
         "why": "Sčítají se plochy stavebních otvorů, jimiž se prostor osvětluje. Podlahové ploše 30 m² odpovídají alespoň 3 m² otvorů. Pro pobytové místnosti staveb pro výchovu a vzdělávání stanoví požadavky jiný předpis."
+      },
+      {
+        "id": "B5",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Podle čeho se ve vyhlášce pozná podkroví?",
+        "a": [
+          "Vnitřní prostor je ohraničený převážně konstrukcí šikmé střechy.",
+          "Je to každé poslední podlaží, i když má plochou střechu.",
+          "Rozhoduje výhradně využití prostoru jako skladu.",
+          "Rozhoduje pouze výška podlahy nad okolním terénem."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Rozhodující je ohraničení vnitřního prostoru. Způsob užívání sám neurčuje, zda jde o podkroví."
       }
     ],
-    "masteryRevision": 2
+    "masteryRevision": 3
   },
   {
     "code": "B3",

@@ -152,26 +152,6 @@ const flashcardOverrides = {
     null,
     "Ano, podle uvedeného studijního podkladu musí být šíření požáru na sousední stavby omezeno."
   ],
-  "B2": [
-    "Co je byt pro účely stavebního zákona?",
-    null
-  ],
-  "B3": [
-    "Jaké znaky musí splňovat obytná místnost?",
-    null
-  ],
-  "B4": [
-    "Co je pobytová místnost?",
-    null
-  ],
-  "B19": [
-    "Jak musí být zajištěny výkopy u veřejných prostranství a komunikací pro chodce?",
-    null
-  ],
-  "B20": [
-    "Čemu musí odpovídat návrh a provedení základů stavby?",
-    null
-  ],
   "B26": [
     "Jaké požadavky platí pro zabudovaná technická zařízení způsobující hluk a vibrace?",
     null

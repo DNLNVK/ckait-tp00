@@ -1816,32 +1816,43 @@
     "examExcluded": true
   },
   "B2": {
+    "q": "Znění stavebního zákona k 9. 12. 2026. Co je byt pro účely stavebního zákona?",
     "options": [
-      "soubor místností, popřípadě jedna obytná místnost, který svým stavebně technickým uspořádáním a vybavením splňuje požadavky na trvalé bydlení",
-      "každá jednotlivá místnost bez ohledu na vybavení a účel",
-      "výhradně soubor nejméně dvou obytných místností",
-      "každý prostor určený k přechodnému ubytování"
-    ],
-    "kind": "curated"
-  },
-  "B3": {
-    "options": [
-      "část bytu, která je určena k bydlení, splňuje požadavky na bydlení z hlediska velikosti, denního osvětlení, větrání, vytápění a hluku a má podlahovou plochu nejméně 8 m2",
-      "každá část bytu s plochou alespoň 4 m² bez dalších požadavků",
-      "jakákoli místnost určená výhradně k uskladnění věcí",
-      "část bytu určená k bydlení s minimální plochou 6 m²"
-    ],
-    "kind": "curated"
-  },
-  "B4": {
-    "options": [
-      "místnost, která svou polohou, velikostí a stavebním uspořádáním splňuje požadavky na to, aby se v ní zdržovaly osoby",
-      "výhradně místnost sloužící k trvalému bydlení",
-      "výhradně místnost s plochou nejméně 16 m²",
-      "každý uzavřený skladovací prostor bez ohledu na podmínky pobytu"
+      "Soubor místností nebo jedna obytná místnost, které stavebním řešením a vybavením vyhovují k trvalému bydlení.",
+      "Výhradně soubor alespoň dvou obytných místností.",
+      "Jakýkoli prostor určený k přechodnému ubytování.",
+      "Každá místnost, ve které mohou pobývat osoby."
     ],
     "kind": "curated",
-    "q": "Pobytovou místností se pro účely stavebního zákona rozumí…"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 13 písm. i) stavebního zákona (stav k 9. 12. 2026)",
+    "examExcluded": true
+  },
+  "B3": {
+    "q": "Znění stavebního zákona k 9. 12. 2026. Jaká podlahová minima platí pro obytnou místnost obecně, kuchyň posuzovanou jako obytná místnost a jedinou obytnou místnost bytu?",
+    "options": [
+      "Postupně 8 m², 12 m² a 16 m².",
+      "Pro všechny tři případy 8 m².",
+      "Postupně 12 m², 8 m² a 12 m².",
+      "Postupně 8 m², 10 m² a 10 m²."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 13 písm. l) stavebního zákona (stav k 9. 12. 2026)",
+    "examExcluded": true
+  },
+  "B4": {
+    "q": "Znění stavebního zákona k 9. 12. 2026. Jak stavební zákon vymezuje pobytovou místnost?",
+    "options": [
+      "Je to místnost, která polohou, velikostí a stavebním uspořádáním vyhovuje tomu, aby se v ní zdržovaly osoby.",
+      "Musí být vždy součástí bytu a určena výhradně k bydlení.",
+      "Jde o každou místnost dosažitelnou z chodby bez dalších podmínek.",
+      "Rozhoduje pouze podlahová plocha, poloha a stavební uspořádání nehrají roli."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 13 písm. m) stavebního zákona (stav k 9. 12. 2026)",
+    "examExcluded": true
   },
   "B6": {
     "q": "Znění stavebního zákona k 9. 12. 2026. Který výčet vystihuje základní požadavky na stavby podle § 145 odst. 1?",
@@ -1961,22 +1972,30 @@
     "examExcluded": true
   },
   "B19": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Jaké požadavky platí pro výkop u veřejného chodníku, případnou lávku přes něj a obchozí trasu?",
     "options": [
-      "musí být zabezpečeny proti pádu osob s omezenou schopností pohybu nebo orientace",
-      "stačí zabezpečit pouze v noci",
-      "nemusí být zabezpečeny, jsou-li označeny ve výkresu",
-      "musí být zabezpečeny výhradně proti vjezdu automobilů"
+      "Výkop zabezpečit proti pádu i osob s omezením pohybu nebo orientace. Lávka i obchozí trasa musí vyhovět požadavkům na přístupnost.",
+      "Výkop stačí označit v situaci stavby.",
+      "Zabezpečuje se pouze proti vjezdu aut.",
+      "Přístupnost se týká jen lávky, žádná podmínka pro obchozí trasu není."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 14 odst. 3 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B20": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Z čeho musí vycházet návrh a provedení založení stavby?",
     "options": [
-      "způsobem odpovídajícím základovým poměrům zjištěným průzkumem základových poměrů v místě stavby",
-      "výhradně podle typového projektu bez průzkumu",
-      "vždy na základové desce bez ohledu na geologii",
-      "pouze podle požadavků na cenu stavby"
+      "Ze základových poměrů zjištěných průzkumem v místě stavby.",
+      "Pouze z výšky a počtu podlaží stavby.",
+      "Ze způsobu založení nejbližšího domu bez místního průzkumu.",
+      "Pouze z požadované doby výstavby."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 17 odst. 1 a 2 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B24": {
     "q": "Znění od 1. 7. do 31. 12. 2026. Který požadavek platí pro pobytovou místnost ve stavbě pro sociální služby a hernu mateřské školy, s výjimkou zázemí a výdejny lesní mateřské školy?",
@@ -2135,14 +2154,17 @@
     "kind": "curated"
   },
   "B41": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Jaká je základní nejmenší světlá výška obytné nebo pobytové místnosti stavby pro bydlení a jak ji lze snížit u běžné obytné místnosti?",
     "options": [
-      "musí být minimálně 2,5 m. Světlá výška může být snížena až na 2,2 m, nejvýše nad polovinou podlahové plochy obytné místnosti",
-      "musí být vždy minimálně 2,0 m",
-      "musí být minimálně 3,0 m bez možnosti snížení",
-      "může být po celé podlahové ploše pouze 2,2 m"
+      "Základ je 2,5 m. U běžné obytné místnosti lze snížit výšku nejvýše na polovině podlahové plochy, nejméně na 2,2 m.",
+      "Základ je 2,5 m, ale všude v obytné místnosti stačí 2,2 m.",
+      "Základ je 2,2 m pro každou takovou místnost.",
+      "Základ je 2,5 m a snížení je vždy možné na 2,0 m."
     ],
     "kind": "curated",
-    "q": "Jaký je základní požadavek na světlou výšku obytné místnosti stavby pro bydlení mimo podkroví (včetně přípustného snížení)?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 38 odst. 1 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B42": {
     "options": [
@@ -5972,6 +5994,19 @@
     "kind": "curated",
     "sourceCompared": "2026-11-25",
     "src": "§ 12 odst. 1 a 2 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
+  },
+  "B5": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Podle čeho se ve vyhlášce pozná podkroví?",
+    "options": [
+      "Vnitřní prostor je ohraničený převážně konstrukcí šikmé střechy.",
+      "Je to každé poslední podlaží, i když má plochou střechu.",
+      "Rozhoduje výhradně využití prostoru jako skladu.",
+      "Rozhoduje pouze výška podlahy nad okolním terénem."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 3 písm. a) vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
     "examExcluded": true
   }
 }
