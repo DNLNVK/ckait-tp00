@@ -112,10 +112,6 @@ const flashcardOverrides = {
     "Odpovídá zhotovitel stavby za vady způsobené jeho subdodavateli?",
     "Ano, podle studijního klíče odpovídá i za vady způsobené subdodavateli."
   ],
-  "E4": [
-    "Zahrnuje předpokládaná hodnota veřejné zakázky DPH?",
-    "Ne, předpokládaná hodnota se stanoví bez DPH."
-  ],
   "F11": [
     "Jaký vztah musí mít podnikatel ke svému odpovědnému zástupci?",
     "Smluvní vztah."
@@ -374,26 +370,6 @@ const flashcardOverrides = {
   ],
   "D43": [
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
-    null
-  ],
-  "E1": [
-    "Jak se veřejné zakázky dělí podle předmětu?",
-    null
-  ],
-  "E2": [
-    "Jak se veřejné zakázky dělí podle předpokládané hodnoty?",
-    null
-  ],
-  "E5": [
-    "Jaké druhy zadávacích řízení upravuje zákon o zadávání veřejných zakázek?",
-    null
-  ],
-  "E7": [
-    "Jaký další předmět může mít veřejná zakázka na stavební práce?",
-    null
-  ],
-  "E8": [
-    "Co je stavba pro účely zákona o zadávání veřejných zakázek?",
     null
   ],
   "E10": [

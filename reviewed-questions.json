@@ -3147,78 +3147,100 @@
     "sourceEdition": "2026-11-25"
   },
   "E1": {
+    "q": "Jak se veřejné zakázky dělí podle předmětu plnění?",
     "options": [
-      "veřejné zakázky na dodávky, veřejné zakázky na služby, veřejné zakázky na stavební práce, koncese na služby a koncese na stavební práce",
-      "zakázky nadlimitní, podlimitní a malého rozsahu",
-      "zakázky otevřené, užší a zjednodušené",
-      "zakázky státní, krajské a obecní"
+      "Na dodávky, služby, stavební práce, koncese na služby a koncese na stavební práce.",
+      "Na nadlimitní, podlimitní a malého rozsahu.",
+      "Na otevřené, užší a zjednodušené.",
+      "Na státní, krajské a obecní."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 zákona č. 134/2016 Sb."
   },
   "E2": {
+    "q": "Jaké skupiny se rozlišují podle výše předpokládané hodnoty?",
     "options": [
-      "nadlimitní veřejné zakázky, podlimitní veřejné zakázky a veřejné zakázky malého rozsahu",
-      "zakázky na dodávky, služby a stavební práce",
-      "zakázky krátkodobé, střednědobé a dlouhodobé",
-      "zakázky otevřené a uzavřené"
+      "Nadlimitní zakázky, podlimitní zakázky a zakázky malého rozsahu.",
+      "Dodávky, služby a stavební práce.",
+      "Krátkodobé, střednědobé a dlouhodobé zakázky.",
+      "Otevřené a užší řízení."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 25–27 zákona č. 134/2016 Sb."
   },
   "E3": {
+    "q": "Jaké jsou horní hranice předpokládané hodnoty veřejné zakázky malého rozsahu?",
     "options": [
-      "Dodávky a služby: 3 mil. Kč; stavební práce: 9 mil. Kč.",
-      "Dodávky a služby: 2 mil. Kč; stavební práce: 6 mil. Kč.",
-      "Dodávky a služby: 5 mil. Kč; stavební práce: 20 mil. Kč.",
-      "10 mil. Kč u všech druhů zakázek."
+      "3 mil. Kč pro dodávky a služby, 9 mil. Kč pro stavební práce. Obě hranice platí včetně a bez DPH.",
+      "2 mil. Kč pro dodávky a služby, 6 mil. Kč pro stavební práce.",
+      "3 mil. Kč pro všechny zakázky bez ohledu na předmět.",
+      "9 mil. Kč pro dodávky a služby, 3 mil. Kč pro stavební práce."
     ],
     "kind": "curated",
-    "q": "Jaké jsou nejvyšší předpokládané hodnoty zakázky malého rozsahu podle podkladu ČKAIT (bez DPH)?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 27 písm. a) a b) zákona č. 134/2016 Sb."
   },
   "E4": {
+    "q": "Jak se při stanovení předpokládané hodnoty veřejné zakázky zachází s DPH?",
     "options": [
-      "nezahrnuje DPH",
-      "vždy zahrnuje DPH",
-      "zahrnuje pouze DPH",
-      "stanoví se výhradně z ceny první faktury včetně DPH"
-    ],
-    "kind": "curated"
-  },
-  "E5": {
-    "options": [
-      "otevřené řízení, užší řízení, jednací řízení s uveřejněním, jednací řízení bez uveřejnění, zjednodušené podlimitní řízení, řízení se soutěžním dialogem, řízení o inovačním partnerství, koncesní řízení a řízení pro zadání veřejné zakázky ve zjednodušeném režimu",
-      "pouze otevřené a užší řízení",
-      "pouze otevřené řízení a přímé zadání",
-      "pouze koncesní řízení a soutěž o návrh"
-    ],
-    "kind": "curated"
-  },
-  "E6": {
-    "options": [
-      "U dodávek a služeb a u stavebních prací do 50 mil. Kč včetně.",
-      "U všech stavebních prací do 100 mil. Kč včetně bez dalších omezení.",
-      "Výhradně u stavebních prací malého rozsahu.",
-      "U všech nadlimitních zakázek bez omezení."
+      "DPH se do předpokládané hodnoty nezahrnuje.",
+      "DPH se započte vždy.",
+      "DPH se započte jen u stavebních prací.",
+      "Rozhoduje první faktura včetně DPH."
     ],
     "kind": "curated",
-    "q": "U kterých podlimitních veřejných zakázek může zadavatel podle podkladu použít zjednodušené podlimitní řízení?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 16 odst. 1 zákona č. 134/2016 Sb."
+  },
+  "E5": {
+    "q": "Který výčet obsahuje všechny druhy zadávacích řízení podle § 3?",
+    "options": [
+      "Otevřené, užší, jednací s uveřejněním, jednací bez uveřejnění, zjednodušené podlimitní, soutěžní dialog, inovační partnerství, koncesní a řízení ve zjednodušeném režimu.",
+      "Jen otevřené a užší řízení.",
+      "Jen otevřené řízení a přímé zadání.",
+      "Jen koncesní řízení a soutěž o návrh."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 3 zákona č. 134/2016 Sb."
+  },
+  "E6": {
+    "q": "Pro které podlimitní zakázky lze podle § 52 písm. a) použít zjednodušené podlimitní řízení?",
+    "options": [
+      "Pro podlimitní dodávky a služby. U podlimitních stavebních prací navíc platí strop 50 mil. Kč bez DPH.",
+      "Pro každou podlimitní stavební zakázku bez další hranice.",
+      "Výhradně pro stavební práce malého rozsahu.",
+      "Pro libovolnou nadlimitní zakázku."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 52 písm. a) zákona č. 134/2016 Sb."
   },
   "E7": {
+    "q": "Kdy je související projektování součástí veřejné zakázky na stavební práce?",
     "options": [
-      "poskytnutí souvisejících projektových činností, pokud jsou zadávány společně se stavebními pracemi",
-      "samostatné projektování bez souvislosti se zadávanými stavebními pracemi",
-      "výhradně dodávka movitého kancelářského vybavení",
-      "pouze provedení administrativních služeb bez vazby na stavbu"
+      "Když se zadává společně se stavebními pracemi, s nimiž souvisí.",
+      "Kdykoli je projektant autorizovaný.",
+      "Pokaždé, když se objedná projekt samostatně.",
+      "Pouze pokud se projekt vyhotoví po dokončení stavby."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 14 odst. 3 písm. c) zákona č. 134/2016 Sb."
   },
   "E8": {
+    "q": "Co je stavbou pro účely zákona o zadávání veřejných zakázek?",
     "options": [
-      "výsledek stavebních nebo montážních prací vytvářející jednotný celek, který je sám o sobě dostatečný k plnění hospodářské nebo technické funkce",
-      "každý samostatný stavební výrobek bez ohledu na funkci",
-      "výhradně budova s číslem popisným",
-      "pouze výsledek demolice, který neplní žádnou technickou funkci"
+      "Jednotný výsledek stavebních nebo montážních prací, který sám plní hospodářskou nebo technickou funkci.",
+      "Každý samostatný výrobek použitý při výstavbě.",
+      "Pouze budova s číslem popisným.",
+      "Libovolná část prací bez samostatné funkce."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 14 odst. 4 zákona č. 134/2016 Sb."
   },
   "E9": {
     "options": [

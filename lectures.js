@@ -6418,7 +6418,7 @@ const lectureData = [
     "subtitle": "Od předmětu plnění k volbě zákonného postupu",
     "minutes": 25,
     "topic": "E",
-    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonu č. 134/2016 Sb. (https://e-sbirka.gov.cz/sb/2016/134) a vyhlášce č. 169/2016 Sb. (https://www.zakonyprolidi.cz/cs/2016-169).",
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026; zákon č. 134/2016 Sb., stav ověřen k 9. 12. 2026.",
     "blocks": [
       {
         "title": "Dvě různá třídění veřejných zakázek",
@@ -6426,7 +6426,7 @@ const lectureData = [
         "paragraphs": [
           "Podle předmětu rozlišujeme dodávky, služby, stavební práce a koncese na služby či stavební práce. Dodávkou může být nákup vybavení, službou samostatná projektová činnost a stavebními pracemi realizace objektu. Pokud se projektování zadává společně se souvisejícími stavebními pracemi, zákon je zahrnuje do zakázky na stavební práce. To je princip často označovaný jako Design & Build.",
           "Pro účely ZZVZ je stavbou funkční výsledek stavebních či montážních prací, který jako celek může plnit hospodářskou nebo technickou funkci. Definice je účelová: při zadávání je třeba uvažovat o funkčním výsledku, nikoli pouze o jednotlivých položkách rozpočtu.",
-          "Druhým tříděním je předpokládaná hodnota: zakázka malého rozsahu, podlimitní nebo nadlimitní. Zakázka na stavební práce může patřit do kteréhokoli z těchto režimů. Předmět tedy není synonymem finančního režimu."
+          "Podle předpokládané hodnoty se rozlišují zakázky malého rozsahu, podlimitní a nadlimitní. Zakázka na stavební práce může patřit do kteréhokoli režimu. Podlimitní hodnota je nad hranicí malého rozsahu a pod příslušným nadlimitním prahem."
         ],
         "example": "Obec objednává samostatný projekt rekonstrukce budovy, později zadává samotné stavební práce. První zakázka je typicky služba, druhá stavební práce. Pokud by zadala zpracování projektu společně s realizací, šlo by o zakázku na stavební práce se související projektovou činností. Správný finanční režim se určí zvlášť.",
         "key": "Předmět = co se zadává. Předpokládaná hodnota = finanční režim.",
@@ -6446,17 +6446,19 @@ const lectureData = [
           "correct": 0,
           "why": "§ 14 rozlišuje samostatné služby a související projektové činnosti zadávané se stavebními pracemi."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 134/2016 Sb., § 2 odst. 2, § 14 odst. 1–4 a § 25–27."
+        ]
       },
       {
         "title": "Předpokládaná hodnota a malé zakázky",
         "intro": "Finanční limity se posuzují bez DPH. Hranice není nabídková cena konkrétního dodavatele, ale předpokládaná hodnota stanovená zadavatelem.",
         "paragraphs": [
-          "Podle § 27 jsou limity zakázky malého rozsahu (VZMR) 3 miliony Kč u dodávek a služeb a 9 milionů Kč u stavebních prací, včetně hraniční hodnoty. Tyto částky platí podle podkladu od novely účinné 3. 4. 2025. Starší hodnoty 2 a 6 milionů si s nimi nepleť.",
-          "Předpokládaná hodnota podle § 16 nezahrnuje DPH. Zohledňuje předpokládanou úplatu za plnění a související části podle zákonných pravidel. Nelze účelově rozdělit jeden funkční celek na části, aby se obešel přísnější režim.",
-          "VZMR nemusí zadavatel podle § 31 zadat v zadávacím řízení, ale musí dodržet zákonné zásady podle § 6 odst. 1 až 3; případně i interní nebo dotační pravidla. Nadlimitní hranice se liší podle druhu zakázky a zadavatele a aktualizují se zvláštním předpisem."
+          "Podle § 27 je horní limit zakázky malého rozsahu 3 miliony Kč u dodávek a služeb a 9 milionů Kč u stavebních prací. Obě částky jsou bez DPH a zahrnují hodnotu přesně na hranici.",
+          "Předpokládaná hodnota podle § 16 vychází z předpokládané úplaty bez DPH. U zakázky rozdělené na části se podle § 18 vychází ze součtu a sleduje se zejména souvislost věcná a časová, zda jde o jeden funkční celek. Zákon stanoví i podmínky výjimky pro některé části.",
+          "Zakázku malého rozsahu zadavatel podle § 31 nemusí zadat v zadávacím řízení. Při zadávání i tak dodržuje zásady podle § 6 odst. 1 až 3. Podmínky financování mohou přidat vlastní požadavky. Nadlimitní prahy vycházejí ze zvláštních předpisů."
         ],
-        "example": "Předpokládaná hodnota stavebních prací je 8,5 mil. Kč bez DPH. Při sazbě DPH 21 % činí cena s daní 10,285 mil. Kč. Pro limit VZMR je rozhodných 8,5 mil. Kč. Pokud je to celé relevantní plnění a nejsou dány další důvody pro jiný postup, spadá pod hranici 9 mil. Kč.",
+        "example": "U modelových stavebních prací s předpokládanou hodnotou 8,5 mil. Kč bez DPH by při zadané modelové sazbě 21 % cena s daní byla 10,285 mil. Kč. Pro hranici malého rozsahu se porovnává 8,5 mil. Kč s 9 mil. Kč. Příklad předpokládá, že 8,5 mil. zahrnuje celé rozhodné plnění.",
         "key": "3 mil. dodávky/služby, 9 mil. stavební práce; vždy bez DPH.",
         "ids": [
           "E3",
@@ -6491,15 +6493,17 @@ const lectureData = [
               "9 000 000 Kč"
             ]
           ],
-          "caption": "Limity podle § 27 ZZVZ, odpovídající podkladu ČKAIT V4."
+          "caption": "Limity zakázek malého rozsahu podle § 27 ZZVZ, znění ověřeno k 9. 12. 2026."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 134/2016 Sb., § 6 odst. 1–3, § 16, § 18, § 25, § 27 a § 31."
+        ]
       },
       {
         "title": "Volba zadávacího řízení",
         "intro": "Finanční režim pomáhá určit, které postupy jsou možné. Ne každý typ řízení lze použít libovolně.",
         "paragraphs": [
-          "§ 3 vyjmenovává devět druhů řízení: otevřené, užší, jednací s uveřejněním, jednací bez uveřejnění, zjednodušené podlimitní, soutěžní dialog, inovační partnerství, koncesní a řízení ve zjednodušeném režimu. Každé má vlastní pravidla a podmínky použití.",
+          "Zákon v § 3 uvádí devět druhů zadávacích řízení. Patří mezi ně otevřené a užší řízení, obě jednací řízení, zjednodušené podlimitní řízení, soutěžní dialog, inovační partnerství, koncesní řízení a řízení ve zjednodušeném režimu.",
           "V otevřeném řízení mohou dodavatelé podat nabídky na základě uveřejněného oznámení. Užší řízení nejprve pracuje se žádostmi o účast a kvalifikací; nabídku podávají vyzvaní účastníci. Jednací řízení bez uveřejnění je výjimečný režim, nikoli obecná cesta k přímé volbě firmy.",
           "Podle § 52 písm. a) lze zjednodušené podlimitní řízení použít pro podlimitní dodávky a služby a podlimitní stavební práce s předpokládanou hodnotou nejvýše 50 mil. Kč. Částka 50 mil. není obecný nadlimitní práh pro všechny stavební zakázky."
         ],
@@ -6519,115 +6523,118 @@ const lectureData = [
           "correct": 0,
           "why": "Podlimitní stavební práce musí splnit i zvláštní hranici 50 mil. Kč."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 134/2016 Sb., § 3, § 52 písm. a), § 56, § 58 a § 63–66."
+        ]
       }
     ],
     "exam": [
       {
         "id": "E1",
-        "q": "Podle předmětu se veřejné zakázky dělí na…",
+        "q": "Jak se veřejné zakázky dělí podle předmětu plnění?",
         "a": [
-          "veřejné zakázky na dodávky, veřejné zakázky na služby, veřejné zakázky na stavební práce, koncese na služby a koncese na stavební práce",
-          "zakázky nadlimitní, podlimitní a malého rozsahu",
-          "zakázky otevřené, užší a zjednodušené",
-          "zakázky státní, krajské a obecní"
+          "Na dodávky, služby, stavební práce, koncese na služby a koncese na stavební práce.",
+          "Na nadlimitní, podlimitní a malého rozsahu.",
+          "Na otevřené, užší a zjednodušené.",
+          "Na státní, krajské a obecní."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Předmět zakázky rozlišuje dodávky, služby, práce a koncese. Právní opora: § 2 odst. 2 zákona o zadávání veřejných zakázek."
+        "why": "Třídění podle předmětu popisuje, co se zadává. Finanční režim nebo druh řízení jsou samostatné otázky."
       },
       {
         "id": "E2",
-        "q": "Podle výše předpokládané hodnoty se veřejné zakázky rozlišují na…",
+        "q": "Jaké skupiny se rozlišují podle výše předpokládané hodnoty?",
         "a": [
-          "nadlimitní veřejné zakázky, podlimitní veřejné zakázky a veřejné zakázky malého rozsahu",
-          "zakázky na dodávky, služby a stavební práce",
-          "zakázky krátkodobé, střednědobé a dlouhodobé",
-          "zakázky otevřené a uzavřené"
+          "Nadlimitní zakázky, podlimitní zakázky a zakázky malého rozsahu.",
+          "Dodávky, služby a stavební práce.",
+          "Krátkodobé, střednědobé a dlouhodobé zakázky.",
+          "Otevřené a užší řízení."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Finanční režimy jsou nadlimitní, podlimitní a malého rozsahu. Právní opora: § 25, § 26 a § 27 zákona o zadávání veřejných zakázek."
+        "why": "Podlimitní zakázka překračuje hodnotu podle § 27 a současně nedosahuje příslušného nadlimitního prahu podle § 25."
       },
       {
         "id": "E7",
-        "q": "Veřejnou zakázkou na stavební práce je též veřejná zakázka, jejímž předmětem je…",
+        "q": "Kdy je související projektování součástí veřejné zakázky na stavební práce?",
         "a": [
-          "poskytnutí souvisejících projektových činností, pokud jsou zadávány společně se stavebními pracemi",
-          "samostatné projektování bez souvislosti se zadávanými stavebními pracemi",
-          "výhradně dodávka movitého kancelářského vybavení",
-          "pouze provedení administrativních služeb bez vazby na stavbu"
+          "Když se zadává společně se stavebními pracemi, s nimiž souvisí.",
+          "Kdykoli je projektant autorizovaný.",
+          "Pokaždé, když se objedná projekt samostatně.",
+          "Pouze pokud se projekt vyhotoví po dokončení stavby."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Související projektování zadávané společně s pracemi patří do stavební zakázky. Právní opora: § 14 odst. 3 písm. c) zákona o zadávání veřejných zakázek."
+        "why": "Samostatná projektová zakázka se posuzuje podle svého předmětu. Zde jde o související projektování zadávané spolu s pracemi."
       },
       {
         "id": "E8",
-        "q": "Stavbou se pro účely zákona č. 134/2016 Sb., o zadávání veřejných zakázek, rozumí…",
+        "q": "Co je stavbou pro účely zákona o zadávání veřejných zakázek?",
         "a": [
-          "výsledek stavebních nebo montážních prací vytvářející jednotný celek, který je sám o sobě dostatečný k plnění hospodářské nebo technické funkce",
-          "každý samostatný stavební výrobek bez ohledu na funkci",
-          "výhradně budova s číslem popisným",
-          "pouze výsledek demolice, který neplní žádnou technickou funkci"
+          "Jednotný výsledek stavebních nebo montážních prací, který sám plní hospodářskou nebo technickou funkci.",
+          "Každý samostatný výrobek použitý při výstavbě.",
+          "Pouze budova s číslem popisným.",
+          "Libovolná část prací bez samostatné funkce."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Definice stavby v ZZVZ vychází z funkčního výsledku prací. Právní opora: § 14 odst. 4 zákona o zadávání veřejných zakázek."
+        "why": "Rozhodující je funkční výsledek prací. Jednotlivá rozpočtová položka sama o sobě tuto podmínku nesplňuje."
       },
       {
         "id": "E3",
-        "q": "Jaké jsou nejvyšší předpokládané hodnoty zakázky malého rozsahu podle podkladu ČKAIT (bez DPH)?",
+        "q": "Jaké jsou horní hranice předpokládané hodnoty veřejné zakázky malého rozsahu?",
         "a": [
-          "Dodávky a služby: 3 mil. Kč; stavební práce: 9 mil. Kč.",
-          "Dodávky a služby: 2 mil. Kč; stavební práce: 6 mil. Kč.",
-          "Dodávky a služby: 5 mil. Kč; stavební práce: 20 mil. Kč.",
-          "10 mil. Kč u všech druhů zakázek."
+          "3 mil. Kč pro dodávky a služby, 9 mil. Kč pro stavební práce. Obě hranice platí včetně a bez DPH.",
+          "2 mil. Kč pro dodávky a služby, 6 mil. Kč pro stavební práce.",
+          "3 mil. Kč pro všechny zakázky bez ohledu na předmět.",
+          "9 mil. Kč pro dodávky a služby, 3 mil. Kč pro stavební práce."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Limit je 3 mil. u služeb a dodávek a 9 mil. u stavebních prací, včetně. Právní opora: § 27 písm. a) a b) zákona o zadávání veřejných zakázek."
+        "why": "Podle § 27 se započítává i hodnota přesně na hranici. Částky se posuzují bez DPH podle § 16 odst. 1."
       },
       {
         "id": "E4",
-        "q": "Předpokládaná hodnota veřejné zakázky:",
+        "q": "Jak se při stanovení předpokládané hodnoty veřejné zakázky zachází s DPH?",
         "a": [
-          "nezahrnuje DPH",
-          "vždy zahrnuje DPH",
-          "zahrnuje pouze DPH",
-          "stanoví se výhradně z ceny první faktury včetně DPH"
+          "DPH se do předpokládané hodnoty nezahrnuje.",
+          "DPH se započte vždy.",
+          "DPH se započte jen u stavebních prací.",
+          "Rozhoduje první faktura včetně DPH."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Předpokládaná hodnota se stanoví bez DPH. Právní opora: § 16 odst. 1 zákona o zadávání veřejných zakázek."
+        "why": "Předpokládanou hodnotou je předpokládaná výše úplaty za plnění, vyjádřená v penězích bez DPH."
       },
       {
         "id": "E5",
-        "q": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek, upravuje tyto druhy zadávacích řízení:",
+        "q": "Který výčet obsahuje všechny druhy zadávacích řízení podle § 3?",
         "a": [
-          "otevřené řízení, užší řízení, jednací řízení s uveřejněním, jednací řízení bez uveřejnění, zjednodušené podlimitní řízení, řízení se soutěžním dialogem, řízení o inovačním partnerství, koncesní řízení a řízení pro zadání veřejné zakázky ve zjednodušeném režimu",
-          "pouze otevřené a užší řízení",
-          "pouze otevřené řízení a přímé zadání",
-          "pouze koncesní řízení a soutěž o návrh"
+          "Otevřené, užší, jednací s uveřejněním, jednací bez uveřejnění, zjednodušené podlimitní, soutěžní dialog, inovační partnerství, koncesní a řízení ve zjednodušeném režimu.",
+          "Jen otevřené a užší řízení.",
+          "Jen otevřené řízení a přímé zadání.",
+          "Jen koncesní řízení a soutěž o návrh."
         ],
         "correct": 0,
         "block": 2,
-        "why": "§ 3 vyjmenovává devět druhů zadávacích řízení. Právní opora: § 3 zákona o zadávání veřejných zakázek."
+        "why": "§ 3 uvádí devět druhů. Podmínky použití stanoví další ustanovení zákona."
       },
       {
         "id": "E6",
-        "q": "U kterých podlimitních veřejných zakázek může zadavatel podle podkladu použít zjednodušené podlimitní řízení?",
+        "q": "Pro které podlimitní zakázky lze podle § 52 písm. a) použít zjednodušené podlimitní řízení?",
         "a": [
-          "U dodávek a služeb a u stavebních prací do 50 mil. Kč včetně.",
-          "U všech stavebních prací do 100 mil. Kč včetně bez dalších omezení.",
-          "Výhradně u stavebních prací malého rozsahu.",
-          "U všech nadlimitních zakázek bez omezení."
+          "Pro podlimitní dodávky a služby. U podlimitních stavebních prací navíc platí strop 50 mil. Kč bez DPH.",
+          "Pro každou podlimitní stavební zakázku bez další hranice.",
+          "Výhradně pro stavební práce malého rozsahu.",
+          "Pro libovolnou nadlimitní zakázku."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Zjednodušené podlimitní řízení má u stavebních prací strop 50 mil. Kč. Právní opora: § 52 písm. a) zákona o zadávání veřejných zakázek."
+        "why": "Hranice 50 mil. Kč včetně se přidává u stavebních prací. Zakázka zároveň musí patřit do podlimitního režimu."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "E2",

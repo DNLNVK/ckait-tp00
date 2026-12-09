@@ -44,13 +44,17 @@ console.log('PASS: all 44 D assessment keys and adapted prompts; standalone flas
 
 const allLectures=vm.runInNewContext(read('lectures.js')+';lectureData');
 const d5Index=allLectures.findIndex(x=>x.code==='D5');
-const learningContext={lectureData:allLectures,profile:{masteredLectures:[d5Index,d5Index+1]}};
+const followingChapter=allLectures[d5Index+1];
+const followingRevision={[followingChapter.code]:followingChapter.masteryRevision||0};
+const learningContext={lectureData:allLectures,profile:{
+ masteredLectures:[d5Index,d5Index+1],lectureVersions:{...followingRevision}
+}};
 vm.createContext(learningContext);
 vm.runInContext(read('learning.js')+';globalThis.learningApi={mastered,chapterUnlocked}',learningContext);
 assert.ok(!learningContext.learningApi.mastered().includes(d5Index),'old D5 completion does not cover new D44');
 assert.ok(learningContext.learningApi.mastered().includes(d5Index+1),'other completed chapters remain completed');
 assert.ok(learningContext.learningApi.chapterUnlocked(d5Index+1),'later learning remains accessible');
-learningContext.profile.lectureVersions={D5:allLectures[d5Index].masteryRevision};
+learningContext.profile.lectureVersions.D5=allLectures[d5Index].masteryRevision;
 assert.ok(learningContext.learningApi.mastered().includes(d5Index),'completing current D5 restores mastery');
 learningContext.profile={masteredLectures:[]};
 assert.equal(learningContext.learningApi.chapterUnlocked(1),false,'new users still need to complete the first chapter');

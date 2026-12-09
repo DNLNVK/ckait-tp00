@@ -4887,36 +4887,172 @@
       "contentSha256": "ded3568b8f41b0e071efd86b73f3e6e020d5d0207e9bb83d084f0758b42cb536"
     },
     "E1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek",
+        "locator": "ČKAIT, pozemní stavby, str. 26, E1; § 2 odst. 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu pro dané datum. Třídění podle předmětu popisuje, co se zadává. Finanční režim nebo druh řízení jsou samostatné otázky. Text zákona: https://www.zakonyprolidi.cz/cs/2016-134"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek",
+        "locator": "§ 2 odst. 2",
+        "source": "https://e-sbirka.gov.cz/sb/2016/134?odkazId=114042403&zalozka=text",
+        "version": "Samostatný druhý průchod nad zněním k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Třídění podle předmětu popisuje, co se zadává. Finanční režim nebo druh řízení jsou samostatné otázky."
+      },
+      "contentSha256": "4db7ed29b559a1aa31a8e785ccb812f9236d24ea87f778404430afa89927fde3"
     },
     "E2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek",
+        "locator": "ČKAIT, pozemní stavby, str. 26, E2; § 25–27",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu pro dané datum. Podlimitní zakázka překračuje hodnotu podle § 27 a současně nedosahuje příslušného nadlimitního prahu podle § 25. Text zákona: https://www.zakonyprolidi.cz/cs/2016-134"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek",
+        "locator": "§ 25–27",
+        "source": "https://e-sbirka.gov.cz/sb/2016/134?odkazId=196470609&zalozka=text",
+        "version": "Samostatný druhý průchod nad zněním k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Podlimitní zakázka překračuje hodnotu podle § 27 a současně nedosahuje příslušného nadlimitního prahu podle § 25."
+      },
+      "contentSha256": "101e0c19320ae36787b5b6ceab50eaeb2ab17f0d31044815639273eded9fc879"
     },
     "E3": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek",
+        "locator": "ČKAIT, pozemní stavby, str. 26, E3; § 27 písm. a) a b)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu pro dané datum. Podle § 27 se započítává i hodnota přesně na hranici. Částky se posuzují bez DPH podle § 16 odst. 1. Text zákona: https://www.zakonyprolidi.cz/cs/2016-134"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek",
+        "locator": "§ 27 písm. a) a b)",
+        "source": "https://e-sbirka.gov.cz/sb/2016/134?odkazId=196470609&zalozka=text",
+        "version": "Samostatný druhý průchod nad zněním k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Podle § 27 se započítává i hodnota přesně na hranici. Částky se posuzují bez DPH podle § 16 odst. 1."
+      },
+      "contentSha256": "b718a0ab6df392f5ca5fdf599754dcfeba5c44aa713a59bb2de5f34993b9d0da"
     },
     "E4": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek",
+        "locator": "ČKAIT, pozemní stavby, str. 26, E4; § 16 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu pro dané datum. Předpokládanou hodnotou je předpokládaná výše úplaty za plnění, vyjádřená v penězích bez DPH. Text zákona: https://www.zakonyprolidi.cz/cs/2016-134"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek",
+        "locator": "§ 16 odst. 1",
+        "source": "https://e-sbirka.gov.cz/sb/2016/134?odkazId=114042403&zalozka=text",
+        "version": "Samostatný druhý průchod nad zněním k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Předpokládanou hodnotou je předpokládaná výše úplaty za plnění, vyjádřená v penězích bez DPH."
+      },
+      "contentSha256": "dfdc05355590f681ea3721e4a8b69cfdc629d626ba395916fdcc171b2842480c"
     },
     "E5": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek",
+        "locator": "ČKAIT, pozemní stavby, str. 26, E5; § 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu pro dané datum. § 3 uvádí devět druhů. Podmínky použití stanoví další ustanovení zákona. Text zákona: https://www.zakonyprolidi.cz/cs/2016-134"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek",
+        "locator": "§ 3",
+        "source": "https://e-sbirka.gov.cz/sb/2016/134?odkazId=114042403&zalozka=text",
+        "version": "Samostatný druhý průchod nad zněním k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. § 3 uvádí devět druhů. Podmínky použití stanoví další ustanovení zákona."
+      },
+      "contentSha256": "e50aa7071b794e697ec2081a68bf1e8155a7f77ba211fb736a53ba60dc09d950"
     },
     "E6": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek",
+        "locator": "ČKAIT, pozemní stavby, str. 26, E6; § 52 písm. a)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu pro dané datum. Hranice 50 mil. Kč včetně se přidává u stavebních prací. Zakázka zároveň musí patřit do podlimitního režimu. Text zákona: https://www.zakonyprolidi.cz/cs/2016-134"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek",
+        "locator": "§ 52 písm. a)",
+        "source": "https://e-sbirka.gov.cz/sb/2016/134?odkazId=31650311&predmetneDatum=2021-12-31&zalozka=text",
+        "version": "Samostatný druhý průchod nad zněním k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Hranice 50 mil. Kč včetně se přidává u stavebních prací. Zakázka zároveň musí patřit do podlimitního režimu."
+      },
+      "contentSha256": "805bfe7e51bc1936ce52c09b0a08e48d496017d15d6966cf18966a988b336974"
     },
     "E7": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek",
+        "locator": "ČKAIT, pozemní stavby, str. 26, E7; § 14 odst. 3 písm. c)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu pro dané datum. Samostatná projektová zakázka se posuzuje podle svého předmětu. Zde jde o související projektování zadávané spolu s pracemi. Text zákona: https://www.zakonyprolidi.cz/cs/2016-134"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek",
+        "locator": "§ 14 odst. 3 písm. c)",
+        "source": "https://e-sbirka.gov.cz/sb/2016/134?odkazId=40005001",
+        "version": "Samostatný druhý průchod nad zněním k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Samostatná projektová zakázka se posuzuje podle svého předmětu. Zde jde o související projektování zadávané spolu s pracemi."
+      },
+      "contentSha256": "07fc5391dee416a85387316256fc1bcf93afccbd2502b7f24917c50105ec092f"
     },
     "E8": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek",
+        "locator": "ČKAIT, pozemní stavby, str. 26, E8; § 14 odst. 4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu pro dané datum. Rozhodující je funkční výsledek prací. Jednotlivá rozpočtová položka sama o sobě tuto podmínku nesplňuje. Text zákona: https://www.zakonyprolidi.cz/cs/2016-134"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek",
+        "locator": "§ 14 odst. 4",
+        "source": "https://e-sbirka.gov.cz/sb/2016/134?odkazId=40005001",
+        "version": "Samostatný druhý průchod nad zněním k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Rozhodující je funkční výsledek prací. Jednotlivá rozpočtová položka sama o sobě tuto podmínku nesplňuje."
+      },
+      "contentSha256": "c363f574e290648bc57cf43194c4051e8eb8227f871c781b2babe3dd1db462d8"
     },
     "E9": {
       "pass1": null,
@@ -7232,8 +7368,25 @@
       "contentSha256": "a349aaa1f3b6868dfde8532555bd390093d8fc1ab514bef75a976da6aaee72be"
     },
     "E1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek",
+        "locator": "§ 2, 3, 6, 14, 16, 18, 25–27, 31, 52, 56, 58 a 63–66",
+        "source": "https://www.zakonyprolidi.cz/cs/2016-134",
+        "version": "Právní stav k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Porovnány tři bloky, osm otázek a příklady s právním textem a podkladem ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb., o zadávání veřejných zakázek",
+        "locator": "§ 2, 3, 6, 14, 16, 18, 25–27, 31, 52, 56, 58 a 63–66",
+        "source": "https://e-sbirka.gov.cz/sb/2016/134",
+        "version": "Druhý průchod nad zněním k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno rozlišení předmětu, finančního režimu a druhu řízení. Přepočten příklad 8,5 × 1,21 a ověřeny hraniční hodnoty 3, 9 a 50 mil. Kč. Přehled limitů MMR: https://portal-vz.cz/info-forum-vzdelavani/aktuality/nadlimitni-verejne-zakazky-v-letech-2026-a-2027/"
+      },
+      "contentSha256": "0a15bf4697c1c8fd351e2e9abcee66a92700183083231e41438c1140a3971e52"
     },
     "E2": {
       "pass1": null,

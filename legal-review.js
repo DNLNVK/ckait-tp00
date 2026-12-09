@@ -1138,6 +1138,26 @@ const legalReviewNotes = {
     "exam": "je stanovena v části 10 přílohy č. 8 vyhlášky o požadavcích na výstavbu",
     "law": "Podle druhu zdroje a propustnosti prostředí v části 10 přílohy č. 8.",
     "note": "Pro žumpu stanoví tabulka 12 m v málo propustném a 30 m v propustném prostředí. Stejné tabulky se použijí i při umisťování zdroje vůči studni. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "E3": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2025-04-03",
+    "reference": "§ 27 písm. a) a b) zákona č. 134/2016 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2016/134?odkazId=196470609&zalozka=text",
+    "exam": "v případě veřejné zakázky na dodávky nebo veřejné zakázky na služby nižší nebo rovna částce 3 mil. Kč, v případě veřejné zakázky na stavební práce nižší nebo rovna částce 9 mil. Kč",
+    "law": "3 mil. Kč pro dodávky a služby, 9 mil. Kč pro stavební práce. Obě hranice platí včetně a bez DPH.",
+    "note": "Právní stav byl ověřen k 9. 12. 2026. Podle § 27 se započítává i hodnota přesně na hranici. Částky se posuzují bez DPH podle § 16 odst. 1."
+  },
+  "E6": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2025-04-03",
+    "reference": "§ 52 písm. a) zákona č. 134/2016 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2016/134?odkazId=31650311&predmetneDatum=2021-12-31&zalozka=text",
+    "exam": "podlimitní veřejné zakázky na dodávky nebo na služby, nebo podlimitní veřejné zakázky na stavební práce, jejíž předpokládaná hodnota je nižší nebo rovna částce 50 mil. Kč",
+    "law": "Pro podlimitní dodávky a služby. U podlimitních stavebních prací navíc platí strop 50 mil. Kč bez DPH.",
+    "note": "Právní stav byl ověřen k 9. 12. 2026. Hranice 50 mil. Kč včetně se přidává u stavebních prací. Zakázka zároveň musí patřit do podlimitního režimu."
   }
 };
 const legalEdition='2026-11-25';
