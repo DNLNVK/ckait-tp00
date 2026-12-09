@@ -152,14 +152,6 @@ const flashcardOverrides = {
     null,
     "Ano, podle uvedeného studijního podkladu musí být šíření požáru na sousední stavby omezeno."
   ],
-  "B26": [
-    "Jaké požadavky platí pro zabudovaná technická zařízení způsobující hluk a vibrace?",
-    null
-  ],
-  "B27": [
-    "Co musí návrh venkovního osvětlení neveřejných komunikací, pracovišť, sportovišť a reklam nad 8 m² zajistit?",
-    null
-  ],
   "B28": [
     "Jak musí být chráněna kanalizace při hrozbě zpětného vzdutí?",
     null
@@ -178,14 +170,6 @@ const flashcardOverrides = {
   ],
   "B35": [
     "Jaká vedení a zařízení nesmějí být umístěna ve výtahové, větrací nebo shozové šachtě?",
-    null
-  ],
-  "B36": [
-    "Kde musí být zajištěna protiskluzová úprava a podle čeho?",
-    null
-  ],
-  "B37": [
-    "Jaká opatření musí být navržena pro bezpečnou údržbu stavby ve výškách?",
     null
   ],
   "B40": [

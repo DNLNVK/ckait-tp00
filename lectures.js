@@ -3397,7 +3397,7 @@ const lectureData = [
     "subtitle": "Založení, světlo, hluk, výšky a bezpečná údržba",
     "minutes": 30,
     "topic": "B",
-    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k vyhlášce č. 146/2024 Sb., ve znění od 1. 7. 2026 (https://e-sbirka.gov.cz/sb/2024/146), a stavebnímu zákonu.",
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026; zákon č. 283/2021 Sb. ve znění od 1. 12. 2026 a vyhláška č. 146/2024 Sb. ve znění od 1. 7. do 31. 12. 2026.",
     "blocks": [
       {
         "title": "Základové poměry a bezpečnost výkopu",
@@ -3493,14 +3493,15 @@ const lectureData = [
       },
       {
         "title": "Hluk, vibrace, pochozí plochy a údržba",
-        "intro": "Bezpečná a komfortní stavba musí dobře fungovat i po uvedení do provozu.",
+        "intro": "Stavba má umožnit bezpečné používání a údržbu. Tento blok používá znění vyhlášky č. 146/2024 Sb. od 1. 7. do 31. 12. 2026.",
         "paragraphs": [
-          "Hluk se šíří vzduchem i konstrukcemi. Vibrace strojního zařízení se mohou přenášet přes kotevní prvky a potrubí do konstrukce budovy; následně může konstrukce vyzařovat zvuk v jiné místnosti. Proto se řeší umístění, pružné uložení a napojení zařízení jako celek.",
-          "Venkovní osvětlení má plnit svůj účel bez nadměrného působení na okolí. § 24 řeší vyjmenované komunikace, venkovní pracoviště a sportoviště, reklamní zařízení nad 8 m² i osvětlení fasád. Přímé oslňování sousedů nebo zbytečné svícení mimo potřebnou plochu je příklad nežádoucího účinku.",
-          "Protiskluznost pochozích povrchů posuzuje příloha 5 podle konkrétního využití. U venkovních ploch je důležitý odvod vody, údržba a trvanlivost úpravy. Projekt musí počítat s bezpečnou údržbou ve výškách; přístup a prostředky zajištění se navrhují podle rizika a odborného posouzení."
+          "Podle § 21 odst. 2 se u zabudovaných technických zařízení a rozvodů v budově s obytnými místnostmi nebo ve stavbě pro sociální služby omezuje přenos hluku a vibrací do stavební konstrukce. Zvláštní pozornost patří chráněnému vnitřnímu prostoru. Odstavec 1 odkazuje na hygienické limity z jiných předpisů.",
+          "§ 24 požaduje omezit nežádoucí účinky venkovního osvětlení u vyjmenovaných neveřejných účelových komunikací, venkovních pracovišť, venkovních sportovišť a reklamních zařízení s celkovou plochou nad 8 m². Pravidlo se obdobně použije na osvětlení fasád.",
+          "Podlahy a pochozí plochy vyžadují protiskluzovou úpravu podle § 35 a přílohy č. 5. Při návrhu se zohledňuje trvanlivost nebo možnost obnovy. U venkovních pochozích ploch, schodů a šikmých ramp se musí zabránit zadržování vody a umožnit celoroční provoz i údržbu.",
+          "§ 36 řeší bezpečnou údržbu ve výškách. Stavebně technická opatření potřebná pro bezpečné provádění prací se navrhují a provádějí jako součást řešení stavby."
         ],
-        "example": "Ventilátor v technické místnosti sousedící s obytnou částí je uložený bez vhodného oddělení od konstrukce. Zvuk může být rušivý i při zavřených dveřích, protože se vibrace přenášejí stropem. Řešením může být vhodně navržené pružné uložení a oddělení rozvodů, s následným ověřením požadavků.",
-        "key": "Hluk a vibrace řeš u zdroje i po přenosové cestě. Bezpečnost údržby patří do projektu.",
+        "example": "V modelové budově s obytnými místnostmi přenáší zabudovaný ventilátor vibrace do stropu. Úprava dveří technické místnosti sama tuto cestu přenosu neřeší. Posouzení proto zahrne umístění a napojení zařízení i jeho rozvody.",
+        "key": "Při návrhu počítej s přenosem vibrací konstrukcí, účinky venkovního světla, protiskluzností i bezpečnou údržbou.",
         "ids": [
           "B26",
           "B27",
@@ -3517,7 +3518,9 @@ const lectureData = [
           "correct": 0,
           "why": "Konstrukční přenos je jiná cesta než přenos zvuku vzduchem."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Vyhláška č. 146/2024 Sb., § 21 odst. 1 a 2, § 24, 35, 36 a příloha č. 5. Znění od 1. 7. do 31. 12. 2026. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+        ]
       },
       {
         "title": "Větrání místnosti a její objem",
@@ -3657,55 +3660,55 @@ const lectureData = [
       },
       {
         "id": "B26",
-        "q": "Zabudované technické zařízení a jeho rozvody působící hluk a vibrace musí být…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Co má návrh zabudovaného zařízení a jeho rozvodů zajistit v budově s obytnými místnostmi nebo ve stavbě pro sociální služby?",
         "a": [
-          "v budově s obytnými místnostmi a ve stavbě pro sociální služby navrženo a provedeno tak, aby byl omezen přenos hluku a vibrací do stavební konstrukce, zejména do chráněného vnitřního prostoru stavby",
-          "navrženy tak, aby se vibrace neomezeně přenášely do konstrukce",
-          "posouzeny pouze podle hlučnosti ve venkovním prostoru",
-          "navrženy bez požadavků na omezení přenosu vibrací do chráněných prostor"
+          "Omezit přenos hluku a vibrací do stavební konstrukce, zejména do chráněného vnitřního prostoru.",
+          "Omezit pouze hluk šířený ven z budovy.",
+          "Omezit přenos vibrací ze zařízení, avšak jeho rozvody lze z posouzení vynechat.",
+          "Stačí omezit provoz na denní dobu."
         ],
         "correct": 0,
         "block": 3,
-        "why": "Omezuje se přenos hluku a vibrací do konstrukce a chráněných prostor. Právní opora: § 21 odst. 2 PV."
+        "why": "Ustanovení se týká zařízení i rozvodů. Hluk a vibrace se mohou přenášet také stavební konstrukcí."
       },
       {
         "id": "B27",
-        "q": "Stavba neveřejné účelové komunikace, venkovního pracoviště, venkovního sportoviště a reklamního zařízení o celkové ploše větší než 8 m2 se navrhují a provádí tak…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Jaký cíl má návrh venkovního osvětlení u staveb vyjmenovaných v § 24 a obdobně u osvětlení fasád?",
         "a": [
-          "aby bylo zajištěno omezení nežádoucích účinků venkovního osvětlení. Pro osvětlení fasády staveb to platí obdobně",
-          "aby bylo venkovní osvětlení co nejintenzivnější bez ohledu na okolí",
-          "aby světlo směřovalo výhradně nad horizont",
-          "aby bylo osvětlení posuzováno pouze podle spotřeby elektřiny"
+          "Omezit nežádoucí účinky venkovního osvětlení.",
+          "Úplně zakázat venkovní osvětlení.",
+          "Omezit účinky osvětlení pouze u reklamní plochy přesně 8 m².",
+          "Posuzovat výhradně vnitřní osvětlení budov."
         ],
         "correct": 0,
         "block": 3,
-        "why": "Venkovní osvětlení má omezovat nežádoucí dopady v rozsahu § 24. Právní opora: § 24 PV."
+        "why": "Ustanovení zahrnuje neveřejné účelové komunikace, venkovní pracoviště, sportoviště a reklamní zařízení s celkovou plochou nad 8 m². Obdobně se použije pro osvětlení fasád."
       },
       {
         "id": "B36",
-        "q": "Protiskluzová úprava povrchu…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Kde se vyžaduje protiskluzová úprava a kde vyhláška stanoví její parametry?",
         "a": [
-          "musí být zajištěna na podlahách a pochozích plochách a musí splňovat požadavky stanovené v příloze č. 5 vyhlášky o požadavcích na výstavbu",
-          "se vyžaduje výhradně na venkovních schodech",
-          "se posuzuje jen podle barvy povrchu",
-          "je stanovena pouze přílohou č. 6 vyhlášky"
+          "Na podlahách a pochozích plochách. Požadavky stanoví příloha č. 5.",
+          "Jen na venkovních schodech. Parametry určuje samotný uživatel.",
+          "Jen na plochách pro veřejnost. Neveřejné plochy příloha neupravuje.",
+          "Pouze na rampách. Podlahy a ostatní pochozí plochy se neřeší."
         ],
         "correct": 0,
         "block": 3,
-        "why": "Protiskluznost se řeší podle přílohy 5 a typu povrchu. Právní opora: § 35 odst. 1 PV."
+        "why": "Příloha č. 5 rozlišuje jednotlivé typy ploch. § 35 doplňuje trvanlivost nebo možnost obnovy a u vnějších ploch také požadavky na odvod vody, údržbu a celoroční provoz."
       },
       {
         "id": "B37",
-        "q": "Pro bezpečnost při údržbě stavby musí být…",
+        "q": "Znění od 1. 7. do 31. 12. 2026. Co má být navrženo a provedeno kvůli bezpečnosti při údržbě stavby ve výškách?",
         "a": [
-          "navržena a provedena stavebně technická opatření umožňující práci ve výškách a zajištění bezpečného provádění prací",
-          "ponechána bezpečnost práce ve výškách výhradně na pracovníkovi bez konstrukčních opatření",
-          "zajištěna výhradně pomocí písemného varování",
-          "provedena pouze opatření umožňující práce na úrovni terénu"
+          "Stavebně technická opatření, která umožní práci ve výškách a její bezpečné provádění.",
+          "Pouze prostor pro uskladnění úklidových pomůcek.",
+          "Pouze pokyn, že údržba má pracovat za dobrého počasí.",
+          "Výhradně návod k údržbě bez stavebně technických opatření."
         ],
         "correct": 0,
         "block": 3,
-        "why": "Bezpečný přístup pro budoucí údržbu se navrhuje už při přípravě stavby. Právní opora: § 36 PV."
+        "why": "Bezpečné provádění údržby se řeší už při návrhu a provedení stavby. § 36 stanoví cíl opatření."
       },
       {
         "id": "B21",
@@ -3799,7 +3802,7 @@ const lectureData = [
         "why": "Rozhodující je ohraničení vnitřního prostoru. Způsob užívání sám neurčuje, zda jde o podkroví."
       }
     ],
-    "masteryRevision": 3
+    "masteryRevision": 4
   },
   {
     "code": "B3",

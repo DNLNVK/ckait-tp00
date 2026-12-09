@@ -878,6 +878,46 @@ const legalReviewNotes = {
     "exam": "musí být minimálně 2,5 m. Světlá výška může být snížena až na 2,2 m, nejvýše nad polovinou podlahové plochy obytné místnosti",
     "law": "Základ je 2,5 m. U běžné obytné místnosti lze snížit výšku nejvýše na polovině podlahové plochy, nejméně na 2,2 m.",
     "note": "Obecné minimum a omezená plocha snížení se posuzují společně. Pro obytnou místnost v podkroví a místnost se šikmým stropem obsahuje odstavec zvláštní pravidla. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B26": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 21 odst. 2 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "v budově s obytnými místnostmi a ve stavbě pro sociální služby navrženo a provedeno tak, aby byl omezen přenos hluku a vibrací do stavební konstrukce, zejména do chráněného vnitřního prostoru stavby",
+    "law": "Omezit přenos hluku a vibrací do stavební konstrukce, zejména do chráněného vnitřního prostoru.",
+    "note": "Ustanovení se týká zařízení i rozvodů. Hluk a vibrace se mohou přenášet také stavební konstrukcí. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B27": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 24 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "aby bylo zajištěno omezení nežádoucích účinků venkovního osvětlení. Pro osvětlení fasády staveb to platí obdobně",
+    "law": "Omezit nežádoucí účinky venkovního osvětlení.",
+    "note": "Ustanovení zahrnuje neveřejné účelové komunikace, venkovní pracoviště, sportoviště a reklamní zařízení s celkovou plochou nad 8 m². Obdobně se použije pro osvětlení fasád. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B36": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 35 odst. 1–4 a příloha č. 5 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "musí být zajištěna na podlahách a pochozích plochách a musí splňovat požadavky stanovené v příloze č. 5 vyhlášky o požadavcích na výstavbu",
+    "law": "Na podlahách a pochozích plochách. Požadavky stanoví příloha č. 5.",
+    "note": "Příloha č. 5 rozlišuje jednotlivé typy ploch. § 35 doplňuje trvanlivost nebo možnost obnovy a u vnějších ploch také požadavky na odvod vody, údržbu a celoroční provoz. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+  },
+  "B37": {
+    "status": "qualification",
+    "checked": "2026-12-09",
+    "effective": "2026-07-01 až 2026-12-31",
+    "reference": "§ 36 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+    "exam": "navržena a provedena stavebně technická opatření umožňující práci ve výškách a zajištění bezpečného provádění prací",
+    "law": "Stavebně technická opatření, která umožní práci ve výškách a její bezpečné provádění.",
+    "note": "Bezpečné provádění údržby se řeší už při návrhu a provedení stavby. § 36 stanoví cíl opatření. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
   }
 };
 const legalEdition='2026-11-25';

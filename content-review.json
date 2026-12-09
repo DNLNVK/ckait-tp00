@@ -2859,12 +2859,46 @@
       "contentSha256": "3572d94bae7719cfd6dd1f7340eb1f23665f4836efa35798739ca23d54655274"
     },
     "B26": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 17, B26; § 21 odst. 2 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno proti otázce a klíči ČKAIT. Ustanovení se týká zařízení i rozvodů. Hluk a vibrace se mohou přenášet také stavební konstrukcí. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb.",
+        "locator": "§ 21 odst. 2 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Odstavec 2 potvrzuje oba typy staveb, zahrnutí rozvodů a důraz na chráněný vnitřní prostor. Denní provoz sám o sobě požadavek nenahrazuje. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "8fb65e9ae764391433a81a78b9f46fd230bab55e6b0ceeb470f4e3c1624449c7"
     },
     "B27": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 17, B27; § 24 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno proti otázce a klíči ČKAIT. Ustanovení zahrnuje neveřejné účelové komunikace, venkovní pracoviště, sportoviště a reklamní zařízení s celkovou plochou nad 8 m². Obdobně se použije pro osvětlení fasád. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb.",
+        "locator": "§ 24 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Potvrzena přísná hranice nad 8 m² pro reklamní zařízení a samostatná věta pro fasády. Text požaduje omezení účinků, nikoli plošný zákaz. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "a16e0ebd96c915e4b0836a65bed201faa6e6619f5dd06a8c52bc9e0b3c189347"
     },
     "B28": {
       "pass1": null,
@@ -2895,12 +2929,46 @@
       "pass2": null
     },
     "B36": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 18, B36; § 35 odst. 1–4 a příloha č. 5 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno proti otázce a klíči ČKAIT. Příloha č. 5 rozlišuje jednotlivé typy ploch. § 35 doplňuje trvanlivost nebo možnost obnovy a u vnějších ploch také požadavky na odvod vody, údržbu a celoroční provoz. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb.",
+        "locator": "§ 35 odst. 1–4 a příloha č. 5 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Odstavec 1 stanoví rozsah a odkaz na přílohu. Ta zahrnuje i plochy neurčené veřejnosti. Vyjmenované alternativy nesprávně zužují požadavek. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "025ac5ad6bd4715d0f0c41e396640427915bb4f598c2c03cc6cfc26c4aebd62e"
     },
     "B37": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT, Otázky k písemné části zkoušky, 3. vydání, a příslušný předpis",
+        "locator": "Pozemní stavby, str. 18, B37; § 36 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "Vydáno 25. 11. 2026, PDF verze V1, 4. 12. 2026; právní stav ověřen k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ověřeno proti otázce a klíči ČKAIT. Bezpečné provádění údržby se řeší už při návrhu a provedení stavby. § 36 stanoví cíl opatření. Právní text: https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb.",
+        "locator": "§ 36 vyhlášky č. 146/2024 Sb.",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf",
+        "version": "Druhý průchod nad zněním 1. 7.–31. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Ustanovení vyžaduje stavebně technická opatření. Sklad, pokyn k počasí ani návod samostatně požadavek nesplní. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
+      },
+      "contentSha256": "d951c35ba3e8119e85fdd5f0ea257ca397f43c7083907e18fbbf5b02052373a3"
     },
     "B38": {
       "pass1": null,
@@ -6534,8 +6602,25 @@
       "contentSha256": "8bbbedf8369be44ff68330492038871d1481dc07df15d6a1ec960da3cb2d27f5"
     },
     "B2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb. a stavební zákon č. 283/2021 Sb.",
+        "locator": "§ 3, 14, 17, 19–21, 24, 35, 36, 38 a 52 a přílohy č. 4 a 5 vyhlášky; § 13 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2024-146/zneni-20260701",
+        "version": "Právní stav k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Souhrnná kontrola pěti bloků s 19 otázkami ČKAIT a odkazy u každého bloku. Právní text stavebního zákona: https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vyhláška č. 146/2024 Sb. a stavební zákon č. 283/2021 Sb.",
+        "locator": "§ 3, 14, 17, 19–21, 24, 35, 36, 38 a 52 a přílohy č. 4 a 5 vyhlášky; § 13 stavebního zákona",
+        "source": "https://www.tzb-info.cz/docu/predpisy/download/V146-2024.pdf",
+        "version": "Právní stav k 9. 12. 2026",
+        "checked": "2026-12-09",
+        "findings": "Znovu ověřeny správné odpovědi v minitestu, modelové příklady a rozsah ustanovení. Zkontrolováno rozlišení výšky a plochy, vodorovného a svislého úhlu, objemu a průtoku, přenosu vibrací a bezpečnosti údržby. Znění vyhlášky je označeno časovým rozsahem."
+      },
+      "contentSha256": "03df765f78a554ba8fca77e398c87f14c704e5968013a7747f236f144b029625"
     },
     "B3": {
       "pass1": null,

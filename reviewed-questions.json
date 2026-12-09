@@ -2024,22 +2024,30 @@
     "examExcluded": true
   },
   "B26": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Co má návrh zabudovaného zařízení a jeho rozvodů zajistit v budově s obytnými místnostmi nebo ve stavbě pro sociální služby?",
     "options": [
-      "v budově s obytnými místnostmi a ve stavbě pro sociální služby navrženo a provedeno tak, aby byl omezen přenos hluku a vibrací do stavební konstrukce, zejména do chráněného vnitřního prostoru stavby",
-      "navrženy tak, aby se vibrace neomezeně přenášely do konstrukce",
-      "posouzeny pouze podle hlučnosti ve venkovním prostoru",
-      "navrženy bez požadavků na omezení přenosu vibrací do chráněných prostor"
+      "Omezit přenos hluku a vibrací do stavební konstrukce, zejména do chráněného vnitřního prostoru.",
+      "Omezit pouze hluk šířený ven z budovy.",
+      "Omezit přenos vibrací ze zařízení, avšak jeho rozvody lze z posouzení vynechat.",
+      "Stačí omezit provoz na denní dobu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 21 odst. 2 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B27": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Jaký cíl má návrh venkovního osvětlení u staveb vyjmenovaných v § 24 a obdobně u osvětlení fasád?",
     "options": [
-      "aby bylo zajištěno omezení nežádoucích účinků venkovního osvětlení. Pro osvětlení fasády staveb to platí obdobně",
-      "aby bylo venkovní osvětlení co nejintenzivnější bez ohledu na okolí",
-      "aby světlo směřovalo výhradně nad horizont",
-      "aby bylo osvětlení posuzováno pouze podle spotřeby elektřiny"
+      "Omezit nežádoucí účinky venkovního osvětlení.",
+      "Úplně zakázat venkovní osvětlení.",
+      "Omezit účinky osvětlení pouze u reklamní plochy přesně 8 m².",
+      "Posuzovat výhradně vnitřní osvětlení budov."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 24 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B28": {
     "options": [
@@ -2107,22 +2115,30 @@
     "kind": "curated"
   },
   "B36": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Kde se vyžaduje protiskluzová úprava a kde vyhláška stanoví její parametry?",
     "options": [
-      "musí být zajištěna na podlahách a pochozích plochách a musí splňovat požadavky stanovené v příloze č. 5 vyhlášky o požadavcích na výstavbu",
-      "se vyžaduje výhradně na venkovních schodech",
-      "se posuzuje jen podle barvy povrchu",
-      "je stanovena pouze přílohou č. 6 vyhlášky"
+      "Na podlahách a pochozích plochách. Požadavky stanoví příloha č. 5.",
+      "Jen na venkovních schodech. Parametry určuje samotný uživatel.",
+      "Jen na plochách pro veřejnost. Neveřejné plochy příloha neupravuje.",
+      "Pouze na rampách. Podlahy a ostatní pochozí plochy se neřeší."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 35 odst. 1–4 a příloha č. 5 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B37": {
+    "q": "Znění od 1. 7. do 31. 12. 2026. Co má být navrženo a provedeno kvůli bezpečnosti při údržbě stavby ve výškách?",
     "options": [
-      "navržena a provedena stavebně technická opatření umožňující práci ve výškách a zajištění bezpečného provádění prací",
-      "ponechána bezpečnost práce ve výškách výhradně na pracovníkovi bez konstrukčních opatření",
-      "zajištěna výhradně pomocí písemného varování",
-      "provedena pouze opatření umožňující práce na úrovni terénu"
+      "Stavebně technická opatření, která umožní práci ve výškách a její bezpečné provádění.",
+      "Pouze prostor pro uskladnění úklidových pomůcek.",
+      "Pouze pokyn, že údržba má pracovat za dobrého počasí.",
+      "Výhradně návod k údržbě bez stavebně technických opatření."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 36 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
+    "examExcluded": true
   },
   "B38": {
     "options": [
