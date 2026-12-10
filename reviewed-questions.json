@@ -3243,70 +3243,88 @@
     "src": "§ 14 odst. 4 zákona č. 134/2016 Sb."
   },
   "E9": {
+    "q": "Jak lze podle § 92 stanovit dostatečně podrobné technické podmínky veřejné zakázky na stavební práce?",
     "options": [
-      "Dokumentací a soupisem prací s výkazem výměr, případně jejich částečným či úplným nahrazením požadavky na výkon nebo funkci.",
-      "Pouze celkovou cenou bez popisu plnění.",
-      "Výhradně harmonogramem bez technických požadavků.",
-      "Pouze územním plánem."
+      "Dokumentací a soupisem prací s výkazem výměr v rozsahu vyhlášky. Podklady lze částečně či zcela nahradit požadavky na výkon nebo funkci.",
+      "Pouze fotografiemi staveniště a celkovou cenou.",
+      "Vždy výlučně dokumentací a soupisem. Náhrada není možná.",
+      "Vždy samotným výkazem výměr, i bez vymezení technických podmínek."
     ],
     "kind": "curated",
-    "q": "Jak lze podle § 92 ZZVZ vymezit technické podmínky zakázky na stavební práce, jejíž součástí není projektování?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 92 odst. 1 a 2 – Zákon č. 134/2016 Sb."
   },
   "E10": {
+    "q": "Co má určit dokumentace pro zadání stavebních prací podle § 2 odst. 2 vyhlášky?",
     "options": [
-      "stavbu v technických, ekonomických a architektonických podrobnostech, které jednoznačně vymezují předmět veřejné zakázky, jeho hmotové, materiálové, stavebně-technické, technologické, dispoziční a provozní vlastnosti, vzhled a jakost, a umožňuje vyhotovit soupis stavebních prací, dodávek a služeb s výkazem výměr",
-      "pouze obchodní podmínky bez vymezení stavby",
-      "pouze termín dokončení bez technických požadavků",
-      "výhradně vzhled fasády bez dalších parametrů plnění"
+      "Jednoznačně vymezit předmět zakázky a jeho vlastnosti v podrobnosti, která umožní sestavit soupis prací včetně výkazu výměr.",
+      "Pouze popsat vzhled stavby.",
+      "Stanovit konečnou nabídkovou cenu vybraného dodavatele.",
+      "Pouze vymezit pozemek, ostatní parametry se doplní až po výběru dodavatele."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 – Vyhláška č. 169/2016 Sb."
   },
   "E11": {
+    "q": "Jaké podrobnosti musí rozsahem odpovídat dokumentace použitá podle § 92 odst. 1 písm. a) zákona?",
     "options": [
-      "projektové dokumentaci pro provádění stavby nebo projektové dokumentaci pro provádění dopravní stavby nebo dokumentaci bouracích prací, a to podle vyhlášky o dokumentaci staveb nebo vyhlášky o rozsahu a obsahu projektové dokumentace dopravních staveb",
-      "pouze územní studii",
-      "pouze pasport již existující stavby",
-      "výhradně situační výkres bez dalších podrobností"
+      "Dokumentaci pro provádění stavby, dokumentaci pro provádění dopravní stavby nebo dokumentaci bouracích prací, podle předmětu zakázky.",
+      "Vždy postačí dokumentace pro povolení stavby.",
+      "Vždy postačí územní studie s vyznačením pozemku.",
+      "Vždy postačí dokumentace skutečného provedení jiné obdobné stavby."
     ],
     "kind": "curated",
-    "q": "Jakému rozsahu odpovídá dokumentace pro zadání stavebních prací podle § 2 odst. 1 vyhlášky č. 169/2016 Sb., pokud je zvolen tento způsob vymezení?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 1 – Vyhláška č. 169/2016 Sb."
   },
   "E12": {
+    "q": "Jakou úlohu má soupis prací u veřejné zakázky na stavební práce?",
     "options": [
-      "v přímé návaznosti na dokumentaci pro zadání stavebních prací podrobný popis všech předpokládaných stavebních prací, dodávek nebo služeb, které jsou předmětem veřejné zakázky na stavební práce",
-      "pouze seznam potenciálních uchazečů",
-      "pouze celkovou předpokládanou cenu bez položek",
-      "výhradně harmonogram bez popisu prací"
-    ],
-    "kind": "curated"
-  },
-  "E13": {
-    "options": [
-      "Základní a profesní způsobilost a případně požadovaná ekonomická a technická kvalifikace.",
-      "Pouze základní způsobilost bez ohledu na další podmínky.",
-      "Pouze technická kvalifikace.",
-      "Pouze nejnižší nabídková cena."
+      "V návaznosti na dokumentaci podrobně popsat všechny předpokládané práce, dodávky a služby, které jsou předmětem zakázky.",
+      "Popsat jen práce, které se budou objevovat ve stavebním deníku.",
+      "Uvést pouze cenu celého díla bez členění nebo popisu.",
+      "Uvést pouze seznam stavebních materiálů."
     ],
     "kind": "curated",
-    "q": "Které druhy způsobilosti a kvalifikace se u nadlimitní zakázky prokazují v rozsahu vyžadovaném zákonem a zadavatelem?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 3 – Vyhláška č. 169/2016 Sb."
+  },
+  "E13": {
+    "q": "Kterou kvalifikaci musí zadavatel v nadlimitním režimu podle § 73 požadovat a kterou zpravidla může stanovit?",
+    "options": [
+      "Musí požadovat základní způsobilost a mimo jednací řízení bez uveřejnění také profesní způsobilost podle § 77 odst. 1. Další profesní způsobilost i ekonomickou či technickou kvalifikaci může požadovat v mezích zákona.",
+      "Vždy musí požadovat všechny druhy kvalifikace ve stejném rozsahu.",
+      "Musí požadovat pouze technickou kvalifikaci bez ohledu na předmět zakázky.",
+      "Základní způsobilost je vždy dobrovolná, povinný je pouze obrat."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 73 odst. 1–3 – Zákon č. 134/2016 Sb."
   },
   "E14": {
+    "q": "Smí zadavatel nadlimitní zakázku na služby architektů a projektantů z oddílu 71 CPV hodnotit pouze podle nejnižší nabídkové ceny?",
     "options": [
-      "nesmí být ekonomická výhodnost stanovena pouze na základě nejnižší nabídkové ceny",
-      "musí být jediným kritériem nejnižší nabídková cena",
-      "smí být hodnocena výhradně nejnižší cena",
-      "nesmí se hodnotit kvalita nabídky"
+      "Ne. Pouze nejnižší nabídková cena v tomto případě nesmí být základem ekonomické výhodnosti.",
+      "Ano, pokud všichni dodavatelé splní profesní způsobilost.",
+      "Ano, pokud jde o otevřené řízení.",
+      "Ano, pokud je zadavatelem obec."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 114 odst. 3 písm. b) bod 1 – Zákon č. 134/2016 Sb."
   },
   "E15": {
+    "q": "Kdy mohou být při hodnocení kvality kritériem zkušenosti či kvalifikace osob v projektovém týmu?",
     "options": [
-      "organizace, kvalifikace nebo zkušenost osob, které se mají přímo podílet na plnění veřejné zakázky, pokud má kvalita těchto osob významný dopad na úroveň plnění",
-      "výhradně barva loga dodavatele",
-      "pouze sídlo dodavatele bez vztahu ke kvalitě plnění",
-      "pouze pořadí doručení nabídek bez ohledu na kvalitu"
+      "Pokud se tyto osoby mají přímo podílet na plnění a jejich kvalita má významný dopad na jeho úroveň.",
+      "Při pouhé příslušnosti ke stejné firmě bez účasti na zakázce.",
+      "Pouze když kvalita týmu nemá na plnění vliv.",
+      "Pokaždé, když měli stejné vzdělání jako zadavatel."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 116 odst. 2 písm. e) – Zákon č. 134/2016 Sb."
   },
   "E16": {
     "options": [

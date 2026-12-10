@@ -372,22 +372,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "E10": [
-    "Co určuje dokumentace pro zadání stavebních prací bez projektové činnosti?",
-    null
-  ],
-  "E12": [
-    "Co stanoví soupis stavebních prací, dodávek a služeb?",
-    null
-  ],
-  "E14": [
-    "Jaké pravidlo platí pro hodnocení nabídek na služby architektů a projektantů u nadlimitních zakázek?",
-    null
-  ],
-  "E15": [
-    "Co může být kritériem kvality při hodnocení ekonomické výhodnosti nabídek?",
-    null
-  ],
   "E16": [
     "Co je soutěž o návrh?",
     null

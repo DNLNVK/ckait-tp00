@@ -6642,13 +6642,13 @@ const lectureData = [
     "subtitle": "Jak připravit porovnatelné nabídky a vybrat kvalitní plnění",
     "minutes": 25,
     "topic": "E",
-    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonu č. 134/2016 Sb. (https://e-sbirka.gov.cz/sb/2016/134) a vyhlášce č. 169/2016 Sb. (https://www.zakonyprolidi.cz/cs/2016-169).",
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026; zákon č. 134/2016 Sb. a vyhláška č. 169/2016 Sb., stav ověřen k 10. 12. 2026.",
     "blocks": [
       {
         "title": "Projekt a soupis prací musí tvořit celek",
         "intro": "Rozpočet nemá nahrazovat projekt a projekt nemá ponechat rozsah prací na odhadu uchazečů. Oba podklady se musí vzájemně doplňovat.",
         "paragraphs": [
-          "§ 92 stanoví, že technické podmínky se považují za dostatečně podrobné, obsahují-li dokumentaci a soupis prací s výkazem výměr v rozsahu vyhlášky č. 169/2016 Sb. Tyto podklady mohou být částečně či zcela nahrazeny požadavky na výkon nebo funkci. Proto formulace E9 a E11 nesmí vyvolat dojem, že výkaz výměr je bezvýjimečně jedinou možností.",
+          "Podle § 92 odst. 1 se technické podmínky pokládají za dostatečně podrobné, obsahují-li dokumentaci a soupis prací s výkazem výměr v rozsahu vyhlášky č. 169/2016 Sb. Odstavec 2 umožňuje tyto podklady částečně nebo zcela nahradit požadavky na výkon nebo funkci.",
           "Dokumentace podle § 2 vyhlášky rozsahem odpovídá příslušné dokumentaci pro provádění stavby, dopravní stavby nebo bouracích prací. Vymezuje konstrukce, materiály, technologii, dispozici, provoz a požadovanou kvalitu tak, aby bylo možné určit předmět zakázky a sestavit položky.",
           "Soupis prací je strukturovaný seznam předpokládaných prací, dodávek a služeb navazujících na projekt. Výkaz výměr dokládá výpočet množství. U položky je důležité vědět, co její cena zahrnuje, v jaké měrné jednotce se oceňuje a z jakého výkresu množství vychází."
         ],
@@ -6696,19 +6696,19 @@ const lectureData = [
           "caption": "Zjednodušený model bez otvorů; skutečné měření se řídí pravidly položky."
         },
         "sourceNotes": [
-          "E9: formulace zpřesněna; původní otázka ČKAIT zůstává v přehledu zdrojů.",
-          "E11: formulace zpřesněna; původní otázka ČKAIT zůstává v přehledu zdrojů."
+          "Zákon č. 134/2016 Sb., § 92 odst. 1 a 2.",
+          "Vyhláška č. 169/2016 Sb., § 2 odst. 1 a 2, § 3, 6 a 7."
         ]
       },
       {
-        "title": "Kvalifikace není hodnocení nabídky",
-        "intro": "Nejdříve se ověřuje schopnost splnit zakázku, potom se porovnávají nabídky podle stanovených kritérií. Tyto dvě úlohy nelze zaměňovat.",
+        "title": "Kvalifikace dodavatele a hodnocení nabídky",
+        "intro": "Kvalifikace ověřuje způsobilost dodavatele. Hodnocení porovnává nabídky podle stanovených kritérií. Pokud zákon nestanoví jinak, lze podle § 39 odst. 4 posoudit podmínky účasti před hodnocením i po něm. U vybraného dodavatele se provedou oba kroky.",
         "paragraphs": [
-          "V nadlimitním režimu zadavatel požaduje základní způsobilost podle § 74 a profesní způsobilost podle § 77 odst. 1. Další profesní způsobilost, ekonomickou a technickou kvalifikaci může požadovat v zákonném rozsahu. Ekonomická a technická kvalifikace tedy nejsou povinně vyžadovány v každé zakázce.",
-          "Základní způsobilost se týká např. zákonem určených překážek a dluhů. Profesní způsobilost prokazuje např. příslušný zápis a podle požadavků oprávnění k podnikání či odborné způsobilosti. Technická kvalifikace může zahrnovat reference a odborné osoby; ekonomická např. přiměřeně požadovaný obrat.",
-          "Kritéria kvality mohou podle § 116 zahrnovat organizaci, kvalifikaci či zkušenost osob přímo zapojených do plnění, pokud mají významný dopad na jeho kvalitu. U nadlimitních služeb architektů a projektantů nesmí být podle § 114 odst. 3 ekonomická výhodnost stanovena pouze nejnižší nabídkovou cenou. Kritéria musí být předem jasná a související s předmětem zakázky."
+          "V nadlimitním režimu se podle § 73 vyžaduje základní způsobilost a mimo jednací řízení bez uveřejnění také profesní způsobilost podle § 77 odst. 1. Další profesní způsobilost, ekonomickou a technickou kvalifikaci může zadavatel požadovat v mezích zákona.",
+          "Základní způsobilost řeší mimo jiné vymezená odsouzení či nedoplatky. K profesní způsobilosti patří příslušný zápis a u dalších požadavků například oprávnění k podnikání. Technická kvalifikace může zahrnovat reference a odborné osoby. Ekonomická kvalifikace může například pracovat s obratem, u služeb z oddílu 71 CPV ji však § 78 odst. 6 nepřipouští.",
+          "Podle § 116 odst. 2 písm. e) lze hodnotit organizaci, kvalifikaci nebo zkušenosti přímo zapojených osob, má-li jejich kvalita významný dopad na úroveň plnění. U nadlimitních služeb z oddílu 71 CPV, mezi které patří služby architektů a projektantů, § 114 odst. 3 zakazuje stanovit ekonomickou výhodnost pouze nejnižší nabídkovou cenou. Pravidla hodnocení se stanoví v zadávací dokumentaci podle § 115."
         ],
-        "example": "Zadavatel vybírá projektanta. Nejprve ověřuje povinné doklady a požadovanou zkušenost. Poté hodnotí cenu a předem definovanou kvalitu konkrétního projektového týmu. V modelovém příkladu mají cena a kvalita váhu 60/40; nejde o zákonem předepsaný poměr. Zakázku nelze hodnotit pouze nejnižší cenou, spadá-li do uvedeného režimu služeb projektantů.",
+        "example": "Obec hodnotí nadlimitní nabídky na projektové služby. V modelu dává ceně váhu 60 % a kvalitě 40 %. U zkušenosti projektového týmu hodnotí konkrétní zapojené osoby, pokud jejich kvalita významně ovlivní plnění. Poměr 60/40 je příklad zvolených vah. U vybraného dodavatele obec zároveň posoudí splnění podmínek účasti.",
         "key": "Kvalifikace = způsobilost plnit; hodnocení = porovnání nabídek.",
         "ids": [
           "E13",
@@ -6718,7 +6718,7 @@ const lectureData = [
         "check": {
           "q": "Musí zadavatel u každé nadlimitní zakázky vyžadovat ekonomickou i technickou kvalifikaci?",
           "a": [
-            "Ne, tyto požadavky stanovuje v zákonném rozsahu; základní a povinná profesní způsobilost se posuzují zvlášť.",
+            "Ne. Zadavatel je může požadovat v mezích zákona.",
             "Ano, vždy všechny bez výjimky.",
             "Ne, kvalifikace nikdy není potřebná."
           ],
@@ -6726,103 +6726,104 @@ const lectureData = [
           "why": "§ 73 rozlišuje povinné a fakultativní požadavky."
         },
         "sourceNotes": [
-          "E13: formulace zpřesněna; původní otázka ČKAIT zůstává v přehledu zdrojů."
+          "Zákon č. 134/2016 Sb., § 39 odst. 4, § 73–74, § 77–79 a § 114–116."
         ]
       }
     ],
     "exam": [
       {
         "id": "E9",
-        "q": "Jak lze podle § 92 ZZVZ vymezit technické podmínky zakázky na stavební práce, jejíž součástí není projektování?",
+        "q": "Jak lze podle § 92 stanovit dostatečně podrobné technické podmínky veřejné zakázky na stavební práce?",
         "a": [
-          "Dokumentací a soupisem prací s výkazem výměr, případně jejich částečným či úplným nahrazením požadavky na výkon nebo funkci.",
-          "Pouze celkovou cenou bez popisu plnění.",
-          "Výhradně harmonogramem bez technických požadavků.",
-          "Pouze územním plánem."
+          "Dokumentací a soupisem prací s výkazem výměr v rozsahu vyhlášky. Podklady lze částečně či zcela nahradit požadavky na výkon nebo funkci.",
+          "Pouze fotografiemi staveniště a celkovou cenou.",
+          "Vždy výlučně dokumentací a soupisem. Náhrada není možná.",
+          "Vždy samotným výkazem výměr, i bez vymezení technických podmínek."
         ],
         "correct": 0,
         "block": 0,
-        "why": "§ 92 připouští dokumentaci a soupis i jejich nahrazení funkčními nebo výkonovými požadavky. Právní opora: § 92 odst. 1 a 2 zákona o zadávání veřejných zakázek."
+        "why": "Odstavec 1 zakládá předpoklad dostatečné podrobnosti. Odstavec 2 připouští částečnou i úplnou náhradu požadavky na výkon nebo funkci."
       },
       {
         "id": "E10",
-        "q": "Dokumentace pro zadání stavebních prací (jejichž předmětem není též související projektová činnost) určuje…",
+        "q": "Co má určit dokumentace pro zadání stavebních prací podle § 2 odst. 2 vyhlášky?",
         "a": [
-          "stavbu v technických, ekonomických a architektonických podrobnostech, které jednoznačně vymezují předmět veřejné zakázky, jeho hmotové, materiálové, stavebně-technické, technologické, dispoziční a provozní vlastnosti, vzhled a jakost, a umožňuje vyhotovit soupis stavebních prací, dodávek a služeb s výkazem výměr",
-          "pouze obchodní podmínky bez vymezení stavby",
-          "pouze termín dokončení bez technických požadavků",
-          "výhradně vzhled fasády bez dalších parametrů plnění"
+          "Jednoznačně vymezit předmět zakázky a jeho vlastnosti v podrobnosti, která umožní sestavit soupis prací včetně výkazu výměr.",
+          "Pouze popsat vzhled stavby.",
+          "Stanovit konečnou nabídkovou cenu vybraného dodavatele.",
+          "Pouze vymezit pozemek, ostatní parametry se doplní až po výběru dodavatele."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Dokumentace musí vymezit předmět a umožnit sestavení soupisu. Právní opora: § 2 odst. 2 vyhlášky č. 169/2016 Sb.."
+        "why": "Dokumentace vymezuje stavbu v technických, ekonomických a architektonických podrobnostech. Patří sem například materiál, technologie, dispozice, vzhled a jakost."
       },
       {
         "id": "E11",
-        "q": "Jakému rozsahu odpovídá dokumentace pro zadání stavebních prací podle § 2 odst. 1 vyhlášky č. 169/2016 Sb., pokud je zvolen tento způsob vymezení?",
+        "q": "Jaké podrobnosti musí rozsahem odpovídat dokumentace použitá podle § 92 odst. 1 písm. a) zákona?",
         "a": [
-          "projektové dokumentaci pro provádění stavby nebo projektové dokumentaci pro provádění dopravní stavby nebo dokumentaci bouracích prací, a to podle vyhlášky o dokumentaci staveb nebo vyhlášky o rozsahu a obsahu projektové dokumentace dopravních staveb",
-          "pouze územní studii",
-          "pouze pasport již existující stavby",
-          "výhradně situační výkres bez dalších podrobností"
+          "Dokumentaci pro provádění stavby, dokumentaci pro provádění dopravní stavby nebo dokumentaci bouracích prací, podle předmětu zakázky.",
+          "Vždy postačí dokumentace pro povolení stavby.",
+          "Vždy postačí územní studie s vyznačením pozemku.",
+          "Vždy postačí dokumentace skutečného provedení jiné obdobné stavby."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Při dokumentačním způsobu vymezení se používá rozsah příslušné prováděcí nebo bourací dokumentace. Právní opora: § 2 odst. 1 vyhlášky č. 169/2016 Sb.."
+        "why": "Rozhodující je rozsah příslušného stupně dokumentace podle § 2 odst. 1 vyhlášky. Zadavatel může podle § 92 odst. 2 zákona podklady částečně či zcela nahradit požadavky na výkon nebo funkci."
       },
       {
         "id": "E12",
-        "q": "Soupis stavebních prací, dodávek a služeb u veřejné zakázky na stavební práce stanoví…",
+        "q": "Jakou úlohu má soupis prací u veřejné zakázky na stavební práce?",
         "a": [
-          "v přímé návaznosti na dokumentaci pro zadání stavebních prací podrobný popis všech předpokládaných stavebních prací, dodávek nebo služeb, které jsou předmětem veřejné zakázky na stavební práce",
-          "pouze seznam potenciálních uchazečů",
-          "pouze celkovou předpokládanou cenu bez položek",
-          "výhradně harmonogram bez popisu prací"
+          "V návaznosti na dokumentaci podrobně popsat všechny předpokládané práce, dodávky a služby, které jsou předmětem zakázky.",
+          "Popsat jen práce, které se budou objevovat ve stavebním deníku.",
+          "Uvést pouze cenu celého díla bez členění nebo popisu.",
+          "Uvést pouze seznam stavebních materiálů."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Soupis podrobně popisuje práce, dodávky a služby v návaznosti na dokumentaci. Právní opora: § 3 vyhlášky č. 169/2016 Sb.."
+        "why": "Soupis navazuje přímo na dokumentaci. Pokrývá práce, dodávky i služby v rozsahu předmětu zakázky."
       },
       {
         "id": "E13",
-        "q": "Které druhy způsobilosti a kvalifikace se u nadlimitní zakázky prokazují v rozsahu vyžadovaném zákonem a zadavatelem?",
+        "q": "Kterou kvalifikaci musí zadavatel v nadlimitním režimu podle § 73 požadovat a kterou zpravidla může stanovit?",
         "a": [
-          "Základní a profesní způsobilost a případně požadovaná ekonomická a technická kvalifikace.",
-          "Pouze základní způsobilost bez ohledu na další podmínky.",
-          "Pouze technická kvalifikace.",
-          "Pouze nejnižší nabídková cena."
+          "Musí požadovat základní způsobilost a mimo jednací řízení bez uveřejnění také profesní způsobilost podle § 77 odst. 1. Další profesní způsobilost i ekonomickou či technickou kvalifikaci může požadovat v mezích zákona.",
+          "Vždy musí požadovat všechny druhy kvalifikace ve stejném rozsahu.",
+          "Musí požadovat pouze technickou kvalifikaci bez ohledu na předmět zakázky.",
+          "Základní způsobilost je vždy dobrovolná, povinný je pouze obrat."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Povinná základní a profesní způsobilost se liší od dalších požadavků, které zadavatel může stanovit. Právní opora: § 73 odst. 1, odst. 2 a odst. 3 zákona o zadávání veřejných zakázek."
+        "why": "§ 73 rozlišuje povinné a volitelné požadavky. U služeb z oddílu 71 CPV zákon v § 78 odst. 6 vylučuje požadavek na ekonomickou kvalifikaci."
       },
       {
         "id": "E14",
-        "q": "Při hodnocení nabídek u nadlimitních veřejných zakázek na služby architektů a projektantů…",
+        "q": "Smí zadavatel nadlimitní zakázku na služby architektů a projektantů z oddílu 71 CPV hodnotit pouze podle nejnižší nabídkové ceny?",
         "a": [
-          "nesmí být ekonomická výhodnost stanovena pouze na základě nejnižší nabídkové ceny",
-          "musí být jediným kritériem nejnižší nabídková cena",
-          "smí být hodnocena výhradně nejnižší cena",
-          "nesmí se hodnotit kvalita nabídky"
+          "Ne. Pouze nejnižší nabídková cena v tomto případě nesmí být základem ekonomické výhodnosti.",
+          "Ano, pokud všichni dodavatelé splní profesní způsobilost.",
+          "Ano, pokud jde o otevřené řízení.",
+          "Ano, pokud je zadavatelem obec."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Nadlimitní služby architektů a projektantů nelze hodnotit pouze nejnižší cenou. Právní opora: § 114 odst. 3 písm. b) zákona o zadávání veřejných zakázek."
+        "why": "Omezení vychází ze zařazení služby. Splnění kvalifikace ani volba otevřeného řízení je neruší."
       },
       {
         "id": "E15",
-        "q": "Při hodnocení ekonomické výhodnosti nabídek podle kvality mohou být hodnotícím kritériem mj.",
+        "q": "Kdy mohou být při hodnocení kvality kritériem zkušenosti či kvalifikace osob v projektovém týmu?",
         "a": [
-          "organizace, kvalifikace nebo zkušenost osob, které se mají přímo podílet na plnění veřejné zakázky, pokud má kvalita těchto osob významný dopad na úroveň plnění",
-          "výhradně barva loga dodavatele",
-          "pouze sídlo dodavatele bez vztahu ke kvalitě plnění",
-          "pouze pořadí doručení nabídek bez ohledu na kvalitu"
+          "Pokud se tyto osoby mají přímo podílet na plnění a jejich kvalita má významný dopad na jeho úroveň.",
+          "Při pouhé příslušnosti ke stejné firmě bez účasti na zakázce.",
+          "Pouze když kvalita týmu nemá na plnění vliv.",
+          "Pokaždé, když měli stejné vzdělání jako zadavatel."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Zkušenosti konkrétních osob lze hodnotit, pokud významně ovlivňují kvalitu plnění. Právní opora: § 116 odst. 2 písm. e) zákona o zadávání veřejných zakázek."
+        "why": "Ustanovení se vztahuje také k organizaci konkrétních osob. Přímá účast a významný dopad na plnění odlišují tento případ od posouzení obecné způsobilosti dodavatele."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "E3",

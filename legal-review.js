@@ -1158,6 +1158,46 @@ const legalReviewNotes = {
     "exam": "podlimitní veřejné zakázky na dodávky nebo na služby, nebo podlimitní veřejné zakázky na stavební práce, jejíž předpokládaná hodnota je nižší nebo rovna částce 50 mil. Kč",
     "law": "Pro podlimitní dodávky a služby. U podlimitních stavebních prací navíc platí strop 50 mil. Kč bez DPH.",
     "note": "Právní stav byl ověřen k 9. 12. 2026. Hranice 50 mil. Kč včetně se přidává u stavebních prací. Zakázka zároveň musí patřit do podlimitního režimu."
+  },
+  "E9": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "effective": "2026-12-10",
+    "reference": "§ 92 odst. 1 a 2 – Zákon č. 134/2016 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2016-134",
+    "exam": "dokumentaci a soupis stavebních prací, dodávek a služeb s výkazem výměr, a to v rozsahu stanoveném vyhláškou Ministerstva pro místní rozvoj; tyto dokumenty mohou být částečně nebo zcela nahrazeny požadavky na výkon nebo funkci",
+    "law": "Dokumentací a soupisem prací s výkazem výměr v rozsahu vyhlášky. Podklady lze částečně či zcela nahradit požadavky na výkon nebo funkci.",
+    "note": "Odstavec 1 zakládá předpoklad dostatečné podrobnosti. Odstavec 2 připouští částečnou i úplnou náhradu požadavky na výkon nebo funkci."
+  },
+  "E11": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "effective": "2026-12-10",
+    "reference": "§ 2 odst. 1 – Vyhláška č. 169/2016 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2016-169",
+    "exam": "projektové dokumentaci pro provádění stavby nebo projektové dokumentaci pro provádění dopravní stavby nebo dokumentaci bouracích prací, a to podle vyhlášky o dokumentaci staveb nebo vyhlášky o rozsahu a obsahu projektové dokumentace dopravních staveb",
+    "law": "Dokumentaci pro provádění stavby, dokumentaci pro provádění dopravní stavby nebo dokumentaci bouracích prací, podle předmětu zakázky.",
+    "note": "Rozhodující je rozsah příslušného stupně dokumentace podle § 2 odst. 1 vyhlášky. Zadavatel může podle § 92 odst. 2 zákona podklady částečně či zcela nahradit požadavky na výkon nebo funkci."
+  },
+  "E13": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "effective": "2026-12-10",
+    "reference": "§ 73 odst. 1–3 – Zákon č. 134/2016 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2016-134",
+    "exam": "základní způsobilosti, profesní způsobilosti, ekonomické kvalifikace a technické kvalifikace v rozsahu stanoveném zákonem a zadavatelem v zadávací dokumentaci",
+    "law": "Musí požadovat základní způsobilost a mimo jednací řízení bez uveřejnění také profesní způsobilost podle § 77 odst. 1. Další profesní způsobilost i ekonomickou či technickou kvalifikaci může požadovat v mezích zákona.",
+    "note": "§ 73 rozlišuje povinné a volitelné požadavky. U služeb z oddílu 71 CPV zákon v § 78 odst. 6 vylučuje požadavek na ekonomickou kvalifikaci."
+  },
+  "E14": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "effective": "2026-12-10",
+    "reference": "§ 114 odst. 3 písm. b) bod 1 – Zákon č. 134/2016 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2016-134",
+    "exam": "nesmí být ekonomická výhodnost stanovena pouze na základě nejnižší nabídkové ceny",
+    "law": "Ne. Pouze nejnižší nabídková cena v tomto případě nesmí být základem ekonomické výhodnosti.",
+    "note": "Omezení vychází ze zařazení služby. Splnění kvalifikace ani volba otevřeného řízení je neruší."
   }
 };
 const legalEdition='2026-11-25';
