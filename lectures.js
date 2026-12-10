@@ -7343,18 +7343,18 @@ const lectureData = [
     "subtitle": "Rozdíly mezi prováděním staveb, projekcí a technickým dozorem",
     "minutes": 20,
     "topic": "F",
-    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonu č. 455/1991 Sb. (https://e-sbirka.gov.cz/sb/1991/455) a nařízení vlády č. 278/2008 Sb. (https://www.zakonyprolidi.cz/cs/2008-278).",
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026; živnostenský zákon č. 455/1991 Sb., nařízení vlády č. 278/2008 Sb. a stavební zákon č. 283/2021 Sb., ověřeno k 10. 12. 2026.",
     "blocks": [
       {
         "title": "Obsah živnosti při provádění staveb",
         "intro": "Název živnosti je pouze první orientace. Rozsah oprávnění stanoví její obsahová náplň.",
         "paragraphs": [
-          "Obsahové náplně jednotlivých živností a oborů živnosti volné stanoví nařízení vlády č. 278/2008 Sb. na základě § 73a. Je proto nutné odlišit předmět podnikání od skutečného druhu nabízené činnosti.",
-          "Vázaná živnost Provádění staveb, jejich změn a odstraňování zahrnuje realizaci a vedení realizace staveb v příslušném rozsahu, včetně souvisejících činností, které jinak spadají do řemeslných či volné živnosti. Nejde o neomezené oprávnění k samostatnému nabízení libovolných nesouvisejících služeb.",
-          "Při provádění specializovaných činností musí být nadále splněny zvláštní požadavky například na vyhrazená technická zařízení, bezpečnost a odborné vedení. Živnostenská způsobilost podnikatele a autorizace fyzické osoby pro vybranou činnost jsou samostatné podmínky. Projektová činnost ve výstavbě má vlastní živnostenský a odborný režim."
+          "Při určování rozsahu živnosti vycházej z její obsahové náplně v nařízení vlády č. 278/2008 Sb. Živnostenský zákon v § 73a vládu ke stanovení těchto náplní zmocňuje.",
+          "Vázaná živnost Provádění staveb, jejich změn a odstraňování pokrývá stavební i montážní práce na novostavbách, změnách dokončených staveb, při údržbě a odstraňování staveb. Zahrnuje vedení realizace staveb a jejich změn. Při těchto pracích lze vykonávat i související činnosti řemeslných živností nebo živnosti volné.",
+          "Oprávnění firmy k podnikání a oprávnění člověka k odbornému vedení stavby se ověřují samostatně. Stavbyvedoucí musí mít oprávnění podle autorizačního zákona. Kdy jej musí zajistit stavební podnikatel nebo stavebník, upravuje § 159 stavebního zákona."
         ],
-        "example": "Firma s vázanou živností na provádění staveb realizuje jako celek rekonstrukci, jejíž součástí jsou zednické práce. Související řemeslné činnosti může vykonávat v rámci obsahové náplně této živnosti. Pro odborné vedení zajišťuje oprávněného stavbyvedoucího a u zvláštních zařízení dodržuje požadovanou kvalifikaci.",
-        "key": "Obsah živnosti určuje NV 278/2008; související práce ano, zvláštní odborné povinnosti zůstávají.",
+        "example": "Stavební firma provádí jako celek stavební úpravy dokončené stavby. Zednické práce může dělat jako součást realizace. Na samotnou nabídku zednických prací mimo realizaci se toto pravidlo nevztahuje. Pro odborné vedení prací firma v režimu § 159 odst. 1 zajistí stavbyvedoucího.",
+        "key": "Obsah živnosti stanoví nařízení vlády. Oprávnění stavbyvedoucího se posuzuje zvlášť.",
         "ids": [
           "F17",
           "F18",
@@ -7370,18 +7370,20 @@ const lectureData = [
           "correct": 0,
           "why": "Obsah živnosti nenahrazuje požadavky stavebního a autorizačního zákona."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 455/1991 Sb., § 73a a příloha č. 2; nařízení vlády č. 278/2008 Sb., § 1 a příloha č. 2; zákon č. 283/2021 Sb., § 14 písm. f), § 155 písm. b) a § 159."
+        ]
       },
       {
         "title": "Technický dozor stavebníka a ostatní druhy dozoru",
         "intro": "Názvy dozorů se v praxi zaměňují. Rozhodující je jejich skutečná funkce a zákonný režim.",
         "paragraphs": [
-          "Výkon technického dozoru patří podle obsahové náplně do oboru živnosti volné Služby v oblasti administrativní správy a služby organizačně hospodářské povahy. Tím však není řečeno, že každou konkrétní činnost dozoru smí vykonávat kdokoliv bez další kvalifikace.",
-          "U stavby financované z veřejných prostředků, kterou provádí stavební podnikatel jako zhotovitel, stavebník podle § 161 odst. 2 stavebního zákona zajišťuje technický dozor stavebníka fyzickou osobou oprávněnou podle autorizačního zákona. Případná pravidla zakázky mohou stanovovat další přiměřené požadavky.",
-          "Stavební dozor při svépomoci, dozor projektanta a stavbyvedoucí jsou odlišné role. Volná živnost pro technický dozor neopravňuje sama o sobě k projektování nebo odbornému vedení stavby. Vždy nejprve pojmenuj skutečnou činnost, pak ověř živnostenské a zvláštní odborné podmínky."
+          "Nařízení vlády č. 278/2008 Sb. zahrnuje technický dozor do oboru č. 70 volné živnosti. Toto zařazení popisuje obsah podnikatelské činnosti. Kvalifikační požadavky u konkrétní stavby stanoví zvláštní předpisy.",
+          "Pokud stavbu financují veřejné prostředky a provádí ji stavební podnikatel jako zhotovitel, stavebník zajišťuje technický dozor stavebníka fyzickou osobou oprávněnou podle autorizačního zákona (§ 161 odst. 2).",
+          "Technický dozor stavebníka, stavební dozor při svépomoci, dozor projektanta a odborné vedení stavbyvedoucím mají různé úkoly. U konkrétní stavby proto nejprve urči roli a teprve potom ověř, jaké oprávnění pro ni zákon vyžaduje."
         ],
-        "example": "Obec zadává novostavbu financovanou z veřejných prostředků stavebnímu podnikateli. Osoba s volnou živností pro technický dozor, ale bez odpovídající autorizace, nesplní sama o sobě požadavek § 161 odst. 2. Zároveň není technickým dozorem nahrazena funkce stavbyvedoucího zhotovitele.",
-        "key": "Technický dozor je obsahově volná živnost, ale u zákonem vymezených staveb je nutná autorizace.",
+        "example": "Obec financuje novostavbu z veřejných prostředků a zadá provedení stavebnímu podnikateli. Obec zajišťuje technický dozor stavebníka prostřednictvím oprávněné fyzické osoby. Zhotovitel zajišťuje odborné vedení stavby stavbyvedoucím.",
+        "key": "Obor č. 70 odpovídá na otázku, kam technický dozor živnostensky patří. § 161 odst. 2 říká, kdo jej smí vykonávat v tam uvedeném případě.",
         "ids": [
           "F20"
         ],
@@ -7411,7 +7413,7 @@ const lectureData = [
             ],
             [
               "Dozor projektanta",
-              "Vybraná činnost, příslušné oprávnění"
+              "Sleduje soulad realizace s dokumentací; povinnost jej zajistit řeší § 161 odst. 2 a 3."
             ],
             [
               "Technický dozor stavebníka",
@@ -7421,64 +7423,65 @@ const lectureData = [
           "caption": "Opakování souvislostí s okruhy A a C."
         },
         "sourceNotes": [
-          "F20: formulace zpřesněna; původní otázka ČKAIT zůstává v přehledu zdrojů."
+          "Nařízení vlády č. 278/2008 Sb., příloha č. 4, obor č. 70; zákon č. 283/2021 Sb., § 14 písm. f) až h), § 159, § 161 odst. 2 a 3 a § 165."
         ]
       }
     ],
     "exam": [
       {
         "id": "F17",
-        "q": "Obsahové náplně jednotlivých živností a oborů činností živnosti volné…",
+        "q": "Který předpis stanoví obsah jednotlivých živností a oborů živnosti volné?",
         "a": [
-          "jsou stanoveny zvláštním právním předpisem",
-          "určuje výhradně každý podnikatel sám",
-          "jsou stanoveny pouze stavebním zákonem",
-          "nejsou stanoveny žádným předpisem"
+          "Nařízení vlády č. 278/2008 Sb., vydané na základě živnostenského zákona.",
+          "Přímo § 155 stavebního zákona, který vymezuje vybrané činnosti ve výstavbě.",
+          "Výhradně příloha č. 2 živnostenského zákona, která stanoví podmínky vázaných živností.",
+          "Vyhláška o dokumentaci staveb, pokud jde o stavební živnost."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Obsahové náplně stanoví NV č. 278/2008 Sb. Právní opora: § 73a živnostenského zákona, nařízení vlády č. 278/2008 Sb.."
+        "why": "Živnostenský zákon v § 73a zmocňuje vládu. Obsahové náplně stanoví nařízení vlády č. 278/2008 Sb."
       },
       {
         "id": "F18",
-        "q": "V rámci živnosti „Provádění staveb, jejich změn a odstraňování“…",
+        "q": "Jaké další činnosti lze vykonávat při stavebních pracích v rámci živnosti „Provádění staveb, jejich změn a odstraňování“?",
         "a": [
-          "mohou být vykonány i činnosti související s realizací staveb, které jsou předmětem živností řemeslných, případně živnosti volné",
-          "nesmí být nikdy vykonány související řemeslné činnosti",
-          "lze bez omezení vykonat jakékoli nesouvisející živnosti",
-          "lze provádět pouze projektování bez stavebních prací"
+          "Činnosti řemeslných živností nebo živnosti volné, pokud souvisejí s realizací stavby.",
+          "Veškeré samostatné služby z řemeslných živností bez ohledu na souvislost se stavbou.",
+          "Výhradně činnosti živnosti volné; související řemeslné práce jsou vždy vyloučeny.",
+          "Jakékoli činnosti všech vázaných a koncesovaných živností, jsou-li uvedeny ve smlouvě o dílo."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Související řemeslné a volné činnosti lze vykonávat v rámci realizace staveb; zvláštní požadavky zůstávají. Právní opora: nařízení vlády č. 278/2008 Sb.."
+        "why": "Nařízení zahrnuje související řemeslné a volné činnosti při provádění stavebních prací. Samostatnou nabídku nesouvisejících služeb tím nepokrývá."
       },
       {
         "id": "F19",
-        "q": "Vedení realizace staveb a jejich změn je…",
+        "q": "Do obsahové náplně které živnosti patří vedení realizace staveb a jejich změn?",
         "a": [
-          "obsahem živnosti „Provádění staveb, jejich změn a odstraňování“",
-          "obsahem živnosti „Hostinská činnost“",
-          "obsahem živnosti „Realitní zprostředkování“",
-          "obsahem živnosti „Masérské, rekondiční a regenerační služby“"
+          "Provádění staveb, jejich změn a odstraňování.",
+          "Projektová činnost ve výstavbě.",
+          "Přípravné a dokončovací stavební práce, specializované stavební činnosti.",
+          "Služby v oblasti administrativní správy a služby organizačně hospodářské povahy."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Vedení realizace je součástí obsahové náplně vázané stavební živnosti, odborné oprávnění osoby se posuzuje zvlášť. Právní opora: nařízení vlády č. 278/2008 Sb.."
+        "why": "Živnost zahrnuje vedení realizace. Oprávnění konkrétního člověka k odbornému vedení jako stavbyvedoucí se posuzuje samostatně podle stavebního a autorizačního zákona."
       },
       {
         "id": "F20",
-        "q": "Do kterého oboru volné živnosti patří výkon technického dozoru podle nařízení vlády č. 278/2008 Sb. (bez dotčení zvláštních požadavků na kvalifikaci)?",
+        "q": "Do kterého oboru volné živnosti řadí nařízení vlády č. 278/2008 Sb. výkon technického dozoru?",
         "a": [
-          "obsahem oboru činnosti „Služby v oblasti administrativní správy a služby organizačně hospodářské povahy“ živnosti volné",
-          "obsahem živnosti „Hostinská činnost“",
-          "obsahem živnosti „Výroba, obchod a služby v oblasti cestovního ruchu“",
-          "obsahem živnosti „Masérské, rekondiční a regenerační služby“"
+          "Služby v oblasti administrativní správy a služby organizačně hospodářské povahy.",
+          "Poradenská a konzultační činnost, zpracování odborných studií a posudků.",
+          "Přípravné a dokončovací stavební práce, specializované stavební činnosti.",
+          "Testování, měření, analýzy a kontroly."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Technický dozor je obsahově zařazen do uvedeného oboru volné živnosti, nikoli osvobozen od zvláštních kvalifikačních podmínek. Právní opora: nařízení vlády č. 278/2008 Sb.."
+        "why": "Výkon technického dozoru je uveden u oboru č. 70. Toto živnostenské zařazení nenahrazuje oprávnění podle autorizačního zákona tam, kde je stavební zákon vyžaduje."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "G1",

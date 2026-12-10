@@ -5601,20 +5601,88 @@
       "contentSha256": "2a3e0d60f33509dd6e4f756ea92935a0e312d6fe58c992db72802be80d7a4f98"
     },
     "F17": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 278/2008 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 28, F17; § 73a zákona č. 455/1991 Sb. a § 1 nařízení vlády č. 278/2008 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Živnostenský zákon v § 73a zmocňuje vládu. Obsahové náplně stanoví nařízení vlády č. 278/2008 Sb. Text předpisu: https://e-sbirka.gov.cz/sb/2008/278"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 278/2008 Sb.",
+        "locator": "§ 73a zákona č. 455/1991 Sb. a § 1 nařízení vlády č. 278/2008 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2008-278",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Živnostenský zákon v § 73a zmocňuje vládu. Obsahové náplně stanoví nařízení vlády č. 278/2008 Sb."
+      },
+      "contentSha256": "bb5e76258eb1dc0e041cf2d3f68b8c073a4b85eef71e0dec5b13c2811a870325"
     },
     "F18": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 278/2008 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 28, F18; Příloha č. 2, Provádění staveb, jejich změn a odstraňování",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Nařízení zahrnuje související řemeslné a volné činnosti při provádění stavebních prací. Samostatnou nabídku nesouvisejících služeb tím nepokrývá. Text předpisu: https://e-sbirka.gov.cz/sb/2008/278"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 278/2008 Sb.",
+        "locator": "Příloha č. 2, Provádění staveb, jejich změn a odstraňování",
+        "source": "https://www.zakonyprolidi.cz/cs/2008-278",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Nařízení zahrnuje související řemeslné a volné činnosti při provádění stavebních prací. Samostatnou nabídku nesouvisejících služeb tím nepokrývá."
+      },
+      "contentSha256": "c360ad6bbddb0c5b432d9dfc9d992986d39c19717f75ec513ab6b3df6038a4a2"
     },
     "F19": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 278/2008 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 29, F19; Příloha č. 2, Provádění staveb, jejich změn a odstraňování; § 14 písm. f) a § 155 písm. b) zákona č. 283/2021 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Živnost zahrnuje vedení realizace. Oprávnění konkrétního člověka k odbornému vedení jako stavbyvedoucí se posuzuje samostatně podle stavebního a autorizačního zákona. Text předpisu: https://e-sbirka.gov.cz/sb/2008/278"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 278/2008 Sb.",
+        "locator": "Příloha č. 2, Provádění staveb, jejich změn a odstraňování; § 14 písm. f) a § 155 písm. b) zákona č. 283/2021 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2008-278",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Živnost zahrnuje vedení realizace. Oprávnění konkrétního člověka k odbornému vedení jako stavbyvedoucí se posuzuje samostatně podle stavebního a autorizačního zákona."
+      },
+      "contentSha256": "39c677348a66d68add6fc81e9ba0e6a02d24378677dbc13f56d1a892b0cdcf2d"
     },
     "F20": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 278/2008 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 29, F20; Příloha č. 4, obor č. 70; § 161 odst. 2 zákona č. 283/2021 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Výkon technického dozoru je uveden u oboru č. 70. Toto živnostenské zařazení nenahrazuje oprávnění podle autorizačního zákona tam, kde je stavební zákon vyžaduje. Text předpisu: https://e-sbirka.gov.cz/sb/2008/278"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 278/2008 Sb.",
+        "locator": "Příloha č. 4, obor č. 70; § 161 odst. 2 zákona č. 283/2021 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2008-278",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Výkon technického dozoru je uveden u oboru č. 70. Toto živnostenské zařazení nenahrazuje oprávnění podle autorizačního zákona tam, kde je stavební zákon vyžaduje."
+      },
+      "contentSha256": "585af53506f53e38372ee564f13b3dd712a7a9005c0512e1fe8f08ebb1b8aae5"
     },
     "G1": {
       "pass1": null,
@@ -7915,8 +7983,25 @@
       "contentSha256": "60e53294da88bf2cb499c6e7d037c1bb8eb5b5c4348ccf75d3b282eb6dcc99ea"
     },
     "F3": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 278/2008 Sb. a zákon č. 283/2021 Sb.",
+        "locator": "§ 73a živnostenského zákona, přílohy č. 2 a 4 k NV č. 278/2008 Sb., § 14, § 155, § 159, § 161 a § 165 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2008-278",
+        "version": "Právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Kontrola dvou výukových bloků a čtyř otázek s klíči ČKAIT, str. 28–29."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 278/2008 Sb. a zákon č. 283/2021 Sb.",
+        "locator": "§ 73a živnostenského zákona, přílohy č. 2 a 4 k NV č. 278/2008 Sb., § 14, § 155, § 159, § 161 a § 165 stavebního zákona",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201",
+        "version": "Druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřena obsahová náplň stavební živnosti i živnostenské zařazení technického dozoru. Odlišeny stavební dozor, stavbyvedoucí, dozor projektanta a technický dozor stavebníka."
+      },
+      "contentSha256": "2e9c2aef118ac4a5e691f21bfa2af11dd3c3f7983d14379831d1450f32c63069"
     },
     "G1": {
       "pass1": null,

@@ -368,18 +368,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "F17": [
-    "Který předpis stanoví obsahové náplně živností?",
-    null
-  ],
-  "F18": [
-    "Jaké činnosti zahrnuje živnost Provádění staveb, jejich změn a odstraňování?",
-    null
-  ],
-  "F19": [
-    "Jakou činností je vedení realizace staveb a jejich změn?",
-    null
-  ],
   "G1": [
     "Co jsou povrchové vody?",
     null

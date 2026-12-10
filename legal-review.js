@@ -1238,6 +1238,16 @@ const legalReviewNotes = {
     "exam": "obchodní firmou nebo názvem nebo jménem a příjmením podnikatele a jeho identifikačním číslem osoby",
     "law": "Vedle základních údajů se u mobilních provozoven a automatů doplňuje údaj o sídle nebo adresa odštěpného závodu zahraniční osoby. Pro označení provozoven určených pro spotřebitele platí také další požadavky podle odstavce 8.",
     "note": "Klíč uvádí základní označení společné pro všechny provozovny."
+  },
+  "F20": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "effective": "2026-12-01",
+    "reference": "Příloha č. 4, obor č. 70 nařízení vlády č. 278/2008 Sb.; § 161 odst. 2 zákona č. 283/2021 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2021-283/zneni-20261201#p161-2",
+    "exam": "obsahem oboru činnosti „Služby v oblasti administrativní správy a služby organizačně hospodářské povahy“ živnosti volné",
+    "law": "Pokud je stavba financována z veřejných prostředků a provádí ji stavební podnikatel jako zhotovitel, stavebník zajišťuje technický dozor stavebníka fyzickou osobou oprávněnou podle autorizačního zákona.",
+    "note": "Zkušební klíč určuje obor živnosti. Zvláštní kvalifikace se u konkrétní stavby posuzuje samostatně."
   }
 };
 const legalEdition='2026-11-25';
