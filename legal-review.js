@@ -1248,6 +1248,33 @@ const legalReviewNotes = {
     "exam": "obsahem oboru činnosti „Služby v oblasti administrativní správy a služby organizačně hospodářské povahy“ živnosti volné",
     "law": "Pokud je stavba financována z veřejných prostředků a provádí ji stavební podnikatel jako zhotovitel, stavebník zajišťuje technický dozor stavebníka fyzickou osobou oprávněnou podle autorizačního zákona.",
     "note": "Zkušební klíč určuje obor živnosti. Zvláštní kvalifikace se u konkrétní stavby posuzuje samostatně."
+  },
+  "G3": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "reference": "§ 4 odst. 1 a 2 zákona č. 274/2001 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2001-274#p4",
+    "exam": "kraj v samostatné působnosti",
+    "law": "Kraj v samostatné působnosti zajišťuje zpracování a schvaluje plán rozvoje pro své území.",
+    "note": "Výsledek zkouškového klíče odpovídá zákonu; odkaz na § 6 v podkladu je chybný."
+  },
+  "G4": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "reference": "§ 6 a 8 zákona č. 254/2001 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2001-254#p8",
+    "exam": "ten, kdo k tomu získal povolení vodoprávního úřadu, a bez povolení každý, jde‑li o obecné nakládání s povrchovými vodami",
+    "law": "Bez povolení je možné obecné nakládání s povrchovými vodami za podmínek § 6. Další případy bez povolení upravuje § 8.",
+    "note": "Zkouškový klíč není úplný výčet výjimek. Od 1. 12. 2026 zahrnuje § 8 i případy související s podzemní a srážkovou vodou na stavbě."
+  },
+  "G8": {
+    "status": "difference",
+    "checked": "2026-12-10",
+    "reference": "§ 1 odst. 3 písm. a) zákona č. 274/2001 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2001-274#p1-3-a",
+    "exam": "vodovod, který má denní produkci vody vyšší než 10 m3 dodávané vody",
+    "law": "Objemovým kritériem je alespoň 10 m³ pitné nebo odpadní vody denně ze zjištěného ročního průměru.",
+    "note": "Původní klíč vylučuje přesně 10 m³ a neuvádí roční průměr. Původní položka zůstává mimo simulaci. Výukové režimy pracují s opravenou formulací."
   }
 };
 const legalEdition='2026-11-25';

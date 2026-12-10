@@ -368,30 +368,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "G1": [
-    "Co jsou povrchové vody?",
-    null
-  ],
-  "G2": [
-    "Co jsou podzemní vody?",
-    null
-  ],
-  "G3": [
-    "Kdo zpracovává a schvaluje plán rozvoje vodovodů a kanalizací?",
-    null
-  ],
-  "G5": [
-    "Co je vodní tok?",
-    null
-  ],
-  "G6": [
-    "Jakým způsobem stanoví vodoprávní úřad ochranná pásma zdrojů pitné vody?",
-    null
-  ],
-  "G7": [
-    "Které další stavby se považují za vodní díla?",
-    null
-  ],
   "G9": [
     "Co je odpad podle zákona o odpadech?",
     null

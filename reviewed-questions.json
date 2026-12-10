@@ -3603,77 +3603,100 @@
     "src": "Příloha č. 4, obor č. 70; § 161 odst. 2 zákona č. 283/2021 Sb. – Nařízení vlády č. 278/2008 Sb."
   },
   "G1": {
+    "q": "Co jsou povrchové vody podle vodního zákona?",
     "options": [
-      "vody přirozeně se vyskytující na zemském povrchu",
-      "výhradně vody v pásmu nasycení pod povrchem",
-      "pouze voda v umělé vodovodní síti",
-      "všechny vody v uzavřených zásobnících bez ohledu na původ"
-    ],
-    "kind": "curated"
-  },
-  "G2": {
-    "options": [
-      "vody přirozeně se vyskytující pod zemským povrchem v pásmu nasycení v přímém styku s horninami",
-      "výhradně vody tekoucí po zemském povrchu",
-      "voda uložená v každém sklepním zásobníku",
-      "výhradně srážková voda v atmosféře"
-    ],
-    "kind": "curated"
-  },
-  "G3": {
-    "options": [
-      "kraj v samostatné působnosti",
-      "každá obec samostatně pro celý kraj",
-      "Ministerstvo financí",
-      "katastrální úřad"
-    ],
-    "kind": "curated"
-  },
-  "G4": {
-    "options": [
-      "ten, kdo k tomu získal povolení vodoprávního úřadu, a bez povolení každý, jde‑li o obecné nakládání s povrchovými vodami",
-      "výhradně vlastník pozemku, vždy bez povolení",
-      "každý bez povolení i při odběru podzemní vody",
-      "výhradně správce vodního toku bez možnosti povolení jiné osobě"
-    ],
-    "kind": "curated"
-  },
-  "G5": {
-    "options": [
-      "povrchové vody tekoucí v korytě vlastním spádem trvale nebo po převažující část roku, včetně vod v nich uměle vzdutých",
-      "veškeré vody stojící v uzavřených nádržích",
-      "voda v každém umělém vodovodním potrubí",
-      "výhradně příležitostné kaluže po dešti"
-    ],
-    "kind": "curated"
-  },
-  "G6": {
-    "options": [
-      "na návrh nebo z vlastního podnětu opatřením obecné povahy",
-      "pouhou soukromou dohodou mezi vlastníky",
-      "výhradně zápisem do stavebního deníku",
-      "pouze ústním pokynem provozovatele zdroje"
-    ],
-    "kind": "curated"
-  },
-  "G7": {
-    "options": [
-      "stavby sloužící k nakládání s vodami i v případě, že se v nich momentálně žádná voda nenachází",
-      "pouze stavby, které jsou nepřetržitě naplněny vodou",
-      "výhradně budovy s číslem popisným",
-      "každá stavba, v níž se nachází umyvadlo"
-    ],
-    "kind": "curated"
-  },
-  "G8": {
-    "options": [
-      "Více než 10 m³.",
-      "Více než 100 m³.",
-      "Více než 1 000 m³.",
-      "Denní produkce není kritériem."
+      "Vody přirozeně se vyskytující na zemském povrchu.",
+      "Všechny vody v potrubí veřejného vodovodu.",
+      "Vody v pásmu nasycení v přímém styku s horninami.",
+      "Pouze vody trvale tekoucí korytem."
     ],
     "kind": "curated",
-    "q": "Jaká denní produkce dodávané vody je jedním z kritérií působnosti zákona o vodovodech a kanalizacích pro veřejnou potřebu?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 1 a § 3 odst. 2 – Zákon č. 254/2001 Sb."
+  },
+  "G2": {
+    "q": "Které vody jsou podle vodního zákona podzemní?",
+    "options": [
+      "Přirozeně se vyskytující vody pod povrchem v pásmu nasycení a v přímém styku s horninami.",
+      "Každá voda v technické nádrži umístěné pod terénem.",
+      "Pouze povrchové vody v dočasně zakrytém korytě.",
+      "Výhradně vodní pára v nenasycených pórech."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 – Zákon č. 254/2001 Sb."
+  },
+  "G3": {
+    "q": "Kdo zajišťuje zpracování a schvaluje plán rozvoje vodovodů a kanalizací pro území kraje?",
+    "options": [
+      "Kraj v samostatné působnosti.",
+      "Kraj v přenesené působnosti.",
+      "Každá obec samostatně pro celé území kraje.",
+      "Ministerstvo zemědělství namísto kraje pro území každého jednotlivého kraje."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 4 odst. 1 a 2 – Zákon č. 274/2001 Sb."
+  },
+  "G4": {
+    "q": "Kdo smí bez povolení obecně nakládat s povrchovými vodami pro vlastní potřebu, pokud k tomu nepotřebuje zvláštní technické zařízení?",
+    "options": [
+      "Každý, kdo dodrží zákonné podmínky a případná omezení obecného nakládání.",
+      "Pouze vlastník pozemku u vody.",
+      "Pouze správce vodního toku.",
+      "Pouze držitel povolení k odběru podzemní vody."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 6 odst. 1 a 3 a § 8 odst. 1–3 – Zákon č. 254/2001 Sb."
+  },
+  "G5": {
+    "q": "Které povrchové vody vodní zákon označuje za vodní toky?",
+    "options": [
+      "Vody tekoucí vlastním spádem v korytě trvale nebo po převážnou část roku, včetně vod v nich uměle vzdutých.",
+      "Pouze vody ve vodovodu, kde proudí tlakem čerpadla.",
+      "Všechny vody v nádržích bez ohledu na souvislost s korytem.",
+      "Pouze vody v přirozeném korytě bez uměle vzdutých úseků."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 43 odst. 1 – Zákon č. 254/2001 Sb."
+  },
+  "G6": {
+    "q": "Jak stanoví vodoprávní úřad ochranné pásmo vymezeného zdroje pitné vody?",
+    "options": [
+      "Opatřením obecné povahy na návrh nebo z vlastního podnětu.",
+      "Soukromou dohodou provozovatele s vlastníky pozemků.",
+      "Vyhláškou obce bez postupu vodoprávního úřadu.",
+      "Zápisem dokladu o jakosti vody do provozního deníku."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 30 odst. 1 – Zákon č. 254/2001 Sb."
+  },
+  "G7": {
+    "q": "Přestává být stavba vodním dílem jen proto, že v ní momentálně není voda?",
+    "options": [
+      "Ne. Rozhoduje zákonem vymezený účel stavby a to, zda nejde o vyloučený případ.",
+      "Ano, jakmile voda dočasně vyschne.",
+      "Ano, pokud voda v nádrži nestojí po celý rok.",
+      "Ano, pokud stavba neslouží k odběru pitné vody."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 55 odst. 1 a 3 – Zákon č. 254/2001 Sb."
+  },
+  "G8": {
+    "q": "Jaká je dolní hranice průměrné denní produkce pitné nebo odpadní vody z ročního průměru podle § 1 odst. 3 písm. a) zákona č. 274/2001 Sb.?",
+    "options": [
+      "10 m³ za den, včetně přesně 10 m³.",
+      "Více než 10 m³ za den; přesně 10 m³ nestačí.",
+      "10 m³ celkem za rok.",
+      "50 m³ za den."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 1 odst. 3 písm. a) a odst. 4–5 – Zákon č. 274/2001 Sb."
   },
   "G9": {
     "options": [

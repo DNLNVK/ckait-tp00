@@ -7489,16 +7489,18 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "G",
-    "source": "ČKAIT V4, 30. 7. 2026; Vodní zákon 254/2001 Sb.; 274/2001 Sb.; 541/2020 Sb.; 100/2001 Sb.; 114/1992 Sb.; 201/2012 Sb.; 73/2012 Sb.; 383/2012 Sb.; 76/2002 Sb.; 25/2008 Sb. Výklad vychází ze zkušebního podkladu; u konkrétního záměru ověř aktuální předpis. Dílčí aktualizace 2. 12. 2026: zákon 215/2026 Sb.; https://www.zakonyprolidi.cz/cs/2026-215 . Nejde o kompletní revizi ani nové vydání ČKAIT.",
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026; zákony č. 254/2001 Sb. a č. 274/2001 Sb., ověřeno k 10. 12. 2026.",
     "blocks": [
       {
         "title": "Povrchové a podzemní vody",
         "intro": "Voda v krajině není jen materiál, který lze libovolně odčerpat. Způsob jejího výskytu a nakládání určuje právní režim.",
         "paragraphs": [
-          "Povrchové vody se přirozeně vyskytují na povrchu země. Podzemní voda se nachází v pásmu nasycení v přímém styku s horninami. Vodní tok je povrchová voda tekoucí korytem vlastním spádem trvale nebo po převážnou část roku, včetně umělého vzdutí.",
-          "Obecné nakládání s povrchovými vodami se za zákonných podmínek obejde bez povolení, například běžné užití bez zvláštního technického zařízení. Odběr podzemní vody nebo jiné nakládání uvedené v § 8 zpravidla vyžaduje povolení; vlastnictví pozemku toto oprávnění samo nezakládá."
+          "Povrchová voda se přirozeně vyskytuje na povrchu. Dočasné zakrytí toku její povahu nemění. Podzemní voda se přirozeně vyskytuje pod povrchem v pásmu nasycení v přímém styku s horninami; zákon zahrnuje i vodu ve studních a v podzemních drenážních systémech.",
+          "Vodní tok je povrchová voda, která teče korytem vlastním spádem trvale nebo po převažující část roku. Součástí toku jsou i vody, které jsou v něm uměle vzduté.",
+          "Povrchovou vodu lze za podmínek § 6 užívat pro vlastní potřebu bez povolení, pokud k tomu není třeba zvláštní technické zařízení. Odběr podzemní vody podle § 8 odst. 1 obecně vyžaduje povolení. Vlastnictví pozemku samo o sobě oprávnění k odběru nezakládá.",
+          "Čerpání podzemní vody ke snížení hladiny se posuzuje podle § 8 odst. 1 písm. b) bodu 3. Od 1. 12. 2026 se povolení podle tohoto bodu nevyžaduje při čerpání a řízeném odvádění podzemní vody do kanalizace při provádění stavby. Samostatně se posuzují podmínky odvádění vody do kanalizace."
         ],
-        "example": "Při stavbě je nutné snížit hladinu podzemní vody. Čerpání nelze automaticky považovat za obecné nakládání s povrchovou vodou; ověří se povolení odběru a způsob vypouštění.",
+        "example": "U stavební jámy je rozdíl mezi odčerpáním stojící srážkové vody a snížením hladiny podzemní vody. U podzemní vody sleduj účel čerpání i to, kam a jak se odvádí. Výjimku pro řízené odvádění do kanalizace nelze automaticky přenést na vypouštění do vodního toku.",
         "key": "Podzemní voda není totéž co povrchová; obecné nakládání bez povolení má zákonné hranice.",
         "ids": [
           "G1",
@@ -7517,19 +7519,20 @@ const lectureData = [
           "why": "Vlastnictví pozemku nenahrazuje povolení nakládání s vodami."
         },
         "sourceNotes": [
-          "Novela 215/2026 Sb. — Změna § 8 vodního zákona od 1. 12. 2026: vymezené vsakování či akumulace srážkové vody a následné využití nebo řízené odvádění do kanalizace nepotřebují povolení k nakládání s vodami. Jiná povolení a podmínky mohou být nadále potřebné."
+          "Vodní zákon: § 2 odst. 1 a 2, § 3 odst. 1, § 6, § 8 a § 43.",
+          "Od 1. 12. 2026 není povolení k nakládání s vodami třeba ani ke vsakování srážkové vody nebo k její akumulaci s následným využitím či řízeným odváděním do kanalizace (§ 8 odst. 3 písm. i) a j), novela č. 215/2026 Sb.)."
         ]
       },
       {
         "title": "Vodní díla, ochranná pásma a veřejné sítě",
         "intro": "Ochrana zdroje, veřejná síť a povolení vodního díla jsou samostatné věci.",
         "paragraphs": [
-          "Vodní dílo je stavba sloužící zákonem vymezeným vodohospodářským účelům; nemusí být právě naplněna vodou. Ochranná pásma zdrojů pitné vody vymezuje vodoprávní úřad opatřením obecné povahy na návrh nebo z vlastního podnětu.",
-          "Plán rozvoje vodovodů a kanalizací pořizuje a schvaluje kraj v samostatné působnosti. Zákon o vodovodech a kanalizacích se vztahuje mj. na sítě s denní produkcí nad 10 m³ nebo s alespoň 50 trvale využívajícími osobami; existují i další pravidla působnosti.",
-          "Pásmo zdroje chrání kvalitu a vydatnost vody, zatímco ochranné pásmo řadu chrání samotnou infrastrukturu. Nezaměňuj je."
+          "U vodního díla rozhoduje účel stavby podle § 55 vodního zákona. Dočasná absence vody vodní dílo sama o sobě nevylučuje. Zákon také určuje výjimky, například vodovodní a kanalizační přípojky.",
+          "Ochranné pásmo vymezeného vodního zdroje stanoví vodoprávní úřad opatřením obecné povahy. Pásmo zdroje chrání jeho vydatnost, jakost a zdravotní nezávadnost; ochranné pásmo řadu nebo stoky chrání infrastrukturu.",
+          "Kraj v samostatné působnosti zajišťuje zpracování a schvaluje plán rozvoje pro své území (§ 4 zákona č. 274/2001 Sb.). Mezi kritéria působnosti zákona podle § 1 patří nejméně 50 trvalých uživatelů nebo alespoň 10 m³ pitné či odpadní vody denně v ročním průměru. Zákon zahrnuje také provozně související sítě a upravuje výluky i rozšíření působnosti."
         ],
-        "example": "Prázdná retenční nádrž neztrácí svůj vodohospodářský účel jen proto, že po suchém období neobsahuje vodu. U nového objektu v okolí zdroje se ověří konkrétní podmínky ochranného pásma.",
-        "key": "Kraj plánuje rozvoj sítí, vodoprávní úřad stanovuje pásma zdrojů; vodní dílo určuje účel.",
+        "example": "Vodovod trvale využívá 45 lidí. Pokud průměrná denní produkce pitné vody činí přesně 10 m³ v ročním průměru, splňuje produkční kritérium. Počet uživatelů a objem jsou alternativní kritéria.",
+        "key": "Kraj schvaluje plán podle § 4. Pro produkční kritérium se počítá i přesně 10 m³ denně v ročním průměru.",
         "ids": [
           "G3",
           "G6",
@@ -7537,124 +7540,127 @@ const lectureData = [
           "G8"
         ],
         "check": {
-          "q": "Je prázdná nádrž automaticky vyloučena z kategorie vodních děl?",
+          "q": "Splňuje vodovod produkční kritérium, pokud je roční průměr denní produkce pitné vody přesně 10 m³?",
           "a": [
-            "Ne, rozhoduje její účel a zákonné vymezení.",
-            "Ano, vždy.",
-            "Ano, dokud neprší."
+            "Ano, hranice zahrnuje i přesně 10 m³.",
+            "Ne, musí ji překročit.",
+            "Ne, i při této produkci jej musí využívat nejméně 50 lidí."
           ],
           "correct": 0,
-          "why": "§ 55 vymezuje stavby podle účelu."
+          "why": "§ 1 odst. 3 písm. a) stanoví alternativní kritéria; limit produkce je včetně 10 m³."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 254/2001 Sb., § 30 a § 55; zákon č. 274/2001 Sb., § 1, § 4 a § 23."
+        ]
       }
     ],
     "exam": [
       {
         "id": "G1",
-        "q": "Povrchové vody jsou…",
+        "q": "Co jsou povrchové vody podle vodního zákona?",
         "a": [
-          "vody přirozeně se vyskytující na zemském povrchu",
-          "výhradně vody v pásmu nasycení pod povrchem",
-          "pouze voda v umělé vodovodní síti",
-          "všechny vody v uzavřených zásobnících bez ohledu na původ"
+          "Vody přirozeně se vyskytující na zemském povrchu.",
+          "Všechny vody v potrubí veřejného vodovodu.",
+          "Vody v pásmu nasycení v přímém styku s horninami.",
+          "Pouze vody trvale tekoucí korytem."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Podzemní voda není totéž co povrchová; obecné nakládání bez povolení má zákonné hranice. Právní opora: § 2 odst. 1 vodního zákona."
+        "why": "Povrchové vody mohou stát i téct. Dočasný průtok zakrytým úsekem, dutinou pod zemí nebo nadzemním vedením jejich povahu sám o sobě nemění."
       },
       {
         "id": "G2",
-        "q": "Podzemní vody jsou…",
+        "q": "Které vody jsou podle vodního zákona podzemní?",
         "a": [
-          "vody přirozeně se vyskytující pod zemským povrchem v pásmu nasycení v přímém styku s horninami",
-          "výhradně vody tekoucí po zemském povrchu",
-          "voda uložená v každém sklepním zásobníku",
-          "výhradně srážková voda v atmosféře"
+          "Přirozeně se vyskytující vody pod povrchem v pásmu nasycení a v přímém styku s horninami.",
+          "Každá voda v technické nádrži umístěné pod terénem.",
+          "Pouze povrchové vody v dočasně zakrytém korytě.",
+          "Výhradně vodní pára v nenasycených pórech."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Podzemní voda není totéž co povrchová; obecné nakládání bez povolení má zákonné hranice. Právní opora: § 2 odst. 2 vodního zákona."
+        "why": "Zákon mezi podzemní vody výslovně zahrnuje také vody protékající podzemními drenážními systémy a vody ve studních."
       },
       {
         "id": "G4",
-        "q": "Kdo je oprávněn nakládat s povrchovými nebo podzemními vodami?",
+        "q": "Kdo smí bez povolení obecně nakládat s povrchovými vodami pro vlastní potřebu, pokud k tomu nepotřebuje zvláštní technické zařízení?",
         "a": [
-          "ten, kdo k tomu získal povolení vodoprávního úřadu, a bez povolení každý, jde‑li o obecné nakládání s povrchovými vodami",
-          "výhradně vlastník pozemku, vždy bez povolení",
-          "každý bez povolení i při odběru podzemní vody",
-          "výhradně správce vodního toku bez možnosti povolení jiné osobě"
+          "Každý, kdo dodrží zákonné podmínky a případná omezení obecného nakládání.",
+          "Pouze vlastník pozemku u vody.",
+          "Pouze správce vodního toku.",
+          "Pouze držitel povolení k odběru podzemní vody."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Podzemní voda není totéž co povrchová; obecné nakládání bez povolení má zákonné hranice. Právní opora: § 8 vodního zákona."
+        "why": "Obecné nakládání podle § 6 nepotřebuje povolení. Pro činnosti vymezené v § 8 se jinak postupuje podle pravidel pro povolování a zákonných výjimek."
       },
       {
         "id": "G5",
-        "q": "Vodní toky jsou…",
+        "q": "Které povrchové vody vodní zákon označuje za vodní toky?",
         "a": [
-          "povrchové vody tekoucí v korytě vlastním spádem trvale nebo po převažující část roku, včetně vod v nich uměle vzdutých",
-          "veškeré vody stojící v uzavřených nádržích",
-          "voda v každém umělém vodovodním potrubí",
-          "výhradně příležitostné kaluže po dešti"
+          "Vody tekoucí vlastním spádem v korytě trvale nebo po převážnou část roku, včetně vod v nich uměle vzdutých.",
+          "Pouze vody ve vodovodu, kde proudí tlakem čerpadla.",
+          "Všechny vody v nádržích bez ohledu na souvislost s korytem.",
+          "Pouze vody v přirozeném korytě bez uměle vzdutých úseků."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Podzemní voda není totéž co povrchová; obecné nakládání bez povolení má zákonné hranice. Právní opora: § 43 vodního zákona."
+        "why": "Vedle proudění vlastním spádem a převážné části roku zákon počítá i s uměle vzdutými vodami v toku."
       },
       {
         "id": "G3",
-        "q": "Plán rozvoje vodovodů a kanalizací zpracovává a schvaluje…",
+        "q": "Kdo zajišťuje zpracování a schvaluje plán rozvoje vodovodů a kanalizací pro území kraje?",
         "a": [
-          "kraj v samostatné působnosti",
-          "každá obec samostatně pro celý kraj",
-          "Ministerstvo financí",
-          "katastrální úřad"
+          "Kraj v samostatné působnosti.",
+          "Kraj v přenesené působnosti.",
+          "Každá obec samostatně pro celé území kraje.",
+          "Ministerstvo zemědělství namísto kraje pro území každého jednotlivého kraje."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Kraj plánuje rozvoj sítí, vodoprávní úřad stanovuje pásma zdrojů; vodní dílo určuje účel. Právní opora: § 6 zákona o vodovodech a kanalizacích."
+        "why": "Právní opora je § 4. Ministerstvo zajišťuje plán pro území státu podle § 4 odst. 7."
       },
       {
         "id": "G6",
-        "q": "Ochranná pásma vodních zdrojů využívaných nebo využitelných pro zásobování pitnou vodou stanoví vodoprávní úřady…",
+        "q": "Jak stanoví vodoprávní úřad ochranné pásmo vymezeného zdroje pitné vody?",
         "a": [
-          "na návrh nebo z vlastního podnětu opatřením obecné povahy",
-          "pouhou soukromou dohodou mezi vlastníky",
-          "výhradně zápisem do stavebního deníku",
-          "pouze ústním pokynem provozovatele zdroje"
+          "Opatřením obecné povahy na návrh nebo z vlastního podnětu.",
+          "Soukromou dohodou provozovatele s vlastníky pozemků.",
+          "Vyhláškou obce bez postupu vodoprávního úřadu.",
+          "Zápisem dokladu o jakosti vody do provozního deníku."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Kraj plánuje rozvoj sítí, vodoprávní úřad stanovuje pásma zdrojů; vodní dílo určuje účel. Právní opora: § 30 vodního zákona."
+        "why": "Vodoprávní úřad používá opatření obecné povahy. Účelem pásma je chránit vydatnost, jakost a zdravotní nezávadnost zdroje."
       },
       {
         "id": "G7",
-        "q": "Vodními díly jsou také…",
+        "q": "Přestává být stavba vodním dílem jen proto, že v ní momentálně není voda?",
         "a": [
-          "stavby sloužící k nakládání s vodami i v případě, že se v nich momentálně žádná voda nenachází",
-          "pouze stavby, které jsou nepřetržitě naplněny vodou",
-          "výhradně budovy s číslem popisným",
-          "každá stavba, v níž se nachází umyvadlo"
+          "Ne. Rozhoduje zákonem vymezený účel stavby a to, zda nejde o vyloučený případ.",
+          "Ano, jakmile voda dočasně vyschne.",
+          "Ano, pokud voda v nádrži nestojí po celý rok.",
+          "Ano, pokud stavba neslouží k odběru pitné vody."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Kraj plánuje rozvoj sítí, vodoprávní úřad stanovuje pásma zdrojů; vodní dílo určuje účel. Právní opora: § 55 vodního zákona."
+        "why": "Například dočasně prázdná protipovodňová nádrž neztrácí svůj účel. Zároveň zákon některé stavby z kategorie vodních děl výslovně vylučuje."
       },
       {
         "id": "G8",
-        "q": "Jaká denní produkce dodávané vody je jedním z kritérií působnosti zákona o vodovodech a kanalizacích pro veřejnou potřebu?",
+        "q": "Jaká je dolní hranice průměrné denní produkce pitné nebo odpadní vody z ročního průměru podle § 1 odst. 3 písm. a) zákona č. 274/2001 Sb.?",
         "a": [
-          "Více než 10 m³.",
-          "Více než 100 m³.",
-          "Více než 1 000 m³.",
-          "Denní produkce není kritériem."
+          "10 m³ za den, včetně přesně 10 m³.",
+          "Více než 10 m³ za den; přesně 10 m³ nestačí.",
+          "10 m³ celkem za rok.",
+          "50 m³ za den."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Kraj plánuje rozvoj sítí, vodoprávní úřad stanovuje pásma zdrojů; vodní dílo určuje účel. Právní opora: § 1 zákona o vodovodech a kanalizacích."
+        "why": "Hranice je včetně 10 m³ denně v ročním průměru. Alternativním kritériem je alespoň 50 trvalých uživatelů; zákon upravuje také další případy a výluky."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "G2",

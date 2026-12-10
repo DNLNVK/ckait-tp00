@@ -5685,36 +5685,172 @@
       "contentSha256": "585af53506f53e38372ee564f13b3dd712a7a9005c0512e1fe8f08ebb1b8aae5"
     },
     "G1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 254/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 29, G1; § 2 odst. 1 a § 3 odst. 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Povrchové vody mohou stát i téct. Dočasný průtok zakrytým úsekem, dutinou pod zemí nebo nadzemním vedením jejich povahu sám o sobě nemění. Text předpisu: https://e-sbirka.gov.cz/sb/2001/254"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 254/2001 Sb.",
+        "locator": "§ 2 odst. 1 a § 3 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-254",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Povrchové vody mohou stát i téct. Dočasný průtok zakrytým úsekem, dutinou pod zemí nebo nadzemním vedením jejich povahu sám o sobě nemění."
+      },
+      "contentSha256": "27c582846fe0b39dece1c147e9935fc34f0cd83bede77bbba73067e9b00c2acf"
     },
     "G2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 254/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 29, G2; § 2 odst. 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Zákon mezi podzemní vody výslovně zahrnuje také vody protékající podzemními drenážními systémy a vody ve studních. Text předpisu: https://e-sbirka.gov.cz/sb/2001/254"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 254/2001 Sb.",
+        "locator": "§ 2 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-254",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Zákon mezi podzemní vody výslovně zahrnuje také vody protékající podzemními drenážními systémy a vody ve studních."
+      },
+      "contentSha256": "4e7fec7220299b4978f85fa29c3cf72c955a8d79800c86763641f88c25ef6763"
     },
     "G3": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 274/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 29, G3; § 4 odst. 1 a 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Právní opora je § 4. Ministerstvo zajišťuje plán pro území státu podle § 4 odst. 7. Text předpisu: https://e-sbirka.gov.cz/sb/2001/274"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 274/2001 Sb.",
+        "locator": "§ 4 odst. 1 a 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-274",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Právní opora je § 4. Ministerstvo zajišťuje plán pro území státu podle § 4 odst. 7."
+      },
+      "contentSha256": "3a8d3a67465a20dcdd5b7d0d8732cf618a346d0de16baf51dd2da2a55a241405"
     },
     "G4": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 254/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 29, G4; § 6 odst. 1 a 3 a § 8 odst. 1–3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Obecné nakládání podle § 6 nepotřebuje povolení. Pro činnosti vymezené v § 8 se jinak postupuje podle pravidel pro povolování a zákonných výjimek. Text předpisu: https://e-sbirka.gov.cz/sb/2001/254"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 254/2001 Sb.",
+        "locator": "§ 6 odst. 1 a 3 a § 8 odst. 1–3",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-254",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Obecné nakládání podle § 6 nepotřebuje povolení. Pro činnosti vymezené v § 8 se jinak postupuje podle pravidel pro povolování a zákonných výjimek."
+      },
+      "contentSha256": "a063eed40ebf2a6e16d3e92651e81c9f10eaeb1f798f53e819f8ab1b3756754c"
     },
     "G5": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 254/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 29, G5; § 43 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Vedle proudění vlastním spádem a převážné části roku zákon počítá i s uměle vzdutými vodami v toku. Text předpisu: https://e-sbirka.gov.cz/sb/2001/254"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 254/2001 Sb.",
+        "locator": "§ 43 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-254",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Vedle proudění vlastním spádem a převážné části roku zákon počítá i s uměle vzdutými vodami v toku."
+      },
+      "contentSha256": "539b789e1a07524130efe87205c60702f81d95ad62aefe62332e93a7ff5c1fb6"
     },
     "G6": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 254/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 29, G6; § 30 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Vodoprávní úřad používá opatření obecné povahy. Účelem pásma je chránit vydatnost, jakost a zdravotní nezávadnost zdroje. Text předpisu: https://e-sbirka.gov.cz/sb/2001/254"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 254/2001 Sb.",
+        "locator": "§ 30 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-254",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Vodoprávní úřad používá opatření obecné povahy. Účelem pásma je chránit vydatnost, jakost a zdravotní nezávadnost zdroje."
+      },
+      "contentSha256": "87388b526f2fd81115940531f7b4639aaa468fe569935907043e515741e39c08"
     },
     "G7": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 254/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 29, G7; § 55 odst. 1 a 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Například dočasně prázdná protipovodňová nádrž neztrácí svůj účel. Zároveň zákon některé stavby z kategorie vodních děl výslovně vylučuje. Text předpisu: https://e-sbirka.gov.cz/sb/2001/254"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 254/2001 Sb.",
+        "locator": "§ 55 odst. 1 a 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-254",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Například dočasně prázdná protipovodňová nádrž neztrácí svůj účel. Zároveň zákon některé stavby z kategorie vodních děl výslovně vylučuje."
+      },
+      "contentSha256": "0984aef52cea0abc7644f53db57d031cd88aa9bd8a80bee7619b9fb6360f40de"
     },
     "G8": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 274/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 29, G8; § 1 odst. 3 písm. a) a odst. 4–5",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Hranice je včetně 10 m³ denně v ročním průměru. Alternativním kritériem je alespoň 50 trvalých uživatelů; zákon upravuje také další případy a výluky. Text předpisu: https://e-sbirka.gov.cz/sb/2001/274"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 274/2001 Sb.",
+        "locator": "§ 1 odst. 3 písm. a) a odst. 4–5",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-274",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Hranice je včetně 10 m³ denně v ročním průměru. Alternativním kritériem je alespoň 50 trvalých uživatelů; zákon upravuje také další případy a výluky."
+      },
+      "contentSha256": "f31c226e4afef1bad6acd69b2b1577604b43a45d0876b7aedc450a415d487210"
     },
     "G9": {
       "pass1": null,
@@ -8004,8 +8140,25 @@
       "contentSha256": "2e9c2aef118ac4a5e691f21bfa2af11dd3c3f7983d14379831d1450f32c63069"
     },
     "G1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákony č. 254/2001 Sb. a č. 274/2001 Sb.",
+        "locator": "§ 2, 3, 6, 8, 30, 43 a 55 vodního zákona; § 1, 4 a 23 zákona o vodovodech a kanalizacích",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-254",
+        "version": "Právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Kontrola dvou výukových bloků a osmi otázek s klíči ČKAIT, str. 29."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákony č. 254/2001 Sb. a č. 274/2001 Sb.",
+        "locator": "§ 2, 3, 6, 8, 30, 43 a 55 vodního zákona; § 1, 4 a 23 zákona o vodovodech a kanalizacích",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-274",
+        "version": "Druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny definice, výjimky z nakládání s vodami, pravomoci i rozdíl mezi aktuálním právem a původním klíčem G8. Novela č. 215/2026 Sb., čl. LIII body 2–4 a čl. LXXXV písm. a)."
+      },
+      "contentSha256": "6776af81429209540a21746b49f19743a57bbda20e1b543fbd7454976f11f7e6"
     },
     "G2": {
       "pass1": null,
