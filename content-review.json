@@ -5202,16 +5202,67 @@
       "contentSha256": "1321630865475cf8d7f214496d42e3c9d64cc23b55e5f8f7b9b9aa4cdc2d9848"
     },
     "E16": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 27, E16; § 143 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Cílem je získat odborný návrh. Podmínky případné navazující zakázky na služby upravují § 143 odst. 2 a § 65. Text předpisu: https://www.zakonyprolidi.cz/cs/2016-134"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb.",
+        "locator": "§ 143 odst. 1",
+        "source": "https://e-sbirka.gov.cz/sb/2016/134?odkazId=37369313&predmetneDatum=2020-01-14",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Cílem je získat odborný návrh. Podmínky případné navazující zakázky na služby upravují § 143 odst. 2 a § 65."
+      },
+      "contentSha256": "63b706895cd807f08c8237da2f1be085b4e6c22a51ae791c3e5ae6952c6e0227"
     },
     "E17": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 27, E17; § 144 odst. 1, § 145 a § 146",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. V užší soutěži se posuzuje soulad žádostí se soutěžními podmínkami. Nevyloučené účastníky zadavatel následně vyzve k podání návrhu. Text předpisu: https://www.zakonyprolidi.cz/cs/2016-134"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb.",
+        "locator": "§ 144 odst. 1, § 145 a § 146",
+        "source": "https://e-sbirka.gov.cz/sb/2016/134?odkazId=37369313&predmetneDatum=2020-01-14",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. V užší soutěži se posuzuje soulad žádostí se soutěžními podmínkami. Nevyloučené účastníky zadavatel následně vyzve k podání návrhu."
+      },
+      "contentSha256": "a571f4728b204313d904c2e0b89a1c1f6002db76faf1d16e42e77f60d9a53593"
     },
     "E18": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 27, E18; § 174 odst. 2 a 4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Riziko může být na straně nabídky, poptávky nebo obou. Při částečném přenosu má být dodavatel skutečně vystaven výkyvům trhu s možnými nezanedbatelnými ztrátami. Text předpisu: https://www.zakonyprolidi.cz/cs/2016-134"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb.",
+        "locator": "§ 174 odst. 2 a 4",
+        "source": "https://e-sbirka.gov.cz/sb/2016/134?odkazId=196470609&zalozka=text",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Riziko může být na straně nabídky, poptávky nebo obou. Při částečném přenosu má být dodavatel skutečně vystaven výkyvům trhu s možnými nezanedbatelnými ztrátami."
+      },
+      "contentSha256": "f58317d4bd79e45bd09d8f96fe3ff286d375f52f3394558da69b54aa228a8709"
     },
     "F1": {
       "pass1": null,
@@ -7529,8 +7580,25 @@
       "contentSha256": "589baa6fd2f77e69b019026315608620b7038cb2210bf16e3a9b0fdef2ccf54e"
     },
     "E3": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb.",
+        "locator": "§ 65, § 143–146 a § 174 odst. 2 a 4",
+        "source": "https://www.zakonyprolidi.cz/cs/2016-134",
+        "version": "Právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Kontrola dvou výukových bloků a tří otázek s klíči ČKAIT, str. 27."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 134/2016 Sb.",
+        "locator": "§ 65, § 143–146 a § 174 odst. 2 a 4",
+        "source": "https://e-sbirka.gov.cz/sb/2016/134",
+        "version": "Druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeno zahájení otevřené a užší formy, podmínky navazující zakázky na služby a oba znaky koncese včetně částečného přenosu provozního rizika. Ověřeny příklady, možnosti odpovědí a klíče."
+      },
+      "contentSha256": "be9df7b536f9032027237638507f7562b4e9445a150a4a08c65bbbb767e7dc04"
     },
     "F1": {
       "pass1": null,

@@ -3327,31 +3327,40 @@
     "src": "§ 116 odst. 2 písm. e) – Zákon č. 134/2016 Sb."
   },
   "E16": {
+    "q": "K jakému výsledku směřuje soutěž o návrh podle zákona o zadávání veřejných zakázek?",
     "options": [
-      "směřující k získání návrhu, kterým je zejména plán nebo projekt v oblasti územního plánování nebo architektonických, stavebních, technických a inspekčních služeb",
-      "směřující výhradně k získání kupní ceny pozemku",
-      "směřující k vydání stavebního povolení",
-      "směřující pouze k výběru nejlevnějšího dodavatele stavebních prací"
+      "K získání návrhu, typicky plánu nebo projektu v územním plánování nebo v architektonických, stavebních, technických či inspekčních službách.",
+      "Pouze k získání kupní ceny pozemku.",
+      "K vydání povolení stavebním úřadem.",
+      "Pouze k výběru nejlevnějšího zhotovitele stavebních prací."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 143 odst. 1 – Zákon č. 134/2016 Sb."
   },
   "E17": {
+    "q": "Jaké dvě formy soutěže o návrh stanoví zákon a jak se liší při zahájení?",
     "options": [
-      "otevřenou soutěž o návrh a užší soutěž o návrh",
-      "nadlimitní, podlimitní a malého rozsahu",
-      "jednací a koncesní",
-      "přímou a zjednodušenou soutěž"
+      "Otevřená vyzývá neomezený počet dodavatelů k podání návrhů. Užší vyzývá neomezený počet dodavatelů nejprve k podání žádostí o účast.",
+      "Nadlimitní a podlimitní, podle předpokládané ceny realizace.",
+      "Otevřená vyzývá k žádostem o účast. Užší vyzývá všechny rovnou k podání návrhu.",
+      "Koncesní a jednací, podle toho, kdo nese provozní riziko."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 144 odst. 1, § 145 a § 146 – Zákon č. 134/2016 Sb."
   },
   "E18": {
+    "q": "Jaké protiplnění a přenos rizika charakterizují koncesi na stavební práce?",
     "options": [
-      "uzavření úplatné smlouvy, kterou zadavatel zadá provedení stavebních prací dodavateli, přičemž protiplnění spočívá v právu na braní užitků vyplývajících z provozování provedené stavby, která je výsledkem poskytnutých stavebních prací, nebo v tomto právu společně s platbou, a to s podmínkou přenosu provozního rizika spojeného s braním užitků vyplývajících z provozování stavby na dodavatele",
-      "běžnou smlouvu s pevnou cenou bez přenosu provozního rizika",
-      "bezúplatnou smlouvu o darování dokončené stavby",
-      "smlouvu výhradně o koupi materiálu bez provedení stavebních prací"
+      "Právo získávat užitky z provozu výsledné stavby, případně spolu s platbou, a přenos provozního rizika na dodavatele.",
+      "Pevná cena za dílo s plnou garancí návratnosti a bez přenosu provozního rizika.",
+      "Právo stavbu provozovat při plné garanci návratnosti bez přenosu provozního rizika.",
+      "Pouze dlouhá smluvní doba bez ohledu na způsob odměny a riziko."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 174 odst. 2 a 4 – Zákon č. 134/2016 Sb."
   },
   "F1": {
     "options": [

@@ -372,18 +372,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "E16": [
-    "Co je soutěž o návrh?",
-    null
-  ],
-  "E17": [
-    "Jaké druhy soutěže o návrh se rozlišují podle způsobu zadávání?",
-    null
-  ],
-  "E18": [
-    "Co se považuje za koncesi na stavební práce?",
-    null
-  ],
   "F1": [
     "Co je živnost?",
     null

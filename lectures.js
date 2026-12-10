@@ -6831,15 +6831,15 @@ const lectureData = [
     "subtitle": "Když zadavatel hledá nejlepší řešení nebo přenáší provozní riziko",
     "minutes": 15,
     "topic": "E",
-    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonu č. 134/2016 Sb. (https://e-sbirka.gov.cz/sb/2016/134) a vyhlášce č. 169/2016 Sb. (https://www.zakonyprolidi.cz/cs/2016-169).",
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026; zákon č. 134/2016 Sb., stav ověřen k 10. 12. 2026.",
     "blocks": [
       {
-        "title": "Soutěž o návrh není běžná soutěž na cenu stavby",
+        "title": "Soutěž o návrh a její dvě formy",
         "intro": "Někdy zadavatel ještě neví, jak má budoucí stavba vypadat. Potřebuje nejprve získat kvalitní návrh.",
         "paragraphs": [
-          "Soutěž o návrh podle § 143 směřuje k získání plánu nebo projektu, například v architektuře, územním plánování nebo technických službách. Porovnává návrhy podle předem stanovených pravidel, nikoli pouze nabídkové ceny následné stavby.",
-          "Otevřená soutěž umožňuje účast v souladu s uveřejněnými podmínkami. Užší soutěž pracuje s předběžným výběrem účastníků. Zákon upravuje podmínky obou postupů v § 145 a 146.",
-          "Výsledek soutěže nemusí sám o sobě představovat uzavřenou smlouvu na realizaci stavby. Případná navazující zakázka na projektové služby musí respektovat zákonné podmínky a pravidla soutěže."
+          "Soutěž o návrh podle § 143 směřuje k získání odborného návrhu. Může jít například o plán nebo projekt v územním plánování, architektuře nebo technických službách.",
+          "V otevřené soutěži se při zahájení vyzývá neomezený počet dodavatelů k podání návrhů. V užší se nejprve podávají žádosti o účast. Zadavatel je posoudí podle soutěžních podmínek a nevyloučené účastníky vyzve k podání návrhu.",
+          "Zamýšlí-li zadavatel navazující zadání služeb jednacím řízením bez uveřejnění podle § 65, uvede to už v oznámení o zahájení soutěže. Navazující zakázka se posuzuje podle podmínek § 65, včetně pravidel pro případ více vybraných návrhů."
         ],
         "example": "Město chce navrhnout novou knihovnu. V soutěži posuzuje různé dispoziční a urbanistické návrhy, provozní řešení a kvalitu architektury. Tím ještě nevybírá stavební firmu na realizaci knihovny.",
         "key": "Soutěž o návrh = získání návrhu; otevřená nebo užší.",
@@ -6857,15 +6857,17 @@ const lectureData = [
           "correct": 0,
           "why": "§ 145 a 146 upravují otevřenou a užší soutěž."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 134/2016 Sb., § 65, § 143 odst. 1 a 2 a § 144–146."
+        ]
       },
       {
         "title": "Koncese a provozní riziko",
-        "intro": "Koncese se pozná podle struktury protiplnění a přenosu skutečného provozního rizika, nikoli podle názvu smlouvy.",
+        "intro": "U koncese se společně posuzuje, jak dodavatel získává protiplnění a kdo nese provozní riziko.",
         "paragraphs": [
-          "U koncese na stavební práce dodavatel provede stavbu a protiplnění spočívá v právu získávat užitky z jejího provozu, případně v tomto právu spolu s platbou. Současně na něj přechází provozní riziko podle § 174.",
-          "Provozní riziko znamená skutečné vystavení nejistotám trhu, kdy návratnost investice nebo nákladů za běžných provozních podmínek není zaručena. Nestačí běžné riziko, že zhotovitel špatně odhadne cenu materiálu při klasické smlouvě o dílo.",
-          "Ne každý dlouhodobý provoz veřejné stavby je koncesí. Je nutné posoudit, kdo nese příslušné provozní riziko, jak vznikají příjmy a jaké záruky poskytuje zadavatel."
+          "Koncese na stavební práce se zakládá úplatnou smlouvou. Protiplněním dodavatele je právo získávat užitky z provozu výsledné stavby, případně spolu s platbou. Současně na něj přechází provozní riziko.",
+          "Podle § 174 odst. 4 se při posouzení rizika sleduje, zda má dodavatel za běžných tržních podmínek zaručenou návratnost investic nebo provozních nákladů. Riziko se může týkat poptávky, nabídky nebo obou. Při částečném přenosu musí výkyvy trhu dodavatele vystavovat možnosti nezanedbatelných ztrát.",
+          "Při čtení smlouvy sleduj podmínky, za nichž příjmy vznikají, výši případných plateb a záruky, které zadavatel poskytuje."
         ],
         "example": "Dodavatel vybuduje parkovací dům a získá právo po určitou dobu vybírat parkovné. Pokud skutečně nese relevantní provozní riziko poptávky, může jít o koncesi. Jestliže by zadavatel bez ohledu na využití garantoval plnou návratnost a fakticky nepřenesl provozní riziko, samotné právo vybírat parkovné k závěru o koncesi nestačí.",
         "key": "Koncese = právo čerpat provozní užitky (případně s platbou) + přenos provozního rizika.",
@@ -6882,50 +6884,53 @@ const lectureData = [
           "correct": 0,
           "why": "Rozhodující znaky koncese stanoví § 174."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 134/2016 Sb., § 174 odst. 2 a 4."
+        ]
       }
     ],
     "exam": [
       {
         "id": "E16",
-        "q": "Soutěží o návrh se rozumí postup zadavatele…",
+        "q": "K jakému výsledku směřuje soutěž o návrh podle zákona o zadávání veřejných zakázek?",
         "a": [
-          "směřující k získání návrhu, kterým je zejména plán nebo projekt v oblasti územního plánování nebo architektonických, stavebních, technických a inspekčních služeb",
-          "směřující výhradně k získání kupní ceny pozemku",
-          "směřující k vydání stavebního povolení",
-          "směřující pouze k výběru nejlevnějšího dodavatele stavebních prací"
+          "K získání návrhu, typicky plánu nebo projektu v územním plánování nebo v architektonických, stavebních, technických či inspekčních službách.",
+          "Pouze k získání kupní ceny pozemku.",
+          "K vydání povolení stavebním úřadem.",
+          "Pouze k výběru nejlevnějšího zhotovitele stavebních prací."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Soutěž o návrh směřuje k získání odborného návrhu. Právní opora: § 143 odst. 1 zákona o zadávání veřejných zakázek."
+        "why": "Cílem je získat odborný návrh. Podmínky případné navazující zakázky na služby upravují § 143 odst. 2 a § 65."
       },
       {
         "id": "E17",
-        "q": "Podle způsobu zadávání se soutěž o návrh člení na…",
+        "q": "Jaké dvě formy soutěže o návrh stanoví zákon a jak se liší při zahájení?",
         "a": [
-          "otevřenou soutěž o návrh a užší soutěž o návrh",
-          "nadlimitní, podlimitní a malého rozsahu",
-          "jednací a koncesní",
-          "přímou a zjednodušenou soutěž"
+          "Otevřená vyzývá neomezený počet dodavatelů k podání návrhů. Užší vyzývá neomezený počet dodavatelů nejprve k podání žádostí o účast.",
+          "Nadlimitní a podlimitní, podle předpokládané ceny realizace.",
+          "Otevřená vyzývá k žádostem o účast. Užší vyzývá všechny rovnou k podání návrhu.",
+          "Koncesní a jednací, podle toho, kdo nese provozní riziko."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Zákon rozlišuje otevřenou a užší soutěž. Právní opora: § 145 a 146 zákona o zadávání veřejných zakázek."
+        "why": "V užší soutěži se posuzuje soulad žádostí se soutěžními podmínkami. Nevyloučené účastníky zadavatel následně vyzve k podání návrhu."
       },
       {
         "id": "E18",
-        "q": "Za koncesi na stavební práce se považuje…",
+        "q": "Jaké protiplnění a přenos rizika charakterizují koncesi na stavební práce?",
         "a": [
-          "uzavření úplatné smlouvy, kterou zadavatel zadá provedení stavebních prací dodavateli, přičemž protiplnění spočívá v právu na braní užitků vyplývajících z provozování provedené stavby, která je výsledkem poskytnutých stavebních prací, nebo v tomto právu společně s platbou, a to s podmínkou přenosu provozního rizika spojeného s braním užitků vyplývajících z provozování stavby na dodavatele",
-          "běžnou smlouvu s pevnou cenou bez přenosu provozního rizika",
-          "bezúplatnou smlouvu o darování dokončené stavby",
-          "smlouvu výhradně o koupi materiálu bez provedení stavebních prací"
+          "Právo získávat užitky z provozu výsledné stavby, případně spolu s platbou, a přenos provozního rizika na dodavatele.",
+          "Pevná cena za dílo s plnou garancí návratnosti a bez přenosu provozního rizika.",
+          "Právo stavbu provozovat při plné garanci návratnosti bez přenosu provozního rizika.",
+          "Pouze dlouhá smluvní doba bez ohledu na způsob odměny a riziko."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Koncese vyžaduje příslušné protiplnění a přenos provozního rizika. Právní opora: § 174 odst. 2 písm. a) a b) zákona o zadávání veřejných zakázek."
+        "why": "Riziko může být na straně nabídky, poptávky nebo obou. Při částečném přenosu má být dodavatel skutečně vystaven výkyvům trhu s možnými nezanedbatelnými ztrátami."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "F1",
