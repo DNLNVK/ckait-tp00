@@ -1275,6 +1275,33 @@ const legalReviewNotes = {
     "exam": "vodovod, který má denní produkci vody vyšší než 10 m3 dodávané vody",
     "law": "Objemovým kritériem je alespoň 10 m³ pitné nebo odpadní vody denně ze zjištěného ročního průměru.",
     "note": "Původní klíč vylučuje přesně 10 m³ a neuvádí roční průměr. Původní položka zůstává mimo simulaci. Výukové režimy pracují s opravenou formulací."
+  },
+  "G9": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "reference": "§ 4 odst. 1 zákona č. 541/2020 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2020-541",
+    "exam": "každá movitá věc, které se osoba zbavuje nebo je povinna se zbavit",
+    "law": "Osoba se věci zbavuje, hodlá se jí zbavit nebo se jí musí zbavit.",
+    "note": "Původní klíč uvádí dvě situace. Výuková odpověď doplňuje samostatný důvod: úmysl se věci zbavit."
+  },
+  "G10": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "reference": "§ 5 odst. 1 písm. c) zákona č. 541/2020 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2020-541",
+    "exam": "obec od okamžiku, kdy osoba odloží odpad na místo k tomu určené",
+    "law": "Rozhoduje odložení odpadu v zákonném režimu na místo určené obcí. Pravidlo nelze rozšířit na libovolné odložení.",
+    "note": "Klíč uvádí okamžik. Doplněna vazba na režim § 59 a 60."
+  },
+  "G18": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "reference": "§ 59 odst. 1 zákona č. 541/2020 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2020-541",
+    "exam": "převzít veškerý komunální odpad vznikající na jejím území při činnosti nepodnikajících fyzických osob",
+    "law": "Obec přebírá komunální odpad od nepodnikajících fyzických osob vzniklý na jejím území; u vymezeného poplatku podle kapacity platí pro směsný odpad limit této kapacity.",
+    "note": "První větu ustanovení doplňuje kapacitní pravidlo pro směsný komunální odpad při tomto způsobu zpoplatnění."
   }
 };
 const legalEdition='2026-11-25';

@@ -5853,44 +5853,214 @@
       "contentSha256": "f31c226e4afef1bad6acd69b2b1577604b43a45d0876b7aedc450a415d487210"
     },
     "G9": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 541/2020 Sb., o odpadech",
+        "locator": "ČKAIT, Pozemní stavby, str. 29, G9; § 4 odst. 1 a 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Podmínky platí alternativně. Nelze-li věc použít k původnímu účelu, zákon předpokládá úmysl se jí zbavit. Text předpisu: https://e-sbirka.gov.cz/sb/2020/541"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 541/2020 Sb., o odpadech",
+        "locator": "§ 4 odst. 1 a 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2020-541",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Podmínky platí alternativně. Nelze-li věc použít k původnímu účelu, zákon předpokládá úmysl se jí zbavit."
+      },
+      "contentSha256": "4ffeb4e67888d020937a5a0ac281c74346638fa37dff448f793aebe37e95ae6b"
     },
     "G10": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 541/2020 Sb., o odpadech",
+        "locator": "ČKAIT, Pozemní stavby, str. 29, G10; § 5 odst. 1 písm. c)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Rozhoduje odložení odpadu v zákonném režimu na místo určené obcí. Pravidlo nelze rozšířit na libovolné odložení. Text předpisu: https://e-sbirka.gov.cz/sb/2020/541"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 541/2020 Sb., o odpadech",
+        "locator": "§ 5 odst. 1 písm. c)",
+        "source": "https://www.zakonyprolidi.cz/cs/2020-541",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Rozhoduje odložení odpadu v zákonném režimu na místo určené obcí. Pravidlo nelze rozšířit na libovolné odložení."
+      },
+      "contentSha256": "37824b85e6a1ca30656ab6ae7402471d0edc2a900e07b6e2ea83530f04dda09e"
     },
     "G11": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 541/2020 Sb., o odpadech",
+        "locator": "ČKAIT, Pozemní stavby, str. 29, G11; § 11 odst. 2 písm. g)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Skládku charakterizuje účel odstranění a způsob řízeného ukládání. Text předpisu: https://e-sbirka.gov.cz/sb/2020/541"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 541/2020 Sb., o odpadech",
+        "locator": "§ 11 odst. 2 písm. g)",
+        "source": "https://www.zakonyprolidi.cz/cs/2020-541",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Skládku charakterizuje účel odstranění a způsob řízeného ukládání."
+      },
+      "contentSha256": "95cc9b8c771dac9a98c18809110deaac4d57f57bfe5f96326c0fc41ad4a894d6"
     },
     "G12": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 541/2020 Sb., o odpadech",
+        "locator": "ČKAIT, Pozemní stavby, str. 29, G12; § 4 odst. 4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Krajský úřad rozhoduje na žádost vlastníka, osoby s prokázaným právním zájmem nebo z moci úřední. Text předpisu: https://e-sbirka.gov.cz/sb/2020/541"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 541/2020 Sb., o odpadech",
+        "locator": "§ 4 odst. 4",
+        "source": "https://www.zakonyprolidi.cz/cs/2020-541",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Krajský úřad rozhoduje na žádost vlastníka, osoby s prokázaným právním zájmem nebo z moci úřední."
+      },
+      "contentSha256": "e4f09b9e4ec1d55f47994ab50e2c6268522ce4c07c735717389c1286bbafad51"
     },
     "G13": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 541/2020 Sb., o odpadech",
+        "locator": "ČKAIT, Pozemní stavby, str. 29, G13; § 6 odst. 1 a 2; vyhláška č. 8/2021 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Katalog vymezuje druhy odpadu. Kategorie odpadu a druh odpadu jsou dva údaje, podle nichž se odpad zařazuje. Text předpisu: https://e-sbirka.gov.cz/sb/2020/541"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 541/2020 Sb., o odpadech",
+        "locator": "§ 6 odst. 1 a 2; vyhláška č. 8/2021 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2020-541",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Katalog vymezuje druhy odpadu. Kategorie odpadu a druh odpadu jsou dva údaje, podle nichž se odpad zařazuje."
+      },
+      "contentSha256": "f8d0379f5eb45149baf11296fccd475c1d4f2c6bfa8ae6653dd15cba8cf21b15"
     },
     "G14": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 541/2020 Sb., o odpadech",
+        "locator": "ČKAIT, Pozemní stavby, str. 29, G14; § 97 odst. 1 a 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Jde o plánovací nástroj. V zákonem stanoveném rozsahu jej zpracovávají ministerstvo a kraj. Text předpisu: https://e-sbirka.gov.cz/sb/2020/541"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 541/2020 Sb., o odpadech",
+        "locator": "§ 97 odst. 1 a 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2020-541",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Jde o plánovací nástroj. V zákonem stanoveném rozsahu jej zpracovávají ministerstvo a kraj."
+      },
+      "contentSha256": "7903c8e12e4c61e4b459d9dc85b20a2dd3abb170adc511fce6bf2615e4ce48b9"
     },
     "G15": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 541/2020 Sb., o odpadech",
+        "locator": "ČKAIT, Pozemní stavby, str. 30, G15; § 67 odst. 1 písm. a) bod 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. U tohoto případu zákon vymezuje původ kalu i účel septiku. Text předpisu: https://e-sbirka.gov.cz/sb/2020/541"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 541/2020 Sb., o odpadech",
+        "locator": "§ 67 odst. 1 písm. a) bod 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2020-541",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. U tohoto případu zákon vymezuje původ kalu i účel septiku."
+      },
+      "contentSha256": "b8022a4553ea0dca97230ff347bae3529fe8d14696fa48e49cef80cd03d887a6"
     },
     "G16": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 541/2020 Sb., o odpadech",
+        "locator": "ČKAIT, Pozemní stavby, str. 30, G16; § 65 odst. 1 písm. a)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Zákon vymezuje rostlinné zbytky a jejich úpravu a následné zpracování v komunitní kompostárně. Text předpisu: https://e-sbirka.gov.cz/sb/2020/541"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 541/2020 Sb., o odpadech",
+        "locator": "§ 65 odst. 1 písm. a)",
+        "source": "https://www.zakonyprolidi.cz/cs/2020-541",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Zákon vymezuje rostlinné zbytky a jejich úpravu a následné zpracování v komunitní kompostárně."
+      },
+      "contentSha256": "e952ffe13e35b4218219f0c5303aa145df7eb1173bf07caa1e62da553a094778"
     },
     "G17": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 541/2020 Sb., o odpadech",
+        "locator": "ČKAIT, Pozemní stavby, str. 30, G17; § 11 odst. 2 písm. e) a § 64 odst. 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Oba limity platí současně a zahrnují i přesně 20 a 150 t. Provoz dále vyžaduje souhlas příslušného obecního úřadu obce s rozšířenou působností. Text předpisu: https://e-sbirka.gov.cz/sb/2020/541"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 541/2020 Sb., o odpadech",
+        "locator": "§ 11 odst. 2 písm. e) a § 64 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2020-541",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Oba limity platí současně a zahrnují i přesně 20 a 150 t. Provoz dále vyžaduje souhlas příslušného obecního úřadu obce s rozšířenou působností."
+      },
+      "contentSha256": "ce90b8cb438374629c18d742b9f05771914e79c1f1c2e821b3fe338f4ef12ac7"
     },
     "G18": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 541/2020 Sb., o odpadech",
+        "locator": "ČKAIT, Pozemní stavby, str. 30, G18; § 59 odst. 1 a 5 písm. a); § 11 odst. 2 písm. a)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Kapacitní výjimka se týká směsného komunálního odpadu. Stavební a demoliční odpad komunálním odpadem není; obec pro něj může při splnění podmínek § 59 odst. 5 určit místa v obecním systému. Text předpisu: https://e-sbirka.gov.cz/sb/2020/541"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 541/2020 Sb., o odpadech",
+        "locator": "§ 59 odst. 1 a 5 písm. a); § 11 odst. 2 písm. a)",
+        "source": "https://www.zakonyprolidi.cz/cs/2020-541",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Kapacitní výjimka se týká směsného komunálního odpadu. Stavební a demoliční odpad komunálním odpadem není; obec pro něj může při splnění podmínek § 59 odst. 5 určit místa v obecním systému."
+      },
+      "contentSha256": "e5d3f0e1f8ec0fe1574509982cc8b131fa6eb2adb8ab0d565c556674f0208777"
     },
     "G19": {
       "pass1": null,
@@ -8161,8 +8331,25 @@
       "contentSha256": "6776af81429209540a21746b49f19743a57bbda20e1b543fbd7454976f11f7e6"
     },
     "G2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 541/2020 Sb. a vyhláška č. 8/2021 Sb.",
+        "locator": "§ 3–6, § 11, § 59, § 64, § 65, § 67 a § 97 zákona o odpadech; vyhláška č. 8/2021 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2020-541",
+        "version": "Právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Kontrola dvou výukových bloků a deseti otázek s klíči ČKAIT, str. 29–30."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 541/2020 Sb. a vyhláška č. 8/2021 Sb.",
+        "locator": "§ 3–6, § 11, § 59, § 64, § 65, § 67 a § 97 zákona o odpadech; vyhláška č. 8/2021 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2020-541",
+        "version": "Druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny definice odpadu a původce, katalog, obecní systém a oba limity malého zařízení včetně hraničních hodnot."
+      },
+      "contentSha256": "abf3549a73985a54bf29baa73c08b6d2fc08328f30f9ce08ada40baf76406914"
     },
     "G3": {
       "pass1": null,

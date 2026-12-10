@@ -3699,95 +3699,124 @@
     "src": "§ 1 odst. 3 písm. a) a odst. 4–5 – Zákon č. 274/2001 Sb."
   },
   "G9": {
+    "q": "Které situace u movité věci zahrnuje definice odpadu?",
     "options": [
-      "každá movitá věc, které se osoba zbavuje nebo je povinna se zbavit",
-      "výhradně nemovitá věc",
-      "pouze látky, které jsou nebezpečné",
-      "výhradně věc s nulovou tržní hodnotou"
-    ],
-    "kind": "curated"
-  },
-  "G10": {
-    "options": [
-      "obec od okamžiku, kdy osoba odloží odpad na místo k tomu určené",
-      "obec pouze při nákupu nového zboží občanem",
-      "výhradně výrobce každého výrobku po celou dobu jeho životnosti",
-      "vždy vlastník sousedního pozemku"
-    ],
-    "kind": "curated"
-  },
-  "G11": {
-    "options": [
-      "zařízení pro odstranění odpadů pomocí řízeného povrchového nebo podpovrchového ukládání",
-      "každé místo dočasného shromažďování použitelných výrobků",
-      "zařízení výhradně k recyklaci stavebního materiálu bez ukládání",
-      "jakýkoli prostor pro skladování nových surovin"
-    ],
-    "kind": "curated"
-  },
-  "G12": {
-    "options": [
-      "krajský úřad",
-      "katastrální úřad",
-      "stavební podnikatel",
-      "živnostenský úřad"
-    ],
-    "kind": "curated"
-  },
-  "G13": {
-    "options": [
-      "seznam druhů odpadu stanovený vyhláškou",
-      "seznam všech stavebních podnikatelů",
-      "seznam nemovitostí evidovaných v katastru",
-      "ceník za odvoz odpadu každé obce"
-    ],
-    "kind": "curated"
-  },
-  "G14": {
-    "options": [
-      "koncepční materiál státu a krajů za účelem vytváření podmínek pro předcházení vzniku odpadů a nakládání s nimi",
-      "pouze roční účetní rozpočet svozové společnosti",
-      "výhradně seznam kontejnerů jednotlivých domácností",
-      "pouze plán rozmístění skládek bez koncepčních cílů"
-    ],
-    "kind": "curated"
-  },
-  "G15": {
-    "options": [
-      "kal ze septiků sloužících čištění odpadních vod z domácností",
-      "vždy čistá pitná voda",
-      "jakýkoli suchý stavební materiál",
-      "výhradně čerstvě vytěžený kámen"
-    ],
-    "kind": "curated"
-  },
-  "G16": {
-    "options": [
-      "soustřeďování rostlinných zbytků z údržby zeleně, zahrad a domácností v obci a jejich zpracování na kompost",
-      "spalování rostlinných zbytků v domácích kotlích",
-      "ukládání směsného odpadu na skládku",
-      "výhradně průmyslová recyklace plastů"
-    ],
-    "kind": "curated"
-  },
-  "G17": {
-    "options": [
-      "20 t na jednu zakládku a 150 t ročně.",
-      "10 t na zakládku a 50 t ročně.",
-      "50 t na zakládku a 300 t ročně.",
-      "Bez omezení množství."
+      "Osoba se věci zbavuje, hodlá se jí zbavit nebo se jí musí zbavit.",
+      "Osoba věc už fyzicky předala zařízení; samotný úmysl ani povinnost nestačí.",
+      "Věc nemá žádnou tržní hodnotu, i když se dál používá k původnímu účelu.",
+      "Osoba dočasně uložila věc ve skladu, ale dál ji používá k původnímu účelu."
     ],
     "kind": "curated",
-    "q": "Jaké nejvyšší množství biologicky rozložitelného odpadu lze použít v malém zařízení podle studijního podkladu?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 4 odst. 1 a 2 – Zákon č. 541/2020 Sb., o odpadech"
+  },
+  "G10": {
+    "q": "Kdy se podle zákona o odpadech stává obec původcem odpadu odloženého podle § 59 a 60?",
+    "options": [
+      "Když osoba odloží odpad na místo, které k tomu obec určila.",
+      "Už při vzniku odpadu u osoby doma.",
+      "Až při svozu z určeného místa.",
+      "Až při převzetí odpadu zařízením ke zpracování."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 5 odst. 1 písm. c) – Zákon č. 541/2020 Sb., o odpadech"
+  },
+  "G11": {
+    "q": "Co je skládka podle zákona o odpadech?",
+    "options": [
+      "Zařízení, v němž se odpad odstraňuje řízeným ukládáním na povrchu nebo pod ním.",
+      "Zařízení určené výhradně k dočasnému skladování odpadu před využitím.",
+      "Jakékoli místo, kde někdo odloží odpad, bez ohledu na způsob nakládání.",
+      "Zařízení, v němž se odpad výhradně třídí před recyklací."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 11 odst. 2 písm. g) – Zákon č. 541/2020 Sb., o odpadech"
+  },
+  "G12": {
+    "q": "Který orgán podle § 4 odst. 4 rozhoduje v pochybnostech, zda je movitá věc odpadem?",
+    "options": [
+      "Krajský úřad.",
+      "Zastupitelstvo obce.",
+      "Obecní úřad obce s rozšířenou působností.",
+      "Ministerstvo životního prostředí jako orgán uvedený v § 4 odst. 4."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 4 odst. 4 – Zákon č. 541/2020 Sb., o odpadech"
+  },
+  "G13": {
+    "q": "K čemu slouží Katalog odpadů stanovený vyhláškou č. 8/2021 Sb.?",
+    "options": [
+      "Vymezuje druhy odpadu pro jeho zařazování.",
+      "Eviduje vlastníky povolených skládek.",
+      "Určuje závazné ceny za převzetí odpadu.",
+      "Stanoví harmonogram obecního svozu."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 6 odst. 1 a 2; vyhláška č. 8/2021 Sb. – Zákon č. 541/2020 Sb., o odpadech"
+  },
+  "G14": {
+    "q": "K jakému účelu se zpracovává plán odpadového hospodářství?",
+    "options": [
+      "K vytváření podmínek pro předcházení vzniku odpadu a pro nakládání s ním.",
+      "Výhradně k evidenci odpadu na jedné stavbě.",
+      "Výhradně k vydání povolení k provozu jedné skládky.",
+      "K nahrazení Katalogu odpadů na území jednotlivých krajů."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 97 odst. 1 a 2 – Zákon č. 541/2020 Sb., o odpadech"
+  },
+  "G15": {
+    "q": "Jaký kal ze septiku spadá pod § 67 odst. 1 písm. a) bod 2 zákona o odpadech?",
+    "options": [
+      "Kal ze septiku, který čistí odpadní vody z domácnosti před vypuštěním do povrchových nebo podzemních vod.",
+      "Voda, která po vyčištění odtéká ze septiku.",
+      "Směs zeminy a srážkové vody ze stavební jámy.",
+      "Rostlinný kompost vyrobený v komunitní kompostárně."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 67 odst. 1 písm. a) bod 2 – Zákon č. 541/2020 Sb., o odpadech"
+  },
+  "G16": {
+    "q": "Jaké zbytky se soustřeďují a zpracovávají při komunitním kompostování podle zákona o odpadech?",
+    "options": [
+      "Rostlinné zbytky z údržby zeleně, zahrad a domácností z území obce.",
+      "Veškerý směsný komunální odpad bez vytřídění.",
+      "Výhradně kaly z čistíren odpadních vod.",
+      "Jen zemina a kamení z demolic."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 65 odst. 1 písm. a) – Zákon č. 541/2020 Sb., o odpadech"
+  },
+  "G17": {
+    "q": "Jaké množstevní stropy musí zároveň splnit malé zařízení na biologicky rozložitelný odpad?",
+    "options": [
+      "Nejvýše 20 t na jednu zakládku a nejvýše 150 t za rok.",
+      "Nejvýše 20 t na jednu zakládku bez ročního stropu.",
+      "Nejvýše 150 t za rok bez stropu pro jednotlivou zakládku.",
+      "Méně než 20 t na zakládku a méně než 150 t za rok; krajní hodnoty se nezapočítávají."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 11 odst. 2 písm. e) a § 64 odst. 2 – Zákon č. 541/2020 Sb., o odpadech"
   },
   "G18": {
+    "q": "Jaké je obecné pravidlo pro přebírání komunálního odpadu obcí podle § 59 odst. 1?",
     "options": [
-      "převzít veškerý komunální odpad vznikající na jejím území při činnosti nepodnikajících fyzických osob",
-      "převzít pouze odpady z činnosti podnikatelů",
-      "převzít pouze papír, nikoli ostatní komunální odpad",
-      "nepřevzít žádný odpad od nepodnikajících fyzických osob"
+      "Obec přebírá komunální odpad od nepodnikajících fyzických osob vzniklý na jejím území; u vymezeného poplatku podle kapacity platí pro směsný odpad limit této kapacity.",
+      "Obec podle tohoto odstavce přebírá veškerý stavební a demoliční odpad.",
+      "Obec je povinna přebírat jen směsný odpad; tříděný odpad do zákonné povinnosti nespadá.",
+      "Obec musí přebírat veškerý odpad od všech firem působících na jejím území."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 59 odst. 1 a 5 písm. a); § 11 odst. 2 písm. a) – Zákon č. 541/2020 Sb., o odpadech"
   },
   "G19": {
     "options": [

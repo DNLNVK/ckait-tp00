@@ -7668,17 +7668,18 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "G",
-    "source": "ČKAIT V4, 30. 7. 2026; Vodní zákon 254/2001 Sb.; 274/2001 Sb.; 541/2020 Sb.; 100/2001 Sb.; 114/1992 Sb.; 201/2012 Sb.; 73/2012 Sb.; 383/2012 Sb.; 76/2002 Sb.; 25/2008 Sb. Výklad vychází ze zkušebního podkladu; u konkrétního záměru ověř aktuální předpis.",
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026; zákon č. 541/2020 Sb. a vyhláška č. 8/2021 Sb., ověřeno k 10. 12. 2026.",
     "blocks": [
       {
         "title": "Od vzniku odpadu k jeho evidenci",
         "intro": "Na stavbě se musí odlišit výrobek, materiál k dalšímu použití a odpad. Cena sama o sobě nerozhoduje.",
         "paragraphs": [
-          "Odpadem je movitá věc, které se osoba zbavuje, hodlá zbavit nebo má povinnost se jí zbavit. V pochybnostech rozhoduje krajský úřad. Původce odpadu odpovídá za nakládání v zákonném rozsahu; u komunálního odpadu nepodnikajících osob se obec stává původcem při odložení na určené místo.",
-          "Katalog odpadů třídí druhy odpadu podle vyhlášky; zařazení vychází z původu a vlastností. Skládka je zařízení pro odstranění odpadu řízeným ukládáním, nikoli libovolná hromada materiálu. Plány odpadového hospodářství jsou koncepční podklady pro prevenci a nakládání.",
-          "Přednost má předcházení vzniku, následně příprava k opětovnému použití, recyklace, jiné využití a až potom odstranění; skutečný režim závisí na podmínkách zákona."
+          "Při demontáži nebo vyklízení se nejdřív posuzuje, zda se člověk movité věci zbavuje, hodlá se jí zbavit nebo se jí musí zbavit. V pochybnostech podle § 4 odst. 4 rozhoduje krajský úřad. Samotná prodejní cena o tom, zda je věc odpadem, nerozhoduje.",
+          "Původce se určuje podle § 5. Při činnosti pro vlastníka věci na základě smlouvy vzniká odpad zpravidla tomu, kdo činnost fyzicky provádí; písemná smlouva mezi těmito osobami může určit jinou osobu podle § 5 odst. 2. Obec se stává původcem při odložení odpadu v režimu § 59 a 60 na místo, které k tomu určila.",
+          "U odpadu se určuje druh podle Katalogu odpadů a příslušná kategorie. Skládka je zařízení k odstranění odpadu řízeným povrchovým nebo podpovrchovým ukládáním. Plán odpadového hospodářství zpracovávají ministerstvo a kraj v zákonném rozsahu, aby vytvořily podmínky pro prevenci a nakládání s odpady.",
+          "Hierarchie začíná předcházením vzniku odpadu. Následují příprava k opětovnému použití, recyklace, jiné využití a odstranění."
         ],
-        "example": "Při demolici se oddělí beton, dřevo a materiály s podezřením na nebezpečné látky. Pouhé označení směsi za recyklát neznamená ukončení odpadového režimu; posuzují se zákonné podmínky a předání oprávněnému zařízení.",
+        "example": "U smluvní demolice vzniká odpad při práci demoliční firmy. Neurčuje-li písemná smlouva podle § 5 odst. 2 jiného původce, je jím firma, která práci fyzicky provádí. Pouhé obchodní označení rozdrceného betonu za recyklát neprokazuje, že přestal být odpadem.",
         "key": "Odpad určuje zbavování se věci, katalog třídí, kraj řeší pochybnosti.",
         "ids": [
           "G9",
@@ -7698,18 +7699,20 @@ const lectureData = [
           "correct": 0,
           "why": "Rozhoduje definice odpadu a případné splnění podmínek jiného režimu."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 541/2020 Sb., § 3–6, § 9 a 10, § 11 odst. 2 písm. g) a § 97; vyhláška č. 8/2021 Sb."
+        ]
       },
       {
         "title": "Biologické odpady, kaly a obecní systém",
         "intro": "Kompostování není univerzální cesta pro všechny organické odpady.",
         "paragraphs": [
-          "Kaly zahrnují i kaly ze septiků sloužících k čištění odpadních vod domácností. Komunitní kompostování pracuje s rostlinnými zbytky z údržby zeleně, zahrad a domácností v obci; zákon jej vymezuje samostatně.",
-          "Malé zařízení pro biologicky rozložitelný odpad má hranice 20 t na jednu zakládku a 150 t za rok. Obě podmínky musí být splněny současně; samy o sobě nenahrazují potřebný souhlas ani další provozní podmínky.",
-          "Obec přebírá komunální odpad vznikající činností nepodnikajících fyzických osob na svém území. Stavební a demoliční odpad není automaticky komunálním odpadem; jeho předávání se řídí příslušným režimem."
+          "Kal ze septiku čisticího odpadní vody z domácnosti před vypuštěním do povrchové nebo podzemní vody patří mezi kaly podle § 67. Komunitní kompostování je jiný režim: pracuje s rostlinnými zbytky ze zeleně, zahrad a domácností z území obce.",
+          "Malé zařízení zpracuje nejvýše 20 t biologicky rozložitelného odpadu na zakládku a 150 t za rok. Obě hranice musí platit současně. Provoz má vlastní podmínky a vyžaduje souhlas obecního úřadu obce s rozšířenou působností.",
+          "Obec přebírá komunální odpad, který na jejím území vzniká při činnosti nepodnikajících fyzických osob. U poplatku založeného na kapacitě soustřeďovacích prostředků přebírá směsný komunální odpad v množství odpovídajícím této kapacitě. Stavební a demoliční odpad do komunálního odpadu nepatří; obec však může za podmínek § 59 odst. 5 určit místa, kde jej v obecním systému převezme."
         ],
         "example": "Zařízení plánuje osm zakládek po 19 t. Každá se vejde pod 20 t, ale roční součet je 152 t. Nesplní tedy roční limit malého zařízení.",
-        "key": "20 t na zakládku AND 150 t ročně; komunální odpad odliš od stavebního.",
+        "key": "Malé zařízení: nejvýše 20 t na zakládku a zároveň 150 t za rok. Suť z domácí rekonstrukce není komunální odpad.",
         "ids": [
           "G15",
           "G16",
@@ -7726,141 +7729,144 @@ const lectureData = [
           "correct": 0,
           "why": "Je nutné splnit obě hranice."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 541/2020 Sb., § 11 odst. 2 písm. a) a e), § 59 odst. 1 a 5, § 64, § 65 odst. 1 písm. a) a § 67 odst. 1 písm. a) bod 2."
+        ]
       }
     ],
     "exam": [
       {
         "id": "G9",
-        "q": "Odpadem, na nějž se vztahuje zákon č. 541/2020 Sb., o odpadech, je…",
+        "q": "Které situace u movité věci zahrnuje definice odpadu?",
         "a": [
-          "každá movitá věc, které se osoba zbavuje nebo je povinna se zbavit",
-          "výhradně nemovitá věc",
-          "pouze látky, které jsou nebezpečné",
-          "výhradně věc s nulovou tržní hodnotou"
+          "Osoba se věci zbavuje, hodlá se jí zbavit nebo se jí musí zbavit.",
+          "Osoba věc už fyzicky předala zařízení; samotný úmysl ani povinnost nestačí.",
+          "Věc nemá žádnou tržní hodnotu, i když se dál používá k původnímu účelu.",
+          "Osoba dočasně uložila věc ve skladu, ale dál ji používá k původnímu účelu."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Odpad určuje zbavování se věci, katalog třídí, kraj řeší pochybnosti. Právní opora: § 4 odst. 1 zákona o odpadech."
+        "why": "Podmínky platí alternativně. Nelze-li věc použít k původnímu účelu, zákon předpokládá úmysl se jí zbavit."
       },
       {
         "id": "G10",
-        "q": "Původcem odpadu je také…",
+        "q": "Kdy se podle zákona o odpadech stává obec původcem odpadu odloženého podle § 59 a 60?",
         "a": [
-          "obec od okamžiku, kdy osoba odloží odpad na místo k tomu určené",
-          "obec pouze při nákupu nového zboží občanem",
-          "výhradně výrobce každého výrobku po celou dobu jeho životnosti",
-          "vždy vlastník sousedního pozemku"
+          "Když osoba odloží odpad na místo, které k tomu obec určila.",
+          "Už při vzniku odpadu u osoby doma.",
+          "Až při svozu z určeného místa.",
+          "Až při převzetí odpadu zařízením ke zpracování."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Odpad určuje zbavování se věci, katalog třídí, kraj řeší pochybnosti. Právní opora: § 5 odst. 1 písm. c) zákona č. 541/2020 Sb.."
+        "why": "Rozhoduje odložení odpadu v zákonném režimu na místo určené obcí. Pravidlo nelze rozšířit na libovolné odložení."
       },
       {
         "id": "G11",
-        "q": "Pro účely zákona č. 541/2020 Sb., o odpadech, se skládkou rozumí…",
+        "q": "Co je skládka podle zákona o odpadech?",
         "a": [
-          "zařízení pro odstranění odpadů pomocí řízeného povrchového nebo podpovrchového ukládání",
-          "každé místo dočasného shromažďování použitelných výrobků",
-          "zařízení výhradně k recyklaci stavebního materiálu bez ukládání",
-          "jakýkoli prostor pro skladování nových surovin"
+          "Zařízení, v němž se odpad odstraňuje řízeným ukládáním na povrchu nebo pod ním.",
+          "Zařízení určené výhradně k dočasnému skladování odpadu před využitím.",
+          "Jakékoli místo, kde někdo odloží odpad, bez ohledu na způsob nakládání.",
+          "Zařízení, v němž se odpad výhradně třídí před recyklací."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Odpad určuje zbavování se věci, katalog třídí, kraj řeší pochybnosti. Právní opora: § 11 odst. 2 písm. g) zákona č. 541/2020 Sb.."
+        "why": "Skládku charakterizuje účel odstranění a způsob řízeného ukládání."
       },
       {
         "id": "G12",
-        "q": "Kdo rozhoduje v pochybnostech o tom, zda je určitá věc odpadem?",
+        "q": "Který orgán podle § 4 odst. 4 rozhoduje v pochybnostech, zda je movitá věc odpadem?",
         "a": [
-          "krajský úřad",
-          "katastrální úřad",
-          "stavební podnikatel",
-          "živnostenský úřad"
+          "Krajský úřad.",
+          "Zastupitelstvo obce.",
+          "Obecní úřad obce s rozšířenou působností.",
+          "Ministerstvo životního prostředí jako orgán uvedený v § 4 odst. 4."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Odpad určuje zbavování se věci, katalog třídí, kraj řeší pochybnosti. Právní opora: § 4 odst. 4 zákona č. 541/2020 Sb.."
+        "why": "Krajský úřad rozhoduje na žádost vlastníka, osoby s prokázaným právním zájmem nebo z moci úřední."
       },
       {
         "id": "G13",
-        "q": "Co je to katalog odpadu?",
+        "q": "K čemu slouží Katalog odpadů stanovený vyhláškou č. 8/2021 Sb.?",
         "a": [
-          "seznam druhů odpadu stanovený vyhláškou",
-          "seznam všech stavebních podnikatelů",
-          "seznam nemovitostí evidovaných v katastru",
-          "ceník za odvoz odpadu každé obce"
+          "Vymezuje druhy odpadu pro jeho zařazování.",
+          "Eviduje vlastníky povolených skládek.",
+          "Určuje závazné ceny za převzetí odpadu.",
+          "Stanoví harmonogram obecního svozu."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Odpad určuje zbavování se věci, katalog třídí, kraj řeší pochybnosti. Právní opora: § 6 odst. 2 zákona č. 541/2020 Sb.."
+        "why": "Katalog vymezuje druhy odpadu. Kategorie odpadu a druh odpadu jsou dva údaje, podle nichž se odpad zařazuje."
       },
       {
         "id": "G14",
-        "q": "Co je to plán odpadového hospodářství?",
+        "q": "K jakému účelu se zpracovává plán odpadového hospodářství?",
         "a": [
-          "koncepční materiál státu a krajů za účelem vytváření podmínek pro předcházení vzniku odpadů a nakládání s nimi",
-          "pouze roční účetní rozpočet svozové společnosti",
-          "výhradně seznam kontejnerů jednotlivých domácností",
-          "pouze plán rozmístění skládek bez koncepčních cílů"
+          "K vytváření podmínek pro předcházení vzniku odpadu a pro nakládání s ním.",
+          "Výhradně k evidenci odpadu na jedné stavbě.",
+          "Výhradně k vydání povolení k provozu jedné skládky.",
+          "K nahrazení Katalogu odpadů na území jednotlivých krajů."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Odpad určuje zbavování se věci, katalog třídí, kraj řeší pochybnosti. Právní opora: § 97 odst. 2 zákona č. 541/2020 Sb.."
+        "why": "Jde o plánovací nástroj. V zákonem stanoveném rozsahu jej zpracovávají ministerstvo a kraj."
       },
       {
         "id": "G15",
-        "q": "Kalem podle zákona č. 541/2020 Sb., o odpadech, je také…",
+        "q": "Jaký kal ze septiku spadá pod § 67 odst. 1 písm. a) bod 2 zákona o odpadech?",
         "a": [
-          "kal ze septiků sloužících čištění odpadních vod z domácností",
-          "vždy čistá pitná voda",
-          "jakýkoli suchý stavební materiál",
-          "výhradně čerstvě vytěžený kámen"
+          "Kal ze septiku, který čistí odpadní vody z domácnosti před vypuštěním do povrchových nebo podzemních vod.",
+          "Voda, která po vyčištění odtéká ze septiku.",
+          "Směs zeminy a srážkové vody ze stavební jámy.",
+          "Rostlinný kompost vyrobený v komunitní kompostárně."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: 20 t na zakládku AND 150 t ročně; komunální odpad odliš od stavebního. Právní opora: § 67 odst. 1 písm. a) zákona č. 541/2020 Sb.."
+        "why": "U tohoto případu zákon vymezuje původ kalu i účel septiku."
       },
       {
         "id": "G16",
-        "q": "Co je podle zákona č. 541/2020 Sb., o odpadech, komunitní kompostování?",
+        "q": "Jaké zbytky se soustřeďují a zpracovávají při komunitním kompostování podle zákona o odpadech?",
         "a": [
-          "soustřeďování rostlinných zbytků z údržby zeleně, zahrad a domácností v obci a jejich zpracování na kompost",
-          "spalování rostlinných zbytků v domácích kotlích",
-          "ukládání směsného odpadu na skládku",
-          "výhradně průmyslová recyklace plastů"
+          "Rostlinné zbytky z údržby zeleně, zahrad a domácností z území obce.",
+          "Veškerý směsný komunální odpad bez vytřídění.",
+          "Výhradně kaly z čistíren odpadních vod.",
+          "Jen zemina a kamení z demolic."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: 20 t na zakládku AND 150 t ročně; komunální odpad odliš od stavebního. Právní opora: § 65 odst. 1 zákona č. 541/2020 Sb.."
+        "why": "Zákon vymezuje rostlinné zbytky a jejich úpravu a následné zpracování v komunitní kompostárně."
       },
       {
         "id": "G17",
-        "q": "Jaké nejvyšší množství biologicky rozložitelného odpadu lze použít v malém zařízení podle studijního podkladu?",
+        "q": "Jaké množstevní stropy musí zároveň splnit malé zařízení na biologicky rozložitelný odpad?",
         "a": [
-          "20 t na jednu zakládku a 150 t ročně.",
-          "10 t na zakládku a 50 t ročně.",
-          "50 t na zakládku a 300 t ročně.",
-          "Bez omezení množství."
+          "Nejvýše 20 t na jednu zakládku a nejvýše 150 t za rok.",
+          "Nejvýše 20 t na jednu zakládku bez ročního stropu.",
+          "Nejvýše 150 t za rok bez stropu pro jednotlivou zakládku.",
+          "Méně než 20 t na zakládku a méně než 150 t za rok; krajní hodnoty se nezapočítávají."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: 20 t na zakládku AND 150 t ročně; komunální odpad odliš od stavebního. Právní opora: § 11 odst. 2 písm. e) zákona č. 541/2020 Sb.."
+        "why": "Oba limity platí současně a zahrnují i přesně 20 a 150 t. Provoz dále vyžaduje souhlas příslušného obecního úřadu obce s rozšířenou působností."
       },
       {
         "id": "G18",
-        "q": "Povinností obcí ke komunálnímu odpadu je…",
+        "q": "Jaké je obecné pravidlo pro přebírání komunálního odpadu obcí podle § 59 odst. 1?",
         "a": [
-          "převzít veškerý komunální odpad vznikající na jejím území při činnosti nepodnikajících fyzických osob",
-          "převzít pouze odpady z činnosti podnikatelů",
-          "převzít pouze papír, nikoli ostatní komunální odpad",
-          "nepřevzít žádný odpad od nepodnikajících fyzických osob"
+          "Obec přebírá komunální odpad od nepodnikajících fyzických osob vzniklý na jejím území; u vymezeného poplatku podle kapacity platí pro směsný odpad limit této kapacity.",
+          "Obec podle tohoto odstavce přebírá veškerý stavební a demoliční odpad.",
+          "Obec je povinna přebírat jen směsný odpad; tříděný odpad do zákonné povinnosti nespadá.",
+          "Obec musí přebírat veškerý odpad od všech firem působících na jejím území."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: 20 t na zakládku AND 150 t ročně; komunální odpad odliš od stavebního. Právní opora: § 59 odst. 1 zákona č. 541/2020 Sb.."
+        "why": "Kapacitní výjimka se týká směsného komunálního odpadu. Stavební a demoliční odpad komunálním odpadem není; obec pro něj může při splnění podmínek § 59 odst. 5 určit místa v obecním systému."
       }
-    ]
+    ],
+    "masteryRevision": 2
   },
   {
     "code": "G3",

@@ -368,26 +368,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "G9": [
-    "Co je odpad podle zákona o odpadech?",
-    null
-  ],
-  "G10": [
-    "Kdo další se považuje za původce odpadu?",
-    null
-  ],
-  "G11": [
-    "Co je skládka podle zákona o odpadech?",
-    null
-  ],
-  "G15": [
-    "Co se podle zákona o odpadech považuje také za kal?",
-    null
-  ],
-  "G18": [
-    "Jaká je povinnost obce vůči komunálnímu odpadu?",
-    null
-  ],
   "G19": [
     "Co je předmětem posuzování vlivů na životní prostředí?",
     null
