@@ -1410,6 +1410,60 @@ const legalReviewNotes = {
     "exam": "pro které neexistují harmonizované technické specifikace a jsou stanoveny v příloze č. 2 tohoto nařízení vlády",
     "law": "Jestliže posuzování a ověřování stálosti vlastností výrobku stanoví přímo použitelný předpis EU o stavebních výrobcích.",
     "note": "Původní klíč nahrazuje výluku podle § 1 odst. 3 jiným kritériem. Výuková otázka vychází z platného znění, původní je mimo simulaci."
+  },
+  "H22": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "reference": "Čl. 1 nařízení (EU) č. 305/2011; čl. 94–96 nařízení (EU) 2024/3110",
+    "source": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces",
+    "exam": "podmínky pro uvádění a dodávání stavebních výrobků na trh Evropské unie a stanoví pravidla pro používání označení CE u těchto výrobků",
+    "law": "Jde o předmět původního nařízení. Pro dnešní použití jeho zachovaných ustanovení se vychází z čl. 94 a 95 nového nařízení.",
+    "note": "Otázka popisuje původní předmět nařízení. Není obecným návodem k výběru dnešního předpisu."
+  },
+  "H23": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "reference": "§ 1 odst. 3 zákona č. 22/1997 Sb.; čl. 94–96 nařízení (EU) 2024/3110",
+    "source": "https://www.zakonyprolidi.cz/cs/1997-22",
+    "exam": "nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS",
+    "law": "Poznámka pod čarou identifikuje starší nařízení. Samotný odkaz však neurčuje, který režim se dnes použije pro konkrétní výrobek.",
+    "note": "Klíč odpovídá odkazu v českém zákoně; použitelnost na konkrétní výrobek se ověřuje podle čl. 94 až 96 nového nařízení."
+  },
+  "H30": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "reference": "§ 2 písm. b) zákona č. 22/1997 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/1997-22",
+    "exam": "první dodání výrobku na trh v rámci obchodní činnosti, kterým se rozumí předání za účelem jeho distribuce, používání nebo spotřeby na trhu Evropské unie",
+    "law": "První dodání výrobku na trh v obchodní činnosti, například předáním, nabídnutím k předání nebo převodem vlastnického práva pro distribuci, používání či spotřebu v EU.",
+    "note": "Klíč uvádí první dodání a předání. Zákonná definice výslovně zahrnuje i další formy dodání."
+  },
+  "H31": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "reference": "Čl. 4 a čl. 15 nařízení (EU) č. 305/2011",
+    "source": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX%3A02011R0305-20260529",
+    "exam": "výrobce",
+    "law": "Výrobce; dovozce či distributor může mít povinnosti výrobce v případech podle čl. 15.",
+    "note": "Výrobce vypracuje DoP; v určených případech se za výrobce pro účely nařízení považuje i dovozce nebo distributor."
+  },
+  "H41": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "reference": "Čl. 4 odst. 1 a čl. 5 nařízení (EU) č. 305/2011",
+    "source": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX%3A02011R0305-20260529",
+    "exam": "povinné",
+    "law": "Ne, obecně je povinné; čl. 5 stanoví výjimky z povinnosti vypracovat DoP.",
+    "note": "Obecné pravidlo z klíče doplňují výjimky z vypracování DoP."
+  },
+  "H42": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "reference": "Čl. 19 a 26 nařízení (EU) č. 305/2011 v původním režimu; čl. 95 nařízení (EU) 2024/3110",
+    "source": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces",
+    "exam": "dobrovolné",
+    "law": "Dobrovolná byla volba cesty k ETA. Pro použití dříve zveřejněných EAD a vydaných ETA nyní platí přechodné podmínky čl. 95 nařízení 2024/3110.",
+    "note": "Otázka je výslovně k původnímu režimu. Při současné kontrole výrobku se ověří přechodná ustanovení."
   }
 };
 const legalEdition='2026-11-25';

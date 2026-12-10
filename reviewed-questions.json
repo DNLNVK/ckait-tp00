@@ -4311,49 +4311,64 @@
     "src": "Čl. 42 a násl. nařízení (EU) 2024/3110; čl. 39 nařízení (EU) č. 305/2011 v přechodném režimu – Nařízení (EU) 2024/3110"
   },
   "H20": {
+    "q": "Co se podle nařízení (EU) č. 305/2011 rozumí harmonizovanými technickými specifikacemi?",
     "options": [
-      "harmonizované normy a evropské dokumenty pro posuzování",
-      "výhradně soukromé technické listy výrobce",
-      "pouze územní plány",
-      "výhradně normy, které nejsou harmonizované, bez evropských dokumentů"
+      "Harmonizované normy a evropské dokumenty pro posuzování (EAD).",
+      "Pouze evropská technická posouzení jednotlivých výrobků (ETA).",
+      "Veškeré ČSN bez ohledu na harmonizaci.",
+      "Prohlášení o vlastnostech a stavební povolení."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Čl. 2 bod 10 nařízení (EU) č. 305/2011 – Nařízení (EU) č. 305/2011"
   },
   "H21": {
+    "q": "Co jsou základní charakteristiky stavebního výrobku v režimu nařízení (EU) č. 305/2011?",
     "options": [
-      "charakteristiky (např. pevnost v tlaku, mrazuvzdornost, neprůzvučnost, vodotěsnost), které se vztahují k základním požadavkům na stavby",
-      "pouze cena výrobku a jeho obchodní název",
-      "výhradně stáří výrobní linky",
-      "pouze adresa dodavatele"
+      "Charakteristiky, které souvisejí se základními požadavky na stavby.",
+      "Všechny parametry uvedené v reklamě.",
+      "Pouze rozměry a barva výrobku.",
+      "Požadavky na označení obalu bez vztahu ke stavbě."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Čl. 2 bod 4 nařízení (EU) č. 305/2011 – Nařízení (EU) č. 305/2011"
   },
   "H22": {
+    "q": "Co upravovalo nařízení (EU) č. 305/2011 ve svém původním rozsahu?",
     "options": [
-      "podmínky pro uvádění a dodávání stavebních výrobků na trh Evropské unie a stanoví pravidla pro používání označení CE u těchto výrobků",
-      "podmínky zápisu vlastnictví v katastru",
-      "pravidla výlučně pro zadávání veřejných zakázek",
-      "podmínky udělování autorizace stavebním technikům"
+      "Harmonizované podmínky uvádění a dodávání stavebních výrobků na trh, vyjadřování jejich vlastností a používání CE.",
+      "Povolování stavebního záměru a místní stavební dozor.",
+      "Výpočet ceny stavební zakázky a výběr dodavatele.",
+      "Pouze národní certifikaci vybraných výrobků podle českého předpisu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Čl. 1 nařízení (EU) č. 305/2011; čl. 94–96 nařízení (EU) 2024/3110 – Nařízení (EU) č. 305/2011"
   },
   "H23": {
+    "q": "Na které evropské nařízení odkazuje poznámka pod čarou k § 1 odst. 3 zákona č. 22/1997 Sb.?",
     "options": [
-      "nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS",
-      "směrnici 2014/24/EU o zadávání veřejných zakázek",
-      "nařízení EU o ochraně osobních údajů",
-      "zákon č. 256/2013 Sb., o katastru nemovitostí"
+      "Na nařízení (EU) č. 305/2011; jeho dnešní použitelnost se posuzuje podle přechodných pravidel nařízení (EU) 2024/3110.",
+      "Na české nařízení vlády č. 163/2002 Sb.",
+      "Na český stavební zákon č. 283/2021 Sb.",
+      "Na nařízení (EU) 2024/3110, které zcela vyloučilo jakékoli další použití režimu 305/2011."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 1 odst. 3 zákona č. 22/1997 Sb.; čl. 94–96 nařízení (EU) 2024/3110 – Zákon č. 22/1997 Sb."
   },
   "H24": {
+    "q": "Co vyjadřuje prohlášení o vlastnostech (DoP) v režimu nařízení (EU) č. 305/2011?",
     "options": [
-      "uvádí vlastnosti stavebních výrobků ve vztahu k základním charakteristikám dotčených výrobků v souladu s příslušnými harmonizovanými technickými specifikacemi a opravňuje jejich označení CE",
-      "je pouze fakturou za dodávku výrobku",
-      "neobsahuje žádné informace o vlastnostech",
-      "nahrazuje stavební povolení"
+      "Vlastnosti výrobku ve vztahu k jeho základním charakteristikám podle použitelné harmonizované technické specifikace.",
+      "Že výrobek je vhodný do jakékoli stavby.",
+      "Pouze výši ceny a délku záruky.",
+      "Že bylo vydáno povolení stavby, do které má být výrobek zabudován."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Čl. 6 odst. 1 a čl. 8 odst. 2 nařízení (EU) č. 305/2011 – Nařízení (EU) č. 305/2011"
   },
   "H25": {
     "q": "Kdy § 1 odst. 3 vylučuje použití NV č. 163/2002 Sb. na stavební výrobek?",
@@ -4368,67 +4383,88 @@
     "src": "§ 1 odst. 2 a 3 NV č. 163/2002 Sb. – Nařízení vlády č. 163/2002 Sb."
   },
   "H26": {
+    "q": "Kdo vypracuje prohlášení o shodě podle českého NV č. 163/2002 Sb.?",
     "options": [
-      "stanovených v nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky",
-      "stanovených výhradně kupní smlouvou",
-      "stanovených v katastrálním zákoně",
-      "stanovených libovolně prodejcem"
+      "Výrobce nebo dovozce; náležitosti stanoví § 13 tohoto nařízení.",
+      "Výhradně stavbyvedoucí po zabudování výrobku.",
+      "Pouze distributor, a to bez ohledu na jeho postavení.",
+      "Výhradně stavební úřad při kolaudaci."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 13 odst. 1 NV č. 163/2002 Sb. – Nařízení vlády č. 163/2002 Sb."
   },
   "H27": {
+    "q": "Kdo se podle základního pravidla zákona č. 22/1997 Sb. považuje za výrobce?",
     "options": [
-      "je osoba, která vyrábí nebo i jen navrhla výrobek, za který odpovídá podle zákona a který hodlá uvést na trh pod svým jménem",
-      "je vždy poslední zákazník, který výrobek zakoupil",
-      "je výhradně celní úřad",
-      "je každý distributor bez ohledu na uvedení pod vlastním jménem"
+      "Osoba, která výrobek vyrábí nebo jej navrhla, odpovídá za něj a hodlá ho uvést na trh pod svým jménem nebo ochrannou známkou.",
+      "Každý prodejce, který výrobek nakoupil v jiném členském státě.",
+      "Vždy první uživatel výrobku na stavbě.",
+      "Pouze vlastník výrobního stroje, bez ohledu na odpovědnost a označení výrobku."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 písm. d) zákona č. 22/1997 Sb. – Zákon č. 22/1997 Sb."
   },
   "H28": {
+    "q": "Kdo je dovozcem podle zákona č. 22/1997 Sb.?",
     "options": [
-      "je osoba usazená v členském státě Evropské unie, která uvede na trh výrobek z jiného než členského státu Evropské unie",
-      "je výhradně výrobce sídlící v zemi mimo EU",
-      "je osoba kupující výrobek v jiném členském státě EU bez dovozu ze třetí země",
-      "je každá osoba používající výrobek na stavbě"
+      "Osoba usazená v členském státě EU, která uvádí na trh výrobek ze země mimo EU.",
+      "Každý prodejce výrobku pořízeného v jiném členském státě EU.",
+      "Výhradně přepravce, který výrobek přesouvá přes hranici.",
+      "Každý koncový zákazník, který výrobek koupí v ČR."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 písm. e) zákona č. 22/1997 Sb. – Zákon č. 22/1997 Sb."
   },
   "H29": {
+    "q": "Co dělá distributor podle zákona č. 22/1997 Sb.?",
     "options": [
-      "je ten, kdo v dodavatelském řetězci dodává výrobky na trh",
-      "je výhradně orgán dozoru nad trhem",
-      "je osoba, která výrobek pouze používá pro vlastní potřebu",
-      "je každý stavebník, i když výrobky na trh nedodává"
+      "V dodavatelském řetězci dodává výrobky na trh.",
+      "V každém případě sám navrhuje a vyrábí výrobky.",
+      "Výhradně poprvé uvádí výrobky ze třetích zemí na trh.",
+      "Jedná jako orgán dozoru a ukládá sankce dodavatelům."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 písm. g) zákona č. 22/1997 Sb. – Zákon č. 22/1997 Sb."
   },
   "H30": {
+    "q": "Co se podle obecného pravidla považuje za uvedení výrobku na trh?",
     "options": [
-      "první dodání výrobku na trh v rámci obchodní činnosti, kterým se rozumí předání za účelem jeho distribuce, používání nebo spotřeby na trhu Evropské unie",
-      "každé další předání výrobku po jeho prvním uvedení",
-      "pouze výroba prototypu bez dodání na trh",
-      "výhradně konečná likvidace výrobku"
+      "První dodání výrobku na trh v obchodní činnosti, například předáním, nabídnutím k předání nebo převodem vlastnického práva pro distribuci, používání či spotřebu v EU.",
+      "Až první použití výrobku koncovým uživatelem.",
+      "Každý další prodej stejného kusu výrobku v obchodní síti.",
+      "Pouze fyzické předání výrobku, bez ohledu na jeho předchozí nabídnutí."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 písm. b) zákona č. 22/1997 Sb. – Zákon č. 22/1997 Sb."
   },
   "H31": {
+    "q": "Kdo vypracuje prohlášení o vlastnostech v režimu nařízení (EU) č. 305/2011?",
     "options": [
-      "výrobce",
-      "výhradně konečný zákazník",
-      "výhradně stavební úřad",
-      "výhradně projektant stavby"
+      "Výrobce; dovozce či distributor může mít povinnosti výrobce v případech podle čl. 15.",
+      "Oznámený subjekt vždy místo výrobce.",
+      "Stavební úřad pro každou dodávku na stavbu.",
+      "Každý prodejce automaticky, i když prodává nezměněný výrobek pod původní značkou."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Čl. 4 a čl. 15 nařízení (EU) č. 305/2011 – Nařízení (EU) č. 305/2011"
   },
   "H32": {
+    "q": "Kdy se při uvedení stavebního výrobku na trh v režimu nařízení (EU) č. 305/2011 zpravidla vypracuje DoP?",
     "options": [
-      "se na stavební výrobek vztahuje harmonizovaná norma nebo je výrobek v souladu s evropským technickým posouzením (ETA), které pro něj bylo vydáno",
-      "vždy u každého výrobku bez ohledu na technické specifikace",
-      "pouze na žádost stavebního úřadu",
-      "výhradně u výrobků bez harmonizované normy a bez ETA"
+      "Vztahuje-li se na výrobek harmonizovaná norma nebo je výrobek v souladu s vydaným evropským technickým posouzením (ETA).",
+      "Kdykoli výrobce vydá obchodní katalog, i bez harmonizované normy či ETA.",
+      "Jen pokud jde zároveň o výrobek s harmonizovanou normou i vydaným ETA.",
+      "Až po zabudování výrobku do stavby."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Čl. 4 odst. 1 a čl. 5 nařízení (EU) č. 305/2011 – Nařízení (EU) č. 305/2011"
   },
   "H33": {
     "options": [
@@ -4485,38 +4521,52 @@
     "kind": "curated"
   },
   "H39": {
+    "q": "Kde jsou v nařízení (EU) č. 305/2011 výjimky z povinnosti vypracovat DoP pro výrobek, na který se vztahuje harmonizovaná norma?",
     "options": [
-      "v článku 5 nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS",
-      "v článku 1 uvedeného nařízení",
-      "v článku 10 uvedeného nařízení",
-      "v katastrálním zákoně"
+      "V článku 5.",
+      "V článku 8 o označení CE.",
+      "V článku 9 o připojování označení CE.",
+      "V článku 4a českého zákona č. 22/1997 Sb."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Čl. 5 nařízení (EU) č. 305/2011 – Nařízení (EU) č. 305/2011"
   },
   "H40": {
+    "q": "Smí se podle nařízení (EU) č. 305/2011 připojit CE bez vypracovaného prohlášení o vlastnostech?",
     "options": [
-      "nesmí být ke stavebnímu výrobku připojeno označení CE",
-      "musí být označení CE připojeno vždy",
-      "označení CE se připojí pouze na základě kupní smlouvy",
-      "označení CE lze připojit libovolně bez prohlášení"
+      "Ne, v tomto režimu bez DoP nelze CE připojit.",
+      "Ano, stačí souhlas odběratele.",
+      "Ano, pokud už bylo vydáno stavební povolení.",
+      "Ano, pokud prodejce vydá obecný certifikát kvality."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Čl. 8 odst. 2 nařízení (EU) č. 305/2011 – Nařízení (EU) č. 305/2011"
   },
   "H41": {
+    "q": "Je použití harmonizovaného režimu podle nařízení (EU) č. 305/2011 volitelné, pokud výrobek pokrývá harmonizovaná norma?",
     "options": [
-      "Ano.",
-      "Ne."
+      "Ne, obecně je povinné; čl. 5 stanoví výjimky z povinnosti vypracovat DoP.",
+      "Ano, výrobce si může bez omezení zvolit české prohlášení o shodě.",
+      "Ano, pokud prodejce souhlasí.",
+      "Ne, a nařízení nepřipouští žádné výjimky z vypracování DoP."
     ],
     "kind": "curated",
-    "q": "Je v režimu nařízení EU č. 305/2011 pro výrobce obecně povinné posouzení výrobku podle použitelné harmonizované normy, pokud se neuplatní zákonná výjimka?"
+    "sourceCompared": "2026-11-25",
+    "src": "Čl. 4 odst. 1 a čl. 5 nařízení (EU) č. 305/2011 – Nařízení (EU) č. 305/2011"
   },
   "H42": {
+    "q": "Byla v původním režimu nařízení (EU) č. 305/2011 žádost o ETA cestou, kterou výrobce volil dobrovolně?",
     "options": [
-      "Ano.",
-      "Ne."
+      "Ano. U výrobku, který harmonizovaná norma nepokrývala nebo nepokrývala plně, žádal výrobce o ETA na základě EAD.",
+      "Ne, ETA bylo povinné pro každý stavební výrobek.",
+      "Ne, ETA vydával stavební úřad bez žádosti výrobce.",
+      "Ano, a po vydání ETA se na výrobek nikdy nevztahovaly povinnosti k DoP."
     ],
     "kind": "curated",
-    "q": "Je v režimu nařízení EU č. 305/2011 cesta k evropskému technickému posouzení (ETA) na základě evropského dokumentu pro posuzování (EAD) obecně dobrovolná?"
+    "sourceCompared": "2026-11-25",
+    "src": "Čl. 19 a 26 nařízení (EU) č. 305/2011 v původním režimu; čl. 95 nařízení (EU) 2024/3110 – Nařízení (EU) č. 305/2011"
   },
   "H43": {
     "options": [

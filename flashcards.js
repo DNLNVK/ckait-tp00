@@ -360,54 +360,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "H20": [
-    "Co tvoří harmonizované technické specifikace?",
-    null
-  ],
-  "H21": [
-    "Co jsou základní charakteristiky stavebního výrobku?",
-    null
-  ],
-  "H22": [
-    "Co upravuje nařízení EU č. 305/2011?",
-    null
-  ],
-  "H23": [
-    "Který předpis označuje uvedený studijní podklad jako přímo použitelný předpis pro stavební výrobky?",
-    null
-  ],
-  "H24": [
-    "Co uvádí prohlášení o vlastnostech v režimu nařízení EU č. 305/2011?",
-    null
-  ],
-  "H26": [
-    "Kde jsou stanoveny náležitosti prohlášení o shodě podle NV č. 163/2002 Sb.?",
-    null
-  ],
-  "H27": [
-    "Kdo je výrobce?",
-    null
-  ],
-  "H28": [
-    "Kdo je dovozce?",
-    null
-  ],
-  "H29": [
-    "Kdo je distributor?",
-    null
-  ],
-  "H30": [
-    "Co znamená uvedení výrobku na trh?",
-    null
-  ],
-  "H31": [
-    "Kdo smí vypracovat prohlášení o vlastnostech podle nařízení EU č. 305/2011?",
-    null
-  ],
-  "H32": [
-    "Kdy výrobce vypracovává prohlášení o vlastnostech podle nařízení EU č. 305/2011?",
-    null
-  ],
   "H33": [
     "Kde je podle podkladu zveřejněn nezávazný přehled harmonizovaných norem k nařízení EU č. 305/2011?",
     null
@@ -432,14 +384,6 @@ const flashcardOverrides = {
     "Kam se připojuje označení CE u stavebního výrobku?",
     null
   ],
-  "H39": [
-    "Kde jsou uvedeny výjimky z povinnosti vypracovat prohlášení o vlastnostech podle nařízení EU č. 305/2011?",
-    null
-  ],
-  "H40": [
-    "Lze v režimu nařízení EU č. 305/2011 připojit CE bez prohlášení o vlastnostech?",
-    "Ne, bez prohlášení o vlastnostech nelze v tomto režimu připojit CE."
-  ],
   "H43": [
     "Kdo v ČR provádí dozor nad uváděním a dodáváním stanovených stavebních výrobků a výrobků s CE na trh podle uvedeného podkladu?",
     null
@@ -455,14 +399,6 @@ const flashcardOverrides = {
   "H46": [
     "Kam se připojuje značka CCZ?",
     null
-  ],
-  "H41": [
-    null,
-    "Ano, pokud se neuplatní zákonná výjimka."
-  ],
-  "H42": [
-    null,
-    "Ano, cesta k ETA na základě EAD je v uvedeném režimu obecně dobrovolná."
   ],
   "I1": [
     "Koho musí zaměstnavatel zahrnout do zajištění BOZP na svém pracovišti?",

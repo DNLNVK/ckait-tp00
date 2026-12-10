@@ -8725,18 +8725,19 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "H",
-    "source": "ČKAIT V4, 30. 7. 2026; 22/1997 Sb.; 163/2002 Sb.; nařízení EU 305/2011 a 2024/3110 (čl. 94–96). https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces Výklad vychází ze zkušebního podkladu; u konkrétního záměru ověř aktuální předpis.",
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026; nařízení (EU) č. 305/2011 a (EU) 2024/3110, zákon č. 22/1997 Sb. a NV č. 163/2002 Sb.; ověřeno k 10. 12. 2026.",
     "blocks": [
       {
         "title": "Harmonizované specifikace a prohlášení",
         "intro": "CE není univerzální značka vysoké kvality. Vyjadřuje odpovědnost výrobce za deklarované vlastnosti v příslušném režimu.",
         "paragraphs": [
-          "V režimu CPR 305/2011 jsou harmonizovanými technickými specifikacemi harmonizované normy a evropské dokumenty pro posuzování (EAD). ETA je evropské technické posouzení konkrétního výrobku na základě EAD. Základní charakteristiky, např. pevnost nebo vodotěsnost, souvisejí s požadavky na stavbu.",
-          "Výrobce vypracuje prohlášení o vlastnostech (DoP), vztahuje-li se na výrobek harmonizovaná norma nebo vydaná ETA, s výjimkami čl. 5. Posouzení podle harmonizované normy je zásadně povinné, cesta EAD/ETA dobrovolná; pokud je ETA vydána a použita, následují příslušné povinnosti. Bez DoP se v tomto režimu nepřipojuje CE.",
-          "Nařízení 2024/3110 zavádí nový režim včetně prohlášení o vlastnostech a shodě. U stávajících harmonizovaných specifikací se uplatní přechodná ustanovení čl. 95. Zkouškové otázky v této kapitole jsou výslovně o CPR 305/2011, nikoli automaticky o novém režimu."
+          "V režimu nařízení 305/2011 jsou harmonizovanými technickými specifikacemi harmonizované normy a evropské dokumenty pro posuzování (EAD). Evropské technické posouzení (ETA) se vztahuje ke konkrétnímu výrobku. V původním režimu jím výrobce mohl řešit výrobek, který harmonizovaná norma nepokrývala nebo nepokrývala plně.",
+          "Podle čl. 4 výrobce při uvedení výrobku na trh vypracuje prohlášení o vlastnostech (DoP), vztahuje-li se na výrobek harmonizovaná norma nebo je-li v souladu s vydaným ETA. Výjimky upravuje čl. 5. DoP uvádí deklarované vlastnosti ve vztahu k základním charakteristikám; podle čl. 8 bez DoP nelze v tomto režimu připojit označení CE.",
+          "Připojením CE dává výrobce najevo odpovědnost za soulad výrobku s deklarovanými vlastnostmi a použitelnými požadavky. Vhodnost pro konkrétní zabudování zjistíš porovnáním deklarovaných vlastností a zamýšleného použití s požadavky dokumentace stavby.",
+          "V režimu nařízení (EU) 2024/3110 se používá prohlášení o vlastnostech a shodě. Čl. 94 až 96 upravují přechod, například zachování dříve platných harmonizovaných norem podle 305/2011 do jejich stažení nebo jiného zrušení. U EAD a ETA má čl. 95 vlastní podmínky; nelze je posuzovat podle stejné lhůty jako normy."
         ],
         "example": "Projekt požaduje konkrétní únosnost a další vlastnosti výrobku. Výrobek má CE, ale deklarovaná hodnota nevyhovuje projektu. CE není důvod k jeho přijetí; je třeba porovnat deklarované vlastnosti s požadavky na určené použití.",
-        "key": "hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití.",
+        "key": "Nejprve urči režim. U výrobku s CE pak porovnej skutečně deklarované vlastnosti a určené použití s projektem.",
         "ids": [
           "H20",
           "H21",
@@ -8761,17 +8762,17 @@ const lectureData = [
           "why": "CE není univerzální schválení každého použití."
         },
         "sourceNotes": [
-          "H41: zpřesněná formulace nebo vymezení právního režimu; původní znění zůstává v přehledu otázek.",
-          "H42: zpřesněná formulace nebo vymezení právního režimu; původní znění zůstává v přehledu otázek."
+          "Nařízení (EU) č. 305/2011, čl. 2 a 4 až 8; čl. 19 a 26 vysvětlují původní cestu k ETA.",
+          "Nařízení (EU) 2024/3110, čl. 13–18 a 94–96 (https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces)."
         ]
       },
       {
         "title": "Výrobce, dovozce a distributor",
         "intro": "Povinnosti se odvíjejí od role v dodavatelském řetězci.",
         "paragraphs": [
-          "Výrobce vyrábí nebo si nechá výrobek navrhnout či vyrobit a uvádí jej na trh pod vlastním jménem; dovozce je osoba usazená v EU uvádějící výrobek ze třetí země na trh EU. Distributor dodává výrobky v řetězci.",
-          "Uvedení na trh je první dodání výrobku na trh v obchodní činnosti; další dodání není další první uvedení. Změna značky nebo výrobku může za stanovených podmínek změnit povinnosti subjektu.",
-          "V národním režimu NV 163/2002 vypracovává prohlášení o shodě výrobce nebo dovozce v rozsahu § 13; v režimu starého CPR DoP vypracovává výrobce. Nezaměňuj dokumenty ani osoby."
+          "Podle zákona č. 22/1997 Sb. je výrobcem typicky osoba, která výrobek vyrábí nebo navrhla, odpovídá za něj a hodlá jej uvádět pod vlastním jménem nebo značkou. Dovozce usazený v EU uvádí na trh výrobek z jiné než členské země. Distributor dodává výrobky v dodavatelském řetězci.",
+          "První dodání v obchodní činnosti je uvedení na trh. Podle české definice může jít i o nabídnutí k předání nebo převod vlastnického práva; zákon upravuje další zvláštní případy. Přeprodej již uvedeného výrobku není znovu jeho prvním uvedením.",
+          "Výrobce nebo dovozce vypracuje v národním režimu prohlášení o shodě podle § 13 NV č. 163/2002 Sb. V režimu 305/2011 vypracuje DoP výrobce. Dovozce či distributor přebírá jeho povinnosti v případech čl. 15, například když uvádí výrobek pod vlastním jménem nebo značkou."
         ],
         "example": "Český prodejce nakupuje výrobek již uvedený na trh v Německu a dále jej prodává. Pouhý nákup uvnitř EU z něj zpravidla nečiní dovozce ze třetí země. Pokud uvádí výrobek pod vlastní značkou, musí ověřit případné povinnosti výrobce.",
         "key": "Výrobce, dovozce ze třetí země a distributor mají odlišné role; uvedení = první dodání.",
@@ -8792,215 +8793,222 @@ const lectureData = [
           "correct": 0,
           "why": "Rozhoduje první uvedení výrobku ze třetí země na trh EU."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 22/1997 Sb., § 2 písm. b), d), e) a g); NV č. 163/2002 Sb., § 13; nařízení (EU) č. 305/2011, čl. 4 a 15."
+        ]
       }
     ],
     "exam": [
       {
         "id": "H20",
-        "q": "Harmonizovanými technickými specifikacemi jsou…",
+        "q": "Co se podle nařízení (EU) č. 305/2011 rozumí harmonizovanými technickými specifikacemi?",
         "a": [
-          "harmonizované normy a evropské dokumenty pro posuzování",
-          "výhradně soukromé technické listy výrobce",
-          "pouze územní plány",
-          "výhradně normy, které nejsou harmonizované, bez evropských dokumentů"
+          "Harmonizované normy a evropské dokumenty pro posuzování (EAD).",
+          "Pouze evropská technická posouzení jednotlivých výrobků (ETA).",
+          "Veškeré ČSN bez ohledu na harmonizaci.",
+          "Prohlášení o vlastnostech a stavební povolení."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití. Právní opora: čl. 2 bod 10. nařízení EP a Rady (EU) č. 305/2011."
+        "why": "EAD je dokument pro posuzování. ETA je posouzení konkrétního výrobku, tedy jiný dokument."
       },
       {
         "id": "H21",
-        "q": "Pojmem základní charakteristiky stavebního výrobku se rozumí…",
+        "q": "Co jsou základní charakteristiky stavebního výrobku v režimu nařízení (EU) č. 305/2011?",
         "a": [
-          "charakteristiky (např. pevnost v tlaku, mrazuvzdornost, neprůzvučnost, vodotěsnost), které se vztahují k základním požadavkům na stavby",
-          "pouze cena výrobku a jeho obchodní název",
-          "výhradně stáří výrobní linky",
-          "pouze adresa dodavatele"
+          "Charakteristiky, které souvisejí se základními požadavky na stavby.",
+          "Všechny parametry uvedené v reklamě.",
+          "Pouze rozměry a barva výrobku.",
+          "Požadavky na označení obalu bez vztahu ke stavbě."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití. Právní opora: čl. 2 bod 4. nařízení EP a Rady (EU) č. 305/2011."
+        "why": "Podle výrobku a jeho použití může jít například o vodotěsnost nebo pevnost v tlaku; rozhoduje příslušná specifikace."
       },
       {
         "id": "H22",
-        "q": "Nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS stanoví…",
+        "q": "Co upravovalo nařízení (EU) č. 305/2011 ve svém původním rozsahu?",
         "a": [
-          "podmínky pro uvádění a dodávání stavebních výrobků na trh Evropské unie a stanoví pravidla pro používání označení CE u těchto výrobků",
-          "podmínky zápisu vlastnictví v katastru",
-          "pravidla výlučně pro zadávání veřejných zakázek",
-          "podmínky udělování autorizace stavebním technikům"
+          "Harmonizované podmínky uvádění a dodávání stavebních výrobků na trh, vyjadřování jejich vlastností a používání CE.",
+          "Povolování stavebního záměru a místní stavební dozor.",
+          "Výpočet ceny stavební zakázky a výběr dodavatele.",
+          "Pouze národní certifikaci vybraných výrobků podle českého předpisu."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití. Právní opora: čl. 1 nařízení EP a Rady (EU) č. 305/2011."
+        "why": "Jde o předmět původního nařízení. Pro dnešní použití jeho zachovaných ustanovení se vychází z čl. 94 a 95 nového nařízení."
       },
       {
         "id": "H23",
-        "q": "Pro právní předpis EU, jehož předmětem je stanovení pravidel pro uvádění a dodávání stavebních výrobků s označením CE na trh EU, je zákonem č. 22/1997 Sb., o technických požadavcích na výrobky, zaveden pojem „přímo použitelný předpis pro stavební výrobky“ a jedná se o…",
+        "q": "Na které evropské nařízení odkazuje poznámka pod čarou k § 1 odst. 3 zákona č. 22/1997 Sb.?",
         "a": [
-          "nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS",
-          "směrnici 2014/24/EU o zadávání veřejných zakázek",
-          "nařízení EU o ochraně osobních údajů",
-          "zákon č. 256/2013 Sb., o katastru nemovitostí"
+          "Na nařízení (EU) č. 305/2011; jeho dnešní použitelnost se posuzuje podle přechodných pravidel nařízení (EU) 2024/3110.",
+          "Na české nařízení vlády č. 163/2002 Sb.",
+          "Na český stavební zákon č. 283/2021 Sb.",
+          "Na nařízení (EU) 2024/3110, které zcela vyloučilo jakékoli další použití režimu 305/2011."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití. Právní opora: § 1 odst. 3 zákona č. 22/1997 Sb.."
+        "why": "Poznámka pod čarou identifikuje starší nařízení. Samotný odkaz však neurčuje, který režim se dnes použije pro konkrétní výrobek."
       },
       {
         "id": "H24",
-        "q": "Prohlášení o vlastnostech…",
+        "q": "Co vyjadřuje prohlášení o vlastnostech (DoP) v režimu nařízení (EU) č. 305/2011?",
         "a": [
-          "uvádí vlastnosti stavebních výrobků ve vztahu k základním charakteristikám dotčených výrobků v souladu s příslušnými harmonizovanými technickými specifikacemi a opravňuje jejich označení CE",
-          "je pouze fakturou za dodávku výrobku",
-          "neobsahuje žádné informace o vlastnostech",
-          "nahrazuje stavební povolení"
+          "Vlastnosti výrobku ve vztahu k jeho základním charakteristikám podle použitelné harmonizované technické specifikace.",
+          "Že výrobek je vhodný do jakékoli stavby.",
+          "Pouze výši ceny a délku záruky.",
+          "Že bylo vydáno povolení stavby, do které má být výrobek zabudován."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití. Právní opora: čl. 6 bod 1. a čl. 8 bod 2. nařízení EP a Rady (EU) č. 305/2011."
+        "why": "DoP vypracované podle čl. 4 a 6 je v tomto režimu podmínkou připojení CE. Vhodnost do projektu se ověřuje porovnáním skutečně deklarovaných hodnot s požadavky projektu."
       },
       {
         "id": "H31",
-        "q": "Prohlášení o vlastnostech podle nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS, může vypracovat pouze…",
+        "q": "Kdo vypracuje prohlášení o vlastnostech v režimu nařízení (EU) č. 305/2011?",
         "a": [
-          "výrobce",
-          "výhradně konečný zákazník",
-          "výhradně stavební úřad",
-          "výhradně projektant stavby"
+          "Výrobce; dovozce či distributor může mít povinnosti výrobce v případech podle čl. 15.",
+          "Oznámený subjekt vždy místo výrobce.",
+          "Stavební úřad pro každou dodávku na stavbu.",
+          "Každý prodejce automaticky, i když prodává nezměněný výrobek pod původní značkou."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití. Právní opora: čl. 4 bod 1. nařízení EP a Rady (EU) č. 305/2011."
+        "why": "Výrobce nese odpovědnost za shodu s deklarovanými vlastnostmi. Čl. 15 řeší uvedení pod vlastním jménem či známkou nebo změnu s možným dopadem na shodu."
       },
       {
         "id": "H32",
-        "q": "Výrobce vypracovává prohlášení o vlastnostech podle nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS, v případě, že…",
+        "q": "Kdy se při uvedení stavebního výrobku na trh v režimu nařízení (EU) č. 305/2011 zpravidla vypracuje DoP?",
         "a": [
-          "se na stavební výrobek vztahuje harmonizovaná norma nebo je výrobek v souladu s evropským technickým posouzením (ETA), které pro něj bylo vydáno",
-          "vždy u každého výrobku bez ohledu na technické specifikace",
-          "pouze na žádost stavebního úřadu",
-          "výhradně u výrobků bez harmonizované normy a bez ETA"
+          "Vztahuje-li se na výrobek harmonizovaná norma nebo je výrobek v souladu s vydaným evropským technickým posouzením (ETA).",
+          "Kdykoli výrobce vydá obchodní katalog, i bez harmonizované normy či ETA.",
+          "Jen pokud jde zároveň o výrobek s harmonizovanou normou i vydaným ETA.",
+          "Až po zabudování výrobku do stavby."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití. Právní opora: čl. 4 bod 1. nařízení EP a Rady (EU) č. 305/2011."
+        "why": "Povinnost se váže na uvedení na trh, přičemž čl. 5 stanoví výjimky pro vymezené výrobky s harmonizovanou normou."
       },
       {
         "id": "H39",
-        "q": "Výjimky z povinnosti vypracovat prohlášení o vlastnostech ke stavebnímu výrobku, na který se vztahuje harmonizovaná norma, jsou uvedeny…",
+        "q": "Kde jsou v nařízení (EU) č. 305/2011 výjimky z povinnosti vypracovat DoP pro výrobek, na který se vztahuje harmonizovaná norma?",
         "a": [
-          "v článku 5 nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS",
-          "v článku 1 uvedeného nařízení",
-          "v článku 10 uvedeného nařízení",
-          "v katastrálním zákoně"
+          "V článku 5.",
+          "V článku 8 o označení CE.",
+          "V článku 9 o připojování označení CE.",
+          "V článku 4a českého zákona č. 22/1997 Sb."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití. Právní opora: čl. 5 nařízení EP a Rady (EU) č. 305/2011."
+        "why": "Výjimky mají konkrétní podmínky. Zakázková výroba sama o sobě nestačí; je třeba posoudit všechny podmínky čl. 5."
       },
       {
         "id": "H40",
-        "q": "Pokud není ke stavebnímu výrobku vypracováno prohlášení o vlastnostech podle nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS…",
+        "q": "Smí se podle nařízení (EU) č. 305/2011 připojit CE bez vypracovaného prohlášení o vlastnostech?",
         "a": [
-          "nesmí být ke stavebnímu výrobku připojeno označení CE",
-          "musí být označení CE připojeno vždy",
-          "označení CE se připojí pouze na základě kupní smlouvy",
-          "označení CE lze připojit libovolně bez prohlášení"
+          "Ne, v tomto režimu bez DoP nelze CE připojit.",
+          "Ano, stačí souhlas odběratele.",
+          "Ano, pokud už bylo vydáno stavební povolení.",
+          "Ano, pokud prodejce vydá obecný certifikát kvality."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití. Právní opora: čl. 8 bod 2. nařízení EP a Rady (EU) č. 305/2011."
+        "why": "Jde o CE podle předpisu o stavebních výrobcích. Případné jiné předpisy, které stanoví připojování CE, se posuzují podle vlastního rozsahu."
       },
       {
         "id": "H41",
-        "q": "Je v režimu nařízení EU č. 305/2011 pro výrobce obecně povinné posouzení výrobku podle použitelné harmonizované normy, pokud se neuplatní zákonná výjimka?",
+        "q": "Je použití harmonizovaného režimu podle nařízení (EU) č. 305/2011 volitelné, pokud výrobek pokrývá harmonizovaná norma?",
         "a": [
-          "Ano.",
-          "Ne."
+          "Ne, obecně je povinné; čl. 5 stanoví výjimky z povinnosti vypracovat DoP.",
+          "Ano, výrobce si může bez omezení zvolit české prohlášení o shodě.",
+          "Ano, pokud prodejce souhlasí.",
+          "Ne, a nařízení nepřipouští žádné výjimky z vypracování DoP."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití. Právní opora: čl. 4 bod 1. nařízení EP a Rady (EU) č. 305/2011."
+        "why": "Výjimku je potřeba ověřit podle čl. 5. Nařízení 2024/3110 má vlastní pravidla a přechod k němu se určuje podle výrobku a použitelné specifikace."
       },
       {
         "id": "H42",
-        "q": "Je v režimu nařízení EU č. 305/2011 cesta k evropskému technickému posouzení (ETA) na základě evropského dokumentu pro posuzování (EAD) obecně dobrovolná?",
+        "q": "Byla v původním režimu nařízení (EU) č. 305/2011 žádost o ETA cestou, kterou výrobce volil dobrovolně?",
         "a": [
-          "Ano.",
-          "Ne."
+          "Ano. U výrobku, který harmonizovaná norma nepokrývala nebo nepokrývala plně, žádal výrobce o ETA na základě EAD.",
+          "Ne, ETA bylo povinné pro každý stavební výrobek.",
+          "Ne, ETA vydával stavební úřad bez žádosti výrobce.",
+          "Ano, a po vydání ETA se na výrobek nikdy nevztahovaly povinnosti k DoP."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: hEN → zásadně povinný režim; EAD/ETA → dobrovolná cesta; DoP a CE neprokazují vhodnost pro každé použití. Právní opora: čl. 4 bod 1. nařízení EP a Rady (EU) č. 305/2011."
+        "why": "Dobrovolná byla volba cesty k ETA. Pro použití dříve zveřejněných EAD a vydaných ETA nyní platí přechodné podmínky čl. 95 nařízení 2024/3110."
       },
       {
         "id": "H26",
-        "q": "Prohlášení o shodě vypracovává výrobce nebo dovozce v rozsahu náležitostí…",
+        "q": "Kdo vypracuje prohlášení o shodě podle českého NV č. 163/2002 Sb.?",
         "a": [
-          "stanovených v nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky",
-          "stanovených výhradně kupní smlouvou",
-          "stanovených v katastrálním zákoně",
-          "stanovených libovolně prodejcem"
+          "Výrobce nebo dovozce; náležitosti stanoví § 13 tohoto nařízení.",
+          "Výhradně stavbyvedoucí po zabudování výrobku.",
+          "Pouze distributor, a to bez ohledu na jeho postavení.",
+          "Výhradně stavební úřad při kolaudaci."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Výrobce, dovozce ze třetí země a distributor mají odlišné role; uvedení = první dodání. Právní opora: § 13 odst. 1 nařízení vlády č. 163/2002 Sb.."
+        "why": "Prohlášení je v češtině a uživatelům se poskytuje v tištěné podobě nebo na internetových stránkách."
       },
       {
         "id": "H27",
-        "q": "Výrobcem…",
+        "q": "Kdo se podle základního pravidla zákona č. 22/1997 Sb. považuje za výrobce?",
         "a": [
-          "je osoba, která vyrábí nebo i jen navrhla výrobek, za který odpovídá podle zákona a který hodlá uvést na trh pod svým jménem",
-          "je vždy poslední zákazník, který výrobek zakoupil",
-          "je výhradně celní úřad",
-          "je každý distributor bez ohledu na uvedení pod vlastním jménem"
+          "Osoba, která výrobek vyrábí nebo jej navrhla, odpovídá za něj a hodlá ho uvést na trh pod svým jménem nebo ochrannou známkou.",
+          "Každý prodejce, který výrobek nakoupil v jiném členském státě.",
+          "Vždy první uživatel výrobku na stavbě.",
+          "Pouze vlastník výrobního stroje, bez ohledu na odpovědnost a označení výrobku."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Výrobce, dovozce ze třetí země a distributor mají odlišné role; uvedení = první dodání. Právní opora: § 2 písm. d) zákona č. 22/1997 Sb.."
+        "why": "Zákon stanoví i další případy, například některé úpravy výrobku uvedeného na trh, pokud tak stanoví příslušné nařízení vlády."
       },
       {
         "id": "H28",
-        "q": "Dovozcem…",
+        "q": "Kdo je dovozcem podle zákona č. 22/1997 Sb.?",
         "a": [
-          "je osoba usazená v členském státě Evropské unie, která uvede na trh výrobek z jiného než členského státu Evropské unie",
-          "je výhradně výrobce sídlící v zemi mimo EU",
-          "je osoba kupující výrobek v jiném členském státě EU bez dovozu ze třetí země",
-          "je každá osoba používající výrobek na stavbě"
+          "Osoba usazená v členském státě EU, která uvádí na trh výrobek ze země mimo EU.",
+          "Každý prodejce výrobku pořízeného v jiném členském státě EU.",
+          "Výhradně přepravce, který výrobek přesouvá přes hranici.",
+          "Každý koncový zákazník, který výrobek koupí v ČR."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Výrobce, dovozce ze třetí země a distributor mají odlišné role; uvedení = první dodání. Právní opora: § 2 písm. e) zákona č. 22/1997 Sb.."
+        "why": "Podstatné je uvedení výrobku ze třetí země na trh osobou usazenou v EU."
       },
       {
         "id": "H29",
-        "q": "Distributorem…",
+        "q": "Co dělá distributor podle zákona č. 22/1997 Sb.?",
         "a": [
-          "je ten, kdo v dodavatelském řetězci dodává výrobky na trh",
-          "je výhradně orgán dozoru nad trhem",
-          "je osoba, která výrobek pouze používá pro vlastní potřebu",
-          "je každý stavebník, i když výrobky na trh nedodává"
+          "V dodavatelském řetězci dodává výrobky na trh.",
+          "V každém případě sám navrhuje a vyrábí výrobky.",
+          "Výhradně poprvé uvádí výrobky ze třetích zemí na trh.",
+          "Jedná jako orgán dozoru a ukládá sankce dodavatelům."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Výrobce, dovozce ze třetí země a distributor mají odlišné role; uvedení = první dodání. Právní opora: § 2 písm. g) zákona č. 22/1997 Sb.."
+        "why": "Dodávání výrobku v řetězci samo o sobě neznamená, že osoba zajišťuje jeho první uvedení na trh ze země mimo EU."
       },
       {
         "id": "H30",
-        "q": "Uvedením výrobku na trh se rozumí…",
+        "q": "Co se podle obecného pravidla považuje za uvedení výrobku na trh?",
         "a": [
-          "první dodání výrobku na trh v rámci obchodní činnosti, kterým se rozumí předání za účelem jeho distribuce, používání nebo spotřeby na trhu Evropské unie",
-          "každé další předání výrobku po jeho prvním uvedení",
-          "pouze výroba prototypu bez dodání na trh",
-          "výhradně konečná likvidace výrobku"
+          "První dodání výrobku na trh v obchodní činnosti, například předáním, nabídnutím k předání nebo převodem vlastnického práva pro distribuci, používání či spotřebu v EU.",
+          "Až první použití výrobku koncovým uživatelem.",
+          "Každý další prodej stejného kusu výrobku v obchodní síti.",
+          "Pouze fyzické předání výrobku, bez ohledu na jeho předchozí nabídnutí."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Výrobce, dovozce ze třetí země a distributor mají odlišné role; uvedení = první dodání. Právní opora: § 2 písm. b) zákona č. 22/1997 Sb.."
+        "why": "Zákon kromě základní definice uvádí zvláštní situace, například výrobky pro provozní potřebu při vlastním podnikání výrobců či dovozců."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "H4",
