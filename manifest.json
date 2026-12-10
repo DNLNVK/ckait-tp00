@@ -1,1 +1,16 @@
-{"name":"BuildIQ","short_name":"BuildIQ","start_url":"./","scope":"./","display":"standalone","background_color":"#0c2942","theme_color":"#0c2942","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
+{
+  "name": "BuildIQ – testovací verze",
+  "short_name": "BuildIQ test",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f7f4",
+  "theme_color": "#f7f7f4",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

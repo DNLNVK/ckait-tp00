@@ -8,7 +8,18 @@ const route=(page,name)=>page.locator('#nav button').filter({hasText:name}).clic
 try{
  for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
   const ctx=await browser.newContext({viewport});const page=await ctx.newPage();page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>d.accept());
-  await page.goto(base);await ready(page);await page.locator('#updateApp').waitFor();assert.match(await page.locator('#appVersion').innerText(),/^v\d+\.\d+\.\d+$/);
+  await page.goto(base);
+  await page.locator('.module-icon').first().waitFor();
+  assert.equal(await page.locator('.module-icon').count(),4);
+  await page.waitForFunction(()=>[...document.querySelectorAll('.module-icon,.sketch')].every(i=>i.complete&&i.naturalWidth>0));
+  assert.equal(await page.locator('.module-icon').first().evaluate(e=>e.getBoundingClientRect().width),viewport.width<=800?72:88);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+  await page.locator('#portalQuery').fill('autorizace');assert.equal(await page.locator('.module:visible').count(),1);
+  await page.locator('#portalQuery').fill('');
+  await page.locator('#portalTheme').click();assert.ok(await page.locator('html').evaluate(e=>e.classList.contains('dark')));
+  await page.locator('#portalTheme').click();
+  await page.locator('.module[href="legislativa/index.html"]').click();await page.locator('#q').waitFor();
+  await page.locator('header .brand').click();await page.locator('.module[href="academy.html"]').click();await ready(page);await page.locator('#updateApp').waitFor();assert.match(await page.locator('#appVersion').innerText(),/^v0\.0\.\d{3}tst$/);
   if(viewport.width<=700){
    // Test both endpoints and middle routes without relying on Playwright auto-scrolling the nav.
    for(const name of ['Nastavení','Kartičky','Zkouška','Domů','Můj pokrok','Domů']){
@@ -18,12 +29,12 @@ try{
      if(!btn||btn.dataset.route!==n)return false;
      const a=btn.getBoundingClientRect(),r=nav.getBoundingClientRect();
      const target=Math.max(0,Math.min(nav.scrollWidth-nav.clientWidth,nav.scrollLeft+a.left-r.left-nav.clientLeft+a.width/2-nav.clientWidth/2));
-     return Math.abs(nav.scrollLeft-target)<=2 && a.left>=r.left-2 && a.right<=r.right+2 && getComputedStyle(btn).backgroundColor==='rgb(85, 206, 128)';
+     return Math.abs(nav.scrollLeft-target)<=2 && a.left>=r.left-2 && a.right<=r.right+2 && getComputedStyle(btn).backgroundColor==='rgb(237, 243, 223)' && getComputedStyle(btn).boxShadow!=='none';
     },name);
     assert.equal(await page.locator('#nav [aria-current="page"]').count(),1);
    }
    await page.locator('#theme').click();
-   assert.equal(await page.locator('#nav [aria-current="page"]').evaluate(e=>getComputedStyle(e).backgroundColor),'rgb(85, 206, 128)');
+   assert.equal(await page.locator('#nav [aria-current="page"]').evaluate(e=>getComputedStyle(e).backgroundColor),'rgb(54, 69, 42)');
    await page.locator('#theme').click();
   }
 const clickPreservingScroll=async selector=>{
@@ -69,6 +80,7 @@ await page.setViewportSize(viewport);
   await route(page,'Můj pokrok');assert.ok(await page.evaluate(()=>JSON.parse(localStorage.getItem('tp00-profile')).history.length>=2));
   await page.evaluate(()=>navigator.serviceWorker.ready);await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await ctx.setOffline(true);await page.reload();await ready(page);await page.locator('#updateApp').click();await page.waitForFunction(()=>document.getElementById('updateStatus').textContent.includes('Offline'));await route(page,'Kartičky');await page.locator('#startCards').click();await page.locator('#flip').click();assert.match(await page.locator('section .eyebrow').innerText(),/ODPOVĚĎ/);
+  await page.goto(base);await page.locator('.module-icon').first().waitFor();await page.waitForFunction(()=>[...document.querySelectorAll('.module-icon,.sketch')].every(i=>i.complete&&i.naturalWidth>0));await page.locator('.module[href="academy.html"]').click();await ready(page);
   await ctx.close();console.log('PASS browser flows '+viewport.width+'×'+viewport.height);
  }
  assert.deepEqual(errors,[]);
