@@ -6063,40 +6063,193 @@
       "contentSha256": "e5d3f0e1f8ec0fe1574509982cc8b131fa6eb2adb8ab0d565c556674f0208777"
     },
     "G19": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 100/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 30, G19; § 1 a 3, § 4 a § 10a zákona č. 100/2001 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Předmět posuzování záměrů stanoví § 4, u koncepcí § 10a. Pojmy vymezuje § 3. Text předpisu: https://e-sbirka.gov.cz/sb/2001/100"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 100/2001 Sb.",
+        "locator": "§ 1 a 3, § 4 a § 10a zákona č. 100/2001 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-100",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Předmět posuzování záměrů stanoví § 4, u koncepcí § 10a. Pojmy vymezuje § 3."
+      },
+      "contentSha256": "75dde5e3bf20d3a04f5ed1b7d40ecc46edaa21c45229771d21e2bd60020ce4af"
     },
     "G20": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 100/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 30, G20; § 9 odst. 1 a 4 a § 19 zákona č. 100/2001 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Posudek vychází z dokumentace a vyjádření k ní. Kdo zpracovával oznámení nebo dokumentaci, nesmí se podílet na posudku. Text předpisu: https://e-sbirka.gov.cz/sb/2001/100"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 100/2001 Sb.",
+        "locator": "§ 9 odst. 1 a 4 a § 19 zákona č. 100/2001 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-100",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Posudek vychází z dokumentace a vyjádření k ní. Kdo zpracovával oznámení nebo dokumentaci, nesmí se podílet na posudku."
+      },
+      "contentSha256": "da503ce263aac12751b967866288c82b0fd544f9a00405ed2c8c4f8e1d2363c9"
     },
     "G21": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 100/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 30, G21; § 9a odst. 1 a 3 zákona č. 100/2001 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Stanovisko musí být platné v okamžiku vydání rozhodnutí prvního stupně. Samo o sobě záměr nepovoluje. Text předpisu: https://e-sbirka.gov.cz/sb/2001/100"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 100/2001 Sb.",
+        "locator": "§ 9a odst. 1 a 3 zákona č. 100/2001 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-100",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Stanovisko musí být platné v okamžiku vydání rozhodnutí prvního stupně. Samo o sobě záměr nepovoluje."
+      },
+      "contentSha256": "6ad1752203018e99d8fe6d7115abff736e2044c75c12c3d13b4a91656a7acade"
     },
     "G22": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 100/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 30, G22; § 20–22 zákona č. 100/2001 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Ministerstvo a orgány kraje mají působnost rozdělenou podle § 21 a 22. Příslušnost k EIA se určuje odděleně od příslušnosti k povolení záměru. Text předpisu: https://e-sbirka.gov.cz/sb/2001/100"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 100/2001 Sb.",
+        "locator": "§ 20–22 zákona č. 100/2001 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-100",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Ministerstvo a orgány kraje mají působnost rozdělenou podle § 21 a 22. Příslušnost k EIA se určuje odděleně od příslušnosti k povolení záměru."
+      },
+      "contentSha256": "2d42c4c2cf4c72ab6c5d9bde5da31d7475981170aacf0ccf0f3596ebf3f315ae"
     },
     "G23": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 114/1992 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 30, G23; § 1 zákona č. 114/1992 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Zákon míří také na ochranu přírodních hodnot a krás a na vytvoření soustavy Natura 2000. Text předpisu: https://e-sbirka.gov.cz/sb/1992/114?odkazId=215247629"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 114/1992 Sb.",
+        "locator": "§ 1 zákona č. 114/1992 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-114",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Zákon míří také na ochranu přírodních hodnot a krás a na vytvoření soustavy Natura 2000."
+      },
+      "contentSha256": "f99d0f9b54fa2c88f4c88e5de029620ad2f1c38d6def469ea3b00bf0e3f7b7f5"
     },
     "G24": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 114/1992 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 30, G24; § 3 odst. 1 písm. b), § 4 odst. 2 a § 6 zákona č. 114/1992 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. U prvků vyjmenovaných v § 3 není registrace podmínkou ochrany. Další prvky registruje orgán ochrany přírody podle § 6. Text předpisu: https://e-sbirka.gov.cz/sb/1992/114?odkazId=215247629"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 114/1992 Sb.",
+        "locator": "§ 3 odst. 1 písm. b), § 4 odst. 2 a § 6 zákona č. 114/1992 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-114",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. U prvků vyjmenovaných v § 3 není registrace podmínkou ochrany. Další prvky registruje orgán ochrany přírody podle § 6."
+      },
+      "contentSha256": "c566c6195cc8ee1c8d6e73dee9979b4609e68ca843bd9ac0b2220c75d91e0e7d"
     },
     "G25": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 114/1992 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 30, G25; § 18 odst. 1 zákona č. 114/1992 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Jde o zónu přírodní, přírodě blízkou, soustředěné péče o přírodu a kulturní krajiny. Text předpisu: https://e-sbirka.gov.cz/sb/1992/114?odkazId=215247629"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 114/1992 Sb.",
+        "locator": "§ 18 odst. 1 zákona č. 114/1992 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-114",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Jde o zónu přírodní, přírodě blízkou, soustředěné péče o přírodu a kulturní krajiny."
+      },
+      "contentSha256": "9a2438ee18bb1a7aac5cab2c0b0463bbe0a5b786c1e5a1c054bbbca82741eefb"
     },
     "G26": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 114/1992 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 30, G26; § 25 odst. 1 zákona č. 114/1992 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Typická je rozsáhlá krajina s významným podílem přirozených lesních ekosystémů a trvalých travních porostů. Text předpisu: https://e-sbirka.gov.cz/sb/1992/114?odkazId=215247629"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 114/1992 Sb.",
+        "locator": "§ 25 odst. 1 zákona č. 114/1992 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-114",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Typická je rozsáhlá krajina s významným podílem přirozených lesních ekosystémů a trvalých travních porostů."
+      },
+      "contentSha256": "c504a67a57a14abdc77b70adf509e8e7507fba34e2b18b588700905b3591060e"
     },
     "G27": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 114/1992 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 30, G27; § 45e odst. 1 zákona č. 114/1992 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Jde o území vybraná k ochraně populací druhů stanovených předpisy EU. Ptačí oblasti jsou součástí soustavy Natura 2000. Text předpisu: https://e-sbirka.gov.cz/sb/1992/114?odkazId=215247629"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 114/1992 Sb.",
+        "locator": "§ 45e odst. 1 zákona č. 114/1992 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-114",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Jde o území vybraná k ochraně populací druhů stanovených předpisy EU. Ptačí oblasti jsou součástí soustavy Natura 2000."
+      },
+      "contentSha256": "092f818c37e10a99f705930dde99d2a8e7936afea66ce4ae5345b413442992cd"
     },
     "G28": {
       "pass1": null,
@@ -8352,8 +8505,25 @@
       "contentSha256": "abf3549a73985a54bf29baa73c08b6d2fc08328f30f9ce08ada40baf76406914"
     },
     "G3": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákony č. 100/2001 Sb. a č. 114/1992 Sb.",
+        "locator": "§ 3, 4, 7–9a, 10a, 19–22 zákona č. 100/2001 Sb.; § 1, 3, 4, 6, 18, 25 a 45e zákona č. 114/1992 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-100",
+        "version": "Právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Kontrola dvou výukových bloků a devíti otázek s klíči ČKAIT, str. 30."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákony č. 100/2001 Sb. a č. 114/1992 Sb.",
+        "locator": "§ 3, 4, 7–9a, 10a, 19–22 zákona č. 100/2001 Sb.; § 1, 3, 4, 6, 18, 25 a 45e zákona č. 114/1992 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1992-114",
+        "version": "Druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny role úřadu, posudku a stanoviska EIA, rozdíl mezi zákonnými a registrovanými VKP, zónování, CHKO a ptačí oblasti."
+      },
+      "contentSha256": "3ab02ba70c97c5a28de176bebee45039bb7c13b13eb314a47814015cac59ff9e"
     },
     "G4": {
       "pass1": null,

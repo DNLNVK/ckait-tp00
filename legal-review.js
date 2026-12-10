@@ -1302,6 +1302,15 @@ const legalReviewNotes = {
     "exam": "převzít veškerý komunální odpad vznikající na jejím území při činnosti nepodnikajících fyzických osob",
     "law": "Obec přebírá komunální odpad od nepodnikajících fyzických osob vzniklý na jejím území; u vymezeného poplatku podle kapacity platí pro směsný odpad limit této kapacity.",
     "note": "První větu ustanovení doplňuje kapacitní pravidlo pro směsný komunální odpad při tomto způsobu zpoplatnění."
+  },
+  "G24": {
+    "status": "difference",
+    "checked": "2026-12-10",
+    "reference": "§ 3 odst. 1 písm. b), § 4 odst. 2 a § 6 zákona č. 114/1992 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/1992-114#p3-1-b",
+    "exam": "podléhají registraci, kterou provádí orgán ochrany přírody",
+    "law": "Ne. Například lesy a vodní toky jsou VKP přímo ze zákona; další části krajiny se VKP mohou stát registrací.",
+    "note": "Klíč zaměňuje všechny VKP za prvky chráněné registrací. Původní otázka je mimo simulaci. Výukové režimy pracují s opravenou otázkou."
   }
 };
 const legalEdition='2026-11-25';

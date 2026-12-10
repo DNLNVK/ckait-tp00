@@ -7874,18 +7874,18 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "G",
-    "source": "ČKAIT V4, 30. 7. 2026; Vodní zákon 254/2001 Sb.; 274/2001 Sb.; 541/2020 Sb.; 100/2001 Sb.; 114/1992 Sb.; 201/2012 Sb.; 73/2012 Sb.; 383/2012 Sb.; 76/2002 Sb.; 25/2008 Sb. Výklad vychází ze zkušebního podkladu; u konkrétního záměru ověř aktuální předpis. Dílčí aktualizace 2. 12. 2026: zákon 215/2026 Sb.; https://www.zakonyprolidi.cz/cs/2026-215 . Nejde o kompletní revizi ani nové vydání ČKAIT.",
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026; zákony č. 100/2001 Sb. a č. 114/1992 Sb., ověřeno k 10. 12. 2026.",
     "blocks": [
       {
         "title": "Posuzování vlivů a navazující řízení",
         "intro": "EIA je hodnocení vlivů záměru na životní prostředí; nenahrazuje vlastní povolení stavby.",
         "paragraphs": [
-          "Zákon č. 100/2001 Sb. vymezuje záměry a koncepce, které podléhají posouzení. U záměrů se podle kategorie a parametrů posuzuje, zda je nutné zjišťovací řízení nebo úplné posouzení. Koncepční posouzení (SEA) má odlišný předmět.",
-          "Posudek zpracovává oprávněná osoba na základě smlouvy s příslušným orgánem, nikoli libovolný projektant investora. Závazné stanovisko EIA je závazným podkladem pro navazující rozhodování; samo není stavebním povolením.",
-          "Příslušným orgánem je podle zákonného rozdělení MŽP nebo krajský úřad. V praxi se ověřuje také vztah k jednotnému environmentálnímu stanovisku a dalším potřebným aktům."
+          "EIA se týká jednotlivých záměrů, například stanovených staveb nebo technologií. SEA posuzuje koncepce. U záměru se nejprve posoudí, zda spadá pod § 4, například podle druhu, kapacity a přílohy č. 1. Jen u případů vymezených zákonem zjišťovací řízení rozhoduje, zda bude následovat úplné posouzení.",
+          "Dokumentace popisuje záměr a jeho vlivy. Posudek je samostatný odborný podklad, jehož vypracování úřad smluvně zajistí u osoby oprávněné podle § 19. Autor oznámení ani dokumentace se nesmí podílet na posudku.",
+          "MŽP a orgány kraje si působnost dělí podle § 21 a 22. Závazné stanovisko je podkladem navazujícího rozhodnutí; musí být platné při vydání rozhodnutí prvního stupně. Souhlasné stanovisko samo neopravňuje zahájit stavbu."
         ],
-        "example": "Připravuje se rozsáhlejší výrobní areál. Nejprve se jeho parametry porovnají s kategoriemi v zákoně; je-li potřeba EIA, její výsledek se promítne do podmínek následného povolování.",
-        "key": "EIA = posouzení vlivů; stanovisko je podklad, nikoli povolení záměru.",
+        "example": "U plánovaného výrobního areálu se nejprve podle § 4 a přílohy č. 1 zjistí režim posouzení. Pokud se provádí úplné posouzení, úřad zajistí posudek a následně vydá stanovisko. Oznamovatel stanovisko předloží v navazujícím řízení.",
+        "key": "Dokumentace popisuje vlivy záměru, posudek je prověřuje a úřad vydá závazné stanovisko pro navazující rozhodnutí.",
         "ids": [
           "G19",
           "G20",
@@ -7903,18 +7903,18 @@ const lectureData = [
           "why": "§ 9a určuje roli stanoviska."
         },
         "sourceNotes": [
-          "Novela 215/2026 Sb. — Změny § 9a a příloh zákona o EIA: platnost stanoviska a limity pro zjišťovací řízení. U skutečného projektu ověř aktuální limity a přechodná ustanovení."
+          "Zákon č. 100/2001 Sb., § 3, § 4, § 7–9a, § 10a a § 19–22 a příloha č. 1."
         ]
       },
       {
         "title": "Chráněná území a krajinné prvky",
         "intro": "Ochrana přírody se neuplatňuje jen v národních parcích. I běžný pozemek může obsahovat významný krajinný prvek.",
         "paragraphs": [
-          "Cílem je zachování přírodní rovnováhy, biodiverzity a šetrné hospodaření se zdroji. Významné krajinné prvky (VKP) zahrnují některé prvky přímo ze zákona, např. lesy, vodní toky či údolní nivy; jiné se registrují orgánem ochrany přírody podle § 6. Původní G24 je potřeba číst ve vztahu k registrovaným prvkům.",
-          "Národní parky se podle § 18 člení do čtyř zón ochrany. CHKO jsou rozsáhlejší území s harmonickou krajinou a významnými přírodními hodnotami. Ptačí oblasti jsou vymezeny nařízením vlády s cílem ochrany vybraných populací ptáků a tvoří součást soustavy Natura 2000.",
-          "Samotná poloha v chráněném území neumožňuje bez dalšího říci, že každý záměr je zakázán nebo povolen. Rozhodují konkrétní ochranné podmínky a dotčené zájmy."
+          "Ochrana přírody zahrnuje obnovu přírodní rovnováhy, zachování rozmanitosti života a šetrné hospodaření s přírodními zdroji. Lesy, rašeliniště, vodní toky, rybníky, jezera a údolní nivy jsou VKP přímo podle § 3. Jiné hodnotné části krajiny může orgán ochrany přírody registrovat podle § 6.",
+          "Národní park má podle § 18 čtyři zóny: přírodní, přírodě blízkou, soustředěné péče o přírodu a kulturní krajiny. Chráněná krajinná oblast je typově rozsáhlé území s harmonicky utvářenou krajinou, charakteristickým reliéfem a významným podílem přirozených ekosystémů.",
+          "Ptačí oblasti patří do soustavy Natura 2000. Vláda je stanovuje nařízením v místech nejvhodnějších k ochraně populací vybraných druhů ptáků podle jejich výskytu, stavu a početnosti."
         ],
-        "example": "Při návrhu komunikace přes údolní nivu nestačí zkontrolovat, zda je lokalita v národním parku. Niva může být VKP přímo ze zákona; ověří se zásah a potřebný postup ochrany přírody.",
+        "example": "Trasa komunikace prochází údolní nivou mimo národní park. Absence registrace neznamená, že niva není významný krajinný prvek. Posuzuje se konkrétní zásah a postup podle § 4 odst. 2.",
         "key": "VKP může být chráněn ze zákona nebo registrací; NP má čtyři zóny, CHKO a ptačí oblast mají odlišné účely.",
         "ids": [
           "G23",
@@ -7934,129 +7934,130 @@ const lectureData = [
           "why": "Rozlišuj § 3 a § 6 zákona č. 114/1992 Sb."
         },
         "sourceNotes": [
-          "Novela 215/2026 Sb. — § 12 odst. 4, § 37 a § 44 zákona o ochraně přírody a krajiny se mění od 1. 12. 2026. Nejde o plošné zrušení ochrany; zkoumej konkrétní podmínky výjimky."
+          "Zákon č. 114/1992 Sb., § 1, § 3 odst. 1 písm. b) a r), § 4 odst. 2, § 6, § 18, § 25 a § 45e."
         ]
       }
     ],
     "exam": [
       {
         "id": "G19",
-        "q": "Předmětem posuzování vlivů na životní prostředí jsou…",
+        "q": "Co může podle zákona č. 100/2001 Sb. podléhat posuzování vlivů na životní prostředí?",
         "a": [
-          "některé zákonem vymezené záměry staveb, činností a technologií a koncepce zadané nebo schvalované orgány veřejné správy",
-          "všechny běžné opravy bytů bez výjimky",
-          "výhradně již dokončené stavby bez koncepcí",
-          "pouze záměry s nulovým vlivem na životní prostředí"
+          "Zákonem vymezené záměry staveb, činností či technologií a vymezené koncepce veřejné správy.",
+          "Pouze hotové stavby po zahájení provozu.",
+          "Každá plánovaná stavba bez ohledu na druh, rozsah a zákonná kritéria.",
+          "Pouze koncepce veřejné správy, nikdy konkrétní záměr."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: EIA = posouzení vlivů; stanovisko je podklad, nikoli povolení záměru. Právní opora: § 3 písm. a) a b) zákona o posuzovaní vlivů na životní prostředí."
+        "why": "Předmět posuzování záměrů stanoví § 4, u koncepcí § 10a. Pojmy vymezuje § 3."
       },
       {
         "id": "G20",
-        "q": "Kdo zpracovává posudek k záměru z hlediska jeho vlivu na životní prostředí?",
+        "q": "Kdo zpracuje posudek EIA k záměru a kdo jeho zpracování zajišťuje?",
         "a": [
-          "na základě smlouvy uzavřené s příslušným orgánem ochrany životního prostředí osoba k tomu oprávněná",
-          "výhradně stavebník bez požadované kvalifikace",
-          "výhradně dodavatel stavebních prací",
-          "libovolný občan bez odborného oprávnění"
+          "Oprávněná osoba podle § 19; zpracování smluvně zajistí příslušný úřad.",
+          "Zpracovatel dokumentace EIA, kterého k posudku pověří oznamovatel.",
+          "Libovolný projektant stavebníka bez oprávnění podle § 19.",
+          "Starosta obce, na jejímž území záměr leží."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: EIA = posouzení vlivů; stanovisko je podklad, nikoli povolení záměru. Právní opora: § 9 zákona o posuzování vlivů na životní prostředí."
+        "why": "Posudek vychází z dokumentace a vyjádření k ní. Kdo zpracovával oznámení nebo dokumentaci, nesmí se podílet na posudku."
       },
       {
         "id": "G21",
-        "q": "Závazné stanovisko orgánu ochrany životního prostředí k posouzení vlivu záměru na životní prostředí, představuje pro navazující řízení…",
+        "q": "Jakou roli má závazné stanovisko EIA v navazujícím řízení?",
         "a": [
-          "závazný podklad pro vydání rozhodnutí podle zvláštních právních předpisů",
-          "automatické stavební povolení bez dalšího řízení",
-          "nezávazné doporučení bez právní role",
-          "nahrazení veškeré dokumentace stavby"
+          "Je podkladem pro vydání rozhodnutí v navazujícím řízení.",
+          "Samo povoluje realizaci záměru.",
+          "Je informativní zprávou, kterou navazující orgán nemusí zohlednit.",
+          "Nahrazuje dokumentaci, kterou je nutné předložit k povolení stavby."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: EIA = posouzení vlivů; stanovisko je podklad, nikoli povolení záměru. Právní opora: § 9a zákona o posuzování vlivů na životní prostředí."
+        "why": "Stanovisko musí být platné v okamžiku vydání rozhodnutí prvního stupně. Samo o sobě záměr nepovoluje."
       },
       {
         "id": "G22",
-        "q": "Které správní úřady jsou příslušné k posuzování vlivů na životní prostředí?",
+        "q": "Kdo vykonává státní správu v oblasti posuzování vlivů na životní prostředí?",
         "a": [
-          "Ministerstvo životního prostředí a krajské úřady, které při posuzování stavebních záměrů z hlediska vlivu na životní prostředí postupují v součinnosti s příslušným stavebním úřadem",
-          "katastrální a živnostenské úřady",
-          "Ministerstvo financí a celní úřady",
-          "výhradně obecní stavební úřady"
+          "Ministerstvo životního prostředí a příslušné orgány kraje podle rozdělení v zákoně.",
+          "Pouze stavební úřady, které vedou navazující řízení.",
+          "Výhradně Ministerstvo pro místní rozvoj.",
+          "Výhradně obce v samostatné působnosti."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: EIA = posouzení vlivů; stanovisko je podklad, nikoli povolení záměru. Právní opora: § 21 a § 22 zákona o posuzování vlivů na životní prostředí."
+        "why": "Ministerstvo a orgány kraje mají působnost rozdělenou podle § 21 a 22. Příslušnost k EIA se určuje odděleně od příslušnosti k povolení záměru."
       },
       {
         "id": "G23",
-        "q": "Cílem ochrany přírody a krajiny je zejména…",
+        "q": "K čemu má zejména přispívat zákon o ochraně přírody a krajiny?",
         "a": [
-          "udržení a obnova přírodní rovnováhy v krajině, ochrana rozmanitostí forem života, přírodních hodnot a krás a šetrné hospodaření s přírodními zdroji",
-          "maximalizace zastavěné plochy bez ohledu na krajinu",
-          "úplné vyloučení ochrany druhové rozmanitosti",
-          "výhradně zvyšování produkce bez ochrany zdrojů"
+          "K udržení a obnově přírodní rovnováhy, ochraně rozmanitosti života a šetrnému využívání přírodních zdrojů.",
+          "Výhradně k ochraně budov v památkových rezervacích.",
+          "Pouze k evidenci stromů na obecních pozemcích.",
+          "Výhradně k provozu národních parků bez ochrany zbytku krajiny."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: VKP může být chráněn ze zákona nebo registrací; NP má čtyři zóny, CHKO a ptačí oblast mají odlišné účely. Právní opora: § 1 zákona o ochraně přírody a krajiny."
+        "why": "Zákon míří také na ochranu přírodních hodnot a krás a na vytvoření soustavy Natura 2000."
       },
       {
         "id": "G24",
-        "q": "Kdo registruje významné krajinné prvky, které nejsou VKP přímo ze zákona?",
+        "q": "Potřebuje každý významný krajinný prvek (VKP) registraci, aby byl chráněn?",
         "a": [
-          "Příslušný orgán ochrany přírody.",
-          "Katastrální úřad.",
-          "Stavební podnikatel.",
-          "Živnostenský úřad."
+          "Ne. Například lesy a vodní toky jsou VKP přímo ze zákona; další části krajiny se VKP mohou stát registrací.",
+          "Ano. Bez registrace není VKP ani les nebo vodní tok.",
+          "Ne. Zákon registraci žádného prvku neumožňuje.",
+          "Ano. Registraci u všech VKP provádí katastrální úřad."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: VKP může být chráněn ze zákona nebo registrací; NP má čtyři zóny, CHKO a ptačí oblast mají odlišné účely. Právní opora: § 6 zákona o ochraně přírody a krajiny."
+        "why": "U prvků vyjmenovaných v § 3 není registrace podmínkou ochrany. Další prvky registruje orgán ochrany přírody podle § 6."
       },
       {
         "id": "G25",
-        "q": "Národní parky se člení podle režimu ochrany…",
+        "q": "Na kolik zón ochrany přírody zákon člení území národních parků?",
         "a": [
-          "na čtyři zóny",
-          "na dvě zóny",
-          "na tři zóny",
-          "na šest zón"
+          "Na čtyři.",
+          "Na dvě.",
+          "Na tři.",
+          "Na pět."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: VKP může být chráněn ze zákona nebo registrací; NP má čtyři zóny, CHKO a ptačí oblast mají odlišné účely. Právní opora: § 18 zákona o ochraně přírody a krajiny."
+        "why": "Jde o zónu přírodní, přírodě blízkou, soustředěné péče o přírodu a kulturní krajiny."
       },
       {
         "id": "G26",
-        "q": "Jako chráněné krajinné oblasti se vyhlašují zejména…",
+        "q": "Jaký typ území lze podle § 25 vyhlásit za chráněnou krajinnou oblast?",
         "a": [
-          "rozsáhlá území s harmonicky utvářenou krajinou",
-          "výhradně centra velkých průmyslových areálů",
-          "pouze zastavěné parcely s bytovými domy",
-          "výhradně plochy určené k těžbě bez přírodních hodnot"
+          "Rozsáhlé území s harmonicky utvářenou krajinou, charakteristickým reliéfem a významným podílem přirozených ekosystémů.",
+          "Libovolnou jednotlivou parcelu pouze proto, že na ní stojí památný strom.",
+          "Automaticky každé území evidované jako ptačí oblast.",
+          "Každý brownfield bez ohledu na přírodní hodnoty a utváření krajiny."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: VKP může být chráněn ze zákona nebo registrací; NP má čtyři zóny, CHKO a ptačí oblast mají odlišné účely. Právní opora: § 25 zákona o ochraně přírody a krajiny."
+        "why": "Typická je rozsáhlá krajina s významným podílem přirozených lesních ekosystémů a trvalých travních porostů."
       },
       {
         "id": "G27",
-        "q": "Ptačí oblasti jsou…",
+        "q": "Jak se vymezují ptačí oblasti a k čemu slouží?",
         "a": [
-          "území stanovená nařízením vlády jako nejvhodnější pro ochranu z hlediska výskytu, stavu a početnosti populací některých ptáků",
-          "výhradně soukromé chovy hospodářské drůbeže",
-          "každé území, kde se vyskytne jakýkoli pták",
-          "plochy vymezené pouze provozovatelem letiště"
+          "Vláda je stanoví nařízením pro ochranu populací vybraných druhů ptáků s ohledem na výskyt, stav a početnost.",
+          "Obec je vyhlašuje vyhláškou pro ochranu všech městských ptáků bez dalších kritérií.",
+          "Katastrální úřad je registruje pouze kvůli evidenci lesních parcel.",
+          "Vznikají automaticky na každém místě, kde se objeví chráněný pták."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: VKP může být chráněn ze zákona nebo registrací; NP má čtyři zóny, CHKO a ptačí oblast mají odlišné účely. Právní opora: § 45e zákona o ochraně přírody a krajiny."
+        "why": "Jde o území vybraná k ochraně populací druhů stanovených předpisy EU. Ptačí oblasti jsou součástí soustavy Natura 2000."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "G4",

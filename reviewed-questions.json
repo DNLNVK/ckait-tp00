@@ -3819,87 +3819,112 @@
     "src": "§ 59 odst. 1 a 5 písm. a); § 11 odst. 2 písm. a) – Zákon č. 541/2020 Sb., o odpadech"
   },
   "G19": {
+    "q": "Co může podle zákona č. 100/2001 Sb. podléhat posuzování vlivů na životní prostředí?",
     "options": [
-      "některé zákonem vymezené záměry staveb, činností a technologií a koncepce zadané nebo schvalované orgány veřejné správy",
-      "všechny běžné opravy bytů bez výjimky",
-      "výhradně již dokončené stavby bez koncepcí",
-      "pouze záměry s nulovým vlivem na životní prostředí"
+      "Zákonem vymezené záměry staveb, činností či technologií a vymezené koncepce veřejné správy.",
+      "Pouze hotové stavby po zahájení provozu.",
+      "Každá plánovaná stavba bez ohledu na druh, rozsah a zákonná kritéria.",
+      "Pouze koncepce veřejné správy, nikdy konkrétní záměr."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 1 a 3, § 4 a § 10a zákona č. 100/2001 Sb. – Zákon č. 100/2001 Sb."
   },
   "G20": {
+    "q": "Kdo zpracuje posudek EIA k záměru a kdo jeho zpracování zajišťuje?",
     "options": [
-      "na základě smlouvy uzavřené s příslušným orgánem ochrany životního prostředí osoba k tomu oprávněná",
-      "výhradně stavebník bez požadované kvalifikace",
-      "výhradně dodavatel stavebních prací",
-      "libovolný občan bez odborného oprávnění"
+      "Oprávněná osoba podle § 19; zpracování smluvně zajistí příslušný úřad.",
+      "Zpracovatel dokumentace EIA, kterého k posudku pověří oznamovatel.",
+      "Libovolný projektant stavebníka bez oprávnění podle § 19.",
+      "Starosta obce, na jejímž území záměr leží."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 9 odst. 1 a 4 a § 19 zákona č. 100/2001 Sb. – Zákon č. 100/2001 Sb."
   },
   "G21": {
+    "q": "Jakou roli má závazné stanovisko EIA v navazujícím řízení?",
     "options": [
-      "závazný podklad pro vydání rozhodnutí podle zvláštních právních předpisů",
-      "automatické stavební povolení bez dalšího řízení",
-      "nezávazné doporučení bez právní role",
-      "nahrazení veškeré dokumentace stavby"
+      "Je podkladem pro vydání rozhodnutí v navazujícím řízení.",
+      "Samo povoluje realizaci záměru.",
+      "Je informativní zprávou, kterou navazující orgán nemusí zohlednit.",
+      "Nahrazuje dokumentaci, kterou je nutné předložit k povolení stavby."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 9a odst. 1 a 3 zákona č. 100/2001 Sb. – Zákon č. 100/2001 Sb."
   },
   "G22": {
+    "q": "Kdo vykonává státní správu v oblasti posuzování vlivů na životní prostředí?",
     "options": [
-      "Ministerstvo životního prostředí a krajské úřady, které při posuzování stavebních záměrů z hlediska vlivu na životní prostředí postupují v součinnosti s příslušným stavebním úřadem",
-      "katastrální a živnostenské úřady",
-      "Ministerstvo financí a celní úřady",
-      "výhradně obecní stavební úřady"
+      "Ministerstvo životního prostředí a příslušné orgány kraje podle rozdělení v zákoně.",
+      "Pouze stavební úřady, které vedou navazující řízení.",
+      "Výhradně Ministerstvo pro místní rozvoj.",
+      "Výhradně obce v samostatné působnosti."
     ],
     "kind": "curated",
-    "q": "Které správní úřady jsou příslušné k posuzování vlivů na životní prostředí?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 20–22 zákona č. 100/2001 Sb. – Zákon č. 100/2001 Sb."
   },
   "G23": {
+    "q": "K čemu má zejména přispívat zákon o ochraně přírody a krajiny?",
     "options": [
-      "udržení a obnova přírodní rovnováhy v krajině, ochrana rozmanitostí forem života, přírodních hodnot a krás a šetrné hospodaření s přírodními zdroji",
-      "maximalizace zastavěné plochy bez ohledu na krajinu",
-      "úplné vyloučení ochrany druhové rozmanitosti",
-      "výhradně zvyšování produkce bez ochrany zdrojů"
-    ],
-    "kind": "curated"
-  },
-  "G24": {
-    "options": [
-      "Příslušný orgán ochrany přírody.",
-      "Katastrální úřad.",
-      "Stavební podnikatel.",
-      "Živnostenský úřad."
+      "K udržení a obnově přírodní rovnováhy, ochraně rozmanitosti života a šetrnému využívání přírodních zdrojů.",
+      "Výhradně k ochraně budov v památkových rezervacích.",
+      "Pouze k evidenci stromů na obecních pozemcích.",
+      "Výhradně k provozu národních parků bez ochrany zbytku krajiny."
     ],
     "kind": "curated",
-    "q": "Kdo registruje významné krajinné prvky, které nejsou VKP přímo ze zákona?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 1 zákona č. 114/1992 Sb. – Zákon č. 114/1992 Sb."
+  },
+  "G24": {
+    "q": "Potřebuje každý významný krajinný prvek (VKP) registraci, aby byl chráněn?",
+    "options": [
+      "Ne. Například lesy a vodní toky jsou VKP přímo ze zákona; další části krajiny se VKP mohou stát registrací.",
+      "Ano. Bez registrace není VKP ani les nebo vodní tok.",
+      "Ne. Zákon registraci žádného prvku neumožňuje.",
+      "Ano. Registraci u všech VKP provádí katastrální úřad."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 3 odst. 1 písm. b), § 4 odst. 2 a § 6 zákona č. 114/1992 Sb. – Zákon č. 114/1992 Sb."
   },
   "G25": {
+    "q": "Na kolik zón ochrany přírody zákon člení území národních parků?",
     "options": [
-      "na čtyři zóny",
-      "na dvě zóny",
-      "na tři zóny",
-      "na šest zón"
+      "Na čtyři.",
+      "Na dvě.",
+      "Na tři.",
+      "Na pět."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 18 odst. 1 zákona č. 114/1992 Sb. – Zákon č. 114/1992 Sb."
   },
   "G26": {
+    "q": "Jaký typ území lze podle § 25 vyhlásit za chráněnou krajinnou oblast?",
     "options": [
-      "rozsáhlá území s harmonicky utvářenou krajinou",
-      "výhradně centra velkých průmyslových areálů",
-      "pouze zastavěné parcely s bytovými domy",
-      "výhradně plochy určené k těžbě bez přírodních hodnot"
+      "Rozsáhlé území s harmonicky utvářenou krajinou, charakteristickým reliéfem a významným podílem přirozených ekosystémů.",
+      "Libovolnou jednotlivou parcelu pouze proto, že na ní stojí památný strom.",
+      "Automaticky každé území evidované jako ptačí oblast.",
+      "Každý brownfield bez ohledu na přírodní hodnoty a utváření krajiny."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 25 odst. 1 zákona č. 114/1992 Sb. – Zákon č. 114/1992 Sb."
   },
   "G27": {
+    "q": "Jak se vymezují ptačí oblasti a k čemu slouží?",
     "options": [
-      "území stanovená nařízením vlády jako nejvhodnější pro ochranu z hlediska výskytu, stavu a početnosti populací některých ptáků",
-      "výhradně soukromé chovy hospodářské drůbeže",
-      "každé území, kde se vyskytne jakýkoli pták",
-      "plochy vymezené pouze provozovatelem letiště"
+      "Vláda je stanoví nařízením pro ochranu populací vybraných druhů ptáků s ohledem na výskyt, stav a početnost.",
+      "Obec je vyhlašuje vyhláškou pro ochranu všech městských ptáků bez dalších kritérií.",
+      "Katastrální úřad je registruje pouze kvůli evidenci lesních parcel.",
+      "Vznikají automaticky na každém místě, kde se objeví chráněný pták."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 45e odst. 1 zákona č. 114/1992 Sb. – Zákon č. 114/1992 Sb."
   },
   "G28": {
     "options": [

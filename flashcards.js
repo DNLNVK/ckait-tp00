@@ -368,30 +368,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "G19": [
-    "Co je předmětem posuzování vlivů na životní prostředí?",
-    null
-  ],
-  "G21": [
-    "Jaký význam má závazné stanovisko EIA pro navazující řízení?",
-    null
-  ],
-  "G23": [
-    "Jaké jsou hlavní cíle ochrany přírody a krajiny?",
-    null
-  ],
-  "G25": [
-    "Na kolik zón se člení národní parky podle režimu ochrany?",
-    null
-  ],
-  "G26": [
-    "Jaká území se vyhlašují jako chráněné krajinné oblasti?",
-    null
-  ],
-  "G27": [
-    "Co jsou ptačí oblasti?",
-    null
-  ],
   "G28": [
     "Co je zdrojem emisí znečišťujících látek do ovzduší?",
     null
