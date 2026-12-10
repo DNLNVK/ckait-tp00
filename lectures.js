@@ -7123,18 +7123,18 @@ const lectureData = [
   {
     "code": "F2",
     "title": "Odpovědný zástupce a provozovna",
-    "subtitle": "Kdo zajišťuje řádný provoz živnosti a jak je označena",
+    "subtitle": "Podmínky zastupování a pravidla pro provozovnu",
     "minutes": 25,
     "topic": "F",
-    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonu č. 455/1991 Sb. (https://e-sbirka.gov.cz/sb/1991/455) a nařízení vlády č. 278/2008 Sb. (https://www.zakonyprolidi.cz/cs/2008-278).",
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026; živnostenský zákon č. 455/1991 Sb., znění od 1. 7. 2026 ověřené k 10. 12. 2026.",
     "blocks": [
       {
         "title": "Odpovědný zástupce: role a odpovědnost",
-        "intro": "Odpovědný zástupce je konkrétní člověk, který zajišťuje řádný provoz živnosti. Nejde pouze o propůjčení diplomu nebo formální jméno v rejstříku.",
+        "intro": "Odpovědný zástupce má vůči podnikateli konkrétní odpovědnost. Podnikatel proto musí zajistit jeho účast na provozu živnosti v potřebném rozsahu.",
         "paragraphs": [
-          "Podle § 11 je odpovědný zástupce fyzická osoba ustanovená podnikatelem, odpovídající mu za řádný provoz živnosti a dodržování živnostenskoprávních předpisů. Je k podnikateli ve smluvním vztahu. Jedna osoba může vykonávat tuto funkci nejvýše pro čtyři podnikatele.",
-          "Zástupce musí splňovat všeobecné i příslušné zvláštní podmínky. Podnikatel zůstává podnikatelem a musí zajistit účast zástupce při provozování živnosti v potřebném rozsahu. Samotné ustanovení zástupce nepřenáší všechny zákonné povinnosti podnikatele na jinou osobu.",
-          "Odpovědný zástupce podle živnostenského zákona není automaticky stavbyvedoucím na každé zakázce. Odborné vedení konkrétní stavby vyžaduje splnění samostatných podmínek stavebního a autorizačního zákona."
+          "Odpovědného zástupce ustanovuje podnikatel. Jde o fyzickou osobu, která je s ním ve smluvním vztahu a odpovídá mu za řádný provoz živnosti a dodržování živnostenskoprávních předpisů.",
+          "Zástupce musí splňovat všeobecné i příslušné zvláštní podmínky. Jedna osoba může tuto funkci vykonávat nejvýše pro čtyři podnikatele.",
+          "Ustanovení zástupce nepřevádí živnostenské oprávnění a podnikatel dál odpovídá za vlastní povinnosti. Osoba odpovědná za činnost konkrétní provozovny je samostatná role podle § 17 odst. 4."
         ],
         "example": "Jedna odborně způsobilá osoba je odpovědným zástupcem tří společností a jednoho podnikatele-fyzické osoby. Dosáhla zákonného maxima čtyř podnikatelů. Pátého podnikatele nemůže současně zastupovat v této funkci.",
         "key": "Fyzická osoba, smluvní vztah, potřebná způsobilost, nejvýše čtyři podnikatelé.",
@@ -7154,18 +7154,20 @@ const lectureData = [
           "correct": 0,
           "why": "§ 11 odst. 1 stanoví maximum čtyř podnikatelů."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 455/1991 Sb., § 6 a 7, § 10 odst. 7, § 11 odst. 1 a 2, § 17 odst. 4 a § 31 odst. 1."
+        ]
       },
       {
         "title": "Kdy je odpovědný zástupce povinný",
         "intro": "Zákon rozlišuje fyzického podnikatele a právnickou osobu. Neplatí stejné pravidlo pro každou živnost.",
         "paragraphs": [
-          "Fyzická osoba musí ustanovit odpovědného zástupce, pokud sama nesplňuje zvláštní podmínky provozování dané živnosti. To nenahrazuje její vlastní všeobecné podmínky. Podnikatel může za zákonných podmínek zástupce ustanovit i dobrovolně.",
-          "Právnická osoba musí ustanovit odpovědného zástupce pro živnosti se zvláštními podmínkami. Česká právnická osoba má přednostně ustanovit způsobilého člena statutárního orgánu; pokud to není možné, může ustanovit jinou osobu splňující podmínky. Právě tato výjimka doplňuje zjednodušenou otázku F10.",
-          "Ustanovení zástupce pro ohlašovací živnost se živnostenskému úřadu oznamuje v zákonné lhůtě; u koncesované živnosti podléhá schválení. Při ukončení funkce musí podnikatel řešit další splnění podmínek; nelze dlouhodobě pokračovat jen s odkazem na původní zástupce."
+          "Podnikající fyzická osoba musí ustanovit zástupce, pokud sama nesplňuje zvláštní podmínky provozování živnosti. Zástupce jí nenahrazuje splnění jejích vlastních všeobecných podmínek. Zákon připouští i dobrovolné ustanovení zástupce.",
+          "Právnická osoba ustanovuje zástupce pro živnosti se zvláštními podmínkami. Česká právnická osoba nejprve hledá způsobilého člena svého statutárního orgánu. Pokud ho ustanovit nelze, ustanoví jinou způsobilou fyzickou osobu. Člen jejího kontrolního orgánu zástupcem být nemůže.",
+          "U ohlašovací živnosti se ustanovení i ukončení funkce oznamuje živnostenskému úřadu do 15 dnů. Způsobilý zástupce smí funkci vykonávat ode dne ustanovení. U koncesované živnosti nabývá ustanovení účinnosti právní mocí rozhodnutí o schválení."
         ],
-        "example": "Stavební s.r.o. má dva jednatele, ale žádný nesplňuje zvláštní podmínky vázané živnosti. Firma může ustanovit jinou způsobilou fyzickou osobu, pokud splní podmínky § 11. Nejde o povinnost ustanovit nekvalifikovaného jednatele.",
-        "key": "OSVČ bez zvláštní způsobilosti: zástupce. Právnická osoba u regulované živnosti: zástupce; přednost má způsobilý člen statutárního orgánu.",
+        "example": "Stavební s.r.o. potřebuje odpovědného zástupce pro vázanou živnost. Jestliže žádný z jednatelů nesplňuje zákonné podmínky, společnost ustanoví jinou způsobilou fyzickou osobu.",
+        "key": "U fyzické osoby zkoumej její vlastní zvláštní způsobilost. U právnické osoby rozhoduje, zda živnost vyžaduje zvláštní podmínky.",
         "ids": [
           "F8",
           "F9",
@@ -7174,7 +7176,7 @@ const lectureData = [
         "check": {
           "q": "Co když žádný člen statutárního orgánu české s.r.o. nesplňuje požadavky na odpovědného zástupce?",
           "a": [
-            "Lze ustanovit jinou způsobilou osobu podle § 11.",
+            "Firma ustanoví jinou způsobilou fyzickou osobu podle § 11.",
             "Musí se ustanovit nekvalifikovaný jednatel.",
             "Zástupce již není nutný."
           ],
@@ -7182,19 +7184,19 @@ const lectureData = [
           "why": "§ 11 odst. 4 písm. b) připouští jinou způsobilou osobu, není-li přednostní řešení možné."
         },
         "sourceNotes": [
-          "F10: formulace zpřesněna; původní otázka ČKAIT zůstává v přehledu zdrojů."
+          "Zákon č. 455/1991 Sb., § 6 odst. 1 a § 11 odst. 3–7 a 9. F10: zkušební klíč uvádí první volbu; výklad zahrnuje i postup, pokud ji nelze použít."
         ]
       },
       {
         "title": "Provozovna není totéž co sídlo",
-        "intro": "Sídlo identifikuje podnikatele, provozovna označuje místo, v němž se živnost skutečně provozuje.",
+        "intro": "Sídlo je údaj o podnikateli. U provozovny se posuzuje, kde se živnost skutečně provozuje.",
         "paragraphs": [
-          "Provozovnou může být běžný prostor pro podnikání, automat nebo obdobné zařízení poskytující služby či prodávající zboží a mobilní provozovna. Ne každý pozemek, kde podnikatel dočasně pracuje, je automaticky provozovnou; rozhodují konkrétní okolnosti a zákonná definice.",
-          "Podle § 17 odst. 7 musí být provozovna trvale a zvenčí viditelně označena obchodní firmou, názvem nebo jménem a příjmením podnikatele a IČO. U některých provozoven, zejména určených pro spotřebitele, se uplatní další pravidla označení a provozu.",
-          "Oznámení provozovny a splnění živnostenských podmínek neznamená, že prostor je automaticky stavebně způsobilý pro zamýšlený účel. Ověřit je nutné i dovolený způsob užívání stavby a další předpisy."
+          "Provozovna je prostor, ve kterém podnikatel živnost vykonává. Zákon mezi provozovny zahrnuje také automaty nebo obdobná zařízení pro prodej zboží či poskytování služeb a mobilní provozovny. Mobilní provozovna musí být přemístitelná a nesmí zůstat na jednom místě déle než tři měsíce.",
+          "Provozovna potřebuje trvalé a zvenčí viditelné označení obchodní firmou, názvem nebo jménem a příjmením podnikatele a jeho IČO. U mobilní provozovny či automatu se doplňuje údaj o sídle nebo adresa odštěpného závodu zahraniční osoby. U provozoven určených pro spotřebitele požaduje § 17 odst. 8 další údaje podle typu provozovny.",
+          "Podnikatel musí zajistit, aby provozovna vyhovovala i zvláštním předpisům. Pro každou provozovnu ustanoví osobu odpovědnou za její činnost, s výjimkou automatů. Tato funkce vychází z pravidel pro provozovnu; povinnost ustanovit odpovědného zástupce se posuzuje samostatně podle § 11."
         ],
-        "example": "Podnikatel má sídlo v bytě a samostatnou dílnu, kde pravidelně provozuje živnost. Dílna může být provozovnou a musí být odpovídajícím způsobem označena. Pouhé logo bez identifikace podnikatele a IČO základní požadavek nenaplňuje.",
-        "key": "Provozovna = místo výkonu živnosti; základní označení = název/jméno a IČO.",
+        "example": "Podnikatel má sídlo v bytě a samostatnou dílnu, kde provozuje živnost. Dílna je jeho provozovna. Samotné logo nebo identifikační číslo provozovny nestačí: na označení musí uvést identifikaci podnikatele a jeho IČO.",
+        "key": "Základní označení: obchodní firma, název nebo jméno a příjmení podnikatele, vždy s jeho IČO.",
         "ids": [
           "F13",
           "F14"
@@ -7209,128 +7211,131 @@ const lectureData = [
           "correct": 0,
           "why": "§ 17 odst. 7 stanoví základní identifikační údaje."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 455/1991 Sb., § 17 odst. 1, 2 a 4 a odst. 6–8."
+        ]
       }
     ],
     "exam": [
       {
         "id": "F6",
-        "q": "Odpovědný zástupce je…",
+        "q": "Kdo je odpovědný zástupce podle živnostenského zákona?",
         "a": [
-          "fyzická osoba ustanovená podnikatelem, kterému odpovídá za řádný provoz živnosti a za dodržování živnostenskoprávních předpisů a je k němu ve smluvním vztahu",
-          "právnická osoba bez smluvního vztahu k podnikateli",
-          "státní úředník, který vede živnostenský rejstřík",
-          "kterýkoli zákazník podnikatele bez pověření"
+          "Člověk, kterého podnikatel ustanovil a který mu na základě smluvního vztahu odpovídá za řádný provoz živnosti a dodržování živnostenskoprávních předpisů.",
+          "Právnická osoba, která za podnikatele automaticky přebírá jeho živnostenské oprávnění.",
+          "Úředník, kterého živnostenský úřad přiděluje podnikateli bez smluvního vztahu.",
+          "Osoba, která zajišťuje výhradně otevírací dobu provozovny a s podnikatelem nemusí mít smluvní vztah."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Odpovědný zástupce je fyzická osoba ve smluvním vztahu s podnikatelem. Právní opora: § 11 odst. 1 živnostenského zákona."
+        "why": "Podnikatel ustanovuje fyzickou osobu. Ta odpovídá podnikateli za řádný provoz živnosti a dodržování živnostenskoprávních předpisů."
       },
       {
         "id": "F7",
-        "q": "Odpovědný zástupce…",
+        "q": "Jaké podmínky musí splňovat odpovědný zástupce živnosti?",
         "a": [
-          "musí splňovat všeobecné i zvláštní podmínky provozování živnosti podle § 6 a 7 živnostenského zákona",
-          "nemusí splňovat žádné podmínky, pokud je příbuzným podnikatele",
-          "musí splňovat jen zvláštní podmínky, nikoli všeobecné",
-          "musí pouze vlastnit provozovnu"
+          "Všeobecné podmínky a zvláštní podmínky vyžadované pro danou živnost.",
+          "Jen zvláštní podmínky; všeobecné místo něj splní podnikatel.",
+          "Jen všeobecné podmínky, a to i u živnosti s předepsanou odbornou způsobilostí.",
+          "Pouze podmínku smluvního vztahu, i když jde o živnost vyžadující odbornou způsobilost."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Musí splnit všeobecné i zvláštní podmínky. Právní opora: § 11 odst. 2 živnostenského zákona."
+        "why": "Předpoklady odpovědného zástupce se posuzují podle § 6 a 7. Smlouva splnění podmínek nenahrazuje."
       },
       {
         "id": "F11",
-        "q": "Vztah mezi podnikatelem a odpovědným zástupcem je…",
+        "q": "Jaký vztah musí mít podnikatel a jeho odpovědný zástupce podle živnostenského zákona?",
         "a": [
-          "smluvní",
-          "vždy služební",
-          "výhradně rodinný",
-          "výhradně veřejnoprávní bez smlouvy"
+          "Smluvní vztah.",
+          "Výhradně vztah založený rozhodnutím živnostenského úřadu bez smlouvy.",
+          "Rodinný vztah, který sám o sobě nahrazuje smlouvu.",
+          "Pouze společné členství v profesní komoře."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Vztah k podnikateli je smluvní. Právní opora: § 11 odst. 1 živnostenského zákona."
+        "why": "Zákon požaduje smluvní vztah k podnikateli. Samotné příbuzenství nebo členství v komoře jej nenahrazuje."
       },
       {
         "id": "F12",
-        "q": "Odpovědný zástupce může být ustanoven do funkce…",
+        "q": "Pro kolik podnikatelů smí jedna osoba současně vykonávat funkci odpovědného zástupce?",
         "a": [
-          "nejvíce pro čtyři podnikatele",
-          "nejvíce pro jednoho podnikatele",
-          "nejvíce pro dva podnikatele",
-          "bez omezení počtu podnikatelů"
+          "Nejvýše pro čtyři podnikatele.",
+          "Nejvýše pro dva podnikatele.",
+          "Nejvýše pro pět podnikatelů.",
+          "Pro libovolný počet podnikatelů, pokud podnikají ve stejném oboru."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Maximum jsou čtyři podnikatelé. Právní opora: § 11 odst. 1 živnostenského zákona."
+        "why": "Počítá se počet podnikatelů. Zákonná hranice jsou čtyři bez ohledu na to, zda podnikají ve stejném oboru."
       },
       {
         "id": "F8",
-        "q": "Odpovědného zástupce je povinen ustanovit…",
+        "q": "Kdy musí podnikatel, který je fyzickou osobou, ustanovit odpovědného zástupce?",
         "a": [
-          "podnikatel, který je fyzickou osobou a nesplňuje zvláštní podmínky provozování živnosti (§ 7)",
-          "každý podnikatel bez ohledu na splnění zvláštních podmínek",
-          "pouze fyzická osoba provozující volnou živnost",
-          "pouze podnikatel zaměstnávající více než sto osob"
+          "Když sám nesplňuje zvláštní podmínky stanovené pro provozování příslušné živnosti.",
+          "Když nemá vlastní provozovnu, i když všechny požadované podmínky splňuje.",
+          "Vždy u volné živnosti, protože se u ní neprokazuje odborná způsobilost.",
+          "Teprve když zaměstná první osobu bez ohledu na druh živnosti."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Fyzická osoba bez zvláštní způsobilosti musí ustanovit zástupce. Právní opora: § 11 odst. 4 písm. a) živnostenského zákona."
+        "why": "Povinnost fyzické osoby ustanovit zástupce podle § 11 odst. 4 písm. a) se týká nesplnění zvláštních podmínek."
       },
       {
         "id": "F9",
-        "q": "Česká právnická osoba je povinna ustanovit odpovědného zástupce…",
+        "q": "Pro které živnosti musí česká právnická osoba ustanovit odpovědného zástupce?",
         "a": [
-          "pro živnosti vyžadující splnění zvláštních podmínek provozování živnosti podle § 7 živnostenského zákona",
-          "pro každou volnou živnost bez výjimky",
-          "výhradně pro činnost, která není živností",
-          "pouze pro provozovny mimo území České republiky"
+          "Pro živnosti, pro které zákon vyžaduje splnění zvláštních podmínek podle § 7.",
+          "Pouze pro volnou živnost bez požadavku zvláštní způsobilosti.",
+          "Jen pro koncesované živnosti; u vázaných živností tato povinnost nevzniká.",
+          "Jen pro živnosti se samostatnou provozovnou mimo sídlo firmy."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Právnické osoby jej ustanovují pro živnosti vyžadující zvláštní podmínky. Právní opora: § 11 odst. 4 písm. b) živnostenského zákona."
+        "why": "Rozhodující je požadavek zvláštních podmínek, nikoli sídlo ani samotné rozdělení na ohlašovací živnosti a koncese."
       },
       {
         "id": "F10",
-        "q": "Koho má česká právnická osoba při povinném ustanovení odpovědného zástupce přednostně ustanovit podle § 11 odst. 4 písm. b)?",
+        "q": "Koho má česká právnická osoba ustanovit jako povinného odpovědného zástupce, pokud mezi členy jejího statutárního orgánu nikoho způsobilého nemá?",
         "a": [
-          "Člena svého statutárního orgánu splňujícího podmínky; není-li to možné, jinou způsobilou osobu.",
-          "Libovolného člena statutárního orgánu bez odborné způsobilosti.",
-          "Jinou právnickou osobu bez ohledu na kvalifikaci.",
-          "Živnostenský úřad."
+          "Jinou fyzickou osobu, která splňuje zákonné podmínky pro výkon funkce.",
+          "Libovolného člena statutárního orgánu, i když nesplňuje předepsanou způsobilost.",
+          "Člena svého kontrolního orgánu, pokud má potřebné vzdělání.",
+          "Jinou právnickou osobu, která má sjednané pojištění odpovědnosti."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Přednost má způsobilý člen statutárního orgánu, případně jiná způsobilá osoba. Právní opora: § 11 odst. 4 písm. b) živnostenského zákona."
+        "why": "Přednost má způsobilý člen statutárního orgánu. Nelze-li jej ustanovit, firma ustanoví jinou způsobilou fyzickou osobu. Člen jejího kontrolního orgánu tuto funkci vykonávat nemůže."
       },
       {
         "id": "F13",
-        "q": "Provozovnou se pro účely živnostenského zákona rozumí…",
+        "q": "Co zahrnuje pojem provozovna podle živnostenského zákona?",
         "a": [
-          "prostor, v němž je živnost provozována; za provozovnu se považuje i automat nebo obdobné zařízení sloužící k prodeji zboží nebo poskytování služeb a mobilní provozovna",
-          "výhradně zapsané sídlo bez výkonu živnosti",
-          "pouze vlastní nemovitost podnikatele",
-          "výhradně nepohyblivý obchodní prostor bez automatů"
+          "Prostor, kde se živnost provozuje, a také prodejní nebo obslužný automat či obdobné zařízení a mobilní provozovnu.",
+          "Pouze nemovitost ve vlastnictví podnikatele, kde se živnost provozuje.",
+          "Jen místo zapsaného sídla, i pokud se tam žádná živnost neprovozuje.",
+          "Pouze stálé prostory pro zákazníky; mobilní provozovny a automaty se nezahrnují."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Provozovna je prostor výkonu živnosti, zákon zahrnuje i automaty a mobilní provozovny. Právní opora: § 17 odst. 1 živnostenského zákona."
+        "why": "Rozhoduje provozování živnosti v prostoru. Zákon mezi provozovny výslovně řadí také automaty a mobilní provozovny."
       },
       {
         "id": "F14",
-        "q": "Provozovna musí být trvale a zvenčí viditelně označena…",
+        "q": "Jakými základními údaji musí být provozovna trvale a zvenčí viditelně označena?",
         "a": [
-          "obchodní firmou nebo názvem nebo jménem a příjmením podnikatele a jeho identifikačním číslem osoby",
-          "výhradně logem bez identifikace podnikatele",
-          "pouze číslem popisným budovy",
-          "pouze cenou nabízeného zboží"
+          "Obchodní firmou, názvem nebo jménem a příjmením podnikatele a jeho IČO.",
+          "Jen názvem dílny a identifikačním číslem provozovny.",
+          "Jen jménem osoby odpovědné za činnost provozovny a otevírací dobou.",
+          "Jen adresou sídla podnikatele a kontaktním telefonem."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Základní označení obsahuje identifikaci podnikatele a IČO. Právní opora: § 17 odst. 7 živnostenského zákona."
+        "why": "IČO označuje podnikatele, není to identifikační číslo provozovny. Další údaje se přidávají podle typu provozovny a toho, zda je určena pro spotřebitele."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "F3",

@@ -5370,40 +5370,193 @@
       "contentSha256": "d230c6c68fe2ba656357392adcdf16b51cd57b40c56d94c0af269910b9e8ee72"
     },
     "F6": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "ČKAIT, Pozemní stavby, str. 28, F6; § 11 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Podnikatel ustanovuje fyzickou osobu. Ta odpovídá podnikateli za řádný provoz živnosti a dodržování živnostenskoprávních předpisů. Text předpisu: https://e-sbirka.gov.cz/sb/1991/455?odkazId=29400453"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "§ 11 odst. 1",
+        "source": "https://mze.gov.cz/public/portal/mze/legislativa/vap39498-16190",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Podnikatel ustanovuje fyzickou osobu. Ta odpovídá podnikateli za řádný provoz živnosti a dodržování živnostenskoprávních předpisů."
+      },
+      "contentSha256": "11fd08acfed7b6a64c7c23731db01a2d813c6fc147f2526dc8177cd1c8a7abb1"
     },
     "F7": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "ČKAIT, Pozemní stavby, str. 28, F7; § 11 odst. 2 ve spojení s § 6 a 7",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Předpoklady odpovědného zástupce se posuzují podle § 6 a 7. Smlouva splnění podmínek nenahrazuje. Text předpisu: https://e-sbirka.gov.cz/sb/1991/455?odkazId=29400453"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "§ 11 odst. 2 ve spojení s § 6 a 7",
+        "source": "https://mze.gov.cz/public/portal/mze/legislativa/vap39498-16190",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Předpoklady odpovědného zástupce se posuzují podle § 6 a 7. Smlouva splnění podmínek nenahrazuje."
+      },
+      "contentSha256": "5fa74bf6e04f145e48d3870fc714c56f8ab6c253851307203011866af2f02b0b"
     },
     "F8": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "ČKAIT, Pozemní stavby, str. 28, F8; § 11 odst. 4 písm. a)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Povinnost fyzické osoby ustanovit zástupce podle § 11 odst. 4 písm. a) se týká nesplnění zvláštních podmínek. Text předpisu: https://e-sbirka.gov.cz/sb/1991/455?odkazId=29400453"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "§ 11 odst. 4 písm. a)",
+        "source": "https://mze.gov.cz/public/portal/mze/legislativa/vap39498-16190",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Povinnost fyzické osoby ustanovit zástupce podle § 11 odst. 4 písm. a) se týká nesplnění zvláštních podmínek."
+      },
+      "contentSha256": "914273a95cf1a6841a4ebe2b0cb058726da493efd82c349f5b5e3f81109fc0ba"
     },
     "F9": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "ČKAIT, Pozemní stavby, str. 28, F9; § 11 odst. 4 písm. b)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Rozhodující je požadavek zvláštních podmínek, nikoli sídlo ani samotné rozdělení na ohlašovací živnosti a koncese. Text předpisu: https://e-sbirka.gov.cz/sb/1991/455?odkazId=29400453"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "§ 11 odst. 4 písm. b)",
+        "source": "https://mze.gov.cz/public/portal/mze/legislativa/vap39498-16190",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Rozhodující je požadavek zvláštních podmínek, nikoli sídlo ani samotné rozdělení na ohlašovací živnosti a koncese."
+      },
+      "contentSha256": "db97b2d69969ccf6bed8ebfca29aade1905a96dfa8ac21735e3bbe301c8e6a3c"
     },
     "F10": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "ČKAIT, Pozemní stavby, str. 28, F10; § 11 odst. 2 až 4, zejména odst. 4 písm. b)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Přednost má způsobilý člen statutárního orgánu. Nelze-li jej ustanovit, firma ustanoví jinou způsobilou fyzickou osobu. Člen jejího kontrolního orgánu tuto funkci vykonávat nemůže. Text předpisu: https://e-sbirka.gov.cz/sb/1991/455?odkazId=29400453"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "§ 11 odst. 2 až 4, zejména odst. 4 písm. b)",
+        "source": "https://mze.gov.cz/public/portal/mze/legislativa/vap39498-16190",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Přednost má způsobilý člen statutárního orgánu. Nelze-li jej ustanovit, firma ustanoví jinou způsobilou fyzickou osobu. Člen jejího kontrolního orgánu tuto funkci vykonávat nemůže."
+      },
+      "contentSha256": "93347dfca93c1dcbc8ea18fb304d94ae5ff516566d00befc5903e05fb043d2ab"
     },
     "F11": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "ČKAIT, Pozemní stavby, str. 28, F11; § 11 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Zákon požaduje smluvní vztah k podnikateli. Samotné příbuzenství nebo členství v komoře jej nenahrazuje. Text předpisu: https://e-sbirka.gov.cz/sb/1991/455?odkazId=29400453"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "§ 11 odst. 1",
+        "source": "https://mze.gov.cz/public/portal/mze/legislativa/vap39498-16190",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Zákon požaduje smluvní vztah k podnikateli. Samotné příbuzenství nebo členství v komoře jej nenahrazuje."
+      },
+      "contentSha256": "501d42e8c6eb5fc27c13e1093a18e417cc8842b6425cafbf4cdfcfc8eaf646ed"
     },
     "F12": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "ČKAIT, Pozemní stavby, str. 28, F12; § 11 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Počítá se počet podnikatelů. Zákonná hranice jsou čtyři bez ohledu na to, zda podnikají ve stejném oboru. Text předpisu: https://e-sbirka.gov.cz/sb/1991/455?odkazId=29400453"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "§ 11 odst. 1",
+        "source": "https://mze.gov.cz/public/portal/mze/legislativa/vap39498-16190",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Počítá se počet podnikatelů. Zákonná hranice jsou čtyři bez ohledu na to, zda podnikají ve stejném oboru."
+      },
+      "contentSha256": "7d75c6073e86b5fd0826931d03a39b971acf8d06730ba5465aba636f590a8bf9"
     },
     "F13": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "ČKAIT, Pozemní stavby, str. 28, F13; § 17 odst. 1 a 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Rozhoduje provozování živnosti v prostoru. Zákon mezi provozovny výslovně řadí také automaty a mobilní provozovny. Text předpisu: https://e-sbirka.gov.cz/sb/1991/455?odkazId=29400453"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "§ 17 odst. 1 a 2",
+        "source": "https://mze.gov.cz/public/portal/mze/legislativa/vap39498-23269",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Rozhoduje provozování živnosti v prostoru. Zákon mezi provozovny výslovně řadí také automaty a mobilní provozovny."
+      },
+      "contentSha256": "0c130fe0e6006f5a872cee219a9661c3f46d78eb91830147c85436a4ce64c2b3"
     },
     "F14": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "ČKAIT, Pozemní stavby, str. 28, F14; § 17 odst. 7 a 8",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. IČO označuje podnikatele, není to identifikační číslo provozovny. Další údaje se přidávají podle typu provozovny a toho, zda je určena pro spotřebitele. Text předpisu: https://e-sbirka.gov.cz/sb/1991/455?odkazId=29400453"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "§ 17 odst. 7 a 8",
+        "source": "https://mze.gov.cz/public/portal/mze/legislativa/vap39498-23269",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. IČO označuje podnikatele, není to identifikační číslo provozovny. Další údaje se přidávají podle typu provozovny a toho, zda je určena pro spotřebitele."
+      },
+      "contentSha256": "c7788ba398047463cf38373c9051437860cf8e28bd45116cb29414e305fe1cc3"
     },
     "F15": {
       "pass1": {
@@ -7741,8 +7894,25 @@
       "contentSha256": "c53c68a6914ee1d341a78f00284eba5d5df64b8726783dfc6dd4bd374e6dc47c"
     },
     "F2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb.",
+        "locator": "§ 6 a 7, § 10 odst. 7, § 11, § 17 odst. 1, 2, 4 a 6–8, § 31 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/1991-455/zneni-20260701",
+        "version": "Právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Kontrola tří výukových bloků a devíti otázek s klíči ČKAIT, str. 28."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb.",
+        "locator": "§ 6 a 7, § 10 odst. 7, § 11, § 17 odst. 1, 2, 4 a 6–8, § 31 odst. 1",
+        "source": "https://e-sbirka.gov.cz/sb/1991/455",
+        "version": "Druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny podmínky, smluvní vztah, limit a ustanovení zástupce, definice a označení provozovny. Příklady, výklad a otázky odlišují zákonné role a výjimky."
+      },
+      "contentSha256": "60e53294da88bf2cb499c6e7d037c1bb8eb5b5c4348ccf75d3b282eb6dcc99ea"
     },
     "F3": {
       "pass1": null,

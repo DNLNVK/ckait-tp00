@@ -112,10 +112,6 @@ const flashcardOverrides = {
     "Odpovídá zhotovitel stavby za vady způsobené jeho subdodavateli?",
     "Ano, podle studijního klíče odpovídá i za vady způsobené subdodavateli."
   ],
-  "F11": [
-    "Jaký vztah musí mít podnikatel ke svému odpovědnému zástupci?",
-    "Smluvní vztah."
-  ],
   "H3": [
     "Je česká technická norma obecně závazná?",
     "Ne, ČSN není obecně závazná."
@@ -370,34 +366,6 @@ const flashcardOverrides = {
   ],
   "D43": [
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
-    null
-  ],
-  "F6": [
-    "Kdo je odpovědný zástupce podnikatele?",
-    null
-  ],
-  "F7": [
-    "Jaké podmínky musí splňovat odpovědný zástupce?",
-    null
-  ],
-  "F8": [
-    "Kdo musí ustanovit odpovědného zástupce?",
-    null
-  ],
-  "F9": [
-    "Kdy musí česká právnická osoba ustanovit odpovědného zástupce?",
-    null
-  ],
-  "F12": [
-    "Pro kolik podnikatelů nejvýše může působit jeden odpovědný zástupce?",
-    null
-  ],
-  "F13": [
-    "Co je provozovna podle živnostenského zákona?",
-    null
-  ],
-  "F14": [
-    "Jak musí být označena provozovna?",
     null
   ],
   "F17": [

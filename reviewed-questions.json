@@ -3423,86 +3423,112 @@
     "src": "§ 10 odst. 3 – Zákon č. 455/1991 Sb., živnostenský zákon"
   },
   "F6": {
+    "q": "Kdo je odpovědný zástupce podle živnostenského zákona?",
     "options": [
-      "fyzická osoba ustanovená podnikatelem, kterému odpovídá za řádný provoz živnosti a za dodržování živnostenskoprávních předpisů a je k němu ve smluvním vztahu",
-      "právnická osoba bez smluvního vztahu k podnikateli",
-      "státní úředník, který vede živnostenský rejstřík",
-      "kterýkoli zákazník podnikatele bez pověření"
-    ],
-    "kind": "curated"
-  },
-  "F7": {
-    "options": [
-      "musí splňovat všeobecné i zvláštní podmínky provozování živnosti podle § 6 a 7 živnostenského zákona",
-      "nemusí splňovat žádné podmínky, pokud je příbuzným podnikatele",
-      "musí splňovat jen zvláštní podmínky, nikoli všeobecné",
-      "musí pouze vlastnit provozovnu"
-    ],
-    "kind": "curated"
-  },
-  "F8": {
-    "options": [
-      "podnikatel, který je fyzickou osobou a nesplňuje zvláštní podmínky provozování živnosti (§ 7)",
-      "každý podnikatel bez ohledu na splnění zvláštních podmínek",
-      "pouze fyzická osoba provozující volnou živnost",
-      "pouze podnikatel zaměstnávající více než sto osob"
-    ],
-    "kind": "curated"
-  },
-  "F9": {
-    "options": [
-      "pro živnosti vyžadující splnění zvláštních podmínek provozování živnosti podle § 7 živnostenského zákona",
-      "pro každou volnou živnost bez výjimky",
-      "výhradně pro činnost, která není živností",
-      "pouze pro provozovny mimo území České republiky"
-    ],
-    "kind": "curated"
-  },
-  "F10": {
-    "options": [
-      "Člena svého statutárního orgánu splňujícího podmínky; není-li to možné, jinou způsobilou osobu.",
-      "Libovolného člena statutárního orgánu bez odborné způsobilosti.",
-      "Jinou právnickou osobu bez ohledu na kvalifikaci.",
-      "Živnostenský úřad."
+      "Člověk, kterého podnikatel ustanovil a který mu na základě smluvního vztahu odpovídá za řádný provoz živnosti a dodržování živnostenskoprávních předpisů.",
+      "Právnická osoba, která za podnikatele automaticky přebírá jeho živnostenské oprávnění.",
+      "Úředník, kterého živnostenský úřad přiděluje podnikateli bez smluvního vztahu.",
+      "Osoba, která zajišťuje výhradně otevírací dobu provozovny a s podnikatelem nemusí mít smluvní vztah."
     ],
     "kind": "curated",
-    "q": "Koho má česká právnická osoba při povinném ustanovení odpovědného zástupce přednostně ustanovit podle § 11 odst. 4 písm. b)?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 11 odst. 1 – Zákon č. 455/1991 Sb., živnostenský zákon"
+  },
+  "F7": {
+    "q": "Jaké podmínky musí splňovat odpovědný zástupce živnosti?",
+    "options": [
+      "Všeobecné podmínky a zvláštní podmínky vyžadované pro danou živnost.",
+      "Jen zvláštní podmínky; všeobecné místo něj splní podnikatel.",
+      "Jen všeobecné podmínky, a to i u živnosti s předepsanou odbornou způsobilostí.",
+      "Pouze podmínku smluvního vztahu, i když jde o živnost vyžadující odbornou způsobilost."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 11 odst. 2 ve spojení s § 6 a 7 – Zákon č. 455/1991 Sb., živnostenský zákon"
+  },
+  "F8": {
+    "q": "Kdy musí podnikatel, který je fyzickou osobou, ustanovit odpovědného zástupce?",
+    "options": [
+      "Když sám nesplňuje zvláštní podmínky stanovené pro provozování příslušné živnosti.",
+      "Když nemá vlastní provozovnu, i když všechny požadované podmínky splňuje.",
+      "Vždy u volné živnosti, protože se u ní neprokazuje odborná způsobilost.",
+      "Teprve když zaměstná první osobu bez ohledu na druh živnosti."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 11 odst. 4 písm. a) – Zákon č. 455/1991 Sb., živnostenský zákon"
+  },
+  "F9": {
+    "q": "Pro které živnosti musí česká právnická osoba ustanovit odpovědného zástupce?",
+    "options": [
+      "Pro živnosti, pro které zákon vyžaduje splnění zvláštních podmínek podle § 7.",
+      "Pouze pro volnou živnost bez požadavku zvláštní způsobilosti.",
+      "Jen pro koncesované živnosti; u vázaných živností tato povinnost nevzniká.",
+      "Jen pro živnosti se samostatnou provozovnou mimo sídlo firmy."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 11 odst. 4 písm. b) – Zákon č. 455/1991 Sb., živnostenský zákon"
+  },
+  "F10": {
+    "q": "Koho má česká právnická osoba ustanovit jako povinného odpovědného zástupce, pokud mezi členy jejího statutárního orgánu nikoho způsobilého nemá?",
+    "options": [
+      "Jinou fyzickou osobu, která splňuje zákonné podmínky pro výkon funkce.",
+      "Libovolného člena statutárního orgánu, i když nesplňuje předepsanou způsobilost.",
+      "Člena svého kontrolního orgánu, pokud má potřebné vzdělání.",
+      "Jinou právnickou osobu, která má sjednané pojištění odpovědnosti."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 11 odst. 2 až 4, zejména odst. 4 písm. b) – Zákon č. 455/1991 Sb., živnostenský zákon"
   },
   "F11": {
+    "q": "Jaký vztah musí mít podnikatel a jeho odpovědný zástupce podle živnostenského zákona?",
     "options": [
-      "smluvní",
-      "vždy služební",
-      "výhradně rodinný",
-      "výhradně veřejnoprávní bez smlouvy"
+      "Smluvní vztah.",
+      "Výhradně vztah založený rozhodnutím živnostenského úřadu bez smlouvy.",
+      "Rodinný vztah, který sám o sobě nahrazuje smlouvu.",
+      "Pouze společné členství v profesní komoře."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 11 odst. 1 – Zákon č. 455/1991 Sb., živnostenský zákon"
   },
   "F12": {
+    "q": "Pro kolik podnikatelů smí jedna osoba současně vykonávat funkci odpovědného zástupce?",
     "options": [
-      "nejvíce pro čtyři podnikatele",
-      "nejvíce pro jednoho podnikatele",
-      "nejvíce pro dva podnikatele",
-      "bez omezení počtu podnikatelů"
+      "Nejvýše pro čtyři podnikatele.",
+      "Nejvýše pro dva podnikatele.",
+      "Nejvýše pro pět podnikatelů.",
+      "Pro libovolný počet podnikatelů, pokud podnikají ve stejném oboru."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 11 odst. 1 – Zákon č. 455/1991 Sb., živnostenský zákon"
   },
   "F13": {
+    "q": "Co zahrnuje pojem provozovna podle živnostenského zákona?",
     "options": [
-      "prostor, v němž je živnost provozována; za provozovnu se považuje i automat nebo obdobné zařízení sloužící k prodeji zboží nebo poskytování služeb a mobilní provozovna",
-      "výhradně zapsané sídlo bez výkonu živnosti",
-      "pouze vlastní nemovitost podnikatele",
-      "výhradně nepohyblivý obchodní prostor bez automatů"
+      "Prostor, kde se živnost provozuje, a také prodejní nebo obslužný automat či obdobné zařízení a mobilní provozovnu.",
+      "Pouze nemovitost ve vlastnictví podnikatele, kde se živnost provozuje.",
+      "Jen místo zapsaného sídla, i pokud se tam žádná živnost neprovozuje.",
+      "Pouze stálé prostory pro zákazníky; mobilní provozovny a automaty se nezahrnují."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 17 odst. 1 a 2 – Zákon č. 455/1991 Sb., živnostenský zákon"
   },
   "F14": {
+    "q": "Jakými základními údaji musí být provozovna trvale a zvenčí viditelně označena?",
     "options": [
-      "obchodní firmou nebo názvem nebo jménem a příjmením podnikatele a jeho identifikačním číslem osoby",
-      "výhradně logem bez identifikace podnikatele",
-      "pouze číslem popisným budovy",
-      "pouze cenou nabízeného zboží"
+      "Obchodní firmou, názvem nebo jménem a příjmením podnikatele a jeho IČO.",
+      "Jen názvem dílny a identifikačním číslem provozovny.",
+      "Jen jménem osoby odpovědné za činnost provozovny a otevírací dobou.",
+      "Jen adresou sídla podnikatele a kontaktním telefonem."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 17 odst. 7 a 8 – Zákon č. 455/1991 Sb., živnostenský zákon"
   },
   "F15": {
     "q": "Kde jsou stanoveny požadavky na odbornou způsobilost pro vázanou živnost?",

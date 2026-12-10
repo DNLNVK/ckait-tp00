@@ -1218,6 +1218,26 @@ const legalReviewNotes = {
     "exam": "výpisem ze živnostenského rejstříku",
     "law": "Vydaným výpisem ze živnostenského rejstříku; do jeho vydání stejnopisem ohlášení s prokázaným doručením živnostenskému úřadu nebo pravomocným rozhodnutím o udělení koncese.",
     "note": "Klíč uvádí výpis. Zákon navíc upravuje prokazování do jeho vydání."
+  },
+  "F10": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "effective": "2026-07-01",
+    "reference": "§ 11 odst. 3 a 4 písm. b) zákona č. 455/1991 Sb.",
+    "source": "https://mze.gov.cz/public/portal/mze/legislativa/vap39498-16190",
+    "exam": "osobu, která je členem jejího statutárního orgánu a která splňuje podmínky pro výkon funkce odpovědného zástupce podle živnostenského zákona",
+    "law": "Přednost má způsobilý člen statutárního orgánu. Nelze-li jej ustanovit, firma ustanoví jinou způsobilou fyzickou osobu. Člen jejího kontrolního orgánu tuto funkci vykonávat nemůže.",
+    "note": "Klíč uvádí přednostní volbu. Poslední věta § 11 odst. 4 písm. b) upravuje, jak postupovat, pokud ji nelze využít."
+  },
+  "F14": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "effective": "2026-07-01",
+    "reference": "§ 17 odst. 7 a 8 zákona č. 455/1991 Sb.",
+    "source": "https://mze.gov.cz/public/portal/mze/legislativa/vap39498-23269",
+    "exam": "obchodní firmou nebo názvem nebo jménem a příjmením podnikatele a jeho identifikačním číslem osoby",
+    "law": "Vedle základních údajů se u mobilních provozoven a automatů doplňuje údaj o sídle nebo adresa odštěpného závodu zahraniční osoby. Pro označení provozoven určených pro spotřebitele platí také další požadavky podle odstavce 8.",
+    "note": "Klíč uvádí základní označení společné pro všechny provozovny."
   }
 };
 const legalEdition='2026-11-25';
