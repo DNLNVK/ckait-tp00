@@ -1374,6 +1374,42 @@ const legalReviewNotes = {
     "exam": "oznámená ve Věstníku Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví (ÚNMZ) k příslušnému nařízení vlády",
     "law": "Určená norma může rozpracovávat požadavky nařízení vlády i jiného příslušného technického předpisu. § 4a umožňuje určit i jiné normy či technické dokumenty.",
     "note": "Nařízení vlády je jen jeden možný technický předpis. § 4a odst. 2 vyžaduje, aby byl v oznámení uveden příslušný technický předpis."
+  },
+  "H11": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "reference": "§ 153 odst. 2 zákona č. 283/2021 Sb.; čl. 94–96 nařízení (EU) 2024/3110",
+    "source": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces",
+    "exam": "zákona č. 22/1997 Sb., o technických požadavcích na výrobky, nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky, nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS",
+    "law": "§ 153 odst. 2 odkazuje na jiné předpisy. V ČR je relevantní zákon č. 22/1997 Sb. s NV č. 163/2002 Sb.; při použití evropského režimu se ověřuje i přechod mezi nařízeními 305/2011 a 2024/3110.",
+    "note": "Klíč uvádí jen starší předpis EU. Čl. 94 až 96 upravují účinnost a přechodné použití obou nařízení."
+  },
+  "H14": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "reference": "§ 1 odst. 1 písm. a) a c) a odst. 2 NV č. 163/2002 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2002-163",
+    "exam": "je určený pro trvalé zabudování do stavby, vyjmutím nebo výměnou výrobku se trvale mění vlastnosti stavby, přičemž vyjmutí nebo výměna výrobku je stavební i montážní činností",
+    "law": "Samotné trvalé zabudování nestačí k tomu, aby šlo o stanovený výrobek: posuzují se základní požadavky na stavby a vymezení podle § 1 odst. 2 a přílohy č. 2.",
+    "note": "Původní klíč popisuje jen trvalé zabudování. Výklad odlišuje tuto vlastnost od zařazení mezi stanovené výrobky."
+  },
+  "H19": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "reference": "Čl. 42 a násl. nařízení (EU) 2024/3110; čl. 39 nařízení (EU) č. 305/2011 v přechodném režimu",
+    "source": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces",
+    "exam": "právnická osoba, která získala oprávnění provádět úkoly třetích stran v postupu posuzování a ověřování stálosti vlastností podle nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS a byla oznámena Evropské komisi a ostatním členským státům Evropské unie",
+    "law": "Oznámení se provádí vůči Komisi a ostatním členským státům. Přesné úkoly určuje použitelný evropský předpis a systém posuzování; u starších specifikací se zohlední přechodná pravidla.",
+    "note": "Klíč odkazuje na starší právní režim. U nového režimu se postupuje podle nařízení (EU) 2024/3110; zachované části staršího režimu upravují jeho přechodná ustanovení."
+  },
+  "H25": {
+    "status": "difference",
+    "checked": "2026-12-10",
+    "reference": "§ 1 odst. 2 a 3 NV č. 163/2002 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2002-163",
+    "exam": "pro které neexistují harmonizované technické specifikace a jsou stanoveny v příloze č. 2 tohoto nařízení vlády",
+    "law": "Jestliže posuzování a ověřování stálosti vlastností výrobku stanoví přímo použitelný předpis EU o stavebních výrobcích.",
+    "note": "Původní klíč nahrazuje výluku podle § 1 odst. 3 jiným kritériem. Výuková otázka vychází z platného znění, původní je mimo simulaci."
   }
 };
 const legalEdition='2026-11-25';

@@ -360,42 +360,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "H11": [
-    "Které předpisy uvádí studijní podklad pro posuzování vybraných stavebních výrobků?",
-    null
-  ],
-  "H12": [
-    "Co je stanovený výrobek podle zákona o technických požadavcích na výrobky?",
-    null
-  ],
-  "H13": [
-    "Kde je seznam stanovených stavebních výrobků a postupů posuzování shody?",
-    null
-  ],
-  "H14": [
-    "Jaké znaky má stanovený stavební výrobek?",
-    null
-  ],
-  "H15": [
-    "Jaké postupy posuzování shody se používají pro vybrané stavební výrobky?",
-    null
-  ],
-  "H16": [
-    "Co znamená autorizace podle zákona č. 22/1997 Sb.?",
-    null
-  ],
-  "H17": [
-    "Co je certifikace podle zákona o technických požadavcích na výrobky?",
-    null
-  ],
-  "H18": [
-    "Kdo je autorizovaná osoba podle zákona č. 22/1997 Sb.?",
-    null
-  ],
-  "H19": [
-    "Co je oznámený subjekt v režimu nařízení EU č. 305/2011?",
-    null
-  ],
   "H20": [
     "Co tvoří harmonizované technické specifikace?",
     null
@@ -414,10 +378,6 @@ const flashcardOverrides = {
   ],
   "H24": [
     "Co uvádí prohlášení o vlastnostech v režimu nařízení EU č. 305/2011?",
-    null
-  ],
-  "H25": [
-    "Na které stavební výrobky se vztahuje nařízení vlády č. 163/2002 Sb.?",
     null
   ],
   "H26": [

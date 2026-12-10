@@ -8518,17 +8518,17 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "H",
-    "source": "ČKAIT V4, 30. 7. 2026; 22/1997 Sb.; 163/2002 Sb.; nařízení EU 305/2011 a 2024/3110 (čl. 94–96). https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces Výklad vychází ze zkušebního podkladu; u konkrétního záměru ověř aktuální předpis.",
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026; zákony č. 283/2021 Sb. a č. 22/1997 Sb., NV č. 163/2002 Sb. a nařízení EU 2024/3110 a 305/2011; ověřeno k 10. 12. 2026.",
     "blocks": [
       {
         "title": "Národní a harmonizovaný režim",
         "intro": "Pro správnou kontrolu výrobku nejprve zjisti jeho určené použití a technický režim. Stejná značka nemusí platit pro všechny výrobky.",
         "paragraphs": [
-          "Stavební zákon požaduje vhodné výrobky pro stavby. V národním režimu zákona č. 22/1997 Sb. a NV 163/2002 Sb. jsou stanovené výrobky vymezeny příslušným nařízením; představují zvýšené riziko pro oprávněné zájmy a posuzuje se jejich shoda. Příloha 2 NV uvádí výrobky a postupy.",
-          "Stanovený stavební výrobek je určen k trvalému zabudování a jeho výměna či vyjmutí trvale mění vlastnosti stavby. Národní režim se týká vymezených výrobků, na něž nedopadá příslušný harmonizovaný režim.",
-          "Otázky ČKAIT odkazují na CPR 305/2011. Od 8. 1. 2026 se obecně použije nové nařízení EU 2024/3110, avšak čl. 94–96 zachovávají části starého režimu a dřívější harmonizované normy po přechodnou dobu. U konkrétního výrobku je proto nutné určit použitelné technické specifikace."
+          "Stavební zákon v § 153 odst. 2 odkazuje při posuzování vymezených výrobků na jiné předpisy. Začni konkrétním výrobkem a určeným použitím. V národním režimu obsahuje příloha č. 2 NV č. 163/2002 Sb. seznam výrobků a postupy posouzení shody. Současně ověř výjimky podle § 1 odst. 2 a 3.",
+          "U trvalého zabudování je vyjmutí či výměna stavební prací a trvale změní vlastnosti stavby. Pojem stavební výrobek podle NV č. 163/2002 Sb. zahrnuje výrobek nebo sestavu určené k trvalému zabudování, pokud jejich vlastnosti mohou ovlivnit alespoň jeden základní požadavek na stavby. Zda jde zároveň o stanovený výrobek, určuje § 1 odst. 2.",
+          "NV č. 163/2002 Sb. se nepoužije, pokud posuzování a ověřování stálosti vlastností stanoví přímo použitelný předpis EU o stavebních výrobcích. Nové nařízení (EU) 2024/3110 se obecně použije od 8. 1. 2026, ale čl. 94 a 95 zachovávají části režimu nařízení 305/2011. Například harmonizované normy platné podle 305/2011 k 8. 1. 2026 zůstávají v tomto režimu do jejich stažení nebo jiného zrušení."
         ],
-        "example": "Při dodávce stavebního výrobku se nejprve ověří určené použití, příslušná norma nebo technické posouzení a režim dokladů. Nelze vyžadovat prohlášení o shodě podle NV 163/2002 pro každý výrobek s CE bez rozlišení.",
+        "example": "Při převzetí dodávky nejdřív porovnej označení výrobku a určené použití s technickou specifikací a poté ověř, který režim dokladů platí. U výrobku spadajícího do evropského režimu nevyžaduj národní prohlášení o shodě jen proto, že je stavba v ČR.",
         "key": "Nejprve urči režim výrobku, potom požadované doklady; CPR 2024/3110 zavádí přechodný souběh.",
         "ids": [
           "H11",
@@ -8548,16 +8548,17 @@ const lectureData = [
           "why": "Národní a evropský režim nelze zaměňovat."
         },
         "sourceNotes": [
-          "CPR: čl. 94–96 nařízení EU 2024/3110; přechodné použití 305/2011 závisí na výrobku a technické specifikaci."
+          "§ 153 odst. 2 zákona č. 283/2021 Sb.; § 12 odst. 1 písm. a) zákona č. 22/1997 Sb.; § 1 a 2 a příloha č. 2 NV č. 163/2002 Sb.",
+          "Nařízení (EU) 2024/3110, čl. 94–96 (https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces)."
         ]
       },
       {
         "title": "Posouzení shody a nezávislé subjekty",
         "intro": "Výrobce odpovídá za výrobek; rozsah zapojení třetí strany určuje příslušný postup.",
         "paragraphs": [
-          "Národní postupy zahrnují certifikaci, posouzení systému řízení výroby, ověření shody a posouzení shody výrobcem. Příslušný postup nelze volit libovolně podle ceny nebo jednoduchosti.",
-          "Autorizace podle zákona č. 22/1997 Sb. znamená pověření právnické osoby k úkolům posuzování shody. Je odlišná od osobní autorizace podle zákona č. 360/1992 Sb. Certifikace potvrzuje splnění technických požadavků uvedených v certifikátu.",
-          "Oznámený subjekt v režimu CPR vykonává vymezené úkoly třetí strany při posuzování a ověřování stálosti vlastností; je oznámen Evropské komisi a členským státům. Rozsah oprávnění se ověřuje pro konkrétní výrobek a postup."
+          "Pro národní posouzení se vychází z postupu v příloze č. 2 a pravidel NV č. 163/2002 Sb. Postupy v § 5 až 8 zahrnují certifikaci, posouzení systému řízení výroby, ověření shody a posouzení shody výrobcem. Třetí strana se zapojuje podle konkrétního postupu.",
+          "Autorizace podle zákona č. 22/1997 Sb. je pověření právnické osoby k určeným činnostem posuzování shody. Rozsah stanoví rozhodnutí ÚNMZ. Certifikace potvrzuje soulad s technickými požadavky v daném certifikátu; z certifikátu nelze dovodit vhodnost výrobku pro každou stavbu.",
+          "V evropském režimu plní oznámený subjekt úkoly třetí strany v rozsahu oznámení. Komisi a členským státům ho oznamuje členský stát. Rozsah konkrétního úkolu určují použitelný evropský předpis a příslušný systém posuzování a ověřování."
         ],
         "example": "Stavební firma obdrží certifikát. Zkontroluje, zda se týká správného výrobku, výrobce, technické specifikace a příslušného rozsahu. Razítko autorizovaného projektanta na výkresu není certifikací výrobku.",
         "key": "Autorizovaná osoba podle 22/1997 je právnická osoba; nezaměňuj ji s ČKAIT.",
@@ -8578,141 +8579,145 @@ const lectureData = [
           "correct": 0,
           "why": "Jde o dva různé druhy oprávnění."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 22/1997 Sb., § 10, § 11 a § 11a; NV č. 163/2002 Sb., § 2, § 5 až 8 a příloha č. 2.",
+          "Nařízení (EU) 2024/3110, čl. 42 a násl., čl. 94 a 95; nařízení (EU) 305/2011, čl. 39 a příloha V v přechodném režimu."
+        ]
       }
     ],
     "exam": [
       {
         "id": "H11",
-        "q": "Výrobky pro stavby, které mají rozhodující význam pro výslednou kvalitu stavby a představují zvýšenou míru ohrožení oprávněných zájmů, jsou stanoveny a posuzovány podle jiných právních předpisů:",
+        "q": "Jak se určí předpis pro posouzení stavebního výrobku, na který odkazuje § 153 odst. 2 stavebního zákona?",
         "a": [
-          "zákona č. 22/1997 Sb., o technických požadavcích na výrobky, nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky, nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS",
-          "výhradně občanského zákoníku",
-          "pouze katastrálního zákona",
-          "výhradně zákona o zadávání veřejných zakázek"
+          "Podle použitelného národního či evropského režimu pro konkrétní výrobek a určené použití, včetně přechodných pravidel EU.",
+          "Podle stavebního zákona samotného; předpisy o výrobcích se nepoužijí.",
+          "Výhradně podle NV č. 163/2002 Sb. u všech stavebních výrobků.",
+          "Podle volby dodavatele mezi národním a evropským režimem."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Nejprve urči režim výrobku, potom požadované doklady; CPR 2024/3110 zavádí přechodný souběh. Právní opora: § 153 stavebního zákona."
+        "why": "§ 153 odst. 2 odkazuje na jiné předpisy. V ČR je relevantní zákon č. 22/1997 Sb. s NV č. 163/2002 Sb.; při použití evropského režimu se ověřuje i přechod mezi nařízeními 305/2011 a 2024/3110."
       },
       {
         "id": "H12",
-        "q": "Stanovený výrobek podle zákona o technických požadavcích na výrobky je výrobek, který…",
+        "q": "Co zákon č. 22/1997 Sb. rozumí stanoveným výrobkem?",
         "a": [
-          "představuje zvýšenou míru ohrožení oprávněného zájmu, je stanoven příslušným nařízením vlády a musí být u něj posouzena shoda",
-          "je každý výrobek bez ohledu na vymezení předpisem",
-          "není nikdy nutné posoudit z hlediska shody",
-          "je stanoven výhradně ceníkem výrobce"
+          "Výrobek vymezený nařízením vlády kvůli zvýšené míře ohrožení oprávněného zájmu, u kterého se posuzuje shoda.",
+          "Každý výrobek, který si projektant zvolí do dokumentace.",
+          "Každý výrobek ze zahraničí, bez ohledu na jeho vlastnosti.",
+          "Pouze výrobek opatřený označením CE."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Nejprve urči režim výrobku, potom požadované doklady; CPR 2024/3110 zavádí přechodný souběh. Právní opora: § 12 odst. 1 písm. a) zákona č. 22/1997 Sb.."
+        "why": "Stanovené výrobky určuje vláda nařízením; vyšší míra rizika je důvodem pro posouzení shody."
       },
       {
         "id": "H13",
-        "q": "Seznam stanovených stavebních výrobků s vyznačením postupů posuzování shody obsahuje…",
+        "q": "Kde je seznam vybraných stavebních výrobků s vyznačením postupů posuzování shody v národním režimu?",
         "a": [
-          "příloha č. 2 nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky",
-          "příloha č. 1 občanského zákoníku",
-          "příloha č. 3 stavebního zákona",
-          "příloha č. 1 katastrálního zákona"
+          "V příloze č. 2 NV č. 163/2002 Sb.",
+          "V příloze č. 1 téhož nařízení, která vymezuje základní požadavky na stavby.",
+          "V příloze č. 3 téhož nařízení, která řeší řízení výroby.",
+          "Výhradně v projektové dokumentaci konkrétní stavby."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Nejprve urči režim výrobku, potom požadované doklady; CPR 2024/3110 zavádí přechodný souběh. Právní opora: příloha č. 2 nařízení vlády č. 163/2002 Sb.."
+        "why": "Příloha č. 2 spojuje skupiny výrobků s příslušnými postupy; použitelnost nařízení se ověřuje podle § 1."
       },
       {
         "id": "H14",
-        "q": "Stanovený stavební výrobek…",
+        "q": "Co znamená trvalé zabudování výrobku podle § 1 odst. 1 písm. a) NV č. 163/2002 Sb.?",
         "a": [
-          "je určený pro trvalé zabudování do stavby, vyjmutím nebo výměnou výrobku se trvale mění vlastnosti stavby, přičemž vyjmutí nebo výměna výrobku je stavební i montážní činností",
-          "je určen výhradně k dočasnému uložení na staveništi",
-          "je každá movitá věc bez souvislosti s vlastnostmi stavby",
-          "je výrobek, jehož výměna nikdy nemění vlastnosti stavby"
+          "Jeho výměna nebo vyjmutí trvale změní vlastnosti stavby a je stavební prací.",
+          "Výrobek musí být možné vyjmout bez změny vlastností stavby.",
+          "Výrobek musí být na staveništi uskladněn do konce výstavby.",
+          "Výrobek se připevní pouze na dobu provádění stavebních prací."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Nejprve urči režim výrobku, potom požadované doklady; CPR 2024/3110 zavádí přechodný souběh. Právní opora: § 1 odst. 1 písm. a), c) nařízení vlády č. 163/2002 Sb.."
+        "why": "Samotné trvalé zabudování nestačí k tomu, aby šlo o stanovený výrobek: posuzují se základní požadavky na stavby a vymezení podle § 1 odst. 2 a přílohy č. 2."
       },
       {
         "id": "H25",
-        "q": "Nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky, se vztahuje na výrobky,…",
+        "q": "Kdy § 1 odst. 3 vylučuje použití NV č. 163/2002 Sb. na stavební výrobek?",
         "a": [
-          "pro které neexistují harmonizované technické specifikace a jsou stanoveny v příloze č. 2 tohoto nařízení vlády",
-          "výhradně na všechny výrobky označené CE podle harmonizované normy",
-          "na všechny výrobky bez ohledu na přílohu č. 2",
-          "pouze na výrobky vyrobené mimo EU"
+          "Jestliže posuzování a ověřování stálosti vlastností výrobku stanoví přímo použitelný předpis EU o stavebních výrobcích.",
+          "Jakmile jakýkoli výrobce v EU prodává výrobek stejného názvu.",
+          "Výhradně když je výrobek vyroben mimo Českou republiku.",
+          "Vždy, pokud si investor v projektu vyžádá zahraniční normu."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Nejprve urči režim výrobku, potom požadované doklady; CPR 2024/3110 zavádí přechodný souběh. Právní opora: § 1 odst. 3 nařízení vlády č. 163/2002 Sb.."
+        "why": "Pro použití českého nařízení je třeba ověřit i položku přílohy č. 2 a výjimky v odstavci 2. Samotná absence určité harmonizované normy k rozhodnutí nestačí."
       },
       {
         "id": "H15",
-        "q": "Postupy posuzování shody pro vybrané stavební výrobky se rozumí…",
+        "q": "Jaké běžné postupy posuzování shody upravuje NV č. 163/2002 Sb.?",
         "a": [
-          "certifikace, posouzení systému řízení výroby, ověření shody, posouzení shody výrobcem",
-          "pouze stanovení prodejní ceny",
-          "výhradně registrace stavby v katastru",
-          "pouze převzetí výrobku stavebníkem bez technického posouzení"
+          "Certifikaci, posouzení systému řízení výroby, ověření shody a posouzení shody výrobcem.",
+          "Jen certifikaci třetí stranou pro každý výrobek.",
+          "Kolaudační rozhodnutí a revizi stavebního deníku.",
+          "Volbu mezi prohlídkou na stavbě a zápisem do předávacího protokolu."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Autorizovaná osoba podle 22/1997 je právnická osoba; nezaměňuj ji s ČKAIT. Právní opora: § 5 až 8 nařízení vlády č. 163/2002 Sb.."
+        "why": "Výchozí postup plyne z přílohy č. 2, v mezích pravidel nařízení; certifikace zahrnuje i variantu podle § 5a."
       },
       {
         "id": "H16",
-        "q": "Autorizací podle zákona č. 22/1997 Sb., o technických požadavcích na výrobky, se rozumí…",
+        "q": "Co je autorizace při posuzování shody výrobků podle zákona č. 22/1997 Sb.?",
         "a": [
-          "pověření právnické osoby k činnostem při posuzování shody výrobků, včetně posuzování činností souvisejících s jejich výrobou, popř. s jejich opakovaným použitím (autorizovaná osoba)",
-          "udělení oprávnění fyzické osobě k vedení staveb podle autorizačního zákona",
-          "vydání stavebního povolení",
-          "povolení provozovny výrobce"
+          "Pověření právnické osoby k vymezeným činnostem posuzování shody, včetně vymezených činností souvisejících s výrobou nebo opakovaným použitím.",
+          "Osobní oprávnění stavbyvedoucího automaticky ověřovat shodu výrobků.",
+          "Ohlášení živnosti opravňující automaticky k vydávání certifikátů.",
+          "Označení výrobku, které si výrobce uděluje vlastním rozhodnutím."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Autorizovaná osoba podle 22/1997 je právnická osoba; nezaměňuj ji s ČKAIT. Právní opora: § 11 odst. 1 zákona č. 22/1997 Sb.."
+        "why": "Autorizaci v určeném rozsahu uděluje ÚNMZ rozhodnutím. Nejde o profesní autorizaci projektanta nebo stavbyvedoucího."
       },
       {
         "id": "H17",
-        "q": "Certifikace podle zákona o technických požadavcích na výrobky je…",
+        "q": "Co certifikace podle zákona č. 22/1997 Sb. osvědčuje?",
         "a": [
-          "činnost autorizované nebo akreditované osoby, při níž se vydáním certifikátu osvědčí, že příslušný výrobek nebo činnosti související s jeho výrobou, popř. s jeho opakovaným použitím, jsou v souladu s technickými požadavky v tomto certifikátu uvedenými",
-          "činnost kupujícího spočívající ve stanovení kupní ceny",
-          "každé ústní prohlášení prodejce bez posouzení",
-          "pouhé označení výrobku názvem bez certifikátu"
+          "Vydáním certifikátu potvrzuje soulad výrobku nebo souvisejících činností s technickými požadavky uvedenými v certifikátu.",
+          "Že výrobek vyhovuje pro libovolné použití na stavbě bez dalších podmínek.",
+          "Že výrobek byl doručen ve sjednaném množství.",
+          "Že dodavatel smí bez omezení použít označení CE."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Autorizovaná osoba podle 22/1997 je právnická osoba; nezaměňuj ji s ČKAIT. Právní opora: § 10 odst. 1 zákona č. 22/1997 Sb.."
+        "why": "Certifikaci provádí autorizovaná nebo akreditovaná osoba v rozsahu popsaném v zákoně; osvědčení se vztahuje ke konkrétním technickým požadavkům."
       },
       {
         "id": "H18",
-        "q": "Autorizovaná osoba podle zákona č. 22/1997 Sb., o technických požadavcích na výrobky,…",
+        "q": "Podle čeho se určí rozsah činností autorizované osoby při posuzování shody výrobků?",
         "a": [
-          "je právnická osoba, která zajišťuje činnosti v rozsahu vymezeném v rozhodnutí o autorizaci",
-          "je každý autorizovaný stavbyvedoucí bez dalšího oprávnění",
-          "je libovolná fyzická osoba určená výrobcem",
-          "je každý vlastník stavby"
+          "Podle rozhodnutí o autorizaci této právnické osoby.",
+          "Podle libovolné dohody se zákazníkem bez ohledu na autorizaci.",
+          "Podle rozsahu profesní autorizace stavbyvedoucího.",
+          "Podle toho, zda je výrobek určen pro veřejnou zakázku."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Autorizovaná osoba podle 22/1997 je právnická osoba; nezaměňuj ji s ČKAIT. Právní opora: § 11a odst. 1 zákona č. 22/1997 Sb.."
+        "why": "Autorizovaná osoba vykonává pouze činnosti vymezené v rozhodnutí o autorizaci."
       },
       {
         "id": "H19",
-        "q": "Oznámeným subjektem je…",
+        "q": "Jakou roli má oznámený subjekt v evropském režimu stavebních výrobků?",
         "a": [
-          "právnická osoba, která získala oprávnění provádět úkoly třetích stran v postupu posuzování a ověřování stálosti vlastností podle nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS a byla oznámena Evropské komisi a ostatním členským státům Evropské unie",
-          "každý distributor bez oznámení orgánům EU",
-          "každý autorizovaný technik ČKAIT bez zvláštního oprávnění",
-          "libovolný výrobce bez oprávnění k úkolům třetích stran"
+          "Plní úkoly třetí strany v příslušném postupu posuzování a ověřování v rozsahu, pro který byl oznámen.",
+          "Vydává místo stavebního úřadu povolení stavby.",
+          "Přebírá od výrobce odpovědnost za všechny deklarované vlastnosti.",
+          "Automaticky posuzuje všechny výrobky jen na základě zápisu v obchodním rejstříku."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Autorizovaná osoba podle 22/1997 je právnická osoba; nezaměňuj ji s ČKAIT. Právní opora: čl. 39 nařízení EP a Rady (EU) č. 305/2011, § 17 zákona č. 90/2016 Sb.."
+        "why": "Oznámení se provádí vůči Komisi a ostatním členským státům. Přesné úkoly určuje použitelný evropský předpis a systém posuzování; u starších specifikací se zohlední přechodná pravidla."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "H3",

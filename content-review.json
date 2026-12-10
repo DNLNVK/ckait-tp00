@@ -6735,40 +6735,193 @@
       "contentSha256": "abeea21d89ce0768699dd093bd11e6c2c83ec529de86de7b36d7c12edc4be47a"
     },
     "H11": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Nařízení (EU) 2024/3110",
+        "locator": "ČKAIT, Pozemní stavby, str. 32, H11; § 153 odst. 2 zákona č. 283/2021 Sb.; čl. 94–96 nařízení (EU) 2024/3110",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. § 153 odst. 2 odkazuje na jiné předpisy. V ČR je relevantní zákon č. 22/1997 Sb. s NV č. 163/2002 Sb.; při použití evropského režimu se ověřuje i přechod mezi nařízeními 305/2011 a 2024/3110. Text předpisu: https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Nařízení (EU) 2024/3110",
+        "locator": "§ 153 odst. 2 zákona č. 283/2021 Sb.; čl. 94–96 nařízení (EU) 2024/3110",
+        "source": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. § 153 odst. 2 odkazuje na jiné předpisy. V ČR je relevantní zákon č. 22/1997 Sb. s NV č. 163/2002 Sb.; při použití evropského režimu se ověřuje i přechod mezi nařízeními 305/2011 a 2024/3110."
+      },
+      "contentSha256": "89d9127db12e18e09bf50a4a9bc511f0ab1ce24e19c0687a53b43238dfbeafe2"
     },
     "H12": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 32, H12; § 12 odst. 1 písm. a) zákona č. 22/1997 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Stanovené výrobky určuje vláda nařízením; vyšší míra rizika je důvodem pro posouzení shody. Text předpisu: https://e-sbirka.gov.cz/sb/1997/22"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "§ 12 odst. 1 písm. a) zákona č. 22/1997 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-22",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Stanovené výrobky určuje vláda nařízením; vyšší míra rizika je důvodem pro posouzení shody."
+      },
+      "contentSha256": "f158a7e01d65e0df169c7c98ffc177e0f5e6ef3363073eb2f6897a527e794b59"
     },
     "H13": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 163/2002 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 32, H13; § 1 odst. 2 a § 2 odst. 1 a příloha č. 2 NV č. 163/2002 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Příloha č. 2 spojuje skupiny výrobků s příslušnými postupy; použitelnost nařízení se ověřuje podle § 1. Text předpisu: https://e-sbirka.gov.cz/sb/2002/163"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 163/2002 Sb.",
+        "locator": "§ 1 odst. 2 a § 2 odst. 1 a příloha č. 2 NV č. 163/2002 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2002-163",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Příloha č. 2 spojuje skupiny výrobků s příslušnými postupy; použitelnost nařízení se ověřuje podle § 1."
+      },
+      "contentSha256": "a8a262eecb592807f30f99a7a29a69c29277f546f56013ea5c6c18971519675f"
     },
     "H14": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 163/2002 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 32, H14; § 1 odst. 1 písm. a) a c) a odst. 2 NV č. 163/2002 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Samotné trvalé zabudování nestačí k tomu, aby šlo o stanovený výrobek: posuzují se základní požadavky na stavby a vymezení podle § 1 odst. 2 a přílohy č. 2. Text předpisu: https://e-sbirka.gov.cz/sb/2002/163"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 163/2002 Sb.",
+        "locator": "§ 1 odst. 1 písm. a) a c) a odst. 2 NV č. 163/2002 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2002-163",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Samotné trvalé zabudování nestačí k tomu, aby šlo o stanovený výrobek: posuzují se základní požadavky na stavby a vymezení podle § 1 odst. 2 a přílohy č. 2."
+      },
+      "contentSha256": "8d39259c961d84192909804cd2a4830eb4859b50d6631b8d1b942c327b6e4d80"
     },
     "H15": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 163/2002 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 32, H15; § 2 a § 5 až 8 NV č. 163/2002 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Výchozí postup plyne z přílohy č. 2, v mezích pravidel nařízení; certifikace zahrnuje i variantu podle § 5a. Text předpisu: https://e-sbirka.gov.cz/sb/2002/163"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 163/2002 Sb.",
+        "locator": "§ 2 a § 5 až 8 NV č. 163/2002 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2002-163",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Výchozí postup plyne z přílohy č. 2, v mezích pravidel nařízení; certifikace zahrnuje i variantu podle § 5a."
+      },
+      "contentSha256": "8344fb23b2b4b0f850da1c301d1701c0aa0ab7813d747aba15585ceae47013ad"
     },
     "H16": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 33, H16; § 11 odst. 1 zákona č. 22/1997 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Autorizaci v určeném rozsahu uděluje ÚNMZ rozhodnutím. Nejde o profesní autorizaci projektanta nebo stavbyvedoucího. Text předpisu: https://e-sbirka.gov.cz/sb/1997/22"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "§ 11 odst. 1 zákona č. 22/1997 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-22",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Autorizaci v určeném rozsahu uděluje ÚNMZ rozhodnutím. Nejde o profesní autorizaci projektanta nebo stavbyvedoucího."
+      },
+      "contentSha256": "70c2972ef8522efba99a0a0e64ebf4b6c700ff264cfbf8d30a8bd190561779ad"
     },
     "H17": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 33, H17; § 10 odst. 1 zákona č. 22/1997 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Certifikaci provádí autorizovaná nebo akreditovaná osoba v rozsahu popsaném v zákoně; osvědčení se vztahuje ke konkrétním technickým požadavkům. Text předpisu: https://e-sbirka.gov.cz/sb/1997/22"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "§ 10 odst. 1 zákona č. 22/1997 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-22",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Certifikaci provádí autorizovaná nebo akreditovaná osoba v rozsahu popsaném v zákoně; osvědčení se vztahuje ke konkrétním technickým požadavkům."
+      },
+      "contentSha256": "6edf68010573ce96ed1b4abd8ccbe7d16f2e9b78fb6f07977cfbf0fbeb6b255d"
     },
     "H18": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 33, H18; § 11 odst. 1 a § 11a odst. 1 zákona č. 22/1997 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Autorizovaná osoba vykonává pouze činnosti vymezené v rozhodnutí o autorizaci. Text předpisu: https://e-sbirka.gov.cz/sb/1997/22"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "§ 11 odst. 1 a § 11a odst. 1 zákona č. 22/1997 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-22",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Autorizovaná osoba vykonává pouze činnosti vymezené v rozhodnutí o autorizaci."
+      },
+      "contentSha256": "7376e5fcf43c46892afbb4db0168623e06f3aa5076e0401bb3d063cc931c3d30"
     },
     "H19": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Nařízení (EU) 2024/3110",
+        "locator": "ČKAIT, Pozemní stavby, str. 33, H19; Čl. 42 a násl. nařízení (EU) 2024/3110; čl. 39 nařízení (EU) č. 305/2011 v přechodném režimu",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Oznámení se provádí vůči Komisi a ostatním členským státům. Přesné úkoly určuje použitelný evropský předpis a systém posuzování; u starších specifikací se zohlední přechodná pravidla. Text předpisu: https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Nařízení (EU) 2024/3110",
+        "locator": "Čl. 42 a násl. nařízení (EU) 2024/3110; čl. 39 nařízení (EU) č. 305/2011 v přechodném režimu",
+        "source": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Oznámení se provádí vůči Komisi a ostatním členským státům. Přesné úkoly určuje použitelný evropský předpis a systém posuzování; u starších specifikací se zohlední přechodná pravidla."
+      },
+      "contentSha256": "9371f09d12797b244dc9f40e0ef9d50d80538a6d9be66fb4660cfea801fe4c55"
     },
     "H20": {
       "pass1": null,
@@ -6791,8 +6944,25 @@
       "pass2": null
     },
     "H25": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 163/2002 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 33, H25; § 1 odst. 2 a 3 NV č. 163/2002 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Pro použití českého nařízení je třeba ověřit i položku přílohy č. 2 a výjimky v odstavci 2. Samotná absence určité harmonizované normy k rozhodnutí nestačí. Text předpisu: https://e-sbirka.gov.cz/sb/2002/163"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 163/2002 Sb.",
+        "locator": "§ 1 odst. 2 a 3 NV č. 163/2002 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2002-163",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Pro použití českého nařízení je třeba ověřit i položku přílohy č. 2 a výjimky v odstavci 2. Samotná absence určité harmonizované normy k rozhodnutí nestačí."
+      },
+      "contentSha256": "6b5bebc8d8814134ebb9e523cd9cb0e80dee8c91642aff16ca10a9f56509c115"
     },
     "H26": {
       "pass1": null,
@@ -8959,8 +9129,25 @@
       "contentSha256": "7a9bb23305d4ad16d575fbea989d00d8cea2456f4cea80b787ecf94edf0f3be3"
     },
     "H2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Předpisy pro stavební výrobky",
+        "locator": "§ 153 odst. 2 stavebního zákona; § 10–12 zákona č. 22/1997 Sb.; § 1, 2 a 5–8 a příloha č. 2 NV č. 163/2002 Sb.; čl. 42 a 94–96 nařízení (EU) 2024/3110",
+        "source": "https://www.zakonyprolidi.cz/cs/2002-163",
+        "version": "Právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Kontrola dvou výukových bloků a deseti otázek s klíči ČKAIT, str. 32–33."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Předpisy pro stavební výrobky",
+        "locator": "§ 153 odst. 2 stavebního zákona; § 10–12 zákona č. 22/1997 Sb.; § 1, 2 a 5–8 a příloha č. 2 NV č. 163/2002 Sb.; čl. 42 a 94–96 nařízení (EU) 2024/3110",
+        "source": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces",
+        "version": "Druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřena pravidla národního režimu a výluka § 1 odst. 3, výběr postupu posouzení shody a přechod evropských předpisů."
+      },
+      "contentSha256": "250154661e057d161bb34767acac032c69f3e178ede0b01472b9911b85997bd1"
     },
     "H3": {
       "pass1": null,

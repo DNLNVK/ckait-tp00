@@ -4203,85 +4203,112 @@
     "src": "§ 5 odst. 3 zákona č. 22/1997 Sb. – Zákon č. 22/1997 Sb."
   },
   "H11": {
+    "q": "Jak se určí předpis pro posouzení stavebního výrobku, na který odkazuje § 153 odst. 2 stavebního zákona?",
     "options": [
-      "zákona č. 22/1997 Sb., o technických požadavcích na výrobky, nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky, nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS",
-      "výhradně občanského zákoníku",
-      "pouze katastrálního zákona",
-      "výhradně zákona o zadávání veřejných zakázek"
+      "Podle použitelného národního či evropského režimu pro konkrétní výrobek a určené použití, včetně přechodných pravidel EU.",
+      "Podle stavebního zákona samotného; předpisy o výrobcích se nepoužijí.",
+      "Výhradně podle NV č. 163/2002 Sb. u všech stavebních výrobků.",
+      "Podle volby dodavatele mezi národním a evropským režimem."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 153 odst. 2 zákona č. 283/2021 Sb.; čl. 94–96 nařízení (EU) 2024/3110 – Nařízení (EU) 2024/3110"
   },
   "H12": {
+    "q": "Co zákon č. 22/1997 Sb. rozumí stanoveným výrobkem?",
     "options": [
-      "představuje zvýšenou míru ohrožení oprávněného zájmu, je stanoven příslušným nařízením vlády a musí být u něj posouzena shoda",
-      "je každý výrobek bez ohledu na vymezení předpisem",
-      "není nikdy nutné posoudit z hlediska shody",
-      "je stanoven výhradně ceníkem výrobce"
+      "Výrobek vymezený nařízením vlády kvůli zvýšené míře ohrožení oprávněného zájmu, u kterého se posuzuje shoda.",
+      "Každý výrobek, který si projektant zvolí do dokumentace.",
+      "Každý výrobek ze zahraničí, bez ohledu na jeho vlastnosti.",
+      "Pouze výrobek opatřený označením CE."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 12 odst. 1 písm. a) zákona č. 22/1997 Sb. – Zákon č. 22/1997 Sb."
   },
   "H13": {
+    "q": "Kde je seznam vybraných stavebních výrobků s vyznačením postupů posuzování shody v národním režimu?",
     "options": [
-      "příloha č. 2 nařízení vlády č. 163/2002 Sb., kterým se stanoví technické požadavky na vybrané stavební výrobky",
-      "příloha č. 1 občanského zákoníku",
-      "příloha č. 3 stavebního zákona",
-      "příloha č. 1 katastrálního zákona"
+      "V příloze č. 2 NV č. 163/2002 Sb.",
+      "V příloze č. 1 téhož nařízení, která vymezuje základní požadavky na stavby.",
+      "V příloze č. 3 téhož nařízení, která řeší řízení výroby.",
+      "Výhradně v projektové dokumentaci konkrétní stavby."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 1 odst. 2 a § 2 odst. 1 a příloha č. 2 NV č. 163/2002 Sb. – Nařízení vlády č. 163/2002 Sb."
   },
   "H14": {
+    "q": "Co znamená trvalé zabudování výrobku podle § 1 odst. 1 písm. a) NV č. 163/2002 Sb.?",
     "options": [
-      "je určený pro trvalé zabudování do stavby, vyjmutím nebo výměnou výrobku se trvale mění vlastnosti stavby, přičemž vyjmutí nebo výměna výrobku je stavební i montážní činností",
-      "je určen výhradně k dočasnému uložení na staveništi",
-      "je každá movitá věc bez souvislosti s vlastnostmi stavby",
-      "je výrobek, jehož výměna nikdy nemění vlastnosti stavby"
+      "Jeho výměna nebo vyjmutí trvale změní vlastnosti stavby a je stavební prací.",
+      "Výrobek musí být možné vyjmout bez změny vlastností stavby.",
+      "Výrobek musí být na staveništi uskladněn do konce výstavby.",
+      "Výrobek se připevní pouze na dobu provádění stavebních prací."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 1 odst. 1 písm. a) a c) a odst. 2 NV č. 163/2002 Sb. – Nařízení vlády č. 163/2002 Sb."
   },
   "H15": {
+    "q": "Jaké běžné postupy posuzování shody upravuje NV č. 163/2002 Sb.?",
     "options": [
-      "certifikace, posouzení systému řízení výroby, ověření shody, posouzení shody výrobcem",
-      "pouze stanovení prodejní ceny",
-      "výhradně registrace stavby v katastru",
-      "pouze převzetí výrobku stavebníkem bez technického posouzení"
+      "Certifikaci, posouzení systému řízení výroby, ověření shody a posouzení shody výrobcem.",
+      "Jen certifikaci třetí stranou pro každý výrobek.",
+      "Kolaudační rozhodnutí a revizi stavebního deníku.",
+      "Volbu mezi prohlídkou na stavbě a zápisem do předávacího protokolu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 a § 5 až 8 NV č. 163/2002 Sb. – Nařízení vlády č. 163/2002 Sb."
   },
   "H16": {
+    "q": "Co je autorizace při posuzování shody výrobků podle zákona č. 22/1997 Sb.?",
     "options": [
-      "pověření právnické osoby k činnostem při posuzování shody výrobků, včetně posuzování činností souvisejících s jejich výrobou, popř. s jejich opakovaným použitím (autorizovaná osoba)",
-      "udělení oprávnění fyzické osobě k vedení staveb podle autorizačního zákona",
-      "vydání stavebního povolení",
-      "povolení provozovny výrobce"
+      "Pověření právnické osoby k vymezeným činnostem posuzování shody, včetně vymezených činností souvisejících s výrobou nebo opakovaným použitím.",
+      "Osobní oprávnění stavbyvedoucího automaticky ověřovat shodu výrobků.",
+      "Ohlášení živnosti opravňující automaticky k vydávání certifikátů.",
+      "Označení výrobku, které si výrobce uděluje vlastním rozhodnutím."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 11 odst. 1 zákona č. 22/1997 Sb. – Zákon č. 22/1997 Sb."
   },
   "H17": {
+    "q": "Co certifikace podle zákona č. 22/1997 Sb. osvědčuje?",
     "options": [
-      "činnost autorizované nebo akreditované osoby, při níž se vydáním certifikátu osvědčí, že příslušný výrobek nebo činnosti související s jeho výrobou, popř. s jeho opakovaným použitím, jsou v souladu s technickými požadavky v tomto certifikátu uvedenými",
-      "činnost kupujícího spočívající ve stanovení kupní ceny",
-      "každé ústní prohlášení prodejce bez posouzení",
-      "pouhé označení výrobku názvem bez certifikátu"
+      "Vydáním certifikátu potvrzuje soulad výrobku nebo souvisejících činností s technickými požadavky uvedenými v certifikátu.",
+      "Že výrobek vyhovuje pro libovolné použití na stavbě bez dalších podmínek.",
+      "Že výrobek byl doručen ve sjednaném množství.",
+      "Že dodavatel smí bez omezení použít označení CE."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 10 odst. 1 zákona č. 22/1997 Sb. – Zákon č. 22/1997 Sb."
   },
   "H18": {
+    "q": "Podle čeho se určí rozsah činností autorizované osoby při posuzování shody výrobků?",
     "options": [
-      "je právnická osoba, která zajišťuje činnosti v rozsahu vymezeném v rozhodnutí o autorizaci",
-      "je každý autorizovaný stavbyvedoucí bez dalšího oprávnění",
-      "je libovolná fyzická osoba určená výrobcem",
-      "je každý vlastník stavby"
+      "Podle rozhodnutí o autorizaci této právnické osoby.",
+      "Podle libovolné dohody se zákazníkem bez ohledu na autorizaci.",
+      "Podle rozsahu profesní autorizace stavbyvedoucího.",
+      "Podle toho, zda je výrobek určen pro veřejnou zakázku."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 11 odst. 1 a § 11a odst. 1 zákona č. 22/1997 Sb. – Zákon č. 22/1997 Sb."
   },
   "H19": {
+    "q": "Jakou roli má oznámený subjekt v evropském režimu stavebních výrobků?",
     "options": [
-      "právnická osoba, která získala oprávnění provádět úkoly třetích stran v postupu posuzování a ověřování stálosti vlastností podle nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS a byla oznámena Evropské komisi a ostatním členským státům Evropské unie",
-      "každý distributor bez oznámení orgánům EU",
-      "každý autorizovaný technik ČKAIT bez zvláštního oprávnění",
-      "libovolný výrobce bez oprávnění k úkolům třetích stran"
+      "Plní úkoly třetí strany v příslušném postupu posuzování a ověřování v rozsahu, pro který byl oznámen.",
+      "Vydává místo stavebního úřadu povolení stavby.",
+      "Přebírá od výrobce odpovědnost za všechny deklarované vlastnosti.",
+      "Automaticky posuzuje všechny výrobky jen na základě zápisu v obchodním rejstříku."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Čl. 42 a násl. nařízení (EU) 2024/3110; čl. 39 nařízení (EU) č. 305/2011 v přechodném režimu – Nařízení (EU) 2024/3110"
   },
   "H20": {
     "options": [
@@ -4329,13 +4356,16 @@
     "kind": "curated"
   },
   "H25": {
+    "q": "Kdy § 1 odst. 3 vylučuje použití NV č. 163/2002 Sb. na stavební výrobek?",
     "options": [
-      "pro které neexistují harmonizované technické specifikace a jsou stanoveny v příloze č. 2 tohoto nařízení vlády",
-      "výhradně na všechny výrobky označené CE podle harmonizované normy",
-      "na všechny výrobky bez ohledu na přílohu č. 2",
-      "pouze na výrobky vyrobené mimo EU"
+      "Jestliže posuzování a ověřování stálosti vlastností výrobku stanoví přímo použitelný předpis EU o stavebních výrobcích.",
+      "Jakmile jakýkoli výrobce v EU prodává výrobek stejného názvu.",
+      "Výhradně když je výrobek vyroben mimo Českou republiku.",
+      "Vždy, pokud si investor v projektu vyžádá zahraniční normu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 1 odst. 2 a 3 NV č. 163/2002 Sb. – Nařízení vlády č. 163/2002 Sb."
   },
   "H26": {
     "options": [
