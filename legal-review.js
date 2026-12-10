@@ -1311,6 +1311,60 @@ const legalReviewNotes = {
     "exam": "podléhají registraci, kterou provádí orgán ochrany přírody",
     "law": "Ne. Například lesy a vodní toky jsou VKP přímo ze zákona; další části krajiny se VKP mohou stát registrací.",
     "note": "Klíč zaměňuje všechny VKP za prvky chráněné registrací. Původní otázka je mimo simulaci. Výukové režimy pracují s opravenou otázkou."
+  },
+  "G31": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "reference": "§ 6 odst. 2 až 4 zákona č. 201/2012 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2012-201",
+    "exam": "jednorázovým nebo kontinuálním měřením emisí",
+    "law": "Pokud se emise zjišťují měřením, zákon rozlišuje jednorázové a kontinuální měření. Za podmínek § 6 odst. 2 se používá také výpočet.",
+    "note": "Klíč vyjmenovává formy měření; výpočet upravuje § 6 odst. 2."
+  },
+  "G32": {
+    "status": "difference",
+    "checked": "2026-12-10",
+    "reference": "§ 2 písm. e) a příloha č. 2 zákona č. 201/2012 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2012-201",
+    "exam": "zdroje znečištění ovzduší uvedené v příloze zákona o ovzduší a další",
+    "law": "Ucelená, technicky dále nedělitelná stacionární jednotka nebo činnost, které znečišťují nebo mohou znečišťovat ovzduší.",
+    "note": "Původní klíč neposkytuje zákonnou definici a odkazuje na § 4a. Podle § 2 písm. e) nemusí být zdroj vyjmenovaný v příloze č. 2. Původní položka je mimo simulaci."
+  },
+  "G33": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "reference": "§ 11 odst. 2 písm. b) a c) zákona č. 201/2012 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2012-201",
+    "exam": "příslušný krajský úřad",
+    "law": "Zákon rozlišuje závazné stanovisko k povolení záměru a povolení provozu. Příslušnost k oběma úkonům v § 11 odst. 2 svěřuje krajskému úřadu.",
+    "note": "Příslušný orgán zůstává stejný. Studijní znění používá současné pojmenování úkonu v § 11."
+  },
+  "G35": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "reference": "§ 2 písm. a) zákona č. 73/2012 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2012-73",
+    "exam": "osoba, která skutečně zajišťuje provoz zařízení obsahující fluorované skleníkové plyny, pokud není znám vlastník tohoto zařízení",
+    "law": "Osobu, která skutečně zajišťuje technický provoz; pokud není známá nebo neexistuje, vlastníka zařízení.",
+    "note": "Původní věta je nejasně interpunkčně členěna. Neznámá či neexistující musí být provozující osoba; tou se pak považuje vlastník."
+  },
+  "G36": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "reference": "§ 2 písm. o) zákona č. 383/2012 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2012-383",
+    "exam": "majetkové hodnoty odpovídající právu provozovatele zařízení nebo provozovatele letadla vypustit do ovzduší ekvivalent tuny kysličníku uhličitého",
+    "law": "Jednotkou je tuna CO₂ ekvivalentu. Zákonná definice povolenky není omezena na konkrétní druh provozovatele.",
+    "note": "Původní klíč uvádí příliš úzký výčet provozovatelů. Množství zůstává správné."
+  },
+  "G40": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "reference": "§ 4 odst. 1 zákona č. 73/2012 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2012-73",
+    "exam": "za podmínky instalace systému detekce úniku těchto látek a kontroly systému nejméně 1x ročně",
+    "law": "Instalovaný systém detekce úniku a jeho kontrolu alespoň jednou za 12 měsíců.",
+    "note": "Klíč odpovídá § 4 u regulovaných látek poškozujících ozonovou vrstvu. Pro F-plyny platí samostatný režim."
   }
 };
 const legalEdition='2026-11-25';

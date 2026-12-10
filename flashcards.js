@@ -368,38 +368,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "G28": [
-    "Co je zdrojem emisí znečišťujících látek do ovzduší?",
-    null
-  ],
-  "G29": [
-    "Čím je určena přípustná míra znečištění ovzduší?",
-    null
-  ],
-  "G30": [
-    "Kdy musí být dodrženy emisní limity?",
-    null
-  ],
-  "G31": [
-    "Jak se zjišťuje úroveň znečišťování ovzduší?",
-    null
-  ],
-  "G33": [
-    "Kdo vydává stanoviska a povolení k vyjmenovaným stacionárním zdrojům podle uvedeného zkušebního podkladu?",
-    null
-  ],
-  "G36": [
-    "Co jsou povolenky k vypouštění emisí skleníkových plynů?",
-    null
-  ],
-  "G37": [
-    "Co je integrované povolení?",
-    null
-  ],
-  "G39": [
-    "Co je integrovaný registr znečišťování životního prostředí?",
-    null
-  ],
   "H1": [
     "Jaký vztah musí mít platné ČSN k právním předpisům?",
     "Platné ČSN musí být v souladu s právními předpisy."

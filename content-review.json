@@ -6252,56 +6252,277 @@
       "contentSha256": "092f818c37e10a99f705930dde99d2a8e7936afea66ce4ae5345b413442992cd"
     },
     "G28": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 201/2012 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 30, G28; § 2 písm. b), e) až g) zákona č. 201/2012 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Spalovací stacionární zdroj je druh stacionárního zdroje. Mobilní zdroje mají vlastní vymezení. Text předpisu: https://e-sbirka.gov.cz/sb/2012/201"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 201/2012 Sb.",
+        "locator": "§ 2 písm. b), e) až g) zákona č. 201/2012 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-201",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Spalovací stacionární zdroj je druh stacionárního zdroje. Mobilní zdroje mají vlastní vymezení."
+      },
+      "contentSha256": "5f69c1e162adf135d076988489425fef7cece3b1bb281669de5a504468493f29"
     },
     "G29": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 201/2012 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 30, G29; § 4 odst. 1 zákona č. 201/2012 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Jde o požadavky na znečišťování, tedy na emise; imisní limity se týkají stavu okolního ovzduší. Text předpisu: https://e-sbirka.gov.cz/sb/2012/201"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 201/2012 Sb.",
+        "locator": "§ 4 odst. 1 zákona č. 201/2012 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-201",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Jde o požadavky na znečišťování, tedy na emise; imisní limity se týkají stavu okolního ovzduší."
+      },
+      "contentSha256": "9dc2a3a7c5dc2d0eade3dced090eb97a17624832d383bb0daaf10ab8d0e61807"
     },
     "G30": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 201/2012 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 31, G30; § 4 odst. 2 a § 6 odst. 3 zákona č. 201/2012 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Dodržení limitu a způsob zjišťování úrovně znečišťování jsou odlišná pravidla. U zjišťování na více výduších připouští § 6 odst. 3 odlišnou úpravu v povolení provozu. Text předpisu: https://e-sbirka.gov.cz/sb/2012/201"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 201/2012 Sb.",
+        "locator": "§ 4 odst. 2 a § 6 odst. 3 zákona č. 201/2012 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-201",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Dodržení limitu a způsob zjišťování úrovně znečišťování jsou odlišná pravidla. U zjišťování na více výduších připouští § 6 odst. 3 odlišnou úpravu v povolení provozu."
+      },
+      "contentSha256": "efbd36cc1e18430186eeedef4f81c5886b525e7252ec0a971f4fd857835ab482"
     },
     "G31": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 201/2012 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 31, G31; § 6 odst. 2 až 4 zákona č. 201/2012 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Pokud se emise zjišťují měřením, zákon rozlišuje jednorázové a kontinuální měření. Za podmínek § 6 odst. 2 se používá také výpočet. Text předpisu: https://e-sbirka.gov.cz/sb/2012/201"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 201/2012 Sb.",
+        "locator": "§ 6 odst. 2 až 4 zákona č. 201/2012 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-201",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Pokud se emise zjišťují měřením, zákon rozlišuje jednorázové a kontinuální měření. Za podmínek § 6 odst. 2 se používá také výpočet."
+      },
+      "contentSha256": "2bfbcf12c75967bccf29dde3934ad34ca26413b285a4dd2c1bfa3254ca15d1ed"
     },
     "G32": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 201/2012 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 31, G32; § 2 písm. e) a příloha č. 2 zákona č. 201/2012 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Příloha č. 2 vymezuje vyjmenované zdroje; není definicí všech stacionárních zdrojů. Text předpisu: https://e-sbirka.gov.cz/sb/2012/201"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 201/2012 Sb.",
+        "locator": "§ 2 písm. e) a příloha č. 2 zákona č. 201/2012 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-201",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Příloha č. 2 vymezuje vyjmenované zdroje; není definicí všech stacionárních zdrojů."
+      },
+      "contentSha256": "7598a1da4a12738fdc6fb45d9d4d9e1484ad8fa2f5132afccd6dcaf5247981e6"
     },
     "G33": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 201/2012 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 31, G33; § 11 odst. 2 písm. b) a c) zákona č. 201/2012 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Zákon rozlišuje závazné stanovisko k povolení záměru a povolení provozu. Příslušnost k oběma úkonům v § 11 odst. 2 svěřuje krajskému úřadu. Text předpisu: https://e-sbirka.gov.cz/sb/2012/201"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 201/2012 Sb.",
+        "locator": "§ 11 odst. 2 písm. b) a c) zákona č. 201/2012 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-201",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Zákon rozlišuje závazné stanovisko k povolení záměru a povolení provozu. Příslušnost k oběma úkonům v § 11 odst. 2 svěřuje krajskému úřadu."
+      },
+      "contentSha256": "eae8d654614bd2574bd0446ac673090a37a407a17847b996e5fbbd6b9e4e6bac"
     },
     "G34": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 201/2012 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 31, G34; § 12a a příloha č. 2a zákona č. 201/2012 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Mezi příklady podle přílohy č. 2a patří některé skládky, kompostárny a čistírny; zákonný režim váže použití na konkrétní zdroj a stanovené plochy. Text předpisu: https://e-sbirka.gov.cz/sb/2012/201"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 201/2012 Sb.",
+        "locator": "§ 12a a příloha č. 2a zákona č. 201/2012 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-201",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Mezi příklady podle přílohy č. 2a patří některé skládky, kompostárny a čistírny; zákonný režim váže použití na konkrétní zdroj a stanovené plochy."
+      },
+      "contentSha256": "7bf47e2cf2b4df8c7858c9cb982d48618631dbd10e7ff99ffd2cc8a1de873983"
     },
     "G35": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 73/2012 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 31, G35; § 2 písm. a) zákona č. 73/2012 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Určující je skutečné zajišťování technického provozu; pravidlo o vlastníkovi nastupuje, když provozující osoba není známá nebo neexistuje. Text předpisu: https://e-sbirka.gov.cz/sb/2012/73"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 73/2012 Sb.",
+        "locator": "§ 2 písm. a) zákona č. 73/2012 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-73",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Určující je skutečné zajišťování technického provozu; pravidlo o vlastníkovi nastupuje, když provozující osoba není známá nebo neexistuje."
+      },
+      "contentSha256": "08dacaebd92c5dd656474a5ddd030ec63cc8d0b8bda57349c5f274d73d819e63"
     },
     "G36": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 383/2012 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 31, G36; § 2 písm. o) zákona č. 383/2012 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Jednotkou je tuna CO₂ ekvivalentu. Zákonná definice povolenky není omezena na konkrétní druh provozovatele. Text předpisu: https://e-sbirka.gov.cz/sb/2012/383"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 383/2012 Sb.",
+        "locator": "§ 2 písm. o) zákona č. 383/2012 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-383",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Jednotkou je tuna CO₂ ekvivalentu. Zákonná definice povolenky není omezena na konkrétní druh provozovatele."
+      },
+      "contentSha256": "379b191f4555ae9afb84aced46b06fa8d882a2c2d238b683475ae19d03ccca17"
     },
     "G37": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 76/2002 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 31, G37; § 2 písm. g) a § 13 zákona č. 76/2002 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Které akty se nahrazují, stanoví zákon a výrok povolení. Integrované povolení neslouží jako registr emisí. Text předpisu: https://e-sbirka.gov.cz/sb/2002/76"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 76/2002 Sb.",
+        "locator": "§ 2 písm. g) a § 13 zákona č. 76/2002 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2002-76",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Které akty se nahrazují, stanoví zákon a výrok povolení. Integrované povolení neslouží jako registr emisí."
+      },
+      "contentSha256": "12fa0a7cf136bce523499f59b74bd77040bc23975bf26679fa3f37daf5e5ce86"
     },
     "G38": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 76/2002 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 31, G38; § 2 písm. a), § 16 odst. 1 písm. a) a příloha č. 1 zákona č. 76/2002 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Rozhoduje skutečná činnost zařízení a případný kapacitní práh kategorie. Samotné vedení v registru tuto povinnost neurčuje. Text předpisu: https://e-sbirka.gov.cz/sb/2002/76"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 76/2002 Sb.",
+        "locator": "§ 2 písm. a), § 16 odst. 1 písm. a) a příloha č. 1 zákona č. 76/2002 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2002-76",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Rozhoduje skutečná činnost zařízení a případný kapacitní práh kategorie. Samotné vedení v registru tuto povinnost neurčuje."
+      },
+      "contentSha256": "3a4e64616a6870c7fd5250a9b970bb4debb3b4d5c033fb5813db2b32b5d8bb2e"
     },
     "G39": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 25/2008 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 31, G39; § 2 a 3 zákona č. 25/2008 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Registr zveřejňuje ohlašované údaje. Vydávání integrovaných povolení je odlišný právní postup. Text předpisu: https://e-sbirka.gov.cz/sb/2008/25"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 25/2008 Sb.",
+        "locator": "§ 2 a 3 zákona č. 25/2008 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2008-25",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Registr zveřejňuje ohlašované údaje. Vydávání integrovaných povolení je odlišný právní postup."
+      },
+      "contentSha256": "2fa207fa71e25660ab7b02b2e1b1afad76534822ba079fedb064426d491f9a93"
     },
     "G40": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 73/2012 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 31, G40; § 4 odst. 1 zákona č. 73/2012 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Hranice zahrnuje i přesně 300 kg. Jde o režim regulovaných látek podle § 4, ne o obecné pravidlo pro F-plyny. Text předpisu: https://e-sbirka.gov.cz/sb/2012/73"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 73/2012 Sb.",
+        "locator": "§ 4 odst. 1 zákona č. 73/2012 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-73",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Hranice zahrnuje i přesně 300 kg. Jde o režim regulovaných látek podle § 4, ne o obecné pravidlo pro F-plyny."
+      },
+      "contentSha256": "fc7c0972b45887c60f8442d691f2dcdaa94364f1dec9b25203e8eb7e28bec90c"
     },
     "H1": {
       "pass1": null,
@@ -8526,8 +8747,25 @@
       "contentSha256": "3ab02ba70c97c5a28de176bebee45039bb7c13b13eb314a47814015cac59ff9e"
     },
     "G4": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 201/2012 Sb. a související předpisy",
+        "locator": "§ 2, 4, 6, 11 a 12a zákona o ochraně ovzduší, související předpisy o regulovaných látkách, povolenkách, integrované prevenci a registru",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-201",
+        "version": "Právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Kontrola dvou výukových bloků a třinácti otázek s klíči ČKAIT, str. 30–31."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 201/2012 Sb. a související předpisy",
+        "locator": "§ 2, 4, 6, 11 a 12a zákona o ochraně ovzduší, související předpisy o regulovaných látkách, povolenkách, integrované prevenci a registru",
+        "source": "https://www.zakonyprolidi.cz/cs/2012-201",
+        "version": "Druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny definice zdrojů, emisní limity a měření, povolení provozu, detekce úniku, povolenky, integrované povolení a IRZ."
+      },
+      "contentSha256": "81d798d0eb71f0223878441a781ae25a7214a030be6e6dbe1ae1a7ecd3f297f4"
     },
     "H1": {
       "pass1": null,

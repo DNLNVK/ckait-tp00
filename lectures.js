@@ -8065,19 +8065,18 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "G",
-    "source": "ČKAIT V4, 30. 7. 2026; Vodní zákon 254/2001 Sb.; 274/2001 Sb.; 541/2020 Sb.; 100/2001 Sb.; 114/1992 Sb.; 201/2012 Sb.; 73/2012 Sb.; 383/2012 Sb.; 76/2002 Sb.; 25/2008 Sb. Výklad vychází ze zkušebního podkladu; u konkrétního záměru ověř aktuální předpis.",
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026; zákony č. 201/2012 Sb., 73/2012 Sb., 383/2012 Sb., 76/2002 Sb. a 25/2008 Sb.; ověřeno k 10. 12. 2026.",
     "blocks": [
       {
         "title": "Emise a stacionární zdroje",
         "intro": "Emise jsou látky vypouštěné ze zdroje; imise popisují znečištění v okolním ovzduší. Jedna veličina nenahrazuje druhou.",
         "paragraphs": [
-          "Zdroje jsou stacionární (např. výrobní technologie či spalovací zdroje) a mobilní. Přípustnou míru znečišťování vyjadřují emisní limity, stropy, technické podmínky a přípustná tmavost kouře. Limity se vztahují k jednotlivým komínovým průduchům či výduchům v zákonném rozsahu.",
-          "Měření může být jednorázové nebo kontinuální; zákon upravuje též případy zjišťování výpočtem. Příloha 2 vymezuje vyjmenované stacionární zdroje, u nichž má příslušné kompetence krajský úřad. U vybraných zdrojů stanoví příloha 2a minimální vzdálenosti.",
-          "Povolení provozu, technické podmínky zdroje a posouzení umístění nelze zaměňovat. Pro konkrétní stavbu se ověřuje i režim JES a aktuální znění předpisu.",
-          "Otázka G32 je ve zkušebním podkladu velmi obecná. Pro právní definici stacionárního zdroje je rozhodný § 2 zákona o ochraně ovzduší; § 4a se týká vymezených zdrojů a jejich minimální vzdálenosti. Zdroj nemusí být uveden v příloze 2, aby byl stacionárním zdrojem."
+          "Emise označují vnášení znečišťujících látek do ovzduší. Imisní údaj naproti tomu popisuje úroveň znečištění okolního ovzduší. Stacionární může být technicky nedělitelná jednotka i činnost schopná znečišťovat. Spalovací zdroj je podtyp; příloha č. 2 určuje jen vyjmenované zdroje.",
+          "Přípustnou úroveň znečišťování vyjadřují emisní limity a stropy, technické podmínky provozu a přípustná tmavost kouře. Limity platí na každém průduchu nebo výduchu. Zjišťování emisí se řídí § 6: měření je jednorázové nebo kontinuální, za stanovených podmínek se používá výpočet.",
+          "Krajský úřad podle § 11 odst. 2 vydává závazné stanovisko k povolení záměru s vyjmenovaným zdrojem a povolení provozu. Při posuzování minimálních vzdáleností se vychází z § 12a, přílohy č. 2a a prováděcího předpisu; samotné vyjmenování v příloze č. 2 nezakládá každý požadavek na vzdálenost."
         ],
-        "example": "Projekt kompostárny nelze posoudit jen podle počtu zaměstnanců. Nejprve se identifikuje kategorie a kapacita zdroje, případné požadavky na vzdálenost, emise a příslušný úřad.",
-        "key": "Emise = zdroj, imise = okolí; vyjmenovaný zdroj posuzuj podle příloh zákona.",
+        "example": "U zdroje se dvěma výduchy nestačí zprůměrovat emise a výsledkem zakrýt překročení limitu na jednom z nich. Způsob zjišťování na jednotlivých výduších se ověřuje samostatně podle § 6 a případně podle podmínek povolení provozu.",
+        "key": "Definice zdroje, jeho vyjmenování v příloze a podmínky provozu jsou tři různé otázky.",
         "ids": [
           "G28",
           "G29",
@@ -8097,17 +8096,19 @@ const lectureData = [
           "correct": 0,
           "why": "G30 vychází z § 4 odst. 2."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 201/2012 Sb., § 2, § 4, § 6, § 11 odst. 2, § 12a a přílohy č. 2 a 2a."
+        ]
       },
       {
         "title": "Skleníkové plyny a integrované povolení",
         "intro": "Ochrana klimatu, kontrola úniku chladiv a integrovaná prevence mají odlišné právní režimy.",
         "paragraphs": [
-          "Provozovatelem zařízení s fluorovanými plyny je osoba skutečně zajišťující provoz, případně podle podkladu vlastník, není-li provozovatel znám. Emisní povolenka odpovídá právu vypustit ekvivalent jedné tuny CO₂ v příslušném systému.",
-          "Integrované povolení soustřeďuje podmínky provozu zařízení a nahrazuje vybrané akty podle zvláštních předpisů. Příloha 1 zákona č. 76/2002 Sb. stanoví činnosti a kapacitní hranice. Integrovaný registr znečišťování je veřejný informační systém o únicích a přenosech látek spravovaný MŽP.",
-          "Pozor na G40: údaj 300 kg a roční kontrola systému detekce je formulován pro regulované látky podle § 4 zákona č. 73/2012 Sb. Nelze jej univerzálně používat pro všechny moderní F-plyny; nařízení EU 2024/573 a 2024/590 mají vlastní pravidla podle druhu látky, množství a zařízení."
+          "Provozovatelem zařízení s fluorovanými plyny či regulovanými látkami je podle českého zákona osoba skutečně zajišťující technický provoz. Není-li známá nebo neexistuje, nastupuje vlastník. U nejméně 300 kg regulovaných látek vyžaduje § 4 detekci úniku a kontrolu systému alespoň jednou za 12 měsíců. Pravidla pro fluorované skleníkové plyny se ověřují samostatně podle nařízení EU 2024/573.",
+          "Emisní povolenka představuje právo vypustit ekvivalent jedné tuny CO₂. Integrované povolení je naproti tomu rozhodnutí o podmínkách provozu zařízení. Nahrazuje dílčí akty jen tam, kde to příslušné předpisy umožňují. Příloha č. 1 zákona o integrované prevenci vymezuje kategorie činností a případné kapacitní prahy.",
+          "Integrovaný registr znečišťování je veřejný zdroj ohlašovaných údajů o únicích a přenosech látek a přenosech odpadů. Spravuje jej MŽP. Záznam v registru sám o sobě provoz nepovoluje."
         ],
-        "example": "Pro průmyslovou chladicí jednotku se nejprve určí typ chladiva, množství a příslušný evropský režim. Nelze bez znalosti látky rozhodnout, že kontrola úniku je nutná až při 300 kg.",
+        "example": "U chladicího zařízení nestačí údaj o hmotnosti náplně. Pro určení povinnosti detekce se nejprve rozliší regulovaná látka poškozující ozonovou vrstvu od fluorovaného skleníkového plynu a použije se odpovídající předpis.",
         "key": "Povolenka = 1 t CO₂e; integrované povolení = podmínky provozu; u chladiv rozhoduje konkrétní režim.",
         "ids": [
           "G35",
@@ -8128,181 +8129,182 @@ const lectureData = [
           "why": "Rozlišuj regulované látky a fluorované skleníkové plyny."
         },
         "sourceNotes": [
-          "G40: zpřesněná formulace nebo vymezení právního režimu; původní znění zůstává v přehledu otázek."
+          "Zákon č. 73/2012 Sb., § 2 a § 4; nařízení (EU) 2024/573, čl. 3, 5 a 6; zákon č. 383/2012 Sb., § 2; zákon č. 76/2002 Sb., § 2, § 13, § 16 a příloha č. 1; zákon č. 25/2008 Sb., § 2 a 3."
         ]
       }
     ],
     "exam": [
       {
         "id": "G28",
-        "q": "Zdrojem emisí znečišťujících látek do ovzduší jsou…",
+        "q": "Jaké skupiny zdrojů rozlišuje zákon o ochraně ovzduší?",
         "a": [
-          "stacionární zdroje včetně spalovacích stacionárních zdrojů a mobilní zdroje",
-          "pouze mobilní zdroje",
-          "pouze spalovací stacionární zdroje",
-          "výhradně venkovní zdroje bez spalování"
+          "Stacionární zdroje, mezi něž patří i spalovací stacionární zdroje, a mobilní zdroje.",
+          "Jen stacionární zdroje z přílohy č. 2.",
+          "Pouze silniční vozidla a spalovny.",
+          "Výhradně zdroje vybavené komínem."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Emise = zdroj, imise = okolí; vyjmenovaný zdroj posuzuj podle příloh zákona. Právní opora: § 2 písm. b), f) a g) zákona o ochraně ovzduší."
+        "why": "Spalovací stacionární zdroj je druh stacionárního zdroje. Mobilní zdroje mají vlastní vymezení."
       },
       {
         "id": "G29",
-        "q": "Přípustná míra znečištění ovzduší je určena…",
+        "q": "Kterými nástroji se určuje přípustná úroveň znečišťování ovzduší?",
         "a": [
-          "emisními limity, emisními stropy, technickými podmínkami provozu a přípustnou tmavostí kouře",
-          "pouze cenou paliv",
-          "výhradně velikostí zastavěné plochy",
-          "pouze počtem zaměstnanců provozovatele"
+          "Emisními limity a stropy, technickými podmínkami provozu a přípustnou tmavostí kouře.",
+          "Výhradně imisními limity v okolním ovzduší.",
+          "Pouze roční spotřebou paliva.",
+          "Stanovením odstupové vzdálenosti bez dalších požadavků."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Emise = zdroj, imise = okolí; vyjmenovaný zdroj posuzuj podle příloh zákona. Právní opora: § 4 odst. 1 zákona o ochraně ovzduší."
+        "why": "Jde o požadavky na znečišťování, tedy na emise; imisní limity se týkají stavu okolního ovzduší."
       },
       {
         "id": "G30",
-        "q": "Emisní limity musí být dodrženy…",
+        "q": "Kde musí být podle § 4 odst. 2 dodrženy emisní limity?",
         "a": [
-          "na každém komínovém průduchu nebo výdechu do ovzduší",
-          "pouze na největším komíně závodu",
-          "výhradně v místě sídla provozovatele",
-          "pouze jako roční průměr všech výduchů bez posouzení jednotlivých zdrojů"
+          "Na každém komínovém průduchu nebo výduchu do ovzduší.",
+          "Jen na největším komíně provozovny.",
+          "Jen jako průměr za všechny výduchy provozovny.",
+          "Výhradně na hranici pozemku."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Emise = zdroj, imise = okolí; vyjmenovaný zdroj posuzuj podle příloh zákona. Právní opora: § 4 odst. 2 zákona o ochraně ovzduší."
+        "why": "Dodržení limitu a způsob zjišťování úrovně znečišťování jsou odlišná pravidla. U zjišťování na více výduších připouští § 6 odst. 3 odlišnou úpravu v povolení provozu."
       },
       {
         "id": "G31",
-        "q": "Úroveň znečišťování ovzduší se zjišťuje…",
+        "q": "Jaké formy měření emisí rozlišuje § 6 odst. 4 zákona o ochraně ovzduší?",
         "a": [
-          "jednorázovým nebo kontinuálním měřením emisí",
-          "výhradně pohledem na barvu fasády",
-          "pouze odhadem spotřeby vody",
-          "výhradně měřením venkovní teploty"
+          "Jednorázové a kontinuální měření.",
+          "Pouze kontinuální měření.",
+          "Pouze jednorázové měření při spuštění zdroje.",
+          "Měření výhradně podle barvy kouře."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Emise = zdroj, imise = okolí; vyjmenovaný zdroj posuzuj podle příloh zákona. Právní opora: § 6 odst. 4 zákona o ochraně ovzduší."
+        "why": "Pokud se emise zjišťují měřením, zákon rozlišuje jednorázové a kontinuální měření. Za podmínek § 6 odst. 2 se používá také výpočet."
       },
       {
         "id": "G32",
-        "q": "Které zdroje patří mezi stacionární zdroje znečišťování podle studijního podkladu?",
+        "q": "Co je stacionární zdroj podle § 2 písm. e) zákona o ochraně ovzduší?",
         "a": [
-          "Vyjmenované stacionární zdroje a další stacionární zdroje podle zákonné definice.",
-          "Pouze osobní automobily.",
-          "Pouze pohybující se nákladní vozidla.",
-          "Pouze zdroje bez emisí."
+          "Ucelená, technicky dále nedělitelná stacionární jednotka nebo činnost, které znečišťují nebo mohou znečišťovat ovzduší.",
+          "Výhradně zdroj uvedený v příloze č. 2.",
+          "Každá budova bez ohledu na to, zda může znečišťovat ovzduší.",
+          "Každá pohyblivá jednotka vybavená vlastním spalovacím motorem."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Emise = zdroj, imise = okolí; vyjmenovaný zdroj posuzuj podle příloh zákona. Právní opora: § 4a zákona o ochraně ovzduší."
+        "why": "Příloha č. 2 vymezuje vyjmenované zdroje; není definicí všech stacionárních zdrojů."
       },
       {
         "id": "G33",
-        "q": "Závazné stanovisko k umístění stacionárních zdrojů vyjmenovaných v příloze 2 zákona č. 201/2012 Sb., o ochraně ovzduší, k jejich stavbě a změnám a povolení jejich provozu vydává…",
+        "q": "Který orgán podle § 11 odst. 2 vydává závazné stanovisko k povolení záměru s vyjmenovaným stacionárním zdrojem a povolení provozu zdroje?",
         "a": [
-          "příslušný krajský úřad",
-          "katastrální úřad",
-          "Ministerstvo financí",
-          "živnostenský úřad"
+          "Krajský úřad.",
+          "Obecní úřad v samostatné působnosti.",
+          "Katastrální úřad.",
+          "Česká inspekce životního prostředí."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Emise = zdroj, imise = okolí; vyjmenovaný zdroj posuzuj podle příloh zákona. Právní opora: § 11 odst. 2, § 32 odst. 1 zákona o ochraně ovzduší."
+        "why": "Zákon rozlišuje závazné stanovisko k povolení záměru a povolení provozu. Příslušnost k oběma úkonům v § 11 odst. 2 svěřuje krajskému úřadu."
       },
       {
         "id": "G34",
-        "q": "Pro které stacionární zdroje znečišťování ovzduší je stanovena minimální vzdálenost?",
+        "q": "U jakých stacionárních zdrojů se posuzují minimální vzdálenosti podle § 12a zákona o ochraně ovzduší?",
         "a": [
-          "některé skládky, kompostárny, čistírny odpadních vod a další",
-          "výhradně všechna zařízení bez ohledu na typ",
-          "pouze osobní automobily",
-          "žádný stacionární zdroj"
+          "U zdrojů z přílohy č. 2a, které znečišťují nebo mohou znečišťovat prachem či látkami obtěžujícími zápachem a pro něž vzdálenost stanoví prováděcí předpis.",
+          "U všech zdrojů z přílohy č. 2 bez ohledu na jejich činnost.",
+          "Výhradně u mobilních zdrojů.",
+          "U všech malých čistíren odpadních vod bez ohledu na přílohu č. 2a."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Emise = zdroj, imise = okolí; vyjmenovaný zdroj posuzuj podle příloh zákona. Právní opora: Příloha č. 2a zákona o ochraně ovzduší."
+        "why": "Mezi příklady podle přílohy č. 2a patří některé skládky, kompostárny a čistírny; zákonný režim váže použití na konkrétní zdroj a stanovené plochy."
       },
       {
         "id": "G35",
-        "q": "Kdo je provozovatel zařízení k nakládání s fluorovanými skleníkovými plyny?",
+        "q": "Koho český zákon č. 73/2012 Sb. považuje za provozovatele zařízení s fluorovanými skleníkovými plyny?",
         "a": [
-          "osoba, která skutečně zajišťuje provoz zařízení obsahující fluorované skleníkové plyny, pokud není známa, vlastník tohoto zařízení",
-          "vždy výrobce zařízení bez ohledu na provoz",
-          "vždy servisní technik, i když provoz nezajišťuje",
-          "výhradně dodavatel elektřiny"
+          "Osobu, která skutečně zajišťuje technický provoz; pokud není známá nebo neexistuje, vlastníka zařízení.",
+          "Vždy prodejce zařízení.",
+          "Vždy vlastníka budovy, i když technický provoz zajišťuje jiná známá osoba.",
+          "Každého servisního technika již při jednorázové kontrole."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Povolenka = 1 t CO₂e; integrované povolení = podmínky provozu; u chladiv rozhoduje konkrétní režim. Právní opora: § 2 písm. a) zákona č. 73/2012 Sb.."
+        "why": "Určující je skutečné zajišťování technického provozu; pravidlo o vlastníkovi nastupuje, když provozující osoba není známá nebo neexistuje."
       },
       {
         "id": "G36",
-        "q": "Povolenky k vypouštění emisí skleníkových plynů do ovzduší jsou…",
+        "q": "Jakému množství skleníkových plynů odpovídá jedna emisní povolenka?",
         "a": [
-          "majetkové hodnoty odpovídající právu provozovatele zařízení nebo provozovatele letadla vypustit do ovzduší ekvivalent tuny kysličníku uhličitého",
-          "doklady opravňující k neomezenému vypouštění bez množstevního vymezení",
-          "pouze evidenční čísla provozovatelů bez majetkové hodnoty",
-          "poukazy na spotřebu jedné tuny vody"
+          "Ekvivalentu jedné tuny oxidu uhličitého.",
+          "Ekvivalentu jednoho kilogramu oxidu uhličitého.",
+          "Přesně jedné tuně metanu bez přepočtu.",
+          "Ekvivalentu jedné tuny všech látek znečišťujících ovzduší."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Povolenka = 1 t CO₂e; integrované povolení = podmínky provozu; u chladiv rozhoduje konkrétní režim. Právní opora: § 2 písm. o) zákona č. 383/2012 Sb.."
+        "why": "Jednotkou je tuna CO₂ ekvivalentu. Zákonná definice povolenky není omezena na konkrétní druh provozovatele."
       },
       {
         "id": "G37",
-        "q": "Integrované povolení…",
+        "q": "Co je podle zákona o integrované prevenci integrované povolení?",
         "a": [
-          "je povolení obsahující podmínky provozu vybraného zařízení a s ním přímo spojených činností, které nahrazuje povolení vydávaná podle speciálních právních předpisů",
-          "je výhradně povolením převodu vlastnického práva",
-          "je pouze stavebním povolením bez podmínek provozu",
-          "je nezávazným doporučením bez povolovacího účinku"
+          "Rozhodnutí o podmínkách provozu zařízení, které nahrazuje vybrané akty, pokud to zvláštní předpisy umožňují.",
+          "Veřejný registr naměřených úniků znečišťujících látek.",
+          "Povolenka k vypuštění jedné tuny CO₂ ekvivalentu.",
+          "Rozhodnutí, které vždy nahrazuje každé povolení související se stavbou."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Povolenka = 1 t CO₂e; integrované povolení = podmínky provozu; u chladiv rozhoduje konkrétní režim. Právní opora: § 2 písm. g) zákona č. 76/2002 Sb.."
+        "why": "Které akty se nahrazují, stanoví zákon a výrok povolení. Integrované povolení neslouží jako registr emisí."
       },
       {
         "id": "G38",
-        "q": "Které činnosti podléhají integrovanému povolení?",
+        "q": "Kde zákon o integrované prevenci vymezuje kategorie činností pro povinné integrované povolení a jejich prahy, jsou-li stanoveny?",
         "a": [
-          "činnosti a jejich rozsah vyjmenován v Příloze č. 1 zákona č. 76/2002 Sb.",
-          "všechny činnosti bez ohledu na druh a kapacitu",
-          "výhradně drobné opravy bytů",
-          "pouze činnosti vymezené zákonem o katastru nemovitostí"
+          "V příloze č. 1 zákona č. 76/2002 Sb.",
+          "V příloze č. 2 zákona o ochraně ovzduší.",
+          "V Katalogu odpadů.",
+          "V seznamu provozoven v integrovaném registru znečišťování."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Povolenka = 1 t CO₂e; integrované povolení = podmínky provozu; u chladiv rozhoduje konkrétní režim. Právní opora: Příloha č. 1 zákona č. 76/2002 Sb.."
+        "why": "Rozhoduje skutečná činnost zařízení a případný kapacitní práh kategorie. Samotné vedení v registru tuto povinnost neurčuje."
       },
       {
         "id": "G39",
-        "q": "Integrovaný registr znečišťování životního prostředí je…",
+        "q": "Co je integrovaný registr znečišťování životního prostředí (IRZ)?",
         "a": [
-          "veřejně přístupný informační systém veřejné správy o únicích a přenosech znečišťujících látek, jehož správcem je Ministerstvo životního prostředí",
-          "neveřejná evidence stavebních povolení",
-          "soukromý seznam kupních cen nemovitostí",
-          "registr vedený pouze pro evidenci účetních dokladů"
+          "Veřejný informační systém o únicích a přenosech znečišťujících látek a ohlašovaných přenosech odpadů, který spravuje MŽP.",
+          "Evidence integrovaných povolení bez údajů o znečišťování.",
+          "Neveřejný registr emisních povolenek vedený stavebními úřady.",
+          "Seznam imisních limitů pro jednotlivé kraje."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Povolenka = 1 t CO₂e; integrované povolení = podmínky provozu; u chladiv rozhoduje konkrétní režim. Právní opora: § 2 zákona č. 25/2008 Sb.."
+        "why": "Registr zveřejňuje ohlašované údaje. Vydávání integrovaných povolení je odlišný právní postup."
       },
       {
         "id": "G40",
-        "q": "Jaká podmínka platí pro zařízení obsahující nejméně 300 kg regulovaných látek podle § 4 odst. 1 zákona č. 73/2012 Sb. (nikoli obecně pro všechny F-plyny)?",
+        "q": "Co vyžaduje § 4 odst. 1 u zařízení s nejméně 300 kg regulovaných látek poškozujících ozonovou vrstvu?",
         "a": [
-          "Instalace systému detekce úniku a jeho kontrola nejméně jednou ročně.",
-          "Provoz bez systému detekce úniku.",
-          "Pouze jednorázová kontrola při instalaci.",
-          "Kontrola systému jednou za deset let."
+          "Instalovaný systém detekce úniku a jeho kontrolu alespoň jednou za 12 měsíců.",
+          "Kontrolu detekce jednou za pět let.",
+          "Pouze označení zařízení bez detekce úniku.",
+          "Detekci až při překročení 300 kg, takže přesně 300 kg podmínku nespouští."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Povolenka = 1 t CO₂e; integrované povolení = podmínky provozu; u chladiv rozhoduje konkrétní režim. Právní opora: § 4 odst. 1 zákona č. 73/2012 Sb., o látkách, které poškozují ozonovou vrstvu a fluorovaných skleníkových plynech."
+        "why": "Hranice zahrnuje i přesně 300 kg. Jde o režim regulovaných látek podle § 4, ne o obecné pravidlo pro F-plyny."
       }
-    ]
+    ],
+    "masteryRevision": 2
   },
   {
     "code": "H1",

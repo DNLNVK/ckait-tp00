@@ -3927,123 +3927,160 @@
     "src": "§ 45e odst. 1 zákona č. 114/1992 Sb. – Zákon č. 114/1992 Sb."
   },
   "G28": {
+    "q": "Jaké skupiny zdrojů rozlišuje zákon o ochraně ovzduší?",
     "options": [
-      "stacionární zdroje včetně spalovacích stacionárních zdrojů a mobilní zdroje",
-      "pouze mobilní zdroje",
-      "pouze spalovací stacionární zdroje",
-      "výhradně venkovní zdroje bez spalování"
+      "Stacionární zdroje, mezi něž patří i spalovací stacionární zdroje, a mobilní zdroje.",
+      "Jen stacionární zdroje z přílohy č. 2.",
+      "Pouze silniční vozidla a spalovny.",
+      "Výhradně zdroje vybavené komínem."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 písm. b), e) až g) zákona č. 201/2012 Sb. – Zákon č. 201/2012 Sb."
   },
   "G29": {
+    "q": "Kterými nástroji se určuje přípustná úroveň znečišťování ovzduší?",
     "options": [
-      "emisními limity, emisními stropy, technickými podmínkami provozu a přípustnou tmavostí kouře",
-      "pouze cenou paliv",
-      "výhradně velikostí zastavěné plochy",
-      "pouze počtem zaměstnanců provozovatele"
+      "Emisními limity a stropy, technickými podmínkami provozu a přípustnou tmavostí kouře.",
+      "Výhradně imisními limity v okolním ovzduší.",
+      "Pouze roční spotřebou paliva.",
+      "Stanovením odstupové vzdálenosti bez dalších požadavků."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 4 odst. 1 zákona č. 201/2012 Sb. – Zákon č. 201/2012 Sb."
   },
   "G30": {
+    "q": "Kde musí být podle § 4 odst. 2 dodrženy emisní limity?",
     "options": [
-      "na každém komínovém průduchu nebo výdechu do ovzduší",
-      "pouze na největším komíně závodu",
-      "výhradně v místě sídla provozovatele",
-      "pouze jako roční průměr všech výduchů bez posouzení jednotlivých zdrojů"
+      "Na každém komínovém průduchu nebo výduchu do ovzduší.",
+      "Jen na největším komíně provozovny.",
+      "Jen jako průměr za všechny výduchy provozovny.",
+      "Výhradně na hranici pozemku."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 4 odst. 2 a § 6 odst. 3 zákona č. 201/2012 Sb. – Zákon č. 201/2012 Sb."
   },
   "G31": {
+    "q": "Jaké formy měření emisí rozlišuje § 6 odst. 4 zákona o ochraně ovzduší?",
     "options": [
-      "jednorázovým nebo kontinuálním měřením emisí",
-      "výhradně pohledem na barvu fasády",
-      "pouze odhadem spotřeby vody",
-      "výhradně měřením venkovní teploty"
+      "Jednorázové a kontinuální měření.",
+      "Pouze kontinuální měření.",
+      "Pouze jednorázové měření při spuštění zdroje.",
+      "Měření výhradně podle barvy kouře."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 6 odst. 2 až 4 zákona č. 201/2012 Sb. – Zákon č. 201/2012 Sb."
   },
   "G32": {
+    "q": "Co je stacionární zdroj podle § 2 písm. e) zákona o ochraně ovzduší?",
     "options": [
-      "Vyjmenované stacionární zdroje a další stacionární zdroje podle zákonné definice.",
-      "Pouze osobní automobily.",
-      "Pouze pohybující se nákladní vozidla.",
-      "Pouze zdroje bez emisí."
+      "Ucelená, technicky dále nedělitelná stacionární jednotka nebo činnost, které znečišťují nebo mohou znečišťovat ovzduší.",
+      "Výhradně zdroj uvedený v příloze č. 2.",
+      "Každá budova bez ohledu na to, zda může znečišťovat ovzduší.",
+      "Každá pohyblivá jednotka vybavená vlastním spalovacím motorem."
     ],
     "kind": "curated",
-    "q": "Které zdroje patří mezi stacionární zdroje znečišťování podle studijního podkladu?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 písm. e) a příloha č. 2 zákona č. 201/2012 Sb. – Zákon č. 201/2012 Sb."
   },
   "G33": {
+    "q": "Který orgán podle § 11 odst. 2 vydává závazné stanovisko k povolení záměru s vyjmenovaným stacionárním zdrojem a povolení provozu zdroje?",
     "options": [
-      "příslušný krajský úřad",
-      "katastrální úřad",
-      "Ministerstvo financí",
-      "živnostenský úřad"
-    ],
-    "kind": "curated"
-  },
-  "G34": {
-    "options": [
-      "některé skládky, kompostárny, čistírny odpadních vod a další",
-      "výhradně všechna zařízení bez ohledu na typ",
-      "pouze osobní automobily",
-      "žádný stacionární zdroj"
-    ],
-    "kind": "curated"
-  },
-  "G35": {
-    "options": [
-      "osoba, která skutečně zajišťuje provoz zařízení obsahující fluorované skleníkové plyny, pokud není známa, vlastník tohoto zařízení",
-      "vždy výrobce zařízení bez ohledu na provoz",
-      "vždy servisní technik, i když provoz nezajišťuje",
-      "výhradně dodavatel elektřiny"
-    ],
-    "kind": "curated"
-  },
-  "G36": {
-    "options": [
-      "majetkové hodnoty odpovídající právu provozovatele zařízení nebo provozovatele letadla vypustit do ovzduší ekvivalent tuny kysličníku uhličitého",
-      "doklady opravňující k neomezenému vypouštění bez množstevního vymezení",
-      "pouze evidenční čísla provozovatelů bez majetkové hodnoty",
-      "poukazy na spotřebu jedné tuny vody"
-    ],
-    "kind": "curated"
-  },
-  "G37": {
-    "options": [
-      "je povolení obsahující podmínky provozu vybraného zařízení a s ním přímo spojených činností, které nahrazuje povolení vydávaná podle speciálních právních předpisů",
-      "je výhradně povolením převodu vlastnického práva",
-      "je pouze stavebním povolením bez podmínek provozu",
-      "je nezávazným doporučením bez povolovacího účinku"
-    ],
-    "kind": "curated"
-  },
-  "G38": {
-    "options": [
-      "činnosti a jejich rozsah vyjmenován v Příloze č. 1 zákona č. 76/2002 Sb.",
-      "všechny činnosti bez ohledu na druh a kapacitu",
-      "výhradně drobné opravy bytů",
-      "pouze činnosti vymezené zákonem o katastru nemovitostí"
-    ],
-    "kind": "curated"
-  },
-  "G39": {
-    "options": [
-      "veřejně přístupný informační systém veřejné správy o únicích a přenosech znečišťujících látek, jehož správcem je Ministerstvo životního prostředí",
-      "neveřejná evidence stavebních povolení",
-      "soukromý seznam kupních cen nemovitostí",
-      "registr vedený pouze pro evidenci účetních dokladů"
-    ],
-    "kind": "curated"
-  },
-  "G40": {
-    "options": [
-      "Instalace systému detekce úniku a jeho kontrola nejméně jednou ročně.",
-      "Provoz bez systému detekce úniku.",
-      "Pouze jednorázová kontrola při instalaci.",
-      "Kontrola systému jednou za deset let."
+      "Krajský úřad.",
+      "Obecní úřad v samostatné působnosti.",
+      "Katastrální úřad.",
+      "Česká inspekce životního prostředí."
     ],
     "kind": "curated",
-    "q": "Jaká podmínka platí pro zařízení obsahující nejméně 300 kg regulovaných látek podle § 4 odst. 1 zákona č. 73/2012 Sb. (nikoli obecně pro všechny F-plyny)?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 11 odst. 2 písm. b) a c) zákona č. 201/2012 Sb. – Zákon č. 201/2012 Sb."
+  },
+  "G34": {
+    "q": "U jakých stacionárních zdrojů se posuzují minimální vzdálenosti podle § 12a zákona o ochraně ovzduší?",
+    "options": [
+      "U zdrojů z přílohy č. 2a, které znečišťují nebo mohou znečišťovat prachem či látkami obtěžujícími zápachem a pro něž vzdálenost stanoví prováděcí předpis.",
+      "U všech zdrojů z přílohy č. 2 bez ohledu na jejich činnost.",
+      "Výhradně u mobilních zdrojů.",
+      "U všech malých čistíren odpadních vod bez ohledu na přílohu č. 2a."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 12a a příloha č. 2a zákona č. 201/2012 Sb. – Zákon č. 201/2012 Sb."
+  },
+  "G35": {
+    "q": "Koho český zákon č. 73/2012 Sb. považuje za provozovatele zařízení s fluorovanými skleníkovými plyny?",
+    "options": [
+      "Osobu, která skutečně zajišťuje technický provoz; pokud není známá nebo neexistuje, vlastníka zařízení.",
+      "Vždy prodejce zařízení.",
+      "Vždy vlastníka budovy, i když technický provoz zajišťuje jiná známá osoba.",
+      "Každého servisního technika již při jednorázové kontrole."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 písm. a) zákona č. 73/2012 Sb. – Zákon č. 73/2012 Sb."
+  },
+  "G36": {
+    "q": "Jakému množství skleníkových plynů odpovídá jedna emisní povolenka?",
+    "options": [
+      "Ekvivalentu jedné tuny oxidu uhličitého.",
+      "Ekvivalentu jednoho kilogramu oxidu uhličitého.",
+      "Přesně jedné tuně metanu bez přepočtu.",
+      "Ekvivalentu jedné tuny všech látek znečišťujících ovzduší."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 písm. o) zákona č. 383/2012 Sb. – Zákon č. 383/2012 Sb."
+  },
+  "G37": {
+    "q": "Co je podle zákona o integrované prevenci integrované povolení?",
+    "options": [
+      "Rozhodnutí o podmínkách provozu zařízení, které nahrazuje vybrané akty, pokud to zvláštní předpisy umožňují.",
+      "Veřejný registr naměřených úniků znečišťujících látek.",
+      "Povolenka k vypuštění jedné tuny CO₂ ekvivalentu.",
+      "Rozhodnutí, které vždy nahrazuje každé povolení související se stavbou."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 písm. g) a § 13 zákona č. 76/2002 Sb. – Zákon č. 76/2002 Sb."
+  },
+  "G38": {
+    "q": "Kde zákon o integrované prevenci vymezuje kategorie činností pro povinné integrované povolení a jejich prahy, jsou-li stanoveny?",
+    "options": [
+      "V příloze č. 1 zákona č. 76/2002 Sb.",
+      "V příloze č. 2 zákona o ochraně ovzduší.",
+      "V Katalogu odpadů.",
+      "V seznamu provozoven v integrovaném registru znečišťování."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 písm. a), § 16 odst. 1 písm. a) a příloha č. 1 zákona č. 76/2002 Sb. – Zákon č. 76/2002 Sb."
+  },
+  "G39": {
+    "q": "Co je integrovaný registr znečišťování životního prostředí (IRZ)?",
+    "options": [
+      "Veřejný informační systém o únicích a přenosech znečišťujících látek a ohlašovaných přenosech odpadů, který spravuje MŽP.",
+      "Evidence integrovaných povolení bez údajů o znečišťování.",
+      "Neveřejný registr emisních povolenek vedený stavebními úřady.",
+      "Seznam imisních limitů pro jednotlivé kraje."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 a 3 zákona č. 25/2008 Sb. – Zákon č. 25/2008 Sb."
+  },
+  "G40": {
+    "q": "Co vyžaduje § 4 odst. 1 u zařízení s nejméně 300 kg regulovaných látek poškozujících ozonovou vrstvu?",
+    "options": [
+      "Instalovaný systém detekce úniku a jeho kontrolu alespoň jednou za 12 měsíců.",
+      "Kontrolu detekce jednou za pět let.",
+      "Pouze označení zařízení bez detekce úniku.",
+      "Detekci až při překročení 300 kg, takže přesně 300 kg podmínku nespouští."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 4 odst. 1 zákona č. 73/2012 Sb. – Zákon č. 73/2012 Sb."
   },
   "H1": {
     "options": [
