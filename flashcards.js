@@ -112,14 +112,6 @@ const flashcardOverrides = {
     "Odpovídá zhotovitel stavby za vady způsobené jeho subdodavateli?",
     "Ano, podle studijního klíče odpovídá i za vady způsobené subdodavateli."
   ],
-  "H3": [
-    "Je česká technická norma obecně závazná?",
-    "Ne, ČSN není obecně závazná."
-  ],
-  "H8": [
-    "Kdo zaručuje tvorbu, vydávání a distribuci ČSN a jejich změny či zrušení?",
-    "Stát."
-  ],
   "L17": [
     "Je stavba dálnice, silnice nebo místní komunikace součástí pozemku?",
     "Ne, stavba těchto komunikací není součástí pozemku."
@@ -366,38 +358,6 @@ const flashcardOverrides = {
   ],
   "D43": [
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
-    null
-  ],
-  "H1": [
-    "Jaký vztah musí mít platné ČSN k právním předpisům?",
-    "Platné ČSN musí být v souladu s právními předpisy."
-  ],
-  "H2": [
-    "Co je česká technická norma?",
-    null
-  ],
-  "H4": [
-    "Co je určená česká technická norma?",
-    null
-  ],
-  "H5": [
-    "Co je harmonizovaná česká technická norma?",
-    null
-  ],
-  "H6": [
-    "Co tvoří soustavu ČSN?",
-    null
-  ],
-  "H7": [
-    "Co znamená sponzorovaný přístup k ČSN a technickým dokumentům?",
-    null
-  ],
-  "H9": [
-    "Kdo je národním normalizačním orgánem?",
-    null
-  ],
-  "H10": [
-    "Co je Česká agentura pro standardizaci?",
     null
   ],
   "H11": [

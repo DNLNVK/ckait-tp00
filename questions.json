@@ -2332,23 +2332,23 @@
   },
   {
     "id": "H8",
-    "q": "Tvorbu, vydávání a distribuci českých technických norem, jejich změny a zrušení zaručuje",
+    "q": "Tvorbu, vydávání a distribuci českých technických norem a datového standardu stavby podle zákona č. 330/2025 Sb., jejich změny a zrušení zaručuje",
     "a": "stát",
     "src": "§ 5 odst. 1 zákona č. 22/1997 Sb.",
     "topic": "H"
   },
   {
     "id": "H9",
-    "q": "Národním normalizačním orgánem, který zabezpečuje tvorbu, vydávání a distribuci českých technických norem, jejich změny a zrušení je",
-    "a": "Úřad pro technickou normalizaci, metrologii a státní zkušebnictví",
-    "src": "§ 5 odst. 1 zákona č. 22/1997 Sb.",
+    "q": "Úkoly národního normalizačního orgánu pro tvorbu, vydávání, distribuci českých technických norem prostřednictvím sponzorovaného přístupu a tvorbu, správu, rozvoj a zveřejnění datového standardu stavby podle zákona č. 330/2025 Sb. zajišťuje",
+    "a": "Česká agentura pro standardizaci",
+    "src": "§ 5 odst. 2 zákona č. 22/1997 Sb.",
     "topic": "H"
   },
   {
     "id": "H10",
     "q": "Česká agentura pro standardizaci je",
-    "a": "příspěvková organizace podřízená Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví, která zajišťuje tvorbu, vydávání a distribuci českých technických norem",
-    "src": "§ 5 odst. 2 zákona č. 22/1997 Sb.",
+    "a": "státní příspěvková organizace podřízená Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví",
+    "src": "§ 5 odst. 3 zákona č. 22/1997 Sb.",
     "topic": "H"
   },
   {

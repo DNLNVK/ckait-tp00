@@ -8312,17 +8312,18 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "H",
-    "source": "ČKAIT V4, 30. 7. 2026; 22/1997 Sb.; 163/2002 Sb.; nařízení EU 305/2011 a 2024/3110 (čl. 94–96). https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces Výklad vychází ze zkušebního podkladu; u konkrétního záměru ověř aktuální předpis.",
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026; zákon č. 22/1997 Sb. ve znění od 1. 10. 2025, ověřeno k 10. 12. 2026.",
     "blocks": [
       {
         "title": "Jak fungují ČSN",
         "intro": "Norma není zákon, ale může představovat zásadní měřítko odborného řešení.",
         "paragraphs": [
-          "ČSN je dokument schválený ÚNMZ, označený ČSN a oznámený ve Věstníku. Soustavu tvoří původní normy a převzaté evropské či mezinárodní normy. Normy nesmějí odporovat právním předpisům a nejsou obecně závazné.",
-          "Závaznost konkrétního požadavku může vyplývat z právního odkazu, smlouvy nebo jiného právního titulu. Určená norma je oznámena k příslušnému technickému předpisu, harmonizovaná ČSN plně přejímá harmonizovanou evropskou normu. Splnění příslušné normy může v daném režimu zakládat předpoklad shody, nikoli automaticky splnění všech požadavků.",
-          "Sponzorovaný přístup umožňuje bezplatně číst vymezené normy závazné pro účely zvláštního předpisu. Neznamená bezplatný přístup k celé soustavě ČSN."
+          "ČSN je dokument pro opakované či stálé používání, který schvaluje ÚNMZ a jehož vydání oznamuje ve svém Věstníku. Pod označením ČSN najdeš původní české normy i normy převzaté z evropské nebo mezinárodní soustavy. Převzatá norma může být v překladu i v původním jazyce nebo schválená k přímému používání.",
+          "ČSN musí být v souladu s právními předpisy a sama není obecně závazná. U konkrétní stavby přesto může být nutné řídit se jejími požadavky, například pokud to ukládá právní předpis nebo pokud jsou sjednány ve smlouvě.",
+          "Harmonizovaná ČSN plně přejímá požadavky příslušné harmonizované evropské normy. U určené normy ÚNMZ ve Věstníku oznámí, ke kterému technickému předpisu se vztahuje. Splnění normy se podle § 4a odst. 3 uzná za splnění těch požadavků předpisu, které norma pokrývá, v rozsahu a za podmínek uvedených v předpisu.",
+          "U norem a dalších technických dokumentů závazných pro účely uvedené ve zvláštním právním předpisu zákon upravuje sponzorovaný přístup. Koncový uživatel se registruje a získá k vymezeným dokumentům bezplatný přístup na dálku."
         ],
-        "example": "Smlouva požaduje provedení dle určité ČSN. Zhotovitel nemůže smluvní požadavek ignorovat s poukazem na obecnou nezávaznost norem; samostatně se posuzují i zákonné požadavky.",
+        "example": "Smlouva požaduje provedení díla podle určité ČSN. Při kontrole se ověří přesné označení, vydání a rozsah smluvního odkazu. Zákonná obecná nezávaznost ČSN neruší sjednaný požadavek.",
         "key": "ČSN není obecně závazná; konkrétní závaznost nebo předpoklad shody závisí na právním či smluvním režimu.",
         "ids": [
           "H1",
@@ -8343,168 +8344,173 @@ const lectureData = [
           "correct": 0,
           "why": "Obecná závaznost a smluvní závazek jsou odlišné."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 22/1997 Sb., § 4, § 4a, § 6 písm. b) a § 6c; Česká agentura pro standardizaci, FAQ k závaznosti ČSN (https://agenturacas.gov.cz/standardizace/faq/)."
+        ]
       },
       {
         "title": "ÚNMZ, stát a Česká agentura pro standardizaci",
-        "intro": "Normalizační instituce mají různé úkoly. Rozlišuj garanta, národní orgán a organizaci zajišťující vydávání.",
+        "intro": "Je třeba rozlišit státní záruku, praktické zajišťování úkolů a postavení zřizovatele.",
         "paragraphs": [
-          "Tvorbu, vydávání a distribuci ČSN a jejich změny či rušení zaručuje stát. Národním normalizačním orgánem podle podkladu je Úřad pro technickou normalizaci, metrologii a státní zkušebnictví (ÚNMZ).",
-          "Česká agentura pro standardizaci je příspěvková organizace podřízená ÚNMZ, která zajišťuje tvorbu, vydávání a distribuci norem. Není profesní komorou a neuděluje autorizaci stavbyvedoucím.",
-          "Při ověřování normy sleduj platnost, vydání, změny a případné nahrazení. Číslo normy bez informace o vydání nemusí spolehlivě určit požadavek."
+          "Stát v zákonném rozsahu zaručuje tvorbu, vydávání, distribuci, změny a zrušení ČSN a datového standardu stavby (§ 5 odst. 1).",
+          "Česká agentura pro standardizaci zajišťuje úkoly národního normalizačního orgánu a tvorbu, vydávání a distribuci ČSN. Zajišťuje také tvorbu, správu, rozvoj a zveřejnění datového standardu stavby (§ 5 odst. 2).",
+          "ÚNMZ vůči Agentuře vykonává působnost zřizovatele (§ 5 odst. 3). Podle § 4 odst. 1 schvaluje ČSN a ve svém Věstníku oznamuje jejich vydání."
         ],
-        "example": "Projekt odkazuje na starší vydání normy. Při revizi se ověří, které vydání je rozhodné podle smlouvy, předpisu a povolovacího režimu, nikoli jen nejnovější číslo v katalogu.",
-        "key": "Stát zaručuje, ÚNMZ je národní orgán, ČAS zajišťuje normalizační činnost.",
+        "example": "Při hledání, kdo zajišťuje distribuci ČSN, vede § 5 odst. 2 k České agentuře pro standardizaci. Oznámení vydání normy se naopak hledá ve Věstníku ÚNMZ.",
+        "key": "Stát zaručuje, Agentura zajišťuje úkoly a ÚNMZ je zřizovatelem Agentury.",
         "ids": [
           "H8",
           "H9",
           "H10"
         ],
         "check": {
-          "q": "Která organizace zajišťuje vydávání ČSN jako příspěvková organizace podřízená ÚNMZ?",
+          "q": "Kdo podle § 5 odst. 2 zajišťuje úkoly národního normalizačního orgánu?",
           "a": [
             "Česká agentura pro standardizaci.",
             "ČKAIT.",
-            "Katastrální úřad."
+            "ÚNMZ vykonávající tyto úkoly přímo místo Agentury."
           ],
           "correct": 0,
-          "why": "§ 5 zákona č. 22/1997 Sb."
+          "why": "Činnosti zajišťuje Agentura. ÚNMZ vůči ní vykonává působnost zřizovatele."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 22/1997 Sb., § 4 odst. 1 a § 5 odst. 1 až 3; novela č. 330/2025 Sb."
+        ]
       }
     ],
     "exam": [
       {
         "id": "H1",
-        "q": "Platné české technické normy…",
+        "q": "Jaký vztah musí mít české technické normy k právním předpisům?",
         "a": [
-          "musí být v souladu s právními předpisy",
-          "mohou libovolně odporovat zákonům",
-          "nahrazují veškeré právní předpisy",
-          "jsou nadřazené zákonům"
+          "Musí s nimi být v souladu.",
+          "Mohou je měnit, pokud byly vydány později.",
+          "Jsou jim nadřazené v technických otázkách.",
+          "Rozpor s právním předpisem se řeší přednostním použitím normy."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: ČSN není obecně závazná; konkrétní závaznost nebo předpoklad shody závisí na právním či smluvním režimu. Právní opora: § 6 písm. b) zákona č. 22/1997 Sb.."
+        "why": "Při tvorbě a vydávání ČSN se zajišťuje jejich vzájemný soulad i soulad s právními předpisy."
       },
       {
         "id": "H2",
-        "q": "Česká technická norma…",
+        "q": "Které znaky má česká technická norma podle § 4 odst. 1?",
         "a": [
-          "je dokument schválený Úřadem pro technickou normalizaci, metrologii a státní zkušebnictví (ÚNMZ), označený ČSN a oznámený ve Věstníku ÚNMZ",
-          "každý technický katalog výrobce",
-          "každá evropská norma bez převzetí či oznámení",
-          "libovolný návod k použití"
+          "Je určena k opakovanému nebo stálému použití, schvaluje ji ÚNMZ, má označení ČSN a její vydání je oznámeno ve Věstníku ÚNMZ.",
+          "Je to každá technická příručka, kterou vydavatel označí jako ČSN.",
+          "Je to každý dokument schválený profesní komorou a uložený ve veřejném seznamu.",
+          "Je to právní předpis, který vydává Česká agentura pro standardizaci ve Sbírce zákonů."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: ČSN není obecně závazná; konkrétní závaznost nebo předpoklad shody závisí na právním či smluvním režimu. Právní opora: § 4 odst. 1 zákona č. 22/1997 Sb.."
+        "why": "Zákon rozlišuje schválení ÚNMZ, označení ČSN a oznámení vydání ve Věstníku ÚNMZ."
       },
       {
         "id": "H3",
-        "q": "Česká technická norma…",
+        "q": "Je česká technická norma sama o sobě obecně závazná?",
         "a": [
-          "není obecně závazná",
-          "je vždy obecně závazná jako zákon",
-          "má právní sílu ústavního zákona",
-          "je vždy závazná pro všechny bez ohledu na právní vztah"
+          "Ne; povinnost dodržet její konkrétní požadavky může vyplývat například z předpisu nebo smlouvy.",
+          "Ano; každá ČSN má automaticky stejnou závaznost jako zákon.",
+          "Ano, pokud je norma dohledatelná ve Věstníku ÚNMZ.",
+          "Ne; požadavky ČSN proto nemohou být součástí smluvního závazku."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: ČSN není obecně závazná; konkrétní závaznost nebo předpoklad shody závisí na právním či smluvním režimu. Právní opora: § 4 odst. 1 zákona č. 22/1997 Sb.."
+        "why": "Obecná nezávaznost ČSN neodstraňuje povinnost, která v konkrétním případě vyplývá z jiného právního titulu."
       },
       {
         "id": "H4",
-        "q": "Určená česká technická norma je norma…",
+        "q": "Jak se podle § 4a určená norma přiřazuje k technickému předpisu?",
         "a": [
-          "oznámená ve Věstníku Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví (ÚNMZ) k příslušnému nařízení vlády",
-          "vydaná pouze výrobcem konkrétního výrobku",
-          "zveřejněná výhradně na webu stavební firmy",
-          "určená výhradně dohodou mezi zhotovitelem a investorem"
+          "ÚNMZ ji oznámí ve svém Věstníku a v oznámení uvede příslušný technický předpis.",
+          "Za určenou se automaticky považuje každá ČSN uvedená ve stavební smlouvě.",
+          "Určenou normu vybírá sám výrobce a oznamuje ji jen ve svém katalogu.",
+          "Určenou normu schvaluje výhradně stavební úřad pro jednu stavbu."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: ČSN není obecně závazná; konkrétní závaznost nebo předpoklad shody závisí na právním či smluvním režimu. Právní opora: § 4a odst. 1 a 2 zákona č. 22/1997 Sb.."
+        "why": "Určená norma může rozpracovávat požadavky nařízení vlády i jiného příslušného technického předpisu. § 4a umožňuje určit i jiné normy či technické dokumenty."
       },
       {
         "id": "H5",
-        "q": "Harmonizovaná česká technická norma je norma,…",
+        "q": "Kdy se podle § 4a odst. 1 stává česká technická norma harmonizovanou ČSN?",
         "a": [
-          "která plně přejímá požadavky harmonizované evropské normy",
-          "která přejímá pouze náhodnou část evropské normy",
-          "která je vydaná výhradně výrobcem",
-          "která nemá žádnou vazbu na harmonizované evropské normy"
+          "Když plně přejímá požadavky harmonizované evropské normy ve smyslu tohoto ustanovení.",
+          "Když obsahuje alespoň jeden odkaz na libovolnou evropskou normu.",
+          "Když ji výrobce uvede v návodu k použití.",
+          "Když je její text přeložen do dvou úředních jazyků EU."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: ČSN není obecně závazná; konkrétní závaznost nebo předpoklad shody závisí na právním či smluvním režimu. Právní opora: § 4a odst. 1 zákona č. 22/1997 Sb.."
+        "why": "Rozhoduje úplné převzetí požadavků příslušné harmonizované normy; samotný překlad jiné normy nestačí."
       },
       {
         "id": "H6",
-        "q": "Soustavu českých technických norem tvoří…",
+        "q": "Co tvoří soustavu českých technických norem?",
         "a": [
-          "původní české technické normy, evropské či mezinárodní normy přejaté překladem nebo přejaté v původním jazyce nebo přejaté schválením k přímému používání",
-          "pouze původní české normy",
-          "výhradně normy vydané ve Spojených státech",
-          "všechny zahraniční normy bez jakéhokoli převzetí"
+          "Původní ČSN a převzaté evropské nebo mezinárodní normy, převzaté překladem, v původním jazyce či schválením k přímému používání.",
+          "Výhradně původní ČSN vytvořené v češtině.",
+          "Pouze evropské normy přeložené do češtiny.",
+          "Každá zahraniční norma bez převzetí do soustavy ČSN."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: ČSN není obecně závazná; konkrétní závaznost nebo předpoklad shody závisí na právním či smluvním režimu. Právní opora: § 4 odst. 2 zákona č. 22/1997 Sb.."
+        "why": "Česká soustava zahrnuje původní i převzaté normy; překlad je pouze jeden ze způsobů převzetí."
       },
       {
         "id": "H7",
-        "q": "Sponzorovaný přístup k českým technickým normám (ČSN) a jiným technickým dokumentům…",
+        "q": "Co uživateli umožňuje sponzorovaný přístup k ČSN a jiným technickým dokumentům?",
         "a": [
-          "je bezplatný přístup k ČSN nebo jiným technickým dokumentům, které jsou závazné pro účely uvedené ve zvláštním právním předpisu",
-          "je vždy placeným přístupem bez ohledu na právní závaznost",
-          "je bezplatným přístupem ke všem světovým normám",
-          "je výhradně soukromou licencí pro výrobce"
+          "Bezplatný vzdálený přístup po registraci k dokumentům závazným pro účely uvedené ve zvláštním právním předpisu.",
+          "Bezplatné veřejné šíření úplných znění všech ČSN.",
+          "Bezplatný přístup ke každé ČSN jen proto, že na ni odkazuje smlouva.",
+          "Přístup výhradně zaměstnancům úřadů bez možnosti registrace ostatních uživatelů."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: ČSN není obecně závazná; konkrétní závaznost nebo předpoklad shody závisí na právním či smluvním režimu. Právní opora: § 6c odst. 1 zákona č. 22/1997 Sb.."
+        "why": "Jde o přístup koncového uživatele k vymezeným dokumentům, nikoli o zpřístupnění celé soustavy ČSN."
       },
       {
         "id": "H8",
-        "q": "Tvorbu, vydávání a distribuci českých technických norem, jejich změny a zrušení zaručuje…",
+        "q": "Kdo zaručuje tvorbu, vydávání a distribuci ČSN a datového standardu stavby, jejich změny a zrušení v zákonném rozsahu?",
         "a": [
-          "stát",
-          "výhradně jednotlivý stavební podnikatel",
-          "výhradně ČKAIT",
-          "výhradně obecní stavební úřad"
+          "Stát.",
+          "Profesní komory.",
+          "Kraje v samostatné působnosti.",
+          "Výrobci stavebních výrobků."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Stát zaručuje, ÚNMZ je národní orgán, ČAS zajišťuje normalizační činnost. Právní opora: § 5 odst. 1 zákona č. 22/1997 Sb.."
+        "why": "Stát je garantem. Konkrétní činnosti zajišťuje podle § 5 odst. 2 Česká agentura pro standardizaci."
       },
       {
         "id": "H9",
-        "q": "Národním normalizačním orgánem, který zabezpečuje tvorbu, vydávání a distribuci českých technických norem, jejich změny a zrušení je…",
+        "q": "Kdo zajišťuje úkoly národního normalizačního orgánu, tvorbu a distribuci ČSN a správu datového standardu stavby?",
         "a": [
-          "Úřad pro technickou normalizaci, metrologii a státní zkušebnictví",
-          "Česká obchodní inspekce",
-          "Český statistický úřad",
-          "Ministerstvo financí"
+          "Česká agentura pro standardizaci.",
+          "ÚNMZ vykonávající tyto úkoly přímo místo Agentury.",
+          "Česká komora autorizovaných inženýrů a techniků.",
+          "Krajské stavební úřady."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Stát zaručuje, ÚNMZ je národní orgán, ČAS zajišťuje normalizační činnost. Právní opora: § 5 odst. 1 zákona č. 22/1997 Sb.."
+        "why": "§ 5 odst. 2 svěřuje tyto činnosti Agentuře. ÚNMZ je jejím zřizovatelem, což je odlišná role."
       },
       {
         "id": "H10",
-        "q": "Česká agentura pro standardizaci je…",
+        "q": "Jaké je právní postavení České agentury pro standardizaci vůči ÚNMZ?",
         "a": [
-          "příspěvková organizace podřízená Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví, která zajišťuje tvorbu, vydávání a distribuci českých technických norem",
-          "soukromý výrobce stavebních materiálů",
-          "orgán vydávající stavební povolení",
-          "profesní komora autorizující stavbyvedoucí"
+          "Je státní příspěvkovou organizací a ÚNMZ vůči ní vykonává působnost zřizovatele.",
+          "Je ústředním správním úřadem nadřízeným ÚNMZ.",
+          "Je profesní komorou s povinným členstvím výrobců.",
+          "Je soukromou společností bez zřizovatelské působnosti ÚNMZ."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Stát zaručuje, ÚNMZ je národní orgán, ČAS zajišťuje normalizační činnost. Právní opora: § 5 odst. 2 zákona č. 22/1997 Sb.."
+        "why": "Agentura je státní příspěvková organizace se sídlem v Praze. Zákon určuje ÚNMZ jako orgán vykonávající působnost zřizovatele."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "H2",

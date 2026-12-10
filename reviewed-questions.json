@@ -4083,94 +4083,124 @@
     "src": "§ 4 odst. 1 zákona č. 73/2012 Sb. – Zákon č. 73/2012 Sb."
   },
   "H1": {
+    "q": "Jaký vztah musí mít české technické normy k právním předpisům?",
     "options": [
-      "musí být v souladu s právními předpisy",
-      "mohou libovolně odporovat zákonům",
-      "nahrazují veškeré právní předpisy",
-      "jsou nadřazené zákonům"
+      "Musí s nimi být v souladu.",
+      "Mohou je měnit, pokud byly vydány později.",
+      "Jsou jim nadřazené v technických otázkách.",
+      "Rozpor s právním předpisem se řeší přednostním použitím normy."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 6 písm. b) zákona č. 22/1997 Sb. – Zákon č. 22/1997 Sb."
   },
   "H2": {
+    "q": "Které znaky má česká technická norma podle § 4 odst. 1?",
     "options": [
-      "je dokument schválený Úřadem pro technickou normalizaci, metrologii a státní zkušebnictví (ÚNMZ), označený ČSN a oznámený ve Věstníku ÚNMZ",
-      "každý technický katalog výrobce",
-      "každá evropská norma bez převzetí či oznámení",
-      "libovolný návod k použití"
+      "Je určena k opakovanému nebo stálému použití, schvaluje ji ÚNMZ, má označení ČSN a její vydání je oznámeno ve Věstníku ÚNMZ.",
+      "Je to každá technická příručka, kterou vydavatel označí jako ČSN.",
+      "Je to každý dokument schválený profesní komorou a uložený ve veřejném seznamu.",
+      "Je to právní předpis, který vydává Česká agentura pro standardizaci ve Sbírce zákonů."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 4 odst. 1 zákona č. 22/1997 Sb. – Zákon č. 22/1997 Sb."
   },
   "H3": {
+    "q": "Je česká technická norma sama o sobě obecně závazná?",
     "options": [
-      "není obecně závazná",
-      "je vždy obecně závazná jako zákon",
-      "má právní sílu ústavního zákona",
-      "je vždy závazná pro všechny bez ohledu na právní vztah"
+      "Ne; povinnost dodržet její konkrétní požadavky může vyplývat například z předpisu nebo smlouvy.",
+      "Ano; každá ČSN má automaticky stejnou závaznost jako zákon.",
+      "Ano, pokud je norma dohledatelná ve Věstníku ÚNMZ.",
+      "Ne; požadavky ČSN proto nemohou být součástí smluvního závazku."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 4 odst. 1 zákona č. 22/1997 Sb. – Zákon č. 22/1997 Sb."
   },
   "H4": {
+    "q": "Jak se podle § 4a určená norma přiřazuje k technickému předpisu?",
     "options": [
-      "oznámená ve Věstníku Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví (ÚNMZ) k příslušnému nařízení vlády",
-      "vydaná pouze výrobcem konkrétního výrobku",
-      "zveřejněná výhradně na webu stavební firmy",
-      "určená výhradně dohodou mezi zhotovitelem a investorem"
+      "ÚNMZ ji oznámí ve svém Věstníku a v oznámení uvede příslušný technický předpis.",
+      "Za určenou se automaticky považuje každá ČSN uvedená ve stavební smlouvě.",
+      "Určenou normu vybírá sám výrobce a oznamuje ji jen ve svém katalogu.",
+      "Určenou normu schvaluje výhradně stavební úřad pro jednu stavbu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 4a odst. 1 a 2 zákona č. 22/1997 Sb. – Zákon č. 22/1997 Sb."
   },
   "H5": {
+    "q": "Kdy se podle § 4a odst. 1 stává česká technická norma harmonizovanou ČSN?",
     "options": [
-      "která plně přejímá požadavky harmonizované evropské normy",
-      "která přejímá pouze náhodnou část evropské normy",
-      "která je vydaná výhradně výrobcem",
-      "která nemá žádnou vazbu na harmonizované evropské normy"
+      "Když plně přejímá požadavky harmonizované evropské normy ve smyslu tohoto ustanovení.",
+      "Když obsahuje alespoň jeden odkaz na libovolnou evropskou normu.",
+      "Když ji výrobce uvede v návodu k použití.",
+      "Když je její text přeložen do dvou úředních jazyků EU."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 4a odst. 1 zákona č. 22/1997 Sb. – Zákon č. 22/1997 Sb."
   },
   "H6": {
+    "q": "Co tvoří soustavu českých technických norem?",
     "options": [
-      "původní české technické normy, evropské či mezinárodní normy přejaté překladem nebo přejaté v původním jazyce nebo přejaté schválením k přímému používání",
-      "pouze původní české normy",
-      "výhradně normy vydané ve Spojených státech",
-      "všechny zahraniční normy bez jakéhokoli převzetí"
+      "Původní ČSN a převzaté evropské nebo mezinárodní normy, převzaté překladem, v původním jazyce či schválením k přímému používání.",
+      "Výhradně původní ČSN vytvořené v češtině.",
+      "Pouze evropské normy přeložené do češtiny.",
+      "Každá zahraniční norma bez převzetí do soustavy ČSN."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 4 odst. 2 zákona č. 22/1997 Sb. – Zákon č. 22/1997 Sb."
   },
   "H7": {
+    "q": "Co uživateli umožňuje sponzorovaný přístup k ČSN a jiným technickým dokumentům?",
     "options": [
-      "je bezplatný přístup k ČSN nebo jiným technickým dokumentům, které jsou závazné pro účely uvedené ve zvláštním právním předpisu",
-      "je vždy placeným přístupem bez ohledu na právní závaznost",
-      "je bezplatným přístupem ke všem světovým normám",
-      "je výhradně soukromou licencí pro výrobce"
+      "Bezplatný vzdálený přístup po registraci k dokumentům závazným pro účely uvedené ve zvláštním právním předpisu.",
+      "Bezplatné veřejné šíření úplných znění všech ČSN.",
+      "Bezplatný přístup ke každé ČSN jen proto, že na ni odkazuje smlouva.",
+      "Přístup výhradně zaměstnancům úřadů bez možnosti registrace ostatních uživatelů."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 6c odst. 1 a 2 zákona č. 22/1997 Sb. – Zákon č. 22/1997 Sb."
   },
   "H8": {
+    "q": "Kdo zaručuje tvorbu, vydávání a distribuci ČSN a datového standardu stavby, jejich změny a zrušení v zákonném rozsahu?",
     "options": [
-      "stát",
-      "výhradně jednotlivý stavební podnikatel",
-      "výhradně ČKAIT",
-      "výhradně obecní stavební úřad"
+      "Stát.",
+      "Profesní komory.",
+      "Kraje v samostatné působnosti.",
+      "Výrobci stavebních výrobků."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 5 odst. 1 zákona č. 22/1997 Sb. – Zákon č. 22/1997 Sb."
   },
   "H9": {
+    "q": "Kdo zajišťuje úkoly národního normalizačního orgánu, tvorbu a distribuci ČSN a správu datového standardu stavby?",
     "options": [
-      "Úřad pro technickou normalizaci, metrologii a státní zkušebnictví",
-      "Česká obchodní inspekce",
-      "Český statistický úřad",
-      "Ministerstvo financí"
+      "Česká agentura pro standardizaci.",
+      "ÚNMZ vykonávající tyto úkoly přímo místo Agentury.",
+      "Česká komora autorizovaných inženýrů a techniků.",
+      "Krajské stavební úřady."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 5 odst. 2 zákona č. 22/1997 Sb. – Zákon č. 22/1997 Sb."
   },
   "H10": {
+    "q": "Jaké je právní postavení České agentury pro standardizaci vůči ÚNMZ?",
     "options": [
-      "příspěvková organizace podřízená Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví, která zajišťuje tvorbu, vydávání a distribuci českých technických norem",
-      "soukromý výrobce stavebních materiálů",
-      "orgán vydávající stavební povolení",
-      "profesní komora autorizující stavbyvedoucí"
+      "Je státní příspěvkovou organizací a ÚNMZ vůči ní vykonává působnost zřizovatele.",
+      "Je ústředním správním úřadem nadřízeným ÚNMZ.",
+      "Je profesní komorou s povinným členstvím výrobců.",
+      "Je soukromou společností bez zřizovatelské působnosti ÚNMZ."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 5 odst. 3 zákona č. 22/1997 Sb. – Zákon č. 22/1997 Sb."
   },
   "H11": {
     "options": [

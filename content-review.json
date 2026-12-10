@@ -6525,44 +6525,214 @@
       "contentSha256": "fc7c0972b45887c60f8442d691f2dcdaa94364f1dec9b25203e8eb7e28bec90c"
     },
     "H1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 31, H1; § 6 písm. b) zákona č. 22/1997 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Při tvorbě a vydávání ČSN se zajišťuje jejich vzájemný soulad i soulad s právními předpisy. Text předpisu: https://e-sbirka.gov.cz/sb/1997/22?odkazId=211008891"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "§ 6 písm. b) zákona č. 22/1997 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-22",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Při tvorbě a vydávání ČSN se zajišťuje jejich vzájemný soulad i soulad s právními předpisy."
+      },
+      "contentSha256": "fd9507dbf66027481492e10ea24cba5ec0bc17cc0c696c95a13fa5caa4fb0813"
     },
     "H2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 31, H2; § 4 odst. 1 zákona č. 22/1997 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Zákon rozlišuje schválení ÚNMZ, označení ČSN a oznámení vydání ve Věstníku ÚNMZ. Text předpisu: https://e-sbirka.gov.cz/sb/1997/22?odkazId=211008891"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "§ 4 odst. 1 zákona č. 22/1997 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-22",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Zákon rozlišuje schválení ÚNMZ, označení ČSN a oznámení vydání ve Věstníku ÚNMZ."
+      },
+      "contentSha256": "a7fde14e5f5d293bfcfc2158ef3977d3941f43e15e26a5dc44caa29e2162e780"
     },
     "H3": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 31, H3; § 4 odst. 1 zákona č. 22/1997 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Obecná nezávaznost ČSN neodstraňuje povinnost, která v konkrétním případě vyplývá z jiného právního titulu. Text předpisu: https://e-sbirka.gov.cz/sb/1997/22?odkazId=211008891"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "§ 4 odst. 1 zákona č. 22/1997 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-22",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Obecná nezávaznost ČSN neodstraňuje povinnost, která v konkrétním případě vyplývá z jiného právního titulu."
+      },
+      "contentSha256": "561baccc01d44ec4277a8025f9c9b58e744c5099888a3ffdc2608c53e4594e88"
     },
     "H4": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 32, H4; § 4a odst. 1 a 2 zákona č. 22/1997 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Určená norma může rozpracovávat požadavky nařízení vlády i jiného příslušného technického předpisu. § 4a umožňuje určit i jiné normy či technické dokumenty. Text předpisu: https://e-sbirka.gov.cz/sb/1997/22?odkazId=211008891"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "§ 4a odst. 1 a 2 zákona č. 22/1997 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-22",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Určená norma může rozpracovávat požadavky nařízení vlády i jiného příslušného technického předpisu. § 4a umožňuje určit i jiné normy či technické dokumenty."
+      },
+      "contentSha256": "2fab4fe13e79435d423cd1b4ab89a38bb00923c40b7800d5e806f6e5861ff4ae"
     },
     "H5": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 32, H5; § 4a odst. 1 zákona č. 22/1997 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Rozhoduje úplné převzetí požadavků příslušné harmonizované normy; samotný překlad jiné normy nestačí. Text předpisu: https://e-sbirka.gov.cz/sb/1997/22?odkazId=211008891"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "§ 4a odst. 1 zákona č. 22/1997 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-22",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Rozhoduje úplné převzetí požadavků příslušné harmonizované normy; samotný překlad jiné normy nestačí."
+      },
+      "contentSha256": "3028ba2e469b4b2b97529bb720b2637c444e363c4289ae5e41e19bccd9b252bf"
     },
     "H6": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 32, H6; § 4 odst. 2 zákona č. 22/1997 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Česká soustava zahrnuje původní i převzaté normy; překlad je pouze jeden ze způsobů převzetí. Text předpisu: https://e-sbirka.gov.cz/sb/1997/22?odkazId=211008891"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "§ 4 odst. 2 zákona č. 22/1997 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-22",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Česká soustava zahrnuje původní i převzaté normy; překlad je pouze jeden ze způsobů převzetí."
+      },
+      "contentSha256": "4a0971df219f540aac17af48b4f378499988ff461e9fdd8103f0356da34a03ed"
     },
     "H7": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 32, H7; § 6c odst. 1 a 2 zákona č. 22/1997 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Jde o přístup koncového uživatele k vymezeným dokumentům, nikoli o zpřístupnění celé soustavy ČSN. Text předpisu: https://e-sbirka.gov.cz/sb/1997/22?odkazId=211008891"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "§ 6c odst. 1 a 2 zákona č. 22/1997 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-22",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Jde o přístup koncového uživatele k vymezeným dokumentům, nikoli o zpřístupnění celé soustavy ČSN."
+      },
+      "contentSha256": "844013f00bbe2f4d492ea2f308369c08473b96efea52bb6ebf73df9b17abf424"
     },
     "H8": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 32, H8; § 5 odst. 1 zákona č. 22/1997 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Stát je garantem. Konkrétní činnosti zajišťuje podle § 5 odst. 2 Česká agentura pro standardizaci. Text předpisu: https://e-sbirka.gov.cz/sb/1997/22?odkazId=211008891"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "§ 5 odst. 1 zákona č. 22/1997 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-22",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Stát je garantem. Konkrétní činnosti zajišťuje podle § 5 odst. 2 Česká agentura pro standardizaci."
+      },
+      "contentSha256": "dabeb2661f4bb777db739fee884a645b5eaf969a5f36f8b2efa63c47e632d0f5"
     },
     "H9": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 32, H9; § 5 odst. 2 zákona č. 22/1997 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. § 5 odst. 2 svěřuje tyto činnosti Agentuře. ÚNMZ je jejím zřizovatelem, což je odlišná role. Text předpisu: https://e-sbirka.gov.cz/sb/1997/22?odkazId=211008891"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "§ 5 odst. 2 zákona č. 22/1997 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-22",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. § 5 odst. 2 svěřuje tyto činnosti Agentuře. ÚNMZ je jejím zřizovatelem, což je odlišná role."
+      },
+      "contentSha256": "7ddd912d743cf77c0adae986160428cdcba0822207a1c22682a575bb010c7fba"
     },
     "H10": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 32, H10; § 5 odst. 3 zákona č. 22/1997 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Agentura je státní příspěvková organizace se sídlem v Praze. Zákon určuje ÚNMZ jako orgán vykonávající působnost zřizovatele. Text předpisu: https://e-sbirka.gov.cz/sb/1997/22?odkazId=211008891"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "§ 5 odst. 3 zákona č. 22/1997 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-22",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Agentura je státní příspěvková organizace se sídlem v Praze. Zákon určuje ÚNMZ jako orgán vykonávající působnost zřizovatele."
+      },
+      "contentSha256": "abeea21d89ce0768699dd093bd11e6c2c83ec529de86de7b36d7c12edc4be47a"
     },
     "H11": {
       "pass1": null,
@@ -8768,8 +8938,25 @@
       "contentSha256": "81d798d0eb71f0223878441a781ae25a7214a030be6e6dbe1ae1a7ecd3f297f4"
     },
     "H1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "§ 4, § 4a, § 5, § 6 písm. b) a § 6c zákona č. 22/1997 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-22",
+        "version": "Právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Kontrola dvou výukových bloků a deseti otázek s klíči ČKAIT, str. 31–32."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "§ 4, § 4a, § 5, § 6 písm. b) a § 6c zákona č. 22/1997 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-22",
+        "version": "Druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřena obecná nezávaznost, určené a harmonizované normy, sponzorovaný přístup a role státu, ÚNMZ a Agentury."
+      },
+      "contentSha256": "7a9bb23305d4ad16d575fbea989d00d8cea2456f4cea80b787ecf94edf0f3be3"
     },
     "H2": {
       "pass1": null,

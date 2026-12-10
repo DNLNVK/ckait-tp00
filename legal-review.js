@@ -1365,6 +1365,15 @@ const legalReviewNotes = {
     "exam": "za podmínky instalace systému detekce úniku těchto látek a kontroly systému nejméně 1x ročně",
     "law": "Instalovaný systém detekce úniku a jeho kontrolu alespoň jednou za 12 měsíců.",
     "note": "Klíč odpovídá § 4 u regulovaných látek poškozujících ozonovou vrstvu. Pro F-plyny platí samostatný režim."
+  },
+  "H4": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "reference": "§ 4a odst. 1 a 2 zákona č. 22/1997 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/1997-22",
+    "exam": "oznámená ve Věstníku Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví (ÚNMZ) k příslušnému nařízení vlády",
+    "law": "Určená norma může rozpracovávat požadavky nařízení vlády i jiného příslušného technického předpisu. § 4a umožňuje určit i jiné normy či technické dokumenty.",
+    "note": "Nařízení vlády je jen jeden možný technický předpis. § 4a odst. 2 vyžaduje, aby byl v oznámení uveden příslušný technický předpis."
   }
 };
 const legalEdition='2026-11-25';
