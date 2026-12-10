@@ -1198,6 +1198,26 @@ const legalReviewNotes = {
     "exam": "nesmí být ekonomická výhodnost stanovena pouze na základě nejnižší nabídkové ceny",
     "law": "Ne. Pouze nejnižší nabídková cena v tomto případě nesmí být základem ekonomické výhodnosti.",
     "note": "Omezení vychází ze zařazení služby. Splnění kvalifikace ani volba otevřeného řízení je neruší."
+  },
+  "F4": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "effective": "2026-07-01",
+    "reference": "§ 10 odst. 1 a 5 a § 47 odst. 5 zákona č. 455/1991 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/1991/455",
+    "exam": "dnem ohlášení, pokud nemá ohlášení závady a ohlašovatel splňuje podmínky stanovené živnostenským zákonem, dnem nabytí právní moci rozhodnutí o udělení koncese, případně dnem zápisu do obchodního nebo obdobného rejstříku",
+    "law": "Jsou to obecná pravidla. U osob podle § 10 odst. 4, které se do příslušného rejstříku zapisují, vzniká oprávnění nejdříve zápisem (§ 10 odst. 5). Včas opravené ohlášení se podle § 47 odst. 5 považuje za bezvadné od začátku.",
+    "note": "Klíč uvádí obecné způsoby vzniku. Včas odstraněné vady neznamenají automaticky pozdější vznik oprávnění; u osob podle § 10 odst. 5 je zápis nejdřívějším možným okamžikem."
+  },
+  "F5": {
+    "status": "qualification",
+    "checked": "2026-12-10",
+    "effective": "2026-07-01",
+    "reference": "§ 10 odst. 3 zákona č. 455/1991 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/1991/455",
+    "exam": "výpisem ze živnostenského rejstříku",
+    "law": "Vydaným výpisem ze živnostenského rejstříku; do jeho vydání stejnopisem ohlášení s prokázaným doručením živnostenskému úřadu nebo pravomocným rozhodnutím o udělení koncese.",
+    "note": "Klíč uvádí výpis. Zákon navíc upravuje prokazování do jeho vydání."
   }
 };
 const legalEdition='2026-11-25';

@@ -372,26 +372,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "F1": [
-    "Co je živnost?",
-    null
-  ],
-  "F2": [
-    "Jaké jsou všeobecné podmínky provozování živnosti fyzickou osobou?",
-    null
-  ],
-  "F3": [
-    "Jaké jsou zvláštní podmínky provozování živnosti?",
-    null
-  ],
-  "F4": [
-    "Kdy vzniká živnostenské oprávnění?",
-    null
-  ],
-  "F5": [
-    "Čím se prokazuje živnostenské oprávnění?",
-    null
-  ],
   "F6": [
     "Kdo je odpovědný zástupce podnikatele?",
     null
@@ -418,14 +398,6 @@ const flashcardOverrides = {
   ],
   "F14": [
     "Jak musí být označena provozovna?",
-    null
-  ],
-  "F15": [
-    "Jak se stanovuje odborná způsobilost pro vázané živnosti?",
-    null
-  ],
-  "F16": [
-    "Co je volná živnost?",
     null
   ],
   "F17": [

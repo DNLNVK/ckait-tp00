@@ -5265,24 +5265,109 @@
       "contentSha256": "f58317d4bd79e45bd09d8f96fe3ff286d375f52f3394558da69b54aa228a8709"
     },
     "F1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "ČKAIT, Pozemní stavby, str. 27, F1; § 2 a 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Znaky v § 2 se posuzují společně. U konkrétní činnosti ověř také výjimky v § 3. Text předpisu: https://e-sbirka.gov.cz/sb/1991/455"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "§ 2 a 3",
+        "source": "https://www.zakonyprolidi.cz/cs/1991-455/zneni-20260701",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Znaky v § 2 se posuzují společně. U konkrétní činnosti ověř také výjimky v § 3."
+      },
+      "contentSha256": "411455f4d03de72484c39e1c1da0b63b7b3dbbcc3dbb73905cd61015c2d436b1"
     },
     "F2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "ČKAIT, Pozemní stavby, str. 27, F2; § 6 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Zákon vyžaduje plnou svéprávnost a bezúhonnost. Pro uvedenou výjimku samotný souhlas zákonného zástupce nestačí. Text předpisu: https://e-sbirka.gov.cz/sb/1991/455"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "§ 6 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/1991-455/zneni-20260701",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Zákon vyžaduje plnou svéprávnost a bezúhonnost. Pro uvedenou výjimku samotný souhlas zákonného zástupce nestačí."
+      },
+      "contentSha256": "294d5fdc2a002863b00777f30f6afd89b25f54c41f71523494d8cfb453a9eb9f"
     },
     "F3": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "ČKAIT, Pozemní stavby, str. 27, F3; § 7 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Zvláštní způsobilost se zkoumá tam, kde ji předpis vyžaduje. Plná svéprávnost a bezúhonnost patří mezi všeobecné podmínky. Text předpisu: https://e-sbirka.gov.cz/sb/1991/455"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "§ 7 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/1991-455/zneni-20260701",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Zvláštní způsobilost se zkoumá tam, kde ji předpis vyžaduje. Plná svéprávnost a bezúhonnost patří mezi všeobecné podmínky."
+      },
+      "contentSha256": "e7922586979c87947d89902eb853981eaa7a04a293887897d71327370100732c"
     },
     "F4": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "ČKAIT, Pozemní stavby, str. 27, F4; § 10 odst. 1 a 5 a § 47 odst. 5",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Jsou to obecná pravidla. U osob podle § 10 odst. 4, které se do příslušného rejstříku zapisují, vzniká oprávnění nejdříve zápisem (§ 10 odst. 5). Včas opravené ohlášení se podle § 47 odst. 5 považuje za bezvadné od začátku. Text předpisu: https://e-sbirka.gov.cz/sb/1991/455"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "§ 10 odst. 1 a 5 a § 47 odst. 5",
+        "source": "https://www.zakonyprolidi.cz/cs/1991-455/zneni-20260701",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Jsou to obecná pravidla. U osob podle § 10 odst. 4, které se do příslušného rejstříku zapisují, vzniká oprávnění nejdříve zápisem (§ 10 odst. 5). Včas opravené ohlášení se podle § 47 odst. 5 považuje za bezvadné od začátku."
+      },
+      "contentSha256": "a7b23626eefcdf11fbb0e555baa3a031d94c68fdcaf1f7e54bef17386f158b46"
     },
     "F5": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "ČKAIT, Pozemní stavby, str. 27, F5; § 10 odst. 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Výpis je běžný doklad. Do jeho vydání zákon připouští doklad o doručeném ohlášení nebo pravomocné rozhodnutí o koncesi. Text předpisu: https://e-sbirka.gov.cz/sb/1991/455"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "§ 10 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/1991-455/zneni-20260701",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Výpis je běžný doklad. Do jeho vydání zákon připouští doklad o doručeném ohlášení nebo pravomocné rozhodnutí o koncesi."
+      },
+      "contentSha256": "d230c6c68fe2ba656357392adcdf16b51cd57b40c56d94c0af269910b9e8ee72"
     },
     "F6": {
       "pass1": null,
@@ -5321,12 +5406,46 @@
       "pass2": null
     },
     "F15": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "ČKAIT, Pozemní stavby, str. 28, F15; § 24 odst. 1 a 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Občan ČR nebo jiného členského státu EU může způsobilost prokázat také dokladem o uznání odborné kvalifikace od příslušného uznávacího orgánu. Text předpisu: https://e-sbirka.gov.cz/sb/1991/455"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "§ 24 odst. 1 a 2",
+        "source": "https://www.zakonyprolidi.cz/cs/1991-455/zneni-20260701",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Občan ČR nebo jiného členského státu EU může způsobilost prokázat také dokladem o uznání odborné kvalifikace od příslušného uznávacího orgánu."
+      },
+      "contentSha256": "15c06762457d120444e32743426bc31f6af949d73ca21bdd5e39c0c5d6fc2d26"
     },
     "F16": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "ČKAIT, Pozemní stavby, str. 28, F16; § 25 odst. 1 a § 6 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. U volné živnosti se podle živnostenského zákona neprokazuje odborná ani jiná zvláštní způsobilost. Podmínky podle § 6 odst. 1 tím neodpadají. Text předpisu: https://e-sbirka.gov.cz/sb/1991/455"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb., živnostenský zákon",
+        "locator": "§ 25 odst. 1 a § 6 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/1991-455/zneni-20260701",
+        "version": "Samostatný druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. U volné živnosti se podle živnostenského zákona neprokazuje odborná ani jiná zvláštní způsobilost. Podmínky podle § 6 odst. 1 tím neodpadají."
+      },
+      "contentSha256": "2a3e0d60f33509dd6e4f756ea92935a0e312d6fe58c992db72802be80d7a4f98"
     },
     "F17": {
       "pass1": null,
@@ -7601,8 +7720,25 @@
       "contentSha256": "be9df7b536f9032027237638507f7562b4e9445a150a4a08c65bbbb767e7dc04"
     },
     "F1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb.",
+        "locator": "§ 2, § 3, § 6, § 7, § 9, § 10, § 19, § 24, § 25 a § 47 odst. 5",
+        "source": "https://www.zakonyprolidi.cz/cs/1991-455/zneni-20260701",
+        "version": "Právní stav k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Kontrola dvou výukových bloků a sedmi otázek s klíči ČKAIT, str. 27–28."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 455/1991 Sb.",
+        "locator": "§ 2, § 3, § 6, § 7, § 9, § 10, § 19, § 24, § 25 a § 47 odst. 5",
+        "source": "https://e-sbirka.gov.cz/sb/1991/455",
+        "version": "Druhý průchod nad zněním k 10. 12. 2026",
+        "checked": "2026-12-10",
+        "findings": "Ověřeny podmínky a druhy živností, vznik a doklady včetně režimu před vydáním výpisu. Příklady, výklad i otázky odlišují obecné pravidlo a výjimky."
+      },
+      "contentSha256": "c53c68a6914ee1d341a78f00284eba5d5df64b8726783dfc6dd4bd374e6dc47c"
     },
     "F2": {
       "pass1": null,

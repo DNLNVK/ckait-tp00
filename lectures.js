@@ -6938,45 +6938,47 @@ const lectureData = [
     "subtitle": "Podnikání, odborná způsobilost a vznik oprávnění",
     "minutes": 25,
     "topic": "F",
-    "source": "ČKAIT V4, 30. 7. 2026; výukový komentář k zákonu č. 455/1991 Sb. (https://e-sbirka.gov.cz/sb/1991/455) a nařízení vlády č. 278/2008 Sb. (https://www.zakonyprolidi.cz/cs/2008-278).",
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026; živnostenský zákon č. 455/1991 Sb., znění od 1. 7. 2026 ověřené k 10. 12. 2026.",
     "blocks": [
       {
         "title": "Co je živnost a jaké podmínky musí podnikatel splnit",
         "intro": "Ne každá odborná činnost je živností. Pro její správné právní zařazení je nutné posoudit skutečný obsah a způsob výkonu.",
         "paragraphs": [
-          "Živnost je soustavná samostatná činnost vlastním jménem, na vlastní odpovědnost, za účelem zisku a za zákonných podmínek. Soustavnost neznamená nutně každodenní výkon; důležitý je charakter činnosti. Zaměstnanec pracující jménem zaměstnavatele tím sám živnost neprovozuje.",
-          "Všeobecné podmínky fyzické osoby jsou plná svéprávnost a bezúhonnost. Zákon umožňuje nahradit plnou svéprávnost nezletilého soudním přivolením k souhlasu zákonného zástupce. Zvláštní podmínky znamenají odbornou nebo jinou způsobilost tam, kde ji vyžaduje zákon nebo zvláštní předpis.",
-          "Některé činnosti jsou ze živnostenského režimu zákonem vyňaty (§ 3). Vztah k autorizaci je třeba posuzovat podle skutečné formy výkonu; samotná autorizace neznamená, že je každá činnost automaticky živností, ani že volná živnost nahrazuje autorizaci."
+          "Živnost má několik znaků současně: jde o soustavnou a samostatnou činnost, vykonávanou vlastním jménem a na vlastní odpovědnost, s cílem dosáhnout zisku a za podmínek živnostenského zákona. Při zařazení konkrétní činnosti ověř také výjimky v § 3.",
+          "U fyzické osoby vyžaduje zákon plnou svéprávnost a bezúhonnost. U nezletilého může plnou svéprávnost nahradit přivolení soudu k souhlasu jeho zákonného zástupce se samostatným podnikáním.",
+          "Je-li u konkrétní živnosti předepsána odborná nebo jiná způsobilost, jde o zvláštní podmínku, která se posuzuje vedle všeobecných podmínek."
         ],
-        "example": "Zaměstnanec stavební firmy dostává mzdu za odbornou práci. Pokud začne vedle zaměstnání samostatně nabízet služby vlastním jménem za odměnu, musí ověřit, zda jde o živnost a jaké oprávnění nebo zvláštní podmínky potřebuje. Nelze automaticky využít oprávnění zaměstnavatele.",
-        "key": "Všeobecné podmínky: svéprávnost a bezúhonnost. Zvláštní podmínky: vyžadovaná odborná či jiná způsobilost.",
+        "example": "Zaměstnanec, který vykonává práci jménem svého zaměstnavatele, tím sám živnost neprovozuje. Pokud stejnou službu začne soustavně nabízet vlastním jménem a na vlastní odpovědnost, zkoumá se její zařazení samostatně podle § 2 a 3.",
+        "key": "Všeobecné podmínky fyzické osoby: plná svéprávnost a bezúhonnost. Zvláštní podmínka: předepsaná odborná nebo jiná způsobilost.",
         "ids": [
           "F1",
           "F2",
           "F3"
         ],
         "check": {
-          "q": "Vyžaduje živnost volná prokázání zvláštní odborné způsobilosti podle živnostenského zákona?",
+          "q": "Stačí nezletilému pro nahrazení plné svéprávnosti samotný souhlas zákonného zástupce?",
           "a": [
-            "Ne, ale musí být splněny všeobecné podmínky a případné požadavky jiných předpisů.",
-            "Ano, vždy vysokoškolský diplom.",
-            "Ne, ani všeobecné podmínky se nevyžadují."
+            "Ne. Zákon vyžaduje také přivolení soudu k tomuto souhlasu.",
+            "Ano, pokud chce provozovat volnou živnost.",
+            "Ano, jakmile podá ohlášení."
           ],
           "correct": 0,
-          "why": "§ 6 a 7 odlišují všeobecné a zvláštní podmínky."
+          "why": "Požadavek přivolení soudu stanoví § 6 odst. 1 písm. a)."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 455/1991 Sb., § 2, § 3, § 6 odst. 1 a § 7 odst. 1."
+        ]
       },
       {
-        "title": "Ohlašovací a koncesované živnosti",
+        "title": "Druhy živností, vznik oprávnění a jeho prokázání",
         "intro": "Druh živnosti určuje, zda se oprávnění získává ohlášením, nebo rozhodnutím o udělení koncese.",
         "paragraphs": [
-          "Ohlašovací živnosti se dělí na řemeslné, vázané a volnou. U řemeslných a vázaných se prokazuje odpovídající způsobilost. U volné se odborná ani jiná zvláštní způsobilost podle živnostenského zákona neprokazuje; nadále platí všeobecné podmínky.",
-          "U vázaných živností stanoví požadavky příloha č. 2 nebo jí uvedený zvláštní předpis. Zákon upravuje také možnost prokázat odbornou kvalifikaci uznáním kvalifikace. Každou konkrétní živnost je nutné vyhledat podle jejího názvu a skutečného obsahu, nikoliv pouze podle oboru vzdělání.",
-          "Oprávnění u ohlašovací živnosti vzniká zásadně dnem řádného ohlášení při splnění podmínek; u koncese právní mocí rozhodnutí. Zvláštní pravidla platí např. při zápisu některých osob do rejstříku podle § 10 odst. 5. Oprávnění se prokazuje výpisem ze živnostenského rejstříku, nikoli starým názvem živnostenský list nebo samotným IČO."
+          "Ohlašovací živnosti zahrnují řemeslné, vázané a živnost volnou. Pro vázané živnosti hledej požadavky přímo v příloze č. 2 nebo v předpisech, na které odkazuje. Občan ČR nebo jiného členského státu EU může způsobilost prokázat i dokladem o uznání odborné kvalifikace od uznávacího orgánu. U živnosti volné se odborná ani jiná způsobilost neprokazuje, všeobecné podmínky ale platí.",
+          "Oprávnění u ohlašovací živnosti vzniká zpravidla dnem ohlášení při splnění podmínek, u koncesované živnosti právní mocí rozhodnutí o udělení koncese. Včas odstraněná vada ohlášení se posuzuje, jako by ohlášení bylo bezvadné od začátku. U osob uvedených v § 10 odst. 4, které se zapisují do obchodního či obdobného rejstříku, vznikne oprávnění nejdříve dnem zápisu.",
+          "Vznik oprávnění a jeho doložení jsou dvě různé věci. Po vydání výpisu se oprávnění dokládá výpisem ze živnostenského rejstříku. Do jeho vydání lze použít stejnopis ohlášení s prokázaným doručením živnostenskému úřadu nebo pravomocné rozhodnutí o udělení koncese."
         ],
-        "example": "Zájemce o vázanou stavební živnost předloží doklady požadované přílohou č. 2. Pokud splní podmínky a řádně ji ohlásí, obecně nemusí čekat na rozhodnutí o koncesi. U koncesované živnosti by naopak bylo nutné vyčkat právní moci příslušného rozhodnutí.",
-        "key": "Ohlašovací = řádné ohlášení; koncesovaná = právní moc koncese; doklad = výpis z rejstříku.",
+        "example": "Fyzická osoba splňuje podmínky a podá bezvadné ohlášení volné živnosti. Pokud se neuplatní zákonná výjimka, oprávnění vzniká dnem ohlášení. Do vydání výpisu ho může doložit stejnopisem ohlášení s prokázaným doručením úřadu.",
+        "key": "Ptej se zvlášť, kdy oprávnění vzniklo a čím ho lze prokázat.",
         "ids": [
           "F4",
           "F5",
@@ -6984,14 +6986,14 @@ const lectureData = [
           "F16"
         ],
         "check": {
-          "q": "Kterým dokladem se podle § 10 odst. 3 prokazuje živnostenské oprávnění?",
+          "q": "Čím lze u ohlašovací živnosti prokázat oprávnění před vydáním výpisu?",
           "a": [
-            "Výpisem ze živnostenského rejstříku.",
-            "Výpisem z katastru nemovitostí.",
-            "Pouze přiděleným IČO."
+            "Stejnopisem ohlášení s prokázaným doručením živnostenskému úřadu.",
+            "Nepodaným návrhem ohlášení.",
+            "Samotným IČO."
           ],
           "correct": 0,
-          "why": "Zákon stanoví výpis ze živnostenského rejstříku."
+          "why": "U ohlašovací živnosti tuto možnost upravuje § 10 odst. 3 písm. b)."
         },
         "table": {
           "headers": [
@@ -7005,7 +7007,7 @@ const lectureData = [
             ],
             [
               "Vázaná",
-              "Ohlášení + způsobilost dle přílohy 2"
+              "Ohlášení + způsobilost podle přílohy č. 2 nebo předpisu, na který odkazuje"
             ],
             [
               "Volná",
@@ -7018,102 +7020,105 @@ const lectureData = [
           ],
           "caption": "Základní přehled; vždy je třeba splnit ostatní podmínky a případná zvláštní pravidla."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 455/1991 Sb., § 9, § 10 odst. 1 a 3–5, § 19, § 24 a 25 a § 47 odst. 5."
+        ]
       }
     ],
     "exam": [
       {
         "id": "F1",
-        "q": "Živností je…",
+        "q": "Jaké znaky musí společně splňovat činnost, aby byla živností podle živnostenského zákona?",
         "a": [
-          "soustavná činnost provozovaná samostatně, vlastním jménem, na vlastní odpovědnost, za účelem dosažení zisku a za podmínek stanovených živnostenským zákonem",
-          "každá jednorázová soukromá činnost bez podnikatelského účelu",
-          "výhradně činnost vykonávaná v pracovním poměru jménem zaměstnavatele",
-          "každá činnost bez ohledu na podmínky zákona"
+          "Je soustavná, samostatná, provozovaná vlastním jménem a na vlastní odpovědnost, za účelem zisku a za zákonných podmínek.",
+          "Je soustavná a výdělečná, i když ji člověk vykonává výhradně jménem zaměstnavatele.",
+          "Je jednorázová a bez účelu dosažení zisku, pokud ji člověk provádí samostatně.",
+          "Je samostatná a výdělečná, i když ji zákon z živnostenského režimu vylučuje."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Živnost je samostatná soustavná výdělečná činnost v zákonném režimu. Právní opora: § 2 živnostenského zákona."
+        "why": "Znaky v § 2 se posuzují společně. U konkrétní činnosti ověř také výjimky v § 3."
       },
       {
         "id": "F2",
-        "q": "Všeobecné podmínky provozování živnosti fyzickými osobami jsou…",
+        "q": "Jaké všeobecné podmínky musí fyzická osoba splnit pro provozování živnosti?",
         "a": [
-          "plná svéprávnost, kterou lze nahradit přivolením soudu k souhlasu zákonného zástupce nezletilého k samostatnému provozování podnikatelské činnosti, a bezúhonnost",
-          "vlastnictví nemovitosti a trvalý pracovní poměr",
-          "pouze odborné vzdělání bez požadavku bezúhonnosti",
-          "pouze občanství České republiky"
+          "Plnou svéprávnost a bezúhonnost; u nezletilého může plnou svéprávnost nahradit soudní přivolení k souhlasu jeho zákonného zástupce se samostatným podnikáním.",
+          "Plnou svéprávnost a odbornou způsobilost; bezúhonnost se posuzuje jen u koncese.",
+          "Bezúhonnost; u nezletilého plnou svéprávnost nahrazuje samotný souhlas zákonného zástupce.",
+          "Bezúhonnost a české občanství; svéprávnost se zkoumá jen u řemeslných živností."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Všeobecné podmínky jsou svéprávnost a bezúhonnost s uvedenou možností soudního přivolení. Právní opora: § 6 odst. 1 živnostenského zákona."
+        "why": "Zákon vyžaduje plnou svéprávnost a bezúhonnost. Pro uvedenou výjimku samotný souhlas zákonného zástupce nestačí."
       },
       {
         "id": "F3",
-        "q": "Zvláštní podmínky provozování živnosti jsou…",
+        "q": "Co se považuje za zvláštní podmínku provozování živnosti?",
         "a": [
-          "odborná nebo jiná způsobilost, pokud je živnostenský zákon nebo zvláštní předpisy vyžadují",
-          "pouze plná svéprávnost a bezúhonnost",
-          "vždy vysokoškolské vzdělání bez ohledu na druh živnosti",
-          "vlastnictví provozovny a minimálně pěti zaměstnanců"
+          "Odborná nebo jiná způsobilost, pokud ji vyžaduje živnostenský zákon nebo zvláštní předpis.",
+          "Plná svéprávnost a bezúhonnost u všech fyzických osob.",
+          "Povinná koncese pro všechny ohlašovací živnosti.",
+          "Předchozí podnikatelská praxe u každé živnosti bez ohledu na její druh."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Zvláštní způsobilost se vyžaduje podle konkrétní živnosti. Právní opora: § 7 odst. 1 živnostenského zákona."
+        "why": "Zvláštní způsobilost se zkoumá tam, kde ji předpis vyžaduje. Plná svéprávnost a bezúhonnost patří mezi všeobecné podmínky."
       },
       {
         "id": "F4",
-        "q": "Živnostenské oprávnění vzniká…",
+        "q": "Kdy zpravidla vzniká oprávnění u ohlašovací a kdy u koncesované živnosti?",
         "a": [
-          "dnem ohlášení, pokud nemá ohlášení závady a ohlašovatel splňuje podmínky stanovené živnostenským zákonem, dnem nabytí právní moci rozhodnutí o udělení koncese, případně dnem zápisu do obchodního nebo obdobného rejstříku",
-          "vždy až po uplynutí jednoho roku od ohlášení",
-          "automaticky uzavřením první zakázky bez ohlášení či koncese",
-          "vždy dnem získání identifikačního čísla bez dalších podmínek"
+          "U ohlašovací dnem ohlášení při splnění podmínek; u koncesované právní mocí rozhodnutí o udělení koncese.",
+          "U obou dnem, kdy živnostenský úřad vydá výpis ze živnostenského rejstříku.",
+          "U ohlašovací zápisem do živnostenského rejstříku; u koncesované podáním žádosti o koncesi.",
+          "U ohlašovací právní mocí rozhodnutí o udělení koncese; u koncesované dnem ohlášení."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Okamžik vzniku závisí na ohlašovacím či koncesovaném režimu a případných zvláštnostech zápisu. Právní opora: § 10 odst. 1 a 5 živnostenského zákona."
+        "why": "Jsou to obecná pravidla. U osob podle § 10 odst. 4, které se do příslušného rejstříku zapisují, vzniká oprávnění nejdříve zápisem (§ 10 odst. 5). Včas opravené ohlášení se podle § 47 odst. 5 považuje za bezvadné od začátku."
       },
       {
         "id": "F5",
-        "q": "Živnostenské oprávnění se prokazuje…",
+        "q": "Jak se prokazuje živnostenské oprávnění po vydání výpisu a jak do jeho vydání?",
         "a": [
-          "výpisem ze živnostenského rejstříku",
-          "výpisem z katastru nemovitostí",
-          "dokladem o zaplacení daně z příjmů",
-          "výhradně občanským průkazem podnikatele"
+          "Vydaným výpisem ze živnostenského rejstříku; do jeho vydání stejnopisem ohlášení s prokázaným doručením živnostenskému úřadu nebo pravomocným rozhodnutím o udělení koncese.",
+          "Výpisem z obchodního rejstříku; do jeho vydání potvrzením o přidělení IČO.",
+          "Vydaným výpisem ze živnostenského rejstříku; do jeho vydání stejnopisem ohlášení bez dokladu o doručení nebo samotnou žádostí o koncesi.",
+          "Vydaným výpisem ze živnostenského rejstříku; do jeho vydání zákon prokázání oprávnění neumožňuje."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Oprávnění se prokazuje výpisem ze živnostenského rejstříku. Právní opora: § 10 odst. 3 živnostenského zákona."
+        "why": "Výpis je běžný doklad. Do jeho vydání zákon připouští doklad o doručeném ohlášení nebo pravomocné rozhodnutí o koncesi."
       },
       {
         "id": "F15",
-        "q": "Odborná způsobilost pro vázané živnosti…",
+        "q": "Kde jsou stanoveny požadavky na odbornou způsobilost pro vázanou živnost?",
         "a": [
-          "je stanovena přílohou č. 2 k živnostenskému zákonu nebo je upravena zvláštními právními předpisy uvedenými v této příloze; občan České republiky nebo jiného členského státu Evropské unie může prokázat odbornou způsobilost dokladem o uznání odborné kvalifikace vydaným uznávacím orgánem podle zákona o uznávání odborné kvalifikace",
-          "je vždy totožná s podmínkami živnosti volné",
-          "stanoví se libovolným rozhodnutím zákazníka",
-          "není u žádné vázané živnosti vyžadována"
+          "V příloze č. 2 živnostenského zákona nebo ve zvláštních právních předpisech, které tato příloha uvádí.",
+          "V příloze č. 1, která stanoví odbornou způsobilost shodně pro všechny ohlašovací živnosti.",
+          "Výhradně v příloze č. 3, protože vázaná živnost vyžaduje koncesi.",
+          "Výhradně v příloze č. 4 společně se seznamem oborů živnosti volné."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Odborné předpoklady vázaných živností stanoví příloha 2 nebo odkazované předpisy. Právní opora: § 24 odst. 1 a 2 živnostenského zákona."
+        "why": "Občan ČR nebo jiného členského státu EU může způsobilost prokázat také dokladem o uznání odborné kvalifikace od příslušného uznávacího orgánu."
       },
       {
         "id": "F16",
-        "q": "Živnost volná je…",
+        "q": "Jaké podmínky stanoví živnostenský zákon pro živnost volnou?",
         "a": [
-          "živnost opravňující k výkonu činností, pro jejichž provozování živnostenský zákon nevyžaduje prokazování odborné ani jiné způsobilosti; k získání živnostenského oprávnění pro živnost volnou musí být splněny všeobecné podmínky podle § 6 odst. 1 živnostenského zákona",
-          "živnost vyžadující vždy výuční list",
-          "živnost, u níž je vždy nutné získat koncesi",
-          "živnost, u níž se nevyžaduje ani splnění všeobecných podmínek"
+          "Nevyžaduje prokázání odborné ani jiné způsobilosti; všeobecné podmínky podle § 6 odst. 1 platí.",
+          "Nevyžaduje odbornou způsobilost ani splnění všeobecných podmínek.",
+          "Vyžaduje odbornou způsobilost podle přílohy č. 2 vedle všeobecných podmínek.",
+          "Vyžaduje pravomocnou koncesi, která nahrazuje splnění všeobecných podmínek."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Volná živnost nevyžaduje zvláštní způsobilost podle živnostenského zákona. Právní opora: § 25 odst. 1 živnostenského zákona."
+        "why": "U volné živnosti se podle živnostenského zákona neprokazuje odborná ani jiná zvláštní způsobilost. Podmínky podle § 6 odst. 1 tím neodpadají."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "F2",
