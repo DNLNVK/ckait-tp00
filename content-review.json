@@ -9927,40 +9927,176 @@
       "contentSha256": "149026e620cbfa05a318581b2b3002d5add597ea6f959f231f04630a6e3014ca"
     },
     "L3": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 13/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 46, L3; § 9 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1997/13"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 13/1997 Sb.",
+        "locator": "§ 9 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-13",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Pravidlo platí pro místní komunikace. Silnice I. třídy a dálnice vlastní stát; silnice II. a III. třídy vlastní podle obecného pravidla kraj."
+      },
+      "contentSha256": "dc34cfc35c02cb4627fdab33f2dcec6a664b3089d15083f2c539976200292b1c"
     },
     "L5": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 13/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 46, L5; § 6 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1997/13"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 13/1997 Sb.",
+        "locator": "§ 6 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-13",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Podstatné jsou veřejná přístupnost a převážně místní doprava. Samotná poloha v obci ze silnice místní komunikaci nedělá."
+      },
+      "contentSha256": "bf1cd444d5e90ca161b5e2472f18a7cd4b215d1ef06f03291509628e0761d4c5"
     },
     "L6": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 13/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 46, L6; § 7 odst. 1 a 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1997/13"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 13/1997 Sb.",
+        "locator": "§ 7 odst. 1 a 2",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-13",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Vedle spojení nemovitostí zákon uvádí i obhospodařování zemědělských a lesních pozemků. Samostatně upravuje režim účelové komunikace v uzavřeném prostoru podle odstavce 2."
+      },
+      "contentSha256": "57f95d70050075e79123c44ca5c6ea96ed763c54641af6d08bf28b31df023b1b"
     },
     "L8": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 13/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 47, L8; § 11 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1997/13"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 13/1997 Sb.",
+        "locator": "§ 11 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-13",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Silniční pozemek a samotná stavba komunikace jsou odlišné pojmy. Silniční pomocný pozemek zákon blíže vymezuje v § 11 odst. 5."
+      },
+      "contentSha256": "3b6657d3eb45b5f492b3758c19a1ecb7447858ce7d4f9727a660b5807b0d591a"
     },
     "L10": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 13/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 47, L10; § 12 odst. 1 písm. e)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1997/13"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 13/1997 Sb.",
+        "locator": "§ 12 odst. 1 písm. e)",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-13",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Rozhodná je zde podmínka umístění na silničním pozemku. Pravidlo nelze bez dalšího použít na každé protihlukové opatření v okolí komunikace."
+      },
+      "contentSha256": "4e75dd209701cbd19110f347dfe9dd8af826ab488a1da2ae573ab95e2b4301cb"
     },
     "L13": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 13/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 47, L13; § 12 odst. 1 písm. b)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1997/13"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 13/1997 Sb.",
+        "locator": "§ 12 odst. 1 písm. b)",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-13",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Rozhodující je, která komunikace je po mostě vedena. Samotná poloha jiné komunikace pod mostem toto pravidlo nemění."
+      },
+      "contentSha256": "775e7d31394cf67116dbc932c37a5290554cc5f58673fe964e36147cef348b51"
     },
     "L14": {
       "pass1": null,
       "pass2": null
     },
     "L16": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška č. 104/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 47, L16; § 3 odst. 4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1997/104"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška č. 104/1997 Sb.",
+        "locator": "§ 3 odst. 4",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-104",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Podle § 6 odst. 2 písm. d) zákona jde o místní komunikace nepřístupné provozu motorových vozidel nebo umožňující smíšený provoz. Konkrétní zařazení se neposuzuje jen podle vzhledu."
+      },
+      "contentSha256": "a91d767128335502821759a719fb557b685f05f537f1b6a43621a1a68413c4c1"
     },
     "L17": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 13/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 47, L17; § 9 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1997/13"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 13/1997 Sb.",
+        "locator": "§ 9 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-13",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Zákon zde výslovně jmenuje dálnici, silnici a místní komunikaci. Toto ustanovení nelze automaticky rozšířit na účelové komunikace."
+      },
+      "contentSha256": "3dd4552a80a3725a0968277c32d1a4f155b7859094b5ae348afd78c76ca1f479"
     },
     "L21": {
       "pass1": null,
@@ -9983,8 +10119,25 @@
       "pass2": null
     },
     "L45": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 13/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 47, L45; § 12 odst. 6",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1997/13"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 13/1997 Sb.",
+        "locator": "§ 12 odst. 6",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-13",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Pro tuto definici je rozhodný účel stání a zákonem vymezený vztah k místní nebo účelové komunikaci. Odpočívku vymezuje samostatně § 12 odst. 5."
+      },
+      "contentSha256": "fc081c30e5e4218f25b9a0d79bb51e59effc05e8c36e2c58a2cc7e9bbbf8d5f3"
     },
     "M1": {
       "pass1": null,
@@ -11489,8 +11642,25 @@
       "contentSha256": "692330fc489db7a8b9a7d272f21ac3b17fd30386519c135343e6eb7dd308d6a2"
     },
     "L1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Pozemní komunikace a jejich právní režim",
+        "locator": "Zákon č. 13/1997 Sb.; vyhláška č. 104/1997 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Zkontrolováno devět zkušebních klíčů a výukový blok."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Pozemní komunikace a jejich právní režim",
+        "locator": "§ 2–3, 6–7, 9 a 11–12 zákona č. 13/1997 Sb.; § 3 odst. 4 vyhlášky č. 104/1997 Sb.",
+        "source": "https://e-sbirka.gov.cz/sb/1997/13",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeno devět otázek a výklad. Upřesněno úplné vymezení účelové komunikace a rozsah pravidla o vztahu stavby a pozemku."
+      },
+      "contentSha256": "89f7e51bd531236f4992c00aab9c4742fb64172df851543fd2c4b09bf5fa91a6"
     },
     "L2": {
       "pass1": null,

@@ -8,10 +8,6 @@ const flashcardOverrides = {
     "Odpovídá zhotovitel stavby za vady způsobené jeho subdodavateli?",
     "Ano, podle studijního klíče odpovídá i za vady způsobené subdodavateli."
   ],
-  "L17": [
-    "Je stavba dálnice, silnice nebo místní komunikace součástí pozemku?",
-    "Ne, stavba těchto komunikací není součástí pozemku."
-  ],
   "L42": [
     "Vyžaduje připojení sousední nemovitosti ke komunikaci sjezdem nebo nájezdem povolení stavebního úřadu?",
     "Ne, podle studijního klíče se toto povolení nevyžaduje."
@@ -248,22 +244,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "L3": [
-    "Kdo je vlastníkem místní komunikace?",
-    null
-  ],
-  "L5": [
-    "Co je místní komunikace?",
-    null
-  ],
-  "L6": [
-    "Co je účelová komunikace?",
-    null
-  ],
-  "L16": [
-    "Jaké komunikace patří mezi místní komunikace IV. třídy?",
-    null
-  ],
   "L21": [
     "Který stavební úřad je příslušný pro místní a veřejně přístupné účelové komunikace podle studijního klíče?",
     null
@@ -274,10 +254,6 @@ const flashcardOverrides = {
   ],
   "L44": [
     "Za jakých podmínek se vymezuje výsadbový pás v nových nebo celkově upravovaných uličních prostranstvích?",
-    null
-  ],
-  "L45": [
-    "Co je veřejné parkoviště?",
     null
   ],
   "M12": [

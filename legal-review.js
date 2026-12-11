@@ -1766,6 +1766,26 @@ const legalReviewNotes = {
     "exam": "není přípustný žádný opravný prostředek, přezkumné řízení, obnova řízení ani žaloba podle ustanovení občanského soudního řádu",
     "law": "Otázka se týká přímého napadení rozhodnutí o povolení vkladu uvedenými prostředky. Neřeší případný spor o samotné vlastnické právo.",
     "note": "Zákonná výluka žaloby se vztahuje na řízení podle části páté občanského soudního řádu; znění cvičné otázky tento rozsah výslovně uvádí."
+  },
+  "L6": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 7 odst. 1 a 2, zákon č. 13/1997 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/1997/13",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/1997-13",
+    "exam": "pozemní komunikace, která slouží ke spojení jednotlivých nemovitostí pro potřeby vlastníků, nebo ke spojení těchto nemovitostí s ostatními pozemními komunikacemi",
+    "law": "Vedle spojení nemovitostí zákon uvádí i obhospodařování zemědělských a lesních pozemků. Samostatně upravuje režim účelové komunikace v uzavřeném prostoru podle odstavce 2.",
+    "note": "Klíč ČKAIT uvádí spojení nemovitostí. Úplná první věta § 7 odst. 1 zahrnuje i obhospodařování zemědělských a lesních pozemků."
+  },
+  "L17": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 9 odst. 1, zákon č. 13/1997 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/1997/13",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/1997-13",
+    "exam": "není součástí pozemku",
+    "law": "Zákon zde výslovně jmenuje dálnici, silnici a místní komunikaci. Toto ustanovení nelze automaticky rozšířit na účelové komunikace.",
+    "note": "Klíč je správný pro tři uvedené kategorie. Účelová komunikace ve výčtu § 9 odst. 1 věty poslední není."
   }
 };
 const legalEdition='2026-11-25';

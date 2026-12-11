@@ -11610,18 +11610,19 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 8,
     "topic": "L",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákon č. 13/1997 Sb., zákon 49/1997 Sb., vyhláška 146/2024 Sb. Výklad vychází ze zkušebního podkladu; zvláštní podmínky ověř v aktuálním předpisu.",
+    "source": "ČKAIT, vydání V1 ze 4. 12. 2026, str. 46–47; zákon č. 13/1997 Sb. a vyhláška č. 104/1997 Sb. Právní stav ověřen k 11. 12. 2026.",
     "blocks": [
       {
         "title": "Druhy komunikací, vlastnictví a součásti",
         "intro": "Komunikace, pozemek pod ní a její součásti jsou odlišné právní objekty.",
         "paragraphs": [
-          "Místní komunikace je veřejně přístupná komunikace sloužící převážně místní dopravě na území obce; vlastníkem je obec. Účelová komunikace spojuje nemovitosti pro potřeby vlastníků nebo s ostatními komunikacemi; její veřejná přístupnost a další podmínky se posuzují zvlášť. Místní IV. třídy zahrnují např. samostatné chodníky, pěší či cyklistické stezky, lávky a zklidněné komunikace.",
-          "Silniční pozemek zahrnuje pozemky pod tělesem dálnice, silnice či místní komunikace a pomocný pozemek. Stavba dálnice, silnice a místní komunikace není součástí pozemku. Mosty, po nichž je komunikace vedena, včetně chodníků, jsou její součástí; na silničním pozemku také vymezené únikové zóny a protihluková opatření.",
-          "Veřejné parkoviště je stavebně a provozně vymezená plocha místní či účelové komunikace nebo samostatná taková komunikace pro stání silničních motorových vozidel."
+          "Zákon rozlišuje dálnice, silnice, místní a účelové komunikace. Místní komunikace je veřejně přístupná a slouží převážně místní dopravě v obci. Vlastní ji obec. Mezi příklady místních komunikací IV. třídy patří samostatné chodníky, lávky a pěší zóny. Samotný vzhled cesty ale nenahrazuje její právní zařazení.",
+          "Účelová komunikace může spojovat nemovitosti mezi sebou nebo s ostatními komunikacemi a může sloužit také k obhospodařování zemědělských a lesních pozemků. Zákon samostatně řeší účelové komunikace uvnitř uzavřeného prostoru nebo objektu a požadavky na omezení veřejného přístupu.",
+          "Silniční pozemek zahrnuje pozemky pod tělesem dálnice, silnice nebo místní komunikace a silniční pomocný pozemek. Stavba těchto komunikací není součástí pozemku. Most včetně chodníků je součástí komunikace, která po něm vede. U únikových zón, protihlukových stěn a valů § 12 odst. 1 písm. e) vyžaduje umístění na silničním pozemku.",
+          "Veřejným parkovištěm může být stavebně i provozně vymezená část místní nebo účelové komunikace, případně samostatná místní nebo účelová komunikace určená ke stání silničních motorových vozidel. Odpočívka je samostatný pojem."
         ],
-        "example": "Pěší lávka může být součástí místní komunikace nebo samostatnou komunikací podle skutečného právního zařazení. Nelze rozhodnout jen podle její konstrukce.",
-        "key": "Místní komunikaci vlastní obec; stavba dálnice, silnice a místní komunikace není součástí pozemku.",
+        "example": "Pokud místní komunikace vede po nadjezdu přes silnici, most je podle § 12 součástí místní komunikace vedené po něm. Silnice pod mostem je druhá komunikace.",
+        "key": "Rozlišuj právní kategorii komunikace, její stavbu, pozemek pod ní a součásti komunikace.",
         "ids": [
           "L3",
           "L5",
@@ -11634,135 +11635,136 @@ const lectureData = [
           "L45"
         ],
         "check": {
-          "q": "Je stavba silnice automaticky součástí pozemku, na němž leží?",
+          "q": "Která komunikace určuje, kam podle § 12 odst. 1 písm. b) patří mostní objekt?",
           "a": [
-            "Ne.",
-            "Ano.",
-            "Ano, pokud je ve vlastnictví státu."
+            "Komunikace vedená po mostě.",
+            "Vždy komunikace vedená pod mostem.",
+            "Obě komunikace bez dalšího."
           ],
           "correct": 0,
-          "why": "Zákon o pozemních komunikacích stanoví zvláštní pravidlo."
+          "why": "Rozhodující je, která komunikace je po mostě vedena. Samotná poloha jiné komunikace pod mostem toto pravidlo nemění."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 13/1997 Sb., § 2–3, § 6–7, § 9 odst. 1 a § 11–12; vyhláška č. 104/1997 Sb., § 3 odst. 4."
+        ]
       }
     ],
     "exam": [
       {
         "id": "L3",
-        "q": "Vlastníkem místní komunikace je…",
+        "q": "Kdo vlastní místní komunikaci podle zákona o pozemních komunikacích?",
         "a": [
-          "obec, na jejímž území se místní komunikace nachází",
-          "kraj, na jehož území se nachází",
-          "stát bez ohledu na její umístění",
-          "vlastník nejbližšího rodinného domu"
+          "Obec, na jejímž území se komunikace nachází.",
+          "Vždy stát.",
+          "Vždy kraj.",
+          "Automaticky každý, kdo vlastní pozemek pod komunikací."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Místní komunikaci vlastní obec; stavba dálnice, silnice a místní komunikace není součástí pozemku. Právní opora: § 9 odst. 1 zákona o pozemních komunikacích."
+        "why": "Pravidlo platí pro místní komunikace. Silnice I. třídy a dálnice vlastní stát; silnice II. a III. třídy vlastní podle obecného pravidla kraj."
       },
       {
         "id": "L5",
-        "q": "Místní komunikace je…",
+        "q": "Jak zákon vymezuje místní komunikaci?",
         "a": [
-          "veřejně přístupná pozemní komunikace, která slouží převážně místní dopravě na území obce",
-          "každá soukromá cesta bez veřejné přístupnosti",
-          "výhradně dálnice spojující kraje",
-          "výhradně silnice I. třídy"
+          "Jako veřejně přístupnou pozemní komunikaci sloužící převážně místní dopravě na území obce.",
+          "Jako každou silnici procházející obcí.",
+          "Jako cestu přístupnou výhradně vlastníkům sousedních nemovitostí.",
+          "Jako jakoukoli plochu, na níž stojí vozidlo."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Místní komunikaci vlastní obec; stavba dálnice, silnice a místní komunikace není součástí pozemku. Právní opora: § 6 odst. 1 zákona o pozemních komunikacích."
+        "why": "Podstatné jsou veřejná přístupnost a převážně místní doprava. Samotná poloha v obci ze silnice místní komunikaci nedělá."
       },
       {
         "id": "L6",
-        "q": "Účelová komunikace je…",
+        "q": "Jakému účelu může podle § 7 odst. 1 sloužit účelová komunikace?",
         "a": [
-          "pozemní komunikace, která slouží ke spojení jednotlivých nemovitostí pro potřeby vlastníků, nebo ke spojení těchto nemovitostí s ostatními pozemními komunikacemi",
-          "pouze dálnice určená pro dálkovou dopravu",
-          "výhradně silnice I. třídy",
-          "každá železniční dráha spojující nemovitosti"
+          "Spojení nemovitostí pro potřeby vlastníků, jejich napojení na ostatní komunikace nebo obhospodařování zemědělských a lesních pozemků.",
+          "Výlučně dálkové mezistátní dopravě.",
+          "Pouze jako náhrada jakékoli silnice I. třídy.",
+          "Výhradně stání vozidel bez dopravního spojení."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Místní komunikaci vlastní obec; stavba dálnice, silnice a místní komunikace není součástí pozemku. Právní opora: § 7 odst. 1 zákona o pozemních komunikacích."
+        "why": "Vedle spojení nemovitostí zákon uvádí i obhospodařování zemědělských a lesních pozemků. Samostatně upravuje režim účelové komunikace v uzavřeném prostoru podle odstavce 2."
       },
       {
         "id": "L8",
-        "q": "Co se rozumí silničním pozemkem?",
+        "q": "Které pozemky tvoří silniční pozemek?",
         "a": [
-          "pozemky, na nichž je umístěno těleso dálnice, silnice a místní komunikace a silniční pomocný pozemek",
-          "výhradně samotná vozovka bez pozemku pod ní",
-          "veškeré sousední parcely bez ohledu na jejich účel",
-          "pouze pozemek zastavěný čerpací stanicí"
+          "Pozemky pod tělesem dálnice, silnice nebo místní komunikace a silniční pomocný pozemek.",
+          "Pouze pozemek přímo pod jízdním pruhem.",
+          "Všechny pozemky v ochranném pásmu komunikace.",
+          "Automaticky všechny sousední parcely ve vlastnictví obce."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Místní komunikaci vlastní obec; stavba dálnice, silnice a místní komunikace není součástí pozemku. Právní opora: § 11 odst. 1 zákona o pozemních komunikacích."
+        "why": "Silniční pozemek a samotná stavba komunikace jsou odlišné pojmy. Silniční pomocný pozemek zákon blíže vymezuje v § 11 odst. 5."
       },
       {
         "id": "L10",
-        "q": "Jsou součástmi dálnic, silnic a místních komunikací únikové zóny, protihlukové stěny a protihlukové valy, pokud jsou umístěny na silničním pozemku?",
+        "q": "Jsou protihlukové stěny, protihlukové valy a únikové zóny na silničním pozemku součástmi dálnice, silnice nebo místní komunikace?",
         "a": [
-          "Ano",
-          "Ne"
+          "Ano, pokud jsou umístěné na silničním pozemku.",
+          "Ne, § 12 je mezi součásti těchto komunikací neřadí."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Místní komunikaci vlastní obec; stavba dálnice, silnice a místní komunikace není součástí pozemku. Právní opora: § 12 odst. 1 písm. e) zákona o pozemních komunikacích."
+        "why": "Rozhodná je zde podmínka umístění na silničním pozemku. Pravidlo nelze bez dalšího použít na každé protihlukové opatření v okolí komunikace."
       },
       {
         "id": "L13",
-        "q": "Jsou mostní objekty součástí dálnic, silnic a místních komunikací?",
+        "q": "Které komunikace je podle zákona součástí mostní objekt, po němž vede dálnice, silnice nebo místní komunikace?",
         "a": [
-          "Mostní objekty (nadjezdy) po nichž je komunikace vedena, včetně chodníků, jsou součástí příslušné pozemní komunikace",
-          "Ne, mosty nejsou nikdy součástí komunikace.",
-          "Ano, ale pouze tehdy, jde-li o dálnici.",
-          "Ne, součástí komunikace jsou pouze chodníky, nikoli mostní objekty."
+          "Komunikace vedené po mostě, a to včetně chodníků na mostě.",
+          "Vždy komunikace pod mostem.",
+          "Obou komunikací, které se kříží, bez dalšího.",
+          "Nikdy žádné z komunikací."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Místní komunikaci vlastní obec; stavba dálnice, silnice a místní komunikace není součástí pozemku. Právní opora: § 12 odst. 1 písm. b) zákona o pozemních komunikacích."
+        "why": "Rozhodující je, která komunikace je po mostě vedena. Samotná poloha jiné komunikace pod mostem toto pravidlo nemění."
       },
       {
         "id": "L16",
-        "q": "Místní komunikace IV. třídy jsou…",
+        "q": "Které příklady uvádí vyhláška pro místní komunikace IV. třídy?",
         "a": [
-          "samostatné chodníky, stezky pro pěší, cyklistické stezky, cesty v chatových oblastech, podchody, lávky, schody, pěšiny, zklidněné komunikace, obytné a pěší zóny apod.",
-          "dálnice a silnice I. třídy",
-          "výhradně rychlostní komunikace pro motorová vozidla",
-          "pouze silnice II. a III. třídy"
+          "Samostatné chodníky, pěší a cyklistické stezky, pěšiny, lávky nebo pěší zóny.",
+          "Silnice I. třídy v celé délce průjezdu obcí.",
+          "Dálnice a jejich připojovací pruhy.",
+          "Výhradně sběrné komunikace pro motorovou dopravu."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Místní komunikaci vlastní obec; stavba dálnice, silnice a místní komunikace není součástí pozemku. Právní opora: § 3 odst. 4 vyhlášky č.104/1997 Sb.."
+        "why": "Podle § 6 odst. 2 písm. d) zákona jde o místní komunikace nepřístupné provozu motorových vozidel nebo umožňující smíšený provoz. Konkrétní zařazení se neposuzuje jen podle vzhledu."
       },
       {
         "id": "L17",
-        "q": "Stavba dálnice, silnice a místní komunikace…",
+        "q": "Je stavba dálnice, silnice nebo místní komunikace podle zákona součástí pozemku?",
         "a": [
-          "není součástí pozemku",
-          "je vždy součástí pozemku",
-          "je součástí pozemku pouze u dálnice",
-          "je součástí pozemku vždy, pokud je ve vlastnictví obce"
+          "Ne, stavba těchto komunikací není součástí pozemku.",
+          "Ano, zákon ji považuje za součást pozemku."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Místní komunikaci vlastní obec; stavba dálnice, silnice a místní komunikace není součástí pozemku. Právní opora: § 9 odst. 1 zákona o pozemních komunikacích."
+        "why": "Zákon zde výslovně jmenuje dálnici, silnici a místní komunikaci. Toto ustanovení nelze automaticky rozšířit na účelové komunikace."
       },
       {
         "id": "L45",
-        "q": "Veřejné parkoviště je…",
+        "q": "Jak zákon vymezuje veřejné parkoviště?",
         "a": [
-          "stavebně a provozně vymezená plocha místní nebo účelové komunikace anebo samostatná místní nebo účelová komunikace určená ke stání silničního motorového vozidla",
-          "každá volná plocha bez vymezení účelu",
-          "výhradně prostor uvnitř soukromé garáže",
-          "výhradně odstavná plocha určená pro železniční vozidla"
+          "Jako stavebně a provozně vymezenou plochu místní či účelové komunikace nebo samostatnou takovou komunikaci pro stání silničních motorových vozidel.",
+          "Jako každé krajnicové místo, kde vozidlo smí zastavit.",
+          "Výhradně jako odpočívku na dálnici.",
+          "Jako libovolnou volnou plochu v obci bez provozního vymezení."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Místní komunikaci vlastní obec; stavba dálnice, silnice a místní komunikace není součástí pozemku. Právní opora: § 12 odst. 6 zákona o pozemních komunikacích."
+        "why": "Pro tuto definici je rozhodný účel stání a zákonem vymezený vztah k místní nebo účelové komunikaci. Odpočívku vymezuje samostatně § 12 odst. 5."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "L2",
