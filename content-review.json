@@ -8436,8 +8436,25 @@
       "contentSha256": "fee279ff5ac114964dcce11090539197baeb3012b2ab0078521584497f11d6fb"
     },
     "J7": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 133/1985 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 40, J7; § 32 písm. a) a b), § 40 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1985/133"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 133/1985 Sb.",
+        "locator": "§ 32 písm. a) a b), § 40 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/1985-133",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Pravidlo se týká posuzování podkladů a ověřování podle § 31 odst. 1 písm. b) a c). Obecné vyloučení tohoto rozsahu dozoru u kategorie 0 a I se posuzuje podle § 40 odst. 1."
+      },
+      "contentSha256": "dce81ebf220d388ed1bf082de3960a6e82f39b4d9574debdf8e966319ac83e5c"
     },
     "J8": {
       "pass1": {
@@ -8461,8 +8478,25 @@
       "contentSha256": "b55b76057503e69a7e15ada55eae002d0d23e870521cc04d9676a28e2f4cd17d"
     },
     "J9": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 40, J9; § 31 a příloha č. 1 část 14",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2008/23"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "§ 31 a příloha č. 1 část 14",
+        "source": "https://www.zakonyprolidi.cz/cs/2008-23",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Přesné označení uvádí příloha č. 1 část 14. Tato otázka ověřuje odkaz ve vyhlášce; neurčuje technické požadavky uvnitř normy."
+      },
+      "contentSha256": "ae599a4c866f210d4ed3a2f277cf7d12458751230495db83b6a528740cbd44af"
     },
     "J10": {
       "pass1": {
@@ -8507,8 +8541,25 @@
       "contentSha256": "812bdd0c0a04c2ae3ca2d4d185837c1232daad529573c4eb8a5505e425e858bd"
     },
     "J12": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška č. 246/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 41, J12; § 1 písm. f)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2001/246"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška č. 246/2001 Sb.",
+        "locator": "§ 1 písm. f)",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-246",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Pokud pro danou oblast neexistuje platná ČSN, musí být uznávaný normativní dokument veřejně dostupný."
+      },
+      "contentSha256": "8e9724995961131f2e9991a2429051139efb5c984b2b1957444469659ef699b1"
     },
     "J13": {
       "pass1": {
@@ -9078,48 +9129,235 @@
       "contentSha256": "e1752bf8a36a5e3723ef21009c6dba218ffec49eb86d8576c249adc8adfd35c7"
     },
     "J40": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška č. 246/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 43, J40; § 41",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2001/246"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška č. 246/2001 Sb.",
+        "locator": "§ 41",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-246",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "§ 41 vyhlášky o požární prevenci upravuje mimo jiné členění řešení a náležitosti jeho částí."
+      },
+      "contentSha256": "5e3804efdff39fea770d14b3798f39a950a82ca585dd5c1cc0d4b78274f9ff2b"
     },
     "J41": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 133/1985 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 44, J41; § 40 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1985/133"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 133/1985 Sb.",
+        "locator": "§ 40 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/1985-133",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Výluka míří na konkrétní části dozoru, nikoli na všechny pravomoci orgánů požární ochrany."
+      },
+      "contentSha256": "2e03abd100801a925fd73348b2361578e5b5433561369df3048e803e5186c6d4"
     },
     "J42": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 133/1985 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 44, J42; § 39 odst. 1 a § 40 odst. 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1985/133"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 133/1985 Sb.",
+        "locator": "§ 39 odst. 1 a § 40 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/1985-133",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "I stavba kategorie I potřebuje požárně bezpečnostní řešení, přestože se na ni nevztahuje dozor podle § 31 odst. 1 písm. b) a c)."
+      },
+      "contentSha256": "f7a45f6fc6934ca1df5b20cac75a8bda2716aab76d16f4bd5cc124332a31a0b5"
     },
     "J43": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 133/1985 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 44, J43; § 39 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1985/133"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 133/1985 Sb.",
+        "locator": "§ 39 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/1985-133",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Kategorie 0 nepředstavuje zvláštní nebezpečí, I označuje mírné, II vyšší a III vysoké nebezpečí."
+      },
+      "contentSha256": "207e6de07ec2938492f21562ea28d86a0bffccd123679d875ec3159872addbce"
     },
     "J44": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 133/1985 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 44, J44; § 31 odst. 6 písm. a); novela č. 215/2026 Sb., čl. V body 6–7",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1985/133"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 133/1985 Sb.",
+        "locator": "§ 31 odst. 6 písm. a); novela č. 215/2026 Sb., čl. V body 6–7",
+        "source": "https://www.zakonyprolidi.cz/cs/1985-133",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Určení orgánu zůstává stejné. Do 31. 12. 2026 jde o závazné stanovisko; od 1. 1. 2027 zákon pro kategorii II stanoví vyjádření. Pro rozběhnutá řízení a postupy platí přechodná pravidla."
+      },
+      "contentSha256": "5a711c62886f12b9989e28325f0e9d555030c5aad1fc8e9993338c17adfb2408"
     },
     "J45": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 133/1985 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 44, J45; § 31 odst. 6 písm. b)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1985/133"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 133/1985 Sb.",
+        "locator": "§ 31 odst. 6 písm. b)",
+        "source": "https://www.zakonyprolidi.cz/cs/1985-133",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Kategorie III má jiný nadřízený orgán než kategorie II. Závazné stanovisko zůstává pro kategorii III i po změně účinné od 1. 1. 2027."
+      },
+      "contentSha256": "8a5fafe31bbca9aafe94056dc8b2d8d054c68d11c16a622c1dd48403abbe2569"
     },
     "J46": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška č. 460/2021 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 44, J46; § 1 a § 3–9",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2021/460"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška č. 460/2021 Sb.",
+        "locator": "§ 1 a § 3–9",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-460",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Základní kategorie vymezuje zákon o požární ochraně. Kritéria a charakteristiky pro zařazení upravuje uvedená prováděcí vyhláška."
+      },
+      "contentSha256": "9e1f4890510aafbc4e94cc57a8152e5c91f4a87ea81f1ec27f26e8a71a9fc98a"
     },
     "J47": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška č. 460/2021 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 44, J47; § 2 písm. e)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2021/460"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška č. 460/2021 Sb.",
+        "locator": "§ 2 písm. e)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-460",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Posuzuje se využití stavby nebo její části. Třída využití je jedno z hledisek a není totožná s kategorií stavby."
+      },
+      "contentSha256": "924a1527c6af367a03cca33acf8dbca93a3e9d1a7c91d3409e9e83fcea84325c"
     },
     "J48": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška č. 460/2021 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 44, J48; § 2 písm. c) a d)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2021/460"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška č. 460/2021 Sb.",
+        "locator": "§ 2 písm. c) a d)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-460",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Vyhláška stanoví pro budovu jiné vymezení výšky v § 2 písm. c)."
+      },
+      "contentSha256": "756dbf7cfe0c4333c110308c615026c1c664f049818dd8604bf8122de9860259"
     },
     "J49": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška č. 460/2021 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 44, J49; § 5 odst. 3 písm. e) a odst. 4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2021/460"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška č. 460/2021 Sb.",
+        "locator": "§ 5 odst. 3 písm. e) a odst. 4",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-460",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Pátá třída zahrnuje prostor pro osoby, které při požáru potřebují k evakuaci asistenci dalších osob."
+      },
+      "contentSha256": "0c5cac1629e3b696dd05eea9a3dcf603e8b3e633a50b452a891da3d058b2e75e"
     },
     "J50": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška č. 460/2021 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 44, J50; § 3 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2021/460"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška č. 460/2021 Sb.",
+        "locator": "§ 3 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-460",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Předmětem zařazení je celá jednotlivá stavba, nikoli její podlaží nebo soubor jako jediná stavba."
+      },
+      "contentSha256": "65b5b02191109d6660e2515c8514d5975b703a7abbd03f8ab01ccffa970cbdf8"
     },
     "K1": {
       "pass1": {
@@ -11140,8 +11378,25 @@
       "contentSha256": "fb6340b55f0f7857d5030e1e8fd3961871370b088aa491f65098ce4a1e3fd53f"
     },
     "J4": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Požárně bezpečnostní řešení a státní dozor",
+        "locator": "Zákon č. 133/1985 Sb., navazující vyhlášky a novela č. 215/2026 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Zkontrolováno čtrnáct zkušebních klíčů a oba bloky. U J44 doplněno nové znění otázky ČKAIT."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Požárně bezpečnostní řešení a státní dozor",
+        "locator": "§ 31–33 a § 39–40 zákona č. 133/1985 Sb.; vyhlášky č. 23/2008 Sb., 246/2001 Sb. a 460/2021 Sb.; čl. V, VI a LXXXV zákona č. 215/2026 Sb.",
+        "source": "https://e-sbirka.gov.cz/sb/1985/133",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026 a vyhlášené znění účinné od 1. 1. 2027",
+        "checked": "2026-12-11",
+        "findings": "Ověřeno čtrnáct otázek a oba bloky. Rozlišena povinnost PBŘ, rozsah dozoru, příslušnost orgánů a datum změny druhu výstupu."
+      },
+      "contentSha256": "6e55e9d85e16f58dc78655791364761dfb71121e13b7bc3e3e555c173fd7646e"
     },
     "K1": {
       "pass1": {

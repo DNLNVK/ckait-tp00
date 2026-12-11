@@ -10807,18 +10807,19 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "J",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákon 133/1985 Sb.; vyhlášky 23/2008 Sb., 246/2001 Sb., 460/2021 Sb.; normové otázky podle podkladu ČKAIT, nikoli nezávisle ověřené úplné texty ČSN. Číselné hodnoty platí v kontextu uvedeného předpisu; bezpečnost konkrétní práce posuzuj samostatně.",
+    "source": "ČKAIT, vydání V1 ze 4. 12. 2026, str. 40–44; zákon č. 133/1985 Sb., vyhlášky č. 23/2008 Sb., č. 246/2001 Sb. a č. 460/2021 Sb. Ověřeno k 11. 12. 2026, u J44 a J45 odlišeno znění od 1. 1. 2027.",
     "blocks": [
       {
         "title": "PBŘ, normativní požadavky a kategorie staveb",
         "intro": "Kategorie stavby podle požární ochrany není totéž co kategorie staveb podle stavebního zákona.",
         "paragraphs": [
-          "Obsah a rozsah PBŘ stanoví § 41 vyhlášky 246/2001 Sb. Normativní požadavek je konkrétní technický požadavek normy, jehož dodržení splňuje daný požadavek vyhlášky; není-li ČSN, uplatní se vymezená veřejně dostupná uznávaná specifikace. Změny staveb se dle podkladu posuzují podle ČSN 73 0834.",
-          "Kategorie 0 nepředstavuje zvláštní nebezpečí, I mírné, II vyšší a III vysoké. PBŘ se zpracovává pro I–III. Státní požární dozor podle § 31 odst. 1 písm. b) a c) se nevykonává u 0 a I; neznamená to zrušení všech povinností požární ochrany.",
-          "Kritéria kategorizace stanoví vyhláška 460/2021 Sb. Závisí na druhu, parametrech a využití stavby. Kategorie podle požárního zákona není automaticky odvozena z označení jednoduchá či drobná stavba."
+          "Požárně bezpečnostní řešení (PBŘ) se podle zákona zpracovává pro kategorie I, II a III. V něm se prokazuje soulad návrhu s technickými podmínkami požární ochrany. Obsah a rozsah PBŘ stanoví § 41 vyhlášky o požární prevenci.",
+          "Zákon vymezuje čtyři kategorie: 0 bez zvláštního nebezpečí, I s mírným, II s vyšším a III s vysokým nebezpečím. U kategorií 0 a I se nevykonává státní požární dozor podle § 31 odst. 1 písm. b) a c). To je jiná otázka než povinnost zpracovat PBŘ.",
+          "Normativní požadavek je v tomto kontextu konkrétní technický požadavek ČSN. Chybí-li v dané oblasti platná ČSN, uplatní se konkrétní technická specifikace z veřejně dostupného uznávaného normativního dokumentu. U změn dokončené stavby, změn v užívání a při údržbě odkazuje § 31 vyhlášky č. 23/2008 Sb. na ČSN 73 0834.",
+          "Kritéria a charakteristiky pro zařazení do kategorií konkretizuje vyhláška č. 460/2021 Sb. Samotné písmeno nebo číslo v jiné klasifikaci stavby toto zařazení nenahrazuje."
         ],
-        "example": "Stavba kategorie I nepotřebuje výkon uvedeného rozsahu státního požárního dozoru, ale PBŘ se pro ni zpracovává. Právě zde je důležité nezaměnit dvě rozdílné povinnosti.",
-        "key": "PBŘ I–III; dozor v uvedeném rozsahu II–III; kategorie 0–III podle požárních předpisů.",
+        "example": "Pokud stavba patří do kategorie I, podle § 40 se pro ni zpracuje PBŘ, i když se dokumentace neposuzuje v rámci státního požárního dozoru podle § 31 odst. 1 písm. b) a c).",
+        "key": "PBŘ: I, II, III. Výluka z dozoru podle písm. b) a c): 0 a I.",
         "ids": [
           "J9",
           "J12",
@@ -10829,27 +10830,29 @@ const lectureData = [
           "J46"
         ],
         "check": {
-          "q": "Vyžaduje stavba kategorie I požárně bezpečnostní řešení?",
+          "q": "Zpracovává se PBŘ pro stavbu kategorie I, i když se na ni nevztahuje uvedený rozsah dozoru?",
           "a": [
             "Ano.",
-            "Ne, protože se nevykonává uvedený rozsah dozoru.",
-            "Ne, pokud je soukromá."
+            "Ne."
           ],
           "correct": 0,
-          "why": "§ 40 odst. 2 zákona o požární ochraně."
+          "why": "I stavba kategorie I potřebuje požárně bezpečnostní řešení, přestože se na ni nevztahuje dozor podle § 31 odst. 1 písm. b) a c)."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 133/1985 Sb., § 39 a 40; vyhláška č. 246/2001 Sb., § 1 písm. f) a § 41; vyhláška č. 23/2008 Sb., § 31 a příloha č. 1 část 14; vyhláška č. 460/2021 Sb."
+        ]
       },
       {
         "title": "Příslušné orgány a posuzování celé stavby",
         "intro": "Při kategorizaci se hodnotí skutečný způsob využití, nikoli pouze jednotlivá místnost.",
         "paragraphs": [
-          "Stavba se kategorizuje jako celek, každá jednotlivá stavba. Třída využití posuzuje podmínky objektové evakuace včetně spánku, veřejnosti a osob vyžadujících asistenci; nejvyšší je pátá třída. U stavby, která není budovou, se pro vymezený účel posuzuje výška nadzemní části s předpokládaným pobytem osob nebo vedením zásahu.",
-          "Ministerstvo vnitra vykonává vymezený státní požární dozor u staveb na území dvou či více krajů nebo u vyhrazených případů. Nadřízeným orgánem pro přezkum závazného stanoviska krajského HZS je u kategorie II ředitel krajského HZS, u III MV – generální ředitelství HZS ČR.",
-          "Příslušnost orgánu a zpracování PBŘ jsou odlišné otázky. Při změně využití je třeba ověřit, zda se nemění kategorizace a požadavky na evakuaci."
+          "V zákonem určeném rozsahu vykonává stavební část požárního dozoru krajský HZS; u staveb na území dvou nebo více krajů nebo u staveb, které si vyhradí, jej podle § 32 vykonává Ministerstvo vnitra.",
+          "U výstupu krajského HZS je pro kategorii II nadřízený ředitel krajského HZS, pro kategorii III Ministerstvo vnitra – generální ředitelství HZS ČR. Klíč ČKAIT u kategorie II už používá vyjádření podle novely účinné od 1. 1. 2027. Do 31. 12. 2026 je podle dosavadního režimu výstupem závazné stanovisko. U kategorie III zůstává závazné stanovisko. Pro rozběhnutá řízení a postupy má novela přechodná pravidla.",
+          "Třída využití zohledňuje podmínky evakuace, zejména spánek osob, přístup veřejnosti a potřebu asistence. Pátá třída je nejvyšší. Při více účelech lze určit odlišné třídy pro části stavby. Každá jednotlivá stavba se však zařazuje do výsledné požární kategorie jako celek, i když je součástí souboru staveb.",
+          "U stavby, která není budovou, se pro kategorizaci používá výška nadzemní části, v níž se očekává pobyt osob nebo vedení zásahu. U budov má vyhláška samostatnou definici."
         ],
-        "example": "Budova začne sloužit osobám, jejichž evakuace vyžaduje asistenci. Změna provozu může ovlivnit třídu využití i kategorii; nelze použít původní posouzení bez ověření.",
-        "key": "Kategorie se určuje pro celou jednotlivou stavbu; třídy využití 1–5; u přezkumu stanoviska rozliš II a III.",
+        "example": "Pokud jeden záměr zahrnuje dvě samostatné stavby, výsledná požární kategorie se určí každé z nich zvlášť. Neodvozuje se pro obě jen z většího objektu.",
+        "key": "Kategorie II: v režimu od 1. 1. 2027 vyjádření; kategorie III: závazné stanovisko. Kategorie se stanoví každé jednotlivé stavbě jako celku.",
         "ids": [
           "J7",
           "J44",
@@ -10860,202 +10863,204 @@ const lectureData = [
           "J50"
         ],
         "check": {
-          "q": "Kategorizuje se stavba podle vyhlášky 460/2021 Sb. pouze po požárních úsecích?",
+          "q": "Kdo je u kategorie II nadřízeným orgánem, když krajský HZS vydá zákonem stanovený výstup?",
           "a": [
-            "Ne, každá jednotlivá stavba jako celek.",
-            "Ano.",
-            "Ano, pokud má více podlaží."
+            "Ředitel hasičského záchranného sboru kraje.",
+            "Ministerstvo vnitra – generální ředitelství HZS ČR."
           ],
           "correct": 0,
-          "why": "§ 3 odst. 1 stanoví kategorizaci celku."
+          "why": "Určení orgánu zůstává stejné. Do 31. 12. 2026 jde o závazné stanovisko; od 1. 1. 2027 zákon pro kategorii II stanoví vyjádření. Pro rozběhnutá řízení a postupy platí přechodná pravidla."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 133/1985 Sb., § 31 odst. 3 a 6, § 32 a 33; zákon č. 215/2026 Sb., čl. V body 6–7, čl. VI a LXXXV; vyhláška č. 460/2021 Sb., § 2 písm. c) až e), § 3 odst. 1 a § 5."
+        ]
       }
     ],
     "exam": [
       {
         "id": "J9",
-        "q": "Při změně dokončené stavby, změně v užívání stavby nebo při udržovacích pracích se podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, postupuje…",
+        "q": "Na kterou normu vyhláška výslovně odkazuje při změně dokončené stavby, změně v užívání nebo při udržovacích pracích?",
         "a": [
-          "podle ČSN 73 0834 Požární bezpečnost staveb – změny staveb",
-          "výhradně podle normy pro akustiku budov",
-          "výhradně podle normy pro zakládání staveb",
-          "pouze podle normy ČSN 73 4130"
+          "ČSN 73 0834 – Požární bezpečnost staveb – Změny staveb.",
+          "ČSN 73 0831 – Shromažďovací prostory.",
+          "ČSN 73 0802 – Nevýrobní objekty.",
+          "ČSN 73 4130 – Schodiště a šikmé rampy."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: PBŘ I–III; dozor v uvedeném rozsahu II–III; kategorie 0–III podle požárních předpisů. Právní opora: § 31 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, ve znění pozdějších předpisů, ČSN 73 0834 Požární bezpečnost staveb – Změny staveb."
+        "why": "Přesné označení uvádí příloha č. 1 část 14. Tato otázka ověřuje odkaz ve vyhlášce; neurčuje technické požadavky uvnitř normy."
       },
       {
         "id": "J12",
-        "q": "Normativním požadavkem se podle vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci), rozumí…",
+        "q": "Co je normativní požadavek ve smyslu vyhlášky o požární prevenci?",
         "a": [
-          "konkrétní technický požadavek obsažený v české technické normě, jehož dodržením se považuje požadavek příslušného ustanovení vyhlášky za splněný; neexistuje-li pro příslušnou oblast platná česká technická norma, považuje se za normativní požadavek konkrétní technická specifikace obsažená ve veřejně dostupném uznávaném normativním dokumentu",
-          "libovolné doporučení dodavatele bez vazby na předpis",
-          "každý požadavek uvedený v cenové nabídce",
-          "výhradně pokyn stavebníka bez vztahu k technické normě"
+          "Konkrétní technický požadavek ČSN, jehož splnění vyhoví příslušnému ustanovení vyhlášky, případně specifikace z uznávaného dokumentu, chybí-li platná ČSN.",
+          "Jakékoli doporučení výrobce bez dalších podmínek.",
+          "Každý údaj ze stavebního deníku.",
+          "Pouze požadavek sjednaný ve smlouvě o dílo."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: PBŘ I–III; dozor v uvedeném rozsahu II–III; kategorie 0–III podle požárních předpisů. Právní opora: § 1 písm. f) vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)."
+        "why": "Pokud pro danou oblast neexistuje platná ČSN, musí být uznávaný normativní dokument veřejně dostupný."
       },
       {
         "id": "J40",
-        "q": "Obsah a rozsah požárně bezpečnostního řešení stanoví…",
+        "q": "Které ustanovení upravuje obsah a rozsah požárně bezpečnostního řešení stavby?",
         "a": [
-          "§ 41 vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)",
-          "§ 52 katastrálního zákona",
-          "§ 6 občanského zákoníku",
-          "příloha č. 2 živnostenského zákona"
+          "§ 41 vyhlášky č. 246/2001 Sb.",
+          "§ 31 vyhlášky č. 23/2008 Sb.",
+          "§ 39 zákona č. 133/1985 Sb.",
+          "§ 3 vyhlášky č. 460/2021 Sb."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: PBŘ I–III; dozor v uvedeném rozsahu II–III; kategorie 0–III podle požárních předpisů. Právní opora: § 41 vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)."
+        "why": "§ 41 vyhlášky o požární prevenci upravuje mimo jiné členění řešení a náležitosti jeho částí."
       },
       {
         "id": "J41",
-        "q": "U staveb kterých kategorií se nevykonává státní požární dozor v rozsahu § 31 odst. 1 písm. b) a c) zákona o požární ochraně?",
+        "q": "U kterých kategorií staveb se nevykonává státní požární dozor v rozsahu § 31 odst. 1 písm. b) a c)?",
         "a": [
-          "Kategorie 0 a I.",
-          "Kategorie II a III.",
-          "Pouze kategorie III.",
-          "Všechny kategorie."
+          "U kategorií 0 a I.",
+          "Pouze u kategorie 0.",
+          "U kategorií I a II.",
+          "U kategorií II a III."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: PBŘ I–III; dozor v uvedeném rozsahu II–III; kategorie 0–III podle požárních předpisů. Právní opora: § 40 odst. 1 zákona č. 133/1985 Sb., o požární ochraně."
+        "why": "Výluka míří na konkrétní části dozoru, nikoli na všechny pravomoci orgánů požární ochrany."
       },
       {
         "id": "J42",
-        "q": "Požárně bezpečnostní řešení se zpracovává pro stavby…",
+        "q": "Pro které kategorie se podle zákona o požární ochraně zpracovává požárně bezpečnostní řešení?",
         "a": [
-          "kategorie I, II a III",
-          "pouze kategorie 0",
-          "pouze kategorie III",
-          "všechny stavby včetně kategorie 0 bez výjimky"
+          "Pro kategorie I, II a III.",
+          "Pouze pro kategorie II a III.",
+          "Pouze pro kategorii III.",
+          "Pro všechny kategorie včetně 0."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: PBŘ I–III; dozor v uvedeném rozsahu II–III; kategorie 0–III podle požárních předpisů. Právní opora: § 40 odst. 2 zákona č. 133/1985 Sb., o požární ochraně."
+        "why": "I stavba kategorie I potřebuje požárně bezpečnostní řešení, přestože se na ni nevztahuje dozor podle § 31 odst. 1 písm. b) a c)."
       },
       {
         "id": "J43",
-        "q": "Z hlediska požární bezpečnosti a ochrany obyvatelstva se stavba člení na…",
+        "q": "Jaké je pořadí kategorií staveb podle míry nebezpečí od nejnižší po nejvyšší?",
         "a": [
-          "stavbu kategorie 0 – nepředstavující zvláštní nebezpečí, stavbu kategorie I – představující mírné nebezpečí, stavbu kategorie II – představující vyšší nebezpečí a stavbu kategorie III – představující vysoké nebezpečí",
-          "stavby pouze kategorie A a B",
-          "stavby pouze drobné a vyhrazené podle stavebního zákona",
-          "stavby pouze kategorie 0 a I"
+          "0, I, II, III.",
+          "I, 0, II, III.",
+          "0, II, I, III.",
+          "I, II, III, IV."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: PBŘ I–III; dozor v uvedeném rozsahu II–III; kategorie 0–III podle požárních předpisů. Právní opora: § 39 odst. 1 zákona č. 133/1985 Sb., o požární ochraně."
+        "why": "Kategorie 0 nepředstavuje zvláštní nebezpečí, I označuje mírné, II vyšší a III vysoké nebezpečí."
       },
       {
         "id": "J46",
-        "q": "Kritéria a charakteristiku stavby pro její zařazení do kategorie z hlediska požární bezpečnosti a ochrany obyvatelstva stanoví…",
+        "q": "Který předpis stanoví kritéria a charakteristiky pro zařazení stavby do kategorie požární bezpečnosti a ochrany obyvatelstva?",
         "a": [
-          "vyhláška č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva",
-          "vyhláška č. 146/2024 Sb. o požadavcích na výstavbu",
-          "zákon č. 256/2013 Sb. o katastru nemovitostí",
-          "vyhláška č. 131/2024 Sb. o dokumentaci staveb"
+          "Vyhláška č. 460/2021 Sb.",
+          "Vyhláška č. 246/2001 Sb.",
+          "Vyhláška č. 23/2008 Sb.",
+          "Nařízení vlády č. 591/2006 Sb."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: PBŘ I–III; dozor v uvedeném rozsahu II–III; kategorie 0–III podle požárních předpisů. Právní opora: Vyhláška č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva."
+        "why": "Základní kategorie vymezuje zákon o požární ochraně. Kritéria a charakteristiky pro zařazení upravuje uvedená prováděcí vyhláška."
       },
       {
         "id": "J7",
-        "q": "Ministerstvo vnitra vykonává státní požární dozor podle § 31 odst. 1 písm. b) a c) zákona č. 133/1985 Sb., o požární ochraně u staveb…",
+        "q": "Kdy vykonává Ministerstvo vnitra podle § 32 stavební část státního požárního dozoru, pokud se tento dozor u stavby vykonává?",
         "a": [
-          "které se mají uskutečnit na území dvou nebo více krajů, nebo u staveb, které si vyhradí",
-          "výhradně u staveb drobných",
-          "u všech staveb bez ohledu na jejich územní působnost a vyhrazení",
-          "pouze u staveb v soukromém vlastnictví"
+          "U stavby na území dvou nebo více krajů nebo u stavby, kterou si vyhradí.",
+          "U každé stavby přesahující hranici obce.",
+          "U všech staveb kategorie I v jednom kraji.",
+          "Pouze tehdy, pokud stavba leží přesně ve třech krajích."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Kategorie se určuje pro celou jednotlivou stavbu; třídy využití 1–5; u přezkumu stanoviska rozliš II a III. Právní opora: § 32 a), b) zákona č. 133/1985 Sb., o požární ochraně."
+        "why": "Pravidlo se týká posuzování podkladů a ověřování podle § 31 odst. 1 písm. b) a c). Obecné vyloučení tohoto rozsahu dozoru u kategorie 0 a I se posuzuje podle § 40 odst. 1."
       },
       {
         "id": "J44",
-        "q": "Nadřízeným správním orgánem příslušným ke zrušení, potvrzení nebo změně závazného stanoviska na úseku požární ochrany vydaného hasičským záchranným sborem kraje je u stavby kategorie II…",
+        "q": "Kdo je u stavby kategorie II nadřízeným orgánem pro potvrzení, změnu nebo zrušení příslušného výstupu vydaného krajským HZS?",
         "a": [
-          "ředitel hasičského záchranného sboru kraje",
-          "Ministerstvo financí",
-          "katastrální úřad",
-          "Ministerstvo vnitra – generální ředitelství HZS ČR jako orgán příslušný pro každou kategorii bez rozdílu"
+          "Ředitel hasičského záchranného sboru kraje.",
+          "Ministerstvo vnitra – generální ředitelství HZS ČR.",
+          "Hejtman kraje.",
+          "Obecní stavební úřad."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Kategorie se určuje pro celou jednotlivou stavbu; třídy využití 1–5; u přezkumu stanoviska rozliš II a III. Právní opora: § 31 odst. 6 písm. a) zákona č. 133/1985 Sb., o požární ochraně."
+        "why": "Určení orgánu zůstává stejné. Do 31. 12. 2026 jde o závazné stanovisko; od 1. 1. 2027 zákon pro kategorii II stanoví vyjádření. Pro rozběhnutá řízení a postupy platí přechodná pravidla."
       },
       {
         "id": "J45",
-        "q": "Nadřízeným správním orgánem příslušným ke zrušení, potvrzení nebo změně závazného stanoviska na úseku požární ochrany vydaného hasičským záchranným sborem kraje je u stavby kategorie III…",
+        "q": "Kdo je u stavby kategorie III nadřízeným orgánem pro potvrzení, změnu nebo zrušení závazného stanoviska krajského HZS?",
         "a": [
-          "Ministerstvo vnitra – generální ředitelství hasičského záchranného sboru České republiky",
-          "ředitel hasičského záchranného sboru kraje",
-          "katastrální úřad",
-          "Ministerstvo dopravy"
+          "Ministerstvo vnitra – generální ředitelství Hasičského záchranného sboru ČR.",
+          "Ředitel hasičského záchranného sboru kraje.",
+          "Stavební úřad obce.",
+          "Krajská hygienická stanice."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Kategorie se určuje pro celou jednotlivou stavbu; třídy využití 1–5; u přezkumu stanoviska rozliš II a III. Právní opora: § 31 odst. 6 písm. b) zákona č. 133/1985 Sb., o požární ochraně."
+        "why": "Kategorie III má jiný nadřízený orgán než kategorie II. Závazné stanovisko zůstává pro kategorii III i po změně účinné od 1. 1. 2027."
       },
       {
         "id": "J47",
-        "q": "Třídou využití se pro potřeby kategorizace staveb z hlediska požární bezpečnosti a ochrany obyvatelstva rozumí…",
+        "q": "Proč se při požární kategorizaci hodnotí třída využití stavby?",
         "a": [
-          "kritérium, podle kterého se hodnotí stavba na základě podmínek objektové evakuace, a to s ohledem na využití stavby nebo její části pro spánek osob, pro veřejnost, nebo pro užívání osobami, jejichž evakuace při požáru je podmíněna asistencí dalších osob",
-          "kritérium podle ceny pozemku",
-          "kritérium podle použitého druhu základů",
-          "kritérium výhradně podle počtu parkovacích míst"
+          "Kvůli podmínkám evakuace s ohledem na spánek osob, přístup veřejnosti a potřebu asistence při evakuaci.",
+          "Kvůli určení ceny stavebního pozemku.",
+          "Pouze kvůli zatřídění konstrukčních výrobků.",
+          "Pouze kvůli určení počtu nadzemních podlaží."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Kategorie se určuje pro celou jednotlivou stavbu; třídy využití 1–5; u přezkumu stanoviska rozliš II a III. Právní opora: § 2 písm. e) vyhlášky č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva."
+        "why": "Posuzuje se využití stavby nebo její části. Třída využití je jedno z hledisek a není totožná s kategorií stavby."
       },
       {
         "id": "J48",
-        "q": "Výškou stavby u stavby, která není budovou podle vyhlášky č. 460/2021 Sb., o kategorizaci staveb, z hlediska požární bezpečnosti a ochrany obyvatelstva je:",
+        "q": "Jaká výška je pro požární kategorizaci rozhodná u stavby, která není budovou?",
         "a": [
-          "výška nadzemní části stavby, ve které se předpokládá pobyt osob nebo vedení požárního zásahu",
-          "hloubka základové spáry pod terénem",
-          "výhradně výška nejvyššího technického stožáru bez souvislosti s pobytem či zásahem",
-          "pouze výška nejnižšího podzemního podlaží"
+          "Výška nadzemní části, v níž se předpokládá pobyt osob nebo vedení požárního zásahu.",
+          "Vzdálenost mezi podlahami prvního a posledního nadzemního podlaží každé stavby.",
+          "Hloubka založení stavby.",
+          "Nadmořská výška nejvyššího bodu konstrukce."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Kategorie se určuje pro celou jednotlivou stavbu; třídy využití 1–5; u přezkumu stanoviska rozliš II a III. Právní opora: § 2 písm. d) vyhlášky č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva."
+        "why": "Vyhláška stanoví pro budovu jiné vymezení výšky v § 2 písm. c)."
       },
       {
         "id": "J49",
-        "q": "Nejvyšší třídou využití podle vyhlášky č. 460/2021 Sb., o kategorizaci staveb, z hlediska požární bezpečnosti a ochrany obyvatelstva je…",
+        "q": "Která třída využití je pro požární kategorizaci nejvyšší?",
         "a": [
-          "pátá třída využití",
-          "třetí třída využití",
-          "čtvrtá třída využití",
-          "šestá třída využití"
+          "Pátá.",
+          "Třetí.",
+          "Čtvrtá.",
+          "Šestá."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Kategorie se určuje pro celou jednotlivou stavbu; třídy využití 1–5; u přezkumu stanoviska rozliš II a III. Právní opora: § 5 odst. 4 vyhlášky č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva."
+        "why": "Pátá třída zahrnuje prostor pro osoby, které při požáru potřebují k evakuaci asistenci dalších osob."
       },
       {
         "id": "J50",
-        "q": "Stavba je podle vyhlášky č. 460/2021 Sb., o kategorizaci staveb z hlediska požární bezpečnosti a ochrany obyvatelstva zařazena do příslušné kategorie:",
+        "q": "Jak se pro požární kategorizaci posuzují jednotlivé stavby v souboru staveb?",
         "a": [
-          "vždycky jako celek, každá jednotlivá stavba",
-          "výhradně po jednotlivých požárních úsecích",
-          "vždy podle nejmenší místnosti stavby",
-          "pouze podle nejnižšího podlaží"
+          "Každá jednotlivá stavba se zařadí samostatně jako celek.",
+          "Všechny stavby v souboru dostanou automaticky tutéž kategorii.",
+          "Samostatnou kategorii dostane každé podlaží bez zařazení stavby.",
+          "Soubor se zařadí pouze podle největší stavby."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Kategorie se určuje pro celou jednotlivou stavbu; třídy využití 1–5; u přezkumu stanoviska rozliš II a III. Právní opora: § 3 odst. 1 vyhlášky č. 460/2021 Sb., o kategorizaci staveb z hlediska."
+        "why": "Předmětem zařazení je celá jednotlivá stavba, nikoli její podlaží nebo soubor jako jediná stavba."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "K1",

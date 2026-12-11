@@ -1714,6 +1714,26 @@ const legalReviewNotes = {
     "exam": "hadicové systémy pro prvotní zásah, a to v blízkosti přístupů ke schodištím nebo k východům, na únikových cestách a v místech s nebezpečím vzniku požáru, ve vzdálenosti nejvýše 25 m od sebe",
     "law": "Systémy se navrhují na každém podlaží. Vyhláška stanoví také umístění u přístupů ke schodištím nebo východům na únikových cestách a v místech s nebezpečím vzniku požáru.",
     "note": "Ve zkušebním klíči je před slovy „na únikových cestách“ čárka navíc. Výklad se drží vazby ve vyhlášce. Počet podlaží, projektovaná kapacita a mezní vzdálenost se shodují."
+  },
+  "J41": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 40 odst. 1, zákon č. 133/1985 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/1985/133",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/1985-133",
+    "exam": "kategorie 0 a I",
+    "law": "Výluka míří na konkrétní části dozoru, nikoli na všechny pravomoci orgánů požární ochrany.",
+    "note": "Klíč k otázce se týká posuzování podkladů a ověřování podmínek stavby podle písm. b) a c). Pro povinnost zpracovat PBŘ platí samostatný odstavec 2."
+  },
+  "J44": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 31 odst. 6 písm. a); novela č. 215/2026 Sb., čl. V body 6–7, zákon č. 133/1985 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/1985/133",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2026-215#cast3",
+    "exam": "ředitel Hasičského záchranného sboru kraje",
+    "law": "Určení orgánu zůstává stejné. Do 31. 12. 2026 jde o závazné stanovisko; od 1. 1. 2027 zákon pro kategorii II stanoví vyjádření. Pro rozběhnutá řízení a postupy platí přechodná pravidla.",
+    "note": "Klíč ČKAIT odpovídá znění od 1. 1. 2027. Cvičná otázka ověřuje kompetenci společnou pro oba režimy."
   }
 };
 const legalEdition='2026-11-25';

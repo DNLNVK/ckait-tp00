@@ -352,58 +352,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "J7": [
-    "U kterých staveb vykonává Ministerstvo vnitra státní požární dozor podle § 31 odst. 1 písm. b) a c)?",
-    null
-  ],
-  "J9": [
-    "Podle čeho se z hlediska požární ochrany postupuje při změnách dokončených staveb, užívání nebo údržbě?",
-    null
-  ],
-  "J12": [
-    "Co je normativní požadavek podle vyhlášky o požární prevenci?",
-    null
-  ],
-  "J40": [
-    "Který předpis stanoví obsah a rozsah požárně bezpečnostního řešení?",
-    null
-  ],
-  "J42": [
-    "Pro které kategorie staveb se zpracovává požárně bezpečnostní řešení?",
-    null
-  ],
-  "J43": [
-    "Na které kategorie se člení stavby z hlediska požární bezpečnosti a ochrany obyvatelstva?",
-    null
-  ],
-  "J44": [
-    "Kdo je nadřízeným orgánem pro přezkum uvedeného závazného stanoviska HZS kraje u stavby kategorie II?",
-    null
-  ],
-  "J45": [
-    "Kdo je nadřízeným orgánem pro přezkum uvedeného závazného stanoviska HZS kraje u stavby kategorie III?",
-    null
-  ],
-  "J46": [
-    "Který předpis stanovuje kritéria a charakteristiky pro kategorizaci staveb z hlediska požární bezpečnosti?",
-    null
-  ],
-  "J47": [
-    "Co je třída využití pro účely požární kategorizace staveb?",
-    null
-  ],
-  "J48": [
-    "Jak se vymezuje výška stavby, která není budovou, podle vyhlášky č. 460/2021 Sb.?",
-    null
-  ],
-  "J49": [
-    "Která je nejvyšší třída využití podle vyhlášky č. 460/2021 Sb.?",
-    null
-  ],
-  "J50": [
-    "Podle čeho je stavba zařazena do příslušné požární kategorie podle vyhlášky č. 460/2021 Sb.?",
-    null
-  ],
   "L3": [
     "Kdo je vlastníkem místní komunikace?",
     null
