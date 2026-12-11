@@ -12051,18 +12051,20 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 8,
     "topic": "M",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákony 254/2001 Sb., 274/2001 Sb. a stavební zákon. Výklad vychází ze zkušebního podkladu; zvláštní podmínky ověř v aktuálním předpisu.",
+    "source": "ČKAIT, vydání V1 ze 4. 12. 2026, str. 48 (Pozemní stavby); zákon č. 274/2001 Sb. Právní stav ověřen k 11. 12. 2026, u § 23 odst. 3 doplněna změna od 1. 1. 2027.",
     "blocks": [
       {
         "title": "Ochranné pásmo, připojení a odpovědnost",
         "intro": "Ochranné pásmo zajišťuje provoz a přístup k síti, nikoli pouze vzdálenost od osy potrubí.",
         "paragraphs": [
-          "Podle § 23 zákona 274/2001 Sb. činí základní pásmo řadů a stok do průměru 500 mm včetně 1,5 m na každou stranu od vnějšího líce, nad 500 mm 2,5 m. U průměru nad 200 mm s uložením dna hlouběji než 2,5 m se příslušná vzdálenost zvětšuje o 1 m. Nezaměňuj měření od vnějšího líce s měřením od osy.",
-          "Zemní práce, stavby a další omezení přístupu v pásmu vyžadují písemný souhlas vlastníka, případně provozovatele v zákonném režimu; zákon upravuje i další postup při nezískání souhlasu.",
-          "Přípojku pořizuje odběratel na své náklady, není-li dohodnuto jinak. Vlastník či provozovatel veřejného vodovodu nebo kanalizace umožní připojení, pokud to dovolují kapacitní a technické možnosti."
+          "Ochranné pásmo vodovodního řadu nebo kanalizační stoky se měří vodorovně na obě strany od vnějšího líce stěny. Základ je 1,5 m do průměru 500 mm včetně a 2,5 m nad 500 mm. Je-li průměr nad 200 mm a dno uložené hlouběji než 2,5 m pod upraveným povrchem, přidá se 1 m na každou stranu.",
+          "Od 1. 1. 2027 novela na konec § 23 odst. 3 přidává podmínku pro případy, kdy bylo postupem podle stavebního zákona stanoveno jinak. Číselné hodnoty se v zákoně nemění.",
+          "K zemním pracím a stavbám v pásmu se vyžaduje písemný souhlas vlastníka vodovodu či kanalizace, případně provozovatele, pokud to vyplývá ze smlouvy. Pokud souhlas nezískáš, zákon umožňuje požádat stavební úřad o povolení činnosti podle § 23 odst. 5.",
+          "Přípojku obecně pořizuje odběratel na své náklady, pokud není dohodnuto jinak. Opravy a údržbu přípojek uložených ve veřejném prostranství zajišťuje provozovatel ze svých provozních nákladů.",
+          "Vlastník, případně provozovatel zmocněný vlastníkem, umožní připojení, pokud to dovolují kapacitní a technické možnosti. Zákon zakazuje podmiňovat připojení vyžadováním finančního či jiného plnění; současně upravuje, kdo nese náklady na realizaci přípojky."
         ],
-        "example": "Řad o průměru 300 mm je uložen dnem 3 m pod povrchem. Základní pásmo 1,5 m se podle uvedeného pravidla zvětšuje o 1 m na každé straně. Před zemními pracemi se ověří skutečná poloha a souhlasy.",
-        "key": "Do 500 mm: 1,5 m; nad 500 mm: 2,5 m od líce; za stanovených podmínek +1 m.",
+        "example": "Vodovodní řad má průměr 300 mm a dno 3 m pod upraveným povrchem. Ke vzdálenosti 1,5 m se přidá 1 m: podle zákonného pravidla vychází 2,5 m na každou stranu od vnějšího líce. Pokud by průměr byl přesně 200 mm, navýšení podle písm. c) by se neuplatnilo.",
+        "key": "Pásmo se měří od vnějšího líce. K navýšení o 1 m musí být splněn průměr i hloubka dna. Pořízení, opravy a povolení prací mají odlišná pravidla.",
         "ids": [
           "M9",
           "M10",
@@ -12071,85 +12073,88 @@ const lectureData = [
           "M19"
         ],
         "check": {
-          "q": "Měří se ochranné pásmo řadu od jeho osy?",
+          "q": "Přičte se podle § 23 odst. 3 písm. c) jeden metr u řadu o průměru 300 mm, pokud je dno přesně 2,5 m pod upraveným povrchem?",
           "a": [
-            "Ne, od vnějšího líce.",
-            "Ano, vždy.",
-            "Ano, pokud je potrubí plastové."
+            "Ne. Dno musí být hlouběji než 2,5 m.",
+            "Ano, stačí hloubka přesně 2,5 m.",
+            "Ano, u průměru 300 mm se přičítá vždy."
           ],
           "correct": 0,
-          "why": "§ 23 používá vnější líc."
+          "why": "Průměr musí být větší než 200 mm a hloubka dna větší než 2,5 m. Obě podmínky musí platit současně."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 274/2001 Sb., § 3 odst. 6–7, § 8 odst. 5 a § 23 odst. 3–5; zákon č. 215/2026 Sb., čl. LI bod 2 a čl. LXXXV."
+        ]
       }
     ],
     "exam": [
       {
         "id": "M9",
-        "q": "Jaká je základní šířka ochranného pásma vodovodního řadu či kanalizační stoky do průměru 500 mm na každou stranu od vnějšího líce?",
+        "q": "Jaká je základní vodorovná šířka ochranného pásma na každou stranu od vnějšího líce řadu nebo stoky o průměru přesně 500 mm?",
         "a": [
-          "1,5 m",
-          "0,5 m",
-          "1,0 m",
-          "2,5 m"
+          "1,5 m.",
+          "2,5 m.",
+          "1,0 m.",
+          "3,5 m."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Do 500 mm: 1,5 m; nad 500 mm: 2,5 m od líce; za stanovených podmínek +1 m. Právní opora: § 23 odst. 3 zákona o vodovodech a kanalizacích."
+        "why": "Průměr 500 mm ještě spadá do nižšího pásma. Jde o základní vzdálenost; u průměru nad 200 mm a dna hlouběji než 2,5 m pod upraveným povrchem se zvyšuje o 1 m na každou stranu."
       },
       {
         "id": "M10",
-        "q": "Jaká je základní šířka ochranného pásma vodovodního řadu či kanalizační stoky o průměru nad 500 mm na každou stranu od vnějšího líce (bez případného rozšíření kvůli hloubce uložení)?",
+        "q": "Jaká je základní vodorovná šířka ochranného pásma na každou stranu od vnějšího líce řadu nebo stoky s průměrem nad 500 mm?",
         "a": [
-          "2,5 m",
-          "1,0 m",
-          "1,5 m",
-          "4,0 m"
+          "2,5 m.",
+          "1,5 m.",
+          "3,5 m.",
+          "5,0 m."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Do 500 mm: 1,5 m; nad 500 mm: 2,5 m od líce; za stanovených podmínek +1 m. Právní opora: § 23 odst. 3 zákona o vodovodech a kanalizacích."
+        "why": "Základ je 2,5 m od vnějšího líce, nikoli od osy. U hlouběji uloženého potrubí podle písm. c) se tato hodnota může zvýšit na 3,5 m na každou stranu."
       },
       {
         "id": "M11",
-        "q": "Kdo pořizuje vodovodní nebo kanalizační přípojky?",
+        "q": "Kdo podle obecného pravidla pořizuje vodovodní nebo kanalizační přípojku?",
         "a": [
-          "odběratel na své náklady, není-li dohodnuto jinak",
-          "vždy obec ze svého rozpočtu",
-          "vždy stát bez ohledu na dohodu",
-          "výhradně provozovatel na své náklady bez možnosti jiné dohody"
+          "Odběratel na vlastní náklady, pokud se nedohodne jinak.",
+          "Vždy provozovatel ze svých provozních nákladů.",
+          "Vždy obec ze svého rozpočtu.",
+          "Vždy vlastník vodovodu nebo kanalizace."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Do 500 mm: 1,5 m; nad 500 mm: 2,5 m od líce; za stanovených podmínek +1 m. Právní opora: § 3 odst. 6 zákona o vodovodech a kanalizacích."
+        "why": "Pořízení je jiné než opravy a údržba přípojek ve veřejném prostranství. Ty podle § 3 odst. 7 zajišťuje provozovatel. § 8 odst. 5 samostatně řeší náklady na materiál odbočení a uzávěr vodovodní přípojky."
       },
       {
         "id": "M18",
-        "q": "Vlastník nebo provozovatel vodovodu nebo kanalizace pro veřejnou potřebu je povinen umožnit připojení stavby na ně,…",
+        "q": "Kdy je vlastník vodovodu nebo kanalizace pro veřejnou potřebu povinen umožnit připojení?",
         "a": [
-          "pokud připojení umožňují kapacitní a technické možnosti",
-          "bez ohledu na kapacitu a technické možnosti",
-          "pouze pokud je stavebník vlastníkem celé vodovodní sítě",
-          "výhradně pokud stavba leží v majetku obce"
+          "Pokud to dovolují kapacitní a technické možnosti zařízení.",
+          "Vždy bez ohledu na kapacitu zařízení.",
+          "Pouze pokud se zájemce zaváže k mimořádnému finančnímu plnění.",
+          "Pouze u staveb ve vlastnictví obce."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Do 500 mm: 1,5 m; nad 500 mm: 2,5 m od líce; za stanovených podmínek +1 m. Právní opora: § 8 odst. 5 zákona o vodovodech a kanalizacích."
+        "why": "Provozovatel má tuto povinnost, pokud jej vlastník zmocnil. Zákaz podmiňovat připojení finančním nebo jiným plněním se liší od zákonem rozdělených nákladů na realizaci přípojky."
       },
       {
         "id": "M19",
-        "q": "V ochranném pásmu vodovodního řadu lze provádět zemní práce, stavby a provádět činnosti, které omezují přístup k řadu…",
+        "q": "Čí písemný souhlas se podle § 23 odst. 4 vyžaduje pro zemní práce a stavby v ochranném pásmu řadu nebo stoky?",
         "a": [
-          "jen s písemným souhlasem vlastníka (příp. provozovatele)",
-          "bez souhlasu, kdykoli je stavebník vlastníkem pozemku",
-          "pouze na základě ústního souhlasu souseda",
-          "bez jakéhokoli omezení přístupu k řadu"
+          "Vlastníka vodovodu či kanalizace, případně provozovatele, pokud to vyplývá ze smlouvy.",
+          "Výlučně vlastníka pozemku nad potrubím.",
+          "Vždy pouze obce bez ohledu na vlastníka sítě.",
+          "Stačí ústní souhlas pracovníka provozovatele."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Do 500 mm: 1,5 m; nad 500 mm: 2,5 m od líce; za stanovených podmínek +1 m. Právní opora: § 23 odst. 4 zákona o vodovodech a kanalizacích."
+        "why": "Pokud žadatel souhlas nezíská, může požádat stavební úřad o povolení podle § 23 odst. 5. Úřad může činnost povolit a stanovit podmínky jejího provedení."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "N1",

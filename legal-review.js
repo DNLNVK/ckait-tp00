@@ -1846,6 +1846,46 @@ const legalReviewNotes = {
     "exam": "ne, může být umístěno i v nezastavěném území, pokud to územně plánovací dokumentace výslovně nevylučuje",
     "law": "Podle znění k 11. 12. 2026 se posuzuje soulad s charakterem nezastavěného území a to, zda záměr výslovně nevylučuje územně plánovací dokumentace z důvodu veřejného zájmu. Od 1. 1. 2027 má novela pro tuto úpravu pojem nezastavitelné území a mění formulaci § 122 odst. 1.",
     "note": "Klíč ČKAIT odpovídá pojmu v dosavadní úpravě. Výklad rozlišuje znění k datu kontroly od úpravy účinné od 1. 1. 2027."
+  },
+  "M9": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 23 odst. 3 písm. a) a c), zákon č. 274/2001 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2001/274",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2026-215#cl51",
+    "exam": "1,5 m",
+    "law": "Průměr 500 mm ještě spadá do nižšího pásma. Jde o základní vzdálenost; u průměru nad 200 mm a dna hlouběji než 2,5 m pod upraveným povrchem se zvyšuje o 1 m na každou stranu.",
+    "note": "Klíč uvádí základní šířku. Podmínky pro větší hloubku jsou v písm. c); od 1. 1. 2027 se na konci § 23 odst. 3 doplňuje dovětek o případech, kdy bylo podle stavebního zákona stanoveno jinak."
+  },
+  "M10": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 23 odst. 3 písm. b) a c), zákon č. 274/2001 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2001/274",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2026-215#cl51",
+    "exam": "2,5 m",
+    "law": "Základ je 2,5 m od vnějšího líce, nikoli od osy. U hlouběji uloženého potrubí podle písm. c) se tato hodnota může zvýšit na 3,5 m na každou stranu.",
+    "note": "Klíč uvádí základní šířku. Podmínky pro větší hloubku jsou v písm. c); od 1. 1. 2027 se na konci § 23 odst. 3 doplňuje dovětek o případech, kdy bylo podle stavebního zákona stanoveno jinak."
+  },
+  "M18": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 8 odst. 5, zákon č. 274/2001 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2001/274",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2001-274",
+    "exam": "pokud připojení umožňují kapacitní a technické možnosti",
+    "law": "Provozovatel má tuto povinnost, pokud jej vlastník zmocnil. Zákaz podmiňovat připojení finančním nebo jiným plněním se liší od zákonem rozdělených nákladů na realizaci přípojky.",
+    "note": "Klíč správně uvádí kapacitní a technické možnosti. Zákon navíc upravuje zmocnění provozovatele."
+  },
+  "M19": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 23 odst. 4 a 5, zákon č. 274/2001 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2001/274",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2001-274",
+    "exam": "jen s písemným souhlasem vlastníka (příp. provozovatele)",
+    "law": "Pokud žadatel souhlas nezíská, může požádat stavební úřad o povolení podle § 23 odst. 5. Úřad může činnost povolit a stanovit podmínky jejího provedení.",
+    "note": "Klíč míří na souhlas podle odstavce 4. Při jeho nezískání lze požádat o povolení stavební úřad podle odstavce 5."
   }
 };
 const legalEdition='2026-11-25';

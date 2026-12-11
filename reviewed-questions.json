@@ -5973,33 +5973,40 @@
     "src": "§ 55 odst. 2 a 3 – zákon č. 254/2001 Sb."
   },
   "M9": {
+    "q": "Jaká je základní vodorovná šířka ochranného pásma na každou stranu od vnějšího líce řadu nebo stoky o průměru přesně 500 mm?",
     "options": [
-      "1,5 m",
-      "0,5 m",
-      "1,0 m",
-      "2,5 m"
+      "1,5 m.",
+      "2,5 m.",
+      "1,0 m.",
+      "3,5 m."
     ],
     "kind": "curated",
-    "q": "Jaká je základní šířka ochranného pásma vodovodního řadu či kanalizační stoky do průměru 500 mm na každou stranu od vnějšího líce?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 23 odst. 3 písm. a) a c) – zákon č. 274/2001 Sb."
   },
   "M10": {
+    "q": "Jaká je základní vodorovná šířka ochranného pásma na každou stranu od vnějšího líce řadu nebo stoky s průměrem nad 500 mm?",
     "options": [
-      "2,5 m",
-      "1,0 m",
-      "1,5 m",
-      "4,0 m"
+      "2,5 m.",
+      "1,5 m.",
+      "3,5 m.",
+      "5,0 m."
     ],
     "kind": "curated",
-    "q": "Jaká je základní šířka ochranného pásma vodovodního řadu či kanalizační stoky o průměru nad 500 mm na každou stranu od vnějšího líce (bez případného rozšíření kvůli hloubce uložení)?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 23 odst. 3 písm. b) a c) – zákon č. 274/2001 Sb."
   },
   "M11": {
+    "q": "Kdo podle obecného pravidla pořizuje vodovodní nebo kanalizační přípojku?",
     "options": [
-      "odběratel na své náklady, není-li dohodnuto jinak",
-      "vždy obec ze svého rozpočtu",
-      "vždy stát bez ohledu na dohodu",
-      "výhradně provozovatel na své náklady bez možnosti jiné dohody"
+      "Odběratel na vlastní náklady, pokud se nedohodne jinak.",
+      "Vždy provozovatel ze svých provozních nákladů.",
+      "Vždy obec ze svého rozpočtu.",
+      "Vždy vlastník vodovodu nebo kanalizace."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 3 odst. 6 a 7; § 8 odst. 5 – zákon č. 274/2001 Sb."
   },
   "M12": {
     "q": "Kdo při provádění stavby zajišťuje její zásobování vodou a řešení odpadních vod podle charakteru a účelu užívání?",
@@ -6036,22 +6043,28 @@
     "src": "§ 122 odst. 1 písm. b) a odst. 3; zákon č. 215/2026 Sb., čl. I body 291–292 – zákon č. 283/2021 Sb."
   },
   "M18": {
+    "q": "Kdy je vlastník vodovodu nebo kanalizace pro veřejnou potřebu povinen umožnit připojení?",
     "options": [
-      "pokud připojení umožňují kapacitní a technické možnosti",
-      "bez ohledu na kapacitu a technické možnosti",
-      "pouze pokud je stavebník vlastníkem celé vodovodní sítě",
-      "výhradně pokud stavba leží v majetku obce"
+      "Pokud to dovolují kapacitní a technické možnosti zařízení.",
+      "Vždy bez ohledu na kapacitu zařízení.",
+      "Pouze pokud se zájemce zaváže k mimořádnému finančnímu plnění.",
+      "Pouze u staveb ve vlastnictví obce."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 8 odst. 5 – zákon č. 274/2001 Sb."
   },
   "M19": {
+    "q": "Čí písemný souhlas se podle § 23 odst. 4 vyžaduje pro zemní práce a stavby v ochranném pásmu řadu nebo stoky?",
     "options": [
-      "jen s písemným souhlasem vlastníka (příp. provozovatele)",
-      "bez souhlasu, kdykoli je stavebník vlastníkem pozemku",
-      "pouze na základě ústního souhlasu souseda",
-      "bez jakéhokoli omezení přístupu k řadu"
+      "Vlastníka vodovodu či kanalizace, případně provozovatele, pokud to vyplývá ze smlouvy.",
+      "Výlučně vlastníka pozemku nad potrubím.",
+      "Vždy pouze obce bez ohledu na vlastníka sítě.",
+      "Stačí ústní souhlas pracovníka provozovatele."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 23 odst. 4 a 5 – zákon č. 274/2001 Sb."
   },
   "N2": {
     "options": [

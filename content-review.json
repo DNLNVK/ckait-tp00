@@ -10368,16 +10368,67 @@
       "contentSha256": "bf0843e544f0e9be5f2b0baf09875771aff20057e955cd36b80a0acdd77c56ad"
     },
     "M9": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 274/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 48, M9; § 23 odst. 3 písm. a) a c)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2001/274"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 274/2001 Sb.",
+        "locator": "§ 23 odst. 3 písm. a) a c)",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-274",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Průměr 500 mm ještě spadá do nižšího pásma. Jde o základní vzdálenost; u průměru nad 200 mm a dna hlouběji než 2,5 m pod upraveným povrchem se zvyšuje o 1 m na každou stranu."
+      },
+      "contentSha256": "6f8d9cd5e91ad91a919b2283da256df222ddd450792e2ece1ab25cc6bbba50aa"
     },
     "M10": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 274/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 48, M10; § 23 odst. 3 písm. b) a c)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2001/274"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 274/2001 Sb.",
+        "locator": "§ 23 odst. 3 písm. b) a c)",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-274",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Základ je 2,5 m od vnějšího líce, nikoli od osy. U hlouběji uloženého potrubí podle písm. c) se tato hodnota může zvýšit na 3,5 m na každou stranu."
+      },
+      "contentSha256": "aa68db44b1dbbfd58677032b7d8c0a975e460bce780709bb7ae9cd5048ca09fa"
     },
     "M11": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 274/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 48, M11; § 3 odst. 6 a 7; § 8 odst. 5",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2001/274"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 274/2001 Sb.",
+        "locator": "§ 3 odst. 6 a 7; § 8 odst. 5",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-274",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Pořízení je jiné než opravy a údržba přípojek ve veřejném prostranství. Ty podle § 3 odst. 7 zajišťuje provozovatel. § 8 odst. 5 samostatně řeší náklady na materiál odbočení a uzávěr vodovodní přípojky."
+      },
+      "contentSha256": "606fd76a8f3a833a843b4e030f2ee87d2c5bfffcd9d29ec36f8fd2d4c3e46d07"
     },
     "M12": {
       "pass1": {
@@ -10443,12 +10494,46 @@
       "contentSha256": "2e56e5ccc3819dd8a1a6222bfdb737edd84a34f5f8d2afb82da4be023b513ca8"
     },
     "M18": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 274/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 48, M18; § 8 odst. 5",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2001/274"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 274/2001 Sb.",
+        "locator": "§ 8 odst. 5",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-274",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Provozovatel má tuto povinnost, pokud jej vlastník zmocnil. Zákaz podmiňovat připojení finančním nebo jiným plněním se liší od zákonem rozdělených nákladů na realizaci přípojky."
+      },
+      "contentSha256": "7440efab6dde0ff6c394fa5670a2677ab8d1c83ad929a6514248dfad717b202b"
     },
     "M19": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 274/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 48, M19; § 23 odst. 4 a 5",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2001/274"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 274/2001 Sb.",
+        "locator": "§ 23 odst. 4 a 5",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-274",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Pokud žadatel souhlas nezíská, může požádat stavební úřad o povolení podle § 23 odst. 5. Úřad může činnost povolit a stanovit podmínky jejího provedení."
+      },
+      "contentSha256": "39b88d5abd059e77aeaba1c22158552ef9effef5f00132521dab74f45aed84ce"
     },
     "N2": {
       "pass1": null,
@@ -11956,8 +12041,25 @@
       "contentSha256": "a56b26f07252605d3524cbc55044fb885f561d812d3724047019fbacec9cb2ee"
     },
     "M2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Vodovodní a kanalizační sítě",
+        "locator": "Zákon č. 274/2001 Sb. a novela č. 215/2026 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Zkontrolováno pět zkušebních klíčů z části Pozemní stavby a výukový blok."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vodovodní a kanalizační sítě",
+        "locator": "§ 3, § 8 a § 23 zákona č. 274/2001 Sb.; čl. LI bod 2 a čl. LXXXV zákona č. 215/2026 Sb.",
+        "source": "https://e-sbirka.gov.cz/sb/2001/274",
+        "version": "Právní stav k 11. 12. 2026 a vyhlášená změna od 1. 1. 2027",
+        "checked": "2026-12-11",
+        "findings": "Ověřeno pět otázek a výklad. Rozlišeny základní šířka, podmínky pro přičtení 1 m, pravomoc při nezískání souhlasu a náklady na pořízení a údržbu."
+      },
+      "contentSha256": "3a884872faa91de47dee242ace26ac6e152f44f4dfac64d5dd7328ce422f4ca1"
     },
     "N1": {
       "pass1": null,

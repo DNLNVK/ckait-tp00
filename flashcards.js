@@ -232,14 +232,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "M18": [
-    "Za jakých podmínek musí vlastník či provozovatel veřejného vodovodu nebo kanalizace umožnit připojení stavby?",
-    null
-  ],
-  "M19": [
-    "Za jakých podmínek lze v ochranném pásmu vodovodu provádět zemní práce, stavby a činnosti omezující přístup k řadu?",
-    null
-  ],
   "N2": [
     "Jak vzniká právo vstupu na cizí pozemek pro geologické práce spojené se zásahem do něj?",
     null
