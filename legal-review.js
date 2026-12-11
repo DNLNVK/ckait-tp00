@@ -13,13 +13,14 @@ const legalReviewNotes = {
   },
   "K24": {
     "status": "difference",
-    "checked": "2026-12-03",
-    "effective": "2026-11-01",
-    "reference": "§ 12 odst. 2 zákona č. 200/1994 Sb.",
+    "checked": "2026-12-11",
+    "reference": "§ 12 odst. 2, zákon č. 200/1994 Sb.",
     "source": "https://e-sbirka.gov.cz/sb/1994/200?odkazId=214755589&zalozka=text",
-    "exam": "Výčet končí geodetickou částí dokumentace skutečného provedení stavby.",
-    "law": "Výčet nyní končí dokumentací zaměření prostorové polohy, rozměru a tvaru dokončené stavby nebo technologického zařízení stavby.",
-    "note": "Rozdíl doložen již ve znění od 1. 11. 2026; stejné ustanovení je v konsolidaci od 3. 12. 2026. Uvedené datum označuje ověřené znění, nikoli nutně první účinnost změny. Zkouškový klíč zachován; položka vyřazena ze simulace."
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2025-87#cast4",
+    "exam": "Klíč uvádí jako poslední výstup geodetickou část dokumentace skutečného provedení stavby.",
+    "law": "Novela č. 87/2025 Sb. používá toto označení od 1. 8. 2025. Ověření se podle § 12 odst. 2 vztahuje také na geodetický podklad, dokumentaci vytyčovací sítě a dokumentaci vytyčení stavby a dohledu nad její prostorovou polohou.",
+    "note": "ČKAIT zachovává starší označení posledního výstupu. Změnu § 12 odst. 2 provedl čl. VI bod 2 zákona č. 87/2025 Sb. Otázka je kvůli rozporu mimo bodovanou simulaci.",
+    "effective": "2025-08-01"
   },
   "C4": {
     "status": "qualification",

@@ -9803,122 +9803,128 @@
     "K22": {
       "pass1": {
         "status": "accepted",
-        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Pozemní stavby, str. 46, K22",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=46",
-        "version": "2026-11-25",
-        "checked": "2026-12-02",
-        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Studijní klíč spojuje odbornou způsobilost s ukončeným zeměměřickým středoškolským nebo vysokoškolským vzděláním."
+        "document": "zákon č. 200/1994 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 46, K22; § 3 odst. 3 a 4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1994/200"
       },
       "pass2": {
         "status": "accepted",
-        "document": "Zákon č. 200/1994 Sb., konsolidované znění",
-        "locator": "§ 3 odst. 3 a 4 zákona č. 200/1994 Sb.",
-        "source": "https://www.zakonyprolidi.cz/cs/1994-200/20261203",
-        "version": "2026-12-03",
-        "checked": "2026-12-03",
-        "findings": "§ 3 odst. 3 a 4 vyžaduje odbornou způsobilost a ukončené SŠ nebo VŠ vzdělání zeměměřického směru. Ostatní možnosti tuto kvalifikaci nenahrazují."
-      }
+        "document": "zákon č. 200/1994 Sb.",
+        "locator": "§ 3 odst. 3 a 4",
+        "source": "https://www.zakonyprolidi.cz/cs/1994-200",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Odborná způsobilost k výkonu činnosti a autorizace k ověřování jejích výsledků jsou odlišná oprávnění."
+      },
+      "contentSha256": "3ac8a2a1b12ed38f4b09249d521b978dda5fb2b8c8809494688a6dd1071a886d"
     },
     "K23": {
       "pass1": {
         "status": "accepted",
-        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Pozemní stavby, str. 46, K23",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=46",
-        "version": "2026-11-25",
-        "checked": "2026-12-02",
-        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Studijní klíč rozlišuje předchozí oznámení vstupu či vjezdu na pozemek a souhlas ke vstupu do stavby."
+        "document": "zákon č. 200/1994 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 46, K23; § 7 odst. 1 až 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1994/200"
       },
       "pass2": {
         "status": "accepted",
-        "document": "Zákon č. 200/1994 Sb., konsolidované znění",
-        "locator": "§ 7 odst. 1 zákona č. 200/1994 Sb.",
-        "source": "https://www.zakonyprolidi.cz/cs/1994-200/20261203",
-        "version": "2026-12-03",
-        "checked": "2026-12-03",
-        "findings": "§ 7 odst. 1 potvrzuje oznámení vstupu/vjezdu na pozemek a souhlas pro vstup do stavby; jde o nezbytný rozsah výkonu činnosti. Doplněno do výkladu."
-      }
+        "document": "zákon č. 200/1994 Sb.",
+        "locator": "§ 7 odst. 1 až 3",
+        "source": "https://www.zakonyprolidi.cz/cs/1994-200",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Oznámení se týká vlastníka nebo oprávněného uživatele pozemku. Souhlas se vztahuje ke vstupu do stavby. Další odstavce řeší prokazování oprávnění."
+      },
+      "contentSha256": "78751bc501e176f6b4d868f3fcad551597423ab2222330a1e8cff6559497ebf0"
     },
     "K24": {
       "pass1": {
         "status": "accepted",
-        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Pozemní stavby, str. 46, K24",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=46",
-        "version": "2026-11-25",
-        "checked": "2026-12-02",
-        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Studijní klíč vyjmenovává geodetický podklad, vytyčovací síť, dokumentaci vytyčení a dohledu a geodetickou část skutečného provedení."
+        "document": "zákon č. 200/1994 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 46, K24; § 12 odst. 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1994/200"
       },
       "pass2": {
         "status": "accepted",
-        "document": "Zákon č. 200/1994 Sb., konsolidované znění",
-        "locator": "§ 12 odst. 2 zákona č. 200/1994 Sb.",
-        "source": "https://www.zakonyprolidi.cz/cs/1994-200/20261203",
-        "version": "2026-12-03",
-        "checked": "2026-12-03",
-        "findings": "ČKAIT str. 46 uvádí starší označení geodetické části dokumentace skutečného provedení. § 12 odst. 2 již v znění od 1. 11. 2026 a také v konsolidaci od 3. 12. 2026 uvádí dokumentaci zaměření polohy, rozměru a tvaru dokončené stavby nebo technologického zařízení stavby. Odpovědi odděleny, rozpor zaznamenán, otázka vyřazena ze simulace."
-      }
+        "document": "zákon č. 200/1994 Sb.",
+        "locator": "§ 12 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/1994-200",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Novela č. 87/2025 Sb. používá toto označení od 1. 8. 2025. Ověření se podle § 12 odst. 2 vztahuje také na geodetický podklad, dokumentaci vytyčovací sítě a dokumentaci vytyčení stavby a dohledu nad její prostorovou polohou."
+      },
+      "contentSha256": "a62dca3465b3b383b12ba5567f3f923e4e78f51a670ffbe3405bf776a831a56e"
     },
     "K25": {
       "pass1": {
         "status": "accepted",
-        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Pozemní stavby, str. 46, K25",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=46",
-        "version": "2026-11-25",
-        "checked": "2026-12-02",
-        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Podklad přiřazuje ověření výsledků vytvořených při výkonu působnosti zeměměřických a katastrálních orgánů těmto orgánům."
+        "document": "zákon č. 200/1994 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 46, K25; § 12 odst. 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1994/200"
       },
       "pass2": {
         "status": "accepted",
-        "document": "Zákon č. 200/1994 Sb., konsolidované znění",
-        "locator": "§ 12 odst, 3 zákona č. 200/1994 Sb.",
-        "source": "https://www.zakonyprolidi.cz/cs/1994-200/20261203",
-        "version": "2026-12-03",
-        "checked": "2026-12-03",
-        "findings": "§ 12 odst. 3 potvrzuje ověřování výsledků těchto orgánů vyhotovených při výkonu jejich působnosti samotnými orgány."
-      }
+        "document": "zákon č. 200/1994 Sb.",
+        "locator": "§ 12 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/1994-200",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Zvláštní pravidlo se týká výsledků vytvořených při výkonu působnosti těchto orgánů."
+      },
+      "contentSha256": "03f04e37f155cbd7e0600b77957c4ceaa4e29ccc6a401e920b3102b4d74972df"
     },
     "K26": {
       "pass1": {
         "status": "accepted",
-        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Pozemní stavby, str. 46, K26",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=46",
-        "version": "2026-11-25",
-        "checked": "2026-12-02",
-        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Podklad definuje AZI udělením autorizace Českou komorou zeměměřičů a zápisem do jejího rejstříku."
+        "document": "zákon č. 200/1994 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 46, K26; § 16e odst. 1 a 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1994/200"
       },
       "pass2": {
         "status": "accepted",
-        "document": "Zákon č. 200/1994 Sb., konsolidované znění",
-        "locator": "§ 16e odst 1 zákona č. 200/1994 Sb.",
-        "source": "https://www.zakonyprolidi.cz/cs/1994-200/20261203",
-        "version": "2026-12-03",
-        "checked": "2026-12-03",
-        "findings": "§ 16e odst. 1 potvrzuje požadavek udělení autorizace Českou komorou zeměměřičů a zápisu v jejím rejstříku."
-      }
+        "document": "zákon č. 200/1994 Sb.",
+        "locator": "§ 16e odst. 1 a 3",
+        "source": "https://www.zakonyprolidi.cz/cs/1994-200",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Autorizace opravňuje k ověřování výsledků zeměměřických činností podle zákona a v příslušném rozsahu."
+      },
+      "contentSha256": "4c2cb74594c019c72fe6d596266eef0e3a083833337b017b7d97843012fe2417"
     },
     "K27": {
       "pass1": {
         "status": "accepted",
-        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Pozemní stavby, str. 46, K27",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf#page=46",
-        "version": "2026-11-25",
-        "checked": "2026-12-02",
-        "findings": "Porovnán zkušební klíč, formulace kartičky a kapitolový minitest. Podklad zahrnuje autorizaci pro ověřování výsledků pro digitální technickou mapu a ve výstavbě."
+        "document": "zákon č. 200/1994 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 46, K27; § 16f odst. 1 písm. c) a odst. 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1994/200"
       },
       "pass2": {
         "status": "accepted",
-        "document": "Zákon č. 200/1994 Sb., konsolidované znění",
-        "locator": "§ 16f odst. 1 písm. c) zákona č. 200/1994 Sb.",
-        "source": "https://www.zakonyprolidi.cz/cs/1994-200/20261203",
-        "version": "2026-12-03",
-        "checked": "2026-12-03",
-        "findings": "§ 16f odst. 1 písm. c) potvrzuje ověřování výsledků pro DTM a výstavbu; odst. 2 dovoluje samostatné udělení autorizace pro kategorii."
-      }
+        "document": "zákon č. 200/1994 Sb.",
+        "locator": "§ 16f odst. 1 písm. c) a odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/1994-200",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Komora může autorizaci pro každou kategorii podle § 16f odst. 1 udělit samostatně."
+      },
+      "contentSha256": "149026e620cbfa05a318581b2b3002d5add597ea6f959f231f04630a6e3014ca"
     },
     "L3": {
       "pass1": null,
@@ -11464,22 +11470,23 @@
     "K3": {
       "pass1": {
         "status": "accepted",
-        "document": "ČKAIT, Otázky k písemné části zkoušky odborné způsobilosti, 3. vydání",
-        "locator": "Pozemní stavby, str. 46; K22–K27",
-        "source": "https://www.ckait.cz/sites/default/files/2026-11/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_11-2026.pdf",
-        "version": "2026-11-25",
-        "checked": "2026-12-03",
-        "findings": "Opětovně otevřeny a vizuálně zkontrolovány strany publikace. Porovnáno pokrytí všech 6 příslušných otázek s bloky, kartičkami, minitesty a studijním klíčem. K24 je vědomě oddělený právní rozpor."
+        "document": "Zeměměřické činnosti a odborné ověřování",
+        "locator": "Zákon č. 200/1994 Sb. a novela č. 87/2025 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Zkontrolováno šest zkušebních klíčů a výukový blok. U K24 potvrzen rozpor v označení posledního výstupu."
       },
       "pass2": {
         "status": "accepted",
-        "document": "Konsolidované znění příslušných právních předpisů",
-        "locator": "§ 3 odst. 3–4, § 7 odst. 1, § 12 odst. 2–3, § 16e, 16f zákona č. 200/1994 Sb.",
-        "source": "https://www.zakonyprolidi.cz/cs/1994-200/20261203",
-        "version": "Znění účinná k 2026-12-03",
-        "checked": "2026-12-03",
-        "findings": "Přezkoumány odborná způsobilost, vstup na pozemek a do stavby, vymezení ověřovaných výsledků a rozsah autorizace. K24 zůstává výslovně odlišen jako starší zkušební klíč. Modelový příklad a kontrolní otázka odpovídají zákonnému požadavku. Kontrolovány také modelové příklady a kontrolní otázky. Text e-Sbírky nebyl strojově dostupný; kontrola vychází z čitelných konsolidací."
-      }
+        "document": "Zeměměřické činnosti a odborné ověřování",
+        "locator": "§ 3, 7, 12, 16e a 16f zákona č. 200/1994 Sb.; čl. VI bod 2 a čl. XVII zákona č. 87/2025 Sb.",
+        "source": "https://e-sbirka.gov.cz/sb/1994/200",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeno šest otázek a výklad. U K24 doložena novela i její účinnost od 1. 8. 2025, starší klíč popsán samostatně."
+      },
+      "contentSha256": "692330fc489db7a8b9a7d272f21ac3b17fd30386519c135343e6eb7dd308d6a2"
     },
     "L1": {
       "pass1": null,

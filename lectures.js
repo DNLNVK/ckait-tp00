@@ -11487,18 +11487,19 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 8,
     "topic": "K",
-    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 46; § 3 odst. 3–4, § 7 odst. 1, § 12 odst. 2–3, § 16e, 16f zákona č. 200/1994 Sb.. Dvojitá obsahová kontrola 3. 12. 2026 (opětovné porovnání s ČKAIT a samostatná kontrola právního textu; e-Sbírka má omezenou strojovou čitelnost).",
+    "source": "ČKAIT, vydání V1 ze 4. 12. 2026, str. 46; zákon č. 200/1994 Sb. ve znění účinném k 11. 12. 2026. Odlišné znění K24 doloženo zákonem č. 87/2025 Sb.",
     "blocks": [
       {
         "title": "Geodetické podklady, vytyčení a autorizace",
         "intro": "Správné geometrické umístění stavby vyžaduje odborné zeměměřické činnosti a v zákonných případech ověření jejich výsledku.",
         "paragraphs": [
-          "Zeměměřické činnosti vykonávají odborně způsobilé osoby s ukončeným SŠ nebo VŠ vzděláním zeměměřického směru. V nezbytném rozsahu mohou oprávněné osoby vstupovat a vjíždět na pozemek po předchozím oznámení vlastníkovi nebo oprávněnému uživateli; do stavby vstupují se souhlasem vlastníka nebo oprávněného uživatele stavby. Při výkonu činnosti se uplatní i další podmínky § 7.",
-          "AZI je osoba autorizovaná Českou komorou zeměměřičů a zapsaná v jejím rejstříku. Podle aktuálního § 12 odst. 2 musí AZI ověřovat vymezené výsledky ve výstavbě: geodetický podklad pro výstavbu, dokumentaci vytyčovací sítě, dokumentaci vytyčení prostorové polohy, rozměru a tvaru stavby a dohledu nad dodržením její prostorové polohy a dokumentaci zaměření polohy, rozměru a tvaru dokončené stavby nebo technologického zařízení stavby. Autorizace pro DTM a výstavbu je kategorií podle § 16f odst. 1 písm. c), kterou lze udělit samostatně.",
-          "Výsledky vyhotovené orgány zeměměřictví a katastru v rámci jejich působnosti ověřují tyto orgány. Autorizace ČKAIT nenahrazuje oprávnění AZI."
+          "Zeměměřické činnosti vykonává odborně způsobilá osoba s dokončeným středním nebo vysokoškolským vzděláním zeměměřického směru. K ověřování výsledků vyžadovaných zákonem je samostatně nutná autorizace v odpovídajícím rozsahu.",
+          "Při měření mohou oprávněné osoby v nezbytném rozsahu vstoupit nebo vjet na pozemek po předchozím oznámení vlastníkovi nebo oprávněnému uživateli. Vstup do stavby vyžaduje souhlas jejího vlastníka nebo oprávněného uživatele. § 7 upravuje také prokazování oprávnění.",
+          "Autorizovaný zeměměřický inženýr (AZI) má autorizaci České komory zeměměřičů a je v jejím rejstříku. Samostatnou kategorií je ověřování výsledků pro digitální technickou mapu a ve výstavbě. Výsledky vyhotovené orgány zeměměřictví a katastru při výkonu jejich působnosti ověřují tyto orgány.",
+          "Ve výstavbě se ověřuje geodetický podklad a dokumentace vytyčovací sítě, vytyčení stavby a dohledu nad její prostorovou polohou. Ověřuje se také dokumentace o zaměření prostorové polohy, rozměru a tvaru dokončené stavby nebo technologického zařízení stavby. Klíč ČKAIT u poslední položky používá starší termín; změna je účinná od 1. 8. 2025."
         ],
-        "example": "Modelový příklad: po vytyčení objektu musí příslušnou dokumentaci vytyčení ověřit AZI v odpovídajícím rozsahu. Samotná autorizace stavbyvedoucího ČKAIT nenahrazuje oprávnění k tomuto ověření.",
-        "key": "Geodetická odborná způsobilost ≠ ověření AZI ≠ autorizace ČKAIT.",
+        "example": "Když zeměměřič vytyčí stavbu, vyhotovená dokumentace vytyčení uvedená v § 12 odst. 2 vyžaduje ověření AZI v příslušném rozsahu. Samotná autorizace ČKAIT stavbyvedoucího toto oprávnění nenahrazuje.",
+        "key": "Vzdělání pro výkon činnosti a autorizace pro ověřování mají oddělené podmínky. Na pozemek se vstup předem oznamuje; do stavby je potřeba souhlas.",
         "ids": [
           "K22",
           "K23",
@@ -11508,101 +11509,100 @@ const lectureData = [
           "K27"
         ],
         "check": {
-          "q": "Může autorizovaný technik ČKAIT bez příslušné zeměměřické autorizace ověřit výsledek, který zákon vyhrazuje AZI?",
+          "q": "Stačí předchozí oznámení oprávněného zeměměřiče také pro vstup do stavby?",
           "a": [
-            "Ne.",
-            "Ano.",
-            "Ano, pokud má geodetický přístroj."
+            "Ne, je potřeba souhlas vlastníka nebo oprávněného uživatele stavby.",
+            "Ano, podmínka je stejná jako u pozemku."
           ],
           "correct": 0,
-          "why": "Zeměměřická autorizace má vlastní zákonný režim."
+          "why": "Oznámení se týká vlastníka nebo oprávněného uživatele pozemku. Souhlas se vztahuje ke vstupu do stavby. Další odstavce řeší prokazování oprávnění."
         },
         "sourceNotes": [
-          "K24 – odlišný zkušební klíč z 25. 11. 2026: geodetická část dokumentace skutečného provedení. Aktuální znění § 12 odst. 2 je uvedeno ve výkladu. Viz e-Sbírka a Revize učiva.",
-          "Zákon č. 200/1994 Sb., § 3 odst. 3–4, § 7 odst. 1, § 12 odst. 2–3, § 16e a § 16f; znění od 3. 12. 2026: https://www.zakonyprolidi.cz/cs/1994-200/20261203"
+          "Zákon č. 200/1994 Sb., § 3 odst. 3 a 4, § 7, § 12 odst. 2 a 3, § 16e a § 16f odst. 1 a 2; zákon č. 87/2025 Sb., čl. VI bod 2 a čl. XVII."
         ]
       }
     ],
     "exam": [
       {
         "id": "K22",
-        "q": "Zeměměřické činnosti jsou oprávněny vykonávat pouze…",
+        "q": "Jaké vzdělání podle zákona zakládá odbornou způsobilost k výkonu zeměměřických činností?",
         "a": [
-          "odborně způsobilé osoby, kterými jsou osoby s ukončeným středoškolským nebo vysokoškolským vzděláním zeměměřického směru",
-          "jakákoli osoba bez odborného vzdělání",
-          "výhradně osoby s vysokoškolským vzděláním v právu",
-          "výhradně stavební podnikatelé bez ohledu na vzdělání"
+          "Ukončené středoškolské nebo vysokoškolské vzdělání zeměměřického směru.",
+          "Libovolné středoškolské vzdělání a praxe na stavbě.",
+          "Pouze vysokoškolské vzdělání v libovolném technickém oboru.",
+          "Pouze kurz obsluhy geodetického přístroje."
         ],
         "correct": 0,
         "block": 0,
-        "why": "§ 3 odst. 3 a 4 vyžaduje odbornou způsobilost a ukončené SŠ nebo VŠ vzdělání zeměměřického směru. Ostatní možnosti tuto kvalifikaci nenahrazují."
+        "why": "Odborná způsobilost k výkonu činnosti a autorizace k ověřování jejích výsledků jsou odlišná oprávnění."
       },
       {
         "id": "K23",
-        "q": "Při výkonu zeměměřických činností se smí…",
+        "q": "Jaké podmínky platí pro oprávněného zeměměřiče při vstupu na pozemek a do stavby?",
         "a": [
-          "vstupovat a vjíždět na pozemky po předchozím oznámení vlastníkovi nebo oprávněnému uživateli pozemků, vstupovat do staveb jen se souhlasem vlastníka nebo oprávněného uživatele stavby",
-          "vstupovat do všech staveb bez souhlasu vlastníka",
-          "vstupovat na pozemky bez předchozího oznámení bez ohledu na okolnosti",
-          "vstupovat pouze na vlastní pozemky"
+          "Na pozemek může v nezbytném rozsahu po předchozím oznámení; do stavby se souhlasem vlastníka nebo oprávněného uživatele.",
+          "Na pozemek i do stavby stačí předchozí oznámení.",
+          "Na pozemek i do stavby smí jen se souhlasem stavebního úřadu.",
+          "Na pozemek může bez oznámení, jde-li o nezbytné měření."
         ],
         "correct": 0,
         "block": 0,
-        "why": "§ 7 odst. 1 potvrzuje oznámení vstupu/vjezdu na pozemek a souhlas pro vstup do stavby; jde o nezbytný rozsah výkonu činnosti. Doplněno do výkladu."
+        "why": "Oznámení se týká vlastníka nebo oprávněného uživatele pozemku. Souhlas se vztahuje ke vstupu do stavby. Další odstavce řeší prokazování oprávnění."
       },
       {
         "id": "K24",
-        "q": "Výsledky zeměměřických činností ve výstavbě musí být ověřeny autorizovaným zeměměřickým inženýrem v případě, že se jedná o…",
+        "q": "Který výstup ze zaměření dokončeného díla musí podle aktuálního § 12 odst. 2 ověřit autorizovaný zeměměřický inženýr?",
         "a": [
-          "geodetický podklad pro výstavbu, dokumentaci o vytyčovací síti, dokumentaci o vytyčení prostorové polohy, rozměru a tvaru stavby pro účely výstavby a o dohledu na dodržování její prostorové polohy a geodetickou část dokumentace skutečného provedení stavby",
-          "pouze o cenový rozpočet zeměměřických prací",
-          "pouze o architektonickou vizualizaci stavby",
-          "pouze o seznam dodavatelů stavby"
+          "Dokumentaci o zaměření prostorové polohy, rozměru a tvaru dokončené stavby nebo technologického zařízení stavby.",
+          "Souhrn denních zápisů ve stavebním deníku.",
+          "Protokol o zápisu budovy do evidence majetku.",
+          "Výkaz výměr bez dokumentace zaměření."
         ],
         "correct": 0,
         "block": 0,
-        "why": "ČKAIT str. 46 uvádí starší označení geodetické části dokumentace skutečného provedení. § 12 odst. 2 již v znění od 1. 11. 2026 a také v konsolidaci od 3. 12. 2026 uvádí dokumentaci zaměření polohy, rozměru a tvaru dokončené stavby nebo technologického zařízení stavby. Odpovědi odděleny, rozpor zaznamenán, otázka vyřazena ze simulace."
+        "why": "Novela č. 87/2025 Sb. používá toto označení od 1. 8. 2025. Ověření se podle § 12 odst. 2 vztahuje také na geodetický podklad, dokumentaci vytyčovací sítě a dokumentaci vytyčení stavby a dohledu nad její prostorovou polohou."
       },
       {
         "id": "K25",
-        "q": "Výsledky zeměměřických činností vyhotovené orgány zeměměřictví a katastru jako součást výkonu jejich působnosti musí být ověřeny…",
+        "q": "Kdo ověřuje výsledky zeměměřických činností, které orgány zeměměřictví a katastru vyhotovily při výkonu své působnosti?",
         "a": [
-          "orgány zeměměřictví a katastru",
-          "výhradně stavebním úřadem",
-          "výhradně vlastníkem dotčeného pozemku",
-          "výhradně projektantem stavby"
+          "Tyto orgány zeměměřictví a katastru.",
+          "Vždy stavební úřad příslušný podle místa stavby.",
+          "Vždy externí autorizovaný inženýr vybraný objednatelem.",
+          "Vlastník dotčeného pozemku."
         ],
         "correct": 0,
         "block": 0,
-        "why": "§ 12 odst. 3 potvrzuje ověřování výsledků těchto orgánů vyhotovených při výkonu jejich působnosti samotnými orgány."
+        "why": "Zvláštní pravidlo se týká výsledků vytvořených při výkonu působnosti těchto orgánů."
       },
       {
         "id": "K26",
-        "q": "Autorizovaný zeměměřický inženýr je ten,…",
+        "q": "Které dvě podmínky určují, kdo je autorizovaným zeměměřickým inženýrem?",
         "a": [
-          "komu byla Českou komorou zeměměřičů udělena autorizace a je zapsán v rejstříku autorizovaných zeměměřických inženýrů vedeném touto komorou",
-          "kdo je členem ČKAIT bez zeměměřické autorizace",
-          "kdo absolvoval kurz práce s mapou",
-          "kdo vlastní geodetický přístroj bez ohledu na kvalifikaci"
+          "Autorizace od České komory zeměměřičů a zápis v jejím rejstříku autorizovaných zeměměřických inženýrů.",
+          "Ukončená vysoká škola a evidence u stavebního úřadu.",
+          "Autorizace ČKAIT a zápis do katastru jako vlastník.",
+          "Živnostenské oprávnění bez autorizace a bez zápisu do rejstříku."
         ],
         "correct": 0,
         "block": 0,
-        "why": "§ 16e odst. 1 potvrzuje požadavek udělení autorizace Českou komorou zeměměřičů a zápisu v jejím rejstříku."
+        "why": "Autorizace opravňuje k ověřování výsledků zeměměřických činností podle zákona a v příslušném rozsahu."
       },
       {
         "id": "K27",
-        "q": "Česká komora zeměměřičů uděluje autorizaci též pro ověřování…",
+        "q": "Na jaké výsledky se vztahuje autorizace podle § 16f odst. 1 písm. c)?",
         "a": [
-          "výsledků zeměměřických činností využívaných pro vedení digitální technické mapy a ve výstavbě",
-          "projektové dokumentace nosných konstrukcí",
-          "rozpočtů veřejných stavebních zakázek",
-          "požárně bezpečnostního řešení staveb"
+          "Na výsledky pro vedení digitální technické mapy a ve výstavbě.",
+          "Pouze na výsledky pro správu katastru nemovitostí.",
+          "Pouze na výsledky pro státní mapová díla.",
+          "Pouze na interní evidenci přístrojů a softwaru."
         ],
         "correct": 0,
         "block": 0,
-        "why": "§ 16f odst. 1 písm. c) potvrzuje ověřování výsledků pro DTM a výstavbu; odst. 2 dovoluje samostatné udělení autorizace pro kategorii."
+        "why": "Komora může autorizaci pro každou kategorii podle § 16f odst. 1 udělit samostatně."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "L1",

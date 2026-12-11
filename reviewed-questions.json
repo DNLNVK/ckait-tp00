@@ -1763,64 +1763,76 @@
     "src": "§ 55 odst. 3; vyhláška č. 358/2013 Sb., § 11 odst. 2 a 5 – zákon č. 256/2013 Sb."
   },
   "K22": {
+    "q": "Jaké vzdělání podle zákona zakládá odbornou způsobilost k výkonu zeměměřických činností?",
     "options": [
-      "odborně způsobilé osoby, kterými jsou osoby s ukončeným středoškolským nebo vysokoškolským vzděláním zeměměřického směru",
-      "jakákoli osoba bez odborného vzdělání",
-      "výhradně osoby s vysokoškolským vzděláním v právu",
-      "výhradně stavební podnikatelé bez ohledu na vzdělání"
+      "Ukončené středoškolské nebo vysokoškolské vzdělání zeměměřického směru.",
+      "Libovolné středoškolské vzdělání a praxe na stavbě.",
+      "Pouze vysokoškolské vzdělání v libovolném technickém oboru.",
+      "Pouze kurz obsluhy geodetického přístroje."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 3 odst. 3 a 4 – zákon č. 200/1994 Sb."
   },
   "K23": {
+    "q": "Jaké podmínky platí pro oprávněného zeměměřiče při vstupu na pozemek a do stavby?",
     "options": [
-      "vstupovat a vjíždět na pozemky po předchozím oznámení vlastníkovi nebo oprávněnému uživateli pozemků, vstupovat do staveb jen se souhlasem vlastníka nebo oprávněného uživatele stavby",
-      "vstupovat do všech staveb bez souhlasu vlastníka",
-      "vstupovat na pozemky bez předchozího oznámení bez ohledu na okolnosti",
-      "vstupovat pouze na vlastní pozemky"
+      "Na pozemek může v nezbytném rozsahu po předchozím oznámení; do stavby se souhlasem vlastníka nebo oprávněného uživatele.",
+      "Na pozemek i do stavby stačí předchozí oznámení.",
+      "Na pozemek i do stavby smí jen se souhlasem stavebního úřadu.",
+      "Na pozemek může bez oznámení, jde-li o nezbytné měření."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 7 odst. 1 až 3 – zákon č. 200/1994 Sb."
   },
   "K24": {
+    "q": "Který výstup ze zaměření dokončeného díla musí podle aktuálního § 12 odst. 2 ověřit autorizovaný zeměměřický inženýr?",
     "options": [
-      "geodetický podklad pro výstavbu, dokumentaci o vytyčovací síti, dokumentaci o vytyčení prostorové polohy, rozměru a tvaru stavby pro účely výstavby a o dohledu na dodržování její prostorové polohy a geodetickou část dokumentace skutečného provedení stavby",
-      "pouze o cenový rozpočet zeměměřických prací",
-      "pouze o architektonickou vizualizaci stavby",
-      "pouze o seznam dodavatelů stavby"
+      "Dokumentaci o zaměření prostorové polohy, rozměru a tvaru dokončené stavby nebo technologického zařízení stavby.",
+      "Souhrn denních zápisů ve stavebním deníku.",
+      "Protokol o zápisu budovy do evidence majetku.",
+      "Výkaz výměr bez dokumentace zaměření."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 12 odst. 2 – zákon č. 200/1994 Sb."
   },
   "K25": {
+    "q": "Kdo ověřuje výsledky zeměměřických činností, které orgány zeměměřictví a katastru vyhotovily při výkonu své působnosti?",
     "options": [
-      "orgány zeměměřictví a katastru",
-      "výhradně stavebním úřadem",
-      "výhradně vlastníkem dotčeného pozemku",
-      "výhradně projektantem stavby"
+      "Tyto orgány zeměměřictví a katastru.",
+      "Vždy stavební úřad příslušný podle místa stavby.",
+      "Vždy externí autorizovaný inženýr vybraný objednatelem.",
+      "Vlastník dotčeného pozemku."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 12 odst. 3 – zákon č. 200/1994 Sb."
   },
   "K26": {
+    "q": "Které dvě podmínky určují, kdo je autorizovaným zeměměřickým inženýrem?",
     "options": [
-      "komu byla Českou komorou zeměměřičů udělena autorizace a je zapsán v rejstříku autorizovaných zeměměřických inženýrů vedeném touto komorou",
-      "kdo je členem ČKAIT bez zeměměřické autorizace",
-      "kdo absolvoval kurz práce s mapou",
-      "kdo vlastní geodetický přístroj bez ohledu na kvalifikaci"
+      "Autorizace od České komory zeměměřičů a zápis v jejím rejstříku autorizovaných zeměměřických inženýrů.",
+      "Ukončená vysoká škola a evidence u stavebního úřadu.",
+      "Autorizace ČKAIT a zápis do katastru jako vlastník.",
+      "Živnostenské oprávnění bez autorizace a bez zápisu do rejstříku."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 16e odst. 1 a 3 – zákon č. 200/1994 Sb."
   },
   "K27": {
+    "q": "Na jaké výsledky se vztahuje autorizace podle § 16f odst. 1 písm. c)?",
     "options": [
-      "výsledků zeměměřických činností využívaných pro vedení digitální technické mapy a ve výstavbě",
-      "projektové dokumentace nosných konstrukcí",
-      "rozpočtů veřejných stavebních zakázek",
-      "požárně bezpečnostního řešení staveb"
+      "Na výsledky pro vedení digitální technické mapy a ve výstavbě.",
+      "Pouze na výsledky pro správu katastru nemovitostí.",
+      "Pouze na výsledky pro státní mapová díla.",
+      "Pouze na interní evidenci přístrojů a softwaru."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 16f odst. 1 písm. c) a odst. 2 – zákon č. 200/1994 Sb."
   },
   "L10": {
     "options": [

@@ -4,30 +4,6 @@ const flashcardOverrides = {
     "Jsou cenové údaje součástí obsahu katastru nemovitostí?",
     "Ano, katastr obsahuje také cenové údaje."
   ],
-  "K22": [
-    "Jakou odbornou kvalifikaci vyžaduje výkon zeměměřických činností?",
-    null
-  ],
-  "K23": [
-    "Za jakých podmínek mohou zeměměřiči vstupovat na pozemky a do staveb?",
-    null
-  ],
-  "K24": [
-    "Které výsledky zeměměřických činností ve výstavbě vyžadují ověření autorizovaným zeměměřickým inženýrem?",
-    null
-  ],
-  "K25": [
-    "Kdo ověřuje výsledky zeměměřických činností vyhotovené katastrálními a zeměměřickými orgány při výkonu jejich působnosti?",
-    null
-  ],
-  "K26": [
-    "Kdo je autorizovaný zeměměřický inženýr?",
-    null
-  ],
-  "K27": [
-    "Zahrnuje autorizace České komory zeměměřičů také ověřování výsledků zeměměřických činností pro DTM a výstavbu?",
-    "Ano, tento rozsah je uveden v § 16f odst. 1 písm. c) zákona o zeměměřictví."
-  ],
   "D22": [
     "Odpovídá zhotovitel stavby za vady způsobené jeho subdodavateli?",
     "Ano, podle studijního klíče odpovídá i za vady způsobené subdodavateli."
