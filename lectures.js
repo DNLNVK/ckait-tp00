@@ -10617,18 +10617,19 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "J",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákon 133/1985 Sb.; vyhlášky 23/2008 Sb., 246/2001 Sb., 460/2021 Sb.; normové otázky podle podkladu ČKAIT, nikoli nezávisle ověřené úplné texty ČSN. Číselné hodnoty platí v kontextu uvedeného předpisu; bezpečnost konkrétní práce posuzuj samostatně.",
+    "source": "ČKAIT, vydání V1 ze 4. 12. 2026, str. 41–43; vyhlášky č. 23/2008 Sb. a č. 246/2001 Sb., znění ověřeno k 11. 12. 2026.",
     "blocks": [
       {
         "title": "Detekce, signalizace a koordinace požárních zařízení",
         "intro": "Jednotlivá požárně bezpečnostní zařízení musí fungovat i ve vzájemné součinnosti.",
         "paragraphs": [
-          "Rodinný dům a každý byt v RD a bytovém domě musí mít autonomní detekci a signalizaci podle přílohy 5 vyhlášky 23/2008 Sb. Nezaměňuj samostatný hlásič s kompletním systémem elektrické požární signalizace.",
-          "Návrh požárně bezpečnostních zařízení je součástí PBŘ; koordinaci dvou a více vzájemně se ovlivňujících zařízení zajišťuje zpracovatel PBŘ. Typickými vazbami jsou signalizace, odvod kouře a požární uzávěry; funkce se ověřují jako celek.",
-          "U ubytovacích zařízení nad 75 osob podklad vyžaduje domácí rozhlas s nuceným poslechem. U zařízení se 3 a více NP a kapacitou nejméně 20 osob se navrhují hadicové systémy na každém podlaží v určených místech, nejvýše 25 m od sebe."
+          "V rodinném domě je požadováno zařízení autonomní detekce a signalizace. V rodinném domě s více byty se osazuje do každého bytu a také do nejvyššího místa společné chodby nebo prostoru. V bytovém domě se vybavuje každý byt. Přesná poloha v bytě a podmínky pro další zařízení se liší podle použitého ustanovení.",
+          "Návrh požárně bezpečnostních zařízení je součástí požárně bezpečnostního řešení stavby. Obecně se postupuje podle normativních požadavků. Neřeší-li projektování určitého vyhrazeného zařízení, nastupují podle vyhlášky projekční předpisy výrobce nebo dovozce.",
+          "Pokud jsou v projektu nejméně dvě požárně bezpečnostní zařízení, která se vzájemně ovlivňují, projekt stanoví jejich základní funkce a priority činnosti. Koordinaci zajišťuje zpracovatel požárně bezpečnostního řešení.",
+          "Ubytovací zařízení s projektovanou kapacitou nad 75 osob vyžaduje rozhlas s nuceným poslechem. Je-li v ubytovacím zařízení nejméně 20 osob podle projektované kapacity a současně alespoň tři nadzemní podlaží, vyžadují se na každém podlaží hadicové systémy nejvýše 25 m od sebe v místech určených vyhláškou."
         ],
-        "example": "Při změně typu požárních dveří se ověří návaznost na signalizaci a funkci únikové cesty. Nestačí rozhodnutí dodavatele jednoho zařízení bez koordinace PBŘ.",
-        "key": "Autonomní detekce v bytech; koordinuje zpracovatel PBŘ; ubytování nad 75 osob rozhlas, 3 NP/20 osob hadicové systémy.",
+        "example": "U ubytovacího zařízení se třemi nadzemními podlažími a kapacitou přesně 75 osob se uplatní pravidlo pro hadicové systémy. Samotný § 17 odst. 5 ještě nevyžaduje rozhlas s nuceným poslechem.",
+        "key": "Rozhlas: více než 75 osob. Hadicové systémy: od 20 osob a zároveň od tří nadzemních podlaží.",
         "ids": [
           "J15",
           "J24",
@@ -10637,27 +10638,28 @@ const lectureData = [
           "J30"
         ],
         "check": {
-          "q": "Kdo zajišťuje koordinaci funkcí vzájemně se ovlivňujících PBZ při projektování?",
+          "q": "Je kapacita přesně 75 osob už důvodem pro rozhlas s nuceným poslechem podle § 17 odst. 5?",
           "a": [
-            "Zpracovatel PBŘ.",
-            "Libovolný dodavatel jednoho zařízení.",
-            "Vlastník sousední stavby."
+            "Ne, hranice je nad 75 osob.",
+            "Ano, hranice zahrnuje i 75 osob."
           ],
           "correct": 0,
-          "why": "§ 5 odst. 2 vyhlášky 246/2001 Sb."
+          "why": "Přesně 75 osob tuto podmínku nesplňuje. Posuzuje se projektovaná kapacita, ne momentální obsazenost."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Vyhláška č. 23/2008 Sb., § 15 odst. 5, § 16 odst. 2, § 17 odst. 5 a 9 a příloha č. 5; vyhláška č. 246/2001 Sb., § 5 odst. 1 až 3 a 7."
+        ]
       },
       {
         "title": "Zvláštní požadavky podle provozu",
         "intro": "Různé druhy objektů vytvářejí různá rizika, proto mají některé vlastní technické podmínky.",
         "paragraphs": [
-          "U stavby výšky 45 m a více je nízkotlaká plynová kotelna podle podkladu na střeše nebo v posledním NP, s plynovým rozvodem vně obvodové konstrukce. Servis vozidel na plynná paliva vyžaduje detektory úniku plynu a účinné větrání.",
-          "Dřevěná vyhlídková věž bez obvodových stěn má podle uvedeného pravidla výšku nejvýše 30 m a nechráněnou únikovou cestu. Jiné typy věží či odlišné konfigurace se posuzují podle vlastního režimu.",
-          "Požární úsek garáže se zakladačovým systémem, kde nejsou splněny podmínky rychlého účinného zásahu, vyžaduje stabilní hasicí zařízení alespoň s jednoduchým zásobováním vodou podle příslušné normy."
+          "U stavby vysoké 45 m nebo více předepisuje vyhláška pro nízkotlakou plynovou kotelnu střechu nebo poslední nadzemní podlaží a vedení rozvodů mimo obvodovou konstrukci. Dálkový uzávěr plynu musí být ovladatelný z úrovně terénu.",
+          "Servis nebo opravna, která slouží i vozidlům s pohonem na plynná paliva, musí mít detekci úniku plynu a účinné větrání. Pro požární úsek garáže se zakladači, kde nejsou splněny podmínky rychlého a účinného zásahu, vyhláška požaduje stabilní hasicí zařízení alespoň s jednoduchým zásobováním vodou podle odkazované normy.",
+          "Pro dřevěnou vyhlídkovou věž bez obvodových stěn platí nejvyšší výška 30 m a požadavek na nechráněnou únikovou cestu. Pro dřevěnou věž s obvodovými stěnami platí samostatná hranice 15 m."
         ],
-        "example": "Při změně běžné opravny vozidel na provoz zahrnující vozidla na plynná paliva se znovu prověří požadavky na detekci, větrání a požární řešení.",
-        "key": "Změna provozu může změnit požární požadavky; nelze je odvozovat pouze z původního účelu objektu.",
+        "example": "Při porovnání dvou návrhů dřevěné rozhledny o výšce 25 m vyhoví samotné výškové hranici jen varianta bez obvodových stěn. Další podmínky, včetně řešení úniku, se posoudí zvlášť.",
+        "key": "Hlídají se podmínky konkrétního provozu: druh stavby, výška, způsob zásahu a palivo vozidel.",
         "ids": [
           "J27",
           "J32",
@@ -10665,137 +10667,139 @@ const lectureData = [
           "J36"
         ],
         "check": {
-          "q": "Stačí u opravny plynových vozidel podle podkladu pouze přenosný hasicí přístroj místo detekce a větrání?",
+          "q": "Požaduje § 22 odst. 3 v opravně pro vozidla na plynná paliva jen detektory úniku plynu?",
           "a": [
-            "Ne.",
-            "Ano.",
-            "Ano, pokud má servis málo pracovníků."
+            "Ne, požaduje také účinné větrání.",
+            "Ano, detektory podle tohoto ustanovení stačí."
           ],
           "correct": 0,
-          "why": "Vyhláška vyžaduje detektory a účinné větrání."
+          "why": "Vyhláška u tohoto typu provozu vyžaduje obě opatření společně."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Vyhláška č. 23/2008 Sb., § 9 odst. 3, § 20 odst. 2 a 3, § 21 odst. 4 a § 22 odst. 3."
+        ]
       }
     ],
     "exam": [
       {
         "id": "J15",
-        "q": "Rodinný dům a každý byt v rodinném a bytovém domě musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, vybaven…",
+        "q": "Jaké požární vybavení vyhláška požaduje v rodinném domě a v každém bytě rodinného nebo bytového domu?",
         "a": [
-          "zařízením autonomní detekce a signalizace uvedeným v příloze č. 5",
-          "výhradně ručním hlásičem napojeným na pult centrální ochrany",
-          "pouze běžným zvonkem",
-          "výhradně detektorem oxidu uhličitého bez požární signalizace"
+          "Zařízení autonomní detekce a signalizace.",
+          "Domácí rozhlas s nuceným poslechem.",
+          "Hadicový systém v každém bytě.",
+          "Evakuační výtah v každém bytě."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Autonomní detekce v bytech; koordinuje zpracovatel PBŘ; ubytování nad 75 osob rozhlas, 3 NP/20 osob hadicové systémy. Právní opora: § 15 odst. 5 a § 16 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "V rodinném domě s více byty se zařízení požaduje v každém bytě a navíc v nejvyšším místě společné chodby nebo prostoru. Další umístění uvnitř bytu se řídí příslušným ustanovením pro daný druh domu."
       },
       {
         "id": "J24",
-        "q": "Při projektování požárně bezpečnostních zařízení se ve smyslu vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci), postupuje…",
+        "q": "Podle čeho se obecně navrhují požárně bezpečnostní zařízení a kam jejich návrh patří?",
         "a": [
-          "Podle normativních požadavků, návrhy požárně bezpečnostních zařízení jsou nedílnou součástí požárně bezpečnostního řešení stavby.",
-          "pouze podle pokynů dodavatele bez normativních požadavků",
-          "bez začlenění návrhu zařízení do požárně bezpečnostního řešení",
-          "výhradně podle rozpočtu stavby"
+          "Podle normativních požadavků; návrh je součástí požárně bezpečnostního řešení stavby.",
+          "Pouze podle ceny; návrh je součástí rozpočtu.",
+          "Pouze podle preference provozovatele; návrh patří jen do provozního řádu.",
+          "Podle rozměrů staveniště; návrh patří jen do plánu BOZP."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Autonomní detekce v bytech; koordinuje zpracovatel PBŘ; ubytování nad 75 osob rozhlas, 3 NP/20 osob hadicové systémy. Právní opora: § 5 odst. 1 vyhlášky č. 246/2001 Sb.., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)."
+        "why": "Pokud projektování konkrétního vyhrazeného zařízení není vymezeno normativními požadavky, odstavec 3 odkazuje na projekční předpisy výrobce nebo dovozce."
       },
       {
         "id": "J25",
-        "q": "Podle vyhlášky o požární prevenci č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci), zabezpečuje při projektování dvou a více vzájemně se ovlivňujících požárně bezpečnostních zařízení koordinaci funkcí těchto zařízení…",
+        "q": "Kdo při souběhu nejméně dvou vzájemně se ovlivňujících požárně bezpečnostních zařízení zajišťuje koordinaci jejich funkcí?",
         "a": [
-          "zpracovatel požárně bezpečnostního řešení stavby",
-          "výhradně výrobce jednoho zařízení bez koordinace ostatních",
-          "výhradně stavební úřad",
-          "výhradně vlastník sousedního objektu"
+          "Zpracovatel požárně bezpečnostního řešení stavby.",
+          "Dodavatel kteréhokoliv zařízení podle svého rozhodnutí.",
+          "Revizní technik elektro bez ohledu na roli v projektu.",
+          "Výrobce zařízení s nejvyšší pořizovací cenou."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Autonomní detekce v bytech; koordinuje zpracovatel PBŘ; ubytování nad 75 osob rozhlas, 3 NP/20 osob hadicové systémy. Právní opora: § 5 odst. 2 vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)."
+        "why": "Projekt řeší základní funkce zařízení a stanoví priority jejich činnosti, například pořadí uvedení do činnosti. Koordinaci zajišťuje zpracovatel požárně bezpečnostního řešení i při zpracování příslušné prováděcí dokumentace."
       },
       {
         "id": "J29",
-        "q": "Stavba ubytovacího zařízení s projektovanou kapacitou nad 75 ubytovaných osob musí být vybavena…",
+        "q": "Při jaké projektované kapacitě ubytovaných osob se podle § 17 odst. 5 vyžaduje domácí rozhlas s nuceným poslechem?",
         "a": [
-          "domácím rozhlasem s nuceným poslechem",
-          "pouze běžným domovním zvonkem",
-          "výhradně ruční megafonovou soupravou bez rozhlasu",
-          "pouze signalizací v recepci bez možnosti vyrozumět ubytované"
+          "Při kapacitě vyšší než 75 osob.",
+          "Při kapacitě 75 osob a více.",
+          "Při kapacitě 20 osob a více.",
+          "Až při kapacitě vyšší než 100 osob."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Autonomní detekce v bytech; koordinuje zpracovatel PBŘ; ubytování nad 75 osob rozhlas, 3 NP/20 osob hadicové systémy. Právní opora: § 17 odst. 5 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "Přesně 75 osob tuto podmínku nesplňuje. Posuzuje se projektovaná kapacita, ne momentální obsazenost."
       },
       {
         "id": "J30",
-        "q": "Ve stavbě ubytovacího zařízení s třemi a více nadzemními podlažími sloužící pro ubytování s projektovanou kapacitou 20 a více osob musí být na každém podlaží navrženy…",
+        "q": "Jak daleko nejvýše mohou být od sebe hadicové systémy pro prvotní zásah v ubytovacím zařízení s nejméně třemi nadzemními podlažími a kapacitou nejméně 20 osob?",
         "a": [
-          "hadicové systémy pro prvotní zásah, a to v blízkosti přístupů ke schodištím nebo k východům, na únikových cestách a v místech s nebezpečím vzniku požáru, ve vzdálenosti nejvýše 25 m od sebe",
-          "výhradně jeden hadicový systém v přízemí",
-          "hadicové systémy ve vzdálenosti nejvýše 50 m od sebe",
-          "hadicové systémy pouze v nejvyšším podlaží"
+          "25 m.",
+          "20 m.",
+          "30 m.",
+          "50 m."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Autonomní detekce v bytech; koordinuje zpracovatel PBŘ; ubytování nad 75 osob rozhlas, 3 NP/20 osob hadicové systémy. Právní opora: § 17 odst. 9 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "Systémy se navrhují na každém podlaží. Vyhláška stanoví také umístění u přístupů ke schodištím nebo východům na únikových cestách a v místech s nebezpečím vzniku požáru."
       },
       {
         "id": "J27",
-        "q": "Ve stavbě s výškou 45 m a větší musí být nízkotlaká plynová kotelna umístěna…",
+        "q": "Kde se podle § 9 odst. 3 umístí nízkotlaká plynová kotelna u stavby vysoké 45 m nebo více?",
         "a": [
-          "na střeše nebo v posledním nadzemním podlaží a s plynovými rozvody vně obvodové konstrukce",
-          "výhradně v nejnižším podzemním podlaží",
-          "v libovolném podlaží bez dalších požadavků",
-          "výhradně v přízemí s plynovým rozvodem v chráněné únikové cestě"
+          "Na střeše nebo v posledním nadzemním podlaží, s plynovým rozvodem vně obvodové konstrukce.",
+          "V nejnižším podzemním podlaží s rozvodem uvnitř.",
+          "V libovolném podlaží, pokud vede rozvod uvnitř.",
+          "Pouze v prvním nadzemním podlaží s rozvodem vně."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Změna provozu může změnit požární požadavky; nelze je odvozovat pouze z původního účelu objektu. Právní opora: § 9 odst. 3 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "Hranice zahrnuje přesně 45 m. Ustanovení řeší také co nejkratší odbočku a dálkový uzávěr ovladatelný z úrovně terénu."
       },
       {
         "id": "J32",
-        "q": "Servis nebo opravna sloužící i pro vozidla s pohonem na plynná paliva musí být vybaveny…",
+        "q": "Jaká dvojice opatření se požaduje v servisu nebo opravně, která obsluhuje i vozidla na plynná paliva?",
         "a": [
-          "detektory úniku plynu a účinným větráním",
-          "pouze teplotním čidlem bez detekce plynu a větrání",
-          "výhradně hasicím přístrojem bez detekce a větrání",
-          "pouze běžným osvětlením bez detekce plynu"
+          "Detekce úniku plynu a účinné větrání.",
+          "Pouze detekce kouře bez opatření pro únik plynu.",
+          "Detekce úniku plynu bez účinného větrání.",
+          "Pouze větrání bez detekce úniku plynu."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Změna provozu může změnit požární požadavky; nelze je odvozovat pouze z původního účelu objektu. Právní opora: § 22 odst. 3 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "Vyhláška u tohoto typu provozu vyžaduje obě opatření společně."
       },
       {
         "id": "J35",
-        "q": "Dřevěná vyhlídková věž bez obvodových stěn musí být navržena…",
+        "q": "Jaká je nejvyšší výška dřevěné vyhlídkové věže bez obvodových stěn a jakou únikovou cestu požaduje vyhláška?",
         "a": [
-          "s výškou nejvíce 30 m a s nechráněnou únikovou cestou",
-          "s výškou nejvýše 15 m a s chráněnou únikovou cestou",
-          "s výškou nejvýše 60 m a bez únikové cesty",
-          "bez omezení výšky a bez požadavku na únikovou cestu"
+          "30 m a nechráněnou únikovou cestu.",
+          "30 m a výhradně chráněnou únikovou cestu.",
+          "45 m a nechráněnou únikovou cestu.",
+          "15 m a výhradně chráněnou únikovou cestu."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Změna provozu může změnit požární požadavky; nelze je odvozovat pouze z původního účelu objektu. Právní opora: § 20 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "Hranice 30 m platí pro dřevěnou věž bez obvodových stěn. Pro dřevěnou věž s obvodovými stěnami platí podle odstavce 3 maximum 15 m."
       },
       {
         "id": "J36",
-        "q": "Požární úsek garáže se zakladačovým systémem, který nesplňuje podmínky pro rychlý a účinný zásah jednotky požární ochrany, musí být vybaven…",
+        "q": "Jaké vybavení se požaduje v požárním úseku garáže se zakladači, pokud nejsou splněny podmínky pro rychlý a účinný zásah jednotky požární ochrany?",
         "a": [
-          "stabilním hasicím zařízením alespoň s jednoduchým zásobováním vodou podle české technické normy uvedené v příloze č. 1 části 12",
-          "pouze přenosným hasicím přístrojem bez stabilního zařízení",
-          "výhradně běžným osvětlením",
-          "pouze výstražnou tabulkou bez stabilního hasicího zařízení"
+          "Stabilní hasicí zařízení alespoň s jednoduchým zásobováním vodou podle odkazované normy.",
+          "Pouze přenosné hasicí přístroje.",
+          "Pouze nouzové osvětlení.",
+          "Pouze domácí rozhlas s nuceným poslechem."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Změna provozu může změnit požární požadavky; nelze je odvozovat pouze z původního účelu objektu. Právní opora: § 21 odst. 4 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "Povinnost zde vzniká při uvedené podmínce zásahu. Podrobnosti zásobování vodou stanoví norma uvedená v příloze č. 1 části 12."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "J4",

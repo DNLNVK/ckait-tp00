@@ -5260,13 +5260,16 @@
     "src": "§ 15 odst. 2 – vyhláška č. 23/2008 Sb."
   },
   "J15": {
+    "q": "Jaké požární vybavení vyhláška požaduje v rodinném domě a v každém bytě rodinného nebo bytového domu?",
     "options": [
-      "zařízením autonomní detekce a signalizace uvedeným v příloze č. 5",
-      "výhradně ručním hlásičem napojeným na pult centrální ochrany",
-      "pouze běžným zvonkem",
-      "výhradně detektorem oxidu uhličitého bez požární signalizace"
+      "Zařízení autonomní detekce a signalizace.",
+      "Domácí rozhlas s nuceným poslechem.",
+      "Hadicový systém v každém bytě.",
+      "Evakuační výtah v každém bytě."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 15 odst. 5, § 16 odst. 2 a příloha č. 5 – vyhláška č. 23/2008 Sb."
   },
   "J16": {
     "q": "U kterého příkladu § 11 odst. 4 také vyžaduje vymezit požárně nebezpečný prostor?",
@@ -5365,22 +5368,28 @@
     "src": "§ 1 písm. h) – vyhláška č. 246/2001 Sb."
   },
   "J24": {
+    "q": "Podle čeho se obecně navrhují požárně bezpečnostní zařízení a kam jejich návrh patří?",
     "options": [
-      "Podle normativních požadavků, návrhy požárně bezpečnostních zařízení jsou nedílnou součástí požárně bezpečnostního řešení stavby.",
-      "pouze podle pokynů dodavatele bez normativních požadavků",
-      "bez začlenění návrhu zařízení do požárně bezpečnostního řešení",
-      "výhradně podle rozpočtu stavby"
+      "Podle normativních požadavků; návrh je součástí požárně bezpečnostního řešení stavby.",
+      "Pouze podle ceny; návrh je součástí rozpočtu.",
+      "Pouze podle preference provozovatele; návrh patří jen do provozního řádu.",
+      "Podle rozměrů staveniště; návrh patří jen do plánu BOZP."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 5 odst. 1 a 3 – vyhláška č. 246/2001 Sb."
   },
   "J25": {
+    "q": "Kdo při souběhu nejméně dvou vzájemně se ovlivňujících požárně bezpečnostních zařízení zajišťuje koordinaci jejich funkcí?",
     "options": [
-      "zpracovatel požárně bezpečnostního řešení stavby",
-      "výhradně výrobce jednoho zařízení bez koordinace ostatních",
-      "výhradně stavební úřad",
-      "výhradně vlastník sousedního objektu"
+      "Zpracovatel požárně bezpečnostního řešení stavby.",
+      "Dodavatel kteréhokoliv zařízení podle svého rozhodnutí.",
+      "Revizní technik elektro bez ohledu na roli v projektu.",
+      "Výrobce zařízení s nejvyšší pořizovací cenou."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 5 odst. 2 a 7 – vyhláška č. 246/2001 Sb."
   },
   "J26": {
     "q": "Jakou nejnižší třídu reakce na oheň požaduje § 9 odst. 2 u výrobků tvořících ochranu stavby a uživatele před bleskem nebo jinými atmosférickými elektrickými výboji?",
@@ -5395,13 +5404,16 @@
     "src": "§ 9 odst. 2 – vyhláška č. 23/2008 Sb."
   },
   "J27": {
+    "q": "Kde se podle § 9 odst. 3 umístí nízkotlaká plynová kotelna u stavby vysoké 45 m nebo více?",
     "options": [
-      "na střeše nebo v posledním nadzemním podlaží a s plynovými rozvody vně obvodové konstrukce",
-      "výhradně v nejnižším podzemním podlaží",
-      "v libovolném podlaží bez dalších požadavků",
-      "výhradně v přízemí s plynovým rozvodem v chráněné únikové cestě"
+      "Na střeše nebo v posledním nadzemním podlaží, s plynovým rozvodem vně obvodové konstrukce.",
+      "V nejnižším podzemním podlaží s rozvodem uvnitř.",
+      "V libovolném podlaží, pokud vede rozvod uvnitř.",
+      "Pouze v prvním nadzemním podlaží s rozvodem vně."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 9 odst. 3 – vyhláška č. 23/2008 Sb."
   },
   "J28": {
     "q": "Které únikové cesty vyžaduje § 10 odst. 1 vybavit nouzovým osvětlením?",
@@ -5416,22 +5428,28 @@
     "src": "§ 10 odst. 1 – vyhláška č. 23/2008 Sb."
   },
   "J29": {
+    "q": "Při jaké projektované kapacitě ubytovaných osob se podle § 17 odst. 5 vyžaduje domácí rozhlas s nuceným poslechem?",
     "options": [
-      "domácím rozhlasem s nuceným poslechem",
-      "pouze běžným domovním zvonkem",
-      "výhradně ruční megafonovou soupravou bez rozhlasu",
-      "pouze signalizací v recepci bez možnosti vyrozumět ubytované"
+      "Při kapacitě vyšší než 75 osob.",
+      "Při kapacitě 75 osob a více.",
+      "Při kapacitě 20 osob a více.",
+      "Až při kapacitě vyšší než 100 osob."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 17 odst. 5 – vyhláška č. 23/2008 Sb."
   },
   "J30": {
+    "q": "Jak daleko nejvýše mohou být od sebe hadicové systémy pro prvotní zásah v ubytovacím zařízení s nejméně třemi nadzemními podlažími a kapacitou nejméně 20 osob?",
     "options": [
-      "hadicové systémy pro prvotní zásah, a to v blízkosti přístupů ke schodištím nebo k východům, na únikových cestách a v místech s nebezpečím vzniku požáru, ve vzdálenosti nejvýše 25 m od sebe",
-      "výhradně jeden hadicový systém v přízemí",
-      "hadicové systémy ve vzdálenosti nejvýše 50 m od sebe",
-      "hadicové systémy pouze v nejvyšším podlaží"
+      "25 m.",
+      "20 m.",
+      "30 m.",
+      "50 m."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 17 odst. 9 – vyhláška č. 23/2008 Sb."
   },
   "J31": {
     "q": "Jaká požární odolnost se podle § 18 odst. 3 požaduje u požárně dělicí a nosné konstrukce stavby zdravotnického zařízení či zařízení sociální péče?",
@@ -5446,13 +5464,16 @@
     "src": "§ 18 odst. 3 – vyhláška č. 23/2008 Sb."
   },
   "J32": {
+    "q": "Jaká dvojice opatření se požaduje v servisu nebo opravně, která obsluhuje i vozidla na plynná paliva?",
     "options": [
-      "detektory úniku plynu a účinným větráním",
-      "pouze teplotním čidlem bez detekce plynu a větrání",
-      "výhradně hasicím přístrojem bez detekce a větrání",
-      "pouze běžným osvětlením bez detekce plynu"
+      "Detekce úniku plynu a účinné větrání.",
+      "Pouze detekce kouře bez opatření pro únik plynu.",
+      "Detekce úniku plynu bez účinného větrání.",
+      "Pouze větrání bez detekce úniku plynu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 22 odst. 3 – vyhláška č. 23/2008 Sb."
   },
   "J33": {
     "q": "Jaký požadavek na požární odolnost stanoví § 19 odst. 8 pro nosnou střechu nad shromažďovacím prostorem do 2 500 osob a pro nosnou konstrukci zajišťující stabilitu stavby?",
@@ -5479,22 +5500,28 @@
     "src": "§ 19 odst. 9 – vyhláška č. 23/2008 Sb."
   },
   "J35": {
+    "q": "Jaká je nejvyšší výška dřevěné vyhlídkové věže bez obvodových stěn a jakou únikovou cestu požaduje vyhláška?",
     "options": [
-      "s výškou nejvíce 30 m a s nechráněnou únikovou cestou",
-      "s výškou nejvýše 15 m a s chráněnou únikovou cestou",
-      "s výškou nejvýše 60 m a bez únikové cesty",
-      "bez omezení výšky a bez požadavku na únikovou cestu"
+      "30 m a nechráněnou únikovou cestu.",
+      "30 m a výhradně chráněnou únikovou cestu.",
+      "45 m a nechráněnou únikovou cestu.",
+      "15 m a výhradně chráněnou únikovou cestu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 20 odst. 2 a 3 – vyhláška č. 23/2008 Sb."
   },
   "J36": {
+    "q": "Jaké vybavení se požaduje v požárním úseku garáže se zakladači, pokud nejsou splněny podmínky pro rychlý a účinný zásah jednotky požární ochrany?",
     "options": [
-      "stabilním hasicím zařízením alespoň s jednoduchým zásobováním vodou podle české technické normy uvedené v příloze č. 1 části 12",
-      "pouze přenosným hasicím přístrojem bez stabilního zařízení",
-      "výhradně běžným osvětlením",
-      "pouze výstražnou tabulkou bez stabilního hasicího zařízení"
+      "Stabilní hasicí zařízení alespoň s jednoduchým zásobováním vodou podle odkazované normy.",
+      "Pouze přenosné hasicí přístroje.",
+      "Pouze nouzové osvětlení.",
+      "Pouze domácí rozhlas s nuceným poslechem."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 21 odst. 4 – vyhláška č. 23/2008 Sb."
   },
   "J37": {
     "q": "Jaké dvě skupiny únikových cest podle stupně ochrany uvádí zkušební klíč k ČSN 73 0802?",

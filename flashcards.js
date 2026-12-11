@@ -364,42 +364,6 @@ const flashcardOverrides = {
     "Co je normativní požadavek podle vyhlášky o požární prevenci?",
     null
   ],
-  "J15": [
-    "Jakým vybavením musí být podle vyhlášky č. 23/2008 Sb. opatřen rodinný dům a každý byt v rodinném a bytovém domě?",
-    null
-  ],
-  "J24": [
-    "Podle čeho se projektují požárně bezpečnostní zařízení?",
-    null
-  ],
-  "J25": [
-    "Kdo koordinuje funkce vzájemně se ovlivňujících požárně bezpečnostních zařízení při projektování?",
-    null
-  ],
-  "J27": [
-    "Kde musí být umístěna nízkotlaká plynová kotelna ve stavbě vysoké alespoň 45 m?",
-    null
-  ],
-  "J29": [
-    "Čím musí být vybaveno ubytovací zařízení s projektovanou kapacitou nad 75 osob?",
-    null
-  ],
-  "J30": [
-    "Co musí být navrženo na každém podlaží ubytovacího zařízení s nejméně třemi NP a kapacitou alespoň 20 osob?",
-    null
-  ],
-  "J32": [
-    "Jaké vybavení se vyžaduje v servisu nebo opravně také pro vozidla na plynná paliva?",
-    null
-  ],
-  "J35": [
-    "Jak musí být navržena dřevěná vyhlídková věž bez obvodových stěn?",
-    null
-  ],
-  "J36": [
-    "Čím se vybavuje požární úsek garáže se zakladači, kde není umožněn rychlý a účinný zásah?",
-    null
-  ],
   "J40": [
     "Který předpis stanoví obsah a rozsah požárně bezpečnostního řešení?",
     null

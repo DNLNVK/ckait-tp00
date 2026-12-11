@@ -1694,6 +1694,26 @@ const legalReviewNotes = {
     "exam": "chráněné únikové cesty typu A, B a C",
     "law": "Označení A, B a C slouží zde jako studijní pomůcka z klíče ČKAIT. Konkrétní podmínky pro návrh jednotlivých typů jsou v ČSN.",
     "note": "Doložena je odpověď ČKAIT. Přesné znění a rozsah citovaného článku vyžadují přímou kontrolu normy. Otázka se nyní nepoužívá v bodované simulaci."
+  },
+  "J24": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 5 odst. 1 a 3, vyhláška č. 246/2001 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2001/246",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2001-246",
+    "exam": "podle normativních požadavků, návrhy požárně bezpečnostních zařízení jsou nedílnou součástí požárně bezpečnostního řešení stavby",
+    "law": "Pokud projektování konkrétního vyhrazeného zařízení není vymezeno normativními požadavky, odstavec 3 odkazuje na projekční předpisy výrobce nebo dovozce.",
+    "note": "Zkouškový klíč popisuje obecné pravidlo z odstavce 1. Odstavec 3 doplňuje postup pro vyhrazená zařízení bez normativních požadavků na jejich projektování."
+  },
+  "J30": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 17 odst. 9, vyhláška č. 23/2008 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2008/23",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2008-23",
+    "exam": "hadicové systémy pro prvotní zásah, a to v blízkosti přístupů ke schodištím nebo k východům, na únikových cestách a v místech s nebezpečím vzniku požáru, ve vzdálenosti nejvýše 25 m od sebe",
+    "law": "Systémy se navrhují na každém podlaží. Vyhláška stanoví také umístění u přístupů ke schodištím nebo východům na únikových cestách a v místech s nebezpečím vzniku požáru.",
+    "note": "Ve zkušebním klíči je před slovy „na únikových cestách“ čárka navíc. Výklad se drží vazby ve vyhlášce. Počet podlaží, projektovaná kapacita a mezní vzdálenost se shodují."
   }
 };
 const legalEdition='2026-11-25';
