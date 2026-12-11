@@ -9550,18 +9550,18 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 24,
     "topic": "I",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákoník práce 262/2006 Sb.; zákon 309/2006 Sb.; NV 591/2006 Sb., 362/2005 Sb., 361/2007 Sb.; zákon 250/2021 Sb. a NV 190–194/2022 Sb. Výklad není návodem k provádění rizikových prací. Číselné hodnoty platí v kontextu uvedeného předpisu; bezpečnost konkrétní práce posuzuj samostatně.",
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026; NV č. 101/2005 Sb., 362/2005 Sb. a 591/2006 Sb.; ověřeno k 11. 12. 2026.",
     "blocks": [
       {
         "title": "Výkopy a rozdíly výšek",
         "intro": "Číselné hranice pomáhají rozpoznat povinnost, ale nenahrazují vyhodnocení nebezpečí sesuvu.",
         "paragraphs": [
-          "U ručně kopaných svislých výkopů se pažení vyžaduje při hloubce větší než 1,3 m v zastavěném a větší než 1,5 m v nezastavěném území. Nestabilní, podmáčené nebo otřesy namáhané zeminy mohou vyžadovat zabezpečení i při menších hloubkách. Strojně hloubené výkopy mají samostatná pravidla. Na odlehlém pracovišti bez dohledu nelze od hloubky 1,3 m pracovat osamoceně.",
-          "Komunikace pro ruční přepravu zeminy kolečkem má podle podkladu maximální sklon 1:5 (20 %), dostatečnou šířku, únosnost a nekluzký povrch. U vymezených pracovišť, mostů, schodišť a ramp se zábradlí vyžaduje při rozdílu úrovní nad 0,5 m, není-li bezpečnost řešena jinak.",
-          "Zákonná hranice nezaručuje bezpečnost pod ní. Zohledňují se okolní zatížení, druh zeminy, voda, sítě a další podmínky."
+          "Při ručním kopání svislého výkopu se pažení vyžaduje při hloubce větší než 1,3 m v zastavěném nebo větší než 1,5 m v nezastavěném území. U nesoudržné nebo podmáčené zeminy, rizika sesutí nebo opakovaných otřesů se stěny zajišťují podle technologického postupu i v menší hloubce.",
+          "Svislé stěny strojně hloubeného výkopu, kam vstupují osoby, mají vlastní pravidlo. Výchozí hranice je více než 0,8 m, ale zajištění může být nutné i u mělčího výkopu. Odchylku lze uplatnit pouze za podmínek části V bodu 4 přílohy č. 3. Na odlehlém pracovišti bez dohledu se od hloubky 1,3 m nesmějí výkopové práce provádět osamoceně.",
+          "Komunikace pro přepravu zeminy kolečkem má sklon nejvýše 1:5; má být dostatečně široká, únosná a nekluzká. Samostatné pravidlo pro pracoviště a komunikace o nestejné úrovni vyžaduje při rozdílu nad 0,5 m zábradlí, pokud bezpečnost není řešena jinak."
         ],
         "example": "Ruční výkop v zastavěném území má hloubku 1,4 m. Překračuje hranici 1,3 m; současně se musí posoudit všechny další bezpečnostní podmínky, nikoli jen hloubka.",
-        "key": "Ruční svislé výkopy: nad 1,3/1,5 m; osamoceně bez dohledu na odlehlém pracovišti od 1,3 m ne.",
+        "key": "U hranic vždy rozliš ruční a strojní hloubení, okolní podmínky a dohled.",
         "ids": [
           "I13",
           "I14",
@@ -9580,9 +9580,7 @@ const lectureData = [
           "why": "Hranice nejsou univerzálním potvrzením bezpečnosti."
         },
         "sourceNotes": [
-          "I14: zpřesněná formulace nebo vymezení právního režimu; původní znění zůstává v přehledu otázek.",
-          "I15: zpřesněná formulace nebo vymezení právního režimu; původní znění zůstává v přehledu otázek.",
-          "I16: zpřesněná formulace nebo vymezení právního režimu; původní znění zůstává v přehledu otázek."
+          "NV č. 591/2006 Sb., příloha č. 3, část IV bod 13, část V body 2 a 3 a část VII bod 2; NV č. 101/2005 Sb., příloha bod 3.3.5."
         ]
       },
       {
@@ -9612,14 +9610,16 @@ const lectureData = [
           "correct": 0,
           "why": "§ 3 NV 362/2005 Sb. upřednostňuje kolektivní ochranu."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "NV č. 362/2005 Sb., § 3 odst. 1 až 4 a příloha část I bod 4; NV č. 101/2005 Sb., příloha bod 3.2.3."
+        ]
       },
       {
         "title": "Bednění a bourací práce",
         "intro": "Dočasná konstrukce může být stejně důležitá jako definitivní nosná konstrukce. Odbedňování a bourání mění přenos zatížení.",
         "paragraphs": [
-          "Únosnost bednění a podpěrných konstrukcí se dokládá statickým výpočtem v dodavatelské dokumentaci, mimo prvky bez konstrukčního rizika. Před uvolněním podpěr musí být ověřeno, zda má konstrukce požadovanou únosnost a zda postup odpovídá dokumentaci.",
-          "Otázka I20 připouští použití žebříku při vymezeném odbedňování do výšky konstrukce 3 m nad pracovní podlahou, pouze pokud se neodstraňují nosné části a stabilita žebříku nezávisí na demontovaných prvcích. Jde o úzce vymezenou podmínku, nikoli obecné povolení práce ze žebříku.",
+          "Únosnost bednění a podpěrných konstrukcí se dokládá statickým výpočtem. Výjimkou jsou prvky bez konstrukčního rizika. Zahájení odbedňování se posuzuje podle bezpečného postupu a podmínek přílohy č. 3.",
+          "Při odbedňování lze použít žebřík do výšky odbedňované konstrukce nejvýše 3 m nad pracovní podlahou. Nosné části bednění se při tom nesmějí uvolňovat ani odstraňovat a stabilita žebříku nesmí záviset na demontovaných částech bednění a podpěr. Požadavky na ochranu proti pádu zůstávají v platnosti.",
           "Při bourání se zajišťuje stabilita okolních staveb. Ručně lze odstraňovat konstrukční prvky jen nejsou-li zatíženy; skutečný postup vychází z průzkumu, odborné dokumentace a zajištění."
         ],
         "example": "Při plánování demolice se zjistí, že sousední konstrukce využívá společný nosný prvek. Práce se nesmí provést pouze podle pořadí vyklizení místností; odborně se posoudí stabilita a odpovídající zajištění.",
@@ -9640,193 +9640,196 @@ const lectureData = [
           "correct": 0,
           "why": "Podklad požaduje, aby ručně odstraňované prvky nebyly zatíženy."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "NV č. 591/2006 Sb., příloha č. 3, část VIII oddíly 1 a 3, část XII body 12 a 19."
+        ]
       }
     ],
     "exam": [
       {
         "id": "I13",
-        "q": "Zábradlí, není-li bezpečnost osob zajištěna jiným způsobem, například parapety, zdivem nebo jinou konstrukcí, musí být zřízena na volných okrajích mostů, lávek, ochozů, galerií, na schodištích a vyrovnávacích rampách a u pracovišť a komunikací o nestejné úrovni, je-li rozdíl úrovní vyšší než…",
+        "q": "Kdy podle bodu 3.3.5 potřebují pracoviště a komunikace s nestejnou úrovní zábradlí, pokud není bezpečnost zajištěna jinak?",
         "a": [
-          "0,5 m",
-          "0,3 m",
-          "1,0 m",
-          "1,5 m"
+          "Při rozdílu úrovní větším než 0,5 m.",
+          "Pouze při rozdílu vyšším než 1,5 m.",
+          "Teprve při rozdílu vyšším než 2 m.",
+          "Vždy až poté, co na místě někdo upadne."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Ruční svislé výkopy: nad 1,3/1,5 m; osamoceně bez dohledu na odlehlém pracovišti od 1,3 m ne. Právní opora: příloha nařízení vlády č. 101/2005 Sb.."
+        "why": "Hranice 0,5 m patří k pracovištím a komunikacím o nestejné úrovni. U volných okrajů mostů, lávek, ochozů a dalších vyjmenovaných míst se požadavek posuzuje podle stejného bodu samostatně."
       },
       {
         "id": "I14",
-        "q": "Od jaké hloubky nesmí pracovník na odlehlém pracovišti, kde není zajištěn dohled, provádět výkopové práce osamoceně?",
+        "q": "Od jaké hloubky se na odlehlém pracovišti bez zajištěného dohledu nesmějí výkopové práce provádět osamoceně?",
         "a": [
-          "1,3 m",
-          "0,5 m",
-          "1,5 m",
-          "2,0 m"
+          "Od 1,3 m včetně.",
+          "Až nad 1,5 m.",
+          "Až od 2,0 m.",
+          "Teprve nad 3,0 m."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Ruční svislé výkopy: nad 1,3/1,5 m; osamoceně bez dohledu na odlehlém pracovišti od 1,3 m ne. Právní opora: příloha č. 3 nařízení vlády č. 591/2006 Sb.."
+        "why": "Rozhodují společně odlehlé pracoviště, chybějící dohled a hloubka od 1,3 m. Tato podmínka nenahrazuje ostatní povinnosti BOZP."
       },
       {
         "id": "I15",
-        "q": "Při jaké hloubce musí být svislé boční stěny ručně kopaného výkopu v zastavěném území zajištěny pažením podle základního pravidla (bez zvláštních rizik vyžadujících dřívější zajištění)?",
+        "q": "Jaká hloubka překračuje obecnou hranici pro pažení svislých stěn ručně kopaného výkopu v zastavěném území?",
         "a": [
-          "Při hloubce větší než 1,3 m.",
-          "Při hloubce větší než 1,0 m.",
-          "Při hloubce větší než 1,5 m.",
-          "Při hloubce větší než 2,0 m."
+          "Více než 1,3 m.",
+          "Až více než 1,5 m.",
+          "Až více než 2,0 m.",
+          "Až více než 3,0 m."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Ruční svislé výkopy: nad 1,3/1,5 m; osamoceně bez dohledu na odlehlém pracovišti od 1,3 m ne. Právní opora: příloha č. 3 nařízení vlády č. 591/2006 Sb.."
+        "why": "Při nesoudržné nebo podmáčené zemině či opakovaných otřesech může být zajištění podle technologického postupu nutné i u mělčího výkopu. Pravidlo pro strojní výkop je odlišné."
       },
       {
         "id": "I16",
-        "q": "Při jaké hloubce musí být svislé boční stěny ručně kopaného výkopu v nezastavěném území zajištěny pažením podle základního pravidla (bez zvláštních rizik vyžadujících dřívější zajištění)?",
+        "q": "Při jaké hloubce se podle obecného pravidla pažení vyžaduje u svislých stěn ručně kopaného výkopu v nezastavěném území?",
         "a": [
           "Při hloubce větší než 1,5 m.",
-          "Při hloubce větší než 1,0 m.",
-          "Při hloubce větší než 1,3 m.",
-          "Při hloubce větší než 2,0 m."
+          "Teprve při hloubce větší než 2,0 m.",
+          "Teprve při hloubce větší než 2,5 m.",
+          "Teprve při hloubce větší než 3,0 m."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Ruční svislé výkopy: nad 1,3/1,5 m; osamoceně bez dohledu na odlehlém pracovišti od 1,3 m ne. Právní opora: příloha č. 3 nařízení vlády č. 591/2006 Sb.."
+        "why": "Hranice je v tomto režimu větší než 1,5 m. U rizikových zemin nebo otřesů se zajištění posuzuje i pod touto hranicí."
       },
       {
         "id": "I17",
-        "q": "Pro přepravu zeminy kolečkem musí být zřízena dostatečně široká a únosná komunikace bez prudkých přechodů; její povrch nesmí být kluzký a podle okolností musí být zpevněn a musí být ve sklonu nejvýše…",
+        "q": "Jaký je největší přípustný sklon komunikace pro přepravu zeminy kolečkem podle NV č. 591/2006 Sb.?",
         "a": [
-          "1:5",
-          "1:2",
-          "1:3",
-          "1:4"
+          "1:5 (20 %).",
+          "1:4 (25 %).",
+          "1:3.",
+          "1:2 (50 %)."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Ruční svislé výkopy: nad 1,3/1,5 m; osamoceně bez dohledu na odlehlém pracovišti od 1,3 m ne. Právní opora: příloha č. 3 nařízení vlády č. 591/2006 Sb.."
+        "why": "Sklon je jen jedna podmínka. Komunikace musí být také dostatečně široká a únosná, nekluzká a bez prudkých přechodů."
       },
       {
         "id": "I18",
-        "q": "Nechráněné otvory ve stěnách, s výjimkou otvorů, jejichž dolní okraj leží výše než 1,1 m nad podlahou, nebo otvorů o šířce menší než 0,30 m a výšce menší než 0,75 m, musí být zabezpečeny proti vypadnutí osob, pokud by mohlo dojít k pádu do hloubky větší než…",
+        "q": "Při jaké možné hloubce pádu se podle bodu 3.2.3 zabezpečují nechráněné otvory ve stěnách, pokud se neuplatní rozměrová výjimka?",
         "a": [
-          "1,5 m",
-          "0,5 m",
-          "1,0 m",
-          "2,5 m"
+          "Při možné hloubce pádu větší než 1,5 m.",
+          "Až při možné hloubce pádu větší než 2,5 m.",
+          "Jen pokud jde o otvor nad přístupovou komunikací.",
+          "Teprve pokud v otvoru už někdo upadl."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Přednost kolektivní ochrany; hranice 1,5 m není výjimkou nad vodou a nebezpečnými látkami. Právní opora: příloha nařízení vlády č. 101/2005 Sb.."
+        "why": "Výjimkou je otvor s dolním okrajem výš než 1,1 m nebo otvor současně užší než 0,30 m a nižší než 0,75 m."
       },
       {
         "id": "I21",
-        "q": "Pokud nařízení vlády č. 362/2005 Sb., o bližších požadavcích na bezpečnost a ochranu zdraví při práci na pracovištích s nebezpečím pádu z výšky nebo do hloubky, nestanoví jinak, musí být zabezpečení proti pádu osob provedeno na pracovištích a přístupových komunikacích v libovolné výšce nad vodou nebo nad látkami ohrožujícími v případě pádu život nebo zdraví osob například popálením, poleptáním, akutní otravou, zadušením a na všech ostatních pracovištích a přístupových komunikacích, pokud leží ve výšce nad okolní úrovní, případně pokud pod nimi volná hloubka přesahuje…",
+        "q": "Kdy podle obecného pravidla zajišťuje zaměstnavatel ochranu proti pádu na pracovištích a přístupech?",
         "a": [
-          "1,5 m",
-          "0,5 m",
-          "1,0 m",
-          "2,0 m"
+          "V libovolné výšce nad vodou nebo látkami ohrožujícími život či zdraví při pádu, jinak při výšce nebo volné hloubce nad 1,5 m.",
+          "Ve všech případech až při výšce nebo hloubce nad 2 m.",
+          "Nad vodou až od 1,5 m bez ohledu na riziko.",
+          "Pouze na střechách, nikoli na přístupových komunikacích."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Přednost kolektivní ochrany; hranice 1,5 m není výjimkou nad vodou a nebezpečnými látkami. Právní opora: § 3 odst. 1 nařízení vlády č. 362/2005 Sb.."
+        "why": "Pravidlo pro vodu a nebezpečné látky nemá minimální výšku. Vždy se posuzuje rozsah a případné zvláštní podmínky nařízení."
       },
       {
         "id": "I22",
-        "q": "Pokud zvláštní předpis nestanoví jinak, považuje se za dostatečnou výška horní tyče (madla) zábradlí…",
+        "q": "Jaká je minimální výška horní tyče ochranného zábradlí nad podlahou podle NV č. 362/2005 Sb., pokud zvláštní předpis neurčuje jinak?",
         "a": [
-          "1,1 m",
-          "0,8 m",
-          "0,9 m",
-          "1,3 m"
+          "1,1 m.",
+          "0,9 m.",
+          "1,0 m.",
+          "1,05 m."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Přednost kolektivní ochrany; hranice 1,5 m není výjimkou nad vodou a nebezpečnými látkami. Právní opora: příloha nařízení vlády č. 362/2005 Sb.."
+        "why": "Jde o výšku horní tyče. Zábradlí musí splnit i další požadavky na konstrukci a ochranu proti propadnutí."
       },
       {
         "id": "I23",
-        "q": "Pokud nařízení vlády č. 362/2005 Sb., o bližších požadavcích na bezpečnost a ochranu zdraví při práci na pracovištích s nebezpečím pádu z výšky nebo do hloubky, nestanoví jinak, není nutné provádět ochranu proti pádu na souvislé ploše, jejíž sklon od vodorovné roviny nepřesahuje 10 stupňů, pokud pracoviště, popř. přístupová komunikace, jsou vymezeny vhodnou ochranou proti pádu, například zábranou umístěnou ve vzdálenosti od okraje…",
+        "q": "Jak daleko nejméně od volného okraje může být vhodná zábrana vymezující pracoviště na souvislé ploše se sklonem nejvýše 10°?",
         "a": [
-          "nejméně 1,5 m",
-          "nejméně 0,5 m",
-          "nejméně 1,0 m",
-          "nejméně 2,5 m"
+          "1,5 m.",
+          "0,5 m.",
+          "0,75 m.",
+          "1,0 m."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Přednost kolektivní ochrany; hranice 1,5 m není výjimkou nad vodou a nebezpečnými látkami. Právní opora: § 3 odst. 3 nařízení vlády č. 362/2005 Sb.."
+        "why": "Předpis vyžaduje vhodnou ochranu a vymezení pracoviště nebo přístupu. Uvedená vzdálenost sama o sobě neprokazuje, že zvolená zábrana je vhodná."
       },
       {
         "id": "I24",
-        "q": "Ochranu proti pádu zajišťuje zaměstnavatel přednostně pomocí…",
+        "q": "Jakému způsobu ochrany proti pádu dává zaměstnavatel podle NV č. 362/2005 Sb. přednost?",
         "a": [
-          "prostředků kolektivní ochrany",
-          "výhradně osobních ochranných prostředků bez posouzení kolektivní ochrany",
-          "pouze výstražných tabulek",
-          "výhradně ústního poučení"
+          "Prostředkům kolektivní ochrany, například ochrannému zábradlí.",
+          "Vždy osobním prostředkům bez posouzení kolektivní ochrany.",
+          "Výhradně výstražnému nápisu bez ohledu na riziko.",
+          "Způsobu, který je pro práci nejlevnější."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Přednost kolektivní ochrany; hranice 1,5 m není výjimkou nad vodou a nebezpečnými látkami. Právní opora: § 3 nařízení vlády č. 362/2005 Sb.."
+        "why": "Osobní ochranné prostředky se používají za podmínek § 3 odst. 4, například pokud kolektivní ochranu nelze použít."
       },
       {
         "id": "I19",
-        "q": "Únosnost podpěrných konstrukcí a bednění musí být doložena…",
+        "q": "Jak se podle NV č. 591/2006 Sb. dokládá únosnost podpěrných konstrukcí a bednění, nejde-li o prvky bez konstrukčního rizika?",
         "a": [
-          "statickým výpočtem v dodavatelské dokumentaci s výjimkou prvků bez konstrukčního rizika",
-          "pouze vizuálním odhadem montážníka",
-          "výhradně cenou použitého bednění",
-          "pouze fotografií sestavené konstrukce"
+          "Statickým výpočtem.",
+          "Pouhým vizuálním odhadem.",
+          "Jen zápisem označení dodavatele do stavebního deníku.",
+          "Samotným dodacím listem."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Princip: Statika dočasných konstrukcí, kontrolované odbednění a stabilita okolí jsou samostatné povinnosti. Právní opora: příloha č. 3 nařízení vlády č. 591/2006 Sb.."
+        "why": "Předpis požaduje doložení únosnosti statickým výpočtem a výslovně vyjímá prvky bez konstrukčního rizika."
       },
       {
         "id": "I20",
-        "q": "Při odbedňovacích pracích, kdy se neuvolňují nebo neodstraňují nosné části bednění a stabilita žebříku není závislá na demontovaných částech bednění a podpěr, lze použít pouze žebříku do výše odbedňovací konstrukce nad pracovní podlahou…",
+        "q": "Do jaké výšky odbedňované konstrukce nad pracovní podlahou lze při odbedňování použít žebřík, pokud jsou splněny zákonné podmínky?",
         "a": [
-          "3 m",
-          "2 m",
-          "4 m",
-          "5 m"
+          "Do 3 m včetně.",
+          "Do 4 m.",
+          "Do 5 m.",
+          "Bez výškového omezení."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Princip: Statika dočasných konstrukcí, kontrolované odbednění a stabilita okolí jsou samostatné povinnosti. Právní opora: příloha č. 3 nařízení vlády č. 591/2006 Sb.."
+        "why": "Nesmí se uvolňovat ani odstraňovat nosné části bednění a stabilita žebříku nesmí záviset na demontovaných částech bednění a podpěr. Platí také požadavky na ochranu proti pádu."
       },
       {
         "id": "I25",
-        "q": "Zhotovitel zajistí,…",
+        "q": "Co musí zhotovitel zajistit u sousedních staveb při bouracích pracích?",
         "a": [
-          "aby při provádění bouracích prací bylo provedeno statické zajištění okolních staveb tak, aby nebyla ohrožena jejich stabilita",
-          "aby se stabilita okolních staveb řešila až po demolici",
-          "aby se posuzovala pouze demolovaná stavba bez ohledu na okolní stavby",
-          "aby se ochrana sousedních staveb nechala výhradně na jejich vlastníkovi"
+          "Statické zajištění podle dokumentace bouracích prací nebo technologického postupu tak, aby nebyla ohrožena jejich stabilita.",
+          "Pouze kontrolu, zda jsou sousední stavby zapsány v katastru.",
+          "Jen oznámení sousedům, bez posouzení zajištění.",
+          "Prohlídku až po odstranění všech nosných částí."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Princip: Statika dočasných konstrukcí, kontrolované odbednění a stabilita okolí jsou samostatné povinnosti. Právní opora: příloha č. 3 nařízení vlády č. 591/2006 Sb.."
+        "why": "Rozsah a způsob zajištění vychází z dokumentace nebo technologického postupu a má chránit stabilitu sousedních staveb."
       },
       {
         "id": "I26",
-        "q": "Konstrukční prvky mohou být při ručním bourání odstraněny jen tehdy,…",
+        "q": "Za jaké podmínky smějí být při ručním bourání odstraněny konstrukční prvky?",
         "a": [
-          "nejsou-li zatíženy",
-          "jsou-li plně zatíženy",
-          "pokud jejich únosnost ještě nebyla posouzena",
-          "bez ohledu na zatížení"
+          "Pouze tehdy, nejsou-li zatíženy.",
+          "I při zatížení, pokud se práce provede rychle.",
+          "I při zatížení, pokud je prvek malý.",
+          "Vždy bez ohledu na zatížení, je-li práce ruční."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Princip: Statika dočasných konstrukcí, kontrolované odbednění a stabilita okolí jsou samostatné povinnosti. Právní opora: příloha č. 3 nařízení vlády č. 591/2006 Sb.."
+        "why": "Nepřítomnost zatížení je nezbytná podmínka; sama nenahrazuje dokumentaci a další bezpečnostní požadavky."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "I3",

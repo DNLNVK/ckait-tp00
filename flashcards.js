@@ -128,10 +128,6 @@ const flashcardOverrides = {
     "Je pitná voda ve veřejném vodovodu součástí stavby vodovodu?",
     "Ne, pitná voda není součástí této stavby."
   ],
-  "I26": [
-    "Kdy lze při ručním bourání odstranit konstrukční prvek?",
-    "Pouze pokud není zatížen."
-  ],
   "J5": [
     null,
     "Ano, podle uvedeného studijního podkladu musí být šíření požáru na sousední stavby omezeno."
@@ -358,46 +354,6 @@ const flashcardOverrides = {
   ],
   "D43": [
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
-    null
-  ],
-  "I13": [
-    "Při jakém rozdílu úrovní se na uvedených volných okrajích pracovišť a komunikací vyžaduje zábradlí, pokud není bezpečnost zajištěna jinak?",
-    null
-  ],
-  "I17": [
-    "Jaký nejvyšší sklon smí mít bezpečná komunikace pro přepravu zeminy kolečkem?",
-    null
-  ],
-  "I18": [
-    "Při jaké možné hloubce pádu musí být nechráněné otvory ve stěnách zabezpečeny, kromě otvorů s dolním okrajem nad 1,1 m nebo rozměry pod 0,30 × 0,75 m?",
-    null
-  ],
-  "I19": [
-    "Jak se dokládá únosnost podpěrných konstrukcí a bednění?",
-    null
-  ],
-  "I20": [
-    "Do jaké výšky odbedňovací konstrukce lze při odbedňování použít pouze žebřík, pokud se neodstraňují nosné části a stabilita žebříku není závislá na demontáži?",
-    null
-  ],
-  "I21": [
-    "Jaká výška nebo volná hloubka zakládá obecnou povinnost ochrany proti pádu podle NV č. 362/2005 Sb., mimo zvláštní situace nad vodou či nebezpečnými látkami?",
-    null
-  ],
-  "I22": [
-    "Jaká výška madla zábradlí se považuje za dostatečnou, pokud zvláštní předpis nestanoví jinak?",
-    null
-  ],
-  "I23": [
-    "Jak daleko od okraje se umisťuje zábrana na souvislé ploše se sklonem do 10°, pokud se tím nahrazuje ochrana přímo u okraje podle uvedeného předpisu?",
-    null
-  ],
-  "I24": [
-    "Jaký druh ochrany proti pádu má zaměstnavatel upřednostnit?",
-    null
-  ],
-  "I25": [
-    "Co musí zhotovitel zajistit ve vztahu ke stabilitě okolních staveb při bourání?",
     null
   ],
   "I27": [

@@ -7722,60 +7722,298 @@
       "contentSha256": "2ee53768403fa3ce91983f428cacf4dfa766cd1d0bfc61b51bcccc7046fd3ff9"
     },
     "I13": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "NV č. 101/2005 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 36, I13; Příloha, bod 3.3.5",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Hranice 0,5 m patří k pracovištím a komunikacím o nestejné úrovni. U volných okrajů mostů, lávek, ochozů a dalších vyjmenovaných míst se požadavek posuzuje podle stejného bodu samostatně. Text předpisu: https://e-sbirka.gov.cz/sb/2005/101"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "NV č. 101/2005 Sb.",
+        "locator": "Příloha, bod 3.3.5",
+        "source": "https://www.zakonyprolidi.cz/cs/2005-101",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Hranice 0,5 m patří k pracovištím a komunikacím o nestejné úrovni. U volných okrajů mostů, lávek, ochozů a dalších vyjmenovaných míst se požadavek posuzuje podle stejného bodu samostatně."
+      },
+      "contentSha256": "0c23525cf43833e6b413a2c423d54b69d5d8758a7d0baed2ac4ad17904bd5d44"
     },
     "I14": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "NV č. 591/2006 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 37, I14; Příloha č. 3, část IV, bod 13",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Rozhodují společně odlehlé pracoviště, chybějící dohled a hloubka od 1,3 m. Tato podmínka nenahrazuje ostatní povinnosti BOZP. Text předpisu: https://e-sbirka.gov.cz/sb/2006/591"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "NV č. 591/2006 Sb.",
+        "locator": "Příloha č. 3, část IV, bod 13",
+        "source": "https://www.zakonyprolidi.cz/cs/2006-591",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Rozhodují společně odlehlé pracoviště, chybějící dohled a hloubka od 1,3 m. Tato podmínka nenahrazuje ostatní povinnosti BOZP."
+      },
+      "contentSha256": "92598abf8300960a237966331003043a1909ab5f2379b67b09f995dac41fbd70"
     },
     "I15": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "NV č. 591/2006 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 37, I15; Příloha č. 3, část V, bod 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Při nesoudržné nebo podmáčené zemině či opakovaných otřesech může být zajištění podle technologického postupu nutné i u mělčího výkopu. Pravidlo pro strojní výkop je odlišné. Text předpisu: https://e-sbirka.gov.cz/sb/2006/591"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "NV č. 591/2006 Sb.",
+        "locator": "Příloha č. 3, část V, bod 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2006-591",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Při nesoudržné nebo podmáčené zemině či opakovaných otřesech může být zajištění podle technologického postupu nutné i u mělčího výkopu. Pravidlo pro strojní výkop je odlišné."
+      },
+      "contentSha256": "238a8aab950b8212b5aeb1a87a62b82c91984f76566631406e70866b64bb0e5f"
     },
     "I16": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "NV č. 591/2006 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 37, I16; Příloha č. 3, část V, bod 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Hranice je v tomto režimu větší než 1,5 m. U rizikových zemin nebo otřesů se zajištění posuzuje i pod touto hranicí. Text předpisu: https://e-sbirka.gov.cz/sb/2006/591"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "NV č. 591/2006 Sb.",
+        "locator": "Příloha č. 3, část V, bod 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2006-591",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Hranice je v tomto režimu větší než 1,5 m. U rizikových zemin nebo otřesů se zajištění posuzuje i pod touto hranicí."
+      },
+      "contentSha256": "fe99d38edcab034a63bed0752630f20a4c595e793b2321bc64c27815dfc114f5"
     },
     "I17": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "NV č. 591/2006 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 37, I17; Příloha č. 3, část VIII, bod 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Sklon je jen jedna podmínka. Komunikace musí být také dostatečně široká a únosná, nekluzká a bez prudkých přechodů. Text předpisu: https://e-sbirka.gov.cz/sb/2006/591"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "NV č. 591/2006 Sb.",
+        "locator": "Příloha č. 3, část VIII, bod 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2006-591",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Sklon je jen jedna podmínka. Komunikace musí být také dostatečně široká a únosná, nekluzká a bez prudkých přechodů."
+      },
+      "contentSha256": "3f233e17e6183530547ec5bd63db72bdcc88b087bcd6520f8320c51ce22c5d11"
     },
     "I18": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "NV č. 101/2005 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 37, I18; Příloha, bod 3.2.3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Výjimkou je otvor s dolním okrajem výš než 1,1 m nebo otvor současně užší než 0,30 m a nižší než 0,75 m. Text předpisu: https://e-sbirka.gov.cz/sb/2005/101"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "NV č. 101/2005 Sb.",
+        "locator": "Příloha, bod 3.2.3",
+        "source": "https://www.zakonyprolidi.cz/cs/2005-101",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Výjimkou je otvor s dolním okrajem výš než 1,1 m nebo otvor současně užší než 0,30 m a nižší než 0,75 m."
+      },
+      "contentSha256": "de164a1e07412c6f7a0e857c5cc9da96a43c8990e4d201e4dd5b830ef9fb8dfe"
     },
     "I19": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "NV č. 591/2006 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 37, I19; Příloha č. 3, část IX.1, bod 4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Předpis požaduje doložení únosnosti statickým výpočtem a výslovně vyjímá prvky bez konstrukčního rizika. Text předpisu: https://e-sbirka.gov.cz/sb/2006/591"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "NV č. 591/2006 Sb.",
+        "locator": "Příloha č. 3, část IX.1, bod 4",
+        "source": "https://www.zakonyprolidi.cz/cs/2006-591",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Předpis požaduje doložení únosnosti statickým výpočtem a výslovně vyjímá prvky bez konstrukčního rizika."
+      },
+      "contentSha256": "84065098d2d6f08450487e1bcdb1e7791d7cda026637a924e10bc4ea60da22e8"
     },
     "I20": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "NV č. 591/2006 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 37, I20; Příloha č. 3, část IX.3, bod 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Nesmí se uvolňovat ani odstraňovat nosné části bednění a stabilita žebříku nesmí záviset na demontovaných částech bednění a podpěr. Platí také požadavky na ochranu proti pádu. Text předpisu: https://e-sbirka.gov.cz/sb/2006/591"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "NV č. 591/2006 Sb.",
+        "locator": "Příloha č. 3, část IX.3, bod 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2006-591",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Nesmí se uvolňovat ani odstraňovat nosné části bednění a stabilita žebříku nesmí záviset na demontovaných částech bednění a podpěr. Platí také požadavky na ochranu proti pádu."
+      },
+      "contentSha256": "22f61ca499d2610f1c7e063d184e841f058ed5584a88ec922cf9a27946b23735"
     },
     "I21": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "NV č. 362/2005 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 37, I21; § 3 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Pravidlo pro vodu a nebezpečné látky nemá minimální výšku. Vždy se posuzuje rozsah a případné zvláštní podmínky nařízení. Text předpisu: https://e-sbirka.gov.cz/sb/2005/362"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "NV č. 362/2005 Sb.",
+        "locator": "§ 3 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2005-362",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Pravidlo pro vodu a nebezpečné látky nemá minimální výšku. Vždy se posuzuje rozsah a případné zvláštní podmínky nařízení."
+      },
+      "contentSha256": "8218e8e5912179caa65dfd90e36988c7fe83ea737676514559952d4c53c52dfd"
     },
     "I22": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "NV č. 362/2005 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 37, I22; Příloha, část I, bod 4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Jde o výšku horní tyče. Zábradlí musí splnit i další požadavky na konstrukci a ochranu proti propadnutí. Text předpisu: https://e-sbirka.gov.cz/sb/2005/362"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "NV č. 362/2005 Sb.",
+        "locator": "Příloha, část I, bod 4",
+        "source": "https://www.zakonyprolidi.cz/cs/2005-362",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Jde o výšku horní tyče. Zábradlí musí splnit i další požadavky na konstrukci a ochranu proti propadnutí."
+      },
+      "contentSha256": "2385753092f3126e4a43c8c7071e91af82764f8a5f2b32c521816b28b29ede25"
     },
     "I23": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "NV č. 362/2005 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 37, I23; § 3 odst. 3 písm. a)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Předpis vyžaduje vhodnou ochranu a vymezení pracoviště nebo přístupu. Uvedená vzdálenost sama o sobě neprokazuje, že zvolená zábrana je vhodná. Text předpisu: https://e-sbirka.gov.cz/sb/2005/362"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "NV č. 362/2005 Sb.",
+        "locator": "§ 3 odst. 3 písm. a)",
+        "source": "https://www.zakonyprolidi.cz/cs/2005-362",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Předpis vyžaduje vhodnou ochranu a vymezení pracoviště nebo přístupu. Uvedená vzdálenost sama o sobě neprokazuje, že zvolená zábrana je vhodná."
+      },
+      "contentSha256": "e94dcaa44ba7f69205d2a6088a85629f36d92596e442219eea4701c53bad4206"
     },
     "I24": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "NV č. 362/2005 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 37, I24; § 3 odst. 2 a 4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Osobní ochranné prostředky se používají za podmínek § 3 odst. 4, například pokud kolektivní ochranu nelze použít. Text předpisu: https://e-sbirka.gov.cz/sb/2005/362"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "NV č. 362/2005 Sb.",
+        "locator": "§ 3 odst. 2 a 4",
+        "source": "https://www.zakonyprolidi.cz/cs/2005-362",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Osobní ochranné prostředky se používají za podmínek § 3 odst. 4, například pokud kolektivní ochranu nelze použít."
+      },
+      "contentSha256": "87b3612b80a7d6dd14c89cb844bd8583f4b9e5ff37707ebb18a00935dec94082"
     },
     "I25": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "NV č. 591/2006 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 38, I25; Příloha č. 3, část XII, bod 12",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Rozsah a způsob zajištění vychází z dokumentace nebo technologického postupu a má chránit stabilitu sousedních staveb. Text předpisu: https://e-sbirka.gov.cz/sb/2006/591"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "NV č. 591/2006 Sb.",
+        "locator": "Příloha č. 3, část XII, bod 12",
+        "source": "https://www.zakonyprolidi.cz/cs/2006-591",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Rozsah a způsob zajištění vychází z dokumentace nebo technologického postupu a má chránit stabilitu sousedních staveb."
+      },
+      "contentSha256": "858499addcb103f5637d9a1530dc8f862104ecc9946b93b3f4f1ae226475166e"
     },
     "I26": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "NV č. 591/2006 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 38, I26; Příloha č. 3, část XII, bod 19",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Nepřítomnost zatížení je nezbytná podmínka; sama nenahrazuje dokumentaci a další bezpečnostní požadavky. Text předpisu: https://e-sbirka.gov.cz/sb/2006/591"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "NV č. 591/2006 Sb.",
+        "locator": "Příloha č. 3, část XII, bod 19",
+        "source": "https://www.zakonyprolidi.cz/cs/2006-591",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Nepřítomnost zatížení je nezbytná podmínka; sama nenahrazuje dokumentaci a další bezpečnostní požadavky."
+      },
+      "contentSha256": "7bae9dec0f85a672d2020cf2e0d7a68bb7fce80c27dd45aa53fe66596a54f208"
     },
     "I27": {
       "pass1": null,
@@ -9960,8 +10198,25 @@
       "contentSha256": "8121da7de9090f4447a6ce4422619f2d84f095834a2e06e95672538688cb4e14"
     },
     "I2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Předpisy BOZP na pracovištích a staveništích",
+        "locator": "NV č. 101/2005 Sb. (příloha), NV č. 362/2005 Sb. (§ 3 a příloha), NV č. 591/2006 Sb. (příloha č. 3)",
+        "source": "https://www.zakonyprolidi.cz/cs/2006-591",
+        "version": "Právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Kontrola tří výukových bloků a čtrnácti otázek s klíči ČKAIT, str. 36–38."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Předpisy BOZP na pracovištích a staveništích",
+        "locator": "NV č. 101/2005 Sb. (příloha), NV č. 362/2005 Sb. (§ 3 a příloha), NV č. 591/2006 Sb. (příloha č. 3)",
+        "source": "https://www.zakonyprolidi.cz/cs/2006-591",
+        "version": "Druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny rozhodné hranice, jejich rozsah, ochrana proti pádu, bednění a bourací práce."
+      },
+      "contentSha256": "24b4400d263064051aafe81fdcfee55e5d0636edb827a56abef81d18c02d9570"
     },
     "I3": {
       "pass1": null,

@@ -4767,133 +4767,172 @@
     "src": "Příloha č. 1, část III, bod 8, NV č. 591/2006 Sb. – Předpis č. 591/2006 Sb."
   },
   "I13": {
+    "q": "Kdy podle bodu 3.3.5 potřebují pracoviště a komunikace s nestejnou úrovní zábradlí, pokud není bezpečnost zajištěna jinak?",
     "options": [
-      "0,5 m",
-      "0,3 m",
-      "1,0 m",
-      "1,5 m"
+      "Při rozdílu úrovní větším než 0,5 m.",
+      "Pouze při rozdílu vyšším než 1,5 m.",
+      "Teprve při rozdílu vyšším než 2 m.",
+      "Vždy až poté, co na místě někdo upadne."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Příloha, bod 3.3.5 – NV č. 101/2005 Sb."
   },
   "I14": {
+    "q": "Od jaké hloubky se na odlehlém pracovišti bez zajištěného dohledu nesmějí výkopové práce provádět osamoceně?",
     "options": [
-      "1,3 m",
-      "0,5 m",
-      "1,5 m",
-      "2,0 m"
+      "Od 1,3 m včetně.",
+      "Až nad 1,5 m.",
+      "Až od 2,0 m.",
+      "Teprve nad 3,0 m."
     ],
     "kind": "curated",
-    "q": "Od jaké hloubky nesmí pracovník na odlehlém pracovišti, kde není zajištěn dohled, provádět výkopové práce osamoceně?"
+    "sourceCompared": "2026-11-25",
+    "src": "Příloha č. 3, část IV, bod 13 – NV č. 591/2006 Sb."
   },
   "I15": {
+    "q": "Jaká hloubka překračuje obecnou hranici pro pažení svislých stěn ručně kopaného výkopu v zastavěném území?",
     "options": [
-      "Při hloubce větší než 1,3 m.",
-      "Při hloubce větší než 1,0 m.",
-      "Při hloubce větší než 1,5 m.",
-      "Při hloubce větší než 2,0 m."
+      "Více než 1,3 m.",
+      "Až více než 1,5 m.",
+      "Až více než 2,0 m.",
+      "Až více než 3,0 m."
     ],
     "kind": "curated",
-    "q": "Při jaké hloubce musí být svislé boční stěny ručně kopaného výkopu v zastavěném území zajištěny pažením podle základního pravidla (bez zvláštních rizik vyžadujících dřívější zajištění)?"
+    "sourceCompared": "2026-11-25",
+    "src": "Příloha č. 3, část V, bod 2 – NV č. 591/2006 Sb."
   },
   "I16": {
+    "q": "Při jaké hloubce se podle obecného pravidla pažení vyžaduje u svislých stěn ručně kopaného výkopu v nezastavěném území?",
     "options": [
       "Při hloubce větší než 1,5 m.",
-      "Při hloubce větší než 1,0 m.",
-      "Při hloubce větší než 1,3 m.",
-      "Při hloubce větší než 2,0 m."
+      "Teprve při hloubce větší než 2,0 m.",
+      "Teprve při hloubce větší než 2,5 m.",
+      "Teprve při hloubce větší než 3,0 m."
     ],
     "kind": "curated",
-    "q": "Při jaké hloubce musí být svislé boční stěny ručně kopaného výkopu v nezastavěném území zajištěny pažením podle základního pravidla (bez zvláštních rizik vyžadujících dřívější zajištění)?"
+    "sourceCompared": "2026-11-25",
+    "src": "Příloha č. 3, část V, bod 2 – NV č. 591/2006 Sb."
   },
   "I17": {
+    "q": "Jaký je největší přípustný sklon komunikace pro přepravu zeminy kolečkem podle NV č. 591/2006 Sb.?",
     "options": [
-      "1:5",
-      "1:2",
-      "1:3",
-      "1:4"
+      "1:5 (20 %).",
+      "1:4 (25 %).",
+      "1:3.",
+      "1:2 (50 %)."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Příloha č. 3, část VIII, bod 2 – NV č. 591/2006 Sb."
   },
   "I18": {
+    "q": "Při jaké možné hloubce pádu se podle bodu 3.2.3 zabezpečují nechráněné otvory ve stěnách, pokud se neuplatní rozměrová výjimka?",
     "options": [
-      "1,5 m",
-      "0,5 m",
-      "1,0 m",
-      "2,5 m"
+      "Při možné hloubce pádu větší než 1,5 m.",
+      "Až při možné hloubce pádu větší než 2,5 m.",
+      "Jen pokud jde o otvor nad přístupovou komunikací.",
+      "Teprve pokud v otvoru už někdo upadl."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Příloha, bod 3.2.3 – NV č. 101/2005 Sb."
   },
   "I19": {
+    "q": "Jak se podle NV č. 591/2006 Sb. dokládá únosnost podpěrných konstrukcí a bednění, nejde-li o prvky bez konstrukčního rizika?",
     "options": [
-      "statickým výpočtem v dodavatelské dokumentaci s výjimkou prvků bez konstrukčního rizika",
-      "pouze vizuálním odhadem montážníka",
-      "výhradně cenou použitého bednění",
-      "pouze fotografií sestavené konstrukce"
+      "Statickým výpočtem.",
+      "Pouhým vizuálním odhadem.",
+      "Jen zápisem označení dodavatele do stavebního deníku.",
+      "Samotným dodacím listem."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Příloha č. 3, část IX.1, bod 4 – NV č. 591/2006 Sb."
   },
   "I20": {
+    "q": "Do jaké výšky odbedňované konstrukce nad pracovní podlahou lze při odbedňování použít žebřík, pokud jsou splněny zákonné podmínky?",
     "options": [
-      "3 m",
-      "2 m",
-      "4 m",
-      "5 m"
+      "Do 3 m včetně.",
+      "Do 4 m.",
+      "Do 5 m.",
+      "Bez výškového omezení."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Příloha č. 3, část IX.3, bod 2 – NV č. 591/2006 Sb."
   },
   "I21": {
+    "q": "Kdy podle obecného pravidla zajišťuje zaměstnavatel ochranu proti pádu na pracovištích a přístupech?",
     "options": [
-      "1,5 m",
-      "0,5 m",
-      "1,0 m",
-      "2,0 m"
+      "V libovolné výšce nad vodou nebo látkami ohrožujícími život či zdraví při pádu, jinak při výšce nebo volné hloubce nad 1,5 m.",
+      "Ve všech případech až při výšce nebo hloubce nad 2 m.",
+      "Nad vodou až od 1,5 m bez ohledu na riziko.",
+      "Pouze na střechách, nikoli na přístupových komunikacích."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 3 odst. 1 – NV č. 362/2005 Sb."
   },
   "I22": {
+    "q": "Jaká je minimální výška horní tyče ochranného zábradlí nad podlahou podle NV č. 362/2005 Sb., pokud zvláštní předpis neurčuje jinak?",
     "options": [
-      "1,1 m",
-      "0,8 m",
-      "0,9 m",
-      "1,3 m"
+      "1,1 m.",
+      "0,9 m.",
+      "1,0 m.",
+      "1,05 m."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Příloha, část I, bod 4 – NV č. 362/2005 Sb."
   },
   "I23": {
+    "q": "Jak daleko nejméně od volného okraje může být vhodná zábrana vymezující pracoviště na souvislé ploše se sklonem nejvýše 10°?",
     "options": [
-      "nejméně 1,5 m",
-      "nejméně 0,5 m",
-      "nejméně 1,0 m",
-      "nejméně 2,5 m"
+      "1,5 m.",
+      "0,5 m.",
+      "0,75 m.",
+      "1,0 m."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 3 odst. 3 písm. a) – NV č. 362/2005 Sb."
   },
   "I24": {
+    "q": "Jakému způsobu ochrany proti pádu dává zaměstnavatel podle NV č. 362/2005 Sb. přednost?",
     "options": [
-      "prostředků kolektivní ochrany",
-      "výhradně osobních ochranných prostředků bez posouzení kolektivní ochrany",
-      "pouze výstražných tabulek",
-      "výhradně ústního poučení"
+      "Prostředkům kolektivní ochrany, například ochrannému zábradlí.",
+      "Vždy osobním prostředkům bez posouzení kolektivní ochrany.",
+      "Výhradně výstražnému nápisu bez ohledu na riziko.",
+      "Způsobu, který je pro práci nejlevnější."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 3 odst. 2 a 4 – NV č. 362/2005 Sb."
   },
   "I25": {
+    "q": "Co musí zhotovitel zajistit u sousedních staveb při bouracích pracích?",
     "options": [
-      "aby při provádění bouracích prací bylo provedeno statické zajištění okolních staveb tak, aby nebyla ohrožena jejich stabilita",
-      "aby se stabilita okolních staveb řešila až po demolici",
-      "aby se posuzovala pouze demolovaná stavba bez ohledu na okolní stavby",
-      "aby se ochrana sousedních staveb nechala výhradně na jejich vlastníkovi"
+      "Statické zajištění podle dokumentace bouracích prací nebo technologického postupu tak, aby nebyla ohrožena jejich stabilita.",
+      "Pouze kontrolu, zda jsou sousední stavby zapsány v katastru.",
+      "Jen oznámení sousedům, bez posouzení zajištění.",
+      "Prohlídku až po odstranění všech nosných částí."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Příloha č. 3, část XII, bod 12 – NV č. 591/2006 Sb."
   },
   "I26": {
+    "q": "Za jaké podmínky smějí být při ručním bourání odstraněny konstrukční prvky?",
     "options": [
-      "nejsou-li zatíženy",
-      "jsou-li plně zatíženy",
-      "pokud jejich únosnost ještě nebyla posouzena",
-      "bez ohledu na zatížení"
+      "Pouze tehdy, nejsou-li zatíženy.",
+      "I při zatížení, pokud se práce provede rychle.",
+      "I při zatížení, pokud je prvek malý.",
+      "Vždy bez ohledu na zatížení, je-li práce ruční."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Příloha č. 3, část XII, bod 19 – NV č. 591/2006 Sb."
   },
   "I27": {
     "options": [

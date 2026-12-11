@@ -1518,6 +1518,42 @@ const legalReviewNotes = {
     "exam": "neplní povinnost zhotovitele poskytovat koordinátorovi bezpečnosti a ochrany zdraví při práci na staveništi součinnost, ačkoli k tomu má povinnost podle zákona o zajištění dalších podmínek bezpečnosti a ochrany zdraví při práci",
     "law": "Aktuální skutková podstata zahrnuje nesplnění některé povinnosti zhotovitele podle § 16. Neposkytnutí povinné součinnosti je jedním případem.",
     "note": "Klíč uvádí konkrétní porušení, které platné znění § 17 odst. 1 písm. z) zahrnuje pod širším odkazem na § 16."
+  },
+  "I13": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "Příloha, bod 3.3.5, NV č. 101/2005 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2005-101",
+    "exam": "0,5 m",
+    "law": "Hranice 0,5 m patří k pracovištím a komunikacím o nestejné úrovni. U volných okrajů mostů, lávek, ochozů a dalších vyjmenovaných míst se požadavek posuzuje podle stejného bodu samostatně.",
+    "note": "Číselná hranice se vztahuje k pracovištím a komunikacím o nestejné úrovni; vyjmenované okraje a konstrukce mají v ustanovení samostatnou větev."
+  },
+  "I14": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "Příloha č. 3, část IV, bod 13, NV č. 591/2006 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2006-591",
+    "exam": "1,3 m",
+    "law": "Rozhodují společně odlehlé pracoviště, chybějící dohled a hloubka od 1,3 m. Tato podmínka nenahrazuje ostatní povinnosti BOZP.",
+    "note": "Výuková otázka doplňuje podmínku, že na odlehlém pracovišti není zajištěn dohled."
+  },
+  "I19": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "Příloha č. 3, část IX.1, bod 4, NV č. 591/2006 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2006-591",
+    "exam": "statickým výpočtem v dodavatelské dokumentaci s výjimkou prvků bez konstrukčního rizika",
+    "law": "Předpis požaduje doložení únosnosti statickým výpočtem a výslovně vyjímá prvky bez konstrukčního rizika.",
+    "note": "Klíč jmenuje i dodavatelskou dokumentaci. Citovaný bod výslovně požaduje statický výpočet a nepředepisuje zde jeho umístění v konkrétním druhu dokumentace."
+  },
+  "I20": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "Příloha č. 3, část IX.3, bod 2, NV č. 591/2006 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2006-591",
+    "exam": "3 m",
+    "law": "Nesmí se uvolňovat ani odstraňovat nosné části bednění a stabilita žebříku nesmí záviset na demontovaných částech bednění a podpěr. Platí také požadavky na ochranu proti pádu.",
+    "note": "Slovo pouze omezuje přípustné použití žebříku, nikoli výběr bezpečnějšího přístupu."
   }
 };
 const legalEdition='2026-11-25';
