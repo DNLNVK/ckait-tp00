@@ -11328,48 +11328,46 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "K",
-    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 45–46; § 2 písm. j), § 7 odst. 3, § 40, 48, 50, 52, 55 zákona č. 256/2013 Sb.; § 1105 OZ; § 11 odst. 2 a 5 vyhl. č. 358/2013 Sb.. Dvojitá obsahová kontrola 3. 12. 2026 (opětovné porovnání s ČKAIT a samostatná kontrola právního textu; e-Sbírka má omezenou strojovou čitelnost).",
+    "source": "ČKAIT, vydání V1 ze 4. 12. 2026, str. 45–46; katastrální zákon č. 256/2013 Sb., občanský zákoník č. 89/2012 Sb. a vyhláška č. 358/2013 Sb. Právní stav ověřen k 11. 12. 2026.",
     "blocks": [
       {
         "title": "Geometrický plán a obnova operátu",
         "intro": "Geometrický plán je technický podklad pro listiny, na jejichž základě se mění geometrické a popisné údaje katastru.",
         "paragraphs": [
-          "Geometrický plán je technický podklad pro listiny měnící soubor geodetických a popisných informací. Podle § 48 odst. 1 je součástí listiny, pokud se předmět zápisu musí zobrazit v katastrální mapě, zpřesňuje se jeho geometrické a polohové určení nebo hranici určil soud. Podle § 7 odst. 3 musí být s listinou spojen i tehdy, týká-li se zapisované právo jen části evidovaného pozemku.",
-          "Plán sám nepřevádí vlastnické právo. Při smluvním převodu nemovitosti evidované v katastru se vlastnictví nabývá zápisem (§ 1105 občanského zákoníku). Odděluj technický podklad, právní listinu a katastrální zápis.",
-          "Obnovou operátu vzniká nový soubor geodetických a popisných informací v elektronické podobě. Zákon stanoví tři způsoby: nové mapování, přepracování souboru geodetických informací nebo využití výsledků pozemkových úprav. Samotné zpřesnění evidenčních údajů podle § 50 odst. 2 nemění práva k pozemku."
+          "Geometrický plán je technický podklad pro listiny, podle kterých se mění geodetické a popisné údaje katastru. Podle § 48 odst. 1 je neoddělitelnou součástí listiny, když je třeba předmět zápisu zobrazit v katastrální mapě, zpřesnit jeho geometrické a polohové určení nebo když hranici určil soud.",
+          "Pokud se zapisované právo týká jen části evidovaného pozemku, musí být i podle § 7 odst. 3 s listinou spojen geometrický plán vymezující tuto část. Při smluvním převodu evidované nemovitosti se vlastnictví nabývá zápisem. Geometrický plán určuje, čeho se listina týká.",
+          "Obnovou operátu vzniká nový soubor geodetických a popisných informací v elektronické podobě. Provádí se novým mapováním, přepracováním souboru geodetických informací nebo z výsledků pozemkových úprav. Zpřesnění evidenčních údajů podle § 50 odst. 2 samo nemění práva k pozemku."
         ],
-        "example": "Modelový příklad: vlastník chce smluvně převést část parcely. Geometrický plán vymezí dotčenou část; příslušná listina a zápis jsou samostatné kroky. Samotné vyhotovení plánu vlastnictví nepřevede.",
-        "key": "GP je technický podklad, nikoli převodní listina.",
+        "example": "Pokud se má zapsat služebnost jen k vymezenému pásu evidované parcely, geometrický plán ukáže, které části se právo týká, a je spojen s listinou. Samotné vyhotovení plánu služebnost nezřídí.",
+        "key": "Geometrický plán vymezuje předmět zápisu. U části evidovaného pozemku se připojí k listině.",
         "ids": [
           "K12",
           "K13",
           "K16"
         ],
         "check": {
-          "q": "Převádí geometrický plán sám o sobě vlastnictví oddělené části parcely?",
+          "q": "Musí být s listinou spojen geometrický plán, týká-li se zapisované právo jen části evidovaného pozemku?",
           "a": [
-            "Ne.",
-            "Ano, okamžitě po zaměření.",
-            "Ano, po podpisu geodeta."
+            "Ano, plán musí dotčenou část vymezit.",
+            "Ne, stačí uvést parcelní číslo."
           ],
           "correct": 0,
-          "why": "K převodu je třeba právní titul a příslušný zápis."
+          "why": "Každá z uvedených podmínek postačuje samostatně. § 7 odst. 3 navíc vyžaduje geometrický plán spojený s listinou, jestliže se zapisované právo týká jen části evidovaného pozemku."
         },
         "sourceNotes": [
-          "Zákon č. 256/2013 Sb., § 2 písm. j), § 7 odst. 3, § 40 odst. 1, § 48 a § 50 odst. 2; https://www.zakonyprolidi.cz/cs/2013-256",
-          "Zákon č. 89/2012 Sb., § 1105; https://www.zakonyprolidi.cz/cs/2012-89"
+          "Katastrální zákon § 2 písm. j), § 7 odst. 3, § 40 odst. 1, § 48 odst. 1 a § 50 odst. 2; občanský zákoník § 1105 a § 1262 odst. 1."
         ]
       },
       {
         "title": "Veřejnost katastru a omezení nahlížení",
         "intro": "Veřejný seznam neznamená, že všechny jeho údaje lze získat anonymně každým způsobem.",
         "paragraphs": [
-          "Podle katastrálního zákona je katastr veřejný. Formou nahlížení ale nelze získat celorepublikový přehled vlastnictví, údaje ze sbírky listin ani údaje o dosažených cenách nemovitostí. Tyto údaje mají odlišné režimy poskytování.",
-          "Údaje ze sbírky listin a pozemkové knihy se poskytují po prokázání totožnosti. Pro zřízení účtu dálkového přístupu se podává písemná žádost a prokazuje totožnost; § 11 odst. 5 vyhlášky č. 358/2013 Sb. stanoví výjimku pro jednorázové online placené výstupy.",
-          "Rozlišuj právní formu nahlížení od názvu webové aplikace. To, že portál nabízí odkaz na placený nebo ověřený výstup, neznamená, že všechny údaje jsou volně dostupné formou nahlížení."
+          "Katastr je veřejný seznam. Formou nahlížení ale nelze získat celorepublikový přehled vlastnictví, údaje ze sbírky listin ani údaje o dosažených cenách nemovitostí. Pro tyto údaje existují samostatné způsoby poskytování.",
+          "Údaje ze sbírky listin katastru nebo z pozemkové knihy lze poskytnout po prokázání totožnosti. Zákon upravuje, jaké kopie a výstupy lze poskytnout. Přehled vlastnictví za celou republiku a dosažené ceny lze mimo dálkový přístup poskytnout pouze osobě, která prokáže totožnost.",
+          "Při zřizování registrovaného dálkového přístupu se podává písemná žádost a prokazuje totožnost. U jednorázového dálkového výstupu zaplaceného online se účet nemusí zřizovat. ČÚZK i v této službě vyžaduje ověření totožnosti pro vybrané výstupy, například ze sbírky listin."
         ],
-        "example": "Zájemce zjistí parcelní číslo a polohu v katastrální mapě. Chce-li kopii kupní smlouvy ze sbírky listin, použije příslušný režim poskytování s prokázáním totožnosti.",
-        "key": "Nahlížení nezahrnuje celorepublikový přehled vlastnictví, sbírku listin a dosažené ceny.",
+        "example": "Číslo a polohu parcely lze zjistit v aplikaci Nahlížení do KN. Pro kopii kupní smlouvy se použije poskytování údajů ze sbírky listin, při kterém žadatel prokazuje totožnost.",
+        "key": "Veřejný seznam, běžné nahlížení a poskytování výstupů jsou různé režimy.",
         "ids": [
           "K18",
           "K19",
@@ -11377,114 +11375,111 @@ const lectureData = [
           "K21"
         ],
         "check": {
-          "q": "Které z údajů nelze získat formou běžného nahlížení?",
+          "q": "Lze běžným nahlížením získat kopii kupní smlouvy ze sbírky listin?",
           "a": [
-            "Údaje ze sbírky listin.",
-            "Parcelní číslo.",
-            "Geometrické určení parcely."
+            "Ne. Použije se poskytování údajů ze sbírky listin s prokázáním totožnosti.",
+            "Ano, stačí znát parcelní číslo."
           ],
           "correct": 0,
-          "why": "§ 52 odst. 2 vymezuje výjimky."
+          "why": "Zákon zde vyžaduje prokázání totožnosti. U konkrétního výstupu se použije příslušný způsob poskytnutí, například ověřená nebo prostá kopie."
         },
         "sourceNotes": [
-          "Zákon č. 256/2013 Sb., § 1, § 52 odst. 1–4 a § 55 odst. 3; https://www.zakonyprolidi.cz/cs/2013-256",
-          "K21 – § 11 odst. 2 a 5 vyhlášky č. 358/2013 Sb.; https://www.zakonyprolidi.cz/cs/2013-358"
+          "Katastrální zákon § 1 odst. 1, § 52 a § 55 odst. 3; vyhláška č. 358/2013 Sb., § 11 odst. 2 a 5; ČÚZK, Dálkový přístup pro neregistrované uživatele."
         ]
       }
     ],
     "exam": [
       {
         "id": "K12",
-        "q": "Geometrický plán je…",
+        "q": "K čemu slouží geometrický plán v katastru nemovitostí?",
         "a": [
-          "technický podklad pro vyhotovování listin, na základě, kterých má dojít ke změnám v souboru geodetických informací a v souboru popisných informací",
-          "listina, která sama převádí vlastnické právo",
-          "doklad o kolaudaci stavby",
-          "rozpočtový podklad určující cenu zeměměřických prací"
+          "Je technickým podkladem pro listiny, na jejichž základě se mění geodetické a popisné údaje katastru.",
+          "Je dokladem o úhradě kupní ceny pozemku.",
+          "Je rozhodnutím o povolení vkladu.",
+          "Je výpisem všech vlastníků v katastrálním území."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Geometrický plán je technický podklad pro listiny měnící geodetické a popisné informace, nikoli samostatná převodní listina. Právní opora: § 2 písm. j) katastrálního zákona."
+        "why": "Geometrický plán například vymezí část pozemku. Sám nepřevádí vlastnické právo; při smluvním převodu evidované nemovitosti se vlastnictví nabývá zápisem podle § 1105 občanského zákoníku."
       },
       {
         "id": "K13",
-        "q": "Geometrický plán je neoddělitelnou součástí listiny, podle které má být proveden zápis do katastru nemovitostí,…",
+        "q": "Kdy je podle § 48 odst. 1 geometrický plán neoddělitelnou součástí listiny k zápisu?",
         "a": [
-          "je-li třeba předmět zápisu zobrazit do katastrální mapy, má-li být zpřesněno jeho geometrické a polohové určení nebo byl-li průběh hranice určen soudem",
-          "vždy, i při zápisu bez jakékoli změny geometrického určení",
-          "pouze při zápisu změny vlastníka bez změny hranic",
-          "pouze pokud se zapisuje nová výše kupní ceny"
+          "Když se předmět zápisu musí zobrazit v katastrální mapě, zpřesňuje se jeho geometrické a polohové určení nebo průběh hranice určil soud.",
+          "Pouze když se převádí celá již evidovaná parcela bez změny mapy.",
+          "Pouze když se mění cena nemovitosti.",
+          "Při každém návrhu na vklad bez ohledu na obsah listiny."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Geometrický plán se vyžaduje při zobrazení předmětu zápisu do mapy, zpřesnění geometrického a polohového určení nebo soudním určení hranice. Právní opora: § 48 odst. 1 katastrálního zákona."
+        "why": "Každá z uvedených podmínek postačuje samostatně. § 7 odst. 3 navíc vyžaduje geometrický plán spojený s listinou, jestliže se zapisované právo týká jen části evidovaného pozemku."
       },
       {
         "id": "K16",
-        "q": "Obnovu katastrálního operátu lze provést…",
+        "q": "Jakými způsoby lze podle katastrálního zákona obnovit katastrální operát?",
         "a": [
-          "novým mapováním, přepracováním souboru geodetických informací nebo na podkladě výsledků pozemkových úprav",
-          "výhradně novým mapováním",
-          "výhradně změnou vlastníků všech parcel",
-          "výhradně vydáním územního plánu"
+          "Novým mapováním, přepracováním souboru geodetických informací nebo na podkladě výsledků pozemkových úprav.",
+          "Pouze novým měřením celého katastrálního území.",
+          "Pouze výměnou listů vlastnictví na žádost jednotlivých vlastníků.",
+          "Pouze pořízením nových leteckých snímků bez dalšího postupu."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Obnova operátu má tři zákonné způsoby: nové mapování, přepracování geodetických informací a využití výsledků pozemkových úprav. Právní opora: § 40 odst. 1 katastrálního zákona."
+        "why": "Obnovou vzniká nový soubor geodetických i popisných informací v elektronické podobě. Zákon připouští tři uvedené způsoby."
       },
       {
         "id": "K18",
-        "q": "Katastr nemovitostí…",
+        "q": "Je katastr nemovitostí veřejným seznamem?",
         "a": [
-          "je veřejný",
-          "je neveřejný",
-          "je přístupný výhradně vlastníkům nemovitostí",
-          "je přístupný výhradně katastrálním úřadům"
+          "Ano, je veřejným seznamem.",
+          "Ne, je neveřejnou interní evidencí."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Katastr je veřejný seznam. Způsoby a omezení poskytování údajů upravuje zejména § 52. Právní opora: § 1 odst. 1 a § 52 katastrálního zákona."
+        "why": "Veřejnost katastru neznamená, že každý údaj lze získat jakýmkoli způsobem. § 52 stanoví pravidla a výjimky pro nahlížení a poskytování údajů."
       },
       {
         "id": "K19",
-        "q": "Které údaje nelze získávat formou nahlížení do katastru nemovitostí?",
+        "q": "Které tři skupiny údajů nelze získat běžným nahlížením do katastru nemovitostí?",
         "a": [
-          "Přehled vlastnictví z území České republiky, údaje ze sbírky listin a údaje o dosažených cenách nemovitostí.",
-          "parcelní čísla a druhy pozemků",
-          "výměry evidovaných parcel a názvy katastrálních území",
-          "údaje o poloze a hranicích parcel v katastrální mapě"
+          "Celorepublikový přehled vlastnictví, údaje ze sbírky listin a údaje o dosažených cenách nemovitostí.",
+          "Parcelní čísla, druhy pozemků a názvy katastrálních území.",
+          "Výměry evidovaných parcel, jejich čísla a údaje z katastrální mapy.",
+          "Parcelní čísla, výměry parcel a druhy pozemků."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Nahlížení nezahrnuje celorepublikový přehled vlastnictví, sbírku listin a dosažené ceny. Právní opora: § 52 odst. 2 katastrálního zákona."
+        "why": "Jde o omezení konkrétního způsobu přístupu. Zákon zvlášť upravuje, jak lze získat uvedené přehledy, ceny a listiny."
       },
       {
         "id": "K20",
-        "q": "Komu lze poskytnout údaje ze sbírky listin katastru či pozemkové knihy?",
+        "q": "Za jaké podmínky lze poskytnout údaje ze sbírky listin katastru nebo z pozemkové knihy?",
         "a": [
-          "Osobě, která prokáže svoji totožnost.",
-          "Komukoli anonymně bez ověření totožnosti.",
-          "Výhradně stavebnímu úřadu.",
-          "Nikomu ani po prokázání totožnosti."
+          "Žadatel prokáže svou totožnost.",
+          "Žadatel musí být vlastníkem dotčené nemovitosti.",
+          "Žadatel musí být účastníkem původního vkladového řízení.",
+          "Stačí uvést parcelní číslo bez prokázání totožnosti."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Při poskytování údajů ze sbírky listin či pozemkové knihy je vyžadováno prokázání totožnosti. Právní opora: § 52 odst. 4 katastrálního zákona."
+        "why": "Zákon zde vyžaduje prokázání totožnosti. U konkrétního výstupu se použije příslušný způsob poskytnutí, například ověřená nebo prostá kopie."
       },
       {
         "id": "K21",
-        "q": "Dálkový přístup k údajům katastru nemovitostí vedeným v elektronické podobě může získat za úplatu…",
+        "q": "Co je potřeba při zřizování zákaznického účtu pro placený dálkový přístup k údajům katastru?",
         "a": [
-          "každý, kdo si písemně požádá o zřízení dálkového přístupu",
-          "pouze vlastník nemovitosti, jejíž údaje žádá",
-          "pouze autorizovaný zeměměřický inženýr",
-          "pouze orgán veřejné moci"
+          "Podat písemnou žádost a prokázat totožnost.",
+          "Předložit doklad o vlastnictví nemovitosti v daném kraji.",
+          "Pouze zadat parcelní číslo bez žádosti.",
+          "Nechat si vystavit souhlas vlastníka každé evidované nemovitosti."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Podle § 11 odst. 2 vyhlášky je pro zřízení účtu vyžadována písemná žádost a prokázání totožnosti. Odst. 5 stanoví výjimku pro jednorázový výstup s online platbou. ČÚZK potvrzuje provoz DPN: https://www.cuzk.gov.cz/aplikace-dp. Zachován klíč ČKAIT, doplněna výjimka."
+        "why": "Zákon připouští dálkový přístup za úplatu podle vyhlášky. Jednorázový výstup uhrazený online lze získat bez založení účtu; povinnost prokázat totožnost u vybraných výstupů tím nezaniká."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "K3",

@@ -4,34 +4,6 @@ const flashcardOverrides = {
     "Jsou cenové údaje součástí obsahu katastru nemovitostí?",
     "Ano, katastr obsahuje také cenové údaje."
   ],
-  "K12": [
-    "Co je geometrický plán a k čemu slouží?",
-    null
-  ],
-  "K13": [
-    "Kdy musí být geometrický plán součástí listiny pro zápis do katastru?",
-    null
-  ],
-  "K16": [
-    "Jakými způsoby lze obnovit katastrální operát?",
-    null
-  ],
-  "K18": [
-    "Je katastr nemovitostí veřejným seznamem?",
-    "Ano, katastr je veřejný seznam. Pro některé údaje platí omezení poskytování."
-  ],
-  "K19": [
-    "Které údaje nelze získat běžným nahlížením do katastru?",
-    "Celorepublikový přehled vlastnictví, údaje ze sbírky listin a údaje o dosažených cenách nemovitostí."
-  ],
-  "K20": [
-    "Za jaké podmínky lze získat údaje ze sbírky listin katastru nebo pozemkové knihy?",
-    "Žadatel musí prokázat svou totožnost."
-  ],
-  "K21": [
-    "Kdo může získat placený dálkový přístup k elektronickým údajům katastru?",
-    null
-  ],
   "K22": [
     "Jakou odbornou kvalifikaci vyžaduje výkon zeměměřických činností?",
     null

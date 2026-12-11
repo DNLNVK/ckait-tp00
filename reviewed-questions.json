@@ -1645,24 +1645,28 @@
     "src": "§ 18 odst. 5 – zákon č. 256/2013 Sb."
   },
   "K12": {
+    "q": "K čemu slouží geometrický plán v katastru nemovitostí?",
     "options": [
-      "technický podklad pro vyhotovování listin, na základě, kterých má dojít ke změnám v souboru geodetických informací a v souboru popisných informací",
-      "listina, která sama převádí vlastnické právo",
-      "doklad o kolaudaci stavby",
-      "rozpočtový podklad určující cenu zeměměřických prací"
+      "Je technickým podkladem pro listiny, na jejichž základě se mění geodetické a popisné údaje katastru.",
+      "Je dokladem o úhradě kupní ceny pozemku.",
+      "Je rozhodnutím o povolení vkladu.",
+      "Je výpisem všech vlastníků v katastrálním území."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 písm. j) – zákon č. 256/2013 Sb."
   },
   "K13": {
+    "q": "Kdy je podle § 48 odst. 1 geometrický plán neoddělitelnou součástí listiny k zápisu?",
     "options": [
-      "je-li třeba předmět zápisu zobrazit do katastrální mapy, má-li být zpřesněno jeho geometrické a polohové určení nebo byl-li průběh hranice určen soudem",
-      "vždy, i při zápisu bez jakékoli změny geometrického určení",
-      "pouze při zápisu změny vlastníka bez změny hranic",
-      "pouze pokud se zapisuje nová výše kupní ceny"
+      "Když se předmět zápisu musí zobrazit v katastrální mapě, zpřesňuje se jeho geometrické a polohové určení nebo průběh hranice určil soud.",
+      "Pouze když se převádí celá již evidovaná parcela bez změny mapy.",
+      "Pouze když se mění cena nemovitosti.",
+      "Při každém návrhu na vklad bez ohledu na obsah listiny."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 48 odst. 1 a § 7 odst. 3 – zákon č. 256/2013 Sb."
   },
   "K14": {
     "q": "Co se záznamem zapisuje do katastru nemovitostí?",
@@ -1689,14 +1693,16 @@
     "src": "§ 6 a § 22–24 – zákon č. 256/2013 Sb."
   },
   "K16": {
+    "q": "Jakými způsoby lze podle katastrálního zákona obnovit katastrální operát?",
     "options": [
-      "novým mapováním, přepracováním souboru geodetických informací nebo na podkladě výsledků pozemkových úprav",
-      "výhradně novým mapováním",
-      "výhradně změnou vlastníků všech parcel",
-      "výhradně vydáním územního plánu"
+      "Novým mapováním, přepracováním souboru geodetických informací nebo na podkladě výsledků pozemkových úprav.",
+      "Pouze novým měřením celého katastrálního území.",
+      "Pouze výměnou listů vlastnictví na žádost jednotlivých vlastníků.",
+      "Pouze pořízením nových leteckých snímků bez dalšího postupu."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 40 odst. 1 – zákon č. 256/2013 Sb."
   },
   "K17": {
     "q": "Které údaje jsou podle § 51 závazné pro právní jednání týkající se nemovitosti vedené v katastru?",
@@ -1711,47 +1717,50 @@
     "src": "§ 51 – zákon č. 256/2013 Sb."
   },
   "K18": {
+    "q": "Je katastr nemovitostí veřejným seznamem?",
     "options": [
-      "je veřejný",
-      "je neveřejný",
-      "je přístupný výhradně vlastníkům nemovitostí",
-      "je přístupný výhradně katastrálním úřadům"
+      "Ano, je veřejným seznamem.",
+      "Ne, je neveřejnou interní evidencí."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 1 odst. 1 a § 52 – zákon č. 256/2013 Sb."
   },
   "K19": {
-    "q": "Které údaje nelze získávat formou nahlížení do katastru nemovitostí?",
-    "a": "Přehled vlastnictví z území České republiky, údaje ze sbírky listin a údaje o dosažených cenách nemovitostí.",
+    "q": "Které tři skupiny údajů nelze získat běžným nahlížením do katastru nemovitostí?",
     "options": [
-      "Přehled vlastnictví z území České republiky, údaje ze sbírky listin a údaje o dosažených cenách nemovitostí.",
-      "parcelní čísla a druhy pozemků",
-      "výměry evidovaných parcel a názvy katastrálních území",
-      "údaje o poloze a hranicích parcel v katastrální mapě"
+      "Celorepublikový přehled vlastnictví, údaje ze sbírky listin a údaje o dosažených cenách nemovitostí.",
+      "Parcelní čísla, druhy pozemků a názvy katastrálních území.",
+      "Výměry evidovaných parcel, jejich čísla a údaje z katastrální mapy.",
+      "Parcelní čísla, výměry parcel a druhy pozemků."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 52 odst. 2 – zákon č. 256/2013 Sb."
   },
   "K20": {
-    "q": "Komu lze poskytnout údaje ze sbírky listin katastru či pozemkové knihy?",
+    "q": "Za jaké podmínky lze poskytnout údaje ze sbírky listin katastru nebo z pozemkové knihy?",
     "options": [
-      "Osobě, která prokáže svoji totožnost.",
-      "Komukoli anonymně bez ověření totožnosti.",
-      "Výhradně stavebnímu úřadu.",
-      "Nikomu ani po prokázání totožnosti."
+      "Žadatel prokáže svou totožnost.",
+      "Žadatel musí být vlastníkem dotčené nemovitosti.",
+      "Žadatel musí být účastníkem původního vkladového řízení.",
+      "Stačí uvést parcelní číslo bez prokázání totožnosti."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 52 odst. 4 – zákon č. 256/2013 Sb."
   },
   "K21": {
+    "q": "Co je potřeba při zřizování zákaznického účtu pro placený dálkový přístup k údajům katastru?",
     "options": [
-      "každý, kdo si písemně požádá o zřízení dálkového přístupu",
-      "pouze vlastník nemovitosti, jejíž údaje žádá",
-      "pouze autorizovaný zeměměřický inženýr",
-      "pouze orgán veřejné moci"
+      "Podat písemnou žádost a prokázat totožnost.",
+      "Předložit doklad o vlastnictví nemovitosti v daném kraji.",
+      "Pouze zadat parcelní číslo bez žádosti.",
+      "Nechat si vystavit souhlas vlastníka každé evidované nemovitosti."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 55 odst. 3; vyhláška č. 358/2013 Sb., § 11 odst. 2 a 5 – zákon č. 256/2013 Sb."
   },
   "K22": {
     "options": [

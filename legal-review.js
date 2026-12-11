@@ -2,13 +2,14 @@
 const legalReviewNotes = {
   "K21": {
     "status": "qualification",
-    "checked": "2026-12-03",
-    "effective": "2024-07-01",
-    "reference": "§ 11 odst. 2 a 5 vyhlášky č. 358/2013 Sb.",
-    "source": "https://e-sbirka.gov.cz/sb/2013/358?odkazId=39359471",
-    "exam": "Placený dálkový přístup může získat každý, kdo písemně požádá o jeho zřízení.",
-    "law": "Při zřizování účtu se podává písemná žádost a prokazuje totožnost. Jednorázový výstup uhrazený online má výjimku z pravidel odstavců 2 až 4.",
-    "note": "Zkušební klíč popisuje zřízení účtu, nikoli všechny způsoby poskytování údajů. ČÚZK nabízí také DPN."
+    "checked": "2026-12-11",
+    "reference": "§ 55 odst. 3; vyhláška č. 358/2013 Sb., § 11 odst. 2 a 5, zákon č. 256/2013 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2013/358",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2013-358#p11",
+    "exam": "každý, kdo si písemně požádá o zřízení dálkového přístupu",
+    "law": "Zákon připouští dálkový přístup za úplatu podle vyhlášky. Jednorázový výstup uhrazený online lze získat bez založení účtu; povinnost prokázat totožnost u vybraných výstupů tím nezaniká.",
+    "note": "Klíč ČKAIT popisuje zřízení registrovaného přístupu. Jednorázové online výstupy upravuje zvlášť § 11 odst. 5 vyhlášky č. 358/2013 Sb.",
+    "effective": "2024-07-01"
   },
   "K24": {
     "status": "difference",
