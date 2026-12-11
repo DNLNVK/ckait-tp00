@@ -6319,85 +6319,112 @@
     "src": "§ 48 odst. 1 – energetický zákon č. 458/2000 Sb."
   },
   "O10": {
+    "q": "Co tvoří plynárenskou soustavu jako celek?",
     "options": [
-      "vzájemně propojený soubor zařízení pro výrobu, přepravu, distribuci a uskladnění plynu",
-      "výhradně zařízení k výrobě elektřiny",
-      "pouze odběrná plynová zařízení v jednom bytě",
-      "pouze dálkové vytápění bez zařízení pro plyn"
+      "Propojená zařízení pro výrobu, přepravu, distribuci a uskladnění plynu včetně systémů potřebných k jejich řízení, zabezpečení a provozu.",
+      "Pouze plynovody mezi kompresními stanicemi.",
+      "Pouze rozvody k zákazníkům bez výroby a zásobníků.",
+      "Výrobny a zásobníky bez přepravních a distribučních zařízení."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. b) bod 7 – energetický zákon č. 458/2000 Sb."
   },
   "O11": {
+    "q": "Co je přepravní soustava v plynárenství?",
     "options": [
-      "vzájemně propojený soubor vysokotlakých plynovodů a kompresních stanic a souvisejících technologických objektů, propojený s plynárenskými soustavami v zahraničí",
-      "výhradně nízkotlaké domovní rozvody",
-      "pouze odběrná zařízení zákazníků",
-      "výhradně soubor elektrických vedení vysokého napětí"
+      "Propojený celek vysokotlakých plynovodů, kompresních stanic a souvisejících zařízení napojený na zahraniční plynárenské soustavy, na němž zajišťuje přepravu držitel příslušné licence.",
+      "Soubor všech vysokotlakých plynovodů bez ohledu na funkci a provozovatele.",
+      "Místní síť plynovodů a přípojek určená výhradně k distribuci.",
+      "Soubor zásobníků bez přepravních plynovodů a kompresních stanic."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. b) bod 14 – energetický zákon č. 458/2000 Sb."
   },
   "O12": {
+    "q": "Jak poznáme distribuční soustavu v plynárenství podle energetického zákona?",
     "options": [
-      "vzájemně propojený soubor vysokotlakých, středotlakých a nízkotlakých plynovodů, plynovodních přípojek a těžebních plynovodů, který není přímo propojen s kompresními stanicemi",
-      "výhradně soustava přímo propojená s kompresními stanicemi pro mezinárodní přepravu",
-      "pouze jeden spotřebič v bytě",
-      "výhradně soustava zásobování tepelnou energií"
+      "Propojuje plynovody různých tlakových úrovní, přípojky a těžební plynovody ve vlastnictví provozovatele a související zařízení. Není přímo propojena s kompresními stanicemi a distribuci zajišťuje držitel licence.",
+      "Tvoří ji jen nízkotlaké plynovody a začíná až za hlavním uzávěrem plynu.",
+      "Je přímo propojena s kompresními stanicemi a slouží pouze k mezinárodní přepravě.",
+      "Patří do ní automaticky každá plynovodní přípojka bez ohledu na vlastníka."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. b) bod 1 – energetický zákon č. 458/2000 Sb."
   },
   "O13": {
+    "q": "Co je odběrné místo v plynárenství?",
     "options": [
-      "místo, kde je instalováno odběrné plynové zařízení jednoho zákazníka, do něhož se uskutečňuje dodávka plynu měřená měřicím zařízením",
-      "místo výroby elektřiny bez odběru plynu",
-      "výhradně sídlo obchodníka s plynem",
-      "libovolné místo plynovodu bez odběrného zařízení zákazníka"
+      "Místo s odběrným plynovým zařízením jednoho zákazníka, kam se uskutečňuje měřená dodávka plynu.",
+      "Pouze místo odbočení z distribučního plynovodu.",
+      "Samotný plynoměr bez vazby na zákazníka a dodávku.",
+      "Libovolný bod na přepravním plynovodu bez odběru."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. b) body 3 až 5 – energetický zákon č. 458/2000 Sb."
   },
   "O14": {
+    "q": "Kde začíná odběrné plynové zařízení a patří do něj měřicí zařízení?",
     "options": [
-      "veškerá zařízení počínaje hlavním uzávěrem plynu včetně zařízení pro konečné využití plynu; není jím měřicí zařízení",
-      "pouze plynovodní přípojka před hlavním uzávěrem",
-      "výhradně měřicí zařízení",
-      "výhradně hlavní plynovod přepravní soustavy"
+      "Začíná hlavním uzávěrem plynu a zahrnuje i zařízení pro konečné využití. Měřicí zařízení jeho součástí není.",
+      "Začíná odbočením z distribučního plynovodu a končí před hlavním uzávěrem.",
+      "Začíná až za hlavním uzávěrem a měřicí zařízení je vždy jeho součástí.",
+      "Začíná až u spotřebiče a plynové rozvody do něj nepatří."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. b) body 2 a 5 – energetický zákon č. 458/2000 Sb."
   },
   "O15": {
+    "q": "Která zařízení zákon řadí mezi výrobny plynu?",
     "options": [
-      "zařízení na výrobu, těžbu plynu nebo terminál zkapalněného zemního plynu",
-      "výhradně elektrická rozvodna",
-      "každý běžný plynový spotřebič bez výroby plynu",
-      "výhradně tepelná přípojka"
+      "Zařízení k výrobě nebo těžbě plynu a terminály zkapalněného zemního plynu, včetně stavební části a nezbytného pomocného vybavení.",
+      "Pouze zařízení k výrobě plynu; těžební zařízení ani terminály sem nepatří.",
+      "Pouze kompresní stanice přepravní soustavy.",
+      "Všechny zásobníky plynu bez ohledu na činnost."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. b) bod 26 – energetický zákon č. 458/2000 Sb."
   },
   "O16": {
+    "q": "Kde začíná a kde končí plynovodní přípojka?",
     "options": [
-      "plynovodní zařízení, začínající odbočením z plynovodu distribuční soustavy a ukončené před hlavním uzávěrem plynu",
-      "veškeré zařízení za hlavním uzávěrem plynu včetně spotřebičů",
-      "výhradně měřicí zařízení",
-      "pouze mezinárodní vysokotlaký plynovod"
+      "Začíná odbočením z distribučního plynovodu a končí před hlavním uzávěrem plynu.",
+      "Začíná hlavním uzávěrem plynu a končí u spotřebiče.",
+      "Začíná odbočením z distribučního plynovodu a zahrnuje i hlavní uzávěr plynu.",
+      "Začíná až za plynoměrem a končí ve spotřebiči."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. b) body 2 a 11 – energetický zákon č. 458/2000 Sb."
   },
   "O17": {
+    "q": "Jaký je účel ochranného pásma plynárenského zařízení?",
     "options": [
-      "zajištění bezpečného a spolehlivého provozu plynárenských zařízení",
-      "pouze výběr poplatku za připojení",
-      "výhradně stanovení kupní ceny plynu",
-      "pouze evidence vlastnických vztahů bez ohledu na provozní bezpečnost"
+      "Umožnit jeho bezpečný a spolehlivý provoz.",
+      "Pouze omezit následky případné havárie v okolí zařízení.",
+      "Určit hranici pozemku ve vlastnictví provozovatele.",
+      "Určit dodávkové místo pro měření plynu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 68 odst. 1 až 4 – energetický zákon č. 458/2000 Sb."
   },
   "O18": {
+    "q": "Jaký je účel bezpečnostního pásma plynového zařízení?",
     "options": [
-      "zamezení nebo zmírnění účinků případných havárií plynových zařízení a k ochraně života, zdraví, bezpečnosti a majetku osob",
-      "pouze stanovení ceny připojení",
-      "výhradně zajištění přesného odečtu spotřeby",
-      "pouze vymezení hranic fakturačního území dodavatele"
+      "Předcházet účinkům případné havárie nebo je zmírnit a chránit život, zdraví, bezpečnost a majetek osob.",
+      "Pouze zajistit přístup ke každému plynoměru.",
+      "Vymezit hranici mezi přípojkou a odběrným plynovým zařízením.",
+      "Pouze stanovit provozní tlak plynovodu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 69 odst. 1 až 4 – energetický zákon č. 458/2000 Sb."
   },
   "O19": {
     "options": [

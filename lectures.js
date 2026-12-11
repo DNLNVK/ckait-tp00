@@ -12602,18 +12602,18 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "O",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákony 458/2000 Sb., 416/2009 Sb.; upozornění k novému zákonu o kritické infrastruktuře 266/2025 Sb. (https://e-sbirka.gov.cz/sb/2025/266). Výklad vychází ze zkušebního podkladu; před konkrétní aplikací ověř aktuální předpis.",
+    "source": "ČKAIT, vydání V1 ze 4. 12. 2026, str. 50–51 (Pozemní stavby); zákon č. 458/2000 Sb. Právní stav ověřen k 11. 12. 2026.",
     "blocks": [
       {
         "title": "Přeprava plynu a hranice odběrného zařízení",
         "intro": "U plynu je důležité určit hranici mezi distribučním vedením, přípojkou a odběrným zařízením.",
         "paragraphs": [
-          "Plynárenská soustava zahrnuje výrobu, přepravu, distribuci a uskladnění. Přepravní soustava propojuje vysokotlaká vedení a kompresní stanice se zahraničními soustavami. Distribuční soustava zahrnuje vymezené vysokotlaké, středotlaké a nízkotlaké plynovody a další zařízení podle zákona.",
-          "Výrobna plynu je zařízení pro výrobu či těžbu plynu nebo LNG terminál. Plynovodní přípojka podle podkladu začíná odbočením z distribučního plynovodu a končí před hlavním uzávěrem plynu (HUP). Odběrné plynové zařízení začíná HUP včetně zařízení pro konečné využití; měřicí zařízení do této definice nepatří.",
-          "Odběrné místo je místo instalace zařízení jednoho zákazníka, kam se uskutečňuje měřená dodávka. Určení hranice pomáhá rozlišit provozní odpovědnost a potřebné odborné úkony; právní vlastnictví konkrétního prvku se ověřuje samostatně."
+          "Plynárenská soustava propojuje výrobu, přepravu, distribuci a uskladnění plynu včetně podpůrných systémů. Přepravní soustava zahrnuje vysokotlaké plynovody a kompresní stanice a je propojená se zahraničními soustavami. Vysokotlaké plynovody najdeme i v distribuci, proto samotný tlak k rozlišení nestačí. Distribuční soustava není přímo spojena s kompresními stanicemi a distribuci zajišťuje držitel licence.",
+          "Plynovodní přípojka vede od odbočení z distribučního plynovodu k hlavnímu uzávěru plynu a končí před ním. Hlavní uzávěr je první prvek odběrného plynového zařízení, které zahrnuje i spotřebiče. Zákon z této definice vyčleňuje měřicí zařízení. Odběrné místo označuje místo měřené dodávky jednomu zákazníkovi.",
+          "Výrobnou plynu je zařízení na výrobu či těžbu plynu nebo terminál zkapalněného zemního plynu včetně stavební části a nezbytného pomocného vybavení, kde činnost provozuje držitel příslušné licence."
         ],
-        "example": "U budovy je plynovodní přípojka ukončena před HUP. Pro výukové určení hranice je HUP již součástí odběrného zařízení, nikoli přípojky. Praktické práce na plynu vyžadují odbornou způsobilost a souhlas příslušných osob.",
-        "key": "Přípojka končí před HUP, odběrné zařízení začíná HUP; měřidlo je zvlášť.",
+        "example": "U nového domu si lze hranici nakreslit jako odbočení z distribuční sítě → přípojka → hlavní uzávěr plynu → odběrné zařízení. Uzávěr už patří do odběrného zařízení; přesný vlastnický vztah k jednotlivým zařízením se ověřuje samostatně.",
+        "key": "Přípojka končí před hlavním uzávěrem. Odběrné zařízení začíná uzávěrem a nezahrnuje měřicí zařízení.",
         "ids": [
           "O10",
           "O11",
@@ -12624,163 +12624,168 @@ const lectureData = [
           "O16"
         ],
         "check": {
-          "q": "Patří hlavní uzávěr plynu podle uvedené definice k odběrnému plynovému zařízení?",
+          "q": "Je hlavní uzávěr plynu ještě součástí přípojky?",
           "a": [
-            "Ano.",
-            "Ne, vždy k přípojce.",
-            "Ne, je totožný s plynoměrem."
+            "Ne. Je prvním prvkem odběrného plynového zařízení.",
+            "Ano. Přípojka končí až za ním.",
+            "Záleží výhradně na umístění plynoměru."
           ],
           "correct": 0,
-          "why": "§ 2 energetického zákona rozlišuje přípojku a odběrné zařízení."
+          "why": "Přípojka podle § 2 odst. 2 písm. b) bodu 11 končí před uzávěrem; odběrné zařízení jím podle bodu 5 začíná."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Energetický zákon, § 2 odst. 2 písm. b) body 1–5, 7, 11, 14 a 26."
+        ]
       },
       {
         "title": "Ochranné a bezpečnostní pásmo plynu",
         "intro": "Oba druhy pásem chrání odlišným způsobem a mohou platit souběžně.",
         "paragraphs": [
-          "Ochranné pásmo plynárenského zařízení zabezpečuje jeho bezpečný a spolehlivý provoz. Bezpečnostní pásmo omezuje následky případné havárie a chrání život, zdraví, bezpečnost a majetek osob.",
-          "Rozměry a omezení se stanovují podle konkrétního zařízení a příslušného právního režimu. Při výstavbě je třeba zjistit obě pásma, nikoli pouze zakreslit trasu plynovodu.",
-          "Souhlas s jedním druhem činnosti nepředstavuje automatické povolení libovolného zásahu. Před zahájením prací se zajistí podmínky provozovatele a odborné vytyčení."
+          "Ochranné pásmo podle § 68 chrání bezpečný a spolehlivý provoz zařízení. Bezpečnostní pásmo podle § 69 má zamezit účinkům havárie nebo je zmírnit a chránit osoby a majetek. Mají odlišný účel i pravidla pro činnosti v pásmu.",
+          "Obě pásma zákon obecně vymezuje vodorovnou vzdáleností kolmou k obrysu půdorysu zařízení. Ochranné pásmo se určuje podle § 68 odst. 2. Rozsah bezpečnostního pásma hledej v příloze zákona; u zařízení pro zkapalněný zemní plyn nebo zkapalněný biometan podle § 69 odst. 4 se provádí posouzení rizik. U starších zařízení se mohou uplatnit zachovaná pásma podle přechodných ustanovení.",
+          "U běžné stavby se v obou pásmech řeší předchozí písemný souhlas podle příslušného ustanovení a technické a bezpečnostní podmínky. § 68 výslovně řeší i zemní práce v ochranném pásmu. Zákon v obou případech odlišuje veřejně prospěšnou stavbu, u níž stavebník musí prokázat nezbytnost umístění v pásmu a dodržet stanovené podmínky."
         ],
-        "example": "Navržený objekt neleží přímo nad plynovodem, ale může ležet v bezpečnostním pásmu. Posuzuje se proto jak provoz zařízení, tak ochrana osob před následky havárie.",
-        "key": "Ochranné pásmo chrání provoz; bezpečnostní pásmo omezuje následky havárie.",
+        "example": "Při zákresu nového plynovodu o tlaku 4 bar podle § 68 odst. 2 písm. a) vychází ochranné pásmo v zastavěném území 1 m na každou stranu, mimo něj 2 m. Vzdálenost se bere kolmo od obrysu potrubí. Tento údaj sám neurčuje bezpečnostní pásmo ani podmínky konkrétní stavby.",
+        "key": "Ochranné pásmo chrání provoz. Bezpečnostní pásmo řeší účinky havárie.",
         "ids": [
           "O17",
           "O18"
         ],
         "check": {
-          "q": "Je účel ochranného a bezpečnostního pásma totožný?",
+          "q": "Který účel má bezpečnostní pásmo plynového zařízení?",
           "a": [
-            "Ne, mají odlišné zákonné účely.",
-            "Ano, jsou to synonyma.",
-            "Ano, rozlišuje je jen název výkresu."
+            "Zamezit nebo zmírnit účinky havárie a chránit osoby a majetek.",
+            "Vymezit hranici mezi přípojkou a odběrným zařízením.",
+            "Stanovit provozní tlak plynovodu."
           ],
           "correct": 0,
-          "why": "§ 68 a § 69 energetického zákona rozlišují jejich účel."
+          "why": "Účel bezpečnostního pásma upravuje § 69 odst. 1. Ochranné pásmo má odlišný účel podle § 68 odst. 1."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Energetický zákon, § 68 a § 69, příloha a § 98 odst. 3; zákon č. 131/2015 Sb., čl. II bod 1."
+        ]
       }
     ],
     "exam": [
       {
         "id": "O10",
-        "q": "Co je plynárenská soustava?",
+        "q": "Co tvoří plynárenskou soustavu jako celek?",
         "a": [
-          "vzájemně propojený soubor zařízení pro výrobu, přepravu, distribuci a uskladnění plynu",
-          "výhradně zařízení k výrobě elektřiny",
-          "pouze odběrná plynová zařízení v jednom bytě",
-          "pouze dálkové vytápění bez zařízení pro plyn"
+          "Propojená zařízení pro výrobu, přepravu, distribuci a uskladnění plynu včetně systémů potřebných k jejich řízení, zabezpečení a provozu.",
+          "Pouze plynovody mezi kompresními stanicemi.",
+          "Pouze rozvody k zákazníkům bez výroby a zásobníků.",
+          "Výrobny a zásobníky bez přepravních a distribučních zařízení."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Přípojka končí před HUP, odběrné zařízení začíná HUP; měřidlo je zvlášť. Právní opora: §2 odst. 2, písm. b) bod 7 zákona č. 458/2000 Sb.."
+        "why": "Přepravní a distribuční soustava plní odlišné úlohy, ale obě patří do širší plynárenské soustavy."
       },
       {
         "id": "O11",
-        "q": "Co je přepravní soustava?",
+        "q": "Co je přepravní soustava v plynárenství?",
         "a": [
-          "vzájemně propojený soubor vysokotlakých plynovodů a kompresních stanic a souvisejících technologických objektů, propojený s plynárenskými soustavami v zahraničí",
-          "výhradně nízkotlaké domovní rozvody",
-          "pouze odběrná zařízení zákazníků",
-          "výhradně soubor elektrických vedení vysokého napětí"
+          "Propojený celek vysokotlakých plynovodů, kompresních stanic a souvisejících zařízení napojený na zahraniční plynárenské soustavy, na němž zajišťuje přepravu držitel příslušné licence.",
+          "Soubor všech vysokotlakých plynovodů bez ohledu na funkci a provozovatele.",
+          "Místní síť plynovodů a přípojek určená výhradně k distribuci.",
+          "Soubor zásobníků bez přepravních plynovodů a kompresních stanic."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Přípojka končí před HUP, odběrné zařízení začíná HUP; měřidlo je zvlášť. Právní opora: §2 odst. 2, písm. b) bod 14 zákona č. 458/2000 Sb.."
+        "why": "Vysoký tlak sám nestačí k určení, zda jde o přepravu nebo distribuci. Vysokotlaké plynovody mohou být i součástí distribuční soustavy."
       },
       {
         "id": "O12",
-        "q": "Co je distribuční soustava v plynárenství?",
+        "q": "Jak poznáme distribuční soustavu v plynárenství podle energetického zákona?",
         "a": [
-          "vzájemně propojený soubor vysokotlakých, středotlakých a nízkotlakých plynovodů, plynovodních přípojek a těžebních plynovodů, který není přímo propojen s kompresními stanicemi",
-          "výhradně soustava přímo propojená s kompresními stanicemi pro mezinárodní přepravu",
-          "pouze jeden spotřebič v bytě",
-          "výhradně soustava zásobování tepelnou energií"
+          "Propojuje plynovody různých tlakových úrovní, přípojky a těžební plynovody ve vlastnictví provozovatele a související zařízení. Není přímo propojena s kompresními stanicemi a distribuci zajišťuje držitel licence.",
+          "Tvoří ji jen nízkotlaké plynovody a začíná až za hlavním uzávěrem plynu.",
+          "Je přímo propojena s kompresními stanicemi a slouží pouze k mezinárodní přepravě.",
+          "Patří do ní automaticky každá plynovodní přípojka bez ohledu na vlastníka."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Přípojka končí před HUP, odběrné zařízení začíná HUP; měřidlo je zvlášť. Právní opora: §2 odst. 2, písm. b) bod 1 zákona č. 458/2000 Sb.."
+        "why": "Klíč ČKAIT vystihuje technickou část definice. Zákon doplňuje vlastnictví uvedených prvků a provoz na základě licence."
       },
       {
         "id": "O13",
         "q": "Co je odběrné místo v plynárenství?",
         "a": [
-          "místo, kde je instalováno odběrné plynové zařízení jednoho zákazníka, do něhož se uskutečňuje dodávka plynu měřená měřicím zařízením",
-          "místo výroby elektřiny bez odběru plynu",
-          "výhradně sídlo obchodníka s plynem",
-          "libovolné místo plynovodu bez odběrného zařízení zákazníka"
+          "Místo s odběrným plynovým zařízením jednoho zákazníka, kam se uskutečňuje měřená dodávka plynu.",
+          "Pouze místo odbočení z distribučního plynovodu.",
+          "Samotný plynoměr bez vazby na zákazníka a dodávku.",
+          "Libovolný bod na přepravním plynovodu bez odběru."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Přípojka končí před HUP, odběrné zařízení začíná HUP; měřidlo je zvlášť. Právní opora: §2 odst. 2, písm. b) bod 4 zákona č. 458/2000 Sb.."
+        "why": "Odběrné místo je místo měřené dodávky. Odběrné zařízení a měřicí zařízení mají vlastní zákonné definice."
       },
       {
         "id": "O14",
-        "q": "Co je odběrné plynové zařízení?",
+        "q": "Kde začíná odběrné plynové zařízení a patří do něj měřicí zařízení?",
         "a": [
-          "veškerá zařízení počínaje hlavním uzávěrem plynu včetně zařízení pro konečné využití plynu; není jím měřicí zařízení",
-          "pouze plynovodní přípojka před hlavním uzávěrem",
-          "výhradně měřicí zařízení",
-          "výhradně hlavní plynovod přepravní soustavy"
+          "Začíná hlavním uzávěrem plynu a zahrnuje i zařízení pro konečné využití. Měřicí zařízení jeho součástí není.",
+          "Začíná odbočením z distribučního plynovodu a končí před hlavním uzávěrem.",
+          "Začíná až za hlavním uzávěrem a měřicí zařízení je vždy jeho součástí.",
+          "Začíná až u spotřebiče a plynové rozvody do něj nepatří."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Přípojka končí před HUP, odběrné zařízení začíná HUP; měřidlo je zvlášť. Právní opora: §2 odst. 2, písm. b) bod 5 zákona č. 458/2000 Sb.."
+        "why": "Hlavní uzávěr je už součástí odběrného plynového zařízení. Měření je v definici výslovně vyčleněno."
       },
       {
         "id": "O15",
-        "q": "Co je výrobna plynu?",
+        "q": "Která zařízení zákon řadí mezi výrobny plynu?",
         "a": [
-          "zařízení na výrobu, těžbu plynu nebo terminál zkapalněného zemního plynu",
-          "výhradně elektrická rozvodna",
-          "každý běžný plynový spotřebič bez výroby plynu",
-          "výhradně tepelná přípojka"
+          "Zařízení k výrobě nebo těžbě plynu a terminály zkapalněného zemního plynu, včetně stavební části a nezbytného pomocného vybavení.",
+          "Pouze zařízení k výrobě plynu; těžební zařízení ani terminály sem nepatří.",
+          "Pouze kompresní stanice přepravní soustavy.",
+          "Všechny zásobníky plynu bez ohledu na činnost."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Přípojka končí před HUP, odběrné zařízení začíná HUP; měřidlo je zvlášť. Právní opora: §2 odst. 2, písm. b) bod 26 zákona č. 458/2000 Sb.."
+        "why": "Energetický zákon do definice zahrnuje i činnost držitele licence na výrobu plynu a veřejný zájem na zřízení a provozu výrobny."
       },
       {
         "id": "O16",
-        "q": "Co je plynovodní přípojka?",
+        "q": "Kde začíná a kde končí plynovodní přípojka?",
         "a": [
-          "plynovodní zařízení, začínající odbočením z plynovodu distribuční soustavy a ukončené před hlavním uzávěrem plynu",
-          "veškeré zařízení za hlavním uzávěrem plynu včetně spotřebičů",
-          "výhradně měřicí zařízení",
-          "pouze mezinárodní vysokotlaký plynovod"
+          "Začíná odbočením z distribučního plynovodu a končí před hlavním uzávěrem plynu.",
+          "Začíná hlavním uzávěrem plynu a končí u spotřebiče.",
+          "Začíná odbočením z distribučního plynovodu a zahrnuje i hlavní uzávěr plynu.",
+          "Začíná až za plynoměrem a končí ve spotřebiči."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Přípojka končí před HUP, odběrné zařízení začíná HUP; měřidlo je zvlášť. Právní opora: §2 odst. 2, písm. b) bod 11 zákona č. 458/2000 Sb.."
+        "why": "Přípojka slouží k připojení odběrného zařízení. Hlavní uzávěr odděluje přípojku od odběrného zařízení a patří už do odběrného zařízení."
       },
       {
         "id": "O17",
-        "q": "Jaký je účel ochranného pásma plynárenských zařízení?",
+        "q": "Jaký je účel ochranného pásma plynárenského zařízení?",
         "a": [
-          "zajištění bezpečného a spolehlivého provozu plynárenských zařízení",
-          "pouze výběr poplatku za připojení",
-          "výhradně stanovení kupní ceny plynu",
-          "pouze evidence vlastnických vztahů bez ohledu na provozní bezpečnost"
+          "Umožnit jeho bezpečný a spolehlivý provoz.",
+          "Pouze omezit následky případné havárie v okolí zařízení.",
+          "Určit hranici pozemku ve vlastnictví provozovatele.",
+          "Určit dodávkové místo pro měření plynu."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Ochranné pásmo chrání provoz; bezpečnostní pásmo omezuje následky havárie. Právní opora: §68 odst. 1 zákona č. 458/2000 Sb.."
+        "why": "Ochranné pásmo chrání provoz zařízení. Pro zemní práce a běžnou stavební činnost v něm zákon za stanovených podmínek požaduje písemný souhlas příslušného provozovatele."
       },
       {
         "id": "O18",
-        "q": "Jaký je účel bezpečnostního pásma plynových zařízení?",
+        "q": "Jaký je účel bezpečnostního pásma plynového zařízení?",
         "a": [
-          "zamezení nebo zmírnění účinků případných havárií plynových zařízení a k ochraně života, zdraví, bezpečnosti a majetku osob",
-          "pouze stanovení ceny připojení",
-          "výhradně zajištění přesného odečtu spotřeby",
-          "pouze vymezení hranic fakturačního území dodavatele"
+          "Předcházet účinkům případné havárie nebo je zmírnit a chránit život, zdraví, bezpečnost a majetek osob.",
+          "Pouze zajistit přístup ke každému plynoměru.",
+          "Vymezit hranici mezi přípojkou a odběrným plynovým zařízením.",
+          "Pouze stanovit provozní tlak plynovodu."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Ochranné pásmo chrání provoz; bezpečnostní pásmo omezuje následky havárie. Právní opora: §69 odst. 1 zákona č. 458/2000 Sb.."
+        "why": "Bezpečnostní pásmo řeší účinky případné havárie. Rozsahy uvádí příloha zákona, se zvláštním režimem posouzení rizik pro zařízení uvedená v § 69 odst. 4."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "O3",

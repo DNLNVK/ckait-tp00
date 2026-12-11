@@ -3804,56 +3804,56 @@
     "id": "O10",
     "q": "Co je plynárenská soustava?",
     "a": "vzájemně propojený soubor zařízení pro výrobu, přepravu, distribuci a uskladnění plynu",
-    "src": "§2 odst. 2, písm. b) bod 7 zákona č. 458/2000 Sb.",
+    "src": "§ 2 odst. 2, písm. b) bod 7 zákona č. 458/2000 Sb.",
     "topic": "O"
   },
   {
     "id": "O11",
     "q": "Co je přepravní soustava?",
     "a": "vzájemně propojený soubor vysokotlakých plynovodů a kompresních stanic a souvisejících technologických objektů, propojený s plynárenskými soustavami v zahraničí",
-    "src": "§2 odst. 2, písm. b) bod 14 zákona č. 458/2000 Sb.",
+    "src": "§ 2 odst. 2, písm. b) bod 14 zákona č. 458/2000 Sb.",
     "topic": "O"
   },
   {
     "id": "O12",
     "q": "Co je distribuční soustava v plynárenství?",
     "a": "vzájemně propojený soubor vysokotlakých, středotlakých a nízkotlakých plynovodů, plynovodních přípojek a těžebních plynovodů, který není přímo propojen s kompresními stanicemi",
-    "src": "§2 odst. 2, písm. b) bod 1 zákona č. 458/2000 Sb.",
+    "src": "§ 2 odst. 2, písm. b) bod 1 zákona č. 458/2000 Sb.",
     "topic": "O"
   },
   {
     "id": "O13",
     "q": "Co je odběrné místo v plynárenství?",
     "a": "místo, kde je instalováno odběrné plynové zařízení jednoho zákazníka, do něhož se uskutečňuje dodávka plynu měřená měřicím zařízením",
-    "src": "§2 odst. 2, písm. b) bod 4 zákona č. 458/2000 Sb.",
+    "src": "§ 2 odst. 2, písm. b) bod 4 zákona č. 458/2000 Sb.",
     "topic": "O"
   },
   {
     "id": "O14",
     "q": "Co je odběrné plynové zařízení?",
     "a": "veškerá zařízení počínaje hlavním uzávěrem plynu včetně zařízení pro konečné využití plynu; není jím měřicí zařízení",
-    "src": "§2 odst. 2, písm. b) bod 5 zákona č. 458/2000 Sb.",
+    "src": "§ 2 odst. 2, písm. b) bod 5 zákona č. 458/2000 Sb.",
     "topic": "O"
   },
   {
     "id": "O15",
     "q": "Co je výrobna plynu?",
     "a": "zařízení na výrobu, těžbu plynu nebo terminál zkapalněného zemního plynu",
-    "src": "§2 odst. 2, písm. b) bod 26 zákona č. 458/2000 Sb.",
+    "src": "§ 2 odst. 2, písm. b) bod 26 zákona č. 458/2000 Sb.",
     "topic": "O"
   },
   {
     "id": "O16",
     "q": "Co je plynovodní přípojka?",
     "a": "plynovodní zařízení, začínající odbočením z plynovodu distribuční soustavy a ukončené před hlavním uzávěrem plynu",
-    "src": "§2 odst. 2, písm. b) bod 11 zákona č. 458/2000 Sb.",
+    "src": "§ 2 odst. 2, písm. b) bod 11 zákona č. 458/2000 Sb.",
     "topic": "O"
   },
   {
     "id": "O17",
     "q": "Jaký je účel ochranného pásma plynárenských zařízení?",
     "a": "zajištění bezpečného a spolehlivého provozu plynárenských zařízení",
-    "src": "§68 odst. 1 zákona č. 458/2000 Sb.",
+    "src": "§ 68 odst. 1 zákona č. 458/2000 Sb.",
     "topic": "O"
   },
   {

@@ -10977,40 +10977,193 @@
       "contentSha256": "05286e8c0703ad294729fe1a75040baa6cf5deb38999a99cc2b4fa3563e0cacb"
     },
     "O10": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 50, O10; § 2 odst. 2 písm. b) bod 7",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 2 odst. 2 písm. b) bod 7",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Přepravní a distribuční soustava plní odlišné úlohy, ale obě patří do širší plynárenské soustavy."
+      },
+      "contentSha256": "efcc08baea1f4e27fd3925541d4587fe5d43df7c50d658a2a0ced7b16b8edeec"
     },
     "O11": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 50, O11; § 2 odst. 2 písm. b) bod 14",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 2 odst. 2 písm. b) bod 14",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Vysoký tlak sám nestačí k určení, zda jde o přepravu nebo distribuci. Vysokotlaké plynovody mohou být i součástí distribuční soustavy."
+      },
+      "contentSha256": "faf14b57f59ed29599af6cbe56305965f7be76ce92cdd97bd7179e5ec734a099"
     },
     "O12": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 50, O12; § 2 odst. 2 písm. b) bod 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 2 odst. 2 písm. b) bod 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Klíč ČKAIT vystihuje technickou část definice. Zákon doplňuje vlastnictví uvedených prvků a provoz na základě licence."
+      },
+      "contentSha256": "16ef4a44c5f248ee1d5c214c5e026414654a6593ce0aca9d5afd5934c61a7ed2"
     },
     "O13": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 50, O13; § 2 odst. 2 písm. b) body 3 až 5",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 2 odst. 2 písm. b) body 3 až 5",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Odběrné místo je místo měřené dodávky. Odběrné zařízení a měřicí zařízení mají vlastní zákonné definice."
+      },
+      "contentSha256": "cc43e899c16165924cf651d5d44b56390afacb819dfa8d2a0e7f4068488fd573"
     },
     "O14": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 51, O14; § 2 odst. 2 písm. b) body 2 a 5",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 2 odst. 2 písm. b) body 2 a 5",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Hlavní uzávěr je už součástí odběrného plynového zařízení. Měření je v definici výslovně vyčleněno."
+      },
+      "contentSha256": "4666b74b3a82403666848c6841b2672f629c9e2377d466d981dcce61a0bc9a4f"
     },
     "O15": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 51, O15; § 2 odst. 2 písm. b) bod 26",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 2 odst. 2 písm. b) bod 26",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Energetický zákon do definice zahrnuje i činnost držitele licence na výrobu plynu a veřejný zájem na zřízení a provozu výrobny."
+      },
+      "contentSha256": "ef75636942616af825756607cdfd68060ce9e78353ac2da3c9c36be51be32db3"
     },
     "O16": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 51, O16; § 2 odst. 2 písm. b) body 2 a 11",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 2 odst. 2 písm. b) body 2 a 11",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Přípojka slouží k připojení odběrného zařízení. Hlavní uzávěr odděluje přípojku od odběrného zařízení a patří už do odběrného zařízení."
+      },
+      "contentSha256": "8b752a93dfeb03e0d089860d32e5918bc4748478f0b38a0c0f65648000390984"
     },
     "O17": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 51, O17; § 68 odst. 1 až 4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 68 odst. 1 až 4",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ochranné pásmo chrání provoz zařízení. Pro zemní práce a běžnou stavební činnost v něm zákon za stanovených podmínek požaduje písemný souhlas příslušného provozovatele."
+      },
+      "contentSha256": "007441622b7fb57e670ae7d41ac29fad3ba785a77e4a7ee50418727898ef74d1"
     },
     "O18": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 51, O18; § 69 odst. 1 až 4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 69 odst. 1 až 4",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Bezpečnostní pásmo řeší účinky případné havárie. Rozsahy uvádí příloha zákona, se zvláštním režimem posouzení rizik pro zařízení uvedená v § 69 odst. 4."
+      },
+      "contentSha256": "5ce6e4560c857e451c0821abcca2a5fcec939b5a3e6f1edb0d44adb0489019d4"
     },
     "O19": {
       "pass1": null,
@@ -12482,8 +12635,25 @@
       "contentSha256": "dbae35b00ed3edb918d48c7f5d81d865d7faba961db199c16e298245bf8b46b3"
     },
     "O2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Plynárenská soustava a bezpečnostní pásma",
+        "locator": "ČKAIT, Pozemní stavby, str. 50–51, O10–O18",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno devět otázek a aktualizována původní znění a odkazy podle oficiálního souboru PS."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Plynárenská soustava a bezpečnostní pásma",
+        "locator": "§ 2 odst. 2 písm. b), § 68, § 69, § 98 odst. 3 a příloha energetického zákona; čl. II bod 1 zákona č. 131/2015 Sb.",
+        "source": "https://e-sbirka.gov.cz/sb/2000/458",
+        "version": "Právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny definice, hranice přípojky, účel a vymezení obou pásem, režim souhlasu a zachování dříve stanovených pásem."
+      },
+      "contentSha256": "f57132951f92b630e12c7b7257231000c5a382ff54cfa7f51e5ca6a174b79405"
     },
     "O3": {
       "pass1": null,

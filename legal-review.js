@@ -1996,6 +1996,16 @@ const legalReviewNotes = {
     "exam": "vzájemně propojený soubor vedení a zařízení o napětí 110 kV (s výjimkou těch, která jsou součástí přenosové soustavy), a vedení a zařízení o napětí v rozsahu 0,4/0,23 kV až 35 kV, provozovaný držitelem licence na distribuci elektřiny na vymezeném území České republiky",
     "law": "Hladiny 0,4/0,23 kV, 1,5 kV, 3 kV, 6 kV, 10 kV, 22 kV, 25 kV, 35 kV a 110 kV s výjimkou zařízení 110 kV patřících do přenosové soustavy.",
     "note": "Klíč používá rozsah od 0,4/0,23 kV do 35 kV. Zákon vyjmenovává konkrétní hladiny."
+  },
+  "O12": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 2 odst. 2 písm. b) bod 1, energetický zákon č. 458/2000 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2000/458",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2000-458",
+    "exam": "vzájemně propojený soubor vysokotlakých, středotlakých a nízkotlakých plynovodů, plynovodních přípojek a těžebních plynovodů, který není přímo propojen s kompresními stanicemi",
+    "law": "Propojuje plynovody různých tlakových úrovní, přípojky a těžební plynovody ve vlastnictví provozovatele a související zařízení. Není přímo propojena s kompresními stanicemi a distribuci zajišťuje držitel licence.",
+    "note": "Klíč uvádí technickou podstatu. Zákonná definice navíc výslovně zohledňuje vlastnictví uvedených prvků a držitele licence."
   }
 };
 const legalEdition='2026-11-25';
