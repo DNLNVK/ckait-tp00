@@ -9580,7 +9580,7 @@ const lectureData = [
           "why": "Hranice nejsou univerzálním potvrzením bezpečnosti."
         },
         "sourceNotes": [
-          "NV č. 591/2006 Sb., příloha č. 3, část IV bod 13, část V body 2 a 3 a část VII bod 2; NV č. 101/2005 Sb., příloha bod 3.3.5."
+          "NV č. 591/2006 Sb., příloha č. 3, část IV bod 13, část V body 2 a 4 a část VIII bod 2; NV č. 101/2005 Sb., příloha bod 3.3.5."
         ]
       },
       {
@@ -9641,7 +9641,7 @@ const lectureData = [
           "why": "Podklad požaduje, aby ručně odstraňované prvky nebyly zatíženy."
         },
         "sourceNotes": [
-          "NV č. 591/2006 Sb., příloha č. 3, část VIII oddíly 1 a 3, část XII body 12 a 19."
+          "NV č. 591/2006 Sb., příloha č. 3, části IX.1 a IX.3, část XII body 12 a 19."
         ]
       }
     ],
@@ -9774,7 +9774,7 @@ const lectureData = [
         ],
         "correct": 0,
         "block": 1,
-        "why": "Osobní ochranné prostředky se používají za podmínek § 3 odst. 4, například pokud kolektivní ochranu nelze použít."
+        "why": "Osobní ochranné prostředky se používají za podmínek § 3 odst. 3, například pokud kolektivní ochranu nelze použít."
       },
       {
         "id": "I19",

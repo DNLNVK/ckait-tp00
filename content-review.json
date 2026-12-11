@@ -7740,7 +7740,7 @@
         "checked": "2026-12-11",
         "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Hranice 0,5 m patří k pracovištím a komunikacím o nestejné úrovni. U volných okrajů mostů, lávek, ochozů a dalších vyjmenovaných míst se požadavek posuzuje podle stejného bodu samostatně."
       },
-      "contentSha256": "0c23525cf43833e6b413a2c423d54b69d5d8758a7d0baed2ac4ad17904bd5d44"
+      "contentSha256": "ac92f6fdfafce073197247c6caf03f662838ac98d1a139302b417153b1023c57"
     },
     "I14": {
       "pass1": {
@@ -7761,7 +7761,7 @@
         "checked": "2026-12-11",
         "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Rozhodují společně odlehlé pracoviště, chybějící dohled a hloubka od 1,3 m. Tato podmínka nenahrazuje ostatní povinnosti BOZP."
       },
-      "contentSha256": "92598abf8300960a237966331003043a1909ab5f2379b67b09f995dac41fbd70"
+      "contentSha256": "90eaaa956e848dcd037088b66e83f4550305dee2b50a5df56398e8d6c609ba1c"
     },
     "I15": {
       "pass1": {
@@ -7782,7 +7782,7 @@
         "checked": "2026-12-11",
         "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Při nesoudržné nebo podmáčené zemině či opakovaných otřesech může být zajištění podle technologického postupu nutné i u mělčího výkopu. Pravidlo pro strojní výkop je odlišné."
       },
-      "contentSha256": "238a8aab950b8212b5aeb1a87a62b82c91984f76566631406e70866b64bb0e5f"
+      "contentSha256": "f57006c862496256139d3dc11478333a3ca8578e55ab00fa6dc7718039e8e8da"
     },
     "I16": {
       "pass1": {
@@ -7803,7 +7803,7 @@
         "checked": "2026-12-11",
         "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Hranice je v tomto režimu větší než 1,5 m. U rizikových zemin nebo otřesů se zajištění posuzuje i pod touto hranicí."
       },
-      "contentSha256": "fe99d38edcab034a63bed0752630f20a4c595e793b2321bc64c27815dfc114f5"
+      "contentSha256": "e367d1bf1b501c56eb9c9a46b23d3c37714686ff0090fe4928035dbc09f84b45"
     },
     "I17": {
       "pass1": {
@@ -7824,7 +7824,7 @@
         "checked": "2026-12-11",
         "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Sklon je jen jedna podmínka. Komunikace musí být také dostatečně široká a únosná, nekluzká a bez prudkých přechodů."
       },
-      "contentSha256": "3f233e17e6183530547ec5bd63db72bdcc88b087bcd6520f8320c51ce22c5d11"
+      "contentSha256": "a0f7b81ccfa98f0ce1b52ffa199b74df2501f59f12ab4e0ba75a0302cb219885"
     },
     "I18": {
       "pass1": {
@@ -7866,7 +7866,7 @@
         "checked": "2026-12-11",
         "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Předpis požaduje doložení únosnosti statickým výpočtem a výslovně vyjímá prvky bez konstrukčního rizika."
       },
-      "contentSha256": "84065098d2d6f08450487e1bcdb1e7791d7cda026637a924e10bc4ea60da22e8"
+      "contentSha256": "f8625a253072e7ba47935de138cc88ec81fb8105c323e213212ab19de3981508"
     },
     "I20": {
       "pass1": {
@@ -7887,7 +7887,7 @@
         "checked": "2026-12-11",
         "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Nesmí se uvolňovat ani odstraňovat nosné části bednění a stabilita žebříku nesmí záviset na demontovaných částech bednění a podpěr. Platí také požadavky na ochranu proti pádu."
       },
-      "contentSha256": "22f61ca499d2610f1c7e063d184e841f058ed5584a88ec922cf9a27946b23735"
+      "contentSha256": "3c2f7ccebba006128126b6e5384589a7e2d9f00a22e66bae0cee858a967589ef"
     },
     "I21": {
       "pass1": {
@@ -7935,7 +7935,7 @@
       "pass1": {
         "status": "accepted",
         "document": "NV č. 362/2005 Sb.",
-        "locator": "ČKAIT, Pozemní stavby, str. 37, I23; § 3 odst. 3 písm. a)",
+        "locator": "ČKAIT, Pozemní stavby, str. 37, I23; § 3 odst. 4 písm. a)",
         "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
         "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
         "checked": "2026-12-11",
@@ -7944,34 +7944,34 @@
       "pass2": {
         "status": "accepted",
         "document": "NV č. 362/2005 Sb.",
-        "locator": "§ 3 odst. 3 písm. a)",
+        "locator": "§ 3 odst. 4 písm. a)",
         "source": "https://www.zakonyprolidi.cz/cs/2005-362",
         "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
         "checked": "2026-12-11",
         "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Předpis vyžaduje vhodnou ochranu a vymezení pracoviště nebo přístupu. Uvedená vzdálenost sama o sobě neprokazuje, že zvolená zábrana je vhodná."
       },
-      "contentSha256": "e94dcaa44ba7f69205d2a6088a85629f36d92596e442219eea4701c53bad4206"
+      "contentSha256": "a875670a5a721b5a9b66c773102c18f3ced94aa603afb22fe00a505f499af2c4"
     },
     "I24": {
       "pass1": {
         "status": "accepted",
         "document": "NV č. 362/2005 Sb.",
-        "locator": "ČKAIT, Pozemní stavby, str. 37, I24; § 3 odst. 2 a 4",
+        "locator": "ČKAIT, Pozemní stavby, str. 37, I24; § 3 odst. 2 a 3",
         "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
         "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
         "checked": "2026-12-11",
-        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Osobní ochranné prostředky se používají za podmínek § 3 odst. 4, například pokud kolektivní ochranu nelze použít. Text předpisu: https://e-sbirka.gov.cz/sb/2005/362"
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Osobní ochranné prostředky se používají za podmínek § 3 odst. 3, například pokud kolektivní ochranu nelze použít. Text předpisu: https://e-sbirka.gov.cz/sb/2005/362"
       },
       "pass2": {
         "status": "accepted",
         "document": "NV č. 362/2005 Sb.",
-        "locator": "§ 3 odst. 2 a 4",
+        "locator": "§ 3 odst. 2 a 3",
         "source": "https://www.zakonyprolidi.cz/cs/2005-362",
         "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
         "checked": "2026-12-11",
-        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Osobní ochranné prostředky se používají za podmínek § 3 odst. 4, například pokud kolektivní ochranu nelze použít."
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Osobní ochranné prostředky se používají za podmínek § 3 odst. 3, například pokud kolektivní ochranu nelze použít."
       },
-      "contentSha256": "87b3612b80a7d6dd14c89cb844bd8583f4b9e5ff37707ebb18a00935dec94082"
+      "contentSha256": "c6980e5135113a0d564a756363906996f5632efcf7893ca9d8e8a6f34237f309"
     },
     "I25": {
       "pass1": {
@@ -7992,7 +7992,7 @@
         "checked": "2026-12-11",
         "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Rozsah a způsob zajištění vychází z dokumentace nebo technologického postupu a má chránit stabilitu sousedních staveb."
       },
-      "contentSha256": "858499addcb103f5637d9a1530dc8f862104ecc9946b93b3f4f1ae226475166e"
+      "contentSha256": "11c85e2526e2cbc72aa8a27d0bed118fb024dc6cbb1686fc95162cb2cb85fb34"
     },
     "I26": {
       "pass1": {
@@ -8013,7 +8013,7 @@
         "checked": "2026-12-11",
         "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Nepřítomnost zatížení je nezbytná podmínka; sama nenahrazuje dokumentaci a další bezpečnostní požadavky."
       },
-      "contentSha256": "7bae9dec0f85a672d2020cf2e0d7a68bb7fce80c27dd45aa53fe66596a54f208"
+      "contentSha256": "3560c01f7d33ea64f0cca7ef8d7ed7c069b9b72afae8d0d5a7f74061dd4c4707"
     },
     "I27": {
       "pass1": null,
@@ -10216,7 +10216,7 @@
         "checked": "2026-12-11",
         "findings": "Ověřeny rozhodné hranice, jejich rozsah, ochrana proti pádu, bednění a bourací práce."
       },
-      "contentSha256": "24b4400d263064051aafe81fdcfee55e5d0636edb827a56abef81d18c02d9570"
+      "contentSha256": "522f05f6949a20c7df133ca5666b6d1656ac3bd500028a602a4bdaed1e1a15a3"
     },
     "I3": {
       "pass1": null,
