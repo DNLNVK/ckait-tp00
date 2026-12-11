@@ -25,7 +25,7 @@ let profile=loadProfile();const save=()=>safeWrite('tp00-profile',JSON.stringify
 function validBank(d){return Array.isArray(d)&&d.length>0&&d.every(c=>record(c)&&safeId(c.id)&&typeof c.q==='string'&&c.q.trim()&&typeof c.a==='string'&&c.a.trim()&&typeof c.topic==='string'&&c.topic===c.id.match(/^[A-Z]+/)[0]&&(c.src===undefined||typeof c.src==='string'))&&new Set(d.map(c=>c.id)).size===d.length}
 function validReview(r,b){return record(r)&&b.every(c=>{let v=r[c.id];return record(v)&&Array.isArray(v.options)&&(v.kind==='reference'?v.options.length===0&&typeof v.reason==='string'&&!!v.reason.trim():v.options.length>=2&&v.options.every(x=>typeof x==='string'&&x.trim())&&new Set(v.options.map(x=>x.trim().toLowerCase())).size===v.options.length&&(v.q===undefined||typeof v.q==='string'))})}
 function validOfficial(b,r){
- if(!validBank(b)||b.length!==585||!validReview(r,b)||Object.keys(r).length!==b.length)return false;
+ if(!validBank(b)||!validReview(r,b)||Object.keys(r).length!==b.length)return false;
  const covered=new Set(lectureData.flatMap(chapter=>chapter.blocks.flatMap(block=>block.ids)));
  const assessed=new Set(lectureData.flatMap(chapter=>chapter.exam.map(item=>item.id)));
  return covered.size===b.length&&b.every(card=>covered.has(card.id)&&(r[card.id].kind!=='reference'||!assessed.has(card.id)));
