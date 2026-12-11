@@ -12272,18 +12272,20 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 8,
     "topic": "N",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákony 62/1988 Sb., 44/1988 Sb. a 61/1988 Sb.; báňské prováděcí předpisy. Výklad vychází ze zkušebního podkladu; zvláštní podmínky ověř v aktuálním předpisu.",
+    "source": "ČKAIT, vydání V1 ze 4. 12. 2026, str. 49 (Pozemní stavby); zákon č. 61/1988 Sb. a vyhlášky ČBÚ č. 15/1995 Sb. a č. 55/1996 Sb. Právní stav ověřen k 11. 12. 2026.",
     "blocks": [
       {
         "title": "Odborné oprávnění, průzkum a bezpečnost podzemního díla",
-        "intro": "Některé stavební činnosti podléhají báňským předpisům. Samotné stavební oprávnění nemusí dostačovat.",
+        "intro": "U prací v podzemí si nejprve ujasni, jak zákon řadí samotnou činnost, kdo ji může vykonat a jaká dokumentace musí být připravená předem a doplňovaná při provádění.",
         "paragraphs": [
-          "Činnost prováděná hornickým způsobem je taxativně vymezena zákonem č. 61/1988 Sb. Podklad uvádí např. vrty hlubší než 30 m, vymezené podzemní práce a ražení tunelů. Příslušné oprávnění organizace a kvalifikace osob se ověřují u báňské správy; otázka N12 používá pojem osvědčení, v praxi je třeba rozlišit oprávnění organizace a osvědčení fyzické osoby.",
-          "Podzemní objekty zahrnují podle podkladu např. tunely metra, jiné tunely a štoly delší než 50 m a kanalizační stoky o průřezu nad 2 m² a délce nad 50 m. Podzemním dílem mohou být i vymezené protlaky či vrty s pobytem osob a ražené kolektory. Pro stavby určené k výrobě, zpracování a skladování výbušnin stanoví podmínky prováděcí vyhlášky ČBÚ.",
-          "Projekt vychází z geologického a inženýrskogeologického průzkumu včetně rizikové analýzy vlivu na okolí. Dokumentace geologických poměrů se průběžně doplňuje, protože skutečné podmínky se mohou lišit od předpokladů. Konkrétní rizikové práce vyžadují odborný postup a odpovídající oprávnění."
+          "Zákon vyjmenovává činnosti prováděné hornickým způsobem v § 3. Patří sem například ražení štol a tunelů. U vrtů podle písm. f) rozhoduje délka přes 30 m a vymezený účel; hloubka a délka nejsou u šikmého vrtu totéž.",
+          "Oprávnění pro daný druh činnosti musí mít organizace. Osobní osvědčení odborné způsobilosti může doložit kvalifikaci pracovníka, ale oprávnění organizace nenahrazuje. Další krok je ověřit povolení pro konkrétní práce, popřípadě možnost ohlášení podle příslušných předpisů.",
+          "Podzemní objekt podle § 37 zákona a podzemní dílo podle vyhlášky č. 55/1996 Sb. jsou odlišné pojmy. U ražené kanalizační stoky podle § 37 se posuzuje světlý průřez nad 2 m² a délka nad 50 m i případná výluka. U velkoprůměrového vrtu nebo protlaku je pro zařazení mezi podzemní díla podle vyhlášky rozhodující možnost pobytu osob.",
+          "Před zahájením prací na projektu se zpracuje a vyhodnotí geologický a inženýrskogeologický průzkum. Na výsledky navazuje riziková analýza v projektu, která zahrnuje bezpečnost prací i objekty v dosahu možného ovlivnění. Při provádění se geologická a inženýrskogeologická dokumentace doplňuje podle zastižených poměrů a zahrnuje i okolí díla.",
+          "Otázka k objektům s výbušninami míří na působnost Českého báňského úřadu. § 22 odst. 6 zákona požaduje, aby projektová dokumentace řešila zajištění objektů, a svěřuje úřadu vydání prováděcích požadavků pro sklady."
         ],
-        "example": "Při přípravě raženého kolektoru pod zastavěným územím se neřeší jen jeho vnitřní rozměry. Odborný průzkum a riziková analýza musí zohlednit okolní stavby a možné ovlivnění. Při zjištění jiných poměrů se aktualizuje dokumentace a odborný postup.",
-        "key": "Podzemní dílo: právní zařazení, odborné oprávnění, průzkum, riziková analýza a průběžná dokumentace.",
+        "example": "U raženého kolektoru pod zastavěnou ulicí musí riziková analýza zohlednit objekty v dosahu možného ovlivnění. Pokud ražba narazí na jiné poměry, než uvádí projekt, vyhodnotí se před pokračováním. Podle výsledku může být nutné upravit projekt nebo doplnit průzkum.",
+        "key": "Čtyři samostatné věci: právní zařazení díla a práce, oprávnění organizace, podklady pro projekt a doplňování dokumentace při provádění.",
         "ids": [
           "N11",
           "N12",
@@ -12294,113 +12296,114 @@ const lectureData = [
           "N21"
         ],
         "check": {
-          "q": "Stačí před zahájením podzemního díla pouze rozpočet a situační výkres?",
+          "q": "Zhotovitel má odborně způsobilého zaměstnance s osvědčením, ale nemá vlastní oprávnění pro danou činnost. Stačí jeho zaměstnancovo osvědčení?",
           "a": [
-            "Ne, je třeba geologický a inženýrskogeologický průzkum a rizikové posouzení v příslušném režimu.",
-            "Ano.",
-            "Ano, pokud je dílo krátké."
+            "Ne. Příslušné oprávnění musí mít organizace.",
+            "Ano, pokud zaměstnanec vede všechny směny.",
+            "Ano, pokud má zhotovitel souhlas investora."
           ],
           "correct": 0,
-          "why": "Podklad N20 vyžaduje průzkum a analýzu rizik."
+          "why": "Osobní doklad o způsobilosti nenahrazuje oprávnění organizace podle § 5 odst. 2."
         },
         "sourceNotes": [
-          "N12: zpřesněná formulace nebo vymezení právního režimu; původní znění zůstává v přehledu otázek."
+          "Zákon č. 61/1988 Sb., § 3, § 3a, § 5, § 22 odst. 6 a § 37; vyhláška č. 15/1995 Sb., § 1; vyhláška č. 55/1996 Sb., § 2 odst. 2 písm. a), § 16a a § 17."
         ]
       }
     ],
     "exam": [
       {
         "id": "N11",
-        "q": "Co spadá do činnosti prováděné hornickým způsobem?",
+        "q": "Jak § 3 písm. i) zákona č. 61/1988 Sb. řadí ražení štol a tunelů?",
         "a": [
-          "činnosti taxativně vyjmenované v zákoně o hornické činnosti, výbušninách a o státní báňské správě, například vrty hlubší než 30 m, zajištění stability podzemních prostor, zpřístupňování jeskyní, hloubení důlních jam a studní, ražení štol a tunelů, těžba písku v korytech vodních toků",
-          "výhradně běžné malování interiéru",
-          "každá oprava chodníku bez ohledu na její charakter",
-          "výhradně administrativní evidence pozemků"
+          "Jako činnost prováděnou hornickým způsobem.",
+          "Jako hornickou činnost bez ohledu na účel a další ustanovení.",
+          "Jako činnost prováděnou hornickým způsobem pouze u tunelů metra.",
+          "Jako činnost prováděnou hornickým způsobem jen při délce přes 50 m."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Podzemní dílo: právní zařazení, odborné oprávnění, průzkum, riziková analýza a průběžná dokumentace. Právní opora: § 3 zákona č. 61/1988 Sb.."
+        "why": "Rozhoduje zákonný výčet. U vrtů podle písm. f) je rozhodná délka přes 30 m, nikoli svislá hloubka, a také účel vrtu podle tohoto ustanovení."
       },
       {
         "id": "N12",
-        "q": "Kdo může podle § 5 odst. 2 zákona č. 61/1988 Sb. a vyhlášky č. 15/1995 Sb. vykonávat činnost prováděnou hornickým způsobem?",
+        "q": "Kdo podle § 5 odst. 2 může vykonávat činnost prováděnou hornickým způsobem?",
         "a": [
-          "Organizace (fyzická nebo právnická osoba) s oprávněním od příslušného orgánu státní báňské správy; odbornou způsobilost zabezpečuje podle předpisů.",
-          "Pouze vlastník pozemku bez ohledu na oprávnění.",
-          "Každá osoba s volnou živností.",
-          "Každý, kdo obdržel souhlas objednatele."
+          "Organizace s příslušným oprávněním od orgánu státní báňské správy.",
+          "Organizace, které stačí osobní osvědčení jednoho zaměstnance.",
+          "Každý stavební podnikatel na základě živnostenského oprávnění.",
+          "Každý zhotovitel, kterého k práci písemně pověří stavebník."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Podzemní dílo: právní zařazení, odborné oprávnění, průzkum, riziková analýza a průběžná dokumentace. Právní opora: § 5 odst. 2 a § 3a zákona č. 61/1988 Sb.."
+        "why": "Osvědčení dokládá odbornou způsobilost člověka. Oprávnění získává podnikající fyzická nebo právnická osoba jako organizace. Pro konkrétní práce se řeší samostatně povolení, nebo ohlášení, pokud je přípustné."
       },
       {
         "id": "N13",
-        "q": "Co jsou to podzemní objekty podle zákona o hornické činnosti, výbušninách a o státní báňské správě?",
+        "q": "Jaké dvě rozměrové podmínky musí splnit ražená kanalizační stoka podle § 37 odst. 1 písm. f), pokud se na ni nevztahuje výluka?",
         "a": [
-          "například tunely a štoly metra, tunely a štoly, pokud jejich délka přesahuje 50 m, kanalizační stoky o světlém průřezu větším než 2 m2 , pokud jejich délka přesahuje 50 m",
-          "každý sklep bez ohledu na jeho parametry",
-          "pouze povrchové zpevněné plochy",
-          "výhradně vodovodní přípojky libovolného průřezu"
+          "Světlý průřez větší než 2 m² a délka větší než 50 m.",
+          "Světlý průřez nejméně 2 m² a délka větší než 50 m.",
+          "Světlý průřez větší než 2 m² a délka nejméně 50 m.",
+          "Světlý průřez nejméně 2 m² nebo délka nejméně 50 m."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Podzemní dílo: právní zařazení, odborné oprávnění, průzkum, riziková analýza a průběžná dokumentace. Právní opora: § 37 odst. 1 zákona č. 61/1988 Sb.."
+        "why": "Světlý průřez musí být větší než 2 m² a délka větší než 50 m. § 37 odst. 2 vyjímá mimo jiné silniční, dálniční a železniční tunely s výjimkou tunelů a štol metra."
       },
       {
         "id": "N17",
-        "q": "Podmínky pro projektování a umísťování staveb určených k výrobě, zpracování a skladování výbušnin stanoví…",
+        "q": "Který orgán podle § 22 odst. 6 vydává prováděcí vyhlášku s požadavky na sklady výbušnin?",
         "a": [
-          "prováděcí vyhlášky Českého báňského úřadu k zákonu o hornické činnosti",
-          "výhradně katastrální zákon",
-          "pouze cenový předpis výrobce",
-          "výhradně vnitřní směrnice jednotlivého stavebníka"
+          "Český báňský úřad.",
+          "Obvodní báňský úřad.",
+          "Ministerstvo vnitra.",
+          "Krajský úřad."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Podzemní dílo: právní zařazení, odborné oprávnění, průzkum, riziková analýza a průběžná dokumentace. Právní opora: § 22 odst. 6 zákona č. 61/1988 Sb.."
+        "why": "Klíč ČKAIT odkazuje na prováděcí vyhlášky Českého báňského úřadu. Citovaný odstavec výslovně řeší zajištění objektů a zmocnění k vyhlášce pro sklady."
       },
       {
         "id": "N18",
-        "q": "Za podzemní dílo se podle báňských právních předpisů…",
+        "q": "Kdy může podle vyhlášky č. 55/1996 Sb. velkoprůměrový vrt nebo protlak spadat pod pojem podzemní dílo?",
         "a": [
-          "mimo jiné považuje i velkoprůměrový vrt nebo protlak, pokud se v nich mohou zdržovat osoby. Za podzemní dílo se považuje podzemní stavba i mělce uložená podzemní liniová stavba, zejména ražená kanalizace a kolektor",
-          "považuje výhradně svislá důlní jáma",
-          "považují pouze stavby, které vystupují nad terén",
-          "nepovažují žádné ražené kanalizace ani kolektory"
+          "Pokud se v něm mohou zdržovat osoby.",
+          "Až když je k trvalému pobytu zkolaudován.",
+          "Jen pokud jde zároveň o tunel metra.",
+          "Výhradně když je veden pod veřejnou komunikací."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Podzemní dílo: právní zařazení, odborné oprávnění, průzkum, riziková analýza a průběžná dokumentace. Právní opora: § 2 odst. 2 písm. a) vyhlášky ČBÚ č. 55/1996 Sb.."
+        "why": "Definice podzemního díla ve vyhlášce zahrnuje i některé mělce uložené liniové stavby, například raženou kanalizaci a kolektor. Jde o jinou definici než podzemní objekt podle § 37 zákona."
       },
       {
         "id": "N20",
-        "q": "Podkladem pro vypracování projektu podzemního díla je…",
+        "q": "Co je podkladem pro projekt podzemního díla a co na tento podklad v projektu navazuje?",
         "a": [
-          "geologický a inženýrskogeologický průzkum. Součástí projektu musí být mimo jiné riziková analýza faktorů ovlivňujících bezpečnost provádění díla a objektů v dosahu možného ovlivnění na základě celkového vyhodnocení výsledků geologického a inženýrskogeologického průzkumu",
-          "výhradně rozpočet bez průzkumu",
-          "pouze katastrální mapa bez geologických informací",
-          "výhradně harmonogram bez posouzení rizik"
+          "Vyhodnocený geologický a inženýrskogeologický průzkum; projekt zahrnuje rizikovou analýzu bezpečnosti prací a objektů v dosahu možného ovlivnění.",
+          "Pouze pasport povrchové zástavby; rizikovou analýzu nahradí situace.",
+          "Odhad geologických poměrů; průzkum se vyhodnotí až po dokončení projektu.",
+          "Pouze hydrogeologický posudek; rizika se posoudí až po zahájení prací."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Podzemní dílo: právní zařazení, odborné oprávnění, průzkum, riziková analýza a průběžná dokumentace. Právní opora: § 16a odst. 2 a 3 vyhlášky ČBÚ č. 55/1996 Sb.."
+        "why": "Průzkum se zpracuje a vyhodnotí před zahájením prací na projektu. Jeho celkové vyhodnocení je podkladem pro rizikovou analýzu v projektu, který zpracovává odborně způsobilý báňský projektant."
       },
       {
         "id": "N21",
-        "q": "Vedení podzemního díla je dovoleno…",
+        "q": "Co se podle § 17 vyžaduje při vedení podzemního díla z hlediska geologické dokumentace?",
         "a": [
-          "je-li zpracována a doplňována geologická a inženýrskogeologická dokumentace, která zajišťuje potřebné informace o poměrech, ve kterých má být dílo bezpečně vedeno. Inženýrskogeologická dokumentace obsahuje mimo jiné údaje i o okolí podzemního díla do vzdálenosti jeho možného ovlivnění",
-          "bez geologické dokumentace, pokud je dílo krátké",
-          "výhradně podle odhadu bez doplňování poznatků",
-          "bez posouzení okolí díla v dosahu možného ovlivnění"
+          "Zpracovaná a doplňovaná geologická a inženýrskogeologická dokumentace, která zahrnuje i okolí v dosahu možného ovlivnění.",
+          "Úvodní dokumentace bez doplňování, pokud byla schválena s projektem.",
+          "Dokumentace jen samotného díla; okolí se vždy posuzuje odděleně.",
+          "Jen evidence změn po dokončení díla."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Podzemní dílo: právní zařazení, odborné oprávnění, průzkum, riziková analýza a průběžná dokumentace. Právní opora: § 17 odst. 1 a 3 vyhlášky ČBÚ č. 55/1996 Sb.."
+        "why": "Inženýrskogeologická dokumentace se vede průběžně. Pokud ražba zastihne jiné poměry, musí se vyhodnotit před pokračováním; podle potřeby následuje změna projektu nebo dodatečný průzkum."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "O1",

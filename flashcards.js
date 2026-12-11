@@ -232,22 +232,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "N17": [
-    "Který předpis stanoví podmínky projektování a umisťování staveb určených k výrobě, zpracování a skladování výbušnin?",
-    null
-  ],
-  "N18": [
-    "Co se podle báňských právních předpisů považuje za podzemní dílo?",
-    null
-  ],
-  "N20": [
-    "Co slouží jako podklad pro projekt podzemního díla?",
-    null
-  ],
-  "N21": [
-    "Za jakých podmínek je dovoleno vedení podzemního díla?",
-    null
-  ],
   "O26": [
     "Co se označuje jako stavba pro energetickou bezpečnost?",
     null

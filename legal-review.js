@@ -1936,6 +1936,46 @@ const legalReviewNotes = {
     "exam": "vychází z podkladů o zjištěných a předpokládaných ložiskách a navrhnou řešení, které je z hlediska ochrany a využití nerostného bohatství nejvýhodnější",
     "law": "Vycházet z podkladů o zjištěných a předpokládaných výhradních ložiskách a navrhnout řešení zohledňující ochranu a využití nerostného bohatství i další zákonem chráněné obecné zájmy.",
     "note": "Klíč vyjadřuje princip. § 15 odst. 1 upřesňuje, že jde o výhradní ložiska, a vyžaduje zohlednit i další zákonem chráněné obecné zájmy."
+  },
+  "N11": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 3 písm. f) a i), zákon č. 61/1988 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/1988/61",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/1988-61",
+    "exam": "činnosti taxativně vyjmenované v zákoně o hornické činnosti, výbušninách a o státní báňské správě, například vrty hlubší než 30 m, zajištění stability podzemních prostor, zpřístupňování jeskyní, hloubení důlních jam a studní, ražení štol a tunelů, těžba písku v korytech vodních toků",
+    "law": "Rozhoduje zákonný výčet. U vrtů podle písm. f) je rozhodná délka přes 30 m, nikoli svislá hloubka, a také účel vrtu podle tohoto ustanovení.",
+    "note": "Klíč používá výraz hlubší než 30 m. § 3 písm. f) vymezuje délku a účel vrtu."
+  },
+  "N12": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 3a a § 5 odst. 2 a 3; § 1 vyhlášky č. 15/1995 Sb., zákon č. 61/1988 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/1988/61",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/1995-15#p1",
+    "exam": "fyzická nebo právnická osoba, která získala osvědčení o odborné způsobilosti od příslušného obvodního báňského úřadu",
+    "law": "Organizace s příslušným oprávněním od orgánu státní báňské správy. Osvědčení dokládá odbornou způsobilost člověka. Oprávnění získává podnikající fyzická nebo právnická osoba jako organizace. Pro konkrétní práce se řeší samostatně povolení, nebo ohlášení, pokud je přípustné.",
+    "note": "Klíč uvádí osvědčení o odborné způsobilosti, zatímco ustanovení § 5 odst. 2 výslovně vyžaduje oprávnění organizace."
+  },
+  "N13": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 37 odst. 1 písm. f) a odst. 2, zákon č. 61/1988 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/1988/61",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/1988-61",
+    "exam": "například tunely a štoly metra, tunely a štoly, pokud jejich délka přesahuje 50 m, kanalizační stoky o světlém průřezu větším než 2 m2, pokud jejich délka přesahuje 50 m",
+    "law": "Světlý průřez musí být větší než 2 m² a délka větší než 50 m. § 37 odst. 2 vyjímá mimo jiné silniční, dálniční a železniční tunely s výjimkou tunelů a štol metra.",
+    "note": "Klíč uvádí příklady z odstavce 1. Odstavec 2 obsahuje výluky."
+  },
+  "N17": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 22 odst. 6, zákon č. 61/1988 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/1988/61",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/1988-61",
+    "exam": "prováděcí vyhlášky Českého báňského úřadu k zákonu o hornické činnosti",
+    "law": "Klíč ČKAIT odkazuje na prováděcí vyhlášky Českého báňského úřadu. Citovaný odstavec výslovně řeší zajištění objektů a zmocnění k vyhlášce pro sklady.",
+    "note": "Otázka v kurzu míří na přesné zmocnění v citovaném odstavci; nevyvozuje z něj obecná pravidla pro umisťování všech staveb."
   }
 };
 const legalEdition='2026-11-25';

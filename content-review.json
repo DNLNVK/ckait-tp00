@@ -10641,32 +10641,151 @@
       "contentSha256": "cf1c00d6095918bce4064109d6acbd8d9a79543f6a49b6c9d92ffe4393a0b009"
     },
     "N11": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 61/1988 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 49, N11; § 3 písm. f) a i)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1988/61"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 61/1988 Sb.",
+        "locator": "§ 3 písm. f) a i)",
+        "source": "https://www.zakonyprolidi.cz/cs/1988-61",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Rozhoduje zákonný výčet. U vrtů podle písm. f) je rozhodná délka přes 30 m, nikoli svislá hloubka, a také účel vrtu podle tohoto ustanovení."
+      },
+      "contentSha256": "272b7ad3eece089aa54da697ec96c4b553a6213caa69cb45a43c33103bc7f498"
     },
     "N12": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 61/1988 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 49, N12; § 3a a § 5 odst. 2 a 3; § 1 vyhlášky č. 15/1995 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1988/61"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 61/1988 Sb.",
+        "locator": "§ 3a a § 5 odst. 2 a 3; § 1 vyhlášky č. 15/1995 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1988-61",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Osvědčení dokládá odbornou způsobilost člověka. Oprávnění získává podnikající fyzická nebo právnická osoba jako organizace. Pro konkrétní práce se řeší samostatně povolení, nebo ohlášení, pokud je přípustné."
+      },
+      "contentSha256": "72e4119e591499f265363e7085d670661e286620a4875832d9e22d8d10868f85"
     },
     "N13": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 61/1988 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 49, N13; § 37 odst. 1 písm. f) a odst. 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1988/61"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 61/1988 Sb.",
+        "locator": "§ 37 odst. 1 písm. f) a odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/1988-61",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Světlý průřez musí být větší než 2 m² a délka větší než 50 m. § 37 odst. 2 vyjímá mimo jiné silniční, dálniční a železniční tunely s výjimkou tunelů a štol metra."
+      },
+      "contentSha256": "20820e9976f33bf91c501750cdc224b641e44fbe5ac904d0e506709074f0ade4"
     },
     "N17": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 61/1988 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 49, N17; § 22 odst. 6",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1988/61"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 61/1988 Sb.",
+        "locator": "§ 22 odst. 6",
+        "source": "https://www.zakonyprolidi.cz/cs/1988-61",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Klíč ČKAIT odkazuje na prováděcí vyhlášky Českého báňského úřadu. Citovaný odstavec výslovně řeší zajištění objektů a zmocnění k vyhlášce pro sklady."
+      },
+      "contentSha256": "144bb4be8cb8f9cce34a30ff43157e6ba2b663f2dc9d3f9100a01a1f0b0c8bc0"
     },
     "N18": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška ČBÚ č. 55/1996 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 49, N18; § 2 odst. 2 písm. a)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1996/55"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška ČBÚ č. 55/1996 Sb.",
+        "locator": "§ 2 odst. 2 písm. a)",
+        "source": "https://www.zakonyprolidi.cz/cs/1996-55",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Definice podzemního díla ve vyhlášce zahrnuje i některé mělce uložené liniové stavby, například raženou kanalizaci a kolektor. Jde o jinou definici než podzemní objekt podle § 37 zákona."
+      },
+      "contentSha256": "6b11947fe83f4da0a8f63b7a9d35fdf032eed740ec14ff96d726620861e1e5ef"
     },
     "N20": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška ČBÚ č. 55/1996 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 49, N20; § 16a odst. 1 až 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1996/55"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška ČBÚ č. 55/1996 Sb.",
+        "locator": "§ 16a odst. 1 až 3",
+        "source": "https://www.zakonyprolidi.cz/cs/1996-55",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Průzkum se zpracuje a vyhodnotí před zahájením prací na projektu. Jeho celkové vyhodnocení je podkladem pro rizikovou analýzu v projektu, který zpracovává odborně způsobilý báňský projektant."
+      },
+      "contentSha256": "0d548672811c699e7b2a20365ff9c73fc9533db69202958ced9779fb45ab23b9"
     },
     "N21": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška ČBÚ č. 55/1996 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 49, N21; § 17 odst. 1, 3, 5 a 6",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1996/55"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška ČBÚ č. 55/1996 Sb.",
+        "locator": "§ 17 odst. 1, 3, 5 a 6",
+        "source": "https://www.zakonyprolidi.cz/cs/1996-55",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Inženýrskogeologická dokumentace se vede průběžně. Pokud ražba zastihne jiné poměry, musí se vyhodnotit před pokračováním; podle potřeby následuje změna projektu nebo dodatečný průzkum."
+      },
+      "contentSha256": "ee8400a94542336e89b8ee36e2c409fba33acd07319a1718d53cd889a6009122"
     },
     "O1": {
       "pass1": null,
@@ -12168,8 +12287,25 @@
       "contentSha256": "6d8674bc8443ca0537547540519e21dcc35f643fe639b4b1bcfa24433e01ab0d"
     },
     "N2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Podzemní díla a báňská působnost",
+        "locator": "ČKAIT, Pozemní stavby, str. 49, N11, N12, N13, N17, N18, N20 a N21",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno sedm zkušebních klíčů pro Pozemní stavby a výukový blok."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Podzemní díla a báňská působnost",
+        "locator": "§ 3, § 3a, § 5, § 22 odst. 6 a § 37 zákona č. 61/1988 Sb.; § 1 vyhlášky č. 15/1995 Sb.; § 2, § 16a a § 17 vyhlášky č. 55/1996 Sb.",
+        "source": "https://e-sbirka.gov.cz/sb/1988/61",
+        "version": "Právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeno zařazení činností a objektů, rozdíl mezi oprávněním a osobním osvědčením, průzkum, rozsah rizikové analýzy a dokumentování skutečných podmínek."
+      },
+      "contentSha256": "7963796326875c878021221f586e906828ce93599acef3940a418036947fdad5"
     },
     "O1": {
       "pass1": null,

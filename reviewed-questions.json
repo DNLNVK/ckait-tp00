@@ -6127,68 +6127,88 @@
     "src": "§ 15 odst. 1 – horní zákon č. 44/1988 Sb."
   },
   "N11": {
+    "q": "Jak § 3 písm. i) zákona č. 61/1988 Sb. řadí ražení štol a tunelů?",
     "options": [
-      "činnosti taxativně vyjmenované v zákoně o hornické činnosti, výbušninách a o státní báňské správě, například vrty hlubší než 30 m, zajištění stability podzemních prostor, zpřístupňování jeskyní, hloubení důlních jam a studní, ražení štol a tunelů, těžba písku v korytech vodních toků",
-      "výhradně běžné malování interiéru",
-      "každá oprava chodníku bez ohledu na její charakter",
-      "výhradně administrativní evidence pozemků"
-    ],
-    "kind": "curated"
-  },
-  "N12": {
-    "options": [
-      "Organizace (fyzická nebo právnická osoba) s oprávněním od příslušného orgánu státní báňské správy; odbornou způsobilost zabezpečuje podle předpisů.",
-      "Pouze vlastník pozemku bez ohledu na oprávnění.",
-      "Každá osoba s volnou živností.",
-      "Každý, kdo obdržel souhlas objednatele."
+      "Jako činnost prováděnou hornickým způsobem.",
+      "Jako hornickou činnost bez ohledu na účel a další ustanovení.",
+      "Jako činnost prováděnou hornickým způsobem pouze u tunelů metra.",
+      "Jako činnost prováděnou hornickým způsobem jen při délce přes 50 m."
     ],
     "kind": "curated",
-    "q": "Kdo může podle § 5 odst. 2 zákona č. 61/1988 Sb. a vyhlášky č. 15/1995 Sb. vykonávat činnost prováděnou hornickým způsobem?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 3 písm. f) a i) – zákon č. 61/1988 Sb."
+  },
+  "N12": {
+    "q": "Kdo podle § 5 odst. 2 může vykonávat činnost prováděnou hornickým způsobem?",
+    "options": [
+      "Organizace s příslušným oprávněním od orgánu státní báňské správy.",
+      "Organizace, které stačí osobní osvědčení jednoho zaměstnance.",
+      "Každý stavební podnikatel na základě živnostenského oprávnění.",
+      "Každý zhotovitel, kterého k práci písemně pověří stavebník."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 3a a § 5 odst. 2 a 3; § 1 vyhlášky č. 15/1995 Sb. – zákon č. 61/1988 Sb."
   },
   "N13": {
+    "q": "Jaké dvě rozměrové podmínky musí splnit ražená kanalizační stoka podle § 37 odst. 1 písm. f), pokud se na ni nevztahuje výluka?",
     "options": [
-      "například tunely a štoly metra, tunely a štoly, pokud jejich délka přesahuje 50 m, kanalizační stoky o světlém průřezu větším než 2 m2 , pokud jejich délka přesahuje 50 m",
-      "každý sklep bez ohledu na jeho parametry",
-      "pouze povrchové zpevněné plochy",
-      "výhradně vodovodní přípojky libovolného průřezu"
+      "Světlý průřez větší než 2 m² a délka větší než 50 m.",
+      "Světlý průřez nejméně 2 m² a délka větší než 50 m.",
+      "Světlý průřez větší než 2 m² a délka nejméně 50 m.",
+      "Světlý průřez nejméně 2 m² nebo délka nejméně 50 m."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 37 odst. 1 písm. f) a odst. 2 – zákon č. 61/1988 Sb."
   },
   "N17": {
+    "q": "Který orgán podle § 22 odst. 6 vydává prováděcí vyhlášku s požadavky na sklady výbušnin?",
     "options": [
-      "prováděcí vyhlášky Českého báňského úřadu k zákonu o hornické činnosti",
-      "výhradně katastrální zákon",
-      "pouze cenový předpis výrobce",
-      "výhradně vnitřní směrnice jednotlivého stavebníka"
+      "Český báňský úřad.",
+      "Obvodní báňský úřad.",
+      "Ministerstvo vnitra.",
+      "Krajský úřad."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 22 odst. 6 – zákon č. 61/1988 Sb."
   },
   "N18": {
+    "q": "Kdy může podle vyhlášky č. 55/1996 Sb. velkoprůměrový vrt nebo protlak spadat pod pojem podzemní dílo?",
     "options": [
-      "mimo jiné považuje i velkoprůměrový vrt nebo protlak, pokud se v nich mohou zdržovat osoby. Za podzemní dílo se považuje podzemní stavba i mělce uložená podzemní liniová stavba, zejména ražená kanalizace a kolektor",
-      "považuje výhradně svislá důlní jáma",
-      "považují pouze stavby, které vystupují nad terén",
-      "nepovažují žádné ražené kanalizace ani kolektory"
+      "Pokud se v něm mohou zdržovat osoby.",
+      "Až když je k trvalému pobytu zkolaudován.",
+      "Jen pokud jde zároveň o tunel metra.",
+      "Výhradně když je veden pod veřejnou komunikací."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. a) – vyhláška ČBÚ č. 55/1996 Sb."
   },
   "N20": {
+    "q": "Co je podkladem pro projekt podzemního díla a co na tento podklad v projektu navazuje?",
     "options": [
-      "geologický a inženýrskogeologický průzkum. Součástí projektu musí být mimo jiné riziková analýza faktorů ovlivňujících bezpečnost provádění díla a objektů v dosahu možného ovlivnění na základě celkového vyhodnocení výsledků geologického a inženýrskogeologického průzkumu",
-      "výhradně rozpočet bez průzkumu",
-      "pouze katastrální mapa bez geologických informací",
-      "výhradně harmonogram bez posouzení rizik"
+      "Vyhodnocený geologický a inženýrskogeologický průzkum; projekt zahrnuje rizikovou analýzu bezpečnosti prací a objektů v dosahu možného ovlivnění.",
+      "Pouze pasport povrchové zástavby; rizikovou analýzu nahradí situace.",
+      "Odhad geologických poměrů; průzkum se vyhodnotí až po dokončení projektu.",
+      "Pouze hydrogeologický posudek; rizika se posoudí až po zahájení prací."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 16a odst. 1 až 3 – vyhláška ČBÚ č. 55/1996 Sb."
   },
   "N21": {
+    "q": "Co se podle § 17 vyžaduje při vedení podzemního díla z hlediska geologické dokumentace?",
     "options": [
-      "je-li zpracována a doplňována geologická a inženýrskogeologická dokumentace, která zajišťuje potřebné informace o poměrech, ve kterých má být dílo bezpečně vedeno. Inženýrskogeologická dokumentace obsahuje mimo jiné údaje i o okolí podzemního díla do vzdálenosti jeho možného ovlivnění",
-      "bez geologické dokumentace, pokud je dílo krátké",
-      "výhradně podle odhadu bez doplňování poznatků",
-      "bez posouzení okolí díla v dosahu možného ovlivnění"
+      "Zpracovaná a doplňovaná geologická a inženýrskogeologická dokumentace, která zahrnuje i okolí v dosahu možného ovlivnění.",
+      "Úvodní dokumentace bez doplňování, pokud byla schválena s projektem.",
+      "Dokumentace jen samotného díla; okolí se vždy posuzuje odděleně.",
+      "Jen evidence změn po dokončení díla."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 17 odst. 1, 3, 5 a 6 – vyhláška ČBÚ č. 55/1996 Sb."
   },
   "O1": {
     "options": [
