@@ -1886,6 +1886,56 @@ const legalReviewNotes = {
     "exam": "jen s písemným souhlasem vlastníka (příp. provozovatele)",
     "law": "Pokud žadatel souhlas nezíská, může požádat stavební úřad o povolení podle § 23 odst. 5. Úřad může činnost povolit a stanovit podmínky jejího provedení.",
     "note": "Klíč míří na souhlas podle odstavce 4. Při jeho nezískání lze požádat o povolení stavební úřad podle odstavce 5."
+  },
+  "N2": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 14 odst. 1 a 2, zákon č. 62/1988 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/1988/62",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/1988-62",
+    "exam": "písemnou dohodou s vlastníkem nebo nájemcem pozemku, popř. rozhodnutím příslušného krajského úřadu o omezení vlastnických práv vlastníka nebo nájemce nemovitosti uložením povinnosti strpět provedení geologických prací",
+    "law": "S vlastníkem pozemku. S nájemcem jen tehdy, když vlastníka nelze zjistit. Pokud dohoda nevznikne, omezení práv může uložit krajský úřad jen pro zákonem vymezené účely a ve veřejném zájmu. Omezení musí být nezbytné, na dobu určitou, za náhradu a v souladu se státní surovinovou politikou.",
+    "note": "Klíč stručně uvádí vlastníka či nájemce. Podle § 14 odst. 1 ale nájemce přichází na řadu jen tehdy, když vlastníka nelze zjistit."
+  },
+  "N3": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 16 odst. 2 ve spojení s § 14 odst. 2 a § 15, zákon č. 62/1988 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/1988/62",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/1988-62",
+    "exam": "neprodleně po ukončení prací uvést do předešlého stavu, popř. pozemky po dohodě s vlastníkem rekultivovat",
+    "law": "Neprodleně jej uvést do předešlého stavu, případně ho po dohodě s vlastníkem rekultivovat.",
+    "note": "Povinnost podle § 16 odst. 2 se výslovně týká činností podle § 14 odst. 2 a § 15. Otázka v kurzu tento rozsah uvádí."
+  },
+  "N5": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 3 odst. 3 a § 4 až 7, horní zákon č. 44/1988 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/1988/44",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/1988-44",
+    "exam": "výhradní ložiska, ložiska strategického významu, ložiska nevyhrazených nerostů",
+    "law": "§ 6a označuje ložisko kritických nerostů mimořádného významu, které stanoví vláda nařízením. Strategický význam je zvláštní status, který se může s výhradním režimem překrývat.",
+    "note": "Výčet v klíči odpovídá názvům v zákoně, ale nejde o tři nutně vzájemně se vylučující režimy."
+  },
+  "N6": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 5 a § 7; čl. II bod 1 zákona č. 541/1991 Sb., horní zákon č. 44/1988 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/1988/44",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/1988-44",
+    "exam": "vlastníku pozemku, jehož je ložisko součástí",
+    "law": "Nerostné bohatství podle § 5 patří státu. U některých historicky uznaných ložisek nevyhrazených nerostů zůstal výhradní režim zachován podle přechodného ustanovení zákona č. 541/1991 Sb.",
+    "note": "Klíč uvádí obecné pravidlo z § 7; přechodné ustanovení zachovalo některým ložiskům výhradní režim."
+  },
+  "N7": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 15 odst. 1, horní zákon č. 44/1988 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/1988/44",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/1988-44",
+    "exam": "vychází z podkladů o zjištěných a předpokládaných ložiskách a navrhnou řešení, které je z hlediska ochrany a využití nerostného bohatství nejvýhodnější",
+    "law": "Vycházet z podkladů o zjištěných a předpokládaných výhradních ložiskách a navrhnout řešení zohledňující ochranu a využití nerostného bohatství i další zákonem chráněné obecné zájmy.",
+    "note": "Klíč vyjadřuje princip. § 15 odst. 1 upřesňuje, že jde o výhradní ložiska, a vyžaduje zohlednit i další zákonem chráněné obecné zájmy."
   }
 };
 const legalEdition='2026-11-25';

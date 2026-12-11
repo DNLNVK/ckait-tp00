@@ -12162,18 +12162,19 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 8,
     "topic": "N",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákony 62/1988 Sb., 44/1988 Sb. a 61/1988 Sb.; báňské prováděcí předpisy. Výklad vychází ze zkušebního podkladu; zvláštní podmínky ověř v aktuálním předpisu.",
+    "source": "ČKAIT, vydání V1 ze 4. 12. 2026, str. 48–49 (Pozemní stavby); zákony č. 62/1988 Sb., č. 44/1988 Sb. a č. 541/1991 Sb. Právní stav ověřen k 11. 12. 2026.",
     "blocks": [
       {
         "title": "Průzkum pozemku a nerostné bohatství",
-        "intro": "Geologické práce poskytují informace o podloží, ale mohou vyžadovat právní vstup na cizí pozemek.",
+        "intro": "Před průzkumem si ujasni, jak získáš přístup na pozemek a kdo po práci obnoví jeho stav. Při územním plánování navíc ověř, zda návrh nezasáhne do ochrany výhradního ložiska.",
         "paragraphs": [
-          "Při geologických pracích se zásahem do cizího pozemku vzniká oprávnění podle podkladu písemnou dohodou s vlastníkem či nájemcem nebo příslušným rozhodnutím krajského úřadu o omezení práv. Po skončení se pozemek neprodleně uvede do předešlého stavu, případně po dohodě rekultivuje.",
-          "Horní zákon podle podkladu rozlišuje výhradní ložiska, ložiska strategického významu a ložiska nevyhrazených nerostů. Ložisko nevyhrazených nerostů je součástí pozemku; režim nerostného bohatství a strategického významu má zvláštní pravidla.",
-          "Při územním plánování se vychází z podkladů o známých a předpokládaných ložiskách a hledá se řešení zohledňující ochranu a využití nerostného bohatství. Samotná absence těžby dnes neznamená absenci chráněných zájmů."
+          "Před geologickými pracemi se zásahem do cizího pozemku se podle § 14 odst. 1 uzavírá písemná dohoda s vlastníkem. S nájemcem ji lze uzavřít, pokud vlastníka nelze zjistit. Když dohoda nevznikne, může krajský úřad uložit povinnost strpět práce jen pro zákonem vymezené účely, ve veřejném zájmu, v nezbytném rozsahu, na dobu určitou, za náhradu a v souladu se státní surovinovou politikou.",
+          "Po činnostech podle § 14 odst. 2 nebo § 15 zákona o geologických pracích je organizace povinna bez odkladu obnovit předešlý stav, nebo pozemek po dohodě s vlastníkem rekultivovat. U průzkumu dohodou je praktické předem sjednat i rozsah obnovy pozemku.",
+          "U výhradních ložisek je klíčem režim státního nerostného bohatství. Ložisko nevyhrazeného nerostu je podle obecného pravidla součástí pozemku; některá historicky uznaná ložiska si však zachovala výhradní režim. Ložisko strategického významu stanoví vláda nařízením; jde o zvláštní status ložiska kritických nerostů mimořádného významu.",
+          "Projektanti územně plánovací dokumentace pracují s podklady o zjištěných a předpokládaných výhradních ložiskách, které poskytuje Ministerstvo životního prostředí zejména prostřednictvím územně analytických podkladů. Návrh má hledat nejvýhodnější řešení z hlediska ochrany a využití nerostného bohatství i ostatních zákonem chráněných obecných zájmů."
         ],
-        "example": "Projektant připravuje využití plochy, v jejímž okolí jsou geologicky evidována ložiska. Ověří se příslušné podklady ještě před rozhodnutím o prostorovém řešení.",
-        "key": "Geologický zásah do cizího pozemku vyžaduje právní titul; územní plánování respektuje ložiskové poměry.",
+        "example": "Pro průzkumnou sondu k plánované přístavbě potřebuješ využít pronajatý sousední pozemek. Je-li vlastník zjistitelný, organizace domlouvá písemný vstup s ním. V dohodě lze rovnou popsat polohu sondy, přístup techniky a obnovu dotčené plochy.",
+        "key": "Před zásahem: písemná dohoda primárně s vlastníkem. Po pracích: ověř rozsah povinnosti obnovit pozemek. Při územním plánování: pracuj i s předpokládanými výhradními ložisky.",
         "ids": [
           "N2",
           "N3",
@@ -12182,85 +12183,88 @@ const lectureData = [
           "N7"
         ],
         "check": {
-          "q": "Náleží ložisko nevyhrazených nerostů automaticky státu?",
+          "q": "Nájemce dovolil geologickou sondu na pozemku, jehož vlastníka lze zjistit. Stačí jeho písemná dohoda podle § 14 odst. 1?",
           "a": [
-            "Ne, je součástí pozemku a náleží vlastníkovi.",
-            "Ano, všechna ložiska vlastní stát.",
-            "Ano, pokud je zatím nevyužité."
+            "Ne. Písemná dohoda se v tomto případě uzavírá s vlastníkem.",
+            "Ano, organizace si může vybrat, s kým dohodu uzavře.",
+            "Ano, pokud je vstup oznámen obci."
           ],
           "correct": 0,
-          "why": "Horní zákon rozlišuje vyhrazené a nevyhrazené nerosty."
+          "why": "Zákon připouští dohodu s nájemcem, pokud vlastníka nelze zjistit."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 62/1988 Sb., § 14–16; zákon č. 44/1988 Sb., § 3 odst. 3, § 4–7 a § 15 odst. 1; zákon č. 541/1991 Sb., čl. II bod 1."
+        ]
       }
     ],
     "exam": [
       {
         "id": "N2",
-        "q": "Právo vstupu na cizí pozemky za účelem provádění geologických prací se zásahem do tohoto pozemku vzniká…",
+        "q": "S kým se před zásahem do cizího pozemku uzavírá písemná dohoda o geologických pracích?",
         "a": [
-          "písemnou dohodou s vlastníkem nebo nájemcem pozemku, popř. rozhodnutím příslušného krajského úřadu o omezení vlastnických práv vlastníka nebo nájemce nemovitosti uložením povinnosti strpět provedení geologických prací",
-          "pouze ústním oznámením bez dohody nebo rozhodnutí",
-          "automaticky samotným zakoupením geologického nářadí",
-          "výhradně na základě rozhodnutí stavebního podnikatele"
+          "S vlastníkem pozemku. S nájemcem jen tehdy, když vlastníka nelze zjistit.",
+          "S nájemcem podle volby organizace, i když je vlastník známý.",
+          "Vždy s obcí, na jejímž území pozemek leží.",
+          "S krajským úřadem jako smluvní stranou namísto vlastníka."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Geologický zásah do cizího pozemku vyžaduje právní titul; územní plánování respektuje ložiskové poměry. Právní opora: § 14 odst. 1 a 2 zákona o geologických pracích."
+        "why": "Pokud dohoda nevznikne, omezení práv může uložit krajský úřad jen pro zákonem vymezené účely a ve veřejném zájmu. Omezení musí být nezbytné, na dobu určitou, za náhradu a v souladu se státní surovinovou politikou."
       },
       {
         "id": "N3",
-        "q": "Pozemky dotčené provedením geologických prací spojených se zásahem do pozemku, popřípadě s vyznačením a uchováváním výzkumných a průzkumných děl, je organizace po ukončení prací povinna…",
+        "q": "Co musí organizace udělat s dotčeným pozemkem po skončení činností podle § 14 odst. 2 nebo § 15 zákona o geologických pracích?",
         "a": [
-          "neprodleně po ukončení prací uvést do předešlého stavu, popř. pozemky po dohodě s vlastníkem rekultivovat",
-          "ponechat bez jakékoli obnovy",
-          "uvést do předešlého stavu až na žádost po deseti letech",
-          "převést pozemky do svého vlastnictví"
+          "Neprodleně jej uvést do předešlého stavu, případně ho po dohodě s vlastníkem rekultivovat.",
+          "Obnovit jej až po písemné výzvě krajského úřadu.",
+          "Provést rekultivaci podle vlastní volby bez dohody s vlastníkem.",
+          "Předat vlastníkovi výslednou zprávu; tím povinnost obnovy zaniká."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Geologický zásah do cizího pozemku vyžaduje právní titul; územní plánování respektuje ložiskové poměry. Právní opora: § 16 odst. 2 zákona o geologických pracích."
+        "why": "§ 16 odst. 2 odkazuje na práce po rozhodnutí podle § 14 odst. 2 a na ochranu významných děl podle § 15. Podmínky obnovy u prací na základě dohody je praktické řešit přímo v dohodě."
       },
       {
         "id": "N5",
-        "q": "Jaké je členění ložisek nerostů podle horního zákona?",
+        "q": "Které pojmy pro ložiska používá horní zákon v § 6, 6a a 7?",
         "a": [
-          "výhradní ložiska, ložiska strategického významu, ložiska nevyhrazených nerostů",
-          "pouze povrchová a podzemní ložiska",
-          "pouze ložiska státní a obecní",
-          "pouze ložiska stavebních materiálů bez dalšího členění"
+          "Výhradní ložisko, ložisko strategického významu a ložisko nevyhrazeného nerostu.",
+          "Výhradní ložisko, dobývací prostor a chráněné ložiskové území.",
+          "Výhradní ložisko, průzkumné území a těžební infrastruktura.",
+          "Pouze povrchové, hlubinné a příležitostné ložisko."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Geologický zásah do cizího pozemku vyžaduje právní titul; územní plánování respektuje ložiskové poměry. Právní opora: § 4, § 6, § 6a a § 7 horního zákona."
+        "why": "§ 6a označuje ložisko kritických nerostů mimořádného významu, které stanoví vláda nařízením. Strategický význam je zvláštní status, který se může s výhradním režimem překrývat."
       },
       {
         "id": "N6",
-        "q": "Komu náleží ložisko nevyhrazených nerostů?",
+        "q": "Komu podle obecného pravidla § 7 horního zákona náleží ložisko nevyhrazeného nerostu?",
         "a": [
-          "vlastníku pozemku, jehož je ložisko součástí",
-          "vždy státu bez ohledu na druh ložiska",
-          "vždy obci",
-          "první osobě, která ložisko objeví"
+          "Vlastníkovi pozemku, jehož je ložisko součástí.",
+          "Státu, stejně jako nerostné bohatství podle § 5.",
+          "Provozovateli těžby už od oznámení záměru.",
+          "Obci, v jejímž katastru bylo ložisko zjištěno."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Geologický zásah do cizího pozemku vyžaduje právní titul; územní plánování respektuje ložiskové poměry. Právní opora: § 7 horního zákona."
+        "why": "Nerostné bohatství podle § 5 patří státu. U některých historicky uznaných ložisek nevyhrazených nerostů zůstal výhradní režim zachován podle přechodného ustanovení zákona č. 541/1991 Sb."
       },
       {
         "id": "N7",
-        "q": "Jak projektanti územně plánovací dokumentace zabezpečí ochranu nerostného bohatství při územně plánovací činnosti podle zákona č. 44/1988 Sb., o ochraně a využití nerostného bohatství (horní zákon)?",
+        "q": "Jak mají projektanti územně plánovací dokumentace podle § 15 odst. 1 chránit nerostné bohatství?",
         "a": [
-          "vychází z podkladů o zjištěných a předpokládaných ložiskách a navrhnou řešení, které je z hlediska ochrany a využití nerostného bohatství nejvýhodnější",
-          "zcela pominou údaje o ložiskách",
-          "posoudí výhradně dopravní dostupnost",
-          "navrhnou zastavění všech ložisek bez posouzení ochrany nerostného bohatství"
+          "Vycházet z podkladů o zjištěných a předpokládaných výhradních ložiskách a navrhnout řešení zohledňující ochranu a využití nerostného bohatství i další zákonem chráněné obecné zájmy.",
+          "Pracovat jen s místy, na kterých už probíhá těžba.",
+          "Posuzovat jen předpokládaná ložiska nevyhrazených nerostů.",
+          "Rozhodnout výhradně podle toho, jaký způsob využití pozemku požaduje jeho vlastník."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Geologický zásah do cizího pozemku vyžaduje právní titul; územní plánování respektuje ložiskové poměry. Právní opora: § 15 horního zákona."
+        "why": "Podklady poskytuje Ministerstvo životního prostředí zejména prostřednictvím územně analytických podkladů. Posuzují se i předpokládaná výhradní ložiska a hledá se nejvýhodnější řešení s ohledem na všechny uvedené zájmy."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "N2",

@@ -232,14 +232,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "N2": [
-    "Jak vzniká právo vstupu na cizí pozemek pro geologické práce spojené se zásahem do něj?",
-    null
-  ],
-  "N3": [
-    "Co musí organizace po ukončení geologických prací udělat s dotčenými pozemky?",
-    null
-  ],
   "N17": [
     "Který předpis stanoví podmínky projektování a umisťování staveb určených k výrobě, zpracování a skladování výbušnin?",
     null

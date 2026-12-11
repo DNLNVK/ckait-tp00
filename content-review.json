@@ -10536,24 +10536,109 @@
       "contentSha256": "39b88d5abd059e77aeaba1c22158552ef9effef5f00132521dab74f45aed84ce"
     },
     "N2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 62/1988 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 48, N2; § 14 odst. 1 a 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1988/62"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 62/1988 Sb.",
+        "locator": "§ 14 odst. 1 a 2",
+        "source": "https://www.zakonyprolidi.cz/cs/1988-62",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Pokud dohoda nevznikne, omezení práv může uložit krajský úřad jen pro zákonem vymezené účely a ve veřejném zájmu. Omezení musí být nezbytné, na dobu určitou, za náhradu a v souladu se státní surovinovou politikou."
+      },
+      "contentSha256": "cafefefea47caaaa4900de5f98487604509f57ab949d56f769d431ed4ae6d42d"
     },
     "N3": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 62/1988 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 49, N3; § 16 odst. 2 ve spojení s § 14 odst. 2 a § 15",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1988/62"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 62/1988 Sb.",
+        "locator": "§ 16 odst. 2 ve spojení s § 14 odst. 2 a § 15",
+        "source": "https://www.zakonyprolidi.cz/cs/1988-62",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "§ 16 odst. 2 odkazuje na práce po rozhodnutí podle § 14 odst. 2 a na ochranu významných děl podle § 15. Podmínky obnovy u prací na základě dohody je praktické řešit přímo v dohodě."
+      },
+      "contentSha256": "179cf377b43b897643bb760bde63764453e08c6af4c67628b24c128661aefb13"
     },
     "N5": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "horní zákon č. 44/1988 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 49, N5; § 3 odst. 3 a § 4 až 7",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1988/44"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "horní zákon č. 44/1988 Sb.",
+        "locator": "§ 3 odst. 3 a § 4 až 7",
+        "source": "https://www.zakonyprolidi.cz/cs/1988-44",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "§ 6a označuje ložisko kritických nerostů mimořádného významu, které stanoví vláda nařízením. Strategický význam je zvláštní status, který se může s výhradním režimem překrývat."
+      },
+      "contentSha256": "6fa1ad9edccffcef046ae75d30bde50915f2186eb6f36490d87bc437ffbad0d8"
     },
     "N6": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "horní zákon č. 44/1988 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 49, N6; § 5 a § 7; čl. II bod 1 zákona č. 541/1991 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1988/44"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "horní zákon č. 44/1988 Sb.",
+        "locator": "§ 5 a § 7; čl. II bod 1 zákona č. 541/1991 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1988-44",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Nerostné bohatství podle § 5 patří státu. U některých historicky uznaných ložisek nevyhrazených nerostů zůstal výhradní režim zachován podle přechodného ustanovení zákona č. 541/1991 Sb."
+      },
+      "contentSha256": "c0debd5f152b7646ca3276721a38da9ccff53f07b7e7e331b844fcf1ebb2fe6d"
     },
     "N7": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "horní zákon č. 44/1988 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 49, N7; § 15 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1988/44"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "horní zákon č. 44/1988 Sb.",
+        "locator": "§ 15 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/1988-44",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Podklady poskytuje Ministerstvo životního prostředí zejména prostřednictvím územně analytických podkladů. Posuzují se i předpokládaná výhradní ložiska a hledá se nejvýhodnější řešení s ohledem na všechny uvedené zájmy."
+      },
+      "contentSha256": "cf1c00d6095918bce4064109d6acbd8d9a79543f6a49b6c9d92ffe4393a0b009"
     },
     "N11": {
       "pass1": null,
@@ -12062,8 +12147,25 @@
       "contentSha256": "3a884872faa91de47dee242ace26ac6e152f44f4dfac64d5dd7328ce422f4ca1"
     },
     "N1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Geologický průzkum a ochrana nerostů",
+        "locator": "ČKAIT, Pozemní stavby, str. 48–49, N2, N3, N5, N6 a N7",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno pět zkušebních klíčů pro Pozemní stavby a výukový blok."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Geologický průzkum a ochrana nerostů",
+        "locator": "§ 14–16 zákona č. 62/1988 Sb.; § 3–7 a § 15 odst. 1 horního zákona; čl. II bod 1 zákona č. 541/1991 Sb.",
+        "source": "https://e-sbirka.gov.cz/sb/1988/44",
+        "version": "Právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny podmínky dohody a omezení práv, rozsah obnovy pozemku, režimy ložisek a podklady územního plánování. Novela č. 215/2026 Sb. nemění citovaná pravidla."
+      },
+      "contentSha256": "6d8674bc8443ca0537547540519e21dcc35f643fe639b4b1bcfa24433e01ab0d"
     },
     "N2": {
       "pass1": null,

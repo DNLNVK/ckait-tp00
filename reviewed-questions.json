@@ -6067,49 +6067,64 @@
     "src": "§ 23 odst. 4 a 5 – zákon č. 274/2001 Sb."
   },
   "N2": {
+    "q": "S kým se před zásahem do cizího pozemku uzavírá písemná dohoda o geologických pracích?",
     "options": [
-      "písemnou dohodou s vlastníkem nebo nájemcem pozemku, popř. rozhodnutím příslušného krajského úřadu o omezení vlastnických práv vlastníka nebo nájemce nemovitosti uložením povinnosti strpět provedení geologických prací",
-      "pouze ústním oznámením bez dohody nebo rozhodnutí",
-      "automaticky samotným zakoupením geologického nářadí",
-      "výhradně na základě rozhodnutí stavebního podnikatele"
+      "S vlastníkem pozemku. S nájemcem jen tehdy, když vlastníka nelze zjistit.",
+      "S nájemcem podle volby organizace, i když je vlastník známý.",
+      "Vždy s obcí, na jejímž území pozemek leží.",
+      "S krajským úřadem jako smluvní stranou namísto vlastníka."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 14 odst. 1 a 2 – zákon č. 62/1988 Sb."
   },
   "N3": {
+    "q": "Co musí organizace udělat s dotčeným pozemkem po skončení činností podle § 14 odst. 2 nebo § 15 zákona o geologických pracích?",
     "options": [
-      "neprodleně po ukončení prací uvést do předešlého stavu, popř. pozemky po dohodě s vlastníkem rekultivovat",
-      "ponechat bez jakékoli obnovy",
-      "uvést do předešlého stavu až na žádost po deseti letech",
-      "převést pozemky do svého vlastnictví"
+      "Neprodleně jej uvést do předešlého stavu, případně ho po dohodě s vlastníkem rekultivovat.",
+      "Obnovit jej až po písemné výzvě krajského úřadu.",
+      "Provést rekultivaci podle vlastní volby bez dohody s vlastníkem.",
+      "Předat vlastníkovi výslednou zprávu; tím povinnost obnovy zaniká."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 16 odst. 2 ve spojení s § 14 odst. 2 a § 15 – zákon č. 62/1988 Sb."
   },
   "N5": {
+    "q": "Které pojmy pro ložiska používá horní zákon v § 6, 6a a 7?",
     "options": [
-      "výhradní ložiska, ložiska strategického významu, ložiska nevyhrazených nerostů",
-      "pouze povrchová a podzemní ložiska",
-      "pouze ložiska státní a obecní",
-      "pouze ložiska stavebních materiálů bez dalšího členění"
+      "Výhradní ložisko, ložisko strategického významu a ložisko nevyhrazeného nerostu.",
+      "Výhradní ložisko, dobývací prostor a chráněné ložiskové území.",
+      "Výhradní ložisko, průzkumné území a těžební infrastruktura.",
+      "Pouze povrchové, hlubinné a příležitostné ložisko."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 3 odst. 3 a § 4 až 7 – horní zákon č. 44/1988 Sb."
   },
   "N6": {
+    "q": "Komu podle obecného pravidla § 7 horního zákona náleží ložisko nevyhrazeného nerostu?",
     "options": [
-      "vlastníku pozemku, jehož je ložisko součástí",
-      "vždy státu bez ohledu na druh ložiska",
-      "vždy obci",
-      "první osobě, která ložisko objeví"
+      "Vlastníkovi pozemku, jehož je ložisko součástí.",
+      "Státu, stejně jako nerostné bohatství podle § 5.",
+      "Provozovateli těžby už od oznámení záměru.",
+      "Obci, v jejímž katastru bylo ložisko zjištěno."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 5 a § 7; čl. II bod 1 zákona č. 541/1991 Sb. – horní zákon č. 44/1988 Sb."
   },
   "N7": {
+    "q": "Jak mají projektanti územně plánovací dokumentace podle § 15 odst. 1 chránit nerostné bohatství?",
     "options": [
-      "vychází z podkladů o zjištěných a předpokládaných ložiskách a navrhnou řešení, které je z hlediska ochrany a využití nerostného bohatství nejvýhodnější",
-      "zcela pominou údaje o ložiskách",
-      "posoudí výhradně dopravní dostupnost",
-      "navrhnou zastavění všech ložisek bez posouzení ochrany nerostného bohatství"
+      "Vycházet z podkladů o zjištěných a předpokládaných výhradních ložiskách a navrhnout řešení zohledňující ochranu a využití nerostného bohatství i další zákonem chráněné obecné zájmy.",
+      "Pracovat jen s místy, na kterých už probíhá těžba.",
+      "Posuzovat jen předpokládaná ložiska nevyhrazených nerostů.",
+      "Rozhodnout výhradně podle toho, jaký způsob využití pozemku požaduje jeho vlastník."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 15 odst. 1 – horní zákon č. 44/1988 Sb."
   },
   "N11": {
     "options": [
