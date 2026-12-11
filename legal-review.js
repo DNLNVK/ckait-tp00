@@ -1976,6 +1976,26 @@ const legalReviewNotes = {
     "exam": "prováděcí vyhlášky Českého báňského úřadu k zákonu o hornické činnosti",
     "law": "Klíč ČKAIT odkazuje na prováděcí vyhlášky Českého báňského úřadu. Citovaný odstavec výslovně řeší zajištění objektů a zmocnění k vyhlášce pro sklady.",
     "note": "Otázka v kurzu míří na přesné zmocnění v citovaném odstavci; nevyvozuje z něj obecná pravidla pro umisťování všech staveb."
+  },
+  "O1": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 2 odst. 2 písm. a) bod 4, energetický zákon č. 458/2000 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2000/458",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2000-458",
+    "exam": "vzájemně propojený soubor zařízení pro výrobu, přenos, transformaci, ukládání a distribuci elektřiny, včetně vývodových vedení, elektrických přípojek, přímých vedení a souvisejících systémů měřicí, ochranné, řídicí, zabezpečovací, informační a telekomunikační techniky na území České republiky",
+    "law": "Propojená zařízení pro výrobu, přenos, transformaci, ukládání a distribuci elektřiny v ČR, včetně přípojek, přímých vedení a podpůrných technických systémů.",
+    "note": "Klíč ČKAIT zmiňuje vývodová vedení výslovně. Aktuální znění § 2 odst. 2 písm. a) bodu 4 je v tomto výčtu výslovně neuvádí; obě verze zahrnují ukládání elektřiny."
+  },
+  "O3": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 2 odst. 2 písm. a) bod 1, energetický zákon č. 458/2000 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2000/458",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2000-458",
+    "exam": "vzájemně propojený soubor vedení a zařízení o napětí 110 kV (s výjimkou těch, která jsou součástí přenosové soustavy), a vedení a zařízení o napětí v rozsahu 0,4/0,23 kV až 35 kV, provozovaný držitelem licence na distribuci elektřiny na vymezeném území České republiky",
+    "law": "Hladiny 0,4/0,23 kV, 1,5 kV, 3 kV, 6 kV, 10 kV, 22 kV, 25 kV, 35 kV a 110 kV s výjimkou zařízení 110 kV patřících do přenosové soustavy.",
+    "note": "Klíč používá rozsah od 0,4/0,23 kV do 35 kV. Zákon vyjmenovává konkrétní hladiny."
   }
 };
 const legalEdition='2026-11-25';

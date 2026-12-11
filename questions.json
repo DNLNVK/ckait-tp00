@@ -3740,43 +3740,43 @@
   {
     "id": "O1",
     "q": "Co je elektrizační soustava ČR?",
-    "a": "vzájemně propojený soubor zařízení pro výrobu, přenos, transformaci a distribuci elektřiny, a to na území České republiky",
-    "src": "§2 odst. 2, písm. a) bod 4 zákona č. 458/2000 Sb.",
+    "a": "vzájemně propojený soubor zařízení pro výrobu, přenos, transformaci, ukládání a distribuci elektřiny, včetně vývodových vedení, elektrických přípojek, přímých vedení a souvisejících systémů měřicí, ochranné, řídicí, zabezpečovací, informační a telekomunikační techniky na území České republiky",
+    "src": "§ 2 odst. 2, písm. a) bod 4 zákona č. 458/2000 Sb.",
     "topic": "O"
   },
   {
     "id": "O2",
     "q": "Co je přenosová soustava?",
-    "a": "vzájemně propojený soubor vedení a zařízení 400 kV, 220 kV a vybraných vedení a zařízení 110 kV",
-    "src": "§2 odst. 2, písm. a) bod 10 zákona č. 458/2000 Sb.",
+    "a": "vzájemně propojený soubor vedení a zařízení 400 kV, 220 kV a vybraných vedení a zařízení 110 kV, sloužící k zajištění přenosu elektřiny na celém území České republiky a propojení s elektrizačními soustavami sousedních států",
+    "src": "§ 2 odst. 2, písm. a) bod 11 zákona č. 458/2000 Sb.",
     "topic": "O"
   },
   {
     "id": "O3",
     "q": "Co je distribuční soustava v elektroenergetice?",
-    "a": "vzájemně propojený soubor vedení a zařízení o napětí 110 kV (s výjimkou těch, která jsou součástí přenosové soustavy), a vedení a zařízení o napětí v rozsahu 0,4/0,23 kV až 35 kV provozovaný na vymezeném území ČR",
-    "src": "§2 odst. 2, písm. a) bod 1 zákona č. 458/2000 Sb.",
+    "a": "vzájemně propojený soubor vedení a zařízení o napětí 110 kV (s výjimkou těch, která jsou součástí přenosové soustavy), a vedení a zařízení o napětí v rozsahu 0,4/0,23 kV až 35 kV, provozovaný držitelem licence na distribuci elektřiny na vymezeném území České republiky",
+    "src": "§ 2 odst. 2, písm. a) bod 1 zákona č. 458/2000 Sb.",
     "topic": "O"
   },
   {
     "id": "O4",
     "q": "Co je odběrné místo v elektroenergetice?",
-    "a": "místo, které je připojeno k přenosové nebo k distribuční soustavě a kde je instalováno odběrné elektrické zařízení jednoho zákazníka, v němž dochází ke spotřebě elektřiny",
-    "src": "§2 odst. 2, písm. a) bod 6 zákona č. 458/2000 Sb.",
+    "a": "místo připojené k přenosové nebo distribuční soustavě, kde je instalováno odběrné elektrické zařízení jednoho zákazníka, v němž dochází ke spotřebě elektřiny, včetně měřicích transformátorů, a do něhož se uskutečňuje dodávka elektřiny",
+    "src": "§ 2 odst. 2, písm. a) bod 6 zákona č. 458/2000 Sb.",
     "topic": "O"
   },
   {
     "id": "O5",
     "q": "K čemu je určena elektrická přípojka?",
     "a": "k připojení odběrného elektrického zařízení",
-    "src": "§2 odst. 2, písm. a) bod 2 zákona č. 458/2000 Sb.",
+    "src": "§ 2 odst. 2, písm. a) bod 2 zákona č. 458/2000 Sb.",
     "topic": "O"
   },
   {
     "id": "O6",
     "q": "Co je to výrobna elektřiny?",
     "a": "energetické zařízení pro přeměnu různých forem energie na elektřinu",
-    "src": "§2 odst. 2, písm. a) bod 18 zákona č. 458/2000 Sb.",
+    "src": "§ 2 odst. 2, písm. a) bod 18 zákona č. 458/2000 Sb.",
     "topic": "O"
   },
   {
@@ -3795,7 +3795,7 @@
   },
   {
     "id": "O9",
-    "q": "Jaký stav se rozumí pod označením \"souběh\" jednotlivých zařízení?",
+    "q": "Jaký stav se rozumí pod označením „souběh“ jednotlivých zařízení?",
     "a": "když jedno zařízení zasahuje svým ochranným pásmem do ochranného (popř. bezpečnostního) pásma druhého zařízení",
     "src": "§48 odst. 1 zákona č. 458/2000 Sb.",
     "topic": "O"

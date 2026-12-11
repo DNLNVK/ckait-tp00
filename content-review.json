@@ -10788,40 +10788,193 @@
       "contentSha256": "ee8400a94542336e89b8ee36e2c409fba33acd07319a1718d53cd889a6009122"
     },
     "O1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 50, O1; § 2 odst. 2 písm. a) bod 4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 2 odst. 2 písm. a) bod 4",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Zákon zahrnuje i systémy měření, ochrany, řízení, zabezpečení, informací a telekomunikací. Klíč ČKAIT navíc výslovně zmiňuje vývodová vedení, která definice ve znění k datu revize samostatně nevyjmenovává."
+      },
+      "contentSha256": "28bec5402ce557324c527857fb6262e78a103f4927fdaad6e34349389cf3f746"
     },
     "O2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 50, O2; § 2 odst. 2 písm. a) bod 11",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 2 odst. 2 písm. a) bod 11",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Výběr zařízení 110 kV určuje příloha Pravidel provozování přenosové soustavy. Soustava slouží přenosu po ČR a propojení se soustavami sousedních států."
+      },
+      "contentSha256": "da8636a65294fdb4980ea528898a20e1ceeea7a0e1368f9353161ae2abb0e997"
     },
     "O3": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 50, O3; § 2 odst. 2 písm. a) bod 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 2 odst. 2 písm. a) bod 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Na vymezeném území zajišťuje distribuci držitel licence. Zákonná definice zahrnuje i přípojky v jeho vlastnictví a plně integrovaná zařízení pro ukládání elektřiny."
+      },
+      "contentSha256": "5334411807945a67aa826af559202fd9b1551ee509c6284fa82fd41547c5dfb8"
     },
     "O4": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 50, O4; § 2 odst. 2 písm. a) bod 6",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 2 odst. 2 písm. a) bod 6",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Odběrné místo popisuje připojené místo spotřeby jednoho zákazníka. Přípojka je zařízení, kterým se odběrné zařízení připojuje."
+      },
+      "contentSha256": "ba5c23eaa0252058532d044b63d51dc9554f3e4534ad270f2ceb71452e290525"
     },
     "O5": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 50, O5; § 2 odst. 2 písm. a) bod 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 2 odst. 2 písm. a) bod 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Začátek přípojky je odbočení od rozvodných částí elektrické stanice nebo mimo stanici od vedení přenosové či distribuční soustavy."
+      },
+      "contentSha256": "b3eebc5f6b145cc52ff4f433377707e54b1b0727bf7c20e7b8dd2aba77f1c53f"
     },
     "O6": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 50, O6; § 2 odst. 2 písm. a) bod 18",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 2 odst. 2 písm. a) bod 18",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Výrobna elektřinu vyrábí například přeměnou sluneční či mechanické energie. Samotná transformace napětí není výrobou elektřiny."
+      },
+      "contentSha256": "6c2477d4e2aac9132277628ec63835785b8e2d8dc3846b9d3a6fec4e5ba9d442"
     },
     "O7": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 50, O7; § 46 odst. 1, 3 a 5; § 98 odst. 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 46 odst. 1, 3 a 5; § 98 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "U nadzemního vedení se podle § 46 měří od krajního vodiče a u podzemního od krajního kabelu. U starších zařízení se může zachovat pásmo stanovené podle dřívějších předpisů."
+      },
+      "contentSha256": "c6b8a044274fcf8299b15786023d8be5f0a7c09cf6b41334b6506650b74508e3"
     },
     "O8": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 50, O8; § 47 odst. 1 a 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 47 odst. 1 a 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Přeložku zajišťuje provozovatel. Náklady zpravidla nese ten, kdo potřebu vyvolal, nedohodnou-li se jinak; § 47 odst. 2 uvádí i zvláštní případy u nízkého napětí v zastavěném území."
+      },
+      "contentSha256": "024c5d823cb10df9b75e71127b2625da2d4772f4202814c3e4061a0c1e2562ff"
     },
     "O9": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 50, O9; § 48 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 48 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Rozhoduje zásah pásma do pásma. Není nutné, aby se vedení fyzicky křížila nebo vedla rovnoběžně."
+      },
+      "contentSha256": "05286e8c0703ad294729fe1a75040baa6cf5deb38999a99cc2b4fa3563e0cacb"
     },
     "O10": {
       "pass1": null,
@@ -12308,8 +12461,25 @@
       "contentSha256": "7963796326875c878021221f586e906828ce93599acef3940a418036947fdad5"
     },
     "O1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Elektrizační soustava a ochrana vedení",
+        "locator": "ČKAIT, Pozemní stavby, str. 50, O1–O9",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno devět otázek a aktualizována původní znění a odkazy podle oficiálního souboru PS."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Elektrizační soustava a ochrana vedení",
+        "locator": "§ 2 odst. 2 písm. a), § 46–48 a § 98 odst. 2 energetického zákona",
+        "source": "https://e-sbirka.gov.cz/sb/2000/458",
+        "version": "Právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny definice, vyjmenované napěťové hladiny, pravidlo měření pásma, přechodný režim, přeložka a souběh."
+      },
+      "contentSha256": "dbae35b00ed3edb918d48c7f5d81d865d7faba961db199c16e298245bf8b46b3"
     },
     "O2": {
       "pass1": null,

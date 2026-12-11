@@ -12411,15 +12411,15 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "O",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákony 458/2000 Sb., 416/2009 Sb.; upozornění k novému zákonu o kritické infrastruktuře 266/2025 Sb. (https://e-sbirka.gov.cz/sb/2025/266). Výklad vychází ze zkušebního podkladu; před konkrétní aplikací ověř aktuální předpis.",
+    "source": "ČKAIT, vydání V1 ze 4. 12. 2026, str. 50 (Pozemní stavby); zákon č. 458/2000 Sb. Právní stav ověřen k 11. 12. 2026.",
     "blocks": [
       {
         "title": "Výroba, přenos, distribuce a odběr",
         "intro": "Cesta elektřiny od zdroje ke spotřebiči má několik funkčních částí; každá má vlastní zákonné vymezení.",
         "paragraphs": [
-          "Elektrizační soustava ČR zahrnuje vzájemně propojená zařízení pro výrobu, přenos, transformaci a distribuci elektřiny. Výrobna přeměňuje jinou formu energie na elektřinu. Přenosová soustava zahrnuje vedení a zařízení 400 kV, 220 kV a vybraná zařízení 110 kV.",
-          "Distribuční soustava zahrnuje mimo jiné ostatní zařízení 110 kV a vedení od 0,4/0,23 kV do 35 kV ve vymezeném území. Napěťová hladina 110 kV tedy sama nerozhoduje, zda jde o přenos nebo distribuci.",
-          "Elektrická přípojka připojuje odběrné elektrické zařízení; odběrné místo je místo připojení k soustavě, kde je instalováno zařízení jednoho zákazníka a dochází ke spotřebě. Rozhraní, vlastnictví i měření se posuzují podle zákona a konkrétních podmínek připojení."
+          "Elektrizační soustava ČR propojuje výrobu, přenos, transformaci, ukládání a distribuci elektřiny. Patří do ní také přípojky, přímá vedení a technické systémy potřebné k měření, ochraně, řízení, komunikaci a zabezpečení. Výrobna přeměňuje jiné formy energie na elektřinu.",
+          "Přenosová soustava zahrnuje zařízení 400 kV, 220 kV a vybraná zařízení 110 kV uvedená v příloze Pravidel provozování přenosové soustavy. Ostatní zařízení 110 kV a nižší napěťové hladiny vyjmenované v zákoně spadají do distribuční soustavy, pokud jsou součástí sítě držitele licence na distribuci. Samotný údaj 110 kV tedy pro zařazení nestačí.",
+          "Přípojka je zařízení, kterým se připojuje odběrné elektrické zařízení. Odběrné místo je místo připojené k soustavě, kde jeden zákazník elektřinu spotřebovává a kam se elektřina dodává. Zákon do definice zahrnuje i měřicí transformátory."
         ],
         "example": "Nový objekt se připojí k distribuční síti nízkého napětí. Projekt řeší potřebný příkon, přípojku a návaznou instalaci zákazníka. Samotná vnitřní instalace budovy není přenosovou soustavou.",
         "key": "Přenos: 400/220 kV a vybrané 110 kV; distribuce: ostatní 110 kV a nižší uvedené hladiny.",
@@ -12441,155 +12441,160 @@ const lectureData = [
           "correct": 0,
           "why": "Vybraná zařízení 110 kV patří do přenosové soustavy, ostatní do distribuce."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Energetický zákon, § 2 odst. 2 písm. a) body 1, 2, 4, 6, 11 a 18."
+        ]
       },
       {
         "title": "Ochranné pásmo, přeložka a souběh",
         "intro": "Při navrhování stavby se vedle polohy sítí ověřuje také právní rozsah jejich ochrany.",
         "paragraphs": [
-          "Ochranné pásmo elektrizační soustavy slouží ke spolehlivému provozu zařízení a ochraně života, zdraví a majetku. Rozměr závisí na druhu zařízení, napětí a právním režimu; nelze použít jednu vzdálenost pro všechna elektrická vedení.",
-          "Přeložka znamená dílčí změnu trasy vedení nebo přemístění některého prvku přenosové či distribuční soustavy. Změnu provádí příslušný provozovatel podle zákona, nejde o běžnou úpravu soukromé instalace.",
-          "Souběhem je podle podkladu stav, kdy ochranné pásmo jednoho zařízení zasahuje do ochranného nebo bezpečnostního pásma druhého. Koordinace se proto netýká pouze přímého křížení os vedení."
+          "Ochranné pásmo má udržet zařízení v provozu a chránit život, zdraví i majetek. U nadzemního vedení se podle § 46 měří vodorovně, kolmo na vedení od krajního vodiče směrem ven. U podzemního vedení je výchozím bodem krajní kabel. Rozsah závisí na druhu zařízení, napětí a u nadzemních vedení také na provedení vodiče. Na starší pásmo se může vztahovat přechodné ustanovení § 98 odst. 2.",
+          "Přeložka je částečná změna trasy nebo přemístění prvku sítě. Zajišťuje ji provozovatel. Náklady obvykle nese ten, kdo ji vyvolal, pokud není dohodnuto jinak nebo neplatí zvláštní pravidlo pro nízké napětí v zastavěném území.",
+          "Souběh vzniká, pokud ochranné pásmo jednoho zařízení zasáhne do ochranného nebo bezpečnostního pásma druhého. Dvě sítě tedy mohou být v souběhu, i když se jejich osy nekříží."
         ],
-        "example": "Půdorysy dvou sítí se fyzicky nekříží, ale jejich ochranná pásma se překrývají. Projektant musí posoudit souběh a podmínky obou provozovatelů, nikoli jen vzdálenost mezi osami.",
-        "key": "Přeložka = změna trasy či prvku; souběh = překryv ochranných nebo bezpečnostních pásem.",
+        "example": "Při zákresu nového nadzemního vedení o napětí 22 kV s neizolovanými vodiči vychází podle § 46 odst. 3 hranice pásma 7 m vodorovně ven od krajního vodiče na každé straně. Při posuzování starého vedení nejprve ověř, podle jakého předpisu jeho ochranné pásmo vzniklo.",
+        "key": "Měř od krajního vodiče nebo kabelu. Přeložka mění trasu nebo polohu zařízení. Při souběhu se překrývají pásma.",
         "ids": [
           "O7",
           "O8",
           "O9"
         ],
         "check": {
-          "q": "Může nastat souběh, i když se samotná vedení nekříží?",
+          "q": "Odkud se podle § 46 odst. 3 měří pásmo nadzemního vedení?",
           "a": [
-            "Ano, pokud se překrývají jejich pásma.",
-            "Ne, musí se dotýkat vodiče.",
-            "Ne, pokud mají odlišného vlastníka."
+            "Vodorovně kolmo na vedení od krajního vodiče směrem ven.",
+            "Od osy trasy na obě strany.",
+            "Od paty nejbližšího stožáru."
           ],
           "correct": 0,
-          "why": "Rozhoduje vztah pásem."
+          "why": "Hranice pásma se odvozuje od krajních vodičů na každé straně."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Energetický zákon, § 46 odst. 1, 3 a 5, § 47, § 48 odst. 1 a § 98 odst. 2."
+        ]
       }
     ],
     "exam": [
       {
         "id": "O1",
-        "q": "Co je elektrizační soustava ČR?",
+        "q": "Co zahrnuje elektrizační soustava České republiky?",
         "a": [
-          "vzájemně propojený soubor zařízení pro výrobu, přenos, transformaci a distribuci elektřiny, a to na území České republiky",
-          "pouze výrobny elektřiny bez sítí",
-          "výhradně soubor zařízení pro distribuci plynu",
-          "pouze jednotlivá domácí elektrická instalace"
+          "Propojená zařízení pro výrobu, přenos, transformaci, ukládání a distribuci elektřiny v ČR, včetně přípojek, přímých vedení a podpůrných technických systémů.",
+          "Pouze výrobny a přenosová vedení; distribuční zařízení do ní nepatří.",
+          "Pouze sítě přenosu a distribuce; výrobny a ukládání elektřiny jsou mimo definici.",
+          "Pouze zařízení ve vlastnictví jednoho provozovatele distribuční soustavy."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Přenos: 400/220 kV a vybrané 110 kV; distribuce: ostatní 110 kV a nižší uvedené hladiny. Právní opora: §2 odst. 2, písm. a) bod 4 zákona č. 458/2000 Sb.."
+        "why": "Zákon zahrnuje i systémy měření, ochrany, řízení, zabezpečení, informací a telekomunikací. Klíč ČKAIT navíc výslovně zmiňuje vývodová vedení, která definice ve znění k datu revize samostatně nevyjmenovává."
       },
       {
         "id": "O2",
-        "q": "Co je přenosová soustava?",
+        "q": "Které napěťové hladiny zahrnuje přenosová soustava ČR?",
         "a": [
-          "vzájemně propojený soubor vedení a zařízení 400 kV, 220 kV a vybraných vedení a zařízení 110 kV",
-          "výhradně síť nízkého napětí 230 V v budovách",
-          "soubor tepelných rozvodů a předávacích stanic",
-          "výhradně přípojky nízkého napětí zákazníků"
+          "Vedení a zařízení 400 kV, 220 kV a vybraná vedení a zařízení 110 kV.",
+          "Všechna vedení od 110 kV výše bez výběru.",
+          "Jen zařízení 400 kV a 220 kV, bez zařízení 110 kV.",
+          "Vedení 35 kV, 22 kV a všechna vedení 110 kV."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Přenos: 400/220 kV a vybrané 110 kV; distribuce: ostatní 110 kV a nižší uvedené hladiny. Právní opora: §2 odst. 2, písm. a) bod 10 zákona č. 458/2000 Sb.."
+        "why": "Výběr zařízení 110 kV určuje příloha Pravidel provozování přenosové soustavy. Soustava slouží přenosu po ČR a propojení se soustavami sousedních států."
       },
       {
         "id": "O3",
-        "q": "Co je distribuční soustava v elektroenergetice?",
+        "q": "Jaké napěťové hladiny energetický zákon uvádí u distribuční soustavy?",
         "a": [
-          "vzájemně propojený soubor vedení a zařízení o napětí 110 kV (s výjimkou těch, která jsou součástí přenosové soustavy), a vedení a zařízení o napětí v rozsahu 0,4/0,23 kV až 35 kV provozovaný na vymezeném území ČR",
-          "výhradně vedení 400 kV a 220 kV přenosové soustavy",
-          "pouze vnitřní instalace jednoho zákazníka",
-          "výhradně zařízení pro distribuci plynu"
+          "Hladiny 0,4/0,23 kV, 1,5 kV, 3 kV, 6 kV, 10 kV, 22 kV, 25 kV, 35 kV a 110 kV s výjimkou zařízení 110 kV patřících do přenosové soustavy.",
+          "Výhradně hladiny pod 1 kV; vyšší napětí patří vždy do přenosu.",
+          "Všechny hladiny od 0,23 kV do 110 kV bez výjimek.",
+          "Jen 220 kV, 400 kV a vybraná zařízení 110 kV."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Přenos: 400/220 kV a vybrané 110 kV; distribuce: ostatní 110 kV a nižší uvedené hladiny. Právní opora: §2 odst. 2, písm. a) bod 1 zákona č. 458/2000 Sb.."
+        "why": "Na vymezeném území zajišťuje distribuci držitel licence. Zákonná definice zahrnuje i přípojky v jeho vlastnictví a plně integrovaná zařízení pro ukládání elektřiny."
       },
       {
         "id": "O4",
         "q": "Co je odběrné místo v elektroenergetice?",
         "a": [
-          "místo, které je připojeno k přenosové nebo k distribuční soustavě a kde je instalováno odběrné elektrické zařízení jednoho zákazníka, v němž dochází ke spotřebě elektřiny",
-          "každé místo výroby elektřiny bez připojení zákazníka",
-          "výhradně sídlo dodavatele elektřiny",
-          "každý stožár vedení bez odběrného zařízení"
+          "Místo připojené k přenosové nebo distribuční soustavě, kam se dodává elektřina ke spotřebě v odběrném zařízení jednoho zákazníka; zahrnuje i měřicí transformátory.",
+          "Každý bod odbočení v síti včetně odboček bez zákazníka.",
+          "Pouze samotný elektroměr bez vazby na odběrné zařízení.",
+          "Místo, kde výrobna předává elektřinu do sítě, bez odběru zákazníka."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Přenos: 400/220 kV a vybrané 110 kV; distribuce: ostatní 110 kV a nižší uvedené hladiny. Právní opora: §2 odst. 2, písm. a) bod 6 zákona č. 458/2000 Sb.."
+        "why": "Odběrné místo popisuje připojené místo spotřeby jednoho zákazníka. Přípojka je zařízení, kterým se odběrné zařízení připojuje."
       },
       {
         "id": "O5",
-        "q": "K čemu je určena elektrická přípojka?",
+        "q": "K čemu slouží elektrická přípojka?",
         "a": [
-          "k připojení odběrného elektrického zařízení",
-          "výhradně k ukládání elektřiny",
-          "výhradně k výrobě elektřiny",
-          "k připojení odběrného plynového zařízení"
+          "K připojení odběrného elektrického zařízení.",
+          "K převodu elektřiny mezi dvěma státními přenosovými soustavami.",
+          "K měření spotřeby bez propojení odběrného zařízení se sítí.",
+          "Výhradně k transformaci napětí u spotřebiče."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Přenos: 400/220 kV a vybrané 110 kV; distribuce: ostatní 110 kV a nižší uvedené hladiny. Právní opora: §2 odst. 2, písm. a) bod 2 zákona č. 458/2000 Sb.."
+        "why": "Začátek přípojky je odbočení od rozvodných částí elektrické stanice nebo mimo stanici od vedení přenosové či distribuční soustavy."
       },
       {
         "id": "O6",
-        "q": "Co je to výrobna elektřiny?",
+        "q": "Jaký je účel výrobny elektřiny podle energetického zákona?",
         "a": [
-          "energetické zařízení pro přeměnu různých forem energie na elektřinu",
-          "zařízení výhradně pro spotřebu elektřiny",
-          "zařízení výhradně pro přepravu plynu",
-          "každá elektrická přípojka bez výroby energie"
+          "Přeměnit jiné formy energie na elektřinu; výrobna zahrnuje i zařízení nezbytná pro tuto přeměnu.",
+          "Změnit pouze napětí již vyrobené elektřiny.",
+          "Pouze měřit spotřebu v odběrném místě.",
+          "Pouze vést elektřinu k zákazníkovi."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Přenos: 400/220 kV a vybrané 110 kV; distribuce: ostatní 110 kV a nižší uvedené hladiny. Právní opora: §2 odst. 2, písm. a) bod 18 zákona č. 458/2000 Sb.."
+        "why": "Výrobna elektřinu vyrábí například přeměnou sluneční či mechanické energie. Samotná transformace napětí není výrobou elektřiny."
       },
       {
         "id": "O7",
-        "q": "Jaký je účel ochranného pásma elektrizační soustavy?",
+        "q": "Proč má zařízení elektrizační soustavy ochranné pásmo?",
         "a": [
-          "zajištění spolehlivého provozu zařízení elektrizační soustavy a k ochraně života, zdraví a majetku osob",
-          "pouze zvýšení ceny dotčených pozemků",
-          "výhradně vymezení vlastnictví nemovitostí",
-          "pouze stanovení fakturační ceny elektřiny"
+          "Aby se zajistil jeho spolehlivý provoz a ochrana života, zdraví a majetku osob.",
+          "Aby stanovilo hranici vlastnictví pozemku pod vedením.",
+          "Aby určilo jednotnou vzdálenost pro všechny typy vedení.",
+          "Aby určilo místo měření elektřiny zákazníka."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Přeložka = změna trasy či prvku; souběh = překryv ochranných nebo bezpečnostních pásem. Právní opora: §46 odst. 1 zákona č. 458/2000 Sb.."
+        "why": "U nadzemního vedení se podle § 46 měří od krajního vodiče a u podzemního od krajního kabelu. U starších zařízení se může zachovat pásmo stanovené podle dřívějších předpisů."
       },
       {
         "id": "O8",
-        "q": "Co označujeme pojmem přeložka zařízení (přenosové nebo distribuční soustavy) v elektroenergetice?",
+        "q": "Co je přeložka zařízení přenosové nebo distribuční soustavy?",
         "a": [
-          "dílčí změna trasy vedení nebo přemístění některých prvků tohoto zařízení",
-          "pouhá změna dodavatele elektřiny",
-          "pouze změna tarifu zákazníka",
-          "výhradně navýšení sjednané spotřeby bez fyzické změny zařízení"
+          "Dílčí změna trasy vedení nebo přemístění některého prvku soustavy.",
+          "Výměna prvku za stejný na stejném místě bez změny trasy.",
+          "Přechod zákazníka k jinému obchodníkovi s elektřinou.",
+          "Navýšení rezervovaného příkonu bez fyzické změny sítě."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Přeložka = změna trasy či prvku; souběh = překryv ochranných nebo bezpečnostních pásem. Právní opora: §47 odst. 1 zákona č. 458/2000 Sb.."
+        "why": "Přeložku zajišťuje provozovatel. Náklady zpravidla nese ten, kdo potřebu vyvolal, nedohodnou-li se jinak; § 47 odst. 2 uvádí i zvláštní případy u nízkého napětí v zastavěném území."
       },
       {
         "id": "O9",
-        "q": "Co znamená souběh jednotlivých zařízení technické infrastruktury ve smyslu jejich ochranných pásem?",
+        "q": "Kdy jsou dvě zařízení ve smyslu energetického zákona v souběhu?",
         "a": [
-          "když jedno zařízení zasahuje svým ochranným pásmem do ochranného (popř. bezpečnostního) pásma druhého zařízení",
-          "když jsou zařízení vždy v různých ochranných pásmech bez překryvu",
-          "když mají oba provozovatelé stejné sídlo",
-          "když mají zařízení stejnou pořizovací cenu"
+          "Když ochranné pásmo jednoho zasahuje do ochranného nebo bezpečnostního pásma druhého.",
+          "Když jejich osy vedou rovnoběžně bez ohledu na pásma.",
+          "Když jejich osy vedou vždy ve stejné hloubce.",
+          "Když mají téhož provozovatele, i když se pásma nepřekrývají."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Přeložka = změna trasy či prvku; souběh = překryv ochranných nebo bezpečnostních pásem. Právní opora: §48 odst. 1 zákona č. 458/2000 Sb.."
+        "why": "Rozhoduje zásah pásma do pásma. Není nutné, aby se vedení fyzicky křížila nebo vedla rovnoběžně."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "O2",

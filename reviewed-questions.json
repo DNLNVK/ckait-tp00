@@ -6211,86 +6211,112 @@
     "src": "§ 17 odst. 1, 3, 5 a 6 – vyhláška ČBÚ č. 55/1996 Sb."
   },
   "O1": {
+    "q": "Co zahrnuje elektrizační soustava České republiky?",
     "options": [
-      "vzájemně propojený soubor zařízení pro výrobu, přenos, transformaci a distribuci elektřiny, a to na území České republiky",
-      "pouze výrobny elektřiny bez sítí",
-      "výhradně soubor zařízení pro distribuci plynu",
-      "pouze jednotlivá domácí elektrická instalace"
-    ],
-    "kind": "curated"
-  },
-  "O2": {
-    "options": [
-      "vzájemně propojený soubor vedení a zařízení 400 kV, 220 kV a vybraných vedení a zařízení 110 kV",
-      "výhradně síť nízkého napětí 230 V v budovách",
-      "soubor tepelných rozvodů a předávacích stanic",
-      "výhradně přípojky nízkého napětí zákazníků"
-    ],
-    "kind": "curated"
-  },
-  "O3": {
-    "options": [
-      "vzájemně propojený soubor vedení a zařízení o napětí 110 kV (s výjimkou těch, která jsou součástí přenosové soustavy), a vedení a zařízení o napětí v rozsahu 0,4/0,23 kV až 35 kV provozovaný na vymezeném území ČR",
-      "výhradně vedení 400 kV a 220 kV přenosové soustavy",
-      "pouze vnitřní instalace jednoho zákazníka",
-      "výhradně zařízení pro distribuci plynu"
-    ],
-    "kind": "curated"
-  },
-  "O4": {
-    "options": [
-      "místo, které je připojeno k přenosové nebo k distribuční soustavě a kde je instalováno odběrné elektrické zařízení jednoho zákazníka, v němž dochází ke spotřebě elektřiny",
-      "každé místo výroby elektřiny bez připojení zákazníka",
-      "výhradně sídlo dodavatele elektřiny",
-      "každý stožár vedení bez odběrného zařízení"
-    ],
-    "kind": "curated"
-  },
-  "O5": {
-    "options": [
-      "k připojení odběrného elektrického zařízení",
-      "výhradně k ukládání elektřiny",
-      "výhradně k výrobě elektřiny",
-      "k připojení odběrného plynového zařízení"
-    ],
-    "kind": "curated"
-  },
-  "O6": {
-    "options": [
-      "energetické zařízení pro přeměnu různých forem energie na elektřinu",
-      "zařízení výhradně pro spotřebu elektřiny",
-      "zařízení výhradně pro přepravu plynu",
-      "každá elektrická přípojka bez výroby energie"
-    ],
-    "kind": "curated"
-  },
-  "O7": {
-    "options": [
-      "zajištění spolehlivého provozu zařízení elektrizační soustavy a k ochraně života, zdraví a majetku osob",
-      "pouze zvýšení ceny dotčených pozemků",
-      "výhradně vymezení vlastnictví nemovitostí",
-      "pouze stanovení fakturační ceny elektřiny"
-    ],
-    "kind": "curated"
-  },
-  "O8": {
-    "options": [
-      "dílčí změna trasy vedení nebo přemístění některých prvků tohoto zařízení",
-      "pouhá změna dodavatele elektřiny",
-      "pouze změna tarifu zákazníka",
-      "výhradně navýšení sjednané spotřeby bez fyzické změny zařízení"
-    ],
-    "kind": "curated"
-  },
-  "O9": {
-    "options": [
-      "když jedno zařízení zasahuje svým ochranným pásmem do ochranného (popř. bezpečnostního) pásma druhého zařízení",
-      "když jsou zařízení vždy v různých ochranných pásmech bez překryvu",
-      "když mají oba provozovatelé stejné sídlo",
-      "když mají zařízení stejnou pořizovací cenu"
+      "Propojená zařízení pro výrobu, přenos, transformaci, ukládání a distribuci elektřiny v ČR, včetně přípojek, přímých vedení a podpůrných technických systémů.",
+      "Pouze výrobny a přenosová vedení; distribuční zařízení do ní nepatří.",
+      "Pouze sítě přenosu a distribuce; výrobny a ukládání elektřiny jsou mimo definici.",
+      "Pouze zařízení ve vlastnictví jednoho provozovatele distribuční soustavy."
     ],
     "kind": "curated",
-    "q": "Co znamená souběh jednotlivých zařízení technické infrastruktury ve smyslu jejich ochranných pásem?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. a) bod 4 – energetický zákon č. 458/2000 Sb."
+  },
+  "O2": {
+    "q": "Které napěťové hladiny zahrnuje přenosová soustava ČR?",
+    "options": [
+      "Vedení a zařízení 400 kV, 220 kV a vybraná vedení a zařízení 110 kV.",
+      "Všechna vedení od 110 kV výše bez výběru.",
+      "Jen zařízení 400 kV a 220 kV, bez zařízení 110 kV.",
+      "Vedení 35 kV, 22 kV a všechna vedení 110 kV."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. a) bod 11 – energetický zákon č. 458/2000 Sb."
+  },
+  "O3": {
+    "q": "Jaké napěťové hladiny energetický zákon uvádí u distribuční soustavy?",
+    "options": [
+      "Hladiny 0,4/0,23 kV, 1,5 kV, 3 kV, 6 kV, 10 kV, 22 kV, 25 kV, 35 kV a 110 kV s výjimkou zařízení 110 kV patřících do přenosové soustavy.",
+      "Výhradně hladiny pod 1 kV; vyšší napětí patří vždy do přenosu.",
+      "Všechny hladiny od 0,23 kV do 110 kV bez výjimek.",
+      "Jen 220 kV, 400 kV a vybraná zařízení 110 kV."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. a) bod 1 – energetický zákon č. 458/2000 Sb."
+  },
+  "O4": {
+    "q": "Co je odběrné místo v elektroenergetice?",
+    "options": [
+      "Místo připojené k přenosové nebo distribuční soustavě, kam se dodává elektřina ke spotřebě v odběrném zařízení jednoho zákazníka; zahrnuje i měřicí transformátory.",
+      "Každý bod odbočení v síti včetně odboček bez zákazníka.",
+      "Pouze samotný elektroměr bez vazby na odběrné zařízení.",
+      "Místo, kde výrobna předává elektřinu do sítě, bez odběru zákazníka."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. a) bod 6 – energetický zákon č. 458/2000 Sb."
+  },
+  "O5": {
+    "q": "K čemu slouží elektrická přípojka?",
+    "options": [
+      "K připojení odběrného elektrického zařízení.",
+      "K převodu elektřiny mezi dvěma státními přenosovými soustavami.",
+      "K měření spotřeby bez propojení odběrného zařízení se sítí.",
+      "Výhradně k transformaci napětí u spotřebiče."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. a) bod 2 – energetický zákon č. 458/2000 Sb."
+  },
+  "O6": {
+    "q": "Jaký je účel výrobny elektřiny podle energetického zákona?",
+    "options": [
+      "Přeměnit jiné formy energie na elektřinu; výrobna zahrnuje i zařízení nezbytná pro tuto přeměnu.",
+      "Změnit pouze napětí již vyrobené elektřiny.",
+      "Pouze měřit spotřebu v odběrném místě.",
+      "Pouze vést elektřinu k zákazníkovi."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. a) bod 18 – energetický zákon č. 458/2000 Sb."
+  },
+  "O7": {
+    "q": "Proč má zařízení elektrizační soustavy ochranné pásmo?",
+    "options": [
+      "Aby se zajistil jeho spolehlivý provoz a ochrana života, zdraví a majetku osob.",
+      "Aby stanovilo hranici vlastnictví pozemku pod vedením.",
+      "Aby určilo jednotnou vzdálenost pro všechny typy vedení.",
+      "Aby určilo místo měření elektřiny zákazníka."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 46 odst. 1, 3 a 5; § 98 odst. 2 – energetický zákon č. 458/2000 Sb."
+  },
+  "O8": {
+    "q": "Co je přeložka zařízení přenosové nebo distribuční soustavy?",
+    "options": [
+      "Dílčí změna trasy vedení nebo přemístění některého prvku soustavy.",
+      "Výměna prvku za stejný na stejném místě bez změny trasy.",
+      "Přechod zákazníka k jinému obchodníkovi s elektřinou.",
+      "Navýšení rezervovaného příkonu bez fyzické změny sítě."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 47 odst. 1 a 2 – energetický zákon č. 458/2000 Sb."
+  },
+  "O9": {
+    "q": "Kdy jsou dvě zařízení ve smyslu energetického zákona v souběhu?",
+    "options": [
+      "Když ochranné pásmo jednoho zasahuje do ochranného nebo bezpečnostního pásma druhého.",
+      "Když jejich osy vedou rovnoběžně bez ohledu na pásma.",
+      "Když jejich osy vedou vždy ve stejné hloubce.",
+      "Když mají téhož provozovatele, i když se pásma nepřekrývají."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 48 odst. 1 – energetický zákon č. 458/2000 Sb."
   },
   "O10": {
     "options": [
