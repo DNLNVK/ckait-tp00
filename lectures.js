@@ -9014,20 +9014,20 @@ const lectureData = [
     "code": "H4",
     "title": "Doklady, značení a kontrola dodávky",
     "subtitle": "Výklad, souvislosti a ověření znalostí",
-    "minutes": 16,
+    "minutes": 20,
     "topic": "H",
-    "source": "ČKAIT V4, 30. 7. 2026; 22/1997 Sb.; 163/2002 Sb.; nařízení EU 305/2011 a 2024/3110 (čl. 94–96). https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces Výklad vychází ze zkušebního podkladu; u konkrétního záměru ověř aktuální předpis.",
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026; zákon č. 22/1997 Sb., NV č. 163/2002 Sb. a nařízení (EU) 305/2011 a 2024/3110; ověřeno k 11. 12. 2026.",
     "blocks": [
       {
         "title": "Jazyk, uchování dokladů a označení CE",
         "intro": "Při přejímce ověř nejen výrobek, ale i dokumenty, které jej identifikují.",
         "paragraphs": [
-          "V režimu CPR 305/2011 se prohlášení o vlastnostech poskytuje papírově nebo elektronicky, na požádání v papírové podobě. Pro český trh jsou prohlášení, pokyny a bezpečnostní informace v češtině. Výrobce uchovává technickou dokumentaci a DoP zpravidla 10 let od uvedení na trh.",
-          "CE se připojuje viditelně, čitelně a nesmazatelně k výrobku či štítku; není-li to možné nebo odůvodněné, k obalu nebo průvodním dokladům. Přehled harmonizovaných norem je dostupný na informačních stránkách ÚNMZ; rozhodující je příslušné zveřejnění a stav specifikace.",
-          "U nového CPR se podmínky dokumentace mění. Pro zkouškové otázky se drž výslovně uvedeného nařízení; u skutečné dodávky kontroluj aktuální režim."
+          "Při převzetí ověř, že číslo prohlášení, identifikace typu a zamýšlené použití odpovídají výrobku. Samotná značka CE nenahrazuje porovnání deklarovaných vlastností s požadavky projektu.",
+          "Ve starším evropském režimu se DoP poskytuje tiskem nebo elektronicky, případně na webu za stanovených podmínek. Na požádání se poskytne tištěná kopie. Pro český trh § 13c vyžaduje češtinu u DoP, pokynů a bezpečnostních informací. Výchozí doba uchovávání technické dokumentace a DoP výrobcem je deset let od uvedení výrobku na trh.",
+          "Označení CE se ve starším režimu připojuje viditelně, čitelně a nesmazatelně k výrobku nebo štítku. Pokud to povaha výrobku neumožňuje nebo neodůvodňuje, použije se obal nebo průvodní dokumentace. Informační přehled norem na nlfnorm.cz je orientační; ověřuj stav odkazu v Úředním věstníku EU."
         ],
         "example": "Při příjmu dodávky nesouhlasí identifikátor výrobku na štítku s DoP. Dodávku nelze považovat za doloženou jen proto, že dokument obsahuje logo CE. Vyjasní se totožnost výrobku a dokladů.",
-        "key": "Starý CPR: DoP papírově/elektronicky, na požádání papír, čeština pro ČR, zpravidla 10 let archivace.",
+        "key": "Typ výrobku, číslo dokladu, určené použití a deklarované vlastnosti se musí vztahovat ke stejné dodávce.",
         "ids": [
           "H33",
           "H34",
@@ -9046,15 +9046,17 @@ const lectureData = [
           "correct": 0,
           "why": "Doklady musí jednoznačně souviset s výrobkem."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Nařízení (EU) č. 305/2011, čl. 7, 9 a 11; zákon č. 22/1997 Sb., § 13c.",
+          "Přehled CPR-2011: https://www.nlfnorm.cz/normy/70/prehled-harmonizovanych-norem-k-cpr"
+        ]
       },
       {
         "title": "Česká značka shody a dozor nad trhem",
         "intro": "CCZ a CE jsou různá označení spojená s různými postupy.",
         "paragraphs": [
-          "V národním režimu NV 163/2002 Sb. výrobce či dovozce vydává prohlášení o shodě a připojuje českou značku shody CCZ; u kusové výroby posouzené podle § 9 ji nemusí připojit. Značka má být čitelná, viditelná a nesmazatelná na výrobku, případně obalu nebo průvodní dokumentaci.",
-          "Česká obchodní inspekce vykonává v rozsahu zákona dozor nad uváděním a dodáváním stavebních výrobků na trh. Jde o jinou činnost než kontrola zabudování výrobku projektantem nebo stavbyvedoucím.",
-          "Při přejímce je vhodné kontrolovat identitu výrobku, určené použití, požadované vlastnosti, doklady, stav dodávky a podmínky skladování. Formální označení samo nenahrazuje kontrolu technického souladu."
+          "Výrobce nebo dovozce po posouzení vydá národní prohlášení o shodě a připojí CCZ. Výjimka z připojení CCZ se týká posouzení kusové výroby podle § 9. Obvyklým místem pro CCZ je výrobek; podle jeho povahy lze použít obal nebo průvodní dokumentaci.",
+          "Dozor nad uváděním a dodáváním stavebních výrobků na trh vykonává podle § 18 zejména Česká obchodní inspekce. Při kontrole na stavbě se řeší jiná otázka: zda doklady skutečně popisují převzatý výrobek a zda jsou jeho vlastnosti a určené použití v souladu s dokumentací."
         ],
         "example": "Výrobek v národním režimu má prohlášení o shodě a CCZ. Stavbyvedoucí přesto ověří, zda má vlastnosti předepsané v dokumentaci. U výrobku s harmonizovanou normou se nejprve určí odpovídající evropský režim.",
         "key": "CCZ = národní režim; CE = příslušný evropský režim; kontrola trhu ≠ přejímka na stavbě.",
@@ -9074,141 +9076,211 @@ const lectureData = [
           "correct": 0,
           "why": "Dozor nad trhem je odlišný od autorizace odborných osob."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "NV č. 163/2002 Sb., § 2 odst. 3 a 4, § 9 a § 13; zákon č. 22/1997 Sb., § 18."
+        ]
+      },
+      {
+        "title": "Přechod k novému evropskému nařízení",
+        "intro": "Datum použití nového nařízení a datum přechodu konkrétního výrobku mohou být různé.",
+        "ids": [
+          "H47",
+          "H48",
+          "H49"
+        ],
+        "paragraphs": [
+          "Nařízení (EU) 2024/3110 stanoví harmonizovaná pravidla pro uvádění a dodávání stavebních výrobků na trh a obecně se používá od 8. ledna 2026. K témuž dni zrušilo většinu předchozího nařízení. Výslovně zachovaná ustanovení 305/2011 se podle čl. 94 ruší k 8. lednu 2040 a do té doby se uplatní v mezích čl. 95.",
+          "Dosavadní harmonizované normy mohou zůstat ve starším režimu do stažení nebo jiného zrušení. Přechod pro konkrétní skupiny či kategorie výrobků se řídí čl. 95, včetně příslušných prováděcích aktů. Dříve zveřejněné EAD a vydaná ETA mají zvláštní přechodné podmínky."
+        ],
+        "example": "Při kontrole dokladů dvou různých výrobků dodaných ve stejný den může jeden zůstat ve starším režimu a druhý už podléhat novým pravidlům. Vedle data dodání zkontroluj použitelnou technickou specifikaci a přechodná pravidla k příslušné skupině.",
+        "key": "8. 1. 2026: obecné použití nového nařízení a zrušení většiny starého. 8. 1. 2040: zrušení vyjmenovaných zbylých ustanovení.",
+        "check": {
+          "q": "Přešly všechny stavební výrobky do nového režimu už 8. ledna 2026?",
+          "a": [
+            "Ne. Přechod se posuzuje podle výrobku, specifikace a čl. 95.",
+            "Ano, všechny bez výjimky.",
+            "Ano, pokud je výrobek prodáván v ČR."
+          ],
+          "correct": 0,
+          "why": "Čl. 94 vymezil zachovaná ustanovení a čl. 95 upravuje jejich použití a postupný přechod."
+        },
+        "sourceNotes": [
+          "Nařízení (EU) 2024/3110, čl. 1 a 94 až 96 (https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces)."
+        ]
       }
     ],
     "exam": [
       {
         "id": "H33",
-        "q": "Nezávazný přehled harmonizovaných norem k nařízení EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS, je zveřejněn na webových stránkách…",
+        "q": "Kde je dostupný orientační přehled harmonizovaných norem ke staršímu CPR 305/2011?",
         "a": [
-          "Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví, informačním portálu pro stavební výrobky",
-          "Českého statistického úřadu",
-          "Ministerstva kultury",
-          "katastrálního úřadu"
+          "Na informačním portálu pro stavební výrobky nlfnorm.cz.",
+          "V katastru nemovitostí.",
+          "Ve veřejném rejstříku výrobců vedeném ČKAIT.",
+          "V evidenci vydaných stavebních povolení."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Starý CPR: DoP papírově/elektronicky, na požádání papír, čeština pro ČR, zpravidla 10 let archivace. Právní opora: Informace: https://www.nlfnorm.cz/normy/70/prehled-harmonizovanych-norem-kcpr."
+        "why": "Portál pomáhá s orientací. Rozhodující je zveřejnění a stav odkazu v Úředním věstníku EU, včetně případného omezení nebo stažení."
       },
       {
         "id": "H34",
-        "q": "Je-li stavební výrobek s označením CE uváděn nebo dodáván na trh v České republice, musí být prohlášení o vlastnostech a pokyny a bezpečnostní informace k tomuto výrobku…",
+        "q": "V jakém jazyce se podle § 13c poskytuje prohlášení o vlastnostech a připojují pokyny a bezpečnostní informace k výrobku s CE dodávanému na český trh?",
         "a": [
-          "v českém jazyce",
-          "výhradně v anglickém jazyce",
-          "výhradně v jazyce země výroby bez češtiny",
-          "v libovolném jazyce bez požadavku češtiny"
+          "V češtině.",
+          "Pouze v angličtině.",
+          "V libovolném jazyce výrobce.",
+          "Pouze v jazyce zvoleném distributorem, i když to není čeština."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Starý CPR: DoP papírově/elektronicky, na požádání papír, čeština pro ČR, zpravidla 10 let archivace. Právní opora: § 13c zákona č. 22/1997 Sb.."
+        "why": "Pro český trh vyžaduje § 13c češtinu. Další jazykové verze mohou být přiložené navíc."
       },
       {
         "id": "H35",
-        "q": "Kopie prohlášení o vlastnostech stavebních výrobků, které jsou uváděny na trh se poskytne…",
+        "q": "Jak se podle čl. 7 odst. 1 nařízení 305/2011 standardně poskytuje kopie prohlášení o vlastnostech?",
         "a": [
-          "buď v tištěné podobě nebo elektronickými prostředky",
-          "výhradně ústně",
-          "výhradně v tištěné podobě bez možnosti elektronické formy",
-          "výhradně elektronicky bez možnosti tištěné podoby"
+          "V tištěné podobě nebo elektronickými prostředky.",
+          "Pouze osobním ústním sdělením.",
+          "Pouze jako kopie štítku CE bez prohlášení.",
+          "Výhradně prostřednictvím stavebního úřadu."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Starý CPR: DoP papírově/elektronicky, na požádání papír, čeština pro ČR, zpravidla 10 let archivace. Právní opora: čl. 7 bod 1. nařízení EP a Rady (EU) č. 305/2011."
+        "why": "Při dodávce stejného výrobku v jedné šarži jedinému uživateli může stačit jedna kopie. Čl. 7 odst. 3 umožňuje také zpřístupnění na webu za stanovených podmínek."
       },
       {
         "id": "H36",
-        "q": "Na požádání se příjemci stavebního výrobku poskytne prohlášení o vlastnostech…",
+        "q": "V jaké podobě se podle čl. 7 odst. 2 nařízení 305/2011 poskytne příjemci kopie prohlášení o vlastnostech na požádání?",
         "a": [
-          "v tištěné podobě",
-          "pouze formou ústního sdělení",
-          "výhradně na fyzickém nosiči bez tištěné kopie",
-          "nikdy v tištěné podobě"
+          "V tištěné podobě.",
+          "Výhradně elektronicky.",
+          "Stačí telefonické sdělení deklarovaných hodnot.",
+          "Pouze jako fotografie samotného označení CE."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Starý CPR: DoP papírově/elektronicky, na požádání papír, čeština pro ČR, zpravidla 10 let archivace. Právní opora: čl. 7 bod 2. nařízení EP a Rady (EU) č. 305/2011."
+        "why": "Na požádání má příjemce dostat tištěnou kopii, i když je jinak běžně poskytována elektronicky."
       },
       {
         "id": "H37",
-        "q": "Výrobci uchovávají technickou dokumentaci a prohlášení o vlastnostech od uvedení stavebního výrobku na trh…",
+        "q": "Jak dlouho výrobce podle obecného pravidla čl. 11 odst. 2 nařízení 305/2011 uchovává technickou dokumentaci a DoP?",
         "a": [
-          "po dobu 10 let",
-          "po dobu 1 roku",
-          "po dobu 3 let",
-          "po dobu 5 let"
+          "Deset let od uvedení stavebního výrobku na trh.",
+          "Pět let od uvedení stavebního výrobku na trh.",
+          "Deset let až od kolaudace budovy, kam byl výrobek zabudován.",
+          "Pouze do převzetí dodávky odběratelem."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Starý CPR: DoP papírově/elektronicky, na požádání papír, čeština pro ČR, zpravidla 10 let archivace. Právní opora: čl. 11 bod 2. nařízení EP a Rady (EU) č. 305/2011."
+        "why": "Výchozí doba je deset let od uvedení na trh. U vybraných skupin výrobků ji může Komise upravit aktem v přenesené pravomoci."
       },
       {
         "id": "H38",
-        "q": "Označení CE u stavebního výrobku musí být viditelně, čitelně a nesmazatelně připojeno…",
+        "q": "Kam se podle čl. 9 odst. 1 nařízení 305/2011 připojuje označení CE?",
         "a": [
-          "k výrobku nebo k jeho štítku. Pokud to vzhledem k povaze výrobku není možné nebo odůvodněné, připojí se k obalu nebo k průvodní dokumentaci",
-          "výhradně k faktuře, i když je označení výrobku možné",
-          "pouze na web výrobce bez průvodní dokumentace",
-          "výhradně na prodejní regál"
+          "Na výrobek nebo jeho štítek; neumožňuje-li to nebo neodůvodňuje-li to povaha výrobku, na obal nebo průvodní dokumentaci.",
+          "Podle volby dodavatele vždy jen do katalogu.",
+          "Pouze na obal i tehdy, když lze označit přímo výrobek nebo štítek.",
+          "Pouze do stavebního deníku po zabudování."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Starý CPR: DoP papírově/elektronicky, na požádání papír, čeština pro ČR, zpravidla 10 let archivace. Právní opora: čl. 9 bod 1. nařízení EP a Rady (EU) č. 305/2011."
+        "why": "Označení musí být viditelné, čitelné a nesmazatelné. Obal či průvodní dokumentace jsou náhradní umístění."
       },
       {
         "id": "H43",
-        "q": "Dozor nad tím, zda jsou stanovené stavební výrobky a stavební výrobky s označením CE uváděny a dodávány na trh v České republice v souladu se zákonem č. 22/1997 Sb., o technických požadavcích na výrobky a nařízením EP a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS, provádí…",
+        "q": "Který orgán podle obecného pravidla § 18 odst. 1 vykonává dozor nad uváděním a dodáváním stavebních výrobků s CE na český trh?",
         "a": [
-          "Česká obchodní inspekce",
-          "Český statistický úřad",
-          "katastrální úřad",
-          "Česká komora autorizovaných inženýrů a techniků"
+          "Česká obchodní inspekce, nestanoví-li zvláštní předpis v daném rozsahu jiný orgán.",
+          "ČKAIT, protože uděluje profesní autorizace.",
+          "Každý stavbyvedoucí, který dodávku přebírá.",
+          "Katastrální úřad podle místa stavby."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: CCZ = národní režim; CE = příslušný evropský režim; kontrola trhu ≠ přejímka na stavbě. Právní opora: § 18 zákona č. 22/1997 Sb.."
+        "why": "Dozor nad trhem a kontrola dodávky na staveništi jsou odlišné činnosti."
       },
       {
         "id": "H44",
-        "q": "Na základě posuzování shody vydá výrobce nebo dovozce prohlášení o shodě podle § 13 nařízení vlády č. 163/2002 Sb. a…",
+        "q": "Jaké označení připojí výrobce nebo dovozce v národním režimu NV č. 163/2002 Sb., pokud se neuplatní výjimka pro kusovou výrobu?",
         "a": [
-          "připojí českou značku shody CCZ k výrobku",
-          "připojí vždy označení CE bez harmonizovaného postupu",
-          "připojí pouze vlastní obchodní značku bez CCZ",
-          "nepřipojí nikdy žádnou značku shody"
+          "Českou značku shody CCZ.",
+          "Označení CE výhradně na základě českého prohlášení o shodě.",
+          "Pouze interní číslo dodávky místo předepsaného označení.",
+          "Razítko stavebního úřadu."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: CCZ = národní režim; CE = příslušný evropský režim; kontrola trhu ≠ přejímka na stavbě. Právní opora: § 2 odst. 3 nařízení vlády č. 163/2002 Sb.."
+        "why": "Po posouzení shody vydá výrobce či dovozce národní prohlášení a použije CCZ podle § 2 odst. 3."
       },
       {
         "id": "H45",
-        "q": "Výrobce nebo dovozce označení českou značkou shody CCZ nemusí připojit v případě…",
+        "q": "Kdy lze podle NV č. 163/2002 Sb. vynechat připojení české značky shody CCZ?",
         "a": [
-          "posouzení shody při kusové výrobě podle § 9",
-          "výhradně při sériové výrobě bez ohledu na postup posouzení",
-          "vždy, pokud si to přeje kupující",
-          "výhradně při dovozu z jiného státu"
+          "Při posouzení shody kusové výroby postupem podle § 9.",
+          "Při každé dodávce menší než deset kusů.",
+          "Kdykoli si odběratel značku nevyžádal.",
+          "Při každém dovozu výrobku ze zahraničí."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: CCZ = národní režim; CE = příslušný evropský režim; kontrola trhu ≠ přejímka na stavbě. Právní opora: § 2 odst. 3 nařízení vlády č. 163/2002 Sb.."
+        "why": "Výjimka je vázána na použitý postup posouzení shody. Samotný malý počet dodaných kusů ji nezakládá."
       },
       {
         "id": "H46",
-        "q": "Označení českou značkou shody CCZ musí být viditelně, čitelně a nesmazatelně připojeno…",
+        "q": "Kam se podle NV č. 163/2002 Sb. připojuje česká značka shody CCZ, pokud je vyžadována?",
         "a": [
-          "k výrobku. Pokud to vzhledem k povaze výrobku není možné nebo odůvodněné, připojí se k obalu nebo k průvodní dokumentaci.",
-          "výhradně na webové stránky prodejce",
-          "pouze na cenovku bez vazby na výrobek či dokumentaci",
-          "výhradně na fakturu, i když lze označit výrobek"
+          "Na výrobek; není-li to vzhledem k jeho povaze možné nebo odůvodněné, na obal nebo průvodní dokumentaci.",
+          "Vždy pouze na dodací list.",
+          "Vždy jen do stavebního deníku.",
+          "Jen do interní databáze výrobce bez označení dodávky."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: CCZ = národní režim; CE = příslušný evropský režim; kontrola trhu ≠ přejímka na stavbě. Právní opora: § 2 odst. 4 nařízení vlády č. 163/2002 Sb.."
+        "why": "CCZ se připojuje viditelně, čitelně a nesmazatelně. Obal či průvodní dokumentace jsou náhradní možnosti."
+      },
+      {
+        "id": "H47",
+        "q": "Co upravuje nové nařízení (EU) 2024/3110 o stavebních výrobcích?",
+        "a": [
+          "Harmonizovaná pravidla pro uvádění a dodávání stavebních výrobků na trh.",
+          "Výhradně vydávání povolení záměru pro rodinné domy.",
+          "Pouze česká pravidla označení CCZ.",
+          "Zadávání stavebních veřejných zakázek."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Jde o nový evropský rámec pro stavební výrobky. Přechod od staršího režimu upravují čl. 94 až 96."
+      },
+      {
+        "id": "H48",
+        "q": "K jakému dni se podle čl. 94 ruší poslední výslovně zachovaná ustanovení nařízení (EU) č. 305/2011?",
+        "a": [
+          "K 8. lednu 2040.",
+          "K 8. lednu 2026 bez výjimek.",
+          "K 31. prosinci 2038.",
+          "K jednotnému dni, který čl. 94 zatím vůbec nestanoví."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Většina starého nařízení byla zrušena už od 8. ledna 2026. Čl. 94 zachovává jen vyjmenované části a čl. 95 omezuje jejich použití; oba režimy se nepoužívají bez rozdílu pro všechny výrobky až do roku 2040."
+      },
+      {
+        "id": "H49",
+        "q": "Jak se přechází do nového evropského režimu podle čl. 95 nařízení (EU) 2024/3110?",
+        "a": [
+          "Postupně podle skupin nebo kategorií výrobků a navazujících prováděcích aktů; dřívější specifikace se řídí přechodnými pravidly.",
+          "Všechny výrobky přešly současně 8. ledna 2026 bez výjimek.",
+          "Podle libovolné volby distributora v každé jednotlivé dodávce.",
+          "Až k 8. lednu 2040 jednotně pro všechny skupiny výrobků."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "U skupin a kategorií rozhodují použitelné prováděcí akty podle čl. 95 odst. 9. U dosavadních harmonizovaných norem se sleduje i stažení odkazu či jiné zrušení podle odst. 3 a 10."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "I1",

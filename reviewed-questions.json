@@ -4467,58 +4467,76 @@
     "src": "Čl. 4 odst. 1 a čl. 5 nařízení (EU) č. 305/2011 – Nařízení (EU) č. 305/2011"
   },
   "H33": {
+    "q": "Kde je dostupný orientační přehled harmonizovaných norem ke staršímu CPR 305/2011?",
     "options": [
-      "Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví, informačním portálu pro stavební výrobky",
-      "Českého statistického úřadu",
-      "Ministerstva kultury",
-      "katastrálního úřadu"
+      "Na informačním portálu pro stavební výrobky nlfnorm.cz.",
+      "V katastru nemovitostí.",
+      "Ve veřejném rejstříku výrobců vedeném ČKAIT.",
+      "V evidenci vydaných stavebních povolení."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Přehled CPR-2011 na nlfnorm.cz; čl. 95 odst. 3 nařízení (EU) 2024/3110 – Informační portál pro stavební výrobky"
   },
   "H34": {
+    "q": "V jakém jazyce se podle § 13c poskytuje prohlášení o vlastnostech a připojují pokyny a bezpečnostní informace k výrobku s CE dodávanému na český trh?",
     "options": [
-      "v českém jazyce",
-      "výhradně v anglickém jazyce",
-      "výhradně v jazyce země výroby bez češtiny",
-      "v libovolném jazyce bez požadavku češtiny"
+      "V češtině.",
+      "Pouze v angličtině.",
+      "V libovolném jazyce výrobce.",
+      "Pouze v jazyce zvoleném distributorem, i když to není čeština."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 13c zákona č. 22/1997 Sb.; čl. 7 odst. 4 nařízení (EU) č. 305/2011 – Zákon č. 22/1997 Sb."
   },
   "H35": {
+    "q": "Jak se podle čl. 7 odst. 1 nařízení 305/2011 standardně poskytuje kopie prohlášení o vlastnostech?",
     "options": [
-      "buď v tištěné podobě nebo elektronickými prostředky",
-      "výhradně ústně",
-      "výhradně v tištěné podobě bez možnosti elektronické formy",
-      "výhradně elektronicky bez možnosti tištěné podoby"
+      "V tištěné podobě nebo elektronickými prostředky.",
+      "Pouze osobním ústním sdělením.",
+      "Pouze jako kopie štítku CE bez prohlášení.",
+      "Výhradně prostřednictvím stavebního úřadu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Čl. 7 odst. 1 až 3 nařízení (EU) č. 305/2011 – Nařízení (EU) č. 305/2011"
   },
   "H36": {
+    "q": "V jaké podobě se podle čl. 7 odst. 2 nařízení 305/2011 poskytne příjemci kopie prohlášení o vlastnostech na požádání?",
     "options": [
-      "v tištěné podobě",
-      "pouze formou ústního sdělení",
-      "výhradně na fyzickém nosiči bez tištěné kopie",
-      "nikdy v tištěné podobě"
+      "V tištěné podobě.",
+      "Výhradně elektronicky.",
+      "Stačí telefonické sdělení deklarovaných hodnot.",
+      "Pouze jako fotografie samotného označení CE."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Čl. 7 odst. 2 nařízení (EU) č. 305/2011 – Nařízení (EU) č. 305/2011"
   },
   "H37": {
+    "q": "Jak dlouho výrobce podle obecného pravidla čl. 11 odst. 2 nařízení 305/2011 uchovává technickou dokumentaci a DoP?",
     "options": [
-      "po dobu 10 let",
-      "po dobu 1 roku",
-      "po dobu 3 let",
-      "po dobu 5 let"
+      "Deset let od uvedení stavebního výrobku na trh.",
+      "Pět let od uvedení stavebního výrobku na trh.",
+      "Deset let až od kolaudace budovy, kam byl výrobek zabudován.",
+      "Pouze do převzetí dodávky odběratelem."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Čl. 11 odst. 2 nařízení (EU) č. 305/2011 – Nařízení (EU) č. 305/2011"
   },
   "H38": {
+    "q": "Kam se podle čl. 9 odst. 1 nařízení 305/2011 připojuje označení CE?",
     "options": [
-      "k výrobku nebo k jeho štítku. Pokud to vzhledem k povaze výrobku není možné nebo odůvodněné, připojí se k obalu nebo k průvodní dokumentaci",
-      "výhradně k faktuře, i když je označení výrobku možné",
-      "pouze na web výrobce bez průvodní dokumentace",
-      "výhradně na prodejní regál"
+      "Na výrobek nebo jeho štítek; neumožňuje-li to nebo neodůvodňuje-li to povaha výrobku, na obal nebo průvodní dokumentaci.",
+      "Podle volby dodavatele vždy jen do katalogu.",
+      "Pouze na obal i tehdy, když lze označit přímo výrobek nebo štítek.",
+      "Pouze do stavebního deníku po zabudování."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Čl. 9 odst. 1 nařízení (EU) č. 305/2011 – Nařízení (EU) č. 305/2011"
   },
   "H39": {
     "q": "Kde jsou v nařízení (EU) č. 305/2011 výjimky z povinnosti vypracovat DoP pro výrobek, na který se vztahuje harmonizovaná norma?",
@@ -4569,40 +4587,52 @@
     "src": "Čl. 19 a 26 nařízení (EU) č. 305/2011 v původním režimu; čl. 95 nařízení (EU) 2024/3110 – Nařízení (EU) č. 305/2011"
   },
   "H43": {
+    "q": "Který orgán podle obecného pravidla § 18 odst. 1 vykonává dozor nad uváděním a dodáváním stavebních výrobků s CE na český trh?",
     "options": [
-      "Česká obchodní inspekce",
-      "Český statistický úřad",
-      "katastrální úřad",
-      "Česká komora autorizovaných inženýrů a techniků"
+      "Česká obchodní inspekce, nestanoví-li zvláštní předpis v daném rozsahu jiný orgán.",
+      "ČKAIT, protože uděluje profesní autorizace.",
+      "Každý stavbyvedoucí, který dodávku přebírá.",
+      "Katastrální úřad podle místa stavby."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 18 odst. 1 zákona č. 22/1997 Sb. – Zákon č. 22/1997 Sb."
   },
   "H44": {
+    "q": "Jaké označení připojí výrobce nebo dovozce v národním režimu NV č. 163/2002 Sb., pokud se neuplatní výjimka pro kusovou výrobu?",
     "options": [
-      "připojí českou značku shody CCZ k výrobku",
-      "připojí vždy označení CE bez harmonizovaného postupu",
-      "připojí pouze vlastní obchodní značku bez CCZ",
-      "nepřipojí nikdy žádnou značku shody"
+      "Českou značku shody CCZ.",
+      "Označení CE výhradně na základě českého prohlášení o shodě.",
+      "Pouze interní číslo dodávky místo předepsaného označení.",
+      "Razítko stavebního úřadu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 3 a § 13 NV č. 163/2002 Sb. – Nařízení vlády č. 163/2002 Sb."
   },
   "H45": {
+    "q": "Kdy lze podle NV č. 163/2002 Sb. vynechat připojení české značky shody CCZ?",
     "options": [
-      "posouzení shody při kusové výrobě podle § 9",
-      "výhradně při sériové výrobě bez ohledu na postup posouzení",
-      "vždy, pokud si to přeje kupující",
-      "výhradně při dovozu z jiného státu"
+      "Při posouzení shody kusové výroby postupem podle § 9.",
+      "Při každé dodávce menší než deset kusů.",
+      "Kdykoli si odběratel značku nevyžádal.",
+      "Při každém dovozu výrobku ze zahraničí."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 3 a § 9 NV č. 163/2002 Sb. – Nařízení vlády č. 163/2002 Sb."
   },
   "H46": {
+    "q": "Kam se podle NV č. 163/2002 Sb. připojuje česká značka shody CCZ, pokud je vyžadována?",
     "options": [
-      "k výrobku. Pokud to vzhledem k povaze výrobku není možné nebo odůvodněné, připojí se k obalu nebo k průvodní dokumentaci.",
-      "výhradně na webové stránky prodejce",
-      "pouze na cenovku bez vazby na výrobek či dokumentaci",
-      "výhradně na fakturu, i když lze označit výrobek"
+      "Na výrobek; není-li to vzhledem k jeho povaze možné nebo odůvodněné, na obal nebo průvodní dokumentaci.",
+      "Vždy pouze na dodací list.",
+      "Vždy jen do stavebního deníku.",
+      "Jen do interní databáze výrobce bez označení dodávky."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 4 NV č. 163/2002 Sb. – Nařízení vlády č. 163/2002 Sb."
   },
   "I1": {
     "options": [
@@ -6457,5 +6487,41 @@
     "sourceCompared": "2026-11-25",
     "src": "§ 79 odst. 2 a příloha č. 8 část 10 vyhlášky č. 146/2024 Sb. (2026-07-01 až 2026-12-31)",
     "examExcluded": true
+  },
+  "H47": {
+    "q": "Co upravuje nové nařízení (EU) 2024/3110 o stavebních výrobcích?",
+    "options": [
+      "Harmonizovaná pravidla pro uvádění a dodávání stavebních výrobků na trh.",
+      "Výhradně vydávání povolení záměru pro rodinné domy.",
+      "Pouze česká pravidla označení CCZ.",
+      "Zadávání stavebních veřejných zakázek."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Čl. 1 a čl. 96 nařízení (EU) 2024/3110 – Nařízení (EU) 2024/3110"
+  },
+  "H48": {
+    "q": "K jakému dni se podle čl. 94 ruší poslední výslovně zachovaná ustanovení nařízení (EU) č. 305/2011?",
+    "options": [
+      "K 8. lednu 2040.",
+      "K 8. lednu 2026 bez výjimek.",
+      "K 31. prosinci 2038.",
+      "K jednotnému dni, který čl. 94 zatím vůbec nestanoví."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Čl. 94 a 95 nařízení (EU) 2024/3110 – Nařízení (EU) 2024/3110"
+  },
+  "H49": {
+    "q": "Jak se přechází do nového evropského režimu podle čl. 95 nařízení (EU) 2024/3110?",
+    "options": [
+      "Postupně podle skupin nebo kategorií výrobků a navazujících prováděcích aktů; dřívější specifikace se řídí přechodnými pravidly.",
+      "Všechny výrobky přešly současně 8. ledna 2026 bez výjimek.",
+      "Podle libovolné volby distributora v každé jednotlivé dodávce.",
+      "Až k 8. lednu 2040 jednotně pro všechny skupiny výrobků."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Čl. 95 odst. 3 a 8 až 10 nařízení (EU) 2024/3110 – Nařízení (EU) 2024/3110"
   }
 }

@@ -360,46 +360,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "H33": [
-    "Kde je podle podkladu zveřejněn nezávazný přehled harmonizovaných norem k nařízení EU č. 305/2011?",
-    null
-  ],
-  "H34": [
-    "V jakém jazyce musí být v ČR prohlášení o vlastnostech, pokyny a bezpečnostní informace k výrobku s CE?",
-    null
-  ],
-  "H35": [
-    "V jaké podobě se poskytuje kopie prohlášení o vlastnostech?",
-    null
-  ],
-  "H36": [
-    "V jaké podobě se poskytne prohlášení o vlastnostech na požádání příjemce?",
-    null
-  ],
-  "H37": [
-    "Jak dlouho výrobce uchovává technickou dokumentaci a prohlášení o vlastnostech podle uvedeného podkladu?",
-    null
-  ],
-  "H38": [
-    "Kam se připojuje označení CE u stavebního výrobku?",
-    null
-  ],
-  "H43": [
-    "Kdo v ČR provádí dozor nad uváděním a dodáváním stanovených stavebních výrobků a výrobků s CE na trh podle uvedeného podkladu?",
-    null
-  ],
-  "H44": [
-    "Co výrobce nebo dovozce připojí k výrobku po vydání prohlášení o shodě podle NV č. 163/2002 Sb.?",
-    null
-  ],
-  "H45": [
-    "Kdy nemusí výrobce nebo dovozce připojit značku CCZ?",
-    null
-  ],
-  "H46": [
-    "Kam se připojuje značka CCZ?",
-    null
-  ],
   "I1": [
     "Koho musí zaměstnavatel zahrnout do zajištění BOZP na svém pracovišti?",
     null

@@ -2604,6 +2604,27 @@
     "topic": "H"
   },
   {
+    "id": "H47",
+    "q": "Co je nařízení Evropského parlamentu a Rady (EU) č. 2024/3110, kterým se stanoví harmonizovaná pravidla pro uvádění stavebních výrobků na trh a zrušuje nařízení (EU) č. 305/2011 (CPR-2024)",
+    "a": "nové evropské nařízení pro uvádění a dodávání stavebních výrobků na trh",
+    "src": "nařízení Evropského parlamentu a Rady (EU) č. 2024/3110, článek 1",
+    "topic": "H"
+  },
+  {
+    "id": "H48",
+    "q": "Jak dlouhé je přechodné období mezi starým nařízením CPR-2011 a novým nařízením CPR-2024",
+    "a": "oba předpisy platí souběžně do roku 2039",
+    "src": "nařízení Evropského parlamentu a Rady (EU) č. 2024/3110, článek 94",
+    "topic": "H"
+  },
+  {
+    "id": "H49",
+    "q": "Jak bude probíhat přechodné období mezi starým nařízením CPR-2011 a novým nařízením CPR-2024",
+    "a": "stavební výrobky budou přecházet pod CPR-2024 postupně tak, jak budou vznikat harmonizované normy vytvořené podle nových normalizačních požadavků",
+    "src": "nařízení Evropského parlamentu a Rady (EU) č. 2024/3110, článek 95 bod 3",
+    "topic": "H"
+  },
+  {
     "id": "I1",
     "q": "Zaměstnavatel",
     "a": "je povinen zajišťovat bezpečnost a ochranu zdraví při práci všech osob, které se s jeho vědomím zdržují na jeho pracovišti",

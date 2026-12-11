@@ -7197,28 +7197,130 @@
       "contentSha256": "299b31f519a024b76d3b7a2117389e50bd0f94c9180d6de07c5b30858630cdc1"
     },
     "H33": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Informační portál pro stavební výrobky",
+        "locator": "ČKAIT, Pozemní stavby, str. 34, H33; Přehled CPR-2011 na nlfnorm.cz; čl. 95 odst. 3 nařízení (EU) 2024/3110",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Portál pomáhá s orientací. Rozhodující je zveřejnění a stav odkazu v Úředním věstníku EU, včetně případného omezení nebo stažení. Text předpisu: https://www.nlfnorm.cz/normy/70/prehled-harmonizovanych-norem-k-cpr"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Informační portál pro stavební výrobky",
+        "locator": "Přehled CPR-2011 na nlfnorm.cz; čl. 95 odst. 3 nařízení (EU) 2024/3110",
+        "source": "https://www.nlfnorm.cz/normy/70/prehled-harmonizovanych-norem-k-cpr",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Portál pomáhá s orientací. Rozhodující je zveřejnění a stav odkazu v Úředním věstníku EU, včetně případného omezení nebo stažení."
+      },
+      "contentSha256": "c8121293c108553a742b51b77aace004b41182920ed2d5dbbe5c85bb8bd40ef8"
     },
     "H34": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 34, H34; § 13c zákona č. 22/1997 Sb.; čl. 7 odst. 4 nařízení (EU) č. 305/2011",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Pro český trh vyžaduje § 13c češtinu. Další jazykové verze mohou být přiložené navíc. Text předpisu: https://www.zakonyprolidi.cz/cs/1997-22"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "§ 13c zákona č. 22/1997 Sb.; čl. 7 odst. 4 nařízení (EU) č. 305/2011",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-22",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Pro český trh vyžaduje § 13c češtinu. Další jazykové verze mohou být přiložené navíc."
+      },
+      "contentSha256": "97e4e95bf99ad92ec46b668e643ccf373c32d20f1f52d7bac5ae666f51b0d5a8"
     },
     "H35": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Nařízení (EU) č. 305/2011",
+        "locator": "ČKAIT, Pozemní stavby, str. 34, H35; Čl. 7 odst. 1 až 3 nařízení (EU) č. 305/2011",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Při dodávce stejného výrobku v jedné šarži jedinému uživateli může stačit jedna kopie. Čl. 7 odst. 3 umožňuje také zpřístupnění na webu za stanovených podmínek. Text předpisu: https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX%3A02011R0305-20260529"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Nařízení (EU) č. 305/2011",
+        "locator": "Čl. 7 odst. 1 až 3 nařízení (EU) č. 305/2011",
+        "source": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX%3A02011R0305-20260529",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Při dodávce stejného výrobku v jedné šarži jedinému uživateli může stačit jedna kopie. Čl. 7 odst. 3 umožňuje také zpřístupnění na webu za stanovených podmínek."
+      },
+      "contentSha256": "238ce54663ec95b6dc33ac69390fc08ddb89884dad4ca211b06a047bd13eb608"
     },
     "H36": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Nařízení (EU) č. 305/2011",
+        "locator": "ČKAIT, Pozemní stavby, str. 34, H36; Čl. 7 odst. 2 nařízení (EU) č. 305/2011",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Na požádání má příjemce dostat tištěnou kopii, i když je jinak běžně poskytována elektronicky. Text předpisu: https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX%3A02011R0305-20260529"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Nařízení (EU) č. 305/2011",
+        "locator": "Čl. 7 odst. 2 nařízení (EU) č. 305/2011",
+        "source": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX%3A02011R0305-20260529",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Na požádání má příjemce dostat tištěnou kopii, i když je jinak běžně poskytována elektronicky."
+      },
+      "contentSha256": "0de55de0af9b3f91653c52eb1debb8f45bf1e500f57cf210418b34fecf8316e7"
     },
     "H37": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Nařízení (EU) č. 305/2011",
+        "locator": "ČKAIT, Pozemní stavby, str. 34, H37; Čl. 11 odst. 2 nařízení (EU) č. 305/2011",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Výchozí doba je deset let od uvedení na trh. U vybraných skupin výrobků ji může Komise upravit aktem v přenesené pravomoci. Text předpisu: https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX%3A02011R0305-20260529"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Nařízení (EU) č. 305/2011",
+        "locator": "Čl. 11 odst. 2 nařízení (EU) č. 305/2011",
+        "source": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX%3A02011R0305-20260529",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Výchozí doba je deset let od uvedení na trh. U vybraných skupin výrobků ji může Komise upravit aktem v přenesené pravomoci."
+      },
+      "contentSha256": "4516db8ecea12bd71f6392404b02aa0804a8e4be5158a8cbf007a799728c727c"
     },
     "H38": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Nařízení (EU) č. 305/2011",
+        "locator": "ČKAIT, Pozemní stavby, str. 34, H38; Čl. 9 odst. 1 nařízení (EU) č. 305/2011",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Označení musí být viditelné, čitelné a nesmazatelné. Obal či průvodní dokumentace jsou náhradní umístění. Text předpisu: https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX%3A02011R0305-20260529"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Nařízení (EU) č. 305/2011",
+        "locator": "Čl. 9 odst. 1 nařízení (EU) č. 305/2011",
+        "source": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX%3A02011R0305-20260529",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Označení musí být viditelné, čitelné a nesmazatelné. Obal či průvodní dokumentace jsou náhradní umístění."
+      },
+      "contentSha256": "7d2a5e195f0c083c239208b5d660b25dc954d5a77ea40a60635075fb03abe4f2"
     },
     "H39": {
       "pass1": {
@@ -7305,20 +7407,88 @@
       "contentSha256": "b63954a87b3bdee76f36e6686772364f10d3f928121ce028dd086a2b4bbf7c95"
     },
     "H43": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 35, H43; § 18 odst. 1 zákona č. 22/1997 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Dozor nad trhem a kontrola dodávky na staveništi jsou odlišné činnosti. Text předpisu: https://www.zakonyprolidi.cz/cs/1997-22"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Zákon č. 22/1997 Sb.",
+        "locator": "§ 18 odst. 1 zákona č. 22/1997 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-22",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Dozor nad trhem a kontrola dodávky na staveništi jsou odlišné činnosti."
+      },
+      "contentSha256": "4be6cb1a9b13dc5d7e8f39e2c187d4b1c489e544a812d6cd6cf6a5261790f4ac"
     },
     "H44": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 163/2002 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 35, H44; § 2 odst. 3 a § 13 NV č. 163/2002 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Po posouzení shody vydá výrobce či dovozce národní prohlášení a použije CCZ podle § 2 odst. 3. Text předpisu: https://www.zakonyprolidi.cz/cs/2002-163"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 163/2002 Sb.",
+        "locator": "§ 2 odst. 3 a § 13 NV č. 163/2002 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2002-163",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Po posouzení shody vydá výrobce či dovozce národní prohlášení a použije CCZ podle § 2 odst. 3."
+      },
+      "contentSha256": "1baa9331759988a4dfe4174e474c00333307ed8181cd8b96a4d8e57e29ca007f"
     },
     "H45": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 163/2002 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 35, H45; § 2 odst. 3 a § 9 NV č. 163/2002 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Výjimka je vázána na použitý postup posouzení shody. Samotný malý počet dodaných kusů ji nezakládá. Text předpisu: https://www.zakonyprolidi.cz/cs/2002-163"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 163/2002 Sb.",
+        "locator": "§ 2 odst. 3 a § 9 NV č. 163/2002 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2002-163",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Výjimka je vázána na použitý postup posouzení shody. Samotný malý počet dodaných kusů ji nezakládá."
+      },
+      "contentSha256": "74f6e6077a77c22b21371ecc9824298beefe2154405e633540af297daf4cf954"
     },
     "H46": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 163/2002 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 35, H46; § 2 odst. 4 NV č. 163/2002 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. CCZ se připojuje viditelně, čitelně a nesmazatelně. Obal či průvodní dokumentace jsou náhradní možnosti. Text předpisu: https://www.zakonyprolidi.cz/cs/2002-163"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Nařízení vlády č. 163/2002 Sb.",
+        "locator": "§ 2 odst. 4 NV č. 163/2002 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2002-163",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. CCZ se připojuje viditelně, čitelně a nesmazatelně. Obal či průvodní dokumentace jsou náhradní možnosti."
+      },
+      "contentSha256": "aebf69ad1c3110a95cd27e5044b658d517438a5feb582763550bd70fc0bf64ec"
     },
     "I1": {
       "pass1": null,
@@ -8897,6 +9067,69 @@
         "findings": "Ověřen rozsah ustanovení, všechny možnosti, kartička a minitest. Pro žumpu stanoví tabulka 12 m v málo propustném a 30 m v propustném prostředí. Stejné tabulky se použijí i při umisťování zdroje vůči studni. Ověřen výklad, kartička, kontrolní otázka i minitest. Zákon č. 215/2026 Sb. vyhlášku ruší od 1. 1. 2027."
       },
       "contentSha256": "760a8832e3a89432e9bc3d7c6db5d29fe99dd4aed408e0087e27ec489825aff2"
+    },
+    "H47": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Nařízení (EU) 2024/3110",
+        "locator": "ČKAIT, Pozemní stavby, str. 35, H47; Čl. 1 a čl. 96 nařízení (EU) 2024/3110",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Jde o nový evropský rámec pro stavební výrobky. Přechod od staršího režimu upravují čl. 94 až 96. Text předpisu: https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Nařízení (EU) 2024/3110",
+        "locator": "Čl. 1 a čl. 96 nařízení (EU) 2024/3110",
+        "source": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Jde o nový evropský rámec pro stavební výrobky. Přechod od staršího režimu upravují čl. 94 až 96."
+      },
+      "contentSha256": "49c69c703639eaec900437192732c2ebc3f2f30dd2aedff9767ea6948c2bd185"
+    },
+    "H48": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Nařízení (EU) 2024/3110",
+        "locator": "ČKAIT, Pozemní stavby, str. 35, H48; Čl. 94 a 95 nařízení (EU) 2024/3110",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Většina starého nařízení byla zrušena už od 8. ledna 2026. Čl. 94 zachovává jen vyjmenované části a čl. 95 omezuje jejich použití; oba režimy se nepoužívají bez rozdílu pro všechny výrobky až do roku 2040. Text předpisu: https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Nařízení (EU) 2024/3110",
+        "locator": "Čl. 94 a 95 nařízení (EU) 2024/3110",
+        "source": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Většina starého nařízení byla zrušena už od 8. ledna 2026. Čl. 94 zachovává jen vyjmenované části a čl. 95 omezuje jejich použití; oba režimy se nepoužívají bez rozdílu pro všechny výrobky až do roku 2040."
+      },
+      "contentSha256": "67c7fa6e926ef2b0866edb51dcb70a613a39b25e123a8817b8dd98fe95b89f67"
+    },
+    "H49": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Nařízení (EU) 2024/3110",
+        "locator": "ČKAIT, Pozemní stavby, str. 35, H49; Čl. 95 odst. 3 a 8 až 10 nařízení (EU) 2024/3110",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. U skupin a kategorií rozhodují použitelné prováděcí akty podle čl. 95 odst. 9. U dosavadních harmonizovaných norem se sleduje i stažení odkazu či jiné zrušení podle odst. 3 a 10. Text předpisu: https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Nařízení (EU) 2024/3110",
+        "locator": "Čl. 95 odst. 3 a 8 až 10 nařízení (EU) 2024/3110",
+        "source": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. U skupin a kategorií rozhodují použitelné prováděcí akty podle čl. 95 odst. 9. U dosavadních harmonizovaných norem se sleduje i stažení odkazu či jiné zrušení podle odst. 3 a 10."
+      },
+      "contentSha256": "1f41f49b58e8d415f3ef18e4fca8ff8e635d51291b3a46ef5a1ed7eaba6b85a3"
     }
   },
   "chapters": {
@@ -9443,8 +9676,25 @@
       "contentSha256": "dd707dfd3caaebe36e8ef6128d8e15b390d0f791a4c828f63b78e7f15820f4f3"
     },
     "H4": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Předpisy pro stavební výrobky",
+        "locator": "Čl. 7, 9 a 11 nařízení (EU) č. 305/2011; čl. 1 a 94–96 nařízení (EU) 2024/3110; § 13c a 18 zákona č. 22/1997 Sb.; § 2, 9 a 13 NV č. 163/2002 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2002-163",
+        "version": "Právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Kontrola tří výukových bloků a třinácti otázek s klíči ČKAIT, str. 34–35."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Předpisy pro stavební výrobky",
+        "locator": "Čl. 7, 9 a 11 nařízení (EU) č. 305/2011; čl. 1 a 94–96 nařízení (EU) 2024/3110; § 13c a 18 zákona č. 22/1997 Sb.; § 2, 9 a 13 NV č. 163/2002 Sb.",
+        "source": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces",
+        "version": "Druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny údaje na dokladech, CCZ, dozor a přechodná ustanovení. H47–H49 doplněny z aktuálního vydání."
+      },
+      "contentSha256": "b9afb6e8d9daa4d98db5afd83fe3b6e7780d47eb84888c9764191da16e0796dd"
     },
     "I1": {
       "pass1": null,

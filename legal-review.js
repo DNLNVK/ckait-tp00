@@ -1464,6 +1464,42 @@ const legalReviewNotes = {
     "exam": "dobrovolné",
     "law": "Dobrovolná byla volba cesty k ETA. Pro použití dříve zveřejněných EAD a vydaných ETA nyní platí přechodné podmínky čl. 95 nařízení 2024/3110.",
     "note": "Otázka je výslovně k původnímu režimu. Při současné kontrole výrobku se ověří přechodná ustanovení."
+  },
+  "H33": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "Přehled CPR-2011 na nlfnorm.cz; čl. 95 odst. 3 nařízení (EU) 2024/3110",
+    "source": "https://www.nlfnorm.cz/normy/70/prehled-harmonizovanych-norem-k-cpr",
+    "exam": "Úřadu pro technickou normalizaci, metrologii a státní zkušebnictví, informačním portálu pro stavební výrobky",
+    "law": "Portál pomáhá s orientací. Rozhodující je zveřejnění a stav odkazu v Úředním věstníku EU, včetně případného omezení nebo stažení.",
+    "note": "Opraven odkaz na orientační přehled. Rozhodující jsou odkazy zveřejněné v Úředním věstníku EU."
+  },
+  "H35": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "Čl. 7 odst. 1 až 3 nařízení (EU) č. 305/2011",
+    "source": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX%3A02011R0305-20260529",
+    "exam": "buď v tištěné podobě nebo elektronickými prostředky",
+    "law": "Při dodávce stejného výrobku v jedné šarži jedinému uživateli může stačit jedna kopie. Čl. 7 odst. 3 umožňuje také zpřístupnění na webu za stanovených podmínek.",
+    "note": "Klíč uvádí standardní možnosti. Zpřístupnění na webu připouští čl. 7 odst. 3 za stanovených podmínek."
+  },
+  "H48": {
+    "status": "difference",
+    "checked": "2026-12-11",
+    "reference": "Čl. 94 a 95 nařízení (EU) 2024/3110",
+    "source": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces",
+    "exam": "oba předpisy platí souběžně do roku 2039",
+    "law": "Většina starého nařízení byla zrušena už od 8. ledna 2026. Čl. 94 zachovává jen vyjmenované části a čl. 95 omezuje jejich použití; oba režimy se nepoužívají bez rozdílu pro všechny výrobky až do roku 2040.",
+    "note": "Původní klíč nerozlišuje zrušení většiny nařízení v roce 2026 a jeho zachované části. Přesné datum stanoví čl. 94. Původní položka je mimo simulaci."
+  },
+  "H49": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "Čl. 95 odst. 3 a 8 až 10 nařízení (EU) 2024/3110",
+    "source": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj/ces",
+    "exam": "stavební výrobky budou přecházet pod CPR-2024 postupně tak, jak budou vznikat harmonizované normy vytvořené podle nových normalizačních požadavků",
+    "law": "U skupin a kategorií rozhodují použitelné prováděcí akty podle čl. 95 odst. 9. U dosavadních harmonizovaných norem se sleduje i stažení odkazu či jiné zrušení podle odst. 3 a 10.",
+    "note": "Postupný přechod upřesňují zejména čl. 95 odst. 9 a 10, nejen odstavec 3."
   }
 };
 const legalEdition='2026-11-25';
