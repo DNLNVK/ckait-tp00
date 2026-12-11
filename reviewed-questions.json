@@ -5115,22 +5115,28 @@
     "src": "§ 4 odst. 1 písm. a) a odst. 2 písm. a) – NV č. 193/2022 Sb."
   },
   "J1": {
+    "q": "Koho a co má podle zkušebního podkladu chránit požární bezpečnost stavby?",
     "options": [
-      "schopnost stavebních objektů bránit v případě požáru ztrátám na životech a zdraví osob, popř. zvířat a ztrátám majetku",
-      "schopnost objektu zabránit vzniku všech požárů za všech okolností",
-      "výhradně schopnost ochránit nosné konstrukce bez ohledu na životy osob",
-      "pouze schopnost zajistit ekonomický provoz stavby"
+      "Život a zdraví osob, případně zvířat, a majetek.",
+      "Pouze vlastníka stavby.",
+      "Pouze majetek.",
+      "Pouze nosné konstrukce."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "ČKAIT odkazuje na čl. 3.1 – ČSN 73 0802 ed. 2"
   },
   "J3": {
+    "q": "Jakým ukazatelem se podle zkušebního podkladu charakterizují jednotlivé požární úseky nevýrobního objektu?",
     "options": [
-      "stupněm požární bezpečnosti jednotlivých požárních úseků, na které je stavební objekt rozdělen",
-      "pouze počtem podlaží objektu",
-      "pouze třídou reakce na oheň nejpoužívanějšího materiálu",
-      "výhradně vzdáleností objektu od hasičské stanice"
+      "Stupněm požární bezpečnosti.",
+      "Celkovým počtem osob v objektu.",
+      "Pouze třídou reakce podlahy na oheň.",
+      "Pouze vzdáleností k hranici pozemku."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "ČKAIT odkazuje na čl. 7.1 – ČSN 73 0802 ed. 2"
   },
   "J4": {
     "options": [
@@ -5142,13 +5148,14 @@
     "kind": "curated"
   },
   "J5": {
+    "q": "Musí se při návrhu a provedení stavby podle přílohy I nařízení (EU) 2024/3110 omezit šíření požáru na sousední stavby?",
     "options": [
-      "musí",
-      "nemusí",
-      "musí pouze při požáru uvnitř sousední stavby",
-      "nemusí, pokud jsou sousední stavby jiného vlastníka"
+      "Ano, požadavek se týká požáru i kouře.",
+      "Ne, příloha řeší pouze šíření v jednom objektu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Příloha I, bod 2 písm. d) – nařízení (EU) 2024/3110"
   },
   "J6": {
     "options": [
@@ -5187,22 +5194,28 @@
     "kind": "curated"
   },
   "J10": {
+    "q": "Jaká je obecná nejnižší požární odolnost požárně dělicí a nosné konstrukce u stavby se třemi a více nadzemními podlažími podle § 5 odst. 2?",
     "options": [
-      "nejméně 30 minut, nestanoví-li české technické normy zde uvedené požární odolnost vyšší",
-      "nejméně 15 minut, bez ohledu na případné vyšší normové požadavky",
-      "nejméně 20 minut, pokud zvláštní norma nestanoví jinak",
-      "nejméně 10 minut"
+      "30 minut, pokud příslušná norma nestanoví vyšší požadavek.",
+      "15 minut bez ohledu na normu.",
+      "Vždy přesně 60 minut.",
+      "Vyhláška nestanoví žádnou obecnou hodnotu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 5 odst. 2 – vyhláška č. 23/2008 Sb."
   },
   "J11": {
+    "q": "Jaká je nejnižší požadovaná třída reakce na oheň hmot nášlapné vrstvy podlahy v chráněné únikové cestě?",
     "options": [
-      "nejméně Cfl-s1",
-      "nejméně Dfl-s1",
-      "nejméně Efl",
-      "nejméně Ffl"
+      "Cfl-s1.",
+      "Cfl-s2.",
+      "Dfl-s1.",
+      "Efl."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 10 odst. 3 – vyhláška č. 23/2008 Sb."
   },
   "J12": {
     "options": [
@@ -5214,23 +5227,28 @@
     "kind": "curated"
   },
   "J13": {
+    "q": "Která hodnota se použije pro vymezení požárně nebezpečného prostoru po porovnání odstupové a bezpečnostní vzdálenosti?",
     "options": [
-      "větší z těchto vzdáleností",
-      "menší z těchto vzdáleností",
-      "aritmetický průměr vzdáleností",
-      "vždy pouze odstupová vzdálenost bez porovnání"
-    ],
-    "kind": "curated"
-  },
-  "J14": {
-    "options": [
-      "600 m²",
-      "300 m²",
-      "1 200 m²",
-      "Bez omezení plochy."
+      "Větší z obou hodnot.",
+      "Menší z obou hodnot.",
+      "Aritmetický průměr.",
+      "Vždy odstupová bez porovnání."
     ],
     "kind": "curated",
-    "q": "Jaká největší plocha požárního úseku rodinného domu nebo stavby pro rodinnou rekreaci umožňuje podle uvedeného předpisu začlenit jednotlivou garáž či přístřešek pro vozidla do tohoto požárního úseku?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 11 odst. 3 – vyhláška č. 23/2008 Sb."
+  },
+  "J14": {
+    "q": "Jak velká smí být plocha požárního úseku rodinného domu nebo stavby pro rodinnou rekreaci, aby dle § 15 odst. 2 zahrnoval vymezenou jednotlivou garáž nebo přístřešek?",
+    "options": [
+      "Nejvýše 600 m².",
+      "Méně než 600 m², přesně 600 m² je vyloučeno.",
+      "Nejvýše 800 m².",
+      "Na ploše úseku nezáleží."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 15 odst. 2 – vyhláška č. 23/2008 Sb."
   },
   "J15": {
     "options": [
@@ -5242,13 +5260,16 @@
     "kind": "curated"
   },
   "J16": {
+    "q": "U kterého příkladu § 11 odst. 4 také vyžaduje vymezit požárně nebezpečný prostor?",
     "options": [
-      "volného skladu hořlavých látek, technologického zařízení, klece na skladování tlakových láhví, a výrobků a zařízení, které jsou považovány za stavbu podle zvláštního právního předpisu",
-      "pouze obytných místností bez ohledu na druh stavby",
-      "výhradně podzemních komunikací",
-      "pouze pozemků bez staveb a zařízení"
+      "U volného skladu hořlavých látek.",
+      "Pouze u staveb s nejméně třemi podlažími.",
+      "Pouze u prostor sloužících k ubytování.",
+      "Pouze u chráněných únikových cest."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 11 odst. 4 – vyhláška č. 23/2008 Sb."
   },
   "J17": {
     "options": [
@@ -5269,31 +5290,40 @@
     "kind": "curated"
   },
   "J19": {
+    "q": "Co se při umísťování a návrhu stavby posuzuje podle § 2 odst. 1 písm. a) vyhlášky o technických podmínkách požární ochrany staveb?",
     "options": [
-      "odstupové vzdálenosti a požárně nebezpečný prostor, stanovené v českých technických normách uvedených v příloze č. 1 části 1, pokud zvláštní právní předpis nestanoví jinak",
-      "výhradně barevné provedení fasády",
-      "pouze cenu pozemku",
-      "pouze počet parkovacích stání bez ohledu na požární bezpečnost"
+      "Odstupové vzdálenosti a požárně nebezpečný prostor.",
+      "Pouze cena stavby.",
+      "Pouze plocha pozemku.",
+      "Pouze počet parkovacích míst."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 1 písm. a) – vyhláška č. 23/2008 Sb."
   },
   "J20": {
+    "q": "Jaké další oblasti požární ochrany zahrnuje návrh stavby podle § 2 odst. 2 uvedené vyhlášky?",
     "options": [
-      "stavební konstrukce, technologická zařízení, evakuaci osob a zvířat, stanovené v českých technických normách uvedených v příloze č. 1 části 1, pokud zvláštní právní předpis nestanoví jinak",
-      "výhradně estetické řešení fasády",
-      "pouze termín dokončení stavby",
-      "výhradně způsob financování evakuace bez technických podmínek"
+      "Konstrukce, technologická zařízení a evakuaci osob a zvířat.",
+      "Pouze výběr povrchových úprav.",
+      "Výhradně vzdálenost k hranici pozemku.",
+      "Pouze připojení vody."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. a) a b) – vyhláška č. 23/2008 Sb."
   },
   "J21": {
+    "q": "Jakou klasifikaci má podle § 7 splnit střešní plášť v požárně nebezpečném prostoru?",
     "options": [
-      "BROOF (t3) pro požadovaný sklon",
-      "BROOF (t1) bez ohledu na požadavek t3",
-      "CROOF (t3)",
-      "FROOF (t3)"
+      "BROOF(t3) pro požadovaný sklon.",
+      "BROOF(t1) pro požadovaný sklon.",
+      "Cfl-s1.",
+      "REI 30 bez ohledu na klasifikaci střechy."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 7 – vyhláška č. 23/2008 Sb."
   },
   "J22": {
     "options": [
@@ -5305,13 +5335,16 @@
     "kind": "curated"
   },
   "J23": {
+    "q": "Co znamená požární nebezpečí podle vyhlášky o požární prevenci?",
     "options": [
-      "pravděpodobnost vzniku požáru nebo výbuchu s následným požárem",
-      "počet hasicích přístrojů v objektu",
-      "výhradně výše škody po již vzniklém požáru",
-      "pouze doba příjezdu hasičů"
+      "Pravděpodobnost vzniku požáru nebo výbuchu s následným požárem.",
+      "Předpokládanou intenzitu již vzniklého požáru.",
+      "Délku směny požární hlídky.",
+      "Dobu, po kterou konstrukce odolá požáru."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 1 písm. h) – vyhláška č. 246/2001 Sb."
   },
   "J24": {
     "options": [
@@ -5332,13 +5365,16 @@
     "kind": "curated"
   },
   "J26": {
+    "q": "Jakou nejnižší třídu reakce na oheň požaduje § 9 odst. 2 u výrobků tvořících ochranu stavby a uživatele před bleskem nebo jinými atmosférickými elektrickými výboji?",
     "options": [
-      "třídy reakce na oheň nejméně A2",
-      "třídy reakce na oheň nejméně B",
-      "třídy reakce na oheň nejméně D",
-      "třídy reakce na oheň nejméně E"
+      "A2.",
+      "B.",
+      "C.",
+      "D."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 9 odst. 2 – vyhláška č. 23/2008 Sb."
   },
   "J27": {
     "options": [
@@ -5377,13 +5413,16 @@
     "kind": "curated"
   },
   "J31": {
+    "q": "Jaká požární odolnost se podle § 18 odst. 3 požaduje u požárně dělicí a nosné konstrukce stavby zdravotnického zařízení či zařízení sociální péče?",
     "options": [
-      "s požární odolností 30 minut, nestanoví-li česká technická norma požární odolnost vyšší",
-      "s požární odolností 15 minut",
-      "s požární odolností 20 minut",
-      "bez požadavku na požární odolnost"
+      "30 minut, nestanoví-li příslušná norma vyšší odolnost.",
+      "15 minut bez výjimky.",
+      "Vždy přesně 60 minut.",
+      "Vyhláška tuto konstrukci neřeší."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 18 odst. 3 – vyhláška č. 23/2008 Sb."
   },
   "J32": {
     "options": [
@@ -5395,13 +5434,16 @@
     "kind": "curated"
   },
   "J33": {
+    "q": "Jaký požadavek na požární odolnost stanoví § 19 odst. 8 pro nosnou střechu nad shromažďovacím prostorem do 2 500 osob a pro nosnou konstrukci zajišťující stabilitu stavby?",
     "options": [
-      "s požární odolností odpovídající dvojnásobné hodnotě předpokládané doby evakuace osob, nejméně však 15 minut",
-      "s požární odolností odpovídající polovině předpokládané doby evakuace",
-      "minimálně 5 minut bez ohledu na dobu evakuace",
-      "s požární odolností rovnou době evakuace bez dalšího bezpečnostního požadavku"
+      "Dvojnásobek předpokládané doby evakuace, nejméně 15 minut.",
+      "Přesně 15 minut bez ohledu na dobu evakuace.",
+      "Předpokládaná doba evakuace bez násobení.",
+      "Dvojnásobek doby evakuace, nejméně 5 minut."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 19 odst. 8 – vyhláška č. 23/2008 Sb."
   },
   "J34": {
     "options": [

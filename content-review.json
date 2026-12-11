@@ -8331,20 +8331,71 @@
       "contentSha256": "fbd950f9dd07540f7844b279caa8ca030d9fd6780b63686f23e4b95507f306ff"
     },
     "J1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČSN 73 0802 ed. 2",
+        "locator": "ČKAIT, Pozemní stavby, str. 39, J1; ČKAIT odkazuje na čl. 3.1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Znění normy nebylo součástí veřejného podkladu."
+      },
+      "pass2": {
+        "status": "blocked",
+        "document": "ČSN 73 0802 ed. 2",
+        "locator": "ČKAIT odkazuje na čl. 3.1",
+        "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
+        "version": "Platná edice v katalogu ČAS; úplné normové znění neověřeno",
+        "checked": "2026-12-11",
+        "findings": "Potřebné přímé ověření příslušného článku normy. Studijní pomůcka vychází z klíče ČKAIT. Související cíle ochrany osob, zvířat a majetku uvádí i § 1 písm. a) vyhlášky č. 246/2001 Sb."
+      },
+      "contentSha256": "fce299b85a2c1808ab331ea34735de01360c9f09b020c515fef007aca23531a1"
     },
     "J3": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "ČSN 73 0802 ed. 2",
+        "locator": "ČKAIT, Pozemní stavby, str. 40, J3; ČKAIT odkazuje na čl. 7.1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Znění normy nebylo součástí veřejného podkladu."
+      },
+      "pass2": {
+        "status": "blocked",
+        "document": "ČSN 73 0802 ed. 2",
+        "locator": "ČKAIT odkazuje na čl. 7.1",
+        "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
+        "version": "Platná edice v katalogu ČAS; úplné normové znění neověřeno",
+        "checked": "2026-12-11",
+        "findings": "Potřebné přímé ověření příslušného článku normy. Základ a podmínky pro stanovení stupně požární bezpečnosti obsahuje i § 4 vyhlášky č. 23/2008 Sb.; znění článku normy nebylo přímo ověřeno."
+      },
+      "contentSha256": "3c6f863625cd04fbaa48d73b9b918b1fdcecce51cf40d7a9a6d2216cf5faa648"
     },
     "J4": {
       "pass1": null,
       "pass2": null
     },
     "J5": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "nařízení (EU) 2024/3110",
+        "locator": "ČKAIT, Pozemní stavby, str. 40, J5; Příloha I, bod 2 písm. d)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://eur-lex.europa.eu/eli/reg/2024/3110/oj?locale=cs"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "nařízení (EU) 2024/3110",
+        "locator": "Příloha I, bod 2 písm. d)",
+        "source": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX%3A32024R3110",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Příloha výslovně řeší šíření požáru i kouře na sousední stavby. Konkrétní odstup se z tohoto ustanovení přímo neodvozuje."
+      },
+      "contentSha256": "33cd7c5c7175ef4773ef9a67a1e36ac0846dc7d5d83f0c7bf07a99df2b9701b5"
     },
     "J6": {
       "pass1": null,
@@ -8363,32 +8414,117 @@
       "pass2": null
     },
     "J10": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 40, J10; § 5 odst. 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2008/23"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "§ 5 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2008-23",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "U požárně dělicí a nosné konstrukce posledního nadzemního podlaží a požárního úseku bez požárního rizika odkazuje druhá věta přímo na normy z přílohy č. 1 části 2."
+      },
+      "contentSha256": "106adc8674693c25f243d4ef9d161299ff5e63f31449c8a3ebdce8a9a3e1edb3"
     },
     "J11": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 40, J11; § 10 odst. 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2008/23"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "§ 10 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2008-23",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Třída se týká nášlapné vrstvy podlahy v chráněné únikové cestě. Nevypovídá o době požární odolnosti celé konstrukce."
+      },
+      "contentSha256": "812bdd0c0a04c2ae3ca2d4d185837c1232daad529573c4eb8a5505e425e858bd"
     },
     "J12": {
       "pass1": null,
       "pass2": null
     },
     "J13": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 41, J13; § 11 odst. 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2008/23"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "§ 11 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2008-23",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Při hypotetických hodnotách 4 m a 6 m se pro vymezení uplatní hodnota 6 m."
+      },
+      "contentSha256": "6a96339fa41bd16d792c8b386e68ee45160c8ff7317c0b226bd98f33297ff2fd"
     },
     "J14": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 41, J14; § 15 odst. 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2008/23"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "§ 15 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2008-23",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Hranice 600 m² se vztahuje k ploše požárního úseku a zahrnuje i přesně 600 m². Vyhláška mluví o jednotlivé garáži nebo přístřešku pro osobní, dodávková nebo jednostopá vozidla."
+      },
+      "contentSha256": "8019ce422fffe4cc767aeab3522e072f3c1ab5276c3bf9669db707043dec929a"
     },
     "J15": {
       "pass1": null,
       "pass2": null
     },
     "J16": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 41, J16; § 11 odst. 4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2008/23"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "§ 11 odst. 4",
+        "source": "https://www.zakonyprolidi.cz/cs/2008-23",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ustanovení zahrnuje také technologická zařízení, klece pro skladování tlakových lahví a výrobky či zařízení považované za stavbu."
+      },
+      "contentSha256": "5e68e28e0bc12207d3bddd71747d3ca9179153686fdb45527c30a9c5d4a0be9e"
     },
     "J17": {
       "pass1": null,
@@ -8399,24 +8535,92 @@
       "pass2": null
     },
     "J19": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 41, J19; § 2 odst. 1 písm. a)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2008/23"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "§ 2 odst. 1 písm. a)",
+        "source": "https://www.zakonyprolidi.cz/cs/2008-23",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Podmínky upřesňují ČSN z přílohy č. 1 části 1, pokud zvláštní předpis nestanoví jinak."
+      },
+      "contentSha256": "9fdd398a743aedb67c2714a8ad41292b1d814e2860d8bbc05b7f0e286ea2c9ee"
     },
     "J20": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 42, J20; § 2 odst. 2 písm. a) a b)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2008/23"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "§ 2 odst. 2 písm. a) a b)",
+        "source": "https://www.zakonyprolidi.cz/cs/2008-23",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Podmínky se uplatňují podle druhu stavby a norem z přílohy č. 1 části 1, pokud zvláštní předpis nestanoví jinak."
+      },
+      "contentSha256": "ac5016d49f7f51330912511981d9d08e1131814cc63ec0cf53962d45775eeda2"
     },
     "J21": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 42, J21; § 7",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2008/23"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "§ 7",
+        "source": "https://www.zakonyprolidi.cz/cs/2008-23",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Mimo požárně nebezpečný prostor předpis uvádí BROOF(t1). Návrh střešního pláště vychází z požadovaného sklonu podle odkazované normy."
+      },
+      "contentSha256": "c1ad49cc3aaeff2792bf02bbd72697b3e596307051ac9614e23b05670f6c12a3"
     },
     "J22": {
       "pass1": null,
       "pass2": null
     },
     "J23": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška č. 246/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 42, J23; § 1 písm. h)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2001/246"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška č. 246/2001 Sb.",
+        "locator": "§ 1 písm. h)",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-246",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Požární riziko je v § 3 vyhlášky č. 23/2008 Sb. spojeno s pravděpodobnou intenzitou případného požáru v požárním úseku nebo jeho části."
+      },
+      "contentSha256": "274be40109ec56b3563ce2a670ee089b22c34a4f57af9c88003f3d249cb19bb4"
     },
     "J24": {
       "pass1": null,
@@ -8427,8 +8631,25 @@
       "pass2": null
     },
     "J26": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 42, J26; § 9 odst. 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2008/23"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "§ 9 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2008-23",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Jde o reakci na oheň výrobků pro tento systém, nikoli o třídu požární odolnosti celé konstrukce."
+      },
+      "contentSha256": "3088a49c9c7d2bb8dcfd1eadd5ed9fd0b32f16c51ce4316442880fb684fff937"
     },
     "J27": {
       "pass1": null,
@@ -8447,16 +8668,50 @@
       "pass2": null
     },
     "J31": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 43, J31; § 18 odst. 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2008/23"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "§ 18 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2008-23",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ustanovení se vztahuje na uvedený druh staveb; vyšší normový požadavek má přednost."
+      },
+      "contentSha256": "a5ac0375be8f053b2724354d46664888424cc10c32033449b1025a663467d076"
     },
     "J32": {
       "pass1": null,
       "pass2": null
     },
     "J33": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 43, J33; § 19 odst. 8",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2008/23"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška č. 23/2008 Sb.",
+        "locator": "§ 19 odst. 8",
+        "source": "https://www.zakonyprolidi.cz/cs/2008-23",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Pokud prostor slouží více než 2 500 osobám, zůstává dvojnásobek doby evakuace, ale dolní hranice se zvyšuje na 30 minut."
+      },
+      "contentSha256": "1e4d972f7a5b90365721bdea532c0b0b4c465e98f8daf0dda04296e08b796ca3"
     },
     "J34": {
       "pass1": null,
@@ -10482,8 +10737,25 @@
       "contentSha256": "8b5249891057e3b8374b9629a53408eb7dce2356d9de7e248885915b9e572dce"
     },
     "J1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Požární bezpečnost staveb",
+        "locator": "Vyhlášky č. 23/2008 Sb. a č. 246/2001 Sb.; nařízení (EU) 2024/3110; ČSN 73 0802",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Zkontrolováno 15 zkušebních klíčů a oba bloky."
+      },
+      "pass2": {
+        "status": "blocked",
+        "document": "Požární bezpečnost staveb",
+        "locator": "J1 a J3 – články 3.1 a 7.1 dle ČKAIT",
+        "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
+        "version": "Platná edice v katalogu ČAS; úplné normové znění neověřeno",
+        "checked": "2026-12-11",
+        "findings": "Výklad a 13 položek ověřeny v předpisech. Přímé ověření dvou normových otázek je podmínkou plného přijetí kapitoly."
+      },
+      "contentSha256": "eff10c3c50beb6c8e9c0b33f2a1465a4515dc8d4268bcc3953eab4f480c39ed4"
     },
     "J2": {
       "pass1": null,

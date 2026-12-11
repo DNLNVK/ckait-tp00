@@ -128,10 +128,6 @@ const flashcardOverrides = {
     "Je pitná voda ve veřejném vodovodu součástí stavby vodovodu?",
     "Ne, pitná voda není součástí této stavby."
   ],
-  "J5": [
-    null,
-    "Ano, podle uvedeného studijního podkladu musí být šíření požáru na sousední stavby omezeno."
-  ],
   "C1": [
     "Co upravuje autorizační zákon?",
     null
@@ -356,14 +352,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "J1": [
-    "Co je požární bezpečnost staveb podle ČSN 73 0802?",
-    null
-  ],
-  "J3": [
-    "Čím je charakterizována požární bezpečnost stavebního objektu podle ČSN 73 0802?",
-    null
-  ],
   "J4": [
     "Jaká je základní jednotka šířky únikové cesty podle ČSN 73 0802?",
     null
@@ -384,28 +372,12 @@ const flashcardOverrides = {
     "Podle čeho se z hlediska požární ochrany postupuje při změnách dokončených staveb, užívání nebo údržbě?",
     null
   ],
-  "J10": [
-    "Jaká požární odolnost se požaduje u požárně dělicích a nosných konstrukcí staveb se třemi a více nadzemními podlažími podle uvedené vyhlášky?",
-    null
-  ],
-  "J11": [
-    "Jakou minimální třídu reakce na oheň musí mít nášlapná vrstva podlahy chráněné únikové cesty?",
-    null
-  ],
   "J12": [
     "Co je normativní požadavek podle vyhlášky o požární prevenci?",
     null
   ],
-  "J13": [
-    "Která ze vzdáleností se použije pro vymezení požárně nebezpečného prostoru po porovnání odstupové a bezpečnostní vzdálenosti?",
-    null
-  ],
   "J15": [
     "Jakým vybavením musí být podle vyhlášky č. 23/2008 Sb. opatřen rodinný dům a každý byt v rodinném a bytovém domě?",
-    null
-  ],
-  "J16": [
-    "U čeho dalšího musí být podle vyhlášky č. 23/2008 Sb. vymezen požárně nebezpečný prostor?",
     null
   ],
   "J17": [
@@ -416,24 +388,8 @@ const flashcardOverrides = {
     "Jaká třída reakce na oheň se požaduje pro povrchové úpravy stěn, stropů a podhledů vnitřního shromažďovacího prostoru?",
     null
   ],
-  "J19": [
-    "Na jaké technické podmínky požární ochrany se dbá při umisťování a návrhu stavby podle uvedené vyhlášky?",
-    null
-  ],
-  "J20": [
-    "Jaké další technické podmínky požární ochrany se podle druhu stavby uplatňují při návrhu?",
-    null
-  ],
-  "J21": [
-    "Jakou klasifikaci musí mít střešní plášť v požárně nebezpečném prostoru?",
-    null
-  ],
   "J22": [
     "Jaké dveře se nesmějí použít na únikové cestě ve vyjmenovaných školských stavbách a stavbách s dětskou skupinou podle vyhlášky č. 23/2008 Sb.?",
-    null
-  ],
-  "J23": [
-    "Co je požární nebezpečí podle vyhlášky o požární prevenci?",
     null
   ],
   "J24": [
@@ -442,10 +398,6 @@ const flashcardOverrides = {
   ],
   "J25": [
     "Kdo koordinuje funkce vzájemně se ovlivňujících požárně bezpečnostních zařízení při projektování?",
-    null
-  ],
-  "J26": [
-    "Jakou minimální třídu reakce na oheň musí mít výrobky tvořící systém ochrany před bleskem podle podkladu?",
     null
   ],
   "J27": [
@@ -464,16 +416,8 @@ const flashcardOverrides = {
     "Co musí být navrženo na každém podlaží ubytovacího zařízení s nejméně třemi NP a kapacitou alespoň 20 osob?",
     null
   ],
-  "J31": [
-    "Jaké požadavky platí pro požárně dělicí a nosné konstrukce zdravotnických a sociálních zařízení?",
-    null
-  ],
   "J32": [
     "Jaké vybavení se vyžaduje v servisu nebo opravně také pro vozidla na plynná paliva?",
-    null
-  ],
-  "J33": [
-    "Jak se navrhuje nosná konstrukce střechy nad shromažďovacím prostorem do 2500 osob a konstrukce zajišťující stabilitu stavby?",
     null
   ],
   "J34": [

@@ -1594,6 +1594,46 @@ const legalReviewNotes = {
     "exam": "nejméně 30 dnů před zahájením práce a dále vždy, když dojde ke změně pracovních podmínek, které pravděpodobně budou mít za následek zvýšení expozice azbestového prachu nebo prachu z materiálů, které azbest obsahují; náležitosti hlášení stanoví prováděcí právní předpis",
     "law": "Hlášení se podává znovu při změně ohlášených údajů nebo při změně pracovních podmínek, která pravděpodobně zvýší expozici. K hlášení se přikládá osvědčení o školení. Zákon upravuje také projednání opatření a rozhodnutí o povolení práce.",
     "note": "Lhůta souhlasí. Znění zákona obsahuje i změnu ohlášených údajů, doklad o školení, rozhodnutí o povolení a širší okruh osob v odstavci 5."
+  },
+  "J1": {
+    "status": "blocked",
+    "checked": "2026-12-11",
+    "reference": "ČKAIT odkazuje na čl. 3.1, ČSN 73 0802 ed. 2",
+    "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
+    "supportingSource": "https://e-sbirka.gov.cz/sb/2001/246",
+    "exam": "schopnost stavebních objektů bránit v případě požáru ztrátám na životech a zdraví osob, popř. zvířat a ztrátám majetku",
+    "law": "Studijní pomůcka vychází z klíče ČKAIT. Související cíle ochrany osob, zvířat a majetku uvádí i § 1 písm. a) vyhlášky č. 246/2001 Sb.",
+    "note": "Ověřen je klíč ČKAIT. Přesné znění a umístění citované definice v platné ČSN vyžaduje přístup k normě. Otázka se nyní nepoužívá v bodované simulaci."
+  },
+  "J3": {
+    "status": "blocked",
+    "checked": "2026-12-11",
+    "reference": "ČKAIT odkazuje na čl. 7.1, ČSN 73 0802 ed. 2",
+    "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
+    "supportingSource": "https://e-sbirka.gov.cz/sb/2008/23",
+    "exam": "stupněm požární bezpečnosti jednotlivých požárních úseků, na které je stavební objekt rozdělen",
+    "law": "Základ a podmínky pro stanovení stupně požární bezpečnosti obsahuje i § 4 vyhlášky č. 23/2008 Sb.; znění článku normy nebylo přímo ověřeno.",
+    "note": "Ověřen je klíč ČKAIT a veřejná vyhláška. Normové znění a číslování článku zatím není ověřeno; otázka se nepoužívá v bodované simulaci."
+  },
+  "J10": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 5 odst. 2, vyhláška č. 23/2008 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2008/23",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2008-23",
+    "exam": "nejméně 30 minut, nestanoví-li české technické normy zde uvedené požární odolnost vyšší",
+    "law": "U požárně dělicí a nosné konstrukce posledního nadzemního podlaží a požárního úseku bez požárního rizika odkazuje druhá věta přímo na normy z přílohy č. 1 části 2.",
+    "note": "Klíč uvádí obecné pravidlo. Pro konkrétní návrh je podstatná i druhá věta § 5 odst. 2."
+  },
+  "J14": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 15 odst. 2, vyhláška č. 23/2008 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2008/23",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2008-23",
+    "exam": "není-li plocha požárního úseku rodinného domu nebo stavby pro rodinnou rekreaci větší než 600 m2",
+    "law": "Hranice 600 m² se vztahuje k ploše požárního úseku a zahrnuje i přesně 600 m². Vyhláška mluví o jednotlivé garáži nebo přístřešku pro osobní, dodávková nebo jednostopá vozidla.",
+    "note": "Zkušební otázka říká „mohou být“; vyhláška při vymezené ploše používá „je součástí tohoto požárního úseku“."
   }
 };
 const legalEdition='2026-11-25';

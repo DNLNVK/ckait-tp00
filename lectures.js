@@ -10125,18 +10125,18 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "J",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákon 133/1985 Sb.; vyhlášky 23/2008 Sb., 246/2001 Sb., 460/2021 Sb.; normové otázky podle podkladu ČKAIT, nikoli nezávisle ověřené úplné texty ČSN. Číselné hodnoty platí v kontextu uvedeného předpisu; bezpečnost konkrétní práce posuzuj samostatně.",
+    "source": "ČKAIT, vydání V1 ze 4. 12. 2026, str. 39–43; vyhlášky č. 23/2008 Sb. a č. 246/2001 Sb.; nařízení (EU) 2024/3110. Předpisy ověřeny k 11. 12. 2026. U J1 a J3 je doložen klíč ČKAIT; přímé ověření článků ČSN 73 0802 zatím chybí.",
     "blocks": [
       {
         "title": "Požární riziko, úseky a ochrana okolí",
         "intro": "Požární bezpečnost je soubor opatření, který omezuje následky požáru. Neznamená jistotu, že požár nikdy nevznikne.",
         "paragraphs": [
-          "Podle zkušebního podkladu je požární bezpečnost schopnost stavby bránit ztrátám na životech, zdraví a majetku při požáru. Požární nebezpečí je pravděpodobnost vzniku požáru nebo výbuchu s následným požárem. Objekt se dělí na požární úseky, jejichž požární bezpečnost se charakterizuje stupněm požární bezpečnosti (SPB).",
-          "Požární úsek je oddělený prostor, u něhož se posuzuje šíření požáru a požadavky na konstrukce. Návrh zahrnuje nosné a dělicí konstrukce, technologie, evakuaci osob a zvířat a požárně nebezpečný prostor. Omezení šíření požáru na sousední objekty je základní požadavek.",
-          "Rozhodnutí o dělení na úseky, SPB a požadavcích musí vycházet z konkrétního požárně bezpečnostního řešení (PBŘ). Jednoduchá výměra podlaží sama neumožňuje stanovit požární bezpečnost."
+          "Při návrhu se vymezují požární úseky a určuje se pravděpodobná intenzita případného požáru v nich, tedy požární riziko. Požární nebezpečí podle vyhlášky o požární prevenci je pravděpodobnost, že požár vznikne nebo že po výbuchu nastane požár.",
+          "Stupeň požární bezpečnosti vyjadřuje, jak konstrukce úseku jako celek odolávají účinkům požáru z hlediska jeho šíření a stability stavby. V režimu § 4 odst. 1 se posuzuje riziko, konstrukční systém a výška nebo počet podlaží s ohledem na umístění úseku. § 4 odst. 2 vymezuje postup, při kterém se tento stupeň nestanovuje.",
+          "Podle druhu stavby se při návrhu řeší odstupy, požárně nebezpečný prostor, konstrukce, technologie a evakuace osob a zvířat. Evropské nařízení zahrnuje omezení šíření požáru i kouře na sousední stavby."
         ],
-        "example": "Objekt obsahuje administrativní část a sklad. Rozdílné využití a požární podmínky mohou vést k oddělení do požárních úseků; konkrétní řešení určí odborný návrh.",
-        "key": "Požární nebezpečí = pravděpodobnost; požární bezpečnost = omezení následků; SPB se vztahuje k požárním úsekům.",
+        "example": "U skladu a kanceláří ve stejné budově se nejprve posoudí vymezení požárních úseků a riziko v nich. Z pouhého počtu nadzemních podlaží určení stupně požární bezpečnosti nevyplývá.",
+        "key": "Nebezpečí popisuje pravděpodobnost vzniku; riziko podle § 3 pravděpodobnou intenzitu. Stupeň požární bezpečnosti se vztahuje ke konstrukcím úseku jako celku.",
         "ids": [
           "J1",
           "J3",
@@ -10146,27 +10146,29 @@ const lectureData = [
           "J23"
         ],
         "check": {
-          "q": "Charakterizuje požární bezpečnost objektu pouze počet nadzemních podlaží?",
+          "q": "Co podle § 3 vyhlášky č. 23/2008 Sb. popisuje požární riziko?",
           "a": [
-            "Ne, podklad uvádí SPB jednotlivých požárních úseků.",
-            "Ano.",
-            "Ano, bez ohledu na využití."
+            "Pravděpodobnou intenzitu případného požáru v požárním úseku nebo jeho části.",
+            "Počet zaměstnanců.",
+            "Samotnou pravděpodobnost vzniku požáru."
           ],
           "correct": 0,
-          "why": "ČSN 73 0802 podle studijního podkladu pracuje s požárními úseky."
+          "why": "Požární riziko je v § 3 vyhlášky č. 23/2008 Sb. spojeno s pravděpodobnou intenzitou případného požáru v požárním úseku nebo jeho části."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Vyhláška č. 23/2008 Sb., § 2 až 4; vyhláška č. 246/2001 Sb., § 1 písm. a) a h); nařízení (EU) 2024/3110, příloha I bod 2 písm. d). ČSN 73 0802 u J1 a J3: pouze doložený klíč ČKAIT."
+        ]
       },
       {
         "title": "Požární odolnost, reakce na oheň a odstupy",
         "intro": "Požární odolnost konstrukce není totéž co reakce materiálu na oheň. Rozlišuj také požární odstup od běžného stavebního odstupu.",
         "paragraphs": [
-          "Požární odolnost vyjadřuje čas zachování požadované funkce konstrukce při požáru (například R únosnost, E celistvost, I izolace). U staveb se 3 a více NP a u uvedených zdravotnických či sociálních zařízení stanoví vyhláška minimálně 30 minut pro požárně dělicí a nosné konstrukce, pokud normy nevyžadují více.",
-          "Reakce na oheň hodnotí příspěvek výrobku k rozvoji požáru: nášlapná vrstva CHÚC nejméně Cfl-s1, výrobky systému ochrany před bleskem nejméně A2. Střešní plášť v požárně nebezpečném prostoru má podle podkladu klasifikaci BROOF(t3) pro požadovaný sklon. Tyto klasifikace se navzájem nenahrazují.",
-          "Pro požárně nebezpečný prostor se porovnává odstupová a bezpečnostní vzdálenost; použije se větší. Posuzují se i vybrané venkovní sklady a technologie. Jednotlivá garáž či přístřešek může být součástí požárního úseku RD či rekreační stavby při ploše úseku nejvýše 600 m² a splnění dalších podmínek.",
-          "Nosná konstrukce střechy nad shromažďovacím prostorem do 2 500 osob a konstrukce zajišťující stabilitu mají dle podkladu odolnost dvojnásobku předpokládané doby evakuace, nejméně 15 minut."
+          "Pro požárně dělicí a nosné konstrukce stavby se třemi a více nadzemními podlažími vychází § 5 odst. 2 obecně z nejméně 30 minut, pokud norma nevyžaduje více. U požárně dělicí a nosné konstrukce posledního nadzemního podlaží a požárního úseku bez požárního rizika odkazuje druhá věta přímo na normy z přílohy č. 1 části 2. U staveb zdravotnických zařízení a zařízení sociální péče řeší hodnotu 30 minut samostatně § 18 odst. 3.",
+          "Cfl-s1 je minimální třída reakce na oheň pro nášlapnou vrstvu podlahy chráněné únikové cesty; pro výrobky systému ochrany před bleskem předpis uvádí nejméně A2. Střešní plášť v požárně nebezpečném prostoru má podle § 7 klasifikaci BROOF(t3) pro požadovaný sklon.",
+          "Pro vymezení požárně nebezpečného prostoru se použije vyšší z odstupové a bezpečnostní vzdálenosti. Vyhláška řeší i vybrané sklady a technologie. Pokud požární úsek rodinného domu nebo stavby pro rodinnou rekreaci nepřesáhne 600 m², § 15 odst. 2 do něj zahrnuje vymezenou jednotlivou garáž nebo přístřešek.",
+          "U nosné střechy nad shromažďovacím prostorem a nosné konstrukce zajišťující stabilitu stavby platí dvojnásobek předpokládané doby evakuace, nejméně 15 minut. Pokud prostor slouží více než 2 500 osobám, zůstává dvojnásobek doby evakuace, ale dolní hranice se zvyšuje na 30 minut."
         ],
-        "example": "Při předpokládané době evakuace 12 minut vychází z uvedeného pravidla 24 minut. Skutečná požadovaná klasifikace a případný vyšší požadavek se určí v PBŘ. Výsledek neznamená, že libovolná konstrukce s údajem 24 minut vyhoví.",
+        "example": "Při předpokládané době evakuace 12 minut vychází dvojnásobek na 24 minut. Při kapacitě přes 2 500 osob se ale podle § 19 odst. 8 uplatní nejméně 30 minut.",
         "key": "Odolnost = čas/funkce, reakce = chování výrobku, odstup = větší rozhodná vzdálenost.",
         "ids": [
           "J10",
@@ -10189,206 +10191,207 @@ const lectureData = [
           "correct": 0,
           "why": "Reakce na oheň a požární odolnost jsou různé klasifikace."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Vyhláška č. 23/2008 Sb., § 5 odst. 2, § 7, § 9 odst. 2, § 10 odst. 3, § 11 odst. 1, 3 a 4, § 15 odst. 2, § 18 odst. 3, § 19 odst. 8."
+        ]
       }
     ],
     "exam": [
       {
         "id": "J1",
-        "q": "Pod pojmem požární bezpečnost staveb pro účely ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty, se rozumí…",
+        "q": "Koho a co má podle zkušebního podkladu chránit požární bezpečnost stavby?",
         "a": [
-          "schopnost stavebních objektů bránit v případě požáru ztrátám na životech a zdraví osob, popř. zvířat a ztrátám majetku",
-          "schopnost objektu zabránit vzniku všech požárů za všech okolností",
-          "výhradně schopnost ochránit nosné konstrukce bez ohledu na životy osob",
-          "pouze schopnost zajistit ekonomický provoz stavby"
+          "Život a zdraví osob, případně zvířat, a majetek.",
+          "Pouze vlastníka stavby.",
+          "Pouze majetek.",
+          "Pouze nosné konstrukce."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Požární nebezpečí = pravděpodobnost; požární bezpečnost = omezení následků; SPB se vztahuje k požárním úsekům. Právní opora: čl. 3.1 ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty."
+        "why": "Studijní pomůcka vychází z klíče ČKAIT. Související cíle ochrany osob, zvířat a majetku uvádí i § 1 písm. a) vyhlášky č. 246/2001 Sb."
       },
       {
         "id": "J3",
-        "q": "Požární bezpečnost stavebního objektu je podle ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty charakterizována…",
+        "q": "Jakým ukazatelem se podle zkušebního podkladu charakterizují jednotlivé požární úseky nevýrobního objektu?",
         "a": [
-          "stupněm požární bezpečnosti jednotlivých požárních úseků, na které je stavební objekt rozdělen",
-          "pouze počtem podlaží objektu",
-          "pouze třídou reakce na oheň nejpoužívanějšího materiálu",
-          "výhradně vzdáleností objektu od hasičské stanice"
+          "Stupněm požární bezpečnosti.",
+          "Celkovým počtem osob v objektu.",
+          "Pouze třídou reakce podlahy na oheň.",
+          "Pouze vzdáleností k hranici pozemku."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Požární nebezpečí = pravděpodobnost; požární bezpečnost = omezení následků; SPB se vztahuje k požárním úsekům. Právní opora: čl. 7.1 ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty."
+        "why": "Základ a podmínky pro stanovení stupně požární bezpečnosti obsahuje i § 4 vyhlášky č. 23/2008 Sb.; znění článku normy nebylo přímo ověřeno."
       },
       {
         "id": "J5",
-        "q": "Musí být stavba podle nařízení Evropského parlamentu a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS, navržena a postavena takovým způsobem, aby v případě požáru bylo omezeno šíření požáru na sousední stavby?",
+        "q": "Musí se při návrhu a provedení stavby podle přílohy I nařízení (EU) 2024/3110 omezit šíření požáru na sousední stavby?",
         "a": [
-          "musí",
-          "nemusí",
-          "musí pouze při požáru uvnitř sousední stavby",
-          "nemusí, pokud jsou sousední stavby jiného vlastníka"
+          "Ano, požadavek se týká požáru i kouře.",
+          "Ne, příloha řeší pouze šíření v jednom objektu."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Požární nebezpečí = pravděpodobnost; požární bezpečnost = omezení následků; SPB se vztahuje k požárním úsekům. Právní opora: příloha 1, bod 2c) k nařízení Evropského parlamentu a Rady (EU) č. 305/2011, kterým se stanoví harmonizované podmínky pro uvádění stavebních výrobků na trh a kterým se zrušuje směrnice Rady 89/106/EHS\"."
+        "why": "Příloha výslovně řeší šíření požáru i kouře na sousední stavby. Konkrétní odstup se z tohoto ustanovení přímo neodvozuje."
       },
       {
         "id": "J19",
-        "q": "Stavba musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, umístěna a navržena tak, aby podle druhu splňovala technické podmínky požární ochrany, například na…",
+        "q": "Co se při umísťování a návrhu stavby posuzuje podle § 2 odst. 1 písm. a) vyhlášky o technických podmínkách požární ochrany staveb?",
         "a": [
-          "odstupové vzdálenosti a požárně nebezpečný prostor, stanovené v českých technických normách uvedených v příloze č. 1 části 1, pokud zvláštní právní předpis nestanoví jinak",
-          "výhradně barevné provedení fasády",
-          "pouze cenu pozemku",
-          "pouze počet parkovacích stání bez ohledu na požární bezpečnost"
+          "Odstupové vzdálenosti a požárně nebezpečný prostor.",
+          "Pouze cena stavby.",
+          "Pouze plocha pozemku.",
+          "Pouze počet parkovacích míst."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Požární nebezpečí = pravděpodobnost; požární bezpečnost = omezení následků; SPB se vztahuje k požárním úsekům. Právní opora: § 2 odst. 1 písm. a) vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "Podmínky upřesňují ČSN z přílohy č. 1 části 1, pokud zvláštní předpis nestanoví jinak."
       },
       {
         "id": "J20",
-        "q": "Při navrhování stavby musí být ve smyslu vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, podle druhu stavby dále splněny technické podmínky požární ochrany na…",
+        "q": "Jaké další oblasti požární ochrany zahrnuje návrh stavby podle § 2 odst. 2 uvedené vyhlášky?",
         "a": [
-          "stavební konstrukce, technologická zařízení, evakuaci osob a zvířat, stanovené v českých technických normách uvedených v příloze č. 1 části 1, pokud zvláštní právní předpis nestanoví jinak",
-          "výhradně estetické řešení fasády",
-          "pouze termín dokončení stavby",
-          "výhradně způsob financování evakuace bez technických podmínek"
+          "Konstrukce, technologická zařízení a evakuaci osob a zvířat.",
+          "Pouze výběr povrchových úprav.",
+          "Výhradně vzdálenost k hranici pozemku.",
+          "Pouze připojení vody."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Požární nebezpečí = pravděpodobnost; požární bezpečnost = omezení následků; SPB se vztahuje k požárním úsekům. Právní opora: § 2 odst. 2 písm. a) a b) vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "Podmínky se uplatňují podle druhu stavby a norem z přílohy č. 1 části 1, pokud zvláštní předpis nestanoví jinak."
       },
       {
         "id": "J23",
-        "q": "Pro účely vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci), je požární nebezpečí definováno jako…",
+        "q": "Co znamená požární nebezpečí podle vyhlášky o požární prevenci?",
         "a": [
-          "pravděpodobnost vzniku požáru nebo výbuchu s následným požárem",
-          "počet hasicích přístrojů v objektu",
-          "výhradně výše škody po již vzniklém požáru",
-          "pouze doba příjezdu hasičů"
+          "Pravděpodobnost vzniku požáru nebo výbuchu s následným požárem.",
+          "Předpokládanou intenzitu již vzniklého požáru.",
+          "Délku směny požární hlídky.",
+          "Dobu, po kterou konstrukce odolá požáru."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Požární nebezpečí = pravděpodobnost; požární bezpečnost = omezení následků; SPB se vztahuje k požárním úsekům. Právní opora: § 1 písm. h) vyhlášky č. 246/2001 Sb., o stanovení podmínek požární bezpečnosti a výkonu státního požárního dozoru (vyhláška o požární prevenci)."
+        "why": "Požární riziko je v § 3 vyhlášky č. 23/2008 Sb. spojeno s pravděpodobnou intenzitou případného požáru v požárním úseku nebo jeho části."
       },
       {
         "id": "J10",
-        "q": "Požárně dělicí a nosná stavební konstrukce u stavby se 3 a více nadzemními podlažími musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, navržena s požární odolností…",
+        "q": "Jaká je obecná nejnižší požární odolnost požárně dělicí a nosné konstrukce u stavby se třemi a více nadzemními podlažími podle § 5 odst. 2?",
         "a": [
-          "nejméně 30 minut, nestanoví-li české technické normy zde uvedené požární odolnost vyšší",
-          "nejméně 15 minut, bez ohledu na případné vyšší normové požadavky",
-          "nejméně 20 minut, pokud zvláštní norma nestanoví jinak",
-          "nejméně 10 minut"
+          "30 minut, pokud příslušná norma nestanoví vyšší požadavek.",
+          "15 minut bez ohledu na normu.",
+          "Vždy přesně 60 minut.",
+          "Vyhláška nestanoví žádnou obecnou hodnotu."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Odolnost = čas/funkce, reakce = chování výrobku, odstup = větší rozhodná vzdálenost. Právní opora: § 5 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "U požárně dělicí a nosné konstrukce posledního nadzemního podlaží a požárního úseku bez požárního rizika odkazuje druhá věta přímo na normy z přílohy č. 1 části 2."
       },
       {
         "id": "J11",
-        "q": "Nášlapná vrstva podlahy v chráněné únikové cestě musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, navržena z hmot třídy reakce na oheň…",
+        "q": "Jaká je nejnižší požadovaná třída reakce na oheň hmot nášlapné vrstvy podlahy v chráněné únikové cestě?",
         "a": [
-          "nejméně Cfl-s1",
-          "nejméně Dfl-s1",
-          "nejméně Efl",
-          "nejméně Ffl"
+          "Cfl-s1.",
+          "Cfl-s2.",
+          "Dfl-s1.",
+          "Efl."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Odolnost = čas/funkce, reakce = chování výrobku, odstup = větší rozhodná vzdálenost. Právní opora: § 10 odst. 3 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "Třída se týká nášlapné vrstvy podlahy v chráněné únikové cestě. Nevypovídá o době požární odolnosti celé konstrukce."
       },
       {
         "id": "J13",
-        "q": "Odstupová vzdálenost se podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, musí porovnat s bezpečnostní vzdáleností. Pro vymezení požárně nebezpečného prostoru se použije…",
+        "q": "Která hodnota se použije pro vymezení požárně nebezpečného prostoru po porovnání odstupové a bezpečnostní vzdálenosti?",
         "a": [
-          "větší z těchto vzdáleností",
-          "menší z těchto vzdáleností",
-          "aritmetický průměr vzdáleností",
-          "vždy pouze odstupová vzdálenost bez porovnání"
+          "Větší z obou hodnot.",
+          "Menší z obou hodnot.",
+          "Aritmetický průměr.",
+          "Vždy odstupová bez porovnání."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Odolnost = čas/funkce, reakce = chování výrobku, odstup = větší rozhodná vzdálenost. Právní opora: § 11 odst. 3 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "Při hypotetických hodnotách 4 m a 6 m se pro vymezení uplatní hodnota 6 m."
       },
       {
         "id": "J14",
-        "q": "Jaká největší plocha požárního úseku rodinného domu nebo stavby pro rodinnou rekreaci umožňuje podle uvedeného předpisu začlenit jednotlivou garáž či přístřešek pro vozidla do tohoto požárního úseku?",
+        "q": "Jak velká smí být plocha požárního úseku rodinného domu nebo stavby pro rodinnou rekreaci, aby dle § 15 odst. 2 zahrnoval vymezenou jednotlivou garáž nebo přístřešek?",
         "a": [
-          "600 m²",
-          "300 m²",
-          "1 200 m²",
-          "Bez omezení plochy."
+          "Nejvýše 600 m².",
+          "Méně než 600 m², přesně 600 m² je vyloučeno.",
+          "Nejvýše 800 m².",
+          "Na ploše úseku nezáleží."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Odolnost = čas/funkce, reakce = chování výrobku, odstup = větší rozhodná vzdálenost. Právní opora: § 15 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "Hranice 600 m² se vztahuje k ploše požárního úseku a zahrnuje i přesně 600 m². Vyhláška mluví o jednotlivé garáži nebo přístřešku pro osobní, dodávková nebo jednostopá vozidla."
       },
       {
         "id": "J16",
-        "q": "Požárně nebezpečný prostor musí být vymezen podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, rovněž u…",
+        "q": "U kterého příkladu § 11 odst. 4 také vyžaduje vymezit požárně nebezpečný prostor?",
         "a": [
-          "volného skladu hořlavých látek, technologického zařízení, klece na skladování tlakových láhví, a výrobků a zařízení, které jsou považovány za stavbu podle zvláštního právního předpisu",
-          "pouze obytných místností bez ohledu na druh stavby",
-          "výhradně podzemních komunikací",
-          "pouze pozemků bez staveb a zařízení"
+          "U volného skladu hořlavých látek.",
+          "Pouze u staveb s nejméně třemi podlažími.",
+          "Pouze u prostor sloužících k ubytování.",
+          "Pouze u chráněných únikových cest."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Odolnost = čas/funkce, reakce = chování výrobku, odstup = větší rozhodná vzdálenost. Právní opora: § 11 odst. 4 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "Ustanovení zahrnuje také technologická zařízení, klece pro skladování tlakových lahví a výrobky či zařízení považované za stavbu."
       },
       {
         "id": "J21",
-        "q": "Střešní plášť, který se nachází v požárně nebezpečném prostoru, musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, navržen s klasifikací…",
+        "q": "Jakou klasifikaci má podle § 7 splnit střešní plášť v požárně nebezpečném prostoru?",
         "a": [
-          "BROOF (t3) pro požadovaný sklon",
-          "BROOF (t1) bez ohledu na požadavek t3",
-          "CROOF (t3)",
-          "FROOF (t3)"
+          "BROOF(t3) pro požadovaný sklon.",
+          "BROOF(t1) pro požadovaný sklon.",
+          "Cfl-s1.",
+          "REI 30 bez ohledu na klasifikaci střechy."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Odolnost = čas/funkce, reakce = chování výrobku, odstup = větší rozhodná vzdálenost. Právní opora: § 7 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "Mimo požárně nebezpečný prostor předpis uvádí BROOF(t1). Návrh střešního pláště vychází z požadovaného sklonu podle odkazované normy."
       },
       {
         "id": "J26",
-        "q": "Zařízení tvořící systém ochrany stavby a jejího uživatele před bleskem nebo jinými atmosférickými elektrickými výboji musí být navrženo z výrobků…",
+        "q": "Jakou nejnižší třídu reakce na oheň požaduje § 9 odst. 2 u výrobků tvořících ochranu stavby a uživatele před bleskem nebo jinými atmosférickými elektrickými výboji?",
         "a": [
-          "třídy reakce na oheň nejméně A2",
-          "třídy reakce na oheň nejméně B",
-          "třídy reakce na oheň nejméně D",
-          "třídy reakce na oheň nejméně E"
+          "A2.",
+          "B.",
+          "C.",
+          "D."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Odolnost = čas/funkce, reakce = chování výrobku, odstup = větší rozhodná vzdálenost. Právní opora: § 9 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "Jde o reakci na oheň výrobků pro tento systém, nikoli o třídu požární odolnosti celé konstrukce."
       },
       {
         "id": "J31",
-        "q": "Požárně dělicí a nosná stavební konstrukce stavby zdravotnického zařízení a zařízení sociální péče musí být navržena…",
+        "q": "Jaká požární odolnost se podle § 18 odst. 3 požaduje u požárně dělicí a nosné konstrukce stavby zdravotnického zařízení či zařízení sociální péče?",
         "a": [
-          "s požární odolností 30 minut, nestanoví-li česká technická norma požární odolnost vyšší",
-          "s požární odolností 15 minut",
-          "s požární odolností 20 minut",
-          "bez požadavku na požární odolnost"
+          "30 minut, nestanoví-li příslušná norma vyšší odolnost.",
+          "15 minut bez výjimky.",
+          "Vždy přesně 60 minut.",
+          "Vyhláška tuto konstrukci neřeší."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Odolnost = čas/funkce, reakce = chování výrobku, odstup = větší rozhodná vzdálenost. Právní opora: § 18 odst. 3 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "Ustanovení se vztahuje na uvedený druh staveb; vyšší normový požadavek má přednost."
       },
       {
         "id": "J33",
-        "q": "Nosná konstrukce střechy nad shromažďovacím prostorem (sloužícím maximálně pro 2500 osob) a nosná konstrukce zajišťující stabilitu stavby musí být navržena…",
+        "q": "Jaký požadavek na požární odolnost stanoví § 19 odst. 8 pro nosnou střechu nad shromažďovacím prostorem do 2 500 osob a pro nosnou konstrukci zajišťující stabilitu stavby?",
         "a": [
-          "s požární odolností odpovídající dvojnásobné hodnotě předpokládané doby evakuace osob, nejméně však 15 minut",
-          "s požární odolností odpovídající polovině předpokládané doby evakuace",
-          "minimálně 5 minut bez ohledu na dobu evakuace",
-          "s požární odolností rovnou době evakuace bez dalšího bezpečnostního požadavku"
+          "Dvojnásobek předpokládané doby evakuace, nejméně 15 minut.",
+          "Přesně 15 minut bez ohledu na dobu evakuace.",
+          "Předpokládaná doba evakuace bez násobení.",
+          "Dvojnásobek doby evakuace, nejméně 5 minut."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Odolnost = čas/funkce, reakce = chování výrobku, odstup = větší rozhodná vzdálenost. Právní opora: § 19 odst. 8 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "Pokud prostor slouží více než 2 500 osobám, zůstává dvojnásobek doby evakuace, ale dolní hranice se zvyšuje na 30 minut."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "J2",
