@@ -232,10 +232,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "O26": [
-    "Co se označuje jako stavba pro energetickou bezpečnost?",
-    null
-  ],
   "P1": [
     "Co je zajišťování sítě elektronických komunikací?",
     null

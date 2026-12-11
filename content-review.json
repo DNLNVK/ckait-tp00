@@ -11166,36 +11166,172 @@
       "contentSha256": "5ce6e4560c857e451c0821abcca2a5fcec939b5a3e6f1edb0d44adb0489019d4"
     },
     "O19": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, O19; § 2 odst. 2 písm. c) bod 14",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf#page=51",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s originálem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 2 odst. 2 písm. c) bod 14",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Soustava slouží pro vytápění, chlazení, ohřev vody a technologické procesy. Zřizuje se a provozuje ve veřejném zájmu."
+      },
+      "contentSha256": "693c92a379d2e2de9c73663fb5f3bc86d726f018706b96f375e50cfd21ce3687"
     },
     "O21": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, O21; § 2 odst. 2 písm. c) bod 7",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf#page=51",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s originálem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 2 odst. 2 písm. c) bod 7",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Rozhoduje místo plnění stanovené ve smlouvě. Předávací stanice a odběrné místo mají odlišné definice."
+      },
+      "contentSha256": "71154e102f9c160d0aa3f79341a11f3eca4488471e6076762d00dba10bfaecd7"
     },
     "O22": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, O22; § 2 odst. 2 písm. c) bod 8",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf#page=51",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s originálem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 2 odst. 2 písm. c) bod 8",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Odběrné zařízení zahrnuje technickou část pro odběr a spotřebu, zatímco odběrné místo označuje smluvní místo plnění."
+      },
+      "contentSha256": "0839bc83d76cb84870882aa5942b47de48908cbe1faaddf72b3cf5e3ba309311"
     },
     "O23": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, O23; § 2 odst. 2 písm. c) body 12 a 15",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf#page=51",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s originálem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 2 odst. 2 písm. c) body 12 a 15",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Objektem může být jedna stavba i více staveb propojených společným odběrným tepelným zařízením."
+      },
+      "contentSha256": "f0ad715ad215704f8aa7ef5e69752ea0d826243547671d8bf10d8810ce0c986a"
     },
     "O24": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, O24; § 87 odst. 1 až 5",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf#page=51",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s originálem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 87 odst. 1 až 5",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Pásmo podle § 87 poskytuje prostor pro ochranu zařízení a okolí. Pro rozvod procházející budovou se pásmo nevymezuje; zařízení musí zůstat při stavební činnosti chráněno."
+      },
+      "contentSha256": "1841ea2a1eee48582db1985ea8b11b391295f73b8f23df5f75aac44ddb8792ee"
     },
     "O25": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "liniový zákon č. 416/2009 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, O25; § 1 odst. 4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf#page=51",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s originálem. Primární zdroj: https://e-sbirka.gov.cz/sb/2009/416"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "liniový zákon č. 416/2009 Sb.",
+        "locator": "§ 1 odst. 4",
+        "source": "https://www.zakonyprolidi.cz/cs/2009-416",
+        "version": "Právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Zákon obsahuje i územní podmínku ve vztahu k územnímu rozvojovému plánu a zásadám územního rozvoje. Formulace klíče vypočítává především druhy staveb."
+      },
+      "contentSha256": "e10c7f13490ee3e1812ede9c98b42be94ff24bb3cba6927de5a38e307584d200"
     },
     "O26": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "liniový zákon č. 416/2009 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, O26; § 1 odst. 5 písm. c) a d); čl. LXIV bod 2 a čl. LXXXV zákona č. 215/2026 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf#page=51",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s originálem. Primární zdroj: https://e-sbirka.gov.cz/sb/2009/416"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "liniový zákon č. 416/2009 Sb.",
+        "locator": "§ 1 odst. 5 písm. c) a d); čl. LXIV bod 2 a čl. LXXXV zákona č. 215/2026 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2009-416",
+        "version": "Právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Výkonové prahy nejsou jedinou cestou do této kategorie. Zákon zahrnuje i vymezené jaderné a související stavby a uvádí zvláštní pravidlo pro soubor větrných staveb. Od 1. 1. 2027 se výčet rozšiřuje o další dvě skupiny staveb; výkonové prahy se tím nemění."
+      },
+      "contentSha256": "e7ee3d31a22cb3bf8864da2de5b7ed55ba93c830c23f1851b52f1708658b7600"
     },
     "O27": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon o kritické infrastruktuře č. 266/2025 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, O27; § 2 odst. 1 písm. c) a d)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf#page=51",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s originálem. Primární zdroj: https://e-sbirka.gov.cz/sb/2025/266"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon o kritické infrastruktuře č. 266/2025 Sb.",
+        "locator": "§ 2 odst. 1 písm. c) a d)",
+        "source": "https://www.zakonyprolidi.cz/cs/2025-266",
+        "version": "Právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Kritická infrastruktura je prostředek nezbytný pro základní službu. Subjektem kritické infrastruktury je poskytovatel splňující zákonné podmínky, včetně zařazení na seznam."
+      },
+      "contentSha256": "b1b12589bf643cf5a2c4242ef9ba87fd232a0e728c2fcf8aa9d7f394560b9ccb"
     },
     "P1": {
       "pass1": null,
@@ -11711,6 +11847,27 @@
         "findings": "Hlášení se podává znovu při změně ohlášených údajů nebo při změně pracovních podmínek, která pravděpodobně zvýší expozici. K hlášení se přikládá osvědčení o školení. Zákon upravuje také projednání opatření a rozhodnutí o povolení práce."
       },
       "contentSha256": "bfa69b9a87cde4259c570c6a12b484f874db7622c8ae59760b6c6973616307dc"
+    },
+    "O20": {
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, O20; § 2 odst. 2 písm. c) bod 11",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf#page=51",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s originálem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 2 odst. 2 písm. c) bod 11",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Předávací stanice nebo přípojka patří do rozvodného tepelného zařízení, pokud k nim má distributor vlastnické nebo užívací právo."
+      },
+      "contentSha256": "263003ed85efc189b9ee5169326302e76c95585f4157e58c6dde8f4f94003ff4"
     }
   },
   "chapters": {
@@ -12656,8 +12813,25 @@
       "contentSha256": "f57132951f92b630e12c7b7257231000c5a382ff54cfa7f51e5ca6a174b79405"
     },
     "O3": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Tepelná energie a významná infrastruktura",
+        "locator": "ČKAIT, Pozemní stavby, O19–O27, str. 51–52",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf#page=51",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeno devět otázek. O19 a O20 jsou dvě samostatné otázky; opraveno sloučení v přepisu."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Tepelná energie a významná infrastruktura",
+        "locator": "§ 2 a § 87 energetického zákona; § 1 liniového zákona; § 2 zákona č. 266/2025 Sb.; čl. LXIV zákona č. 215/2026 Sb.",
+        "source": "https://e-sbirka.gov.cz/sb/2000/458",
+        "version": "Právní stav k 11. 12. 2026; vyhlášená změna od 1. 1. 2027",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny teplárenské definice, rozsah pásem, aktuální definice kritické infrastruktury a oddělení účinnosti novely."
+      },
+      "contentSha256": "0008b142ada00c60407ebc2a33f57cc6770e9bd65c098d0bc2751e66f1b38b1d"
     },
     "P1": {
       "pass1": null,

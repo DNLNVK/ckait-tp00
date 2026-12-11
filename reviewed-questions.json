@@ -6427,78 +6427,100 @@
     "src": "§ 69 odst. 1 až 4 – energetický zákon č. 458/2000 Sb."
   },
   "O19": {
+    "q": "Co tvoří soustavu zásobování tepelnou energií podle energetického zákona?",
     "options": [
-      "vzájemně propojeným zdrojem nebo zdroji tepelné energie a rozvodným tepelným zařízením sloužící pro dodávky tepelné energie pro vytápění, chlazení, ohřev teplé vody a technologické procesy",
-      "výhradně jednotlivými elektrickými spotřebiči bez tepelného rozvodu",
-      "pouze rozvodnou sítí bez zdroje tepla",
-      "výhradně soustavou vodovodních řadů pitné vody"
+      "Propojený zdroj nebo zdroje a rozvodné tepelné zařízení provozované na základě licence na výrobu i licence na rozvod tepelné energie.",
+      "Samotná tepelná síť, bez zdroje a bez licence na výrobu.",
+      "Každý samostatný domovní kotel bez ohledu na způsob provozu.",
+      "Soubor odběrných míst bez rozvodného tepelného zařízení."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. c) bod 14 – energetický zákon č. 458/2000 Sb."
   },
   "O21": {
+    "q": "Jak se určuje odběrné místo při dodávce tepelné energie?",
     "options": [
-      "místo, v němž přechází tepelná energie z vlastnictví dodavatele tepelné energie do vlastnictví odběratele tepelné energie",
-      "výhradně místo výroby tepla bez předání odběrateli",
-      "výhradně sídlo správce tepelné sítě",
-      "libovolné místo tepelné sítě bez vztahu k předání energie"
+      "Podle smlouvy o dodávce: v tomto místě přechází vlastnictví dodané tepelné energie od dodavatele na odběratele.",
+      "Vždy podle polohy zdroje tepla.",
+      "Vždy podle hranice pozemku bez ohledu na smlouvu.",
+      "Vždy podle polohy kteréhokoli měřidla v domě bez ohledu na smlouvu."
     ],
     "kind": "curated",
-    "q": "Co je odběrné místo při dodávce tepelné energie?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. c) bod 7 – energetický zákon č. 458/2000 Sb."
   },
   "O22": {
+    "q": "K čemu slouží odběrné tepelné zařízení?",
     "options": [
-      "zařízení, připojená ke zdroji tepelné energie nebo k rozvodnému tepelnému zařízení a určené pro odběr tepelné energie a spotřebu tepelné energie v objektu nebo jeho části",
-      "výhradně zařízení k výrobě elektřiny bez odběru tepla",
-      "pouze plynovod před hlavním uzávěrem",
-      "výhradně zařízení sloužící k dodávce pitné vody"
-    ],
-    "kind": "curated"
-  },
-  "O23": {
-    "options": [
-      "část tepelné sítě, která umožňuje dodávku tepelné energie pouze pro jeden objekt",
-      "část sítě určená výhradně k zásobování všech objektů celé obce",
-      "výhradně elektrická přípojka",
-      "část plynovodu pro dodávku plynu"
-    ],
-    "kind": "curated"
-  },
-  "O24": {
-    "options": [
-      "zajištění spolehlivého provozu zařízení pro výrobu či rozvod tepelné energie a ochraně života, zdraví, bezpečnosti a majetku osob",
-      "pouze stanovení ceny dodávaného tepla",
-      "výhradně evidence vlastnických práv",
-      "pouze zvýšení hustoty okolní zástavby bez ochrany provozu"
-    ],
-    "kind": "curated"
-  },
-  "O25": {
-    "options": [
-      "stavby a zařízení elektrizační soustavy, plynárenské soustavy, soustavy zásobování tepelnou energií, stavby pro energetickou bezpečnost nebo stavby a zařízení ropovodů a produktovodů zřizované a provozované ve veřejném zájmu, dobíjecí stanice, vodíkové čerpací stanice nebo čerpací stanice na zkapalněný metan a stavby související s těmito stavbami a zařízeními",
-      "pouze domácí elektroinstalace jednoho bytu",
-      "výhradně výroba stavebních materiálů",
-      "pouze pozemní komunikace bez energetických zařízení"
-    ],
-    "kind": "curated"
-  },
-  "O26": {
-    "options": [
-      "stavba v areálu jaderného zařízení, jehož součástí je jaderný reaktor, využívaný pro energetické účely; nebo stavba (uvnitř i vně areálu jaderného zařízení) související s výstavbou, uváděním do provozu, provozem, prováděním změn nebo údržbou stavby s jaderným reaktorem",
-      "každá stavba s běžnou zásuvkou",
-      "výhradně rodinný dům s fotovoltaickým panelem",
-      "každá soukromá garáž bez vazby na jaderné zařízení"
-    ],
-    "kind": "curated"
-  },
-  "O27": {
-    "options": [
-      "prvek, popř. systém prvků, jehož narušení funkce by mělo závažný dopad na bezpečnost státu, zabezpečení základních životních potřeb obyvatelstva, zdraví osob nebo ekonomiku státu",
-      "Každá infrastruktura bez ohledu na dopady jejího narušení.",
-      "Výhradně soukromé zařízení bez významu pro základní potřeby.",
-      "Pouze kulturní památky."
+      "K odběru a spotřebě tepelné energie v objektu nebo jeho části; je připojeno ke zdroji nebo k rozvodnému tepelnému zařízení.",
+      "Výhradně k výrobě tepla pro veřejnou síť.",
+      "Pouze k dopravě tepla mezi zdroji.",
+      "Jen k měření dodávky bez vazby na spotřebu v objektu."
     ],
     "kind": "curated",
-    "q": "Jak kritickou infrastrukturu vymezoval krizový zákon podle starší formulace otázky O27 v podkladu ČKAIT?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. c) bod 8 – energetický zákon č. 458/2000 Sb."
+  },
+  "O23": {
+    "q": "Pro kolik objektů umožňuje tepelná přípojka dodávku tepla podle zákonné definice?",
+    "options": [
+      "Pouze pro jeden objekt.",
+      "Vždy pro nejméně dva objekty.",
+      "Pro libovolný počet samostatných objektů bez ohledu na jejich odběrné zařízení.",
+      "Pro jeden objekt na každém připojeném pozemku bez dalšího omezení."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. c) body 12 a 15 – energetický zákon č. 458/2000 Sb."
+  },
+  "O24": {
+    "q": "K čemu slouží ochranné pásmo zařízení na výrobu nebo rozvod tepla?",
+    "options": [
+      "Ke spolehlivému provozu zařízení a k ochraně života, zdraví, bezpečnosti a majetku osob.",
+      "K určení smluvního místa předání tepla.",
+      "K vymezení vlastnictví celé sítě.",
+      "K určení ceny dodávky tepelné energie."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 87 odst. 1 až 5 – energetický zákon č. 458/2000 Sb."
+  },
+  "O25": {
+    "q": "Jaké skupiny staveb a zařízení řadí liniový zákon mezi energetickou infrastrukturu?",
+    "options": [
+      "Vymezené energetické soustavy, stavby pro energetickou bezpečnost, vymezené ropovody a produktovody, určené dobíjecí a čerpací stanice a související stavby.",
+      "Jen přenosovou soustavu a přepravní plynovody.",
+      "Pouze zdroje elektřiny a tepla bez sítí.",
+      "Výhradně stavby, které už byly určeny za kritickou infrastrukturu."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 1 odst. 4 – liniový zákon č. 416/2009 Sb."
+  },
+  "O26": {
+    "q": "Jaké hranice celkového instalovaného výkonu stanoví liniový zákon pro samostatnou výrobnu elektřiny z plynu a z obnovitelných zdrojů v kategorii staveb pro energetickou bezpečnost?",
+    "options": [
+      "U výrobny z plynu alespoň 100 MW, u výrobny z obnovitelných zdrojů alespoň 15 MW.",
+      "U obou výroben alespoň 100 MW.",
+      "U výrobny z plynu alespoň 15 MW a u výrobny z obnovitelných zdrojů alespoň 100 MW.",
+      "U obou výroben alespoň 15 MW."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 1 odst. 5 písm. c) a d); čl. LXIV bod 2 a čl. LXXXV zákona č. 215/2026 Sb. – liniový zákon č. 416/2009 Sb."
+  },
+  "O27": {
+    "q": "Jak současný zákon vymezuje kritickou infrastrukturu?",
+    "options": [
+      "Jako aktivum, zařízení, vybavení, síť, systém nebo jejich část nezbytnou pro poskytování základní služby.",
+      "Jako každou stavbu, která patří do energetické infrastruktury podle liniového zákona.",
+      "Jako každou stavbu v majetku státu.",
+      "Jako samotného poskytovatele služby bez ohledu na používaná aktiva."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 1 písm. c) a d) – zákon o kritické infrastruktuře č. 266/2025 Sb."
   },
   "P1": {
     "options": [
@@ -7004,5 +7026,17 @@
     "kind": "curated",
     "sourceCompared": "2026-11-25",
     "src": "§ 41 odst. 1, 3 a 5 – zákon č. 258/2000 Sb."
+  },
+  "O20": {
+    "q": "Z čeho se skládá rozvodné tepelné zařízení?",
+    "options": [
+      "Z tepelných sítí, předávacích stanic, tepelných přípojek a souvisejících systémů řízení, zabezpečení a přenosu dat.",
+      "Ze zdrojů tepla a všech spotřebičů napojených zákazníků.",
+      "Z tepelných sítí a domovních otopných soustav bez přípojek.",
+      "Jen ze zdroje tepla a předávací stanice bez tepelné sítě."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. c) bod 11 – energetický zákon č. 458/2000 Sb."
   }
 }

@@ -17,7 +17,9 @@ Každá kapitola: úvod, souvislý odborný výklad, hypotetické praktické sit
 
 ## Zdrojová inventura 3. 12. 2026
 
-Kanonický listopadový PS má **608 otázek**: A119, B55, C30, D44, E18, F20, G40, H49, I42, J50, K27, L15, M14, N12, O31, P18, R24. Viz `reviews/official-ps-2026-11-25.json` a metadata `reviews/official-edition-2026-11-25.json`.
+Původní inventura přepisu PS napočítala **608 otázek**: A119, B55, C30, D44, E18, F20, G40, H49, I42, J50, K27, L15, M14, N12, O31, P18, R24. Viz `reviews/official-ps-2026-11-25.json` a metadata `reviews/official-edition-2026-11-25.json`.
+
+Prosincová kontrola O3 odhalila sloučený přepis O19 a O20. Po opravě je v kanonickém přepisu PS **609 otázek** (okruh O: 32). Historická inventura z 3. 12. zachovává tehdejší hodnoty.
 
 Předchozí banka557 není kompletní. Chybí53ID, dva staré identifikátory nejsou v novém seznamu a značná část A je přečíslována. Přesná mapa shod je v `exact_reindex_map`; ostatní kandidáti vyžadují ruční posouzení. Zachovat historii pokroku, ale neuznat staré odpovědi za zvládnutí jiného obsahu pod stejnýmID.
 

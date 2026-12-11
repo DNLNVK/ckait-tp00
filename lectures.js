@@ -12793,173 +12793,191 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "O",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákony 458/2000 Sb., 416/2009 Sb.; upozornění k novému zákonu o kritické infrastruktuře 266/2025 Sb. (https://e-sbirka.gov.cz/sb/2025/266). Výklad vychází ze zkušebního podkladu; před konkrétní aplikací ověř aktuální předpis.",
+    "source": "ČKAIT, V1 ze 4. 12. 2026, str. 51–52 (Pozemní stavby); zákony č. 458/2000 Sb., 416/2009 Sb. a 266/2025 Sb. Právní stav k 11. 12. 2026; změna od 1. 1. 2027 je vyznačena zvlášť.",
     "blocks": [
       {
         "title": "Soustava zásobování teplem",
         "intro": "Centrální zásobování teplem lze pochopit jako řetězec zdroje, rozvodu, předání a spotřeby.",
         "paragraphs": [
-          "Soustava zásobování tepelnou energií zahrnuje propojené zdroje a rozvodné zařízení pro vytápění, chlazení, teplou vodu či technologické účely. Rozvodné tepelné zařízení tvoří sítě, předávací stanice a přípojky.",
-          "Tepelná přípojka podle podkladu umožňuje dodávku pouze jednomu objektu. Odběrné místo je bod přechodu vlastnictví tepelné energie od dodavatele k odběrateli; odběrné tepelné zařízení energii odebírá a spotřebovává v objektu nebo jeho části.",
-          "Ochranné pásmo zařízení výroby a rozvodu tepla slouží ke spolehlivému provozu a ochraně osob a majetku. Při koordinaci výstavby se zohledňuje přístup k síti, opravy a podmínky provozovatele."
+          "Soustavu zásobování tepelnou energií tvoří propojené zdroje a rozvodné zařízení. Podle definice zákona se provozuje na základě licence na výrobu i licence na rozvod tepla. Rozvodné tepelné zařízení tvoří sítě, stanice, přípojky a související systémy. Předávací stanice a přípojka do něj patří, pokud k nim má distributor vlastnické nebo užívací právo.",
+          "Tepelná přípojka zajišťuje dodávku jednomu objektu. V zákonném významu může objekt zahrnovat i více staveb propojených společným odběrným tepelným zařízením. Odběrné zařízení odebírá teplo pro spotřebu; odběrné místo je místo plnění podle smlouvy, kde se mění vlastnictví dodané energie.",
+          "Ochranné pásmo chrání provoz zařízení i osoby a majetek. § 87 odst. 2 stanoví obecné vymezení s vodorovnou i svislou vzdáleností 2,5 m, odst. 3 zvlášť řeší samostatné předávací stanice. U rozvodu procházejícího budovou se podle odst. 5 pásmo nevymezuje, ale vlastník musí při stavební činnosti dbát na bezpečnost zařízení."
         ],
-        "example": "Dva domy jsou zásobovány ze společné tepelné sítě. Úsek sloužící oběma není podle této definice přípojkou pouze jednoho objektu; jednotlivé odbočky a odběrná místa se identifikují podle skutečného uspořádání.",
-        "key": "Zdroj + rozvod = soustava; tepelná přípojka pro jeden objekt; odběrné místo je bod předání.",
+        "example": "Dvě propojené stavby mají společné odběrné tepelné zařízení. Pro definici tepelné přípojky mohou tvořit jeden objekt. Místo předání energie se určí ze smlouvy, nikoli jen podle počtu budov nebo polohy měřidla.",
+        "key": "Soustava zahrnuje zdroj i rozvod. Přípojka obsluhuje jeden objekt v zákonném smyslu. Odběrné místo je smluvní místo plnění.",
         "ids": [
           "O19",
+          "O20",
           "O21",
           "O22",
           "O23",
           "O24"
         ],
         "check": {
-          "q": "Je tepelná přípojka podle podkladu určena k dodávce pro více nezávislých objektů?",
+          "q": "Mohou dvě stavby propojené společným odběrným tepelným zařízením tvořit jeden objekt pro definici tepelné přípojky?",
           "a": [
-            "Ne, pro jeden objekt.",
-            "Ano, vždy pro celou obec.",
-            "Ano, nejméně pro dva."
+            "Ano, zákonná definice objektu to umožňuje.",
+            "Ne, jeden objekt může být jen jedna stavba.",
+            "Ano, ale jen pokud odběrné zařízení nemají společné."
           ],
           "correct": 0,
-          "why": "§ 2 vymezuje přípojku pro jeden objekt."
+          "why": "§ 2 odst. 2 písm. c) bod 12 zahrnuje i stavby propojené společným odběrným tepelným zařízením."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Energetický zákon, § 2 odst. 2 písm. c) body 7, 8, 11, 12, 14 a 15; § 87."
+        ]
       },
       {
         "title": "Energetická bezpečnost a kritická infrastruktura",
         "intro": "Ne každá energetická stavba je automaticky kritickou infrastrukturou. Rozhoduje její zákonné zařazení a význam.",
         "paragraphs": [
-          "Zákon č. 416/2009 Sb. zahrnuje do energetické infrastruktury vymezené stavby a zařízení elektrizačních, plynárenských a tepelných soustav, energetické bezpečnosti, ropovodů, produktovodů a určených čerpacích či dobíjecích zařízení v zákonném rozsahu. Stavba pro energetickou bezpečnost má specifický vztah k energetickému jadernému zařízení a jeho výstavbě či provozu.",
-          "Otázka O27 používá starší definici kritické infrastruktury z krizového zákona: prvek nebo systém, jehož narušení závažně zasahuje bezpečnost státu, základní potřeby, zdraví či ekonomiku. Od 19. 8. 2025 platí zákon 266/2025 Sb.; jeho § 2 odst. 1 písm. c) vymezuje kritickou infrastrukturu jako aktivum, zařízení, vybavení, síť, systém nebo jejich část nezbytnou pro poskytování základní služby.",
-          "Podmínky zařazení subjektu a přechodná pravidla se ověřují v aktuálním právním režimu. Pro zkoušku je důležité rozlišit historickou formulaci podkladu a nynější právní definici."
+          "Energetická infrastruktura podle liniového zákona zahrnuje vymezené energetické soustavy, stavby pro energetickou bezpečnost, ropovody a produktovody ve stanoveném režimu, určené dobíjecí a čerpací stanice a související stavby. § 1 odst. 4 obsahuje také podmínku ve vztahu k územnímu rozvojovému plánu a zásadám územního rozvoje.",
+          "K 11. 12. 2026 patří mezi stavby pro energetickou bezpečnost vymezené jaderné a související stavby, výrobny elektřiny z plynu od 100 MW a z obnovitelných zdrojů od 15 MW včetně vymezených připojení. Pro soubor větrných staveb platí také zvláštní pravidlo součtu výkonů.",
+          "Od 1. 1. 2027 se výčet rozšiřuje o sklady a úložiště radioaktivního odpadu a o vymezené spalovny nebezpečného odpadu souvisejícího s energetickou infrastrukturou. Uvedené prahy 100 MW a 15 MW se touto změnou nemění.",
+          "Kritická infrastruktura podle zákona č. 266/2025 Sb. zahrnuje prostředky nezbytné pro poskytování základní služby. Jde o jinou definici než energetická infrastruktura podle liniového zákona. Prosincový klíč ČKAIT už používá novou definici."
         ],
-        "example": "Při úvaze o významu energetického zařízení se nezjišťuje pouze jeho velikost. Posuzuje se zákonné zařazení a vazba na základní službu; samotné označení investora za významného dodavatele nestačí.",
-        "key": "O27 je historicky formulovaná otázka; aktuální definice kritické infrastruktury je v zákoně 266/2025 Sb.",
+        "example": "Při studiu zařaď plynovou elektrárnu s instalovaným výkonem přesně 100 MW podle § 1 odst. 5 písm. c). Zahrnutí do energetické infrastruktury samo o sobě neodpovídá na otázku, zda jde i o kritickou infrastrukturu.",
+        "key": "Rozliš energetickou infrastrukturu, stavbu pro energetickou bezpečnost jako jednu z jejích skupin a samostatnou definici kritické infrastruktury.",
         "ids": [
           "O25",
           "O26",
           "O27"
         ],
         "check": {
-          "q": "Který zákon obsahuje novou definici kritické infrastruktury účinnou od 19. 8. 2025?",
+          "q": "Spadá samostatná výrobna elektřiny z obnovitelných zdrojů o instalovaném výkonu přesně 15 MW do § 1 odst. 5 písm. d) liniového zákona?",
           "a": [
-            "266/2025 Sb.",
-            "Katastrální zákon.",
-            "Zákon o odpadech."
+            "Ano, pro jednotlivou výrobnu je hranice 15 MW včetně.",
+            "Ne, u jednotlivé výrobny musí být výkon alespoň 100 MW.",
+            "Ne, i u jednotlivé výrobny musí výkon 15 MW striktně překročit."
           ],
           "correct": 0,
-          "why": "Nová úprava je samostatným zákonem o kritické infrastruktuře."
+          "why": "Zákon říká 15 MW a více pro jednotlivou výrobnu. Pro soubor větrných staveb je ve druhé části ustanovení zvláštní pravidlo."
         },
         "sourceNotes": [
-          "O27: historický odkaz ČKAIT na krizový zákon; aktuální definice v § 2 odst. 1 písm. c) zákona 266/2025 Sb."
+          "Liniový zákon, § 1 odst. 4 a 5; zákon č. 215/2026 Sb., čl. LXIV bod 2 a čl. LXXXV; zákon č. 266/2025 Sb., § 2 odst. 1 písm. c) a d)."
         ]
       }
     ],
     "exam": [
       {
         "id": "O19",
-        "q": "Čím je tvořena soustava zásobování tepelnou energií?",
+        "q": "Co tvoří soustavu zásobování tepelnou energií podle energetického zákona?",
         "a": [
-          "vzájemně propojeným zdrojem nebo zdroji tepelné energie a rozvodným tepelným zařízením sloužící pro dodávky tepelné energie pro vytápění, chlazení, ohřev teplé vody a technologické procesy",
-          "výhradně jednotlivými elektrickými spotřebiči bez tepelného rozvodu",
-          "pouze rozvodnou sítí bez zdroje tepla",
-          "výhradně soustavou vodovodních řadů pitné vody"
+          "Propojený zdroj nebo zdroje a rozvodné tepelné zařízení provozované na základě licence na výrobu i licence na rozvod tepelné energie.",
+          "Samotná tepelná síť, bez zdroje a bez licence na výrobu.",
+          "Každý samostatný domovní kotel bez ohledu na způsob provozu.",
+          "Soubor odběrných míst bez rozvodného tepelného zařízení."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Zdroj + rozvod = soustava; tepelná přípojka pro jeden objekt; odběrné místo je bod předání. Právní opora: §2 odst. 2, písm. c) bod 14 zákona č. 458/2000 Sb.."
+        "why": "Soustava slouží pro vytápění, chlazení, ohřev vody a technologické procesy. Zřizuje se a provozuje ve veřejném zájmu."
+      },
+      {
+        "id": "O20",
+        "q": "Z čeho se skládá rozvodné tepelné zařízení?",
+        "a": [
+          "Z tepelných sítí, předávacích stanic, tepelných přípojek a souvisejících systémů řízení, zabezpečení a přenosu dat.",
+          "Ze zdrojů tepla a všech spotřebičů napojených zákazníků.",
+          "Z tepelných sítí a domovních otopných soustav bez přípojek.",
+          "Jen ze zdroje tepla a předávací stanice bez tepelné sítě."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Předávací stanice nebo přípojka patří do rozvodného tepelného zařízení, pokud k nim má distributor vlastnické nebo užívací právo."
       },
       {
         "id": "O21",
-        "q": "Co je odběrné místo při dodávce tepelné energie?",
+        "q": "Jak se určuje odběrné místo při dodávce tepelné energie?",
         "a": [
-          "místo, v němž přechází tepelná energie z vlastnictví dodavatele tepelné energie do vlastnictví odběratele tepelné energie",
-          "výhradně místo výroby tepla bez předání odběrateli",
-          "výhradně sídlo správce tepelné sítě",
-          "libovolné místo tepelné sítě bez vztahu k předání energie"
+          "Podle smlouvy o dodávce: v tomto místě přechází vlastnictví dodané tepelné energie od dodavatele na odběratele.",
+          "Vždy podle polohy zdroje tepla.",
+          "Vždy podle hranice pozemku bez ohledu na smlouvu.",
+          "Vždy podle polohy kteréhokoli měřidla v domě bez ohledu na smlouvu."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Zdroj + rozvod = soustava; tepelná přípojka pro jeden objekt; odběrné místo je bod předání. Právní opora: §2 odst. 2, písm. c) bod 7 zákona č. 458/2000 Sb.."
+        "why": "Rozhoduje místo plnění stanovené ve smlouvě. Předávací stanice a odběrné místo mají odlišné definice."
       },
       {
         "id": "O22",
-        "q": "Co je odběrné tepelné zařízení?",
+        "q": "K čemu slouží odběrné tepelné zařízení?",
         "a": [
-          "zařízení, připojená ke zdroji tepelné energie nebo k rozvodnému tepelnému zařízení a určené pro odběr tepelné energie a spotřebu tepelné energie v objektu nebo jeho části",
-          "výhradně zařízení k výrobě elektřiny bez odběru tepla",
-          "pouze plynovod před hlavním uzávěrem",
-          "výhradně zařízení sloužící k dodávce pitné vody"
+          "K odběru a spotřebě tepelné energie v objektu nebo jeho části; je připojeno ke zdroji nebo k rozvodnému tepelnému zařízení.",
+          "Výhradně k výrobě tepla pro veřejnou síť.",
+          "Pouze k dopravě tepla mezi zdroji.",
+          "Jen k měření dodávky bez vazby na spotřebu v objektu."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Zdroj + rozvod = soustava; tepelná přípojka pro jeden objekt; odběrné místo je bod předání. Právní opora: §2 odst. 2, písm. c) bod 8 zákona č. 458/2000 Sb.."
+        "why": "Odběrné zařízení zahrnuje technickou část pro odběr a spotřebu, zatímco odběrné místo označuje smluvní místo plnění."
       },
       {
         "id": "O23",
-        "q": "Co je tepelná přípojka?",
+        "q": "Pro kolik objektů umožňuje tepelná přípojka dodávku tepla podle zákonné definice?",
         "a": [
-          "část tepelné sítě, která umožňuje dodávku tepelné energie pouze pro jeden objekt",
-          "část sítě určená výhradně k zásobování všech objektů celé obce",
-          "výhradně elektrická přípojka",
-          "část plynovodu pro dodávku plynu"
+          "Pouze pro jeden objekt.",
+          "Vždy pro nejméně dva objekty.",
+          "Pro libovolný počet samostatných objektů bez ohledu na jejich odběrné zařízení.",
+          "Pro jeden objekt na každém připojeném pozemku bez dalšího omezení."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Zdroj + rozvod = soustava; tepelná přípojka pro jeden objekt; odběrné místo je bod předání. Právní opora: §2 odst. 2, písm. c) bod 15 zákona č. 458/2000 Sb.."
+        "why": "Objektem může být jedna stavba i více staveb propojených společným odběrným tepelným zařízením."
       },
       {
         "id": "O24",
-        "q": "Jaký je účel ochranného pásma zařízení na výrobu či rozvod tepelné energie?",
+        "q": "K čemu slouží ochranné pásmo zařízení na výrobu nebo rozvod tepla?",
         "a": [
-          "zajištění spolehlivého provozu zařízení pro výrobu či rozvod tepelné energie a ochraně života, zdraví, bezpečnosti a majetku osob",
-          "pouze stanovení ceny dodávaného tepla",
-          "výhradně evidence vlastnických práv",
-          "pouze zvýšení hustoty okolní zástavby bez ochrany provozu"
+          "Ke spolehlivému provozu zařízení a k ochraně života, zdraví, bezpečnosti a majetku osob.",
+          "K určení smluvního místa předání tepla.",
+          "K vymezení vlastnictví celé sítě.",
+          "K určení ceny dodávky tepelné energie."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Zdroj + rozvod = soustava; tepelná přípojka pro jeden objekt; odběrné místo je bod předání. Právní opora: §87 odst. 1 zákona č. 458/2000 Sb.."
+        "why": "Pásmo podle § 87 poskytuje prostor pro ochranu zařízení a okolí. Pro rozvod procházející budovou se pásmo nevymezuje; zařízení musí zůstat při stavební činnosti chráněno."
       },
       {
         "id": "O25",
-        "q": "Co se rozumí pod pojmem energetická infrastruktura?",
+        "q": "Jaké skupiny staveb a zařízení řadí liniový zákon mezi energetickou infrastrukturu?",
         "a": [
-          "stavby a zařízení elektrizační soustavy, plynárenské soustavy, soustavy zásobování tepelnou energií, stavby pro energetickou bezpečnost nebo stavby a zařízení ropovodů a produktovodů zřizované a provozované ve veřejném zájmu, dobíjecí stanice, vodíkové čerpací stanice nebo čerpací stanice na zkapalněný metan a stavby související s těmito stavbami a zařízeními",
-          "pouze domácí elektroinstalace jednoho bytu",
-          "výhradně výroba stavebních materiálů",
-          "pouze pozemní komunikace bez energetických zařízení"
+          "Vymezené energetické soustavy, stavby pro energetickou bezpečnost, vymezené ropovody a produktovody, určené dobíjecí a čerpací stanice a související stavby.",
+          "Jen přenosovou soustavu a přepravní plynovody.",
+          "Pouze zdroje elektřiny a tepla bez sítí.",
+          "Výhradně stavby, které už byly určeny za kritickou infrastrukturu."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: O27 je historicky formulovaná otázka; aktuální definice kritické infrastruktury je v zákoně 266/2025 Sb. Právní opora: § 1 odst. 4 zákona č. 416/2009 Sb.."
+        "why": "Zákon obsahuje i územní podmínku ve vztahu k územnímu rozvojovému plánu a zásadám územního rozvoje. Formulace klíče vypočítává především druhy staveb."
       },
       {
         "id": "O26",
-        "q": "Stavbou pro energetickou bezpečnost je označována stavba:",
+        "q": "Jaké hranice celkového instalovaného výkonu stanoví liniový zákon pro samostatnou výrobnu elektřiny z plynu a z obnovitelných zdrojů v kategorii staveb pro energetickou bezpečnost?",
         "a": [
-          "stavba v areálu jaderného zařízení, jehož součástí je jaderný reaktor, využívaný pro energetické účely; nebo stavba (uvnitř i vně areálu jaderného zařízení) související s výstavbou, uváděním do provozu, provozem, prováděním změn nebo údržbou stavby s jaderným reaktorem",
-          "každá stavba s běžnou zásuvkou",
-          "výhradně rodinný dům s fotovoltaickým panelem",
-          "každá soukromá garáž bez vazby na jaderné zařízení"
+          "U výrobny z plynu alespoň 100 MW, u výrobny z obnovitelných zdrojů alespoň 15 MW.",
+          "U obou výroben alespoň 100 MW.",
+          "U výrobny z plynu alespoň 15 MW a u výrobny z obnovitelných zdrojů alespoň 100 MW.",
+          "U obou výroben alespoň 15 MW."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: O27 je historicky formulovaná otázka; aktuální definice kritické infrastruktury je v zákoně 266/2025 Sb. Právní opora: § 1 odst. 5 zákona č. 416/2009 Sb.."
+        "why": "Výkonové prahy nejsou jedinou cestou do této kategorie. Zákon zahrnuje i vymezené jaderné a související stavby a uvádí zvláštní pravidlo pro soubor větrných staveb. Od 1. 1. 2027 se výčet rozšiřuje o další dvě skupiny staveb; výkonové prahy se tím nemění."
       },
       {
         "id": "O27",
-        "q": "Jak kritickou infrastrukturu vymezoval krizový zákon podle starší formulace otázky O27 v podkladu ČKAIT?",
+        "q": "Jak současný zákon vymezuje kritickou infrastrukturu?",
         "a": [
-          "prvek, popř. systém prvků, jehož narušení funkce by mělo závažný dopad na bezpečnost státu, zabezpečení základních životních potřeb obyvatelstva, zdraví osob nebo ekonomiku státu",
-          "Každá infrastruktura bez ohledu na dopady jejího narušení.",
-          "Výhradně soukromé zařízení bez významu pro základní potřeby.",
-          "Pouze kulturní památky."
+          "Jako aktivum, zařízení, vybavení, síť, systém nebo jejich část nezbytnou pro poskytování základní služby.",
+          "Jako každou stavbu, která patří do energetické infrastruktury podle liniového zákona.",
+          "Jako každou stavbu v majetku státu.",
+          "Jako samotného poskytovatele služby bez ohledu na používaná aktiva."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: O27 je historicky formulovaná otázka; aktuální definice kritické infrastruktury je v zákoně 266/2025 Sb. Právní opora: § 2 písm. g) zákona č. 240/2000 Sb.."
+        "why": "Kritická infrastruktura je prostředek nezbytný pro základní službu. Subjektem kritické infrastruktury je poskytovatel splňující zákonné podmínky, včetně zařazení na seznam."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "P1",

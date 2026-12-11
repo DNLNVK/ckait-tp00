@@ -3866,29 +3866,36 @@
   {
     "id": "O19",
     "q": "Čím je tvořena soustava zásobování tepelnou energií?",
-    "a": "vzájemně propojeným zdrojem nebo zdroji tepelné energie a rozvodným tepelným zařízením sloužící pro dodávky tepelné energie pro vytápění, chlazení, ohřev teplé vody a technologické procesy",
-    "src": "§2 odst. 2, písm. c) bod 14 zákona č. 458/2000 Sb.",
+    "a": "vzájemně propojeným zdrojem nebo zdroji tepelné energie a rozvodným tepelným zařízením sloužícím k dodávkám tepelné energie pro vytápění, chlazení, ohřev teplé vody a technologické procesy, je-li soustava provozována na základě licence na výrobu tepelné energie a licence na rozvod tepelné energie",
+    "src": "§ 2 odst. 2, písm. c) bod 14 zákona č. 458/2000 Sb.",
+    "topic": "O"
+  },
+  {
+    "id": "O20",
+    "q": "Co je rozvodné tepelné zařízení?",
+    "a": "zařízení pro dopravu tepelné energie tvořené tepelnými sítěmi, předávacími stanicemi a tepelnými přípojkami",
+    "src": "§ 2 odst. 2, písm. c) bod 11 zákona č. 458/2000 Sb.",
     "topic": "O"
   },
   {
     "id": "O21",
-    "q": "Co je odběrné místo?",
+    "q": "Co je odběrné místo v teplárenství?",
     "a": "místo, v němž přechází tepelná energie z vlastnictví dodavatele tepelné energie do vlastnictví odběratele tepelné energie",
-    "src": "§2 odst. 2, písm. c) bod 7 zákona č. 458/2000 Sb.",
+    "src": "§ 2 odst. 2, písm. c) bod 7 zákona č. 458/2000 Sb.",
     "topic": "O"
   },
   {
     "id": "O22",
     "q": "Co je odběrné tepelné zařízení?",
-    "a": "zařízení, připojená ke zdroji tepelné energie nebo k rozvodnému tepelnému zařízení a určené pro odběr tepelné energie a spotřebu tepelné energie v objektu nebo jeho části",
-    "src": "§2 odst. 2, písm. c) bod 8 zákona č. 458/2000 Sb.",
+    "a": "zařízení připojené ke zdroji tepelné energie nebo k rozvodnému tepelnému zařízení a určené pro odběr a spotřebu tepelné energie v objektu nebo jeho části",
+    "src": "§ 2 odst. 2, písm. c) bod 8 zákona č. 458/2000 Sb.",
     "topic": "O"
   },
   {
     "id": "O23",
     "q": "Co je tepelná přípojka?",
     "a": "část tepelné sítě, která umožňuje dodávku tepelné energie pouze pro jeden objekt",
-    "src": "§2 odst. 2, písm. c) bod 15 zákona č. 458/2000 Sb.",
+    "src": "§ 2 odst. 2, písm. c) bod 15 zákona č. 458/2000 Sb.",
     "topic": "O"
   },
   {
@@ -3908,15 +3915,15 @@
   {
     "id": "O26",
     "q": "Stavbou pro energetickou bezpečnost je označována stavba:",
-    "a": "stavba v areálu jaderného zařízení, jehož součástí je jaderný reaktor, využívaný pro energetické účely; nebo stavba (uvnitř i vně areálu jaderného zařízení) související s výstavbou, uváděním do provozu, provozem, prováděním změn nebo údržbou stavby s jaderným reaktorem",
+    "a": "stavba v areálu jaderného zařízení s jaderným reaktorem pro energetické účely nebo související stavba, výrobna elektřiny z plynu o celkovém instalovaném výkonu 100 MW a více nebo výrobna elektřiny z obnovitelných zdrojů o celkovém instalovaném výkonu 15 MW a více, včetně zákonem stanovených souvisejících staveb a připojení.",
     "src": "§ 1 odst. 5 zákona č. 416/2009 Sb.",
     "topic": "O"
   },
   {
     "id": "O27",
     "q": "Co se rozumí pod pojmem kritická infrastruktura?",
-    "a": "prvek, popř. systém prvků, jehož narušení funkce by mělo závažný dopad na bezpečnost státu, zabezpečení základních životních potřeb obyvatelstva, zdraví osob nebo ekonomiku státu",
-    "src": "§ 2 písm. g) zákona č. 240/2000 Sb.",
+    "a": "aktivum, zařízení, vybavení, síť nebo systém anebo jejich část, které jsou nezbytné pro poskytování základní služby",
+    "src": "§ 2 odst. 1 písm. c) zákona č. 266/2025 Sb.",
     "topic": "O"
   },
   {

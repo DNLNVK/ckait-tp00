@@ -3873,8 +3873,15 @@
   {
     "id": "O19",
     "q": "Čím je tvořena soustava zásobování tepelnou energií?",
-    "a": "vzájemně propojeným zdrojem nebo zdroji tepelné energie a rozvodným tepelným zařízením sloužícím k dodávkám tepelné energie pro vytápění, chlazení, ohřev teplé vody a technologické procesy, je-li soustava provozována na základě licence na výrobu tepelné energie a licence na rozvod tepelné energie zařízení pro dopravu tepelné energie tvořené tepelnými sítěmi, předávacími stanicemi a tepelnými přípojkami",
-    "src": "§ 2 odst. 2, písm. c) bod 14 zákona č. 458/2000 Sb. O20 Co je rozvodné tepelné zařízení? § 2 odst. 2, písm. c) bod 11 zákona č. 458/2000 Sb.",
+    "a": "vzájemně propojeným zdrojem nebo zdroji tepelné energie a rozvodným tepelným zařízením sloužícím k dodávkám tepelné energie pro vytápění, chlazení, ohřev teplé vody a technologické procesy, je-li soustava provozována na základě licence na výrobu tepelné energie a licence na rozvod tepelné energie",
+    "src": "§ 2 odst. 2, písm. c) bod 14 zákona č. 458/2000 Sb.",
+    "topic": "O"
+  },
+  {
+    "id": "O20",
+    "q": "Co je rozvodné tepelné zařízení?",
+    "a": "zařízení pro dopravu tepelné energie tvořené tepelnými sítěmi, předávacími stanicemi a tepelnými přípojkami",
+    "src": "§ 2 odst. 2, písm. c) bod 11 zákona č. 458/2000 Sb.",
     "topic": "O"
   },
   {

@@ -2006,6 +2006,36 @@ const legalReviewNotes = {
     "exam": "vzájemně propojený soubor vysokotlakých, středotlakých a nízkotlakých plynovodů, plynovodních přípojek a těžebních plynovodů, který není přímo propojen s kompresními stanicemi",
     "law": "Propojuje plynovody různých tlakových úrovní, přípojky a těžební plynovody ve vlastnictví provozovatele a související zařízení. Není přímo propojena s kompresními stanicemi a distribuci zajišťuje držitel licence.",
     "note": "Klíč uvádí technickou podstatu. Zákonná definice navíc výslovně zohledňuje vlastnictví uvedených prvků a držitele licence."
+  },
+  "O20": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 2 odst. 2 písm. c) bod 11, energetický zákon č. 458/2000 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2000/458",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2000-458",
+    "exam": "zařízení pro dopravu tepelné energie tvořené tepelnými sítěmi, předávacími stanicemi a tepelnými přípojkami",
+    "law": "Z tepelných sítí, předávacích stanic, tepelných přípojek a souvisejících systémů řízení, zabezpečení a přenosu dat.",
+    "note": "Předávací stanice nebo přípojka patří do rozvodného tepelného zařízení, pokud k nim má distributor vlastnické nebo užívací právo."
+  },
+  "O25": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 1 odst. 4, liniový zákon č. 416/2009 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2009/416",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2009-416",
+    "exam": "stavby a zařízení elektrizační soustavy, plynárenské soustavy, soustavy zásobování tepelnou energií, stavby pro energetickou bezpečnost nebo stavby a zařízení ropovodů a produktovodů zřizované a provozované ve veřejném zájmu, dobíjecí stanice, vodíkové čerpací stanice nebo čerpací stanice na zkapalněný metan a stavby související s těmito stavbami a zařízeními",
+    "law": "Vymezené energetické soustavy, stavby pro energetickou bezpečnost, vymezené ropovody a produktovody, určené dobíjecí a čerpací stanice a související stavby.",
+    "note": "Zákon obsahuje i územní podmínku ve vztahu k územnímu rozvojovému plánu a zásadám územního rozvoje. Formulace klíče vypočítává především druhy staveb."
+  },
+  "O26": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 1 odst. 5 písm. c) a d); čl. LXIV bod 2 a čl. LXXXV zákona č. 215/2026 Sb., liniový zákon č. 416/2009 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2009/416",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2026-215#cl64",
+    "exam": "stavba v areálu jaderného zařízení s jaderným reaktorem pro energetické účely nebo související stavba, výrobna elektřiny z plynu o celkovém instalovaném výkonu 100 MW a více nebo výrobna elektřiny z obnovitelných zdrojů o celkovém instalovaném výkonu 15 MW a více, včetně zákonem stanovených souvisejících staveb a připojení.",
+    "law": "U výrobny z plynu alespoň 100 MW, u výrobny z obnovitelných zdrojů alespoň 15 MW.",
+    "note": "Výkonové prahy nejsou jedinou cestou do této kategorie. Zákon zahrnuje i vymezené jaderné a související stavby a uvádí zvláštní pravidlo pro soubor větrných staveb. Od 1. 1. 2027 se výčet rozšiřuje o další dvě skupiny staveb; výkonové prahy se tím nemění."
   }
 };
 const legalEdition='2026-11-25';
