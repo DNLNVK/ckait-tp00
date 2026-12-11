@@ -33,9 +33,21 @@ try{
     },name);
     assert.equal(await page.locator('#nav [aria-current="page"]').count(),1);
    }
-   await page.locator('#theme').click();
-   assert.equal(await page.locator('#nav [aria-current="page"]').evaluate(e=>getComputedStyle(e).backgroundColor),'rgb(54, 69, 42)');
-   await page.locator('#theme').click();
+   // The navigation button has a 150 ms CSS background transition.
+   // Assert the final computed color, not an intermediate animation frame.
+   for(const [dark, color] of [[true,'rgb(54, 69, 42)'],[false,'rgb(237, 243, 223)']]){
+    await page.locator('#theme').click();
+    await page.waitForFunction(({dark,color})=>{
+     const root=document.documentElement;
+     const active=document.querySelectorAll('#nav [aria-current="page"]');
+     return root.classList.contains('dark')===dark &&
+      localStorage.getItem('buildiq-theme')===(dark?'dark':'light') &&
+      localStorage.getItem('tp00-theme')===(dark?'dark':'light') &&
+      active.length===1 && active[0].dataset.route==='Domů' &&
+      getComputedStyle(active[0]).backgroundColor===color &&
+      getComputedStyle(active[0]).boxShadow!=='none';
+    },{dark,color},{timeout:5000});
+   }
   }
 const clickPreservingScroll=async selector=>{
  const el=page.locator(selector);
