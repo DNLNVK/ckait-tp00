@@ -4635,105 +4635,136 @@
     "src": "§ 2 odst. 4 NV č. 163/2002 Sb. – Nařízení vlády č. 163/2002 Sb."
   },
   "I1": {
+    "q": "Na koho se vztahuje povinnost zaměstnavatele zajišťovat BOZP na jeho pracovištích?",
     "options": [
-      "je povinen zajišťovat bezpečnost a ochranu zdraví při práci všech osob, které se s jeho vědomím zdržují na jeho pracovišti",
-      "zajišťuje BOZP jen pro vlastní zaměstnance bez ohledu na ostatní osoby",
-      "zajišťuje BOZP pouze během kontrol inspekce práce",
-      "přenáší odpovědnost za BOZP výhradně na přítomné osoby"
+      "Na všechny osoby, které se tam zdržují s jeho vědomím.",
+      "Pouze na jeho vlastní zaměstnance.",
+      "Pouze na osoby uvedené ve stavebním deníku.",
+      "Jen na pracovníky v pracovním poměru na dobu neurčitou."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 101 odst. 5 zákoníku práce – Předpis č. 262/2006 Sb."
   },
   "I2": {
+    "q": "Co musí udělat zaměstnavatelé, když jejich zaměstnanci plní úkoly na společném pracovišti?",
     "options": [
-      "jsou povinni vzájemně se písemně informovat o rizicích a vzájemně spolupracovat při zajišťování bezpečnosti a ochrany zdraví při práci, plní-li na jednom pracovišti úkoly zaměstnanci dvou a více zaměstnavatelů",
-      "se nemusí vzájemně informovat o rizicích, pokud mají různé zakázky",
-      "spolupracují jen na základě dobrovolné ústní dohody",
-      "informují o rizicích pouze své vlastní zaměstnance, nikoli ostatní zaměstnavatele na pracovišti"
+      "Vzájemně se písemně informovat o rizicích a opatřeních a spolupracovat při zajišťování BOZP.",
+      "Informovat se pouze ústně a vždy až po zahájení prací.",
+      "Přenechat vše zadavateli a informace si nepředávat.",
+      "Řešit výhradně rizika uvnitř vlastní firmy bez ohledu na souběh prací."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 101 odst. 3 a 4 zákoníku práce – Předpis č. 262/2006 Sb."
   },
   "I3": {
+    "q": "U kterých pracovních úrazů se podle § 105 odst. 3 vyhotovuje záznam a vede dokumentace?",
     "options": [
-      "U úrazů s pracovní neschopností delší než tři kalendářní dny nebo s následkem smrti.",
-      "Jen u úrazů s neschopností delší než 30 dnů.",
-      "Jen u nesmrtelných úrazů.",
-      "Jen na žádost zaměstnance."
+      "U úrazu s pracovní neschopností delší než tři kalendářní dny nebo s úmrtím zaměstnance.",
+      "U každého úrazu stejným způsobem bez ohledu na následek.",
+      "Výhradně u dočasné pracovní neschopnosti v délce přesně tří dnů.",
+      "Pouze u úrazu, který zaměstnanec oznámí až po návratu do práce."
     ],
     "kind": "curated",
-    "q": "U kterých pracovních úrazů vyhotovuje zaměstnavatel podle studijního podkladu záznam a vede dokumentaci?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 105 odst. 2 a 3 zákoníku práce – Předpis č. 262/2006 Sb."
   },
   "I5": {
+    "q": "Jak je v příloze č. 4 k NV č. 390/2021 Sb. zařazena práce lakýrníků?",
     "options": [
-      "Práce lakýrníků.",
-      "pracovníci provádějící výhradně administrativní práce v kanceláři",
-      "telefonní operátoři v čistém prostředí",
-      "pracovníci knihovny při běžné výpůjční činnosti"
+      "Jako příklad velmi nečisté práce.",
+      "Jako příklad čisté práce.",
+      "Jako příklad méně čisté práce.",
+      "V příloze se mezi příklady vůbec neuvádí."
     ],
     "kind": "curated",
-    "q": "Který z uvedených druhů práce je v předpisu uveden jako příklad velmi nečisté práce?"
+    "sourceCompared": "2026-11-25",
+    "src": "Příloha č. 4 k NV č. 390/2021 Sb. – Předpis č. 390/2021 Sb."
   },
   "I6": {
+    "q": "Jak dlouho poskytuje zhotovitel součinnost koordinátorovi BOZP?",
     "options": [
-      "poskytovat koordinátorovi součinnost potřebnou pro plnění jeho úkolů po celou dobu svého zapojení do přípravy a realizace stavby.",
-      "poskytnout součinnost koordinátorovi pouze před zahájením stavby",
-      "poskytovat součinnost pouze na závěr stavby",
-      "poskytovat součinnost výhradně při pracovním úrazu"
+      "Po celou dobu svého zapojení do přípravy a realizace stavby.",
+      "Pouze při první návštěvě koordinátora.",
+      "Až po dokončení stavebních prací.",
+      "Pouze v den odevzdání plánu zadavateli."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 16 písm. b) zákona č. 309/2006 Sb. – Předpis č. 309/2006 Sb."
   },
   "I7": {
+    "q": "Jaká je minimální podchodná výška od podlahy pod vystupujícími prvky nad komunikací v prostorech podle bodu 5.14?",
     "options": [
-      "2,1 m",
-      "1,8 m",
-      "2,0 m",
-      "2,5 m"
+      "2,1 m.",
+      "1,5 m.",
+      "1,8 m.",
+      "2,0 m."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Příloha, bod 5.14, NV č. 101/2005 Sb. – Předpis č. 101/2005 Sb."
   },
   "I8": {
+    "q": "Jak vysoké má být souvislé oplocení na hranici staveniště v zastavěném území podle obecného pravidla?",
     "options": [
-      "1,8 m",
-      "1,2 m",
-      "1,5 m",
-      "2,5 m"
+      "Nejméně 1,8 m.",
+      "Nejméně 1,1 m u běžného souvislého oplocení.",
+      "Přesně 1,5 m bez možnosti vyššího oplocení.",
+      "Libovolně vysoké, pokud je osazena informační tabule."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Příloha č. 1, část I, bod 1 písm. a) a b), NV č. 591/2006 Sb. – Předpis č. 591/2006 Sb."
   },
   "I9": {
+    "q": "Co musí zhotovitel udělat, když změna počasí, podloží nebo provozu může nepříznivě ovlivnit bezpečnost práce?",
     "options": [
-      "provedení nezbytné změny technologických postupů tak, aby byla zajištěna bezpečnost práce a ochrana zdraví fyzických osob a se změnou technologických postupů neprodleně seznámí příslušné fyzické osoby",
-      "pokračování podle původních postupů bez ohledu na změnu rizik",
-      "pouze dodatečný zápis po dokončení prací",
-      "pouze změnu harmonogramu bez přehodnocení bezpečnosti"
+      "Bez zbytečného odkladu provést potřebné změny postupu a neprodleně seznámit dotčené osoby.",
+      "Počkat s úpravou až na další pravidelnou poradu.",
+      "Pouze zapsat změnu počasí bez reakce na riziko.",
+      "Pokračovat beze změny, dokud nedojde k úrazu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Příloha č. 1, část III, body 5 až 7, NV č. 591/2006 Sb. – Předpis č. 591/2006 Sb."
   },
   "I10": {
+    "q": "Kdy se zajišťují odborné prohlídky venkovního pracoviště na staveništi?",
     "options": [
-      "způsobem a v intervalech stanovených v průvodní dokumentaci, vždy však po změně polohy a po mimořádných událostech, které mohly ovlivnit jeho stabilitu a pevnost",
-      "jen před prvním použitím pracoviště",
-      "výhradně jednou za kalendářní rok",
-      "pouze na žádost pracovníků po dokončení stavby"
+      "Podle průvodní dokumentace, vždy také po změně polohy a po mimořádné události, která mohla ovlivnit stabilitu či pevnost.",
+      "Jen při prvním použití pracoviště.",
+      "Pouze pokud je poškození viditelné.",
+      "Až při závěrečné kontrole stavby."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Příloha č. 1, část III, bod 3, NV č. 591/2006 Sb. – Předpis č. 591/2006 Sb."
   },
   "I11": {
+    "q": "Jaká je nejvyšší dovolená výška při ručním ukládání sypkých hmot v pytlích?",
     "options": [
-      "1,5 m",
-      "1,0 m",
-      "2,0 m",
-      "3,0 m"
+      "1,5 m.",
+      "1,1 m.",
+      "2,0 m.",
+      "3,0 m."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Příloha č. 3, část I, bod 9, NV č. 591/2006 Sb. – Předpis č. 591/2006 Sb."
   },
   "I12": {
+    "q": "K čemu slouží účinný dohled při osamocené práci na vyjmenovaném rizikovém místě podle přílohy č. 1 NV č. 591/2006 Sb.?",
     "options": [
-      "pro potřebu včasného poskytnutí první pomoci",
-      "pouze pro kontrolu docházky",
-      "výhradně pro výpočet výkonové odměny",
-      "pouze pro evidenci spotřeby materiálu"
+      "K včasnému poskytnutí první pomoci; osoby musí znát i pravidla dorozumívání při nehodě.",
+      "Pouze ke kontrole vykázaných hodin.",
+      "Výhradně k hlášení změn harmonogramu.",
+      "K nahrazení všech ostatních bezpečnostních opatření."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Příloha č. 1, část III, bod 8, NV č. 591/2006 Sb. – Předpis č. 591/2006 Sb."
   },
   "I13": {
     "options": [
@@ -4892,22 +4923,28 @@
     "kind": "curated"
   },
   "I30": {
+    "q": "Nezajištění bezpečnosti kterých osob může být přestupkem fyzické osoby podle § 17 odst. 1 písm. a)?",
     "options": [
-      "fyzických osob zdržujících se s jejím vědomím na jejích pracovištích",
-      "pouze fyzických osob v pracovním poměru k ní, bez ohledu na ostatní osoby",
-      "výhradně osob zdržujících se mimo pracoviště",
-      "pouze zaměstnanců kontrolního orgánu"
+      "Osob, které se s jejím vědomím zdržují na jejích pracovištích, s ohledem na možné ohrožení života nebo zdraví.",
+      "Pouze osob v jejím pracovním poměru.",
+      "Pouze osob, které už na pracovišti utrpěly úraz.",
+      "Výhradně inspektorů, kteří pracoviště kontrolují."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 17 odst. 1 písm. a) zákona č. 251/2005 Sb. – Předpis č. 251/2005 Sb."
   },
   "I31": {
+    "q": "Může být neposkytnutí povinné součinnosti zhotovitele koordinátorovi BOZP přestupkem podle § 17 odst. 1 písm. z)?",
     "options": [
-      "neplní povinnost zhotovitele poskytovat koordinátorovi bezpečnosti a ochrany zdraví při práci na staveništi součinnost, ačkoli k tomu má povinnost podle zákona o zajištění dalších podmínek bezpečnosti a ochrany zdraví při práci",
-      "poskytuje koordinátorovi zákonem požadovanou součinnost",
-      "splní všechny zákonné povinnosti zhotovitele",
-      "předá koordinátorovi požadované podklady včas a v potřebném rozsahu"
+      "Ano. Jde o nesplnění povinnosti zhotovitele podle § 16 zákona č. 309/2006 Sb.",
+      "Ne, povinnosti má jedině koordinátor.",
+      "Ne, dokud nedojde k pracovnímu úrazu.",
+      "Ano, ale jen pokud koordinátor součinnost vyžádá až po předání stavby."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 17 odst. 1 písm. z) zákona č. 251/2005 Sb.; § 16 písm. b) zákona č. 309/2006 Sb. – Předpis č. 251/2005 Sb."
   },
   "I32": {
     "options": [
@@ -6523,5 +6560,17 @@
     "kind": "curated",
     "sourceCompared": "2026-11-25",
     "src": "Čl. 95 odst. 3 a 8 až 10 nařízení (EU) 2024/3110 – Nařízení (EU) 2024/3110"
+  },
+  "I4": {
+    "q": "Jak se ohlašuje závažný nebo smrtelný pracovní úraz příslušnému inspektorátu práce nebo báňskému úřadu?",
+    "options": [
+      "Bez zbytečného odkladu elektronicky přes portál Státního úřadu inspekce práce.",
+      "Pouze zápisem do knihy úrazů.",
+      "Běžným dopisem až po uzavření vyšetřování.",
+      "Telefonicky až při příští kontrole na stavbě."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 4 a § 5 odst. 1 NV č. 322/2025 Sb. – Předpis č. 322/2025 Sb."
   }
 }

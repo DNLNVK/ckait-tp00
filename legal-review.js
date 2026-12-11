@@ -1500,6 +1500,24 @@ const legalReviewNotes = {
     "exam": "stavební výrobky budou přecházet pod CPR-2024 postupně tak, jak budou vznikat harmonizované normy vytvořené podle nových normalizačních požadavků",
     "law": "U skupin a kategorií rozhodují použitelné prováděcí akty podle čl. 95 odst. 9. U dosavadních harmonizovaných norem se sleduje i stažení odkazu či jiné zrušení podle odst. 3 a 10.",
     "note": "Postupný přechod upřesňují zejména čl. 95 odst. 9 a 10, nejen odstavec 3."
+  },
+  "I8": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "Příloha č. 1, část I, bod 1 písm. a) a b), NV č. 591/2006 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2006-591",
+    "exam": "1,8 m",
+    "law": "Bod 1 písm. b) upravuje odlišný způsob ohrazení například u liniových staveb nebo pouze krátkodobých prací.",
+    "note": "Klíč uvádí výšku pro souvislé oplocení podle písm. a). Písm. b) pro některá staveniště připouští odlišné ohrazení."
+  },
+  "I31": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 17 odst. 1 písm. z) zákona č. 251/2005 Sb.; § 16 písm. b) zákona č. 309/2006 Sb.",
+    "source": "https://www.zakonyprolidi.cz/cs/2005-251",
+    "exam": "neplní povinnost zhotovitele poskytovat koordinátorovi bezpečnosti a ochrany zdraví při práci na staveništi součinnost, ačkoli k tomu má povinnost podle zákona o zajištění dalších podmínek bezpečnosti a ochrany zdraví při práci",
+    "law": "Aktuální skutková podstata zahrnuje nesplnění některé povinnosti zhotovitele podle § 16. Neposkytnutí povinné součinnosti je jedním případem.",
+    "note": "Klíč uvádí konkrétní porušení, které platné znění § 17 odst. 1 písm. z) zahrnuje pod širším odkazem na § 16."
   }
 };
 const legalEdition='2026-11-25';

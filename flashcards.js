@@ -360,42 +360,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "I1": [
-    "Koho musí zaměstnavatel zahrnout do zajištění BOZP na svém pracovišti?",
-    null
-  ],
-  "I2": [
-    "Jaké povinnosti mají zaměstnavatelé, jejichž zaměstnanci pracují na společném pracovišti?",
-    null
-  ],
-  "I6": [
-    "Jakou součinnost musí zhotovitel poskytovat koordinátorovi BOZP?",
-    null
-  ],
-  "I7": [
-    "Jaká minimální podchodná výška musí být pod vystupujícími konstrukcemi nad komunikací v prostorech s pohybem osob?",
-    null
-  ],
-  "I8": [
-    "Jaká minimální výška souvislého oplocení staveniště v zastavěném území je uvedena v podkladu?",
-    null
-  ],
-  "I9": [
-    "Jak musí zhotovitel reagovat na změnu podmínek ohrožující bezpečnost práce?",
-    null
-  ],
-  "I10": [
-    "Kdy a jak se provádějí odborné prohlídky pracoviště?",
-    null
-  ],
-  "I11": [
-    "Do jaké výšky lze ručně skladovat sypké materiály v pytlích?",
-    null
-  ],
-  "I12": [
-    "Proč musí být při osamocené práci na rizikovém pracovišti zajištěna pravidla dorozumívání a účinný dohled?",
-    null
-  ],
   "I13": [
     "Při jakém rozdílu úrovní se na uvedených volných okrajích pracovišť a komunikací vyžaduje zábradlí, pokud není bezpečnost zajištěna jinak?",
     null
@@ -446,14 +410,6 @@ const flashcardOverrides = {
   ],
   "I29": [
     "Na jakou míru se musí při uvedené mimořádné expozici chemické látce či směsi snížit koncentrace?",
-    null
-  ],
-  "I30": [
-    "Čí bezpečnost musí fyzická osoba zajistit na svém pracovišti, aby se nedopustila uvedeného přestupku?",
-    null
-  ],
-  "I31": [
-    "Jaké opomenutí povinnosti zhotovitele vůči koordinátorovi BOZP je přestupkem?",
     null
   ],
   "I32": [
@@ -783,10 +739,6 @@ const flashcardOverrides = {
   "R3": [
     "Co je energetický audit?",
     null
-  ],
-  "I5": [
-    "Jaký příklad velmi nečisté práce uvádí studijní podklad?",
-    "Práce lakýrníků."
   ],
   "A2": [
     "Jak stavební zákon vymezuje stavbu?",

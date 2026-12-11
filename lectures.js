@@ -9288,22 +9288,23 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "I",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákoník práce 262/2006 Sb.; zákon 309/2006 Sb.; NV 591/2006 Sb., 362/2005 Sb., 361/2007 Sb.; zákon 250/2021 Sb. a NV 190–194/2022 Sb. Výklad není návodem k provádění rizikových prací. Číselné hodnoty platí v kontextu uvedeného předpisu; bezpečnost konkrétní práce posuzuj samostatně.",
+    "source": "ČKAIT, 3. vydání z 25. 11. 2026; zákoník práce a předpisy BOZP uvedené u jednotlivých bloků; ověřeno k 11. 12. 2026.",
     "blocks": [
       {
         "title": "Společné pracoviště, koordinátor a úrazy",
         "intro": "Na stavbě se rizika jednotlivých firem vzájemně ovlivňují. Odpovědnost nelze omezit jen na vlastní pracovníky.",
         "paragraphs": [
-          "Zaměstnavatel zajišťuje BOZP všech fyzických osob, které se s jeho vědomím zdržují na pracovišti. Při souběhu více zaměstnavatelů si písemně předávají informace o rizicích a spolupracují. Koordinátorovi BOZP poskytuje zhotovitel součinnost po celou dobu zapojení, nikoli pouze na začátku stavby.",
-          "Podle § 105 zákoníku práce se evidují všechny pracovní úrazy v knize úrazů. Záznam a dokumentace se vyhotovují u úrazu s pracovní neschopností delší než tři kalendářní dny nebo úmrtím. Od 1. 1. 2026 platí pro evidenci a hlášení NV 322/2025 Sb.; konkrétní ohlašovací povinnosti a lhůty se ověřují podle druhu úrazu.",
-          "Nezajištění bezpečnosti osob či neposkytnutí povinné součinnosti koordinátorovi může být přestupkem. Odpovědnost koordinátora nenahrazuje odpovědnost zhotovitelů."
+          "Zaměstnavatel zajišťuje BOZP všech fyzických osob, které se s jeho vědomím zdržují na pracovišti. Pracují-li tam zaměstnanci více zaměstnavatelů, zaměstnavatelé si písemně předávají informace o rizicích a opatřeních a spolupracují. Písemnou dohodou pověřený zaměstnavatel koordinuje opatření podle § 101 odst. 3.",
+          "Zhotovitel poskytuje určenému koordinátorovi BOZP součinnost po celou dobu svého zapojení do přípravy a realizace stavby, například předává podklady k plánu a jeho změnám. Nesplnění povinnosti podle § 16 zákona č. 309/2006 Sb. může být přestupkem podle zákona o inspekci práce.",
+          "Do knihy úrazů se zapisují všechny pracovní úrazy. Záznam a dokumentace podle § 105 odst. 3 jsou povinné při pracovní neschopnosti delší než tři kalendářní dny nebo při úmrtí. Hlášení je další krok: závažný nebo smrtelný úraz se příslušnému inspektorátu práce či báňskému úřadu ohlašuje bez zbytečného odkladu elektronicky přes portál SÚIP."
         ],
         "example": "Na jednom pracovišti probíhá montáž konstrukce a současně práce jiné firmy. Zhotovitelé musí sladit pohyb osob, předat si písemně rizika a řešit vzájemné ohrožení. Samotné proškolení vlastních pracovníků nestačí.",
-        "key": "Společné pracoviště = písemná výměna rizik a spolupráce; všechny úrazy evidovat, záznam dle zákonného prahu.",
+        "key": "Kniha úrazů, záznam o úrazu a ohlášení jsou tři různé povinnosti. Každá má vlastní podmínky.",
         "ids": [
           "I1",
           "I2",
           "I3",
+          "I4",
           "I6",
           "I30",
           "I31"
@@ -9318,15 +9319,18 @@ const lectureData = [
           "correct": 0,
           "why": "§ 101 zákoníku práce upravuje spolupráci zaměstnavatelů."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákoník práce, § 101 odst. 3 až 5 a § 105 odst. 2 a 3; NV č. 322/2025 Sb., § 4 a 5.",
+          "Zákon č. 309/2006 Sb., § 16; zákon č. 251/2005 Sb., § 17 odst. 1 písm. a) a z)."
+        ]
       },
       {
         "title": "Bezpečná organizace staveniště",
         "intro": "Pracoviště se mění během dne i v průběhu stavby. Bezpečnost je průběžná úloha, ne jednorázový protokol.",
         "paragraphs": [
-          "Podklad uvádí minimální podchodnou výšku pod vystupujícími prvky 2,1 m, oplocení staveniště v zastavěném území nejméně 1,8 m a ruční stohování pytlovaných sypkých materiálů do 1,5 m. Jde o konkrétní situace z předpisů, nikoli univerzální rozměry všech konstrukcí.",
-          "Při změně počasí, geologických či provozních podmínek se přizpůsobí technologické postupy a pracovníci se s nimi neprodleně seznámí. Odborné prohlídky probíhají v intervalech dle dokumentace a po změně polohy či události ohrožující stabilitu. Osamocená práce v rizikových místech vyžaduje pravidla dorozumívání a účinný dohled pro včasnou pomoc; někde je osamocená práce zakázána.",
-          "Lakýrnické práce jsou v podkladu příkladem velmi nečisté práce. Kategorizace znečištění je důležitá pro hygienické zázemí; skutečná expozice se posuzuje samostatně."
+          "Pod vystupujícími prvky nad komunikací je v prostorech podle bodu 5.14 přílohy k NV č. 101/2005 Sb. podchodná výška nejméně 2,1 m. Běžné souvislé oplocení staveniště v zastavěném území má nejméně 1,8 m. U liniových staveb či pouze krátkodobých prací předpis připouští odlišné zabezpečení za stanovených podmínek. Pytlované sypké hmoty se ručně ukládají nejvýše do 1,5 m.",
+          "Při změně podmínek, která může zhoršit bezpečnost, zhotovitel bez zbytečného odkladu upraví postup a neprodleně seznámí dotčené osoby. Práce se přeruší, pokud by její pokračování vedlo k ohrožení. Prohlídky venkovních pracovišť se dělají podle průvodní dokumentace, po změně polohy a po mimořádné události, která mohla ovlivnit stabilitu nebo pevnost.",
+          "U přípustné osamocené práce na rizikovém místě musí zhotovitel stanovit účinný dohled a seznámit pracovníky s dorozumíváním při nehodě. U hygienického zázemí a prostředků k očistě má vlastní význam členění prací; příloha č. 4 NV č. 390/2021 Sb. uvádí lakýrníky jako příklad velmi nečisté práce."
         ],
         "example": "Silný déšť změní stav podloží a přístupových cest. Zhotovitel znovu posoudí bezpečnost, upraví postup a informuje pracovníky před obnovením dotčených činností.",
         "key": "2,1 m podchod; 1,8 m oplocení; 1,5 m ruční stohování pytlů; změna podmínek vyžaduje reakci.",
@@ -9349,180 +9353,196 @@ const lectureData = [
           "correct": 0,
           "why": "Předpis vyžaduje odborné prohlídky a reakci na změny."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "NV č. 101/2005 Sb., příloha, bod 5.14; NV č. 591/2006 Sb., příloha č. 1 část I bod 1 a část III body 3, 5, 7 a 8, příloha č. 3 část I bod 9; NV č. 390/2021 Sb., příloha č. 4."
+        ]
       }
     ],
     "exam": [
       {
         "id": "I1",
-        "q": "Zaměstnavatel…",
+        "q": "Na koho se vztahuje povinnost zaměstnavatele zajišťovat BOZP na jeho pracovištích?",
         "a": [
-          "je povinen zajišťovat bezpečnost a ochranu zdraví při práci všech osob, které se s jeho vědomím zdržují na jeho pracovišti",
-          "zajišťuje BOZP jen pro vlastní zaměstnance bez ohledu na ostatní osoby",
-          "zajišťuje BOZP pouze během kontrol inspekce práce",
-          "přenáší odpovědnost za BOZP výhradně na přítomné osoby"
+          "Na všechny osoby, které se tam zdržují s jeho vědomím.",
+          "Pouze na jeho vlastní zaměstnance.",
+          "Pouze na osoby uvedené ve stavebním deníku.",
+          "Jen na pracovníky v pracovním poměru na dobu neurčitou."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Společné pracoviště = písemná výměna rizik a spolupráce; všechny úrazy evidovat, záznam dle zákonného prahu. Právní opora: § 101 odst. 5 zákoníku práce."
+        "why": "Povinnost se vztahuje i na osoby, které nejsou jeho zaměstnanci, pokud jsou na pracovišti s jeho vědomím."
       },
       {
         "id": "I2",
-        "q": "Zaměstnavatelé…",
+        "q": "Co musí udělat zaměstnavatelé, když jejich zaměstnanci plní úkoly na společném pracovišti?",
         "a": [
-          "jsou povinni vzájemně se písemně informovat o rizicích a vzájemně spolupracovat při zajišťování bezpečnosti a ochrany zdraví při práci, plní-li na jednom pracovišti úkoly zaměstnanci dvou a více zaměstnavatelů",
-          "se nemusí vzájemně informovat o rizicích, pokud mají různé zakázky",
-          "spolupracují jen na základě dobrovolné ústní dohody",
-          "informují o rizicích pouze své vlastní zaměstnance, nikoli ostatní zaměstnavatele na pracovišti"
+          "Vzájemně se písemně informovat o rizicích a opatřeních a spolupracovat při zajišťování BOZP.",
+          "Informovat se pouze ústně a vždy až po zahájení prací.",
+          "Přenechat vše zadavateli a informace si nepředávat.",
+          "Řešit výhradně rizika uvnitř vlastní firmy bez ohledu na souběh prací."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Společné pracoviště = písemná výměna rizik a spolupráce; všechny úrazy evidovat, záznam dle zákonného prahu. Právní opora: § 101 odst. 3 zákoníku práce."
+        "why": "Povinnost se týká rizik i přijatých opatření. Koordinaci opatření podle § 101 odst. 3 zajišťuje zaměstnavatel pověřený písemnou dohodou zúčastněných zaměstnavatelů."
       },
       {
         "id": "I3",
-        "q": "U kterých pracovních úrazů vyhotovuje zaměstnavatel podle studijního podkladu záznam a vede dokumentaci?",
+        "q": "U kterých pracovních úrazů se podle § 105 odst. 3 vyhotovuje záznam a vede dokumentace?",
         "a": [
-          "U úrazů s pracovní neschopností delší než tři kalendářní dny nebo s následkem smrti.",
-          "Jen u úrazů s neschopností delší než 30 dnů.",
-          "Jen u nesmrtelných úrazů.",
-          "Jen na žádost zaměstnance."
+          "U úrazu s pracovní neschopností delší než tři kalendářní dny nebo s úmrtím zaměstnance.",
+          "U každého úrazu stejným způsobem bez ohledu na následek.",
+          "Výhradně u dočasné pracovní neschopnosti v délce přesně tří dnů.",
+          "Pouze u úrazu, který zaměstnanec oznámí až po návratu do práce."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Společné pracoviště = písemná výměna rizik a spolupráce; všechny úrazy evidovat, záznam dle zákonného prahu. Právní opora: § 105 odst. 3 zákoníku práce."
+        "why": "Kniha úrazů zahrnuje i případy bez pracovní neschopnosti nebo s neschopností nejvýše tři kalendářní dny."
+      },
+      {
+        "id": "I4",
+        "q": "Jak se ohlašuje závažný nebo smrtelný pracovní úraz příslušnému inspektorátu práce nebo báňskému úřadu?",
+        "a": [
+          "Bez zbytečného odkladu elektronicky přes portál Státního úřadu inspekce práce.",
+          "Pouze zápisem do knihy úrazů.",
+          "Běžným dopisem až po uzavření vyšetřování.",
+          "Telefonicky až při příští kontrole na stavbě."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Portál SÚIP se používá pro ohlášení těmto úřadům podle § 5 odst. 1. Ohlášení a zaslání záznamu jsou samostatné úkony."
       },
       {
         "id": "I6",
-        "q": "Zhotovitel je povinen…",
+        "q": "Jak dlouho poskytuje zhotovitel součinnost koordinátorovi BOZP?",
         "a": [
-          "poskytovat koordinátorovi součinnost potřebnou pro plnění jeho úkolů po celou dobu svého zapojení do přípravy a realizace stavby.",
-          "poskytnout součinnost koordinátorovi pouze před zahájením stavby",
-          "poskytovat součinnost pouze na závěr stavby",
-          "poskytovat součinnost výhradně při pracovním úrazu"
+          "Po celou dobu svého zapojení do přípravy a realizace stavby.",
+          "Pouze při první návštěvě koordinátora.",
+          "Až po dokončení stavebních prací.",
+          "Pouze v den odevzdání plánu zadavateli."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Společné pracoviště = písemná výměna rizik a spolupráce; všechny úrazy evidovat, záznam dle zákonného prahu. Právní opora: § 16 zákona č. 309/2006 Sb.."
+        "why": "Je-li koordinátor určen, součinnost zahrnuje například včasné předávání podkladů k plánu i jeho změnám."
       },
       {
         "id": "I30",
-        "q": "Fyzická osoba se dopustí přestupku na úseku bezpečnosti práce tím, že nezajistí s ohledem na možné ohrožení života nebo zdraví bezpečnost…",
+        "q": "Nezajištění bezpečnosti kterých osob může být přestupkem fyzické osoby podle § 17 odst. 1 písm. a)?",
         "a": [
-          "fyzických osob zdržujících se s jejím vědomím na jejích pracovištích",
-          "pouze fyzických osob v pracovním poměru k ní, bez ohledu na ostatní osoby",
-          "výhradně osob zdržujících se mimo pracoviště",
-          "pouze zaměstnanců kontrolního orgánu"
+          "Osob, které se s jejím vědomím zdržují na jejích pracovištích, s ohledem na možné ohrožení života nebo zdraví.",
+          "Pouze osob v jejím pracovním poměru.",
+          "Pouze osob, které už na pracovišti utrpěly úraz.",
+          "Výhradně inspektorů, kteří pracoviště kontrolují."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Společné pracoviště = písemná výměna rizik a spolupráce; všechny úrazy evidovat, záznam dle zákonného prahu. Právní opora: §17 zákona č. 251/2005 Sb.."
+        "why": "Ustanovení nevyžaduje, aby už došlo k úrazu. Řeší možné ohrožení osob na pracovišti."
       },
       {
         "id": "I31",
-        "q": "Fyzická osoba se dopustí přestupku na úseku bezpečnosti práce tím, že…",
+        "q": "Může být neposkytnutí povinné součinnosti zhotovitele koordinátorovi BOZP přestupkem podle § 17 odst. 1 písm. z)?",
         "a": [
-          "neplní povinnost zhotovitele poskytovat koordinátorovi bezpečnosti a ochrany zdraví při práci na staveništi součinnost, ačkoli k tomu má povinnost podle zákona o zajištění dalších podmínek bezpečnosti a ochrany zdraví při práci",
-          "poskytuje koordinátorovi zákonem požadovanou součinnost",
-          "splní všechny zákonné povinnosti zhotovitele",
-          "předá koordinátorovi požadované podklady včas a v potřebném rozsahu"
+          "Ano. Jde o nesplnění povinnosti zhotovitele podle § 16 zákona č. 309/2006 Sb.",
+          "Ne, povinnosti má jedině koordinátor.",
+          "Ne, dokud nedojde k pracovnímu úrazu.",
+          "Ano, ale jen pokud koordinátor součinnost vyžádá až po předání stavby."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Společné pracoviště = písemná výměna rizik a spolupráce; všechny úrazy evidovat, záznam dle zákonného prahu. Právní opora: §17 zákona č. 251/2005 Sb.."
+        "why": "Aktuální skutková podstata zahrnuje nesplnění některé povinnosti zhotovitele podle § 16. Neposkytnutí povinné součinnosti je jedním případem."
       },
       {
         "id": "I5",
-        "q": "Který z uvedených druhů práce je v předpisu uveden jako příklad velmi nečisté práce?",
+        "q": "Jak je v příloze č. 4 k NV č. 390/2021 Sb. zařazena práce lakýrníků?",
         "a": [
-          "Práce lakýrníků.",
-          "pracovníci provádějící výhradně administrativní práce v kanceláři",
-          "telefonní operátoři v čistém prostředí",
-          "pracovníci knihovny při běžné výpůjční činnosti"
+          "Jako příklad velmi nečisté práce.",
+          "Jako příklad čisté práce.",
+          "Jako příklad méně čisté práce.",
+          "V příloze se mezi příklady vůbec neuvádí."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: 2,1 m podchod; 1,8 m oplocení; 1,5 m ruční stohování pytlů; změna podmínek vyžaduje reakci. Právní opora: příloha č. 4 nařízení vlády č. 390/2021 Sb.."
+        "why": "Jde o příklady pro poskytování mycích a čisticích prostředků, ne o kategorizaci zdravotní expozice podle jiného předpisu."
       },
       {
         "id": "I7",
-        "q": "Pod vystupujícími konstrukčními prvky nad komunikacemi, zejména pod zavěšeným vedením, kabelovými lávkami, svítidly apod., musí být ve všech prostorech, kde se zdržují nebo procházejí osoby, dodržena alespoň minimální podchodná výška od podlahy…",
+        "q": "Jaká je minimální podchodná výška od podlahy pod vystupujícími prvky nad komunikací v prostorech podle bodu 5.14?",
         "a": [
-          "2,1 m",
-          "1,8 m",
-          "2,0 m",
-          "2,5 m"
+          "2,1 m.",
+          "1,5 m.",
+          "1,8 m.",
+          "2,0 m."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: 2,1 m podchod; 1,8 m oplocení; 1,5 m ruční stohování pytlů; změna podmínek vyžaduje reakci. Právní opora: příloha nařízení vlády č. 101/2005 Sb.."
+        "why": "Požadavek se vztahuje například na podchod pod zavěšeným vedením či svítidly v prostorech, kde se lidé zdržují nebo procházejí."
       },
       {
         "id": "I8",
-        "q": "Staveniště v zastavěném území obce nebo organizace musí být z důvodu zajištění ochrany stavby, zařízení a osob souvisle oploceno do výšky nejméně…",
+        "q": "Jak vysoké má být souvislé oplocení na hranici staveniště v zastavěném území podle obecného pravidla?",
         "a": [
-          "1,8 m",
-          "1,2 m",
-          "1,5 m",
-          "2,5 m"
+          "Nejméně 1,8 m.",
+          "Nejméně 1,1 m u běžného souvislého oplocení.",
+          "Přesně 1,5 m bez možnosti vyššího oplocení.",
+          "Libovolně vysoké, pokud je osazena informační tabule."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: 2,1 m podchod; 1,8 m oplocení; 1,5 m ruční stohování pytlů; změna podmínek vyžaduje reakci. Právní opora: příloha č. 1 nařízení vlády č. 591/2006 Sb."
+        "why": "Bod 1 písm. b) upravuje odlišný způsob ohrazení například u liniových staveb nebo pouze krátkodobých prací."
       },
       {
         "id": "I9",
-        "q": "Dojde-li v průběhu prací ke změně povětrnostní situace nebo geologických, hydrogeologických, popř. provozních podmínek, které by mohly nepříznivě ovlivnit bezpečnost práce zejména při používání a provozu strojů, zajistí zhotovitel bez zbytečného odkladu…",
+        "q": "Co musí zhotovitel udělat, když změna počasí, podloží nebo provozu může nepříznivě ovlivnit bezpečnost práce?",
         "a": [
-          "provedení nezbytné změny technologických postupů tak, aby byla zajištěna bezpečnost práce a ochrana zdraví fyzických osob a se změnou technologických postupů neprodleně seznámí příslušné fyzické osoby",
-          "pokračování podle původních postupů bez ohledu na změnu rizik",
-          "pouze dodatečný zápis po dokončení prací",
-          "pouze změnu harmonogramu bez přehodnocení bezpečnosti"
+          "Bez zbytečného odkladu provést potřebné změny postupu a neprodleně seznámit dotčené osoby.",
+          "Počkat s úpravou až na další pravidelnou poradu.",
+          "Pouze zapsat změnu počasí bez reakce na riziko.",
+          "Pokračovat beze změny, dokud nedojde k úrazu."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: 2,1 m podchod; 1,8 m oplocení; 1,5 m ruční stohování pytlů; změna podmínek vyžaduje reakci. Právní opora: příloha č. 1 nařízení vlády č. 591/2006 Sb.."
+        "why": "Pokud by další práce vedla k ohrožení, musí ji zhotovitel podle bodu 5 přerušit."
       },
       {
         "id": "I10",
-        "q": "Zhotovitel zajišťuje provádění odborných prohlídek pracoviště…",
+        "q": "Kdy se zajišťují odborné prohlídky venkovního pracoviště na staveništi?",
         "a": [
-          "způsobem a v intervalech stanovených v průvodní dokumentaci, vždy však po změně polohy a po mimořádných událostech, které mohly ovlivnit jeho stabilitu a pevnost",
-          "jen před prvním použitím pracoviště",
-          "výhradně jednou za kalendářní rok",
-          "pouze na žádost pracovníků po dokončení stavby"
+          "Podle průvodní dokumentace, vždy také po změně polohy a po mimořádné události, která mohla ovlivnit stabilitu či pevnost.",
+          "Jen při prvním použití pracoviště.",
+          "Pouze pokud je poškození viditelné.",
+          "Až při závěrečné kontrole stavby."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: 2,1 m podchod; 1,8 m oplocení; 1,5 m ruční stohování pytlů; změna podmínek vyžaduje reakci. Právní opora: příloha č. 1 nařízení vlády č. 591/2006 Sb.."
+        "why": "Mimořádnou prohlídku neodkládej do pravidelného termínu. Rozhoduje i možnost ovlivnění stability či pevnosti."
       },
       {
         "id": "I11",
-        "q": "Sypké materiály v pytlích se mohou ručně skladovat do výšky…",
+        "q": "Jaká je nejvyšší dovolená výška při ručním ukládání sypkých hmot v pytlích?",
         "a": [
-          "1,5 m",
-          "1,0 m",
-          "2,0 m",
-          "3,0 m"
+          "1,5 m.",
+          "1,1 m.",
+          "2,0 m.",
+          "3,0 m."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: 2,1 m podchod; 1,8 m oplocení; 1,5 m ruční stohování pytlů; změna podmínek vyžaduje reakci. Právní opora: příloha č. 3 nařízení vlády č. 591/2006 Sb.."
+        "why": "Hranice 1,5 m platí pro ruční ukládání. Předpis stanoví jiné podmínky pro mechanizované skladování na paletách."
       },
       {
         "id": "I12",
-        "q": "V místech s nebezpečím výbuchu, zasypání, otravy, utonutí, pádu z výšky nebo do hloubky zajišťuje zhotovitel, aby fyzické osoby pracující na takovém pracovišti osamoceně byly seznámeny s pravidly dorozumívání pro případ nehody, a stanoví účinnou formu dohledu…",
+        "q": "K čemu slouží účinný dohled při osamocené práci na vyjmenovaném rizikovém místě podle přílohy č. 1 NV č. 591/2006 Sb.?",
         "a": [
-          "pro potřebu včasného poskytnutí první pomoci",
-          "pouze pro kontrolu docházky",
-          "výhradně pro výpočet výkonové odměny",
-          "pouze pro evidenci spotřeby materiálu"
+          "K včasnému poskytnutí první pomoci; osoby musí znát i pravidla dorozumívání při nehodě.",
+          "Pouze ke kontrole vykázaných hodin.",
+          "Výhradně k hlášení změn harmonogramu.",
+          "K nahrazení všech ostatních bezpečnostních opatření."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: 2,1 m podchod; 1,8 m oplocení; 1,5 m ruční stohování pytlů; změna podmínek vyžaduje reakci. Právní opora: příloha č. 1 nařízení vlády č. 591/2006 Sb.."
+        "why": "Pravidlo řeší zajištění pomoci, pokud je osamocená práce přípustná. Samo o sobě takovou práci nepovoluje."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "I2",

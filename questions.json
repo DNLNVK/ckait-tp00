@@ -2646,6 +2646,13 @@
     "topic": "I"
   },
   {
+    "id": "I4",
+    "q": "Zaměstnavatel ohlásí závažný nebo smrtelný pracovní úraz bez zbytečného odkladu příslušnému oblastnímu inspektorátu práce nebo příslušnému obvodnímu báňskému úřadu",
+    "a": "prostřednictvím portálu Státního úřadu inspekce práce vedeného podle zákona o inspekci práce",
+    "src": "§ 4 a § 5 nařízení vlády č. 322/2025 Sb.",
+    "topic": "I"
+  },
+  {
     "id": "I5",
     "q": "Příklady druhu prací velmi nečistých jsou",
     "a": "lakýrníci",

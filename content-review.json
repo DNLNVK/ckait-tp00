@@ -7491,48 +7491,235 @@
       "contentSha256": "aebf69ad1c3110a95cd27e5044b658d517438a5feb582763550bd70fc0bf64ec"
     },
     "I1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Předpis č. 262/2006 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 35, I1; § 101 odst. 5 zákoníku práce",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Povinnost se vztahuje i na osoby, které nejsou jeho zaměstnanci, pokud jsou na pracovišti s jeho vědomím. Text předpisu: https://e-sbirka.gov.cz/sb/2006/262"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Předpis č. 262/2006 Sb.",
+        "locator": "§ 101 odst. 5 zákoníku práce",
+        "source": "https://www.zakonyprolidi.cz/cs/2006-262",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Povinnost se vztahuje i na osoby, které nejsou jeho zaměstnanci, pokud jsou na pracovišti s jeho vědomím."
+      },
+      "contentSha256": "efebbc62b154a1f922351af5ebd3658006de2f806785dfafaed9e6a83e65a520"
     },
     "I2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Předpis č. 262/2006 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 36, I2; § 101 odst. 3 a 4 zákoníku práce",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Povinnost se týká rizik i přijatých opatření. Koordinaci opatření podle § 101 odst. 3 zajišťuje zaměstnavatel pověřený písemnou dohodou zúčastněných zaměstnavatelů. Text předpisu: https://e-sbirka.gov.cz/sb/2006/262"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Předpis č. 262/2006 Sb.",
+        "locator": "§ 101 odst. 3 a 4 zákoníku práce",
+        "source": "https://www.zakonyprolidi.cz/cs/2006-262",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Povinnost se týká rizik i přijatých opatření. Koordinaci opatření podle § 101 odst. 3 zajišťuje zaměstnavatel pověřený písemnou dohodou zúčastněných zaměstnavatelů."
+      },
+      "contentSha256": "9ba15718a2507217f9182c583cd82b2716137e531a3ae762af0ab7e3890b67eb"
     },
     "I3": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Předpis č. 262/2006 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 36, I3; § 105 odst. 2 a 3 zákoníku práce",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Kniha úrazů zahrnuje i případy bez pracovní neschopnosti nebo s neschopností nejvýše tři kalendářní dny. Text předpisu: https://e-sbirka.gov.cz/sb/2006/262"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Předpis č. 262/2006 Sb.",
+        "locator": "§ 105 odst. 2 a 3 zákoníku práce",
+        "source": "https://www.zakonyprolidi.cz/cs/2006-262",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Kniha úrazů zahrnuje i případy bez pracovní neschopnosti nebo s neschopností nejvýše tři kalendářní dny."
+      },
+      "contentSha256": "a7961e4a39fd131cb954dff8cd8540e61e8f0102e4b7001d95ac26866b8d5c0b"
     },
     "I5": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Předpis č. 390/2021 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 36, I5; Příloha č. 4 k NV č. 390/2021 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Jde o příklady pro poskytování mycích a čisticích prostředků, ne o kategorizaci zdravotní expozice podle jiného předpisu. Text předpisu: https://e-sbirka.gov.cz/sb/2021/390"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Předpis č. 390/2021 Sb.",
+        "locator": "Příloha č. 4 k NV č. 390/2021 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-390",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Jde o příklady pro poskytování mycích a čisticích prostředků, ne o kategorizaci zdravotní expozice podle jiného předpisu."
+      },
+      "contentSha256": "d8f730e0f7319ae6575f3a9c93646fbcad0f84fe546d58a873d25388bbba7494"
     },
     "I6": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Předpis č. 309/2006 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 36, I6; § 16 písm. b) zákona č. 309/2006 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Je-li koordinátor určen, součinnost zahrnuje například včasné předávání podkladů k plánu i jeho změnám. Text předpisu: https://e-sbirka.gov.cz/sb/2006/309"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Předpis č. 309/2006 Sb.",
+        "locator": "§ 16 písm. b) zákona č. 309/2006 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2006-309",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Je-li koordinátor určen, součinnost zahrnuje například včasné předávání podkladů k plánu i jeho změnám."
+      },
+      "contentSha256": "4086b6069cae1989b0eae74a83946b85f34b7b6a761a7e5f37bdd373e38a1bb6"
     },
     "I7": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Předpis č. 101/2005 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 36, I7; Příloha, bod 5.14, NV č. 101/2005 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Požadavek se vztahuje například na podchod pod zavěšeným vedením či svítidly v prostorech, kde se lidé zdržují nebo procházejí. Text předpisu: https://e-sbirka.gov.cz/sb/2005/101"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Předpis č. 101/2005 Sb.",
+        "locator": "Příloha, bod 5.14, NV č. 101/2005 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2005-101",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Požadavek se vztahuje například na podchod pod zavěšeným vedením či svítidly v prostorech, kde se lidé zdržují nebo procházejí."
+      },
+      "contentSha256": "0e1e1d495409eb01c8e969d2ee6e01e5d7a81d61978cf1bcd8f0e109fcc211cb"
     },
     "I8": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Předpis č. 591/2006 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 36, I8; Příloha č. 1, část I, bod 1 písm. a) a b), NV č. 591/2006 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Bod 1 písm. b) upravuje odlišný způsob ohrazení například u liniových staveb nebo pouze krátkodobých prací. Text předpisu: https://e-sbirka.gov.cz/sb/2006/591"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Předpis č. 591/2006 Sb.",
+        "locator": "Příloha č. 1, část I, bod 1 písm. a) a b), NV č. 591/2006 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2006-591",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Bod 1 písm. b) upravuje odlišný způsob ohrazení například u liniových staveb nebo pouze krátkodobých prací."
+      },
+      "contentSha256": "c43893f5694faee5aa47f44c779b5de5ebffd914a981d57e87a0dca23d3ffb7a"
     },
     "I9": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Předpis č. 591/2006 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 36, I9; Příloha č. 1, část III, body 5 až 7, NV č. 591/2006 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Pokud by další práce vedla k ohrožení, musí ji zhotovitel podle bodu 5 přerušit. Text předpisu: https://e-sbirka.gov.cz/sb/2006/591"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Předpis č. 591/2006 Sb.",
+        "locator": "Příloha č. 1, část III, body 5 až 7, NV č. 591/2006 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2006-591",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Pokud by další práce vedla k ohrožení, musí ji zhotovitel podle bodu 5 přerušit."
+      },
+      "contentSha256": "4de8b6309972a63c0cacaf48c6ce0dff009da80c73d00015d04e772f28a29abd"
     },
     "I10": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Předpis č. 591/2006 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 36, I10; Příloha č. 1, část III, bod 3, NV č. 591/2006 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Mimořádnou prohlídku neodkládej do pravidelného termínu. Rozhoduje i možnost ovlivnění stability či pevnosti. Text předpisu: https://e-sbirka.gov.cz/sb/2006/591"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Předpis č. 591/2006 Sb.",
+        "locator": "Příloha č. 1, část III, bod 3, NV č. 591/2006 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2006-591",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Mimořádnou prohlídku neodkládej do pravidelného termínu. Rozhoduje i možnost ovlivnění stability či pevnosti."
+      },
+      "contentSha256": "304b05b429c2691e8b372c88b48c1859e77718317335c890d63e78f6fda8447e"
     },
     "I11": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Předpis č. 591/2006 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 36, I11; Příloha č. 3, část I, bod 9, NV č. 591/2006 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Hranice 1,5 m platí pro ruční ukládání. Předpis stanoví jiné podmínky pro mechanizované skladování na paletách. Text předpisu: https://e-sbirka.gov.cz/sb/2006/591"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Předpis č. 591/2006 Sb.",
+        "locator": "Příloha č. 3, část I, bod 9, NV č. 591/2006 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2006-591",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Hranice 1,5 m platí pro ruční ukládání. Předpis stanoví jiné podmínky pro mechanizované skladování na paletách."
+      },
+      "contentSha256": "bff8c10481b48048718b10158392abcaab6a457dee10d909e81381e37ea763cf"
     },
     "I12": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Předpis č. 591/2006 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 36, I12; Příloha č. 1, část III, bod 8, NV č. 591/2006 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Pravidlo řeší zajištění pomoci, pokud je osamocená práce přípustná. Samo o sobě takovou práci nepovoluje. Text předpisu: https://e-sbirka.gov.cz/sb/2006/591"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Předpis č. 591/2006 Sb.",
+        "locator": "Příloha č. 1, část III, bod 8, NV č. 591/2006 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2006-591",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Pravidlo řeší zajištění pomoci, pokud je osamocená práce přípustná. Samo o sobě takovou práci nepovoluje."
+      },
+      "contentSha256": "2ee53768403fa3ce91983f428cacf4dfa766cd1d0bfc61b51bcccc7046fd3ff9"
     },
     "I13": {
       "pass1": null,
@@ -7603,12 +7790,46 @@
       "pass2": null
     },
     "I30": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Předpis č. 251/2005 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 38, I30; § 17 odst. 1 písm. a) zákona č. 251/2005 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Ustanovení nevyžaduje, aby už došlo k úrazu. Řeší možné ohrožení osob na pracovišti. Text předpisu: https://e-sbirka.gov.cz/sb/2005/251"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Předpis č. 251/2005 Sb.",
+        "locator": "§ 17 odst. 1 písm. a) zákona č. 251/2005 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2005-251",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Ustanovení nevyžaduje, aby už došlo k úrazu. Řeší možné ohrožení osob na pracovišti."
+      },
+      "contentSha256": "a6001aedbd3a98d4fdcc86afb964ca87b8b5497105a7ecf235c6f4042bd91df2"
     },
     "I31": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Předpis č. 251/2005 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 38, I31; § 17 odst. 1 písm. z) zákona č. 251/2005 Sb.; § 16 písm. b) zákona č. 309/2006 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Aktuální skutková podstata zahrnuje nesplnění některé povinnosti zhotovitele podle § 16. Neposkytnutí povinné součinnosti je jedním případem. Text předpisu: https://e-sbirka.gov.cz/sb/2005/251"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Předpis č. 251/2005 Sb.",
+        "locator": "§ 17 odst. 1 písm. z) zákona č. 251/2005 Sb.; § 16 písm. b) zákona č. 309/2006 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2005-251",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Aktuální skutková podstata zahrnuje nesplnění některé povinnosti zhotovitele podle § 16. Neposkytnutí povinné součinnosti je jedním případem."
+      },
+      "contentSha256": "1097942dc467c7c9360533517904994a6084d0f77c667fdf8b748dc15144b1b3"
     },
     "I32": {
       "pass1": null,
@@ -9130,6 +9351,27 @@
         "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. U skupin a kategorií rozhodují použitelné prováděcí akty podle čl. 95 odst. 9. U dosavadních harmonizovaných norem se sleduje i stažení odkazu či jiné zrušení podle odst. 3 a 10."
       },
       "contentSha256": "1f41f49b58e8d415f3ef18e4fca8ff8e635d51291b3a46ef5a1ed7eaba6b85a3"
+    },
+    "I4": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Předpis č. 322/2025 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 36, I4; § 4 a § 5 odst. 1 NV č. 322/2025 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "PDF verze V1, 4. 12. 2026; právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s klíčem ČKAIT a textem předpisu. Portál SÚIP se používá pro ohlášení těmto úřadům podle § 5 odst. 1. Ohlášení a zaslání záznamu jsou samostatné úkony. Text předpisu: https://e-sbirka.gov.cz/sb/2025/322"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Předpis č. 322/2025 Sb.",
+        "locator": "§ 4 a § 5 odst. 1 NV č. 322/2025 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2025-322",
+        "version": "Samostatný druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Portál SÚIP se používá pro ohlášení těmto úřadům podle § 5 odst. 1. Ohlášení a zaslání záznamu jsou samostatné úkony."
+      },
+      "contentSha256": "99f78f8e65a87e2b56ec51e1bb7615ba0f114e3e645e6a7eeaffc0cd001de99d"
     }
   },
   "chapters": {
@@ -9697,8 +9939,25 @@
       "contentSha256": "b9afb6e8d9daa4d98db5afd83fe3b6e7780d47eb84888c9764191da16e0796dd"
     },
     "I1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Předpisy pro stavební výrobky",
+        "locator": "§ 101 a 105 zákoníku práce; NV č. 322/2025 Sb., 101/2005 Sb., 591/2006 Sb. a 390/2021 Sb.; § 16 zákona č. 309/2006 Sb.; § 17 zákona č. 251/2005 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2006-262",
+        "version": "Právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Kontrola dvou výukových bloků a čtrnácti otázek s klíči ČKAIT, str. 35–36 a 38."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Předpisy pro stavební výrobky",
+        "locator": "§ 101 a 105 zákoníku práce; NV č. 322/2025 Sb., 101/2005 Sb., 591/2006 Sb. a 390/2021 Sb.; § 16 zákona č. 309/2006 Sb.; § 17 zákona č. 251/2005 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2006-591",
+        "version": "Druhý průchod nad zněním k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny povinnosti na společném pracovišti, evidence a ohlášení úrazů, bezpečnost staveniště a odpovědnost zhotovitele."
+      },
+      "contentSha256": "8121da7de9090f4447a6ce4422619f2d84f095834a2e06e95672538688cb4e14"
     },
     "I2": {
       "pass1": null,
