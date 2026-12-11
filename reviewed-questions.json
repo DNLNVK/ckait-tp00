@@ -1515,115 +1515,134 @@
     "sourceCompared": "2026-11-25"
   },
   "K1": {
+    "q": "Jak je v katastrálním zákoně vymezen pozemek?",
     "options": [
-      "část zemského povrchu oddělená od sousedních částí hranicemi uvedenými v katastrálním zákoně",
-      "část zemského povrchu vymezená pouze oplocením",
-      "výhradně zastavěná část území",
-      "každá plocha stejného druhu využití bez ohledu na hranice"
+      "Část zemského povrchu oddělená od sousedních částí hranicemi stanovenými zákonem.",
+      "Jen oplocená část zemského povrchu.",
+      "Pouze plocha zastavěná budovou.",
+      "Každá plocha popsaná slovně bez vymezení hranic."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 písm. a) a b) – zákon č. 256/2013 Sb."
   },
   "K2": {
+    "q": "Jaké znaky musí mít budova podle katastrálního zákona?",
     "options": [
-      "nadzemní stavba spojená se zemí pevným základem, která je prostorově soustředěna a navenek převážně uzavřena obvodovými stěnami a střešní konstrukcí",
-      "jakákoli podzemní stavba",
-      "každý výrobek plnící funkci stavby bez ohledu na základ",
-      "nezastřešená zpevněná plocha"
+      "Nadzemní stavba na pevném základu, prostorově soustředěná a navenek převážně uzavřená stěnami a střechou.",
+      "Jakákoli zpevněná plocha bez stěn a střechy.",
+      "Pouze samostatná podzemní stavba.",
+      "Libovolný přemístitelný objekt bez pevného základu."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 písm. l) – zákon č. 256/2013 Sb."
   },
   "K3": {
+    "q": "Jaké je obecné pravidlo pro stavbu jako součást pozemku a jakou výjimku uvádí § 506 odst. 1?",
     "options": [
-      "Je součástí pozemku.",
-      "Nikdy není součástí pozemku.",
-      "Je součástí pozemku jen s číslem popisným.",
-      "Je součástí pozemku pouze u staveb obce."
+      "Stavba je zpravidla součástí pozemku; výslovnou výjimkou jsou dočasné stavby.",
+      "Součástí pozemku jsou podle tohoto ustanovení pouze dočasné stavby.",
+      "Stavba je součástí pozemku jedině po přidělení čísla popisného.",
+      "Rozhodující je pouze zapsaná cena stavby."
     ],
     "kind": "curated",
-    "q": "Jaké je obecné pravidlo pro trvalou stavbu na pozemku podle občanského zákoníku, nejde-li o zákonnou výjimku?",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 506 odst. 1, § 509 a § 3055 – zákon č. 89/2012 Sb."
   },
   "K4": {
+    "q": "Který výčet odpovídá předmětu evidence v katastru podle § 3 odst. 1?",
     "options": [
-      "pozemky v podobě parcel, budovy, kterým se přiděluje číslo popisné nebo evidenční, pokud nejsou součástí pozemku nebo práva stavby, budovy, kterým se číslo popisné ani evidenční nepřiděluje, pokud nejsou součástí pozemku ani práva stavby, jsou hlavní stavbou na pozemku a nejde o drobné stavby, jednotky vymezené podle občanského zákoníku, jednotky vymezené podle zákona o vlastnictví bytů, právo stavby, nemovitosti, o nichž to stanoví jiný právní předpis",
-      "výhradně pozemky bez staveb a jednotek",
-      "veškeré movité věci umístěné na pozemku",
-      "pouze budovy s číslem popisným a žádná další práva"
+      "Pozemky jako parcely, zákonem vymezené budovy a jednotky, právo stavby a nemovitosti určené jiným právním předpisem.",
+      "Jen pozemky, nikdy jednotky ani právo stavby.",
+      "Jen budovy s číslem popisným a jejich vybavení.",
+      "Všechny stavby samostatně bez ohledu na vztah k pozemku."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 3 odst. 1 – zákon č. 256/2013 Sb."
   },
   "K5": {
+    "q": "Jsou cenové údaje součástí obsahu katastru nemovitostí?",
     "options": [
-      "jsou",
-      "nejsou",
-      "jsou jen u pozemků ve vlastnictví státu",
-      "jsou jen u budov s číslem popisným"
+      "Ano, katastr obsahuje také cenové údaje.",
+      "Ne, cenové údaje nejsou součástí katastru."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 4 odst. 1 písm. c) a § 52 odst. 2 – zákon č. 256/2013 Sb."
   },
   "K6": {
+    "q": "V jaké podobě mohou být písemnosti pro zápis práv do katastru?",
     "options": [
-      "listinné nebo elektronické",
-      "výhradně listinné",
-      "výhradně elektronické",
-      "ústního prohlášení bez písemnosti"
+      "V listinné nebo elektronické podobě.",
+      "Výlučně v listinné podobě.",
+      "Výlučně v elektronické podobě.",
+      "Stačí telefonické sdělení."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 7 odst. 1 – zákon č. 256/2013 Sb."
   },
   "K7": {
+    "q": "Ke kterému okamžiku nastávají právní účinky povoleného vkladu?",
     "options": [
-      "k okamžiku, kdy návrh na zápis došel příslušnému katastrálnímu úřadu",
-      "k okamžiku podpisu smlouvy",
-      "k okamžiku vydání rozhodnutí o povolení vkladu",
-      "k okamžiku doručení rozhodnutí poslednímu účastníkovi"
+      "K okamžiku, kdy návrh na zápis došel příslušnému katastrálnímu úřadu.",
+      "K okamžiku ověření podpisů.",
+      "Až k okamžiku povolení vkladu bez ohledu na podání.",
+      "K okamžiku doručení vyrozumění o vkladu."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 10, § 12 a § 18 odst. 2 – zákon č. 256/2013 Sb."
   },
   "K8": {
+    "q": "Kdo je účastníkem vkladového řízení?",
     "options": [
-      "ten, jehož právo vzniká, mění se nebo se rozšiřuje, a ten, jehož právo zaniká, mění se nebo se omezuje",
-      "výhradně osoba podávající návrh",
-      "výhradně dosavadní vlastník nemovitosti",
-      "výhradně katastrální úřad"
+      "Ten, jehož právo vzniká, mění se, rozšiřuje, omezuje nebo zaniká.",
+      "Výhradně navrhovatel, bez ohledu na ostatní dotčená práva.",
+      "Všichni vlastníci sousedních pozemků bez další podmínky.",
+      "Realitní zprostředkovatel vždy, když se účastnil jednání."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 13 – zákon č. 256/2013 Sb."
   },
   "K9": {
+    "q": "Kdy nejdříve může katastrální úřad povolit vklad, pokud jsou splněny jeho podmínky?",
     "options": [
-      "20 dnů ode dne odeslání informace o vyznačení plomby",
-      "5 dnů ode dne odeslání informace o vyznačení plomby",
-      "10 dnů ode dne odeslání informace o vyznačení plomby",
-      "30 dnů ode dne odeslání informace o vyznačení plomby"
+      "Po uplynutí 20 dnů od odeslání informace o vyznačení plomby.",
+      "Po uplynutí 20 dnů od podpisu smlouvy.",
+      "Po uplynutí 20 dnů od doručení informace vlastníkovi.",
+      "Ihned po vyznačení plomby."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 16 odst. 1 a § 18 odst. 1 – zákon č. 256/2013 Sb."
   },
   "K10": {
+    "q": "Který prostředek je podle § 18 odst. 4 přípustný proti rozhodnutí, jímž se vklad povoluje?",
     "options": [
-      "není přípustný žádný opravný prostředek, přezkumné řízení, obnova řízení ani žaloba podle ustanovení občanského soudního řádu",
-      "je přípustné běžné odvolání",
-      "je přípustný rozklad",
-      "je přípustná obnova řízení na návrh každého účastníka"
+      "Žádný opravný prostředek ani žaloba podle části páté občanského soudního řádu; přípustná není ani obnova či přezkum.",
+      "Odvolání ke katastrálnímu úřadu do 15 dnů.",
+      "Žaloba podle části páté občanského soudního řádu do 30 dnů.",
+      "Přezkumné řízení na návrh každého účastníka."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 18 odst. 4 – zákon č. 256/2013 Sb."
   },
   "K11": {
+    "q": "Jak a v jaké lhůtě se lze podle katastrálního zákona bránit proti zamítnutí vkladu?",
     "options": [
-      "je přípustná žaloba podle ustanovení občanského soudního řádu, která musí být podána ve lhůtě 30 dnů ode dne doručení rozhodnutí",
-      "není přípustný žádný prostředek soudní ochrany",
-      "je přípustné odvolání k obecnímu úřadu do 15 dnů",
-      "je přípustná žaloba ve lhůtě 90 dnů od doručení rozhodnutí"
+      "Žalobou podle části páté občanského soudního řádu do 30 dnů od doručení rozhodnutí.",
+      "Odvoláním do 15 dnů od odeslání informace o plombě.",
+      "Žalobou do 30 dnů od podpisu smlouvy.",
+      "Žádostí o obnovu řízení do 20 dnů od podání návrhu."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 18 odst. 5 – zákon č. 256/2013 Sb."
   },
   "K12": {
     "options": [
@@ -1646,24 +1665,28 @@
     "sourceCompared": "2026-11-25"
   },
   "K14": {
+    "q": "Co se záznamem zapisuje do katastru nemovitostí?",
     "options": [
-      "práva odvozená od vlastnického práva",
-      "všechna vlastnická práva bez výjimky",
-      "výhradně informace o dosažených kupních cenách",
-      "pouze geometrické změny parcel"
+      "Práva odvozená od vlastnického práva v případech podle § 19.",
+      "Každý převod vlastnického práva kupní smlouvou.",
+      "Všechny služebnosti bez výjimky.",
+      "Pouze cenové údaje o nemovitosti."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 6 a § 19 – zákon č. 256/2013 Sb."
   },
   "K15": {
+    "q": "K čemu slouží poznámka v katastru nemovitostí?",
     "options": [
-      "je zápis do katastru nemovitostí, kterým se zapisují významné informace týkající se evidovaných nemovitostí nebo v katastru nemovitostí zapsaných vlastníků a jiných oprávněných",
-      "je zápis, kterým se vždy převádí vlastnické právo",
-      "je geometrické rozdělení parcely",
-      "je forma stavebního povolení"
+      "K zápisu významných informací o evidovaných nemovitostech nebo zapsaných vlastnících a jiných oprávněných.",
+      "K převodu vlastnictví namísto vkladu.",
+      "K přidělení čísla popisného.",
+      "Výhradně ke zveřejnění ceny z kupní smlouvy."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 6 a § 22–24 – zákon č. 256/2013 Sb."
   },
   "K16": {
     "options": [
@@ -1676,14 +1699,16 @@
     "sourceCompared": "2026-11-25"
   },
   "K17": {
+    "q": "Které údaje jsou podle § 51 závazné pro právní jednání týkající se nemovitosti vedené v katastru?",
     "options": [
-      "parcelní číslo, geometrické určení nemovitosti, název a geometrické určení katastrálního území",
-      "kupní cena, datum převodu a jméno kupujícího",
-      "pouze výměra parcely",
-      "pouze druh pozemku a evidovaná cena"
+      "Parcelní číslo, geometrické určení nemovitosti a název i geometrické určení katastrálního území.",
+      "Především cenové údaje a výměra parcely.",
+      "Jen výměra parcely a adresa vlastníka.",
+      "Pouze parcelní číslo bez určení katastrálního území."
     ],
     "kind": "curated",
-    "sourceCompared": "2026-11-25"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 51 – zákon č. 256/2013 Sb."
   },
   "K18": {
     "options": [

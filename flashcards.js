@@ -1,48 +1,8 @@
 /* Independent learning wording. Null means use the current reviewed question/answer. */
 const flashcardOverrides = {
-  "K1": [
-    "Jak je v katastrálním zákoně vymezen pozemek?",
-    "Část zemského povrchu oddělená od sousedních částí hranicemi stanovenými zákonem."
-  ],
-  "K2": [
-    "Jaké znaky musí mít budova podle katastrálního zákona?",
-    null
-  ],
-  "K3": [
-    "Jaké je obecné pravidlo pro stavbu jako součást pozemku a jakou výjimku uvádí § 506 odst. 1?",
-    "Stavba je zpravidla součástí pozemku; výslovnou výjimkou jsou dočasné stavby. Existují i další zákonné výjimky."
-  ],
-  "K4": [
-    "Jaké nemovité věci a právo stavby se evidují v katastru?",
-    null
-  ],
   "K5": [
     "Jsou cenové údaje součástí obsahu katastru nemovitostí?",
     "Ano, katastr obsahuje také cenové údaje."
-  ],
-  "K6": [
-    "V jaké podobě mohou být písemnosti pro zápis práv do katastru?",
-    "V listinné nebo elektronické podobě."
-  ],
-  "K7": [
-    "Ke kterému okamžiku nastávají právní účinky povoleného zápisu do katastru?",
-    null
-  ],
-  "K8": [
-    "Kdo je účastníkem vkladového řízení?",
-    "Osoby, jejichž právo vzniká, mění se, rozšiřuje, omezuje nebo zaniká."
-  ],
-  "K9": [
-    "Jaká ochranná lhůta musí uplynout před povolením vkladu?",
-    "Nejméně 20 dnů od odeslání informace o vyznačení plomby."
-  ],
-  "K10": [
-    "Jaké opravné prostředky lze použít proti rozhodnutí o povolení vkladu?",
-    null
-  ],
-  "K11": [
-    "Jak se lze bránit proti zamítnutí vkladu a v jaké lhůtě?",
-    null
   ],
   "K12": [
     "Co je geometrický plán a k čemu slouží?",
@@ -52,20 +12,8 @@ const flashcardOverrides = {
     "Kdy musí být geometrický plán součástí listiny pro zápis do katastru?",
     null
   ],
-  "K14": [
-    "Jaká práva se zapisují do katastru záznamem?",
-    null
-  ],
-  "K15": [
-    "K čemu slouží poznámka v katastru nemovitostí?",
-    null
-  ],
   "K16": [
     "Jakými způsoby lze obnovit katastrální operát?",
-    null
-  ],
-  "K17": [
-    "Které katastrální údaje jsou závazné pro právní jednání?",
     null
   ],
   "K18": [

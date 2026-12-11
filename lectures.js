@@ -11068,18 +11068,19 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "K",
-    "source": "ČKAIT, 3. vydání, 25. 11. 2026, str. 44–46; § 2–4, § 6–8, § 10–13, § 16, § 18–19, § 51 zákona č. 256/2013 Sb.; § 506, 509, 1242, 3055 občanského zákoníku. Dvojitá obsahová kontrola 3. 12. 2026 (opětovné porovnání s ČKAIT a samostatná kontrola právního textu; e-Sbírka má omezenou strojovou čitelnost).",
+    "source": "ČKAIT, vydání V1 ze 4. 12. 2026, str. 44–46; zákon č. 256/2013 Sb., katastrální zákon, zákon č. 89/2012 Sb., občanský zákoník, a zákon č. 99/1963 Sb., občanský soudní řád. Právní stav ověřen k 11. 12. 2026.",
     "blocks": [
       {
         "title": "Pozemek, budova, parcela a závazné údaje",
         "intro": "Katastr je veřejný seznam nemovitostí a práv. Jeho definice se nemusí shodovat s pojmy stavebního zákona.",
         "paragraphs": [
-          "Pozemek je část zemského povrchu vymezená příslušnými hranicemi, parcela je pozemek geometricky a polohově určený, zobrazený v mapě a označený parcelním číslem. Katastrální budova je prostorově soustředěná nadzemní stavba s pevným základem, převážně uzavřená stěnami a střechou.",
-          "Podle občanského zákoníku je stavba zpravidla součástí pozemku. § 506 odst. 1 výslovně vyjímá dočasné stavby. Další zvláštní situace upravují § 509 (liniové stavby), § 1242 (stavba jako součást práva stavby) a § 3055 (přechodná pravidla pro starší stavby). Katastr eviduje parcely, zákonem vymezené samostatné budovy, jednotky podle obou právních režimů, právo stavby a další nemovitosti určené předpisem. Součástí obsahu jsou také cenové údaje.",
-          "Pro právní jednání jsou závaznými údaji parcelní číslo, geometrické určení nemovitosti, název a geometrické určení katastrálního území. Výměra není v tomto výčtu; sama nenahrazuje geometrické určení. V listinách pro zápis práv se běžná parcela identifikuje číslem a názvem katastrálního území. Pokud jsou vedeny dvě číselné řady, musí se u stavební parcely uvést i tato skutečnost (§ 8 písm. a)."
+          "Pozemek je část zemského povrchu vymezená zákonem uznanými hranicemi. Parcela je pozemek s geometrickým i polohovým určením, zobrazený v katastrální mapě a označený parcelním číslem.",
+          "Budovu pro účely katastru charakterizuje mimo jiné pevný základ, nadzemní charakter a převážné uzavření stěnami a střechou. To ještě neznamená samostatnou evidenci. V katastru se samostatně evidují budovy vymezené v § 3, vedle nich například parcely, jednotky a právo stavby.",
+          "Podle občanského zákoníku je stavba zpravidla součástí pozemku. § 506 vyjímá dočasné stavby a § 509 samostatně řeší liniové stavby. Stavba vyhovující právu stavby je podle § 1242 součástí tohoto práva. U starších staveb je třeba přihlédnout i k přechodným ustanovením.",
+          "Podle § 51 jsou závazné parcelní číslo, geometrické určení nemovitosti a název i geometrické určení katastrálního území. Katastr obsahuje též cenové údaje, ale dosažené ceny nejsou dostupné formou nahlížení podle § 52 odst. 2."
         ],
-        "example": "Modelový příklad: Dvě parcely mají stejné číslo, ale leží v odlišných katastrálních územích. Pro listinu k zápisu práv nelze použít jen číslo a výměru. Je nutné rozlišit i katastrální území a případně číselnou řadu.",
-        "key": "Katastrální definice budovy se liší od stavební; parcelní číslo musí mít vazbu na katastrální území.",
+        "example": "Pokud se dvě parcely v různých katastrálních územích označují stejným číslem, samotné číslo nestačí k jejich rozlišení. Při zápisu se podle § 8 písm. a) uvede také název katastrálního území. Pokud jsou vedeny dvě číselné řady a jde o stavební parcelu, uvede se i tato skutečnost.",
+        "key": "Pozemek, parcela a samostatně evidovaná budova jsou různé pojmy. Závazné údaje vymezuje § 51.",
         "ids": [
           "K1",
           "K2",
@@ -11089,30 +11090,29 @@ const lectureData = [
           "K17"
         ],
         "check": {
-          "q": "Stačí k jednoznačné identifikaci parcely její číslo bez katastrálního území?",
+          "q": "Je cena nemovitosti jedním ze závazných údajů uvedených v § 51 katastrálního zákona?",
           "a": [
-            "Ne.",
-            "Ano, čísla jsou v celé ČR jedinečná.",
-            "Ano, pokud známe cenu."
+            "Ne. Cenové údaje sice patří do katastru, ale § 51 je neuvádí.",
+            "Ano, je závazná spolu s parcelním číslem."
           ],
           "correct": 0,
-          "why": "Podle § 8 písm. a) katastrálního zákona je při označení běžné parcely pro zápis práv nutné uvést parcelní číslo a název katastrálního území, případně údaj o stavební parcele."
+          "why": "Samotná výměra parcely není uvedena ve výčtu § 51. Tato otázka ověřuje právě zákonný výčet závazných údajů, nikoli všechny náležitosti listiny."
         },
         "sourceNotes": [
-          "Zákon č. 256/2013 Sb., § 2 písm. a), b), l), § 3 odst. 1, § 4 odst. 1 písm. c), § 8 písm. a), § 51; https://www.zakonyprolidi.cz/cs/2013-256",
-          "Zákon č. 89/2012 Sb., § 506, § 509, § 1242, § 3055; https://www.zakonyprolidi.cz/cs/2012-89"
+          "Katastrální zákon, § 2 písm. a), b) a l), § 3 odst. 1, § 4 odst. 1 písm. c), § 8 písm. a), § 51 a § 52 odst. 2; občanský zákoník, § 506, 509, 1242 a 3055."
         ]
       },
       {
         "title": "Vklad, záznam a poznámka",
         "intro": "Vklad, záznam a poznámka mají rozdílný předmět. Vkladem se zapisují věcná práva, práva sjednaná jako věcná práva a za zákonných podmínek také nájem a pacht. Záznam slouží právům odvozeným od vlastnictví a poznámka eviduje významné informace.",
         "paragraphs": [
-          "Listiny pro zápis mohou být listinné nebo elektronické při splnění zákonných náležitostí. Účastníkem vkladového řízení je ten, jehož právo vzniká, mění se, rozšiřuje, zaniká nebo se omezuje.",
-          "Vklad lze provést na základě pravomocného rozhodnutí o povolení. Právní účinky zápisu se vztahují k okamžiku doručení návrhu příslušnému katastrálnímu úřadu (§ 10 a § 12). Vklad lze povolit až po uplynutí 20 dnů od odeslání informace podle § 16 odst. 1, pokud jsou splněny zákonné podmínky. Proti povolení zákon nepřipouští opravný prostředek, přezkumné řízení, obnovu ani žalobu podle příslušných ustanovení OSŘ. Proti zamítnutí lze podat žalobu podle OSŘ do 30 dnů od doručení rozhodnutí.",
-          "Záznamem se podle podkladu zapisují práva odvozená od vlastnického práva v zákonném rozsahu. Poznámka informuje o právně významných skutečnostech týkajících se nemovitosti či oprávněného; sama není obecným způsobem převodu vlastnictví."
+          "Vklad se používá pro věcná práva, práva ujednaná jako věcná a v zákonem stanovených případech nájem nebo pacht. Záznam slouží pro práva odvozená od vlastnického práva uvedená v § 19. Poznámkou se evidují významné informace o nemovitosti nebo o zapsaných osobách.",
+          "Zápis práv se provádí na základě listinných nebo elektronických písemností. Účastníkem vkladového řízení je ten, jehož právo vzniká, mění se, rozšiřuje, omezuje či zaniká.",
+          "Vklad se provádí na základě pravomocného rozhodnutí. Jeho právní účinky se vztahují k okamžiku doručení návrhu příslušnému úřadu. Katastrální úřad může vklad povolit nejdříve po uplynutí 20 dnů od odeslání informace o vyznačení plomby. Jde o dva různé okamžiky.",
+          "Proti povolení vkladu nepřipouští § 18 odst. 4 opravný prostředek, přezkumné řízení, obnovu ani žalobu podle části páté občanského soudního řádu. Při zamítnutí je tato žaloba přípustná do 30 dnů od doručení rozhodnutí."
         ],
-        "example": "Modelový příklad: návrh na vklad je doručen příslušnému úřadu 2. března. Pokud je následně vklad pravomocně povolen a proveden, právní účinky nastanou k okamžiku doručení návrhu. Ochranná lhůta se však počítá od odeslání informace podle § 16 odst. 1, nikoli od data doručení návrhu.",
-        "key": "Vklad: účinky k doručení návrhu; 20 dnů od odeslání informace; žaloba proti zamítnutí do 30 dnů.",
+        "example": "Při koupi parcely si odděl datum, kdy návrh došel úřadu, od data, kdy úřad odeslal informaci o plombě. První určuje účinky provedeného zápisu, od druhého běží ochranná lhůta před povolením.",
+        "key": "Účinky zápisu: doručení návrhu. Ochranná lhůta: 20 dnů od odeslání informace. Žaloba po zamítnutí: 30 dnů od doručení rozhodnutí.",
         "ids": [
           "K6",
           "K7",
@@ -11124,204 +11124,203 @@ const lectureData = [
           "K15"
         ],
         "check": {
-          "q": "Od kterého okamžiku nastávají právní účinky pravomocně povoleného vkladu?",
+          "q": "Od kterého okamžiku běží ochranná lhůta před povolením vkladu?",
           "a": [
-            "Od okamžiku doručení návrhu příslušnému katastrálnímu úřadu.",
-            "Od podpisu smlouvy.",
-            "Od kolaudace."
+            "Od odeslání informace o vyznačení plomby.",
+            "Od doručení informace vlastníkovi.",
+            "Od podpisu smlouvy."
           ],
           "correct": 0,
-          "why": "§ 10 katastrálního zákona určuje okamžik právních účinků."
+          "why": "Lhůta běží od odeslání informace podle § 16 odst. 1. Jde o nejdřívější okamžik povolení, nikoli o dobu, ve které je za všech okolností rozhodnuto."
         },
         "sourceNotes": [
-          "Zákon č. 256/2013 Sb., § 6–7, § 10–13, § 16 odst. 1, § 18 odst. 1, 4 a 5, § 19; https://www.zakonyprolidi.cz/cs/2013-256"
+          "Katastrální zákon, § 6–7, § 10–12, § 13, § 16 odst. 1, § 18, § 19 a § 22–24; občanský soudní řád, část pátá."
         ]
       }
     ],
     "exam": [
       {
         "id": "K1",
-        "q": "Pozemkem podle katastrálního zákona je…",
+        "q": "Jak je v katastrálním zákoně vymezen pozemek?",
         "a": [
-          "část zemského povrchu oddělená od sousedních částí hranicemi uvedenými v katastrálním zákoně",
-          "část zemského povrchu vymezená pouze oplocením",
-          "výhradně zastavěná část území",
-          "každá plocha stejného druhu využití bez ohledu na hranice"
+          "Část zemského povrchu oddělená od sousedních částí hranicemi stanovenými zákonem.",
+          "Jen oplocená část zemského povrchu.",
+          "Pouze plocha zastavěná budovou.",
+          "Každá plocha popsaná slovně bez vymezení hranic."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Pozemek vymezují zákonem určené hranice; samotný plot ani druh využití definici nenahrazuje. Právní opora: § 2 písm. a) katastrálního zákona."
+        "why": "Zákon uvádí například hranici vlastnickou či hranici druhů pozemků. Parcela má navíc geometrické a polohové určení, zobrazení v mapě a parcelní číslo."
       },
       {
         "id": "K2",
-        "q": "Budovou podle katastrálního zákona je…",
+        "q": "Jaké znaky musí mít budova podle katastrálního zákona?",
         "a": [
-          "nadzemní stavba spojená se zemí pevným základem, která je prostorově soustředěna a navenek převážně uzavřena obvodovými stěnami a střešní konstrukcí",
-          "jakákoli podzemní stavba",
-          "každý výrobek plnící funkci stavby bez ohledu na základ",
-          "nezastřešená zpevněná plocha"
+          "Nadzemní stavba na pevném základu, prostorově soustředěná a navenek převážně uzavřená stěnami a střechou.",
+          "Jakákoli zpevněná plocha bez stěn a střechy.",
+          "Pouze samostatná podzemní stavba.",
+          "Libovolný přemístitelný objekt bez pevného základu."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Katastrální budova je nadzemní, založená na pevném základu, prostorově soustředěná a převážně uzavřená stěnami a střechou. Právní opora: § 2 písm. l) katastrálního zákona."
+        "why": "Jde o definici budovy pro účely katastrálního zákona. Samostatnou evidenci budovy řeší odlišné ustanovení § 3."
       },
       {
         "id": "K3",
-        "q": "Jaké je obecné pravidlo pro trvalou stavbu na pozemku podle občanského zákoníku, nejde-li o zákonnou výjimku?",
+        "q": "Jaké je obecné pravidlo pro stavbu jako součást pozemku a jakou výjimku uvádí § 506 odst. 1?",
         "a": [
-          "Je součástí pozemku.",
-          "Nikdy není součástí pozemku.",
-          "Je součástí pozemku jen s číslem popisným.",
-          "Je součástí pozemku pouze u staveb obce."
+          "Stavba je zpravidla součástí pozemku; výslovnou výjimkou jsou dočasné stavby.",
+          "Součástí pozemku jsou podle tohoto ustanovení pouze dočasné stavby.",
+          "Stavba je součástí pozemku jedině po přidělení čísla popisného.",
+          "Rozhodující je pouze zapsaná cena stavby."
         ],
         "correct": 0,
         "block": 0,
-        "why": "§ 506 odst. 1 stanoví obecné pravidlo a výslovnou výjimku dočasných staveb. Kartička i cvičný test jsou formulovány jako obecné pravidlo."
+        "why": "Vedle výjimky pro dočasné stavby například § 509 odděluje liniové stavby; vztah stavby k pozemku mohou ovlivnit i přechodná ustanovení."
       },
       {
         "id": "K4",
-        "q": "V katastru nemovitostí se evidují…",
+        "q": "Který výčet odpovídá předmětu evidence v katastru podle § 3 odst. 1?",
         "a": [
-          "pozemky v podobě parcel, budovy, kterým se přiděluje číslo popisné nebo evidenční, pokud nejsou součástí pozemku nebo práva stavby, budovy, kterým se číslo popisné ani evidenční nepřiděluje, pokud nejsou součástí pozemku ani práva stavby, jsou hlavní stavbou na pozemku a nejde o drobné stavby, jednotky vymezené podle občanského zákoníku, jednotky vymezené podle zákona o vlastnictví bytů, právo stavby, nemovitosti, o nichž to stanoví jiný právní předpis",
-          "výhradně pozemky bez staveb a jednotek",
-          "veškeré movité věci umístěné na pozemku",
-          "pouze budovy s číslem popisným a žádná další práva"
+          "Pozemky jako parcely, zákonem vymezené budovy a jednotky, právo stavby a nemovitosti určené jiným právním předpisem.",
+          "Jen pozemky, nikdy jednotky ani právo stavby.",
+          "Jen budovy s číslem popisným a jejich vybavení.",
+          "Všechny stavby samostatně bez ohledu na vztah k pozemku."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Evidence zahrnuje parcely, zákonem vymezené samostatné budovy, oba typy jednotek, právo stavby a další nemovitosti určené předpisem. Právní opora: § 3 odst. 1 katastrálního zákona."
+        "why": "Budova s číslem popisným či evidenčním se eviduje podle písm. b), pokud není součástí pozemku ani práva stavby. U budovy bez těchto čísel jde podle písm. c) navíc o hlavní stavbu na pozemku, která není drobnou stavbou."
       },
       {
         "id": "K5",
-        "q": "Cenové údaje obsahem katastru nemovitostí…",
+        "q": "Jsou cenové údaje součástí obsahu katastru nemovitostí?",
         "a": [
-          "jsou",
-          "nejsou",
-          "jsou jen u pozemků ve vlastnictví státu",
-          "jsou jen u budov s číslem popisným"
+          "Ano, katastr obsahuje také cenové údaje.",
+          "Ne, cenové údaje nejsou součástí katastru."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Katastr obsahuje také cenové údaje (§ 4 odst. 1 písm. c) zákona č. 256/2013 Sb.). To neznamená, že údaje o dosažených cenách lze získat formou běžného nahlížení (§ 52 odst. 2). Zdroj: ČKAIT, 3. vydání, str. 45."
+        "why": "Obsah katastru a způsob získání údajů jsou dvě různé věci. Údaje o dosažených cenách nemovitostí nelze získat formou nahlížení podle § 52 odst. 2."
       },
       {
         "id": "K17",
-        "q": "Závazné údaje katastru nemovitostí pro právní jednání týkající se nemovitostí vedených v katastru nemovitostí jsou…",
+        "q": "Které údaje jsou podle § 51 závazné pro právní jednání týkající se nemovitosti vedené v katastru?",
         "a": [
-          "parcelní číslo, geometrické určení nemovitosti, název a geometrické určení katastrálního území",
-          "kupní cena, datum převodu a jméno kupujícího",
-          "pouze výměra parcely",
-          "pouze druh pozemku a evidovaná cena"
+          "Parcelní číslo, geometrické určení nemovitosti a název i geometrické určení katastrálního území.",
+          "Především cenové údaje a výměra parcely.",
+          "Jen výměra parcely a adresa vlastníka.",
+          "Pouze parcelní číslo bez určení katastrálního území."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Závazný výčet obsahuje parcelní číslo, geometrické určení nemovitosti a název i geometrické určení katastrálního území; nikoli samotnou výměru. Právní opora: § 51 katastrálního zákona."
+        "why": "Samotná výměra parcely není uvedena ve výčtu § 51. Tato otázka ověřuje právě zákonný výčet závazných údajů, nikoli všechny náležitosti listiny."
       },
       {
         "id": "K6",
-        "q": "Zápisy práv se do katastru nemovitostí provádějí na základě písemností v podobě…",
+        "q": "V jaké podobě mohou být písemnosti pro zápis práv do katastru?",
         "a": [
-          "listinné nebo elektronické",
-          "výhradně listinné",
-          "výhradně elektronické",
-          "ústního prohlášení bez písemnosti"
+          "V listinné nebo elektronické podobě.",
+          "Výlučně v listinné podobě.",
+          "Výlučně v elektronické podobě.",
+          "Stačí telefonické sdělení."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Zápis práv vychází z listiny v papírové nebo elektronické podobě. Elektronická listina má další požadavky podle § 7 odst. 1. Právní opora: § 7 odst. 1 katastrálního zákona."
+        "why": "U písemnosti vyhotovené elektronicky zákon požaduje i kvalifikované elektronické časové razítko. Pro použitý elektronický podpis nebo pečeť stanoví další náležitosti."
       },
       {
         "id": "K7",
-        "q": "Právní účinky zápisu do katastru nemovitostí vznikají na základě pravomocného rozhodnutí o jeho povolení…",
+        "q": "Ke kterému okamžiku nastávají právní účinky povoleného vkladu?",
         "a": [
-          "k okamžiku, kdy návrh na zápis došel příslušnému katastrálnímu úřadu",
-          "k okamžiku podpisu smlouvy",
-          "k okamžiku vydání rozhodnutí o povolení vkladu",
-          "k okamžiku doručení rozhodnutí poslednímu účastníkovi"
+          "K okamžiku, kdy návrh na zápis došel příslušnému katastrálnímu úřadu.",
+          "K okamžiku ověření podpisů.",
+          "Až k okamžiku povolení vkladu bez ohledu na podání.",
+          "K okamžiku doručení vyrozumění o vkladu."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Rozhodný okamžik právních účinků je doručení návrhu příslušnému úřadu, nikoli datum smlouvy či rozhodnutí. Právní opora: § 10 katastrálního zákona."
+        "why": "Doručení návrhu určuje účinky provedeného zápisu. Doručení návrhu samo o sobě neznamená, že vklad byl povolen."
       },
       {
         "id": "K8",
-        "q": "Účastníkem vkladového řízení je…",
+        "q": "Kdo je účastníkem vkladového řízení?",
         "a": [
-          "ten, jehož právo vzniká, mění se nebo se rozšiřuje, a ten, jehož právo zaniká, mění se nebo se omezuje",
-          "výhradně osoba podávající návrh",
-          "výhradně dosavadní vlastník nemovitosti",
-          "výhradně katastrální úřad"
+          "Ten, jehož právo vzniká, mění se, rozšiřuje, omezuje nebo zaniká.",
+          "Výhradně navrhovatel, bez ohledu na ostatní dotčená práva.",
+          "Všichni vlastníci sousedních pozemků bez další podmínky.",
+          "Realitní zprostředkovatel vždy, když se účastnil jednání."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Účastníky jsou osoby, jejichž práva se zápisem vznikají, mění, rozšiřují, omezují nebo zanikají; nejde jen o navrhovatele. Právní opora: § 13 katastrálního zákona."
+        "why": "Rozhodující je dopad vkladu na právo dané osoby. Při běžném převodu vlastnického práva jde o převodce i nabyvatele."
       },
       {
         "id": "K9",
-        "q": "Vklad lze povolit nejdříve po uplynutí…",
+        "q": "Kdy nejdříve může katastrální úřad povolit vklad, pokud jsou splněny jeho podmínky?",
         "a": [
-          "20 dnů ode dne odeslání informace o vyznačení plomby",
-          "5 dnů ode dne odeslání informace o vyznačení plomby",
-          "10 dnů ode dne odeslání informace o vyznačení plomby",
-          "30 dnů ode dne odeslání informace o vyznačení plomby"
+          "Po uplynutí 20 dnů od odeslání informace o vyznačení plomby.",
+          "Po uplynutí 20 dnů od podpisu smlouvy.",
+          "Po uplynutí 20 dnů od doručení informace vlastníkovi.",
+          "Ihned po vyznačení plomby."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Ochranná lhůta činí 20 dnů od odeslání informace podle § 16 odst. 1, nikoli od podání návrhu. Právní opora: § 18 odst. 1 katastrálního zákona."
+        "why": "Lhůta běží od odeslání informace podle § 16 odst. 1. Jde o nejdřívější okamžik povolení, nikoli o dobu, ve které je za všech okolností rozhodnuto."
       },
       {
         "id": "K10",
-        "q": "Proti rozhodnutí, kterým se vklad povoluje…",
+        "q": "Který prostředek je podle § 18 odst. 4 přípustný proti rozhodnutí, jímž se vklad povoluje?",
         "a": [
-          "není přípustný žádný opravný prostředek, přezkumné řízení, obnova řízení ani žaloba podle ustanovení občanského soudního řádu",
-          "je přípustné běžné odvolání",
-          "je přípustný rozklad",
-          "je přípustná obnova řízení na návrh každého účastníka"
+          "Žádný opravný prostředek ani žaloba podle části páté občanského soudního řádu; přípustná není ani obnova či přezkum.",
+          "Odvolání ke katastrálnímu úřadu do 15 dnů.",
+          "Žaloba podle části páté občanského soudního řádu do 30 dnů.",
+          "Přezkumné řízení na návrh každého účastníka."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Proti povolení vkladu § 18 odst. 4 vylučuje opravné prostředky, přezkum, obnovu i uvedenou žalobu podle OSŘ. Právní opora: § 18 odst. 4 katastrálního zákona."
+        "why": "Otázka se týká přímého napadení rozhodnutí o povolení vkladu uvedenými prostředky. Neřeší případný spor o samotné vlastnické právo."
       },
       {
         "id": "K11",
-        "q": "Proti rozhodnutí o zamítnutí vkladu…",
+        "q": "Jak a v jaké lhůtě se lze podle katastrálního zákona bránit proti zamítnutí vkladu?",
         "a": [
-          "je přípustná žaloba podle ustanovení občanského soudního řádu, která musí být podána ve lhůtě 30 dnů ode dne doručení rozhodnutí",
-          "není přípustný žádný prostředek soudní ochrany",
-          "je přípustné odvolání k obecnímu úřadu do 15 dnů",
-          "je přípustná žaloba ve lhůtě 90 dnů od doručení rozhodnutí"
+          "Žalobou podle části páté občanského soudního řádu do 30 dnů od doručení rozhodnutí.",
+          "Odvoláním do 15 dnů od odeslání informace o plombě.",
+          "Žalobou do 30 dnů od podpisu smlouvy.",
+          "Žádostí o obnovu řízení do 20 dnů od podání návrhu."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Proti zamítnutí je přípustná žaloba podle OSŘ do 30 dnů od doručení rozhodnutí; běžné odvolání není přípustné. Právní opora: § 18 odst. 5 katastrálního zákona."
+        "why": "Proti zamítnutí není přípustný opravný prostředek, přezkumné řízení ani obnova. Zákon výslovně připouští tuto žalobu."
       },
       {
         "id": "K14",
-        "q": "Záznamem se do katastru nemovitostí zapisují…",
+        "q": "Co se záznamem zapisuje do katastru nemovitostí?",
         "a": [
-          "práva odvozená od vlastnického práva",
-          "všechna vlastnická práva bez výjimky",
-          "výhradně informace o dosažených kupních cenách",
-          "pouze geometrické změny parcel"
+          "Práva odvozená od vlastnického práva v případech podle § 19.",
+          "Každý převod vlastnického práva kupní smlouvou.",
+          "Všechny služebnosti bez výjimky.",
+          "Pouze cenové údaje o nemovitosti."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Záznam slouží zápisu práv odvozených od vlastnického práva; konkrétní výčet uvádí § 19. Právní opora: § 6 katastrálního zákona."
+        "why": "Záznamem se například zapisuje právo hospodařit s majetkem státu. Samotné vlastnické právo se zapisuje vkladem."
       },
       {
         "id": "K15",
-        "q": "Poznámka…",
+        "q": "K čemu slouží poznámka v katastru nemovitostí?",
         "a": [
-          "je zápis do katastru nemovitostí, kterým se zapisují významné informace týkající se evidovaných nemovitostí nebo v katastru nemovitostí zapsaných vlastníků a jiných oprávněných",
-          "je zápis, kterým se vždy převádí vlastnické právo",
-          "je geometrické rozdělení parcely",
-          "je forma stavebního povolení"
+          "K zápisu významných informací o evidovaných nemovitostech nebo zapsaných vlastnících a jiných oprávněných.",
+          "K převodu vlastnictví namísto vkladu.",
+          "K přidělení čísla popisného.",
+          "Výhradně ke zveřejnění ceny z kupní smlouvy."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Poznámka zaznamenává významné informace o nemovitosti či evidované osobě; sama nepřevádí vlastnické právo. Právní opora: § 6 katastrálního zákona."
+        "why": "Druhy poznámek a podklady pro jejich zápis upravují další ustanovení katastrálního zákona."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "K2",

@@ -1734,6 +1734,36 @@ const legalReviewNotes = {
     "exam": "ředitel Hasičského záchranného sboru kraje",
     "law": "Určení orgánu zůstává stejné. Do 31. 12. 2026 jde o závazné stanovisko; od 1. 1. 2027 zákon pro kategorii II stanoví vyjádření. Pro rozběhnutá řízení a postupy platí přechodná pravidla.",
     "note": "Klíč ČKAIT odpovídá znění od 1. 1. 2027. Cvičná otázka ověřuje kompetenci společnou pro oba režimy."
+  },
+  "K3": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 506 odst. 1, § 509 a § 3055, zákon č. 89/2012 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2012/89",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2012-89",
+    "exam": "je, vyjma staveb dočasných",
+    "law": "Vedle výjimky pro dočasné stavby například § 509 odděluje liniové stavby; vztah stavby k pozemku mohou ovlivnit i přechodná ustanovení.",
+    "note": "Klíč uvádí výslovnou výjimku z § 506 odst. 1. Nejde o výčet všech situací, kdy stavba není součástí pozemku."
+  },
+  "K7": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 10, § 12 a § 18 odst. 2, zákon č. 256/2013 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2013/256",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2013-256",
+    "exam": "k okamžiku, kdy návrh na zápis došel příslušnému katastrálnímu úřadu",
+    "law": "Doručení návrhu určuje účinky provedeného zápisu. Doručení návrhu samo o sobě neznamená, že vklad byl povolen.",
+    "note": "Klíč mluví o pravomocném povolení. § 10 obecně určuje okamžik právních účinků zápisu; cvičná otázka výslovně míří na povolený vklad."
+  },
+  "K10": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 18 odst. 4, zákon č. 256/2013 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2013/256",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2013-256",
+    "exam": "není přípustný žádný opravný prostředek, přezkumné řízení, obnova řízení ani žaloba podle ustanovení občanského soudního řádu",
+    "law": "Otázka se týká přímého napadení rozhodnutí o povolení vkladu uvedenými prostředky. Neřeší případný spor o samotné vlastnické právo.",
+    "note": "Zákonná výluka žaloby se vztahuje na řízení podle části páté občanského soudního řádu; znění cvičné otázky tento rozsah výslovně uvádí."
   }
 };
 const legalEdition='2026-11-25';
