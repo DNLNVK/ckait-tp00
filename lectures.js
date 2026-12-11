@@ -11893,18 +11893,20 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 8,
     "topic": "M",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákony 254/2001 Sb., 274/2001 Sb. a stavební zákon. Výklad vychází ze zkušebního podkladu; zvláštní podmínky ověř v aktuálním předpisu. Dílčí aktualizace 2. 12. 2026: zákon 215/2026 Sb.; https://www.zakonyprolidi.cz/cs/2026-215 . Nejde o kompletní revizi ani nové vydání ČKAIT.",
+    "source": "ČKAIT, vydání V1 ze 4. 12. 2026, str. 47–48 (Pozemní stavby); zákony č. 254/2001 Sb., č. 274/2001 Sb. a č. 283/2021 Sb. Právní stav ověřen k 11. 12. 2026; u M17 doplněna změna od 1. 1. 2027.",
     "blocks": [
       {
         "title": "Vodní dílo a nakládání s vodami",
         "intro": "Vodní stavby se posuzují podle účelu. Přípojka není vodním dílem jen proto, že vede vodu.",
         "paragraphs": [
-          "Vodní dílo je stavba zřízená k účelům vodního zákona. Přípojky vodovodu a kanalizace se za vodní díla nepovažují; pitná voda ve veřejném vodovodu není součástí stavby. Meliorace zahrnují závlahy, odvodnění a případně protierozní ochranu. Vodohospodářské úpravy jsou vymezené terénní zásahy podstatně měnící přirozené koryto.",
-          "Žádat vyjádření vodoprávního úřadu ke každému záměru ovlivňujícímu vodní poměry není paušální povinnost. Je třeba zjistit konkrétní potřebný akt; stanovisko správce povodí se podle podkladu vyžaduje u vodních děl s výjimkou domovních studní a domovních ČOV pro jednotlivé domácnosti.",
-          "Vodní dílo může být v nezastavěném území, pokud to územně plánovací dokumentace výslovně nevylučuje a jsou splněny další podmínky. Stavebník objektu vyžadujícího zásobování vodou zajišťuje také řešení odpadních vod."
+          "Vodní dílo je stavba sloužící některému z účelů vodního zákona. Příklady jsou přehrada, studna a vodovodní řad. Vodovodní a kanalizační přípojky zákon z vodních děl vyjímá. Pitná voda je médium dopravované vodovodem, který tvoří stavby a zařízení.",
+          "Vodohospodářské meliorace zahrnují stavby k závlaze, odvodnění i ochraně před erozní činností vody. Vodohospodářské úpravy jsou podle § 55 odst. 2 vymezené zásahy, které podstatně mění přirozené koryto a jsou nezbytné pro funkce toku. Zákon je v odstavci 3 odlišuje od vodních děl.",
+          "Vyjádření podle § 18 je právo žadatele po dostatečném doložení záměru; nevzniká automatická povinnost žádat o ně u každého záměru. Vyjádření nenahrazuje potřebné povolení k nakládání s vodami ani souhlas vodoprávního úřadu.",
+          "Stanovisko správce povodí se obecně přikládá k žádosti podle § 55a odst. 1. Výjimkou jsou studny individuálního zásobování vodou a čistírny do 50 ekvivalentních obyvatel pro jednotlivé osoby či domácnosti. Podle charakteru a účelu stavby zajišťuje stavebník její zásobování vodou a řešení odpadních vod.",
+          "Záměr pro vodní hospodářství může být povolen i v nezastavěném území. Podle znění k 11. 12. 2026 musí být v souladu s charakterem území a územně plánovací dokumentace ho nesmí výslovně vylučovat z důvodu veřejného zájmu. Novela od 1. 1. 2027 používá pro § 122 pojem nezastavitelné území a mění text první věty."
         ],
-        "example": "Rodinný dům potřebuje vodovodní přípojku a domovní studnu. Každý objekt se posoudí podle svého účelu: přípojka není vodní dílo, studna ano; u studny se ověří i oprávnění nakládat s podzemní vodou.",
-        "key": "Přípojka ≠ vodní dílo; povolení díla a nakládání s vodami se posuzují zvlášť.",
+        "example": "Při porovnání dvou variant zásobování rodinného domu je vodovodní přípojka podle § 55 odst. 3 vyňata z vodních děl, ale studna mezi ně patří. U odběru podzemní vody ze studny se kromě stavebního režimu řeší povolení podle § 8 odst. 1 písm. b).",
+        "key": "Přípojka není vodní dílo. U studny odděluj stavbu a odběr vody. U stanoviska správce povodí sleduj účel díla a kapacitní podmínku u čistírny.",
         "ids": [
           "M1",
           "M2",
@@ -11917,137 +11919,131 @@ const lectureData = [
           "M17"
         ],
         "check": {
-          "q": "Je běžná vodovodní přípojka vodním dílem podle vodního zákona?",
+          "q": "Vztahuje se výjimka ze stanoviska správce povodí podle § 55a odst. 1 bez rozdílu na každou čistírnu odpadních vod?",
           "a": [
-            "Ne.",
-            "Ano, vždy.",
-            "Ano, pokud je delší než 10 m."
+            "Ne. Zákon stanoví limit 50 ekvivalentních obyvatel a účel pro jednotlivé osoby či domácnosti.",
+            "Ano, na všechny čistírny bez ohledu na kapacitu."
           ],
           "correct": 0,
-          "why": "Vodní zákon přípojky z vodních děl vylučuje."
+          "why": "Obecně je stanovisko součástí žádosti při povolování vodních děl, jejich změn, změn užívání nebo odstranění. Výjimka u čistíren má limit 50 ekvivalentních obyvatel a je vázána na uvedený účel."
         },
         "sourceNotes": [
-          "Novela 215/2026 Sb. — Změna § 8 vodního zákona: vymezené nakládání se srážkovými vodami bez vodoprávního povolení; povolení vodního díla a jiné povinnosti se posuzují odděleně."
+          "Vodní zákon § 5 odst. 3, § 8 odst. 1 písm. b), § 18, § 55, § 55a odst. 1 a § 56 odst. 1; zákon č. 274/2001 Sb., § 2 odst. 1; stavební zákon § 122 odst. 1 písm. b) a odst. 3; zákon č. 215/2026 Sb., čl. I body 291–292 a čl. LXXXV."
         ]
       }
     ],
     "exam": [
       {
         "id": "M1",
-        "q": "Považují se za vodní díla vodovodní a kanalizační přípojky?",
+        "q": "Považuje vodní zákon vodovodní a kanalizační přípojky za vodní díla?",
         "a": [
-          "nepovažují",
-          "považují se za vodní díla vždy",
-          "považují se pouze kanalizační přípojky",
-          "považují se pouze vodovodní přípojky"
+          "Ne, vodovodní a kanalizační přípojky jsou z vodních děl vyňaty.",
+          "Ano, všechny přípojky jsou vodními díly."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Přípojka ≠ vodní dílo; povolení díla a nakládání s vodami se posuzují zvlášť. Právní opora: § 55 odst. 3 vodního zákona."
+        "why": "Přípojka není totéž co vodovodní řad nebo kanalizační stoka. Ty jsou ve výčtu vodních děl."
       },
       {
         "id": "M2",
-        "q": "Je pitná voda ve vodovodu pro veřejnou potřebu součástí této stavby?",
+        "q": "Je pitná voda proudící ve vodovodu pro veřejnou potřebu součástí stavby vodovodu?",
         "a": [
-          "není",
-          "je vždy součástí stavby",
-          "je součástí stavby, pouze pokud se v ní nachází déle než 24 hodin",
-          "je nemovitou věcí evidovanou v katastru"
+          "Ne, vodovod tvoří stavby a zařízení, nikoli dopravovaná pitná voda.",
+          "Ano, proudící voda je součástí stavby vodovodu."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Přípojka ≠ vodní dílo; povolení díla a nakládání s vodami se posuzují zvlášť. Právní opora: § 55 odst. 1 písm. c) vodního zákona."
+        "why": "Vodovod zahrnuje například řady a vodárenské objekty. Pitná voda je médium, které vodovod dopravuje."
       },
       {
         "id": "M3",
-        "q": "Platí povinnost investora žádat o vyjádření vodoprávního úřadu ke každému záměru, který může ovlivnit vodní poměry?",
+        "q": "Ukládá § 18 investorovi povinnost žádat o vyjádření vodoprávního úřadu ke každému záměru, který může ovlivnit vodní poměry?",
         "a": [
-          "Ne",
-          "Ano"
+          "Ne, § 18 stanoví právo na vyjádření po dostatečném doložení záměru.",
+          "Ano, vodní zákon ho povinně vyžaduje ke každému takovému záměru."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Přípojka ≠ vodní dílo; povolení díla a nakládání s vodami se posuzují zvlášť. Právní opora: § 18 vodního zákona."
+        "why": "Vyjádření podle § 18 nenahrazuje povolení ani souhlas vodoprávního úřadu. Zda je některý další akt potřeba, závisí na záměru a konkrétním ustanovení."
       },
       {
         "id": "M4",
-        "q": "Co se rozumí stavbami k vodohospodářským melioracím pozemků?",
+        "q": "Které stavby vodní zákon řadí mezi stavby k vodohospodářským melioracím pozemků?",
         "a": [
-          "stavby k závlaze a odvodnění pozemků, popř. k ochraně pozemků před erozní činností vody",
-          "stavby výhradně pro přepravu silničních vozidel",
-          "stavby k výrobě elektřiny bez vztahu k pozemkům",
-          "stavby určené výhradně k uskladnění suchých materiálů"
+          "Stavby k závlaze, odvodnění nebo k ochraně pozemků před erozní činností vody.",
+          "Pouze stavby pro dodávku pitné vody.",
+          "Pouze rybníky nebo vodní nádrže.",
+          "Pouze objekty pro výrobu elektřiny z vody."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Přípojka ≠ vodní dílo; povolení díla a nakládání s vodami se posuzují zvlášť. Právní opora: § 56 odst. 1 vodního zákona."
+        "why": "Zákon uvádí jak závlahu a odvodnění, tak ochranu pozemků před vodní erozí."
       },
       {
         "id": "M7",
-        "q": "Co je vodní dílo?",
+        "q": "Co je vodní dílo podle § 55 odst. 1 vodního zákona?",
         "a": [
-          "stavba zřízená k účelům sledovaným vodním zákonem",
-          "každá stavba, v níž se náhodně nachází voda",
-          "jakákoli vodovodní přípojka",
-          "výhradně budova vodoprávního úřadu"
+          "Stavba k některému z účelů vodního zákona, například ke zadržování vod nebo ochraně před povodněmi.",
+          "Každá stavba v blízkosti řeky bez ohledu na její účel.",
+          "Pouze nemovitost se soukromou vodovodní přípojkou.",
+          "Každá bezodtoková jímka."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Přípojka ≠ vodní dílo; povolení díla a nakládání s vodami se posuzují zvlášť. Právní opora: § 55 odst. 1 vodního zákona."
+        "why": "Rozhoduje účel stavby a zákonné vymezení. Mezi vodní díla patří například přehrady, studny a stavby vodovodních řadů; přípojky vyjímá odstavec 3."
       },
       {
         "id": "M8",
-        "q": "Co jsou vodohospodářské úpravy?",
+        "q": "Jak vodní zákon vymezuje vodohospodářské úpravy?",
         "a": [
-          "zemní práce a změny terénu v přirozených korytech vodních toků a na pozemcích s nimi sousedících, pokud se jimi přirozená koryta vodních toků podstatně mění",
-          "veškeré zemní práce bez ohledu na vztah k vodnímu toku",
-          "výhradně čištění vnitřních rozvodů vody",
-          "pouze údržba vodovodního potrubí bez změny koryta"
+          "Zemní práce a změny terénu v přirozeném korytě či na sousedních pozemcích, které koryto podstatně mění a jsou nezbytné k zajištění funkcí toku.",
+          "Každé čištění břehu bez změny koryta.",
+          "Pouze výstavba vodovodní přípojky.",
+          "Jakákoli změna terénu i bez vztahu k vodnímu toku."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Přípojka ≠ vodní dílo; povolení díla a nakládání s vodami se posuzují zvlášť. Právní opora: § 55 odst. 2 vodního zákona."
+        "why": "Zákon vyžaduje podstatnou změnu přirozeného koryta i nezbytnost zásahu pro funkce toku. Vodohospodářské úpravy podle této definice § 55 odst. 3 neřadí mezi vodní díla."
       },
       {
         "id": "M12",
-        "q": "Při provádění staveb, jejichž charakter a účel užívání vyžaduje jejich zásobování vodou, má povinnost zajistit jejich zásobování vodou a zneškodňování odpadních vod z nich…",
+        "q": "Kdo při provádění stavby zajišťuje její zásobování vodou a řešení odpadních vod podle charakteru a účelu užívání?",
         "a": [
-          "stavebník takové stavby",
-          "výhradně dodavatel stavebních výrobků",
-          "vždy vlastník sousedního pozemku",
-          "stavební úřad jako dodavatel vody"
+          "Stavebník.",
+          "Automaticky obec, na jejímž území se staví.",
+          "Výhradně vlastník nejbližší kanalizace.",
+          "Správce povodí."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Přípojka ≠ vodní dílo; povolení díla a nakládání s vodami se posuzují zvlášť. Právní opora: § 5 odst. 3 vodního zákona."
+        "why": "Povinnost ukládá vodní zákon stavebníkovi. Zákon v témže odstavci stanoví i podmínky, které se použijí tam, kde není kanalizace k dispozici."
       },
       {
         "id": "M16",
-        "q": "Kdy musí mít stavebník stanovisko správce povodí před povolením záměru?",
+        "q": "Které záměry jsou výjimkou z povinnosti přiložit stanovisko správce povodí podle § 55a odst. 1?",
         "a": [
-          "k vodním dílům s výjimkou domovních studní a čistíren odpadních vod pro potřeby jednotlivých osob (domácností)",
-          "pouze k domovním studnám",
-          "výhradně k běžné změně dispozice bytu",
-          "ke každému stavebnímu záměru bez ohledu na vztah k vodnímu hospodářství"
+          "Studny individuálního zásobování vodou a čistírny do 50 ekvivalentních obyvatel pro potřeby jednotlivých osob či domácností.",
+          "Všechny vodní nádrže a přehrady.",
+          "Všechny čistírny odpadních vod bez ohledu na kapacitu a účel.",
+          "Každé vodní dílo ve vlastnictví obce."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Přípojka ≠ vodní dílo; povolení díla a nakládání s vodami se posuzují zvlášť. Právní opora: § 55a odst. 1 vodního zákona."
+        "why": "Obecně je stanovisko součástí žádosti při povolování vodních děl, jejich změn, změn užívání nebo odstranění. Výjimka u čistíren má limit 50 ekvivalentních obyvatel a je vázána na uvedený účel."
       },
       {
         "id": "M17",
-        "q": "Může být vodní dílo umístěno jen v zastavěném nebo zastavitelném území?",
+        "q": "Lze podle stavebního zákona za příslušných podmínek povolit záměr pro vodní hospodářství i mimo zastavitelné plochy?",
         "a": [
-          "Ne, může být umístěno i v nezastavěném území, pokud to územně plánovací dokumentace výslovně nevylučuje",
-          "Ano, vodní dílo nesmí být nikdy v nezastavěném území.",
-          "Ano, vždy musí být v zastavěném území.",
-          "Ne, v nezastavěném území je lze umístit i v rozporu s územně plánovací dokumentací."
+          "Ano, § 122 takové záměry připouští i v nezastavěném území, pokud jsou splněny zákonné podmínky.",
+          "Ne, vodní díla jsou mimo zastavěné území vždy nepřípustná."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Přípojka ≠ vodní dílo; povolení díla a nakládání s vodami se posuzují zvlášť. Právní opora: § 122 odst. 1 a 3 zákona - č. 283/2021 Sb., stavební zákon\"."
+        "why": "Podle znění k 11. 12. 2026 se posuzuje soulad s charakterem nezastavěného území a to, zda záměr výslovně nevylučuje územně plánovací dokumentace z důvodu veřejného zájmu. Od 1. 1. 2027 má novela pro tuto úpravu pojem nezastavitelné území a mění formulaci § 122 odst. 1."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "M2",
@@ -12789,7 +12785,6 @@ const lectureData = [
         "key": "Zdroj + rozvod = soustava; tepelná přípojka pro jeden objekt; odběrné místo je bod předání.",
         "ids": [
           "O19",
-          "O20",
           "O21",
           "O22",
           "O23",
@@ -12850,19 +12845,6 @@ const lectureData = [
         "correct": 0,
         "block": 0,
         "why": "Princip: Zdroj + rozvod = soustava; tepelná přípojka pro jeden objekt; odběrné místo je bod předání. Právní opora: §2 odst. 2, písm. c) bod 14 zákona č. 458/2000 Sb.."
-      },
-      {
-        "id": "O20",
-        "q": "Co je rozvodné tepelné zařízení?",
-        "a": [
-          "zařízení pro dopravu tepelné energie tvořené tepelnými sítěmi, předávacími stanicemi a tepelnými přípojkami",
-          "výhradně výrobna elektřiny",
-          "pouze tepelné zařízení uvnitř jednoho spotřebiče",
-          "výhradně plynárenská přepravní soustava"
-        ],
-        "correct": 0,
-        "block": 0,
-        "why": "Princip: Zdroj + rozvod = soustava; tepelná přípojka pro jeden objekt; odběrné místo je bod předání. Právní opora: §2 odst. 2, písm. c) bod 11 zákona č. 458/2000 Sb.."
       },
       {
         "id": "O21",

@@ -10242,28 +10242,130 @@
       "contentSha256": "fc081c30e5e4218f25b9a0d79bb51e59effc05e8c36e2c58a2cc7e9bbbf8d5f3"
     },
     "M1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 254/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 47, M1; § 55 odst. 1 písm. c) a odst. 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2001/254"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 254/2001 Sb.",
+        "locator": "§ 55 odst. 1 písm. c) a odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-254",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Přípojka není totéž co vodovodní řad nebo kanalizační stoka. Ty jsou ve výčtu vodních děl."
+      },
+      "contentSha256": "766441dc6aa865ac724ededafa2fd07960d6ac91ba26817674fd7dbc576615aa"
     },
     "M2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 254/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 47, M2; § 3 odst. 1 a § 55 odst. 1 písm. c); § 2 odst. 1 zákona č. 274/2001 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2001/254"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 254/2001 Sb.",
+        "locator": "§ 3 odst. 1 a § 55 odst. 1 písm. c); § 2 odst. 1 zákona č. 274/2001 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-254",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Vodovod zahrnuje například řady a vodárenské objekty. Pitná voda je médium, které vodovod dopravuje."
+      },
+      "contentSha256": "5ac3194a14fd745a04fbc1227fe83287eacbfbf3c3cc5d16169007c7375099d6"
     },
     "M3": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 254/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 48, M3; § 18 odst. 1 a 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2001/254"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 254/2001 Sb.",
+        "locator": "§ 18 odst. 1 a 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-254",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Vyjádření podle § 18 nenahrazuje povolení ani souhlas vodoprávního úřadu. Zda je některý další akt potřeba, závisí na záměru a konkrétním ustanovení."
+      },
+      "contentSha256": "725c0116b2cbc3c4115ffb1e90335796b473c4f1f8c779058e4a06996028e045"
     },
     "M4": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 254/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 48, M4; § 56 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2001/254"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 254/2001 Sb.",
+        "locator": "§ 56 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-254",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Zákon uvádí jak závlahu a odvodnění, tak ochranu pozemků před vodní erozí."
+      },
+      "contentSha256": "6ae2fc716936923027ce5cb2f529ca2c0933a82fed6698cba85e3db62313f54b"
     },
     "M7": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 254/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 48, M7; § 55 odst. 1 a 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2001/254"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 254/2001 Sb.",
+        "locator": "§ 55 odst. 1 a 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-254",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Rozhoduje účel stavby a zákonné vymezení. Mezi vodní díla patří například přehrady, studny a stavby vodovodních řadů; přípojky vyjímá odstavec 3."
+      },
+      "contentSha256": "8b9de78be0d579565f49d5714e1daa055b689dea1fe8c618fe30e427eb452959"
     },
     "M8": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 254/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 48, M8; § 55 odst. 2 a 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2001/254"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 254/2001 Sb.",
+        "locator": "§ 55 odst. 2 a 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-254",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Zákon vyžaduje podstatnou změnu přirozeného koryta i nezbytnost zásahu pro funkce toku. Vodohospodářské úpravy podle této definice § 55 odst. 3 neřadí mezi vodní díla."
+      },
+      "contentSha256": "bf0843e544f0e9be5f2b0baf09875771aff20057e955cd36b80a0acdd77c56ad"
     },
     "M9": {
       "pass1": null,
@@ -10278,16 +10380,67 @@
       "pass2": null
     },
     "M12": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 254/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 48, M12; § 5 odst. 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2001/254"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 254/2001 Sb.",
+        "locator": "§ 5 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-254",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Povinnost ukládá vodní zákon stavebníkovi. Zákon v témže odstavci stanoví i podmínky, které se použijí tam, kde není kanalizace k dispozici."
+      },
+      "contentSha256": "6f39594fa5d7e6fe708e5de91e94977f078bc5219c9a84ff283a18beb667848d"
     },
     "M16": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 254/2001 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 48, M16; § 55a odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2001/254"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 254/2001 Sb.",
+        "locator": "§ 55a odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2001-254",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Obecně je stanovisko součástí žádosti při povolování vodních děl, jejich změn, změn užívání nebo odstranění. Výjimka u čistíren má limit 50 ekvivalentních obyvatel a je vázána na uvedený účel."
+      },
+      "contentSha256": "7246fa5355c2153dc2a6edf9824e39f3d06af1b6837b3f4534799b86e4c45e6b"
     },
     "M17": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 283/2021 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 48, M17; § 122 odst. 1 písm. b) a odst. 3; zákon č. 215/2026 Sb., čl. I body 291–292",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2021/283"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 283/2021 Sb.",
+        "locator": "§ 122 odst. 1 písm. b) a odst. 3; zákon č. 215/2026 Sb., čl. I body 291–292",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Podle znění k 11. 12. 2026 se posuzuje soulad s charakterem nezastavěného území a to, zda záměr výslovně nevylučuje územně plánovací dokumentace z důvodu veřejného zájmu. Od 1. 1. 2027 má novela pro tuto úpravu pojem nezastavitelné území a mění formulaci § 122 odst. 1."
+      },
+      "contentSha256": "2e56e5ccc3819dd8a1a6222bfdb737edd84a34f5f8d2afb82da4be023b513ca8"
     },
     "M18": {
       "pass1": null,
@@ -10418,10 +10571,6 @@
       "pass2": null
     },
     "O19": {
-      "pass1": null,
-      "pass2": null
-    },
-    "O20": {
       "pass1": null,
       "pass2": null
     },
@@ -11786,8 +11935,25 @@
       "contentSha256": "8c0d732a10e280f673f32d396f1aca1283994ee33a45902ee5acc0d242e12ad9"
     },
     "M1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Vodní díla, přípojky a povolování",
+        "locator": "Zákony č. 254/2001 Sb., 274/2001 Sb., 283/2021 Sb. a 215/2026 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Zkontrolováno devět zkušebních klíčů z části Pozemní stavby a výukový blok."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Vodní díla, přípojky a povolování",
+        "locator": "§ 5, 8, 18, 55, 55a a 56 vodního zákona; § 2 zákona č. 274/2001 Sb.; § 122 stavebního zákona; zákon č. 215/2026 Sb.",
+        "source": "https://e-sbirka.gov.cz/sb/2001/254",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026 a vyhlášená změna od 1. 1. 2027",
+        "checked": "2026-12-11",
+        "findings": "Ověřeno devět otázek a výklad. Doplněna úplná definice vodohospodářských úprav, výjimka pro čistírny a časové rozlišení umístění záměrů."
+      },
+      "contentSha256": "a56b26f07252605d3524cbc55044fb885f561d812d3724047019fbacec9cb2ee"
     },
     "M2": {
       "pass1": null,

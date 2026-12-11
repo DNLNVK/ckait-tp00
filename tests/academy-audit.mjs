@@ -3,6 +3,8 @@ import {questionFingerprint,chapterFingerprint} from './content-fingerprint.mjs'
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const bank=JSON.parse(read('questions.json')),review=JSON.parse(read('reviewed-questions.json')),lectures=vm.runInNewContext(read('lectures.js')+';lectureData');
 const ids=new Set(bank.map(x=>x.id));assert.equal(ids.size,bank.length);assert.equal(Object.keys(review).length,bank.length);
+const officialPsIds=new Set(JSON.parse(read('reviews/official-ps-2026-11-25.json')).map(x=>x.id));
+assert.deepEqual(bank.filter(q=>!officialPsIds.has(q.id)).map(q=>q.id),[],'Study bank must stay within the official Pozemní stavby set');
 const answer=(a,i,label)=>{assert.ok(Array.isArray(a)&&a.length>=2,label);assert.ok(a.every(x=>typeof x==='string'&&x.trim()),label);assert.ok(Number.isInteger(i)&&i>=0&&i<a.length,label);assert.equal(new Set(a.map(x=>x.trim().toLowerCase())).size,a.length,label)};
 for(const c of bank){assert.ok(c.q.trim()&&c.a.trim(),c.id);const r=review[c.id];assert.ok(r,c.id);if(r.kind==='reference'){assert.equal(r.options.length,0,c.id);assert.ok(r.reason,c.id)}else{assert.ok([2,4].includes(r.options.length),c.id);answer(r.options,0,c.id)}}
 const covered=new Set();let blocks=0,exams=0;

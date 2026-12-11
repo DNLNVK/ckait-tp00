@@ -1816,6 +1816,36 @@ const legalReviewNotes = {
     "exam": "pouze přes odpočívku",
     "law": "Spojení přes odpočívku je jen jedna podmínka. Zákon omezuje i účel připojované stavby. Pravidlo se v § 10 odst. 3 vztahuje také na dálnice a silnice podle § 5 odst. 3.",
     "note": "Odpověď ČKAIT zdůrazňuje odpočívku. Připojovaná stavba musí zároveň výlučně sloužit uživatelům dané komunikace."
+  },
+  "M8": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 55 odst. 2 a 3, zákon č. 254/2001 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2001/254",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2001-254",
+    "exam": "zemní práce a změny terénu v přirozených korytech vodních toků a na pozemcích s nimi sousedících, pokud se jimi přirozená koryta vodních toků podstatně mění",
+    "law": "Zákon vyžaduje podstatnou změnu přirozeného koryta i nezbytnost zásahu pro funkce toku. Vodohospodářské úpravy podle této definice § 55 odst. 3 neřadí mezi vodní díla.",
+    "note": "Klíč ČKAIT uvádí podstatnou změnu koryta. Zákon vyžaduje také nezbytnost zásahu pro funkce toku."
+  },
+  "M16": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 55a odst. 1, zákon č. 254/2001 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2001/254",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2001-254",
+    "exam": "k vodním dílům s výjimkou domovních studní a čistíren odpadních vod pro potřeby jednotlivých osob (domácností)",
+    "law": "Obecně je stanovisko součástí žádosti při povolování vodních děl, jejich změn, změn užívání nebo odstranění. Výjimka u čistíren má limit 50 ekvivalentních obyvatel a je vázána na uvedený účel.",
+    "note": "Klíč ČKAIT zkracuje výjimku. V platném znění je u čistíren výslovný limit 50 ekvivalentních obyvatel."
+  },
+  "M17": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 122 odst. 1 písm. b) a odst. 3; zákon č. 215/2026 Sb., čl. I body 291–292, zákon č. 283/2021 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2026-215#cl1",
+    "exam": "ne, může být umístěno i v nezastavěném území, pokud to územně plánovací dokumentace výslovně nevylučuje",
+    "law": "Podle znění k 11. 12. 2026 se posuzuje soulad s charakterem nezastavěného území a to, zda záměr výslovně nevylučuje územně plánovací dokumentace z důvodu veřejného zájmu. Od 1. 1. 2027 má novela pro tuto úpravu pojem nezastavitelné území a mění formulaci § 122 odst. 1.",
+    "note": "Klíč ČKAIT odpovídá pojmu v dosavadní úpravě. Výklad rozlišuje znění k datu kontroly od úpravy účinné od 1. 1. 2027."
   }
 };
 const legalEdition='2026-11-25';

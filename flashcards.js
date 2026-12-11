@@ -8,14 +8,6 @@ const flashcardOverrides = {
     "Odpovídá zhotovitel stavby za vady způsobené jeho subdodavateli?",
     "Ano, podle studijního klíče odpovídá i za vady způsobené subdodavateli."
   ],
-  "M1": [
-    "Jsou vodovodní a kanalizační přípojky vodními díly?",
-    "Ne, nepovažují se za vodní díla."
-  ],
-  "M2": [
-    "Je pitná voda ve veřejném vodovodu součástí stavby vodovodu?",
-    "Ne, pitná voda není součástí této stavby."
-  ],
   "C1": [
     "Co upravuje autorizační zákon?",
     null
@@ -238,10 +230,6 @@ const flashcardOverrides = {
   ],
   "D43": [
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
-    null
-  ],
-  "M12": [
-    "Kdo zajišťuje zásobování stavby vodou a zneškodňování odpadních vod, pokud to vyžaduje její charakter a účel?",
     null
   ],
   "M18": [

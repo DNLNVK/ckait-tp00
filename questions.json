@@ -3635,8 +3635,8 @@
   {
     "id": "M17",
     "q": "Může být vodní dílo umístěno jen v zastavěném nebo zastavitelném území?",
-    "a": "Ne, může být umístěno i v nezastavěném území, pokud to územně plánovací dokumentace výslovně nevylučuje",
-    "src": "§ 122 odst. 1 a 3 zákona - č. 283/2021 Sb., stavební zákon\"",
+    "a": "ne, může být umístěno i v nezastavěném území, pokud to územně plánovací dokumentace výslovně nevylučuje",
+    "src": "§ 122 odst. 1 a 3 zákona, č. 283/2021 Sb., stavební zákon",
     "topic": "M"
   },
   {
@@ -3868,13 +3868,6 @@
     "q": "Čím je tvořena soustava zásobování tepelnou energií?",
     "a": "vzájemně propojeným zdrojem nebo zdroji tepelné energie a rozvodným tepelným zařízením sloužící pro dodávky tepelné energie pro vytápění, chlazení, ohřev teplé vody a technologické procesy",
     "src": "§2 odst. 2, písm. c) bod 14 zákona č. 458/2000 Sb.",
-    "topic": "O"
-  },
-  {
-    "id": "O20",
-    "q": "Co je rozvodné tepelné zařízení?",
-    "a": "zařízení pro dopravu tepelné energie tvořené tepelnými sítěmi, předávacími stanicemi a tepelnými přípojkami",
-    "src": "§2 odst. 2, písm. c) bod 11 zákona č. 458/2000 Sb.",
     "topic": "O"
   },
   {
