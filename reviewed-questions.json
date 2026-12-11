@@ -5139,13 +5139,16 @@
     "src": "ČKAIT odkazuje na čl. 7.1 – ČSN 73 0802 ed. 2"
   },
   "J4": {
+    "q": "Jakou průchozí šířku má jeden únikový pruh podle zkušebního podkladu ČKAIT?",
     "options": [
-      "únikový pruh o průchozí šířce 550 mm (měří se podle ČSN 73 4130 - Schodiště a šikmé rampy – Základní požadavky)",
-      "450 mm",
-      "600 mm",
-      "900 mm"
+      "550 mm.",
+      "500 mm.",
+      "600 mm.",
+      "900 mm."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "ČKAIT odkazuje na čl. 9.11.2 – ČSN 73 0802 ed. 2"
   },
   "J5": {
     "q": "Musí se při návrhu a provedení stavby podle přílohy I nařízení (EU) 2024/3110 omezit šíření požáru na sousední stavby?",
@@ -5158,13 +5161,16 @@
     "src": "Příloha I, bod 2 písm. d) – nařízení (EU) 2024/3110"
   },
   "J6": {
+    "q": "Podle čeho se ve zkušebním podkladu posuzuje, zda je prostor pro větší počet osob shromažďovacím prostorem?",
     "options": [
-      "určený pro shromáždění většího počtu osob, ve kterém počet a hustota osob převyšují mezní normové hodnoty",
-      "určený pro každé shromáždění nejméně dvou osob bez ohledu na hustotu",
-      "výhradně prostor bez stálého pobytu osob",
-      "určený k uskladnění materiálů bez shromažďování osob"
+      "Podle počtu a hustoty osob ve vztahu k mezním normovým hodnotám.",
+      "Pouze podle názvu prostoru.",
+      "Výhradně podle výšky stropu.",
+      "Pouze podle toho, zda je vstup zpoplatněn."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "ČKAIT odkazuje na čl. 3.1 – ČSN 73 0831"
   },
   "J7": {
     "options": [
@@ -5176,13 +5182,16 @@
     "kind": "curated"
   },
   "J8": {
+    "q": "Jakou funkci má úniková cesta podle zkušebního podkladu ČKAIT?",
     "options": [
-      "komunikace v objektu nebo na objektu umožňující bezpečnou evakuaci osob z objektu ohroženého požárem nebo z jeho části na volné prostranství, popř. přístup požárních jednotek do prostorů napadených požárem",
-      "výhradně příjezdová komunikace pro vozidla mimo objekt",
-      "pouze nejkratší chodba bez posouzení bezpečnosti evakuace",
-      "libovolná komunikace bez ohledu na to, kam vede"
+      "Umožnit bezpečnou evakuaci na volné prostranství a případně přístup požárních jednotek.",
+      "Pouze umožnit běžný pohyb po budově.",
+      "Pouze zajistit přístup k technologiím.",
+      "Pouze umožnit vstup do budovy zvenčí."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "ČKAIT odkazuje na čl. 3.22 – ČSN 73 0802 ed. 2"
   },
   "J9": {
     "options": [
@@ -5272,22 +5281,28 @@
     "src": "§ 11 odst. 4 – vyhláška č. 23/2008 Sb."
   },
   "J17": {
+    "q": "Kde se podle § 19 odst. 6 zřizuje nouzové osvětlení ve stavbě s vnitřním shromažďovacím prostorem?",
     "options": [
-      "nouzovým osvětlením",
-      "pouze běžným osvětlením bez nouzové funkce",
-      "výhradně venkovním osvětlením fasády",
-      "pouze zásuvkami pro přenosná svítidla"
+      "V požárních úsecích stavby a na navazujících únikových cestách.",
+      "Pouze u vstupu do sálu.",
+      "Jen v části s jevištěm.",
+      "Pouze na venkovním parkovišti."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 19 odst. 6 – vyhláška č. 23/2008 Sb."
   },
   "J18": {
+    "q": "Jaká je nejnižší třída reakce na oheň pro výrobky na povrchové úpravy stěny, stropu a podhledu vnitřního shromažďovacího prostoru?",
     "options": [
-      "nejméně B-s1-d0, které splňují požadavek na šíření plamene podle české technické normy uvedené v příloze č. 1 části 11 bodu 2",
-      "nejméně C-s1-d0",
-      "nejméně D-s2-d2",
-      "nejméně E"
+      "B-s1-d0.",
+      "B-s2-d0.",
+      "C-s1-d0.",
+      "D-s1-d0."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 19 odst. 2, věta první – vyhláška č. 23/2008 Sb."
   },
   "J19": {
     "q": "Co se při umísťování a návrhu stavby posuzuje podle § 2 odst. 1 písm. a) vyhlášky o technických podmínkách požární ochrany staveb?",
@@ -5326,13 +5341,16 @@
     "src": "§ 7 – vyhláška č. 23/2008 Sb."
   },
   "J22": {
+    "q": "Jaké dveře vyhláška výslovně zakazuje na únikové cestě například ve stavbě mateřské školy?",
     "options": [
-      "kývavé nebo turniketové dveře",
-      "všechny běžné otočné dveře bez výjimky",
-      "veškeré dveře otevírané ve směru úniku",
-      "všechny dveře vybavené panikovým kováním"
+      "Kývavé nebo turniketové.",
+      "Všechny prosklené.",
+      "Všechny dvoukřídlé.",
+      "Všechny s panikovým kováním."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 23 odst. 4 – vyhláška č. 23/2008 Sb."
   },
   "J23": {
     "q": "Co znamená požární nebezpečí podle vyhlášky o požární prevenci?",
@@ -5386,13 +5404,16 @@
     "kind": "curated"
   },
   "J28": {
+    "q": "Které únikové cesty vyžaduje § 10 odst. 1 vybavit nouzovým osvětlením?",
     "options": [
-      "chráněná úniková cesta a částečně chráněná úniková cesta, pokud nahrazuje chráněnou únikovou cestu",
-      "výhradně nechráněná úniková cesta bez ohledu na ostatní požadavky",
-      "pouze příjezdová komunikace k objektu",
-      "výhradně venkovní parkoviště"
+      "Chráněnou cestu a také částečně chráněnou cestu, pokud nahrazuje chráněnou.",
+      "Pouze částečně chráněnou.",
+      "Pouze chráněnou, bez ohledu na její případnou náhradu.",
+      "Pouze venkovní cestu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 10 odst. 1 – vyhláška č. 23/2008 Sb."
   },
   "J29": {
     "options": [
@@ -5446,13 +5467,16 @@
     "src": "§ 19 odst. 8 – vyhláška č. 23/2008 Sb."
   },
   "J34": {
+    "q": "Kdy se podle § 19 odst. 9 nemusí zřídit evakuační výtah pro vnitřní shromažďovací prostor druhu VP2 nebo VP3?",
     "options": [
-      "zřízen evakuační výtah, kromě případů, kde je z podlaží shromažďovacího prostoru umožněn únik na volné prostranství po rovině nebo rampě",
-      "výhradně běžný nákladní výtah bez evakuační funkce",
-      "vždy pouze eskalátor",
-      "žádný evakuační výtah bez ohledu na způsob úniku"
+      "Pokud lze z jeho podlaží uniknout na volné prostranství po rovině nebo rampě.",
+      "Pokud z podlaží vede pouze schodiště.",
+      "Pokud je u vstupu běžný osobní výtah.",
+      "Pokud je sál vybaven nouzovým osvětlením."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 19 odst. 9 – vyhláška č. 23/2008 Sb."
   },
   "J35": {
     "options": [
@@ -5473,31 +5497,40 @@
     "kind": "curated"
   },
   "J37": {
+    "q": "Jaké dvě skupiny únikových cest podle stupně ochrany uvádí zkušební klíč k ČSN 73 0802?",
     "options": [
-      "nechráněné a chráněné",
-      "vnitřní a vnější bez ohledu na stupeň ochrany",
-      "osobní a nákladní",
-      "krátké a dlouhé podle délky"
+      "Nechráněné a chráněné.",
+      "Pouze vnitřní a venkovní.",
+      "Pouze přímé a nepřímé.",
+      "Pouze vodorovné a svislé."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "ČKAIT odkazuje na čl. 9.1.1 – ČSN 73 0802 ed. 2"
   },
   "J38": {
+    "q": "Jaký prostor popisuje klíč ČKAIT jako chráněnou únikovou cestu?",
     "options": [
-      "trvale volný komunikační prostor, vedoucí k východu na volné prostranství, chráněný proti účinkům požáru",
-      "každá chodba s dveřmi bez požární ochrany",
-      "pouze prostor před vstupem do objektu",
-      "libovolný schodišťový prostor bez ochrany proti účinkům požáru"
+      "Trvale volnou komunikaci k východu na volné prostranství chráněnou proti účinkům požáru.",
+      "Libovolnou vnitřní chodbu bez ohledu na ochranu.",
+      "Výtahovou kabinu bez ohledu na účel.",
+      "Prostor pro dočasné skladování na chodbě."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "ČKAIT odkazuje na čl. 3.24 – ČSN 73 0802 ed. 2"
   },
   "J39": {
+    "q": "Jaké typy chráněných únikových cest uvádí zkušební klíč ČKAIT?",
     "options": [
-      "chráněné únikové cesty typu A, B a C",
-      "typy 1, 2 a 3",
-      "typy A, B, C a D",
-      "typy X a Y"
+      "Typy A, B a C.",
+      "Typy A a D.",
+      "Typy B, C a D.",
+      "Pouze typ C."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "ČKAIT odkazuje na čl. 9.4.1 – ČSN 73 0802 ed. 2"
   },
   "J40": {
     "options": [

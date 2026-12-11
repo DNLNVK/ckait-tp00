@@ -352,20 +352,8 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "J4": [
-    "Jaká je základní jednotka šířky únikové cesty podle ČSN 73 0802?",
-    null
-  ],
-  "J6": [
-    "Kdy se prostor posuzuje jako shromažďovací podle ČSN 73 0831?",
-    null
-  ],
   "J7": [
     "U kterých staveb vykonává Ministerstvo vnitra státní požární dozor podle § 31 odst. 1 písm. b) a c)?",
-    null
-  ],
-  "J8": [
-    "Co je úniková cesta podle ČSN 73 0802?",
     null
   ],
   "J9": [
@@ -380,18 +368,6 @@ const flashcardOverrides = {
     "Jakým vybavením musí být podle vyhlášky č. 23/2008 Sb. opatřen rodinný dům a každý byt v rodinném a bytovém domě?",
     null
   ],
-  "J17": [
-    "Čím musí být vybaveny požární úseky s vnitřním shromažďovacím prostorem a navazující únikové cesty?",
-    null
-  ],
-  "J18": [
-    "Jaká třída reakce na oheň se požaduje pro povrchové úpravy stěn, stropů a podhledů vnitřního shromažďovacího prostoru?",
-    null
-  ],
-  "J22": [
-    "Jaké dveře se nesmějí použít na únikové cestě ve vyjmenovaných školských stavbách a stavbách s dětskou skupinou podle vyhlášky č. 23/2008 Sb.?",
-    null
-  ],
   "J24": [
     "Podle čeho se projektují požárně bezpečnostní zařízení?",
     null
@@ -402,10 +378,6 @@ const flashcardOverrides = {
   ],
   "J27": [
     "Kde musí být umístěna nízkotlaká plynová kotelna ve stavbě vysoké alespoň 45 m?",
-    null
-  ],
-  "J28": [
-    "Která stavba nebo prostor musí být podle studijního podkladu vybaven nouzovým osvětlením?",
     null
   ],
   "J29": [
@@ -420,28 +392,12 @@ const flashcardOverrides = {
     "Jaké vybavení se vyžaduje v servisu nebo opravně také pro vozidla na plynná paliva?",
     null
   ],
-  "J34": [
-    "Jaké požárně bezpečnostní vybavení se vyžaduje ve stavbě s vnitřním shromažďovacím prostorem typu VP2 a VP3?",
-    null
-  ],
   "J35": [
     "Jak musí být navržena dřevěná vyhlídková věž bez obvodových stěn?",
     null
   ],
   "J36": [
     "Čím se vybavuje požární úsek garáže se zakladači, kde není umožněn rychlý a účinný zásah?",
-    null
-  ],
-  "J37": [
-    "Jak se únikové cesty dělí podle stupně ochrany osob?",
-    null
-  ],
-  "J38": [
-    "Co je chráněná úniková cesta podle ČSN 73 0802?",
-    null
-  ],
-  "J39": [
-    "Na které typy se člení chráněné únikové cesty?",
     null
   ],
   "J40": [

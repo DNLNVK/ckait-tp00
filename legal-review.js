@@ -1634,6 +1634,66 @@ const legalReviewNotes = {
     "exam": "není-li plocha požárního úseku rodinného domu nebo stavby pro rodinnou rekreaci větší než 600 m2",
     "law": "Hranice 600 m² se vztahuje k ploše požárního úseku a zahrnuje i přesně 600 m². Vyhláška mluví o jednotlivé garáži nebo přístřešku pro osobní, dodávková nebo jednostopá vozidla.",
     "note": "Zkušební otázka říká „mohou být“; vyhláška při vymezené ploše používá „je součástí tohoto požárního úseku“."
+  },
+  "J4": {
+    "status": "blocked",
+    "checked": "2026-12-11",
+    "reference": "ČKAIT odkazuje na čl. 9.11.2, ČSN 73 0802 ed. 2",
+    "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
+    "supportingSource": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
+    "exam": "únikový pruh o průchozí šířce 550 mm (měří se podle ČSN 73 4130 - Schodiště a šikmé rampy - Základní požadavky)",
+    "law": "ČKAIT uvádí 550 mm jako jednotku, nikoli obecné minimum celé únikové cesty. Klíč dále odkazuje na ČSN 73 4130 pro měření.",
+    "note": "Doložena je odpověď ČKAIT. Přesné znění a rozsah citovaného článku vyžadují přímou kontrolu normy. Otázka se nyní nepoužívá v bodované simulaci."
+  },
+  "J6": {
+    "status": "blocked",
+    "checked": "2026-12-11",
+    "reference": "ČKAIT odkazuje na čl. 3.1, ČSN 73 0831",
+    "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=88381",
+    "supportingSource": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=88381",
+    "exam": "určený pro shromáždění většího počtu osob, ve kterém počet a hustota osob převyšují mezní normové hodnoty",
+    "law": "Klíč uvádí společně počet a hustotu osob. Konkrétní hranice zde neodvozujeme.",
+    "note": "Doložena je odpověď ČKAIT. Přesné znění a rozsah citovaného článku vyžadují přímou kontrolu normy. Otázka se nyní nepoužívá v bodované simulaci."
+  },
+  "J8": {
+    "status": "blocked",
+    "checked": "2026-12-11",
+    "reference": "ČKAIT odkazuje na čl. 3.22, ČSN 73 0802 ed. 2",
+    "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
+    "supportingSource": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
+    "exam": "komunikace v objektu nebo na objektu umožňující bezpečnou evakuaci osob z objektu ohroženého požárem nebo z jeho části na volné prostranství, popř. přístup požárních jednotek do prostorů napadených požárem",
+    "law": "Funkci evakuace potvrzuje § 10 odst. 1. Přesná definice a její rozsah v odkazovaném článku ČSN zatím nejsou přímo ověřeny.",
+    "note": "Doložena je odpověď ČKAIT. Přesné znění a rozsah citovaného článku vyžadují přímou kontrolu normy. Otázka se nyní nepoužívá v bodované simulaci."
+  },
+  "J37": {
+    "status": "blocked",
+    "checked": "2026-12-11",
+    "reference": "ČKAIT odkazuje na čl. 9.1.1, ČSN 73 0802 ed. 2",
+    "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
+    "supportingSource": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
+    "exam": "nechráněné a chráněné",
+    "law": "Otázka se ptá na klíč ke konkrétnímu článku ČSN. Vyhláška v § 10 odst. 1 zároveň používá i pojem částečně chráněná cesta v podmínce pro nouzové osvětlení.",
+    "note": "Doložena je odpověď ČKAIT. Přesné znění a rozsah citovaného článku vyžadují přímou kontrolu normy. Otázka se nyní nepoužívá v bodované simulaci."
+  },
+  "J38": {
+    "status": "blocked",
+    "checked": "2026-12-11",
+    "reference": "ČKAIT odkazuje na čl. 3.24, ČSN 73 0802 ed. 2",
+    "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
+    "supportingSource": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
+    "exam": "trvale volný komunikační prostor, vedoucí k východu na volné prostranství, chráněný proti účinkům požáru",
+    "law": "Klíč spojuje trvalou průchodnost, vedení k východu a ochranu proti účinkům požáru. Přesný normový článek nebyl přímo ověřen.",
+    "note": "Doložena je odpověď ČKAIT. Přesné znění a rozsah citovaného článku vyžadují přímou kontrolu normy. Otázka se nyní nepoužívá v bodované simulaci."
+  },
+  "J39": {
+    "status": "blocked",
+    "checked": "2026-12-11",
+    "reference": "ČKAIT odkazuje na čl. 9.4.1, ČSN 73 0802 ed. 2",
+    "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
+    "supportingSource": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
+    "exam": "chráněné únikové cesty typu A, B a C",
+    "law": "Označení A, B a C slouží zde jako studijní pomůcka z klíče ČKAIT. Konkrétní podmínky pro návrh jednotlivých typů jsou v ČSN.",
+    "note": "Doložena je odpověď ČKAIT. Přesné znění a rozsah citovaného článku vyžadují přímou kontrolu normy. Otázka se nyní nepoužívá v bodované simulaci."
   }
 };
 const legalEdition='2026-11-25';

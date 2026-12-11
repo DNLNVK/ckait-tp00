@@ -10399,18 +10399,18 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "J",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákon 133/1985 Sb.; vyhlášky 23/2008 Sb., 246/2001 Sb., 460/2021 Sb.; normové otázky podle podkladu ČKAIT, nikoli nezávisle ověřené úplné texty ČSN. Číselné hodnoty platí v kontextu uvedeného předpisu; bezpečnost konkrétní práce posuzuj samostatně.",
+    "source": "ČKAIT, vydání V1 ze 4. 12. 2026, str. 40–43; vyhláška č. 23/2008 Sb., právní stav ověřen k 11. 12. 2026. Šest otázek s odkazy na články ČSN je označeno jako studium podle klíče ČKAIT bez přímého ověření norem.",
     "blocks": [
       {
         "title": "Únikové cesty a jejich ochrana",
         "intro": "Úniková cesta musí umožnit bezpečnou evakuaci. Její průchodnost se posuzuje i za požáru.",
         "paragraphs": [
-          "Podle ČSN 73 0802 v podkladu je úniková cesta komunikací umožňující bezpečnou evakuaci na volné prostranství a případně přístup požárních jednotek. Rozlišují se nechráněné a chráněné únikové cesty. Chráněná úniková cesta je trvale volný komunikační prostor chráněný proti účinkům požáru; typy A, B a C mají rozdílné normové podmínky.",
-          "Základní jednotkou šířky je únikový pruh 550 mm. Počet pruhů a skutečná potřebná šířka závisejí na výpočtu a normových pravidlech, nikoli prostém použití jednoho pruhu. CHÚC a částečně chráněná cesta nahrazující CHÚC musí mít podle vyhlášky nouzové osvětlení.",
-          "Provozní skladování na únikové cestě může omezit evakuaci a porušit požadavky PBŘ. Cesta musí být průchodná po celou dobu užívání."
+          "Při návrhu únikové cesty se posuzuje typ, kapacita, poloha, doba použitelnosti i ochrana před kouřem a teplem. Trvalá průchodnost je důležitá pro evakuaci i zásah. Požadavky na řešení konkrétního prostoru vycházejí z vyhlášky a odkazovaných norem.",
+          "Podle klíče ČKAIT je průchozí šířka jednoho únikového pruhu 550 mm. To je studijní údaj o jednotce, který nelze použít jako obecnou minimální šířku celé cesty. Například § 19 odst. 5 stanoví pro jednu určenou únikovou cestu ve stavbě s vnitřním shromažďovacím prostorem nejméně 1,1 m.",
+          "Nouzové osvětlení patří na chráněnou únikovou cestu. Vyhláška ho požaduje i na částečně chráněné cestě, pokud chráněnou cestu nahrazuje. Označení typů A, B a C je zde uvedeno podle klíče ČKAIT; jednotlivé typy a podmínky jejich návrhu je třeba posuzovat podle normy."
         ],
-        "example": "Na chodbě se dočasně ukládá vybavení. I když na výkrese je šířka dostatečná, skutečně volný průchod se zmenšuje. Kontroluje se provozní stav, nejen projekt.",
-        "key": "Únikový pruh 550 mm; CHÚC A/B/C; skutečná průchodnost a nouzové osvětlení.",
+        "example": "Pokud v hypotetickém návrhu plní částečně chráněná cesta roli chráněné, § 10 odst. 1 vyžaduje nouzové osvětlení také na této náhradní cestě.",
+        "key": "Nouzové osvětlení: chráněná cesta vždy podle § 10 odst. 1, částečně chráněná při náhradě chráněné.",
         "ids": [
           "J4",
           "J8",
@@ -10420,27 +10420,29 @@ const lectureData = [
           "J39"
         ],
         "check": {
-          "q": "Je 550 mm univerzální postačující šířka všech únikových cest?",
+          "q": "Vyžaduje § 10 odst. 1 nouzové osvětlení na částečně chráněné cestě, pokud nahrazuje chráněnou?",
           "a": [
-            "Ne, je to základní jednotka, celková šířka se posuzuje.",
             "Ano.",
-            "Ano, pokud je objekt malý."
+            "Ne."
           ],
           "correct": 0,
-          "why": "Normové dimenzování závisí na evakuovaných osobách a dalších podmínkách."
+          "why": "§ 10 odst. 1 rozlišuje chráněnou cestu a její částečně chráněnou náhradu. Pro některé stavby platí další pravidla, například § 19 odst. 6."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Vyhláška č. 23/2008 Sb., § 10 odst. 1 a § 19 odst. 5; zákon č. 133/1985 Sb., § 5 odst. 1 písm. b). Údaj o pruhu, definice a typy jsou uvedeny podle klíče ČKAIT."
+        ]
       },
       {
         "title": "Prostory s velkým počtem osob a školské stavby",
         "intro": "Kapacita a schopnost samostatného úniku mění požární požadavky. Rozhoduje i hustota osob.",
         "paragraphs": [
-          "Shromažďovací prostor podle ČSN 73 0831 překračuje normové hranice počtu a hustoty osob. U vnitřních shromažďovacích prostorů se vyžaduje nouzové osvětlení požárních úseků i navazujících cest; povrchové úpravy stěn, stropů a podhledů mají nejméně B-s1-d0 a splňují požadavek šíření plamene podle příslušné normy.",
-          "Ve vyjmenovaných školských stavbách a prostorech dětských skupin nesmějí být na únikové cestě kývavé nebo turniketové dveře. Podmínka je vázána na konkrétní druh stavby.",
-          "U prostorů VP2 a VP3 je podle podkladu vyžadován evakuační výtah, kromě případů úniku z podlaží na volné prostranství po rovině nebo rampě. Běžný osobní výtah nelze automaticky považovat za evakuační."
+          "Podle ČKAIT se pro posouzení shromažďovacího prostoru sleduje počet a hustota osob ve vztahu k mezním normovým hodnotám. Samotné pojmenování místnosti k zařazení nestačí.",
+          "Ve stavbě s vnitřním shromažďovacím prostorem vyžaduje § 19 odst. 6 nouzové osvětlení požárních úseků a navazujících cest. Výrobky pro povrchové úpravy stěny, stropu a podhledu musí dosahovat nejméně třídy B-s1-d0 a splnit i požadavek na šíření plamene.",
+          "Pro vnitřní shromažďovací prostory druhu VP2 a VP3 vyhláška požaduje evakuační výtah, ledaže lze z podlaží prostoru uniknout na volné prostranství po rovině nebo rampě. Samotné schodiště tuto výjimku nesplňuje.",
+          "Na únikové cestě ve stavbě mateřské školy, základní školy nebo vymezené školy pro žáky či děti se zdravotním postižením a ve stavbě s prostory dětské skupiny zakazuje vyhláška kývavé a turniketové dveře."
         ],
-        "example": "Víceúčelový sál má proměnlivou kapacitu. Při posuzování se zohlední nejvyšší předpokládaný počet osob a hustota, nikoli pouze počet aktuálně umístěných židlí.",
-        "key": "Shromažďovací prostor: počet i hustota; VP2/VP3 evakuační výtah s uvedenou výjimkou.",
+        "example": "Při kontrole výpisu dveří mateřské školy se ověří, kudy vedou únikové cesty. Pokud jsou na nich navržené turniketové dveře, § 23 odst. 4 jejich použití zakazuje.",
+        "key": "Shromažďovací prostor: ověř požadavky na osvětlení, povrchy a evakuační výtah. U škol a dětských skupin ověř druh dveří na únikové cestě.",
         "ids": [
           "J6",
           "J17",
@@ -10449,163 +10451,165 @@ const lectureData = [
           "J34"
         ],
         "check": {
-          "q": "Stačí běžný výtah bez ověřené evakuační funkce místo požadovaného evakuačního výtahu?",
+          "q": "Stačí pouze schodiště na volné prostranství pro výjimku z evakuačního výtahu v § 19 odst. 9?",
           "a": [
-            "Ne.",
-            "Ano.",
-            "Ano, pokud je velký."
+            "Ne. Výjimka požaduje únik po rovině nebo rampě.",
+            "Ano, každé schodiště stačí."
           ],
           "correct": 0,
-          "why": "Evakuační výtah má specifické požadavky."
+          "why": "Výjimka se týká způsobu úniku z podlaží na volné prostranství. Jak se prostor zařadí do skupiny VP2 nebo VP3, řeší odkazovaná ČSN."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Vyhláška č. 23/2008 Sb., § 19 odst. 2, 6 a 9, § 23 odst. 4; ČSN 73 0831 u J6: doložený klíč ČKAIT."
+        ]
       }
     ],
     "exam": [
       {
         "id": "J4",
-        "q": "Základní jednotkou šířky únikových cest podle ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty je…",
+        "q": "Jakou průchozí šířku má jeden únikový pruh podle zkušebního podkladu ČKAIT?",
         "a": [
-          "únikový pruh o průchozí šířce 550 mm (měří se podle ČSN 73 4130 - Schodiště a šikmé rampy – Základní požadavky)",
-          "450 mm",
-          "600 mm",
-          "900 mm"
+          "550 mm.",
+          "500 mm.",
+          "600 mm.",
+          "900 mm."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Únikový pruh 550 mm; CHÚC A/B/C; skutečná průchodnost a nouzové osvětlení. Právní opora: čl. 9.11.2 ČSN 73 0802 Požární bezpečnost staveb – nevýrobní objekty."
+        "why": "ČKAIT uvádí 550 mm jako jednotku, nikoli obecné minimum celé únikové cesty. Klíč dále odkazuje na ČSN 73 4130 pro měření."
       },
       {
         "id": "J8",
-        "q": "Únikovou cestou se ve smyslu ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty rozumí…",
+        "q": "Jakou funkci má úniková cesta podle zkušebního podkladu ČKAIT?",
         "a": [
-          "komunikace v objektu nebo na objektu umožňující bezpečnou evakuaci osob z objektu ohroženého požárem nebo z jeho části na volné prostranství, popř. přístup požárních jednotek do prostorů napadených požárem",
-          "výhradně příjezdová komunikace pro vozidla mimo objekt",
-          "pouze nejkratší chodba bez posouzení bezpečnosti evakuace",
-          "libovolná komunikace bez ohledu na to, kam vede"
+          "Umožnit bezpečnou evakuaci na volné prostranství a případně přístup požárních jednotek.",
+          "Pouze umožnit běžný pohyb po budově.",
+          "Pouze zajistit přístup k technologiím.",
+          "Pouze umožnit vstup do budovy zvenčí."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Únikový pruh 550 mm; CHÚC A/B/C; skutečná průchodnost a nouzové osvětlení. Právní opora: čl. 3.22 ČSN 73 0802 Požární bezpečnost staveb – nevýrobní objekty."
+        "why": "Funkci evakuace potvrzuje § 10 odst. 1. Přesná definice a její rozsah v odkazovaném článku ČSN zatím nejsou přímo ověřeny."
       },
       {
         "id": "J28",
-        "q": "Nouzovým osvětlením musí být vybavena…",
+        "q": "Které únikové cesty vyžaduje § 10 odst. 1 vybavit nouzovým osvětlením?",
         "a": [
-          "chráněná úniková cesta a částečně chráněná úniková cesta, pokud nahrazuje chráněnou únikovou cestu",
-          "výhradně nechráněná úniková cesta bez ohledu na ostatní požadavky",
-          "pouze příjezdová komunikace k objektu",
-          "výhradně venkovní parkoviště"
+          "Chráněnou cestu a také částečně chráněnou cestu, pokud nahrazuje chráněnou.",
+          "Pouze částečně chráněnou.",
+          "Pouze chráněnou, bez ohledu na její případnou náhradu.",
+          "Pouze venkovní cestu."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Únikový pruh 550 mm; CHÚC A/B/C; skutečná průchodnost a nouzové osvětlení. Právní opora: § 10 odst. 1 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "§ 10 odst. 1 rozlišuje chráněnou cestu a její částečně chráněnou náhradu. Pro některé stavby platí další pravidla, například § 19 odst. 6."
       },
       {
         "id": "J37",
-        "q": "Podle stupně ochrany, kterou únikové cesty poskytují unikajícím osobám, se ve smyslu ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty rozlišují únikové cesty na…",
+        "q": "Jaké dvě skupiny únikových cest podle stupně ochrany uvádí zkušební klíč k ČSN 73 0802?",
         "a": [
-          "nechráněné a chráněné",
-          "vnitřní a vnější bez ohledu na stupeň ochrany",
-          "osobní a nákladní",
-          "krátké a dlouhé podle délky"
+          "Nechráněné a chráněné.",
+          "Pouze vnitřní a venkovní.",
+          "Pouze přímé a nepřímé.",
+          "Pouze vodorovné a svislé."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Únikový pruh 550 mm; CHÚC A/B/C; skutečná průchodnost a nouzové osvětlení. Právní opora: čl. 9.1.1 ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty."
+        "why": "Otázka se ptá na klíč ke konkrétnímu článku ČSN. Vyhláška v § 10 odst. 1 zároveň používá i pojem částečně chráněná cesta v podmínce pro nouzové osvětlení."
       },
       {
         "id": "J38",
-        "q": "Chráněnou únikovou cestou se ve smyslu ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty rozumí…",
+        "q": "Jaký prostor popisuje klíč ČKAIT jako chráněnou únikovou cestu?",
         "a": [
-          "trvale volný komunikační prostor, vedoucí k východu na volné prostranství, chráněný proti účinkům požáru",
-          "každá chodba s dveřmi bez požární ochrany",
-          "pouze prostor před vstupem do objektu",
-          "libovolný schodišťový prostor bez ochrany proti účinkům požáru"
+          "Trvale volnou komunikaci k východu na volné prostranství chráněnou proti účinkům požáru.",
+          "Libovolnou vnitřní chodbu bez ohledu na ochranu.",
+          "Výtahovou kabinu bez ohledu na účel.",
+          "Prostor pro dočasné skladování na chodbě."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Únikový pruh 550 mm; CHÚC A/B/C; skutečná průchodnost a nouzové osvětlení. Právní opora: čl. 3.24 ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty."
+        "why": "Klíč spojuje trvalou průchodnost, vedení k východu a ochranu proti účinkům požáru. Přesný normový článek nebyl přímo ověřen."
       },
       {
         "id": "J39",
-        "q": "Chráněné únikové cesty se podle ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty typově člení na…",
+        "q": "Jaké typy chráněných únikových cest uvádí zkušební klíč ČKAIT?",
         "a": [
-          "chráněné únikové cesty typu A, B a C",
-          "typy 1, 2 a 3",
-          "typy A, B, C a D",
-          "typy X a Y"
+          "Typy A, B a C.",
+          "Typy A a D.",
+          "Typy B, C a D.",
+          "Pouze typ C."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Únikový pruh 550 mm; CHÚC A/B/C; skutečná průchodnost a nouzové osvětlení. Právní opora: čl. 9.4.1 ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty."
+        "why": "Označení A, B a C slouží zde jako studijní pomůcka z klíče ČKAIT. Konkrétní podmínky pro návrh jednotlivých typů jsou v ČSN."
       },
       {
         "id": "J6",
-        "q": "Jako shromažďovací prostor se ve smyslu ČSN 73 0831 - Požární bezpečnost staveb – shromažďovací prostory posuzuje každý prostor,…",
+        "q": "Podle čeho se ve zkušebním podkladu posuzuje, zda je prostor pro větší počet osob shromažďovacím prostorem?",
         "a": [
-          "určený pro shromáždění většího počtu osob, ve kterém počet a hustota osob převyšují mezní normové hodnoty",
-          "určený pro každé shromáždění nejméně dvou osob bez ohledu na hustotu",
-          "výhradně prostor bez stálého pobytu osob",
-          "určený k uskladnění materiálů bez shromažďování osob"
+          "Podle počtu a hustoty osob ve vztahu k mezním normovým hodnotám.",
+          "Pouze podle názvu prostoru.",
+          "Výhradně podle výšky stropu.",
+          "Pouze podle toho, zda je vstup zpoplatněn."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Shromažďovací prostor: počet i hustota; VP2/VP3 evakuační výtah s uvedenou výjimkou. Právní opora: čl. 3.1 ČSN 73 0831 Požární bezpečnost staveb – shromažďovací prostory."
+        "why": "Klíč uvádí společně počet a hustotu osob. Konkrétní hranice zde neodvozujeme."
       },
       {
         "id": "J17",
-        "q": "Požární úseky stavby s vnitřním shromažďovacím prostorem a navazující únikové cesty musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, vybaveny…",
+        "q": "Kde se podle § 19 odst. 6 zřizuje nouzové osvětlení ve stavbě s vnitřním shromažďovacím prostorem?",
         "a": [
-          "nouzovým osvětlením",
-          "pouze běžným osvětlením bez nouzové funkce",
-          "výhradně venkovním osvětlením fasády",
-          "pouze zásuvkami pro přenosná svítidla"
+          "V požárních úsecích stavby a na navazujících únikových cestách.",
+          "Pouze u vstupu do sálu.",
+          "Jen v části s jevištěm.",
+          "Pouze na venkovním parkovišti."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Shromažďovací prostor: počet i hustota; VP2/VP3 evakuační výtah s uvedenou výjimkou. Právní opora: § 19 odst. 6 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "Osvětlení se podle tohoto ustanovení týká požárních úseků i navazujících únikových cest."
       },
       {
         "id": "J18",
-        "q": "Na povrchovou stavební úpravu stěny, stropu a podhledu vnitřního shromažďovacího prostoru musí být podle vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, použity stavební výrobky třídy reakce na oheň…",
+        "q": "Jaká je nejnižší třída reakce na oheň pro výrobky na povrchové úpravy stěny, stropu a podhledu vnitřního shromažďovacího prostoru?",
         "a": [
-          "nejméně B-s1-d0, které splňují požadavek na šíření plamene podle české technické normy uvedené v příloze č. 1 části 11 bodu 2",
-          "nejméně C-s1-d0",
-          "nejméně D-s2-d2",
-          "nejméně E"
+          "B-s1-d0.",
+          "B-s2-d0.",
+          "C-s1-d0.",
+          "D-s1-d0."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Shromažďovací prostor: počet i hustota; VP2/VP3 evakuační výtah s uvedenou výjimkou. Právní opora: § 19 odst. 2 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "Třída sama nestačí: výrobek musí splnit také požadavek na šíření plamene podle normy, na kterou vyhláška odkazuje."
       },
       {
         "id": "J22",
-        "q": "Ve stavbě mateřské školy, základní školy, základní nebo střední školy určené pro žáky nebo děti se zdravotním postižením a ve stavbě, ve které jsou prostory určené pro poskytování služby péče o dítě v dětské skupině, nesmí být na únikové cestě v souladu s vyhláškou č. 23/2008 Sb., o technických podmínkách požární ochrany staveb, použity:",
+        "q": "Jaké dveře vyhláška výslovně zakazuje na únikové cestě například ve stavbě mateřské školy?",
         "a": [
-          "kývavé nebo turniketové dveře",
-          "všechny běžné otočné dveře bez výjimky",
-          "veškeré dveře otevírané ve směru úniku",
-          "všechny dveře vybavené panikovým kováním"
+          "Kývavé nebo turniketové.",
+          "Všechny prosklené.",
+          "Všechny dvoukřídlé.",
+          "Všechny s panikovým kováním."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Shromažďovací prostor: počet i hustota; VP2/VP3 evakuační výtah s uvedenou výjimkou. Právní opora: § 23 odst. 4 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "Stejné ustanovení zahrnuje základní školy, základní nebo střední školy určené pro žáky či děti se zdravotním postižením a stavby s prostory dětských skupin."
       },
       {
         "id": "J34",
-        "q": "Ve stavbě s vnitřním shromažďovacím prostorem druhu VP2 a VP3 podle české technické normy ČSN 73 0831 - Požární bezpečnost staveb – shromažďovací prostory musí být…",
+        "q": "Kdy se podle § 19 odst. 9 nemusí zřídit evakuační výtah pro vnitřní shromažďovací prostor druhu VP2 nebo VP3?",
         "a": [
-          "zřízen evakuační výtah, kromě případů, kde je z podlaží shromažďovacího prostoru umožněn únik na volné prostranství po rovině nebo rampě",
-          "výhradně běžný nákladní výtah bez evakuační funkce",
-          "vždy pouze eskalátor",
-          "žádný evakuační výtah bez ohledu na způsob úniku"
+          "Pokud lze z jeho podlaží uniknout na volné prostranství po rovině nebo rampě.",
+          "Pokud z podlaží vede pouze schodiště.",
+          "Pokud je u vstupu běžný osobní výtah.",
+          "Pokud je sál vybaven nouzovým osvětlením."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Shromažďovací prostor: počet i hustota; VP2/VP3 evakuační výtah s uvedenou výjimkou. Právní opora: § 19 odst. 9 vyhlášky č. 23/2008 Sb., o technických podmínkách požární ochrany staveb."
+        "why": "Výjimka se týká způsobu úniku z podlaží na volné prostranství. Jak se prostor zařadí do skupiny VP2 nebo VP3, řeší odkazovaná ČSN."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "J3",
