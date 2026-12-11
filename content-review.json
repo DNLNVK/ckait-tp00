@@ -8016,16 +8016,67 @@
       "contentSha256": "3560c01f7d33ea64f0cca7ef8d7ed7c069b9b72afae8d0d5a7f74061dd4c4707"
     },
     "I27": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "NV č. 591/2006 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 38, I27; Příloha č. 3, část XIV, bod 3 písm. c)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s otázkou ČKAIT. Právní pramen: https://e-sbirka.gov.cz/sb/2006/591"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "NV č. 591/2006 Sb.",
+        "locator": "Příloha č. 3, část XIV, bod 3 písm. c)",
+        "source": "https://www.zakonyprolidi.cz/cs/2006-591",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Větrání musí běžet i po celou dobu lepení. Tato konkrétní lhůta platí pro prevenci výbušné atmosféry při použití lepidla uvolňujícího hořlavé páry."
+      },
+      "contentSha256": "5d8f11fdec0a082d9d086c9f011b9364827b973e9aa6dc371025755a32266fd4"
     },
     "I28": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "NV č. 361/2007 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 38, I28; § 8 odst. 5",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s otázkou ČKAIT. Právní pramen: https://e-sbirka.gov.cz/sb/2007/361"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "NV č. 361/2007 Sb.",
+        "locator": "§ 8 odst. 5",
+        "source": "https://www.zakonyprolidi.cz/cs/2007-361",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Uvnitř se stejná hranice vztahuje na operativní nebo výslednou teplotu udržovanou jako technologický požadavek."
+      },
+      "contentSha256": "37940e61ab448b22f31cd57c3eb3ae94595742d03590efe9c77e01a01c535908"
     },
     "I29": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "NV č. 361/2007 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 38, I29; § 12 odst. 1 a 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s otázkou ČKAIT. Právní pramen: https://e-sbirka.gov.cz/sb/2007/361"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "NV č. 361/2007 Sb.",
+        "locator": "§ 12 odst. 1 a 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2007-361",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ustanovení řeší mimořádnou událost, kdy nepostačují dostupná technická opatření. Vedle přípustného expozičního limitu uvádí pro látku nebo směs také kritérium jedné třetiny nejvyšší přípustné koncentrace. Na prach § 12 používá přípustný expoziční limit."
+      },
+      "contentSha256": "0e2542d50def585ea06daf78a6ff69bd89b22f794cba9b756293dfa93d9e35a9"
     },
     "I30": {
       "pass1": {
@@ -8070,44 +8121,214 @@
       "contentSha256": "1097942dc467c7c9360533517904994a6084d0f77c667fdf8b748dc15144b1b3"
     },
     "I32": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 250/2021 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 38, I32; § 4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s otázkou ČKAIT. Právní pramen: https://e-sbirka.gov.cz/sb/2021/250"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 250/2021 Sb.",
+        "locator": "§ 4",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-250",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Pověřená organizace TIČR má vlastní úkoly podle § 5 a 6; není součástí výčtu podle § 4."
+      },
+      "contentSha256": "f32a51f70658835caa1cb6c153fde1bdf129cf117eadbea04c33e444e2f371fc"
     },
     "I33": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 250/2021 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 38, I33; § 24 odst. 3 a § 5–6",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s otázkou ČKAIT. Právní pramen: https://e-sbirka.gov.cz/sb/2021/250"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 250/2021 Sb.",
+        "locator": "§ 24 odst. 3 a § 5–6",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-250",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "TIČR je pověřenou organizací podle § 24 odst. 3; její úkoly stanoví zejména § 6."
+      },
+      "contentSha256": "ddf6cb666ba8b0a6dccc712752489a5e532a7ed7bbb60d763c936a85c22a3564"
     },
     "I34": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 250/2021 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 38, I34; § 2 písm. a) a § 23 písm. a)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s otázkou ČKAIT. Právní pramen: https://e-sbirka.gov.cz/sb/2021/250"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 250/2021 Sb.",
+        "locator": "§ 2 písm. a) a § 23 písm. a)",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-250",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Základní definice zahrnuje závažné riziko pro osoby. Konkrétní rozsah a zařazení stanoví prováděcí nařízení."
+      },
+      "contentSha256": "5919e3845b0507a1d720e52bc6d2ccdebc8baa545c7e315f52b551f3077c9e03"
     },
     "I35": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 250/2021 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 38, I35; § 2 písm. b) a c), § 11",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s otázkou ČKAIT. Právní pramen: https://e-sbirka.gov.cz/sb/2021/250"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 250/2021 Sb.",
+        "locator": "§ 2 písm. b) a c), § 11",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-250",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Revize pracuje s prohlídkou, zkouškou nebo měřením, případně posuzuje dokumentaci a odbornou způsobilost obsluhy. Revizní technik pro příslušnou činnost potřebuje osvědčení."
+      },
+      "contentSha256": "1ee021e9cf5bba72b4e71475cb6b1232efd491762ec0c50cc252bf8750bafad3"
     },
     "I36": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 250/2021 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 38–39, I36; § 22",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s otázkou ČKAIT. Právní pramen: https://e-sbirka.gov.cz/sb/2021/250"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 250/2021 Sb.",
+        "locator": "§ 22",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-250",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Provozovatel ohlašuje bez zbytečného odkladu inspektorátu práce podle místa havárie. § 22 řeší kvalifikovanou mimořádnou událost související s provozem VTZ nebo způsobenou VTZ."
+      },
+      "contentSha256": "50940d9e64f78746b93350737b2c82de99fae57c97b6f3b86c21d6dde26e9664"
     },
     "I37": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "NV č. 194/2022 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 39, I37; § 7 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s otázkou ČKAIT. Právní pramen: https://e-sbirka.gov.cz/sb/2022/194"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "NV č. 194/2022 Sb.",
+        "locator": "§ 7 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2022-194",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Oprávnění vyplývá z odborné způsobilosti v příslušném rozsahu. Zákonný požadavek autorizace se u projektů, které jí podléhají, posuzuje samostatně."
+      },
+      "contentSha256": "70d6b2c6301c4819be18df204f9df855fcd7c257f5767ad5717ebae7ae0c175a"
     },
     "I38": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "NV č. 190/2022 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 39, I38; § 3 odst. 1 a 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s otázkou ČKAIT. Právní pramen: https://e-sbirka.gov.cz/sb/2022/190"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "NV č. 190/2022 Sb.",
+        "locator": "§ 3 odst. 1 a 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2022-190",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Posuzuje se zvýšená míra ohrožení. Odstavec 1 zahrnuje i vymezené elektrické instalace a energetická zařízení, odstavec 2 stanoví výjimky."
+      },
+      "contentSha256": "040c70ee493d546f71f5d5c4d4b73776e0fe7c545d4ee608b9fe5659558fca2a"
     },
     "I39": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "NV č. 191/2022 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 39, I39; § 15 odst. 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s otázkou ČKAIT. Právní pramen: https://e-sbirka.gov.cz/sb/2022/191"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "NV č. 191/2022 Sb.",
+        "locator": "§ 15 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2022-191",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Provozovatel odpovídá za seznámení s požadavky vztahujícími se k příslušnému zařízení."
+      },
+      "contentSha256": "9a6258b0e66377c32353c2e9c73e69d7d7650e1e4e5605b9efef02d7496d3a59"
     },
     "I40": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "NV č. 192/2022 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 39, I40; § 4 odst. 1 a 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s otázkou ČKAIT. Právní pramen: https://e-sbirka.gov.cz/sb/2022/192"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "NV č. 192/2022 Sb.",
+        "locator": "§ 4 odst. 1 a 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2022-192",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Podle druhu zařízení rozhoduje například druh a teplota tekutiny. § 4 odst. 2 stanoví výjimky."
+      },
+      "contentSha256": "414ab79b4532ef9a56561cc0aa62c2ef22771eb881c70416fd2d93acb7a0d4ff"
     },
     "I41": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "NV č. 193/2022 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 39, I41; § 4 odst. 1 písm. a) a odst. 2 písm. a)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s otázkou ČKAIT. Rozpor v hranici nosnosti je označen. Právní pramen: https://e-sbirka.gov.cz/sb/2022/193"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "NV č. 193/2022 Sb.",
+        "locator": "§ 4 odst. 1 písm. a) a odst. 2 písm. a)",
+        "source": "https://www.zakonyprolidi.cz/cs/2022-193",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Předpis říká „přesahující“. Motorický jeřáb s nosností přesně 3 200 kg spadá při splnění ostatních podmínek do II. třídy. Výčet I. třídy zahrnuje také stavební výtahy pro osoby a náklad a vymezené regálové zakladače."
+      },
+      "contentSha256": "fbd950f9dd07540f7844b279caa8ca030d9fd6780b63686f23e4b95507f306ff"
     },
     "J1": {
       "pass1": null,
@@ -9610,6 +9831,27 @@
         "findings": "Ověřeny všechny možnosti, kartička, příklad a minitest. Portál SÚIP se používá pro ohlášení těmto úřadům podle § 5 odst. 1. Ohlášení a zaslání záznamu jsou samostatné úkony."
       },
       "contentSha256": "99f78f8e65a87e2b56ec51e1bb7615ba0f114e3e645e6a7eeaffc0cd001de99d"
+    },
+    "I42": {
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 258/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 39, I42; § 41 odst. 1, 3 a 5",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno s otázkou ČKAIT. Právní pramen: https://e-sbirka.gov.cz/sb/2000/258"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 258/2000 Sb.",
+        "locator": "§ 41 odst. 1, 3 a 5",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-258",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Hlášení se podává znovu při změně ohlášených údajů nebo při změně pracovních podmínek, která pravděpodobně zvýší expozici. K hlášení se přikládá osvědčení o školení. Zákon upravuje také projednání opatření a rozhodnutí o povolení práce."
+      },
+      "contentSha256": "bfa69b9a87cde4259c570c6a12b484f874db7622c8ae59760b6c6973616307dc"
     }
   },
   "chapters": {
@@ -10219,8 +10461,25 @@
       "contentSha256": "522f05f6949a20c7df133ca5666b6d1656ac3bd500028a602a4bdaed1e1a15a3"
     },
     "I3": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Ochrana zdraví při práci a vyhrazená technická zařízení",
+        "locator": "NV č. 591/2006 Sb., 361/2007 Sb., 190–194/2022 Sb.; zákony č. 250/2021 Sb. a 258/2000 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Zkontrolováno 14 otázek a tři bloky; doplněna I42 a označen rozpor u I41."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Ochrana zdraví při práci a vyhrazená technická zařízení",
+        "locator": "NV č. 591/2006 Sb., 361/2007 Sb., 190–194/2022 Sb.; zákony č. 250/2021 Sb. a 258/2000 Sb.",
+        "source": "https://e-sbirka.gov.cz/sb/2021/250",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Ověřeny podmínky, přesné hranice, výjimky, možnosti a vysvětlení podle citací ve výkladu."
+      },
+      "contentSha256": "8b5249891057e3b8374b9629a53408eb7dce2356d9de7e248885915b9e572dce"
     },
     "J1": {
       "pass1": null,

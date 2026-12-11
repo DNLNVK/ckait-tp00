@@ -9837,34 +9837,38 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 24,
     "topic": "I",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákoník práce 262/2006 Sb.; zákon 309/2006 Sb.; NV 591/2006 Sb., 362/2005 Sb., 361/2007 Sb.; zákon 250/2021 Sb. a NV 190–194/2022 Sb. Výklad není návodem k provádění rizikových prací. Číselné hodnoty platí v kontextu uvedeného předpisu; bezpečnost konkrétní práce posuzuj samostatně.",
+    "source": "ČKAIT, vydání V1 ze 4. 12. 2026, str. 38–39; znění právních předpisů ověřeno k 11. 12. 2026.",
     "blocks": [
       {
-        "title": "Větrání, chlad a chemická expozice",
+        "title": "Větrání, chlad, chemická expozice a azbest",
         "intro": "Ochrana zdraví zahrnuje i působení látek, teploty a prostředí. Číselné požadavky mají vždy konkrétní kontext.",
         "paragraphs": [
-          "Podklad uvádí při lepení vymezených plastových, pryžových, korkových a obdobných krytin intenzivní nepřerušované větrání během lepení a nejméně 24 hodin po něm kvůli nebezpečí výbušné atmosféry. Další podmínky závisí na použitých látkách a pracovním prostředí.",
-          "Ochranný nápoj proti chladu se poskytuje v uvedených podmínkách při korigované nebo rozhodné teplotě nižší než 4 °C. Nejde o obecnou hranici bezpečnosti práce v chladu.",
-          "V případě mimořádné expozice chemické látce, kdy dostupná technická opatření nepostačují, uvádí podklad jako přijatelnou míru snížení 1/3 nejvyšší přípustné koncentrace pro chemickou látku nebo směs. To není univerzální limit pro všechny látky ani návod k zásahu."
+          "Při lepení vymezených krytin lepidly uvolňujícími hořlavé páry se vymezené pracoviště intenzivně a nepřetržitě větrá během lepení a nejméně 24 hodin po něm. V uzavřeném prostoru se navíc řeší účinné větrání kvůli chemickým látkám v ovzduší.",
+          "Ochranný nápoj proti chladu se poskytuje pod 4 °C. Venku je rozhodná korigovaná teplota vzduchu. Uvnitř jde o operativní nebo výslednou teplotu udržovanou jako technologický požadavek.",
+          "Ustanovení řeší mimořádnou událost, kdy nepostačují dostupná technická opatření. Vedle přípustného expozičního limitu uvádí pro látku nebo směs také kritérium jedné třetiny nejvyšší přípustné koncentrace. Na prach § 12 používá přípustný expoziční limit.",
+          "Pokud se u práce s expozicí azbestu neuplatní výjimka pro ojedinělou a krátkodobou expozici, hlášení se podává příslušnému orgánu ochrany veřejného zdraví nejméně 30 dnů před zahájením. Hlášení se podává znovu při změně ohlášených údajů nebo při změně pracovních podmínek, která pravděpodobně zvýší expozici. K hlášení se přikládá osvědčení o školení. Zákon upravuje také projednání opatření a rozhodnutí o povolení práce."
         ],
-        "example": "Při aplikaci krytiny se zohlední bezpečnostní list, větrání a riziko výbušné atmosféry. Samotné ukončení lepení neznamená ukončení opatření.",
-        "key": "24 h větrání v uvedeném režimu; pod 4 °C ochranný nápoj; 1/3 NPK v konkrétní mimořádné situaci.",
+        "example": "Při přípravě rekonstrukce, kde může dojít k expozici azbestu, se s předstihem ověří ohlašovací povinnost a zda je potřeba rozhodnutí o povolení práce.",
+        "key": "24 hodin při lepení s hořlavými parami; ochranný nápoj pod 4 °C v popsaném režimu; hlášení prací s azbestem nejméně 30 dnů předem, neuplatní-li se výjimka.",
         "ids": [
           "I27",
           "I28",
-          "I29"
+          "I29",
+          "I42"
         ],
         "check": {
-          "q": "Končí požadavek na větrání uvedený v I27 okamžikem ukončení lepení?",
+          "q": "Jak dlouho po ukončení lepení s lepidlem uvolňujícím hořlavé páry se ještě nepřetržitě větrá?",
           "a": [
             "Ne, trvá ještě nejméně 24 hodin.",
             "Ano.",
             "Ano, pokud je podlaha suchá."
           ],
           "correct": 0,
-          "why": "Podklad stanoví také dobu po ukončení prací."
+          "why": "Větrání musí běžet i po celou dobu lepení. Tato konkrétní lhůta platí pro prevenci výbušné atmosféry při použití lepidla uvolňujícího hořlavé páry."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "NV č. 591/2006 Sb., příloha č. 3, část XIV, bod 2 a bod 3 písm. c); NV č. 361/2007 Sb., § 8 odst. 5 a § 12; zákon č. 258/2000 Sb., § 41 odst. 1, 3 a 5."
+        ]
       },
       {
         "title": "Správa, revize a havárie VTZ",
@@ -9872,7 +9876,7 @@ const lectureData = [
         "paragraphs": [
           "Zákon 250/2021 Sb. rozlišuje tlaková, zdvihací, elektrická a plynová VTZ. Státní správu vykonává MPSV, SÚIP a oblastní inspektoráty práce; pověřenou organizací je Technická inspekce ČR (TIČR). Nezaměňuj kontrolní orgán a odbornou pověřenou organizaci.",
           "Revize je odborné posouzení technické a provozní bezpečnosti prohlídkou, zkouškou nebo měřením, případně posouzením dokumentace a obsluhy; provádí ji revizní technik. Nejde pouze o vizuální kontrolu nebo evidenci zařízení.",
-          "Provozovatel má bez zbytečného odkladu ohlásit oblastnímu inspektorátu havárii související s VTZ, při níž majetková škoda zjevně přesahuje 5 mil. Kč. Další povinnosti při ohrožení osob či pracovních úrazech se posuzují odděleně."
+          "Je-li havárie v souvislosti s provozem VTZ nebo ji VTZ způsobilo, hlásí ji provozovatel podle § 22 bez zbytečného odkladu inspektorátu práce podle místa havárie, pokud škoda na majetku zjevně přesahuje 5 mil. Kč. Povinnosti při pracovních úrazech se posuzují odděleně."
         ],
         "example": "Při přejímce zařízení se ověří jeho právní zařazení a požadované doklady o bezpečnosti. Pouhé potvrzení dodavatele o montáži nemusí nahradit požadovanou revizi.",
         "key": "VTZ: tlaková, zdvihací, elektrická, plynová; revize odborně ověřuje bezpečnost.",
@@ -9893,18 +9897,20 @@ const lectureData = [
           "correct": 0,
           "why": "TIČR plní úkoly pověřené organizace."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 250/2021 Sb., § 2 písm. a) až c), § 4 až 6, § 11, § 22 a § 24 odst. 3."
+        ]
       },
       {
         "title": "Druhy VTZ a hranice klasifikace",
         "intro": "Klasifikace závisí na druhu zařízení, jeho parametrech a zákonných výjimkách.",
         "paragraphs": [
-          "Vedoucí elektrotechnik může v zákonném rozsahu projektovat vyhrazená elektrická zařízení, která nejsou předmětem autorizace podle autorizačního zákona. Elektrická VTZ zahrnují vymezené instalace, zařízení pro výrobu, rozvod a odběr elektřiny a ochranu před atmosférickou či statickou elektřinou. Odpovědnou osobu pro provoz plynového VTZ určuje provozovatel a zajišťuje seznámení s předpisy.",
-          "U tlakových zařízení je v podkladu významná hranice nejvyššího pracovního tlaku nad 0,5 bar, ale záleží také na látce, teplotě a dalších parametrech. Není správné klasifikovat všechna zařízení jen podle tlaku.",
-          "Mezi zdvihací zařízení I. třídy patří podle podkladu motorické jeřáby a zdvihadla od 3 200 kg, ruční od 5 000 kg, stavební výtahy pro osoby a náklad a vymezené regálové zakladače. Seznam a výjimky se ověřují v NV 193/2022 Sb."
+          "Vedoucí elektrotechnik může projektovat vyhrazená elektrická zařízení v rozsahu, který nepodléhá autorizaci. Mezi vyhrazená elektrická zařízení se mohou řadit elektrické instalace staveb a zařízení k ochraně před účinky atmosférické nebo statické elektřiny; nařízení uvádí výjimky.",
+          "Za seznámení osoby odpovědné za provoz vyhrazeného plynového zařízení s příslušnými předpisy odpovídá jeho provozovatel. U kotlů a tlakových nádob samotný pracovní tlak přes 0,5 bar nestačí; záleží také na dalších podmínkách a výjimkách.",
+          "Do I. třídy patří vymezené jeřáby a zdvihadla s motorickým pohonem s nosností nad 3 200 kg nebo s ručním pohonem s nosností nad 5 000 kg. Patří sem i stavební výtahy pro osoby a náklad a vymezené regálové zakladače. Klíč ČKAIT u nosností říká „od“, platné nařízení však používá „přesahující“."
         ],
-        "example": "Při pořizování stavebního výtahu pro osoby a náklad se neposuzuje pouze jeho nosnost. Samotný druh zařízení je relevantní pro klasifikaci a následné požadavky na provoz.",
-        "key": "Elektrická, plynová, tlaková a zdvihací zařízení mají vlastní prováděcí předpisy; 3 200/5 000 kg je hranice pro uvedená zdvihadla I. třídy.",
+        "example": "Motorický jeřáb s nosností přesně 3 200 kg splňující ostatní podmínky spadá podle nařízení do II. třídy. U stavebního výtahu pro osoby a náklad je pro I. třídu rozhodný druh zařízení.",
+        "key": "I. třída jeřábů a zdvihadel: přes 3 200 kg u motorického a přes 5 000 kg u ručního pohonu.",
         "ids": [
           "I37",
           "I38",
@@ -9922,180 +9928,196 @@ const lectureData = [
           "correct": 0,
           "why": "Klasifikace vyžaduje splnění definice v příslušném předpisu."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "NV č. 194/2022 Sb., § 7 odst. 1; NV č. 190/2022 Sb., § 3; NV č. 191/2022 Sb., § 15 odst. 2; NV č. 192/2022 Sb., § 4; NV č. 193/2022 Sb., § 3 a § 4 odst. 1 a 2."
+        ]
       }
     ],
     "exam": [
       {
         "id": "I27",
-        "q": "Při lepení krytin z plastových, pryžových, korkových a obdobných materiálů je třeba zajistit intenzivní nepřerušované větrání vymezeného pracoviště k předcházení vzniku výbušné atmosféry, a to po celou dobu lepení a po jeho ukončení nejméně…",
+        "q": "Jak dlouho po lepení vymezených krytin lepidlem uvolňujícím hořlavé páry musí pokračovat intenzivní nepřerušované větrání?",
         "a": [
-          "24 hodin",
-          "6 hodin",
-          "12 hodin",
-          "48 hodin"
+          "Nejméně 24 hodin.",
+          "Nejméně 6 hodin.",
+          "Nejméně 12 hodin.",
+          "Pouze do odchodu pracovníků."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: 24 h větrání v uvedeném režimu; pod 4 °C ochranný nápoj; 1/3 NPK v konkrétní mimořádné situaci. Právní opora: příloha č. 3 nařízení vlády č. 591/2006 Sb.."
+        "why": "Větrání musí běžet i po celou dobu lepení. Tato konkrétní lhůta platí pro prevenci výbušné atmosféry při použití lepidla uvolňujícího hořlavé páry."
       },
       {
         "id": "I28",
-        "q": "Ochranný nápoj chránící před zátěží chladem se poskytuje při práci na nevenkovním pracovišti, na němž musí být udržována operativní nebo výsledná teplota jako technologický požadavek, nebo na venkovním pracovišti, na němž je korigovaná teplota vzduchu, pokud je tato teplota nižší než…",
+        "q": "Pod jakou korigovanou teplotou venkovního vzduchu se při práci poskytuje ochranný nápoj proti chladu?",
         "a": [
-          "4 °C",
-          "0 °C",
-          "8 °C",
-          "12 °C"
+          "Pod 4 °C.",
+          "Pod 0 °C.",
+          "Pod 8 °C.",
+          "Pod 12 °C."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: 24 h větrání v uvedeném režimu; pod 4 °C ochranný nápoj; 1/3 NPK v konkrétní mimořádné situaci. Právní opora: § 8 nařízení vlády č. 361/2007 Sb.."
+        "why": "Uvnitř se stejná hranice vztahuje na operativní nebo výslednou teplotu udržovanou jako technologický požadavek."
       },
       {
         "id": "I29",
-        "q": "Přijatelnou mírou snížení expozice chemické látce nebo prachu, pokud v případě mimořádné události nepostačují dostupná technická opatření k omezení nadměrné expozice zaměstnance chemické látce nebo prachu na přijatelnou míru, jde-li o chemickou látku nebo směs, se rozumí…",
+        "q": "Jaká část nejvyšší přípustné koncentrace je v § 12 uvedena jako kritérium přijatelné expozice chemické látce nebo směsi při mimořádné události?",
         "a": [
-          "1/3 její nejvyšší přípustné koncentrace",
-          "1/2 její nejvyšší přípustné koncentrace",
-          "celé její nejvyšší přípustné koncentrace",
-          "dvojnásobek její nejvyšší přípustné koncentrace"
+          "Jedna třetina.",
+          "Jedna polovina.",
+          "Dvě třetiny.",
+          "Dvojnásobek."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: 24 h větrání v uvedeném režimu; pod 4 °C ochranný nápoj; 1/3 NPK v konkrétní mimořádné situaci. Právní opora: § 12 nařízení vlády č. 361/2007 Sb.."
+        "why": "Ustanovení řeší mimořádnou událost, kdy nepostačují dostupná technická opatření. Vedle přípustného expozičního limitu uvádí pro látku nebo směs také kritérium jedné třetiny nejvyšší přípustné koncentrace. Na prach § 12 používá přípustný expoziční limit."
+      },
+      {
+        "id": "I42",
+        "q": "Jak dlouho před zahájením práce s expozicí azbestu je nutné podat hlášení příslušnému orgánu ochrany veřejného zdraví, pokud se neuplatní zákonná výjimka?",
+        "a": [
+          "Nejméně 30 dnů před zahájením.",
+          "Nejméně 15 dnů před zahájením.",
+          "Stačí v den zahájení.",
+          "Až do 30 dnů po zahájení."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Hlášení se podává znovu při změně ohlášených údajů nebo při změně pracovních podmínek, která pravděpodobně zvýší expozici. K hlášení se přikládá osvědčení o školení. Zákon upravuje také projednání opatření a rozhodnutí o povolení práce."
       },
       {
         "id": "I32",
-        "q": "Státní správu v oblasti bezpečnosti provozu vyhrazených technických zařízení vykonávají…",
+        "q": "Které orgány vykonávají státní správu bezpečnosti provozu vyhrazených technických zařízení?",
         "a": [
           "Ministerstvo práce a sociálních věcí, Státní úřad inspekce práce a oblastní inspektoráty práce.",
-          "Ministerstvo financí a celní úřady",
-          "Ministerstvo dopravy a katastrální úřady",
-          "výhradně obecní stavební úřady"
+          "Ministerstvo práce a sociálních věcí a ČKAIT.",
+          "Pouze Ministerstvo průmyslu a obchodu.",
+          "Pouze Technická inspekce České republiky."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: VTZ: tlaková, zdvihací, elektrická, plynová; revize odborně ověřuje bezpečnost. Právní opora: § 4 zákona č. 250/2021 Sb.."
+        "why": "Pověřená organizace TIČR má vlastní úkoly podle § 5 a 6; není součástí výčtu podle § 4."
       },
       {
         "id": "I33",
-        "q": "Kdo je pověřenou organizací k plnění úkolů v oblasti bezpečnosti provozu vyhrazených technických zařízení?",
+        "q": "Která organizace plní úkoly pověřené organizace pro bezpečnost provozu vyhrazených technických zařízení?",
         "a": [
-          "Technická inspekce ČR",
-          "Česká obchodní inspekce",
-          "Česká komora autorizovaných inženýrů a techniků",
-          "Český statistický úřad"
+          "Technická inspekce České republiky.",
+          "Česká obchodní inspekce.",
+          "Státní úřad inspekce práce.",
+          "ČKAIT."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: VTZ: tlaková, zdvihací, elektrická, plynová; revize odborně ověřuje bezpečnost. Právní opora: § 24 odst. 3 zákona č. 250/2021 Sb.."
+        "why": "TIČR je pověřenou organizací podle § 24 odst. 3; její úkoly stanoví zejména § 6."
       },
       {
         "id": "I34",
-        "q": "Vyhrazeným technickým zařízením podle zákona č. 250/2021 Sb. se rozumí…",
+        "q": "Které skupiny zařízení zákon vymezuje jako možné druhy vyhrazených technických zařízení?",
         "a": [
-          "tlakové, zdvihací, elektrické nebo plynové zařízení, které při provozu svým charakterem nebo akumulovanou energií, v důsledku nesprávného použití, výskytem provozních rizik vyvolávajících nebezpečné situace nebo nedodržením podmínek bezpečného provozu představuje závažné riziko ohrožení života, zdraví a bezpečnosti fyzických osob.",
-          "jakékoli ruční nářadí bez ohledu na jeho rizika",
-          "pouze zařízení určené k administrativní práci",
-          "každý stavební výrobek bez ohledu na charakter provozu"
+          "Tlaková, zdvihací, elektrická a plynová.",
+          "Pouze tlaková a zdvihací.",
+          "Elektrická, plynová a všechna ruční nářadí.",
+          "Všechna strojní zařízení bez rozdílu."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: VTZ: tlaková, zdvihací, elektrická, plynová; revize odborně ověřuje bezpečnost. Právní opora: § 2, odst. 1 písm. a) zákona č. 250/2021 Sb.."
+        "why": "Základní definice zahrnuje závažné riziko pro osoby. Konkrétní rozsah a zařazení stanoví prováděcí nařízení."
       },
       {
         "id": "I35",
-        "q": "Revizí se podle zákona č. 250/2021 Sb. rozumí…",
+        "q": "Co se ověřuje revizí vyhrazeného technického zařízení a kdo ji provádí?",
         "a": [
-          "posouzení provozní a technické bezpečnosti vyhrazeného technického zařízení uváděného do provozu nebo již provozovaného, při kterém se prohlídkou, zkouškou nebo měřením ověřuje, zda zařízení odpovídá právním a ostatním předpisům k zajištění bezpečnosti a ochrany zdraví při práci, popřípadě posouzení technické dokumentace a odborné způsobilosti obsluhy a provádí ji revizní technik",
-          "pouhé vizuální posouzení vzhledu zařízení jeho vlastníkem",
-          "výhradně stanovení pořizovací ceny zařízení",
-          "pouze evidence výrobního čísla bez ověření bezpečnosti"
+          "Provozní a technická bezpečnost; ověřuje ji revizní technik.",
+          "Pouze tržní hodnota; určuje ji dodavatel.",
+          "Pouze splnění termínu montáže; ověřuje je stavební dozor.",
+          "Pouze výrobní číslo; eviduje je provozovatel."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: VTZ: tlaková, zdvihací, elektrická, plynová; revize odborně ověřuje bezpečnost. Právní opora: § 2, odst. 1 písm. b) a c) zákona č. 250/2021 Sb.."
+        "why": "Revize pracuje s prohlídkou, zkouškou nebo měřením, případně posuzuje dokumentaci a odbornou způsobilost obsluhy. Revizní technik pro příslušnou činnost potřebuje osvědčení."
       },
       {
         "id": "I36",
-        "q": "Provozovatel je povinen bez zbytečného odkladu ohlásit oblastnímu inspektorátu havárii, která vznikla v souvislosti s provozem vyhrazených technických zařízení, nebo kdy jsou příčinou vzniku této události vyhrazená technická zařízení a v jejímž důsledku došlo ke škodě na majetku zjevně přesahující částku…",
+        "q": "Jakou hodnotu musí škoda na majetku zjevně přesáhnout pro ohlášení havárie v režimu § 22 zákona č. 250/2021 Sb.?",
         "a": [
-          "5 000 000 Kč",
-          "500 000 Kč",
-          "1 000 000 Kč",
-          "10 000 000 Kč"
+          "5 000 000 Kč.",
+          "500 000 Kč.",
+          "1 000 000 Kč.",
+          "10 000 000 Kč."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: VTZ: tlaková, zdvihací, elektrická, plynová; revize odborně ověřuje bezpečnost. Právní opora: § 22 zákona č. 250/2021 Sb.."
+        "why": "Provozovatel ohlašuje bez zbytečného odkladu inspektorátu práce podle místa havárie. § 22 řeší kvalifikovanou mimořádnou událost související s provozem VTZ nebo způsobenou VTZ."
       },
       {
         "id": "I37",
-        "q": "Kdo může projektovat vyhrazená elektrická zařízení, která nejsou předmětem autorizace podle autorizačního zákona?",
+        "q": "Která odborně způsobilá osoba může podle § 7 projektovat vyhrazená elektrická zařízení v rozsahu, který nepodléhá autorizaci?",
         "a": [
-          "Vedoucí elektrotechnik",
-          "každý zaměstnanec bez elektrotechnické kvalifikace",
-          "pouze administrativní pracovník",
-          "každý majitel elektrického zařízení bez další způsobilosti"
+          "Vedoucí elektrotechnik.",
+          "Každý elektrotechnik bez další kvalifikace.",
+          "Každá osoba poučená.",
+          "Odpovědná osoba plynového zařízení bez elektrotechnické kvalifikace."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Princip: Elektrická, plynová, tlaková a zdvihací zařízení mají vlastní prováděcí předpisy; 3 200/5 000 kg je hranice pro uvedená zdvihadla I. třídy. Právní opora: § 7 nařízení vlády č. 194/2022 Sb.."
+        "why": "Oprávnění vyplývá z odborné způsobilosti v příslušném rozsahu. Zákonný požadavek autorizace se u projektů, které jí podléhají, posuzuje samostatně."
       },
       {
         "id": "I38",
-        "q": "Za vyhrazená technická elektrická zařízení se považují…",
+        "q": "Který příklad § 3 výslovně řadí mezi možné druhy vyhrazených elektrických zařízení?",
         "a": [
-          "elektrická zařízení pro výrobu, přeměnu, přenos, rozvod, distribuci a odběr elektrické energie a elektrické instalace staveb a technologií, zařízení určená k ochraně před účinky atmosférické a statické elektřiny",
-          "výhradně elektrické spotřebiče bez ohledu na druh a zákonné výjimky",
-          "výhradně zařízení mechanické ochrany bez elektrických částí",
-          "pouze plynové kotle bez jakéhokoli elektrického zařízení"
+          "Zařízení k ochraně před účinky atmosférické nebo statické elektřiny.",
+          "Běžná prodlužovací šňůra.",
+          "Odpojitelný přívod.",
+          "Zdravotnický elektrický přístroj."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Princip: Elektrická, plynová, tlaková a zdvihací zařízení mají vlastní prováděcí předpisy; 3 200/5 000 kg je hranice pro uvedená zdvihadla I. třídy. Právní opora: § 3 odst. 1 nařízení vlády č. 190/2022 Sb.."
+        "why": "Posuzuje se zvýšená míra ohrožení. Odstavec 1 zahrnuje i vymezené elektrické instalace a energetická zařízení, odstavec 2 stanoví výjimky."
       },
       {
         "id": "I39",
-        "q": "Osobu odpovědnou za provoz vyhrazeného technického plynového zařízení určí…",
+        "q": "Kdo určí osobu odpovědnou za provoz vyhrazeného plynového zařízení a odpovídá za její seznámení s předpisy?",
         "a": [
-          "provozovatel tohoto plynového zařízení, který odpovídá za její seznámení s požadavky právních a ostatních předpisů k zajištění bezpečnosti a ochrany zdraví při práci pro příslušné zařízení",
-          "výhradně dodavatel plynu bez ohledu na provozovatele",
-          "výhradně výrobce zařízení",
-          "výhradně vlastník sousedního objektu"
+          "Provozovatel tohoto zařízení.",
+          "Výlučně výrobce zařízení.",
+          "Vždy dodavatel plynu.",
+          "Vždy revizní technik."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Princip: Elektrická, plynová, tlaková a zdvihací zařízení mají vlastní prováděcí předpisy; 3 200/5 000 kg je hranice pro uvedená zdvihadla I. třídy. Právní opora: § 15 nařízení vlády č. 191/2022 Sb.."
+        "why": "Provozovatel odpovídá za seznámení s požadavky vztahujícími se k příslušnému zařízení."
       },
       {
         "id": "I40",
-        "q": "Za vyhrazená technická tlaková zařízení se považují…",
+        "q": "Stačí u kotle nebo tlakové nádoby nejvyšší pracovní tlak přes 0,5 bar k automatickému zařazení mezi vyhrazená zařízení?",
         "a": [
-          "tlakové nádoby a kotle s nejvyšším pracovním tlakem vyšším než 0,5 bar, a to parní a kapalinové kotle, jejichž nejvyšší pracovní tlak přesahuje 0,5 bar a teplota pracovní tekutiny převyšuje při tomto tlaku bod varu pracovní tekutiny, tlakové nádoby, jejichž nejvyšší pracovní tlak přesahuje 0,5 bar a které obsahují plyny, páry nebo žíravé, toxické a výbušné kapaliny skupiny 1 o jakékoliv teplotě nebo jakékoliv kapaliny o teplotě převyšující jejich bod varu při tlaku 0,5 bar; za tlakovou nádobu jsou považovány též vyvíječe páry typu pára/pára a typu horká voda/pára a vyvíječe páry bez nebezpečí přehřátí, nádoby na plyny sloužící k dopravě plynů, jejichž kritická teplota je nižší než + 50 °C nebo u nichž při teplotě + 50 °C je absolutní tlak par vyšší než 3 bar od zdroje na místo spotřeby",
-          "všechny nádoby bez ohledu na pracovní tlak a obsah",
-          "pouze nádoby bez přetlaku",
-          "pouze kotle s nejvyšším pracovním tlakem do 0,5 bar"
+          "Ne. Záleží také na dalších podmínkách a výjimkách podle § 4.",
+          "Ano, tlak je jediné kritérium.",
+          "Ano, u zařízení používaných na staveništi vždy.",
+          "Ne, zákon však vyžaduje jen znát objem."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Princip: Elektrická, plynová, tlaková a zdvihací zařízení mají vlastní prováděcí předpisy; 3 200/5 000 kg je hranice pro uvedená zdvihadla I. třídy. Právní opora: § 4 odst. 1 nařízení vlády č. 192/2022 Sb.."
+        "why": "Podle druhu zařízení rozhoduje například druh a teplota tekutiny. § 4 odst. 2 stanoví výjimky."
       },
       {
         "id": "I41",
-        "q": "Které z uvedených zdvihacích zařízení patří podle podkladu do I. třídy?",
+        "q": "Jaké nosnosti musí jeřáby a zdvihadla přesáhnout, aby podle § 4 odst. 1 písm. a) spadala do I. třídy?",
         "a": [
-          "jeřáby a zdvihadla včetně kladkostrojů s motorickým pohonem o nosnosti od 3 200 kg a jeřáby a zdvihadla včetně kladkostrojů s ručním pohonem o nosnosti od 5 000 kg, včetně trvale instalovaného zařízení pro uchopení a zavěšení břemene, stavební výtahy pro přepravu osob a nákladu, regálové zakladače se svisle pohyblivými stanovišti obsluhy a jejich přesuvny",
-          "Pouze ruční kladkostroje o nosnosti od 500 kg.",
-          "Všechny motorické kladkostroje od 1 000 kg bez ohledu na další podmínky.",
-          "Výhradně ruční jeřáby bez ohledu na nosnost."
+          "Motorická 3 200 kg, ruční 5 000 kg.",
+          "Motorická 5 000 kg, ruční 3 200 kg.",
+          "Obě skupiny 3 200 kg.",
+          "Obě skupiny 1 000 kg."
         ],
         "correct": 0,
         "block": 2,
-        "why": "Princip: Elektrická, plynová, tlaková a zdvihací zařízení mají vlastní prováděcí předpisy; 3 200/5 000 kg je hranice pro uvedená zdvihadla I. třídy. Právní opora: § 4 nařízení vlády č. 193/2022 Sb.."
+        "why": "Předpis říká „přesahující“. Motorický jeřáb s nosností přesně 3 200 kg spadá při splnění ostatních podmínek do II. třídy. Výčet I. třídy zahrnuje také stavební výtahy pro osoby a náklad a vymezené regálové zakladače."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "J1",

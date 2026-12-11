@@ -1554,6 +1554,46 @@ const legalReviewNotes = {
     "exam": "3 m",
     "law": "Nesmí se uvolňovat ani odstraňovat nosné části bednění a stabilita žebříku nesmí záviset na demontovaných částech bednění a podpěr. Platí také požadavky na ochranu proti pádu.",
     "note": "Slovo pouze omezuje přípustné použití žebříku, nikoli výběr bezpečnějšího přístupu."
+  },
+  "I27": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "Příloha č. 3, část XIV, bod 3 písm. c), NV č. 591/2006 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2006/591",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2006-591",
+    "exam": "24 hodin",
+    "law": "Větrání musí běžet i po celou dobu lepení. Tato konkrétní lhůta platí pro prevenci výbušné atmosféry při použití lepidla uvolňujícího hořlavé páry.",
+    "note": "Klíč zachovává 24 hodin. Výuková otázka doplňuje podmínku hořlavých par, která ve zkušebním zadání není výslovná."
+  },
+  "I29": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 12 odst. 1 a 2, NV č. 361/2007 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2007/361",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2007-361",
+    "exam": "1/3 její nejvyšší přípustné koncentrace",
+    "law": "Ustanovení řeší mimořádnou událost, kdy nepostačují dostupná technická opatření. Vedle přípustného expozičního limitu uvádí pro látku nebo směs také kritérium jedné třetiny nejvyšší přípustné koncentrace. Na prach § 12 používá přípustný expoziční limit.",
+    "note": "Jedna třetina nejvyšší přípustné koncentrace je kritérium pro látku nebo směs; u prachu se tato větev nepoužije."
+  },
+  "I41": {
+    "status": "difference",
+    "checked": "2026-12-11",
+    "reference": "§ 4 odst. 1 písm. a) a odst. 2 písm. a), NV č. 193/2022 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2022/193",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2022-193",
+    "exam": "jeřáby a zdvihadla včetně kladkostrojů s motorickým pohonem o nosnosti od 3 200 kg a jeřáby a zdvihadla včetně kladkostrojů s ručním pohonem o nosnosti od 5 000 kg, včetně trvale instalovaného zařízení pro uchopení a zavěšení břemene, stavební výtahy pro přepravu osob a nákladu, regálové zakladače se svisle pohyblivými stanovišti obsluhy a jejich přesuvny",
+    "law": "Předpis říká „přesahující“. Motorický jeřáb s nosností přesně 3 200 kg spadá při splnění ostatních podmínek do II. třídy. Výčet I. třídy zahrnuje také stavební výtahy pro osoby a náklad a vymezené regálové zakladače.",
+    "note": "Trénink vychází z platného znění nařízení. Otázka je kvůli rozporu s klíčem vynechána z bodované simulace zkoušky."
+  },
+  "I42": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 41 odst. 1, 3 a 5, zákon č. 258/2000 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2000/258",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2000-258",
+    "exam": "nejméně 30 dnů před zahájením práce a dále vždy, když dojde ke změně pracovních podmínek, které pravděpodobně budou mít za následek zvýšení expozice azbestového prachu nebo prachu z materiálů, které azbest obsahují; náležitosti hlášení stanoví prováděcí právní předpis",
+    "law": "Hlášení se podává znovu při změně ohlášených údajů nebo při změně pracovních podmínek, která pravděpodobně zvýší expozici. K hlášení se přikládá osvědčení o školení. Zákon upravuje také projednání opatření a rozhodnutí o povolení práce.",
+    "note": "Lhůta souhlasí. Znění zákona obsahuje i změnu ohlášených údajů, doklad o školení, rozhodnutí o povolení a širší okruh osob v odstavci 5."
   }
 };
 const legalEdition='2026-11-25';

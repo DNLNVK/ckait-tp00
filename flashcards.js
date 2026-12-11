@@ -356,50 +356,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "I27": [
-    "Jak dlouho po lepení uvedených podlahových krytin musí pokračovat intenzivní větrání proti vzniku výbušné atmosféry?",
-    null
-  ],
-  "I28": [
-    "Pod jakou teplotou se poskytuje ochranný nápoj proti chladu na uvedených vnitřních nebo venkovních pracovištích?",
-    null
-  ],
-  "I29": [
-    "Na jakou míru se musí při uvedené mimořádné expozici chemické látce či směsi snížit koncentrace?",
-    null
-  ],
-  "I32": [
-    "Které orgány vykonávají státní správu bezpečnosti provozu vyhrazených technických zařízení?",
-    null
-  ],
-  "I34": [
-    "Co je vyhrazené technické zařízení podle zákona č. 250/2021 Sb.?",
-    null
-  ],
-  "I35": [
-    "Co je revize vyhrazeného technického zařízení podle zákona č. 250/2021 Sb.?",
-    null
-  ],
-  "I36": [
-    "Při jaké zjevně překročené výši škody na majetku se podle podkladu bezodkladně hlásí havárie související s vyhrazeným technickým zařízením oblastnímu inspektorátu?",
-    null
-  ],
-  "I38": [
-    "Které druhy elektrických zařízení se považují za vyhrazené?",
-    null
-  ],
-  "I39": [
-    "Kdo určuje osobu odpovědnou za provoz vyhrazeného plynového zařízení a za co přitom odpovídá?",
-    null
-  ],
-  "I40": [
-    "Které druhy tlakových zařízení patří mezi vyhrazená technická zařízení?",
-    null
-  ],
-  "I41": [
-    "Která zdvihací zařízení patří podle studijního podkladu do I. třídy?",
-    null
-  ],
   "J1": [
     "Co je požární bezpečnost staveb podle ČSN 73 0802?",
     null

@@ -4935,31 +4935,40 @@
     "src": "Příloha č. 3, část XII, bod 19 – NV č. 591/2006 Sb."
   },
   "I27": {
+    "q": "Jak dlouho po lepení vymezených krytin lepidlem uvolňujícím hořlavé páry musí pokračovat intenzivní nepřerušované větrání?",
     "options": [
-      "24 hodin",
-      "6 hodin",
-      "12 hodin",
-      "48 hodin"
+      "Nejméně 24 hodin.",
+      "Nejméně 6 hodin.",
+      "Nejméně 12 hodin.",
+      "Pouze do odchodu pracovníků."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "Příloha č. 3, část XIV, bod 3 písm. c) – NV č. 591/2006 Sb."
   },
   "I28": {
+    "q": "Pod jakou korigovanou teplotou venkovního vzduchu se při práci poskytuje ochranný nápoj proti chladu?",
     "options": [
-      "4 °C",
-      "0 °C",
-      "8 °C",
-      "12 °C"
+      "Pod 4 °C.",
+      "Pod 0 °C.",
+      "Pod 8 °C.",
+      "Pod 12 °C."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 8 odst. 5 – NV č. 361/2007 Sb."
   },
   "I29": {
+    "q": "Jaká část nejvyšší přípustné koncentrace je v § 12 uvedena jako kritérium přijatelné expozice chemické látce nebo směsi při mimořádné události?",
     "options": [
-      "1/3 její nejvyšší přípustné koncentrace",
-      "1/2 její nejvyšší přípustné koncentrace",
-      "celé její nejvyšší přípustné koncentrace",
-      "dvojnásobek její nejvyšší přípustné koncentrace"
+      "Jedna třetina.",
+      "Jedna polovina.",
+      "Dvě třetiny.",
+      "Dvojnásobek."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 12 odst. 1 a 2 – NV č. 361/2007 Sb."
   },
   "I30": {
     "q": "Nezajištění bezpečnosti kterých osob může být přestupkem fyzické osoby podle § 17 odst. 1 písm. a)?",
@@ -4986,95 +4995,124 @@
     "src": "§ 17 odst. 1 písm. z) zákona č. 251/2005 Sb.; § 16 písm. b) zákona č. 309/2006 Sb. – Předpis č. 251/2005 Sb."
   },
   "I32": {
+    "q": "Které orgány vykonávají státní správu bezpečnosti provozu vyhrazených technických zařízení?",
     "options": [
       "Ministerstvo práce a sociálních věcí, Státní úřad inspekce práce a oblastní inspektoráty práce.",
-      "Ministerstvo financí a celní úřady",
-      "Ministerstvo dopravy a katastrální úřady",
-      "výhradně obecní stavební úřady"
-    ],
-    "kind": "curated"
-  },
-  "I33": {
-    "options": [
-      "Technická inspekce ČR",
-      "Česká obchodní inspekce",
-      "Česká komora autorizovaných inženýrů a techniků",
-      "Český statistický úřad"
-    ],
-    "kind": "curated"
-  },
-  "I34": {
-    "options": [
-      "tlakové, zdvihací, elektrické nebo plynové zařízení, které při provozu svým charakterem nebo akumulovanou energií, v důsledku nesprávného použití, výskytem provozních rizik vyvolávajících nebezpečné situace nebo nedodržením podmínek bezpečného provozu představuje závažné riziko ohrožení života, zdraví a bezpečnosti fyzických osob.",
-      "jakékoli ruční nářadí bez ohledu na jeho rizika",
-      "pouze zařízení určené k administrativní práci",
-      "každý stavební výrobek bez ohledu na charakter provozu"
-    ],
-    "kind": "curated"
-  },
-  "I35": {
-    "options": [
-      "posouzení provozní a technické bezpečnosti vyhrazeného technického zařízení uváděného do provozu nebo již provozovaného, při kterém se prohlídkou, zkouškou nebo měřením ověřuje, zda zařízení odpovídá právním a ostatním předpisům k zajištění bezpečnosti a ochrany zdraví při práci, popřípadě posouzení technické dokumentace a odborné způsobilosti obsluhy a provádí ji revizní technik",
-      "pouhé vizuální posouzení vzhledu zařízení jeho vlastníkem",
-      "výhradně stanovení pořizovací ceny zařízení",
-      "pouze evidence výrobního čísla bez ověření bezpečnosti"
-    ],
-    "kind": "curated"
-  },
-  "I36": {
-    "options": [
-      "5 000 000 Kč",
-      "500 000 Kč",
-      "1 000 000 Kč",
-      "10 000 000 Kč"
-    ],
-    "kind": "curated"
-  },
-  "I37": {
-    "options": [
-      "Vedoucí elektrotechnik",
-      "každý zaměstnanec bez elektrotechnické kvalifikace",
-      "pouze administrativní pracovník",
-      "každý majitel elektrického zařízení bez další způsobilosti"
-    ],
-    "kind": "curated"
-  },
-  "I38": {
-    "options": [
-      "elektrická zařízení pro výrobu, přeměnu, přenos, rozvod, distribuci a odběr elektrické energie a elektrické instalace staveb a technologií, zařízení určená k ochraně před účinky atmosférické a statické elektřiny",
-      "výhradně elektrické spotřebiče bez ohledu na druh a zákonné výjimky",
-      "výhradně zařízení mechanické ochrany bez elektrických částí",
-      "pouze plynové kotle bez jakéhokoli elektrického zařízení"
-    ],
-    "kind": "curated"
-  },
-  "I39": {
-    "options": [
-      "provozovatel tohoto plynového zařízení, který odpovídá za její seznámení s požadavky právních a ostatních předpisů k zajištění bezpečnosti a ochrany zdraví při práci pro příslušné zařízení",
-      "výhradně dodavatel plynu bez ohledu na provozovatele",
-      "výhradně výrobce zařízení",
-      "výhradně vlastník sousedního objektu"
-    ],
-    "kind": "curated"
-  },
-  "I40": {
-    "options": [
-      "tlakové nádoby a kotle s nejvyšším pracovním tlakem vyšším než 0,5 bar, a to parní a kapalinové kotle, jejichž nejvyšší pracovní tlak přesahuje 0,5 bar a teplota pracovní tekutiny převyšuje při tomto tlaku bod varu pracovní tekutiny, tlakové nádoby, jejichž nejvyšší pracovní tlak přesahuje 0,5 bar a které obsahují plyny, páry nebo žíravé, toxické a výbušné kapaliny skupiny 1 o jakékoliv teplotě nebo jakékoliv kapaliny o teplotě převyšující jejich bod varu při tlaku 0,5 bar; za tlakovou nádobu jsou považovány též vyvíječe páry typu pára/pára a typu horká voda/pára a vyvíječe páry bez nebezpečí přehřátí, nádoby na plyny sloužící k dopravě plynů, jejichž kritická teplota je nižší než + 50 °C nebo u nichž při teplotě + 50 °C je absolutní tlak par vyšší než 3 bar od zdroje na místo spotřeby",
-      "všechny nádoby bez ohledu na pracovní tlak a obsah",
-      "pouze nádoby bez přetlaku",
-      "pouze kotle s nejvyšším pracovním tlakem do 0,5 bar"
-    ],
-    "kind": "curated"
-  },
-  "I41": {
-    "options": [
-      "jeřáby a zdvihadla včetně kladkostrojů s motorickým pohonem o nosnosti od 3 200 kg a jeřáby a zdvihadla včetně kladkostrojů s ručním pohonem o nosnosti od 5 000 kg, včetně trvale instalovaného zařízení pro uchopení a zavěšení břemene, stavební výtahy pro přepravu osob a nákladu, regálové zakladače se svisle pohyblivými stanovišti obsluhy a jejich přesuvny",
-      "Pouze ruční kladkostroje o nosnosti od 500 kg.",
-      "Všechny motorické kladkostroje od 1 000 kg bez ohledu na další podmínky.",
-      "Výhradně ruční jeřáby bez ohledu na nosnost."
+      "Ministerstvo práce a sociálních věcí a ČKAIT.",
+      "Pouze Ministerstvo průmyslu a obchodu.",
+      "Pouze Technická inspekce České republiky."
     ],
     "kind": "curated",
-    "q": "Které z uvedených zdvihacích zařízení patří podle podkladu do I. třídy?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 4 – zákon č. 250/2021 Sb."
+  },
+  "I33": {
+    "q": "Která organizace plní úkoly pověřené organizace pro bezpečnost provozu vyhrazených technických zařízení?",
+    "options": [
+      "Technická inspekce České republiky.",
+      "Česká obchodní inspekce.",
+      "Státní úřad inspekce práce.",
+      "ČKAIT."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 24 odst. 3 a § 5–6 – zákon č. 250/2021 Sb."
+  },
+  "I34": {
+    "q": "Které skupiny zařízení zákon vymezuje jako možné druhy vyhrazených technických zařízení?",
+    "options": [
+      "Tlaková, zdvihací, elektrická a plynová.",
+      "Pouze tlaková a zdvihací.",
+      "Elektrická, plynová a všechna ruční nářadí.",
+      "Všechna strojní zařízení bez rozdílu."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 písm. a) a § 23 písm. a) – zákon č. 250/2021 Sb."
+  },
+  "I35": {
+    "q": "Co se ověřuje revizí vyhrazeného technického zařízení a kdo ji provádí?",
+    "options": [
+      "Provozní a technická bezpečnost; ověřuje ji revizní technik.",
+      "Pouze tržní hodnota; určuje ji dodavatel.",
+      "Pouze splnění termínu montáže; ověřuje je stavební dozor.",
+      "Pouze výrobní číslo; eviduje je provozovatel."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 písm. b) a c), § 11 – zákon č. 250/2021 Sb."
+  },
+  "I36": {
+    "q": "Jakou hodnotu musí škoda na majetku zjevně přesáhnout pro ohlášení havárie v režimu § 22 zákona č. 250/2021 Sb.?",
+    "options": [
+      "5 000 000 Kč.",
+      "500 000 Kč.",
+      "1 000 000 Kč.",
+      "10 000 000 Kč."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 22 – zákon č. 250/2021 Sb."
+  },
+  "I37": {
+    "q": "Která odborně způsobilá osoba může podle § 7 projektovat vyhrazená elektrická zařízení v rozsahu, který nepodléhá autorizaci?",
+    "options": [
+      "Vedoucí elektrotechnik.",
+      "Každý elektrotechnik bez další kvalifikace.",
+      "Každá osoba poučená.",
+      "Odpovědná osoba plynového zařízení bez elektrotechnické kvalifikace."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 7 odst. 1 – NV č. 194/2022 Sb."
+  },
+  "I38": {
+    "q": "Který příklad § 3 výslovně řadí mezi možné druhy vyhrazených elektrických zařízení?",
+    "options": [
+      "Zařízení k ochraně před účinky atmosférické nebo statické elektřiny.",
+      "Běžná prodlužovací šňůra.",
+      "Odpojitelný přívod.",
+      "Zdravotnický elektrický přístroj."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 3 odst. 1 a 2 – NV č. 190/2022 Sb."
+  },
+  "I39": {
+    "q": "Kdo určí osobu odpovědnou za provoz vyhrazeného plynového zařízení a odpovídá za její seznámení s předpisy?",
+    "options": [
+      "Provozovatel tohoto zařízení.",
+      "Výlučně výrobce zařízení.",
+      "Vždy dodavatel plynu.",
+      "Vždy revizní technik."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 15 odst. 2 – NV č. 191/2022 Sb."
+  },
+  "I40": {
+    "q": "Stačí u kotle nebo tlakové nádoby nejvyšší pracovní tlak přes 0,5 bar k automatickému zařazení mezi vyhrazená zařízení?",
+    "options": [
+      "Ne. Záleží také na dalších podmínkách a výjimkách podle § 4.",
+      "Ano, tlak je jediné kritérium.",
+      "Ano, u zařízení používaných na staveništi vždy.",
+      "Ne, zákon však vyžaduje jen znát objem."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 4 odst. 1 a 2 – NV č. 192/2022 Sb."
+  },
+  "I41": {
+    "q": "Jaké nosnosti musí jeřáby a zdvihadla přesáhnout, aby podle § 4 odst. 1 písm. a) spadala do I. třídy?",
+    "options": [
+      "Motorická 3 200 kg, ruční 5 000 kg.",
+      "Motorická 5 000 kg, ruční 3 200 kg.",
+      "Obě skupiny 3 200 kg.",
+      "Obě skupiny 1 000 kg."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 4 odst. 1 písm. a) a odst. 2 písm. a) – NV č. 193/2022 Sb."
   },
   "J1": {
     "options": [
@@ -6611,5 +6649,17 @@
     "kind": "curated",
     "sourceCompared": "2026-11-25",
     "src": "§ 4 a § 5 odst. 1 NV č. 322/2025 Sb. – Předpis č. 322/2025 Sb."
+  },
+  "I42": {
+    "q": "Jak dlouho před zahájením práce s expozicí azbestu je nutné podat hlášení příslušnému orgánu ochrany veřejného zdraví, pokud se neuplatní zákonná výjimka?",
+    "options": [
+      "Nejméně 30 dnů před zahájením.",
+      "Nejméně 15 dnů před zahájením.",
+      "Stačí v den zahájení.",
+      "Až do 30 dnů po zahájení."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 41 odst. 1, 3 a 5 – zákon č. 258/2000 Sb."
   }
 }
