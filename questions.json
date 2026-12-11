@@ -3516,8 +3516,8 @@
   {
     "id": "L21",
     "q": "Stavebním úřadem pro místní komunikace a veřejně přístupné účelové komunikace je",
-    "a": "obecní stavební úřad obce s rozšířenou působností",
-    "src": "§ 34a odst. 2 stavebního zákona",
+    "a": "Územní pracoviště",
+    "src": "§ 34 písm. a) stavebního zákona",
     "topic": "L"
   },
   {
@@ -3531,20 +3531,20 @@
     "id": "L42",
     "q": "Připojení sousední nemovitosti ke stavbě pozemní komunikace sjezdem nebo nájezdem povolení stavebního úřadu",
     "a": "nevyžaduje",
-    "src": "§ 159 odst. 2 písm. a) stavebního zákona a příloha 1, bod 1 písm. a) bod 16",
+    "src": "§ 159 odst. 2 písm. a) stavebního zákona a příloha 1, bod 1 písm. a) bod 17",
     "topic": "L"
   },
   {
     "id": "L43",
-    "q": "K dálnici, silnici podle § 5 odst. 3 zákona o pozemních komunikacích nebo místní komunikaci podle § 6 odst. 3 zákona o pozemních komunikacích lze připojit přes odpočívku",
-    "a": "jen stavbu, která svým účelem slouží výlučně uživatelům těchto pozemních komunikací",
+    "q": "K místní komunikaci označené jako silnice pro motorová vozidla lze připojit sousední nemovitost",
+    "a": "pouze přes odpočívku",
     "src": "§ 10 odst. 3 zákona o pozemních komunikacích",
     "topic": "L"
   },
   {
     "id": "L44",
     "q": "V nově zakládaných uličních prostranstvích a při celkových stavebních úpravách stávajících uličních prostranství se vymezují pozemky tvořící výsadbový pás pro stromy nebo jinou veřejnou zeleň",
-    "a": "vždy, je-li to technicky možné a není-li to v rozporu s charakterem území",
+    "a": "je-li to technicky možné a není-li to v rozporu s charakterem území",
     "src": "§ 142 odst. 3 stavebního zákona",
     "topic": "L"
   },

@@ -8,10 +8,6 @@ const flashcardOverrides = {
     "Odpovídá zhotovitel stavby za vady způsobené jeho subdodavateli?",
     "Ano, podle studijního klíče odpovídá i za vady způsobené subdodavateli."
   ],
-  "L42": [
-    "Vyžaduje připojení sousední nemovitosti ke komunikaci sjezdem nebo nájezdem povolení stavebního úřadu?",
-    "Ne, podle studijního klíče se toto povolení nevyžaduje."
-  ],
   "M1": [
     "Jsou vodovodní a kanalizační přípojky vodními díly?",
     "Ne, nepovažují se za vodní díla."
@@ -242,18 +238,6 @@ const flashcardOverrides = {
   ],
   "D43": [
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
-    null
-  ],
-  "L21": [
-    "Který stavební úřad je příslušný pro místní a veřejně přístupné účelové komunikace podle studijního klíče?",
-    null
-  ],
-  "L43": [
-    "Co lze připojit přes odpočívku k dálnici nebo uvedeným silnicím a místním komunikacím?",
-    null
-  ],
-  "L44": [
-    "Za jakých podmínek se vymezuje výsadbový pás v nových nebo celkově upravovaných uličních prostranstvích?",
     null
   ],
   "M12": [

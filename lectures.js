@@ -11772,18 +11772,19 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 8,
     "topic": "L",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákon č. 13/1997 Sb., zákon 49/1997 Sb., vyhláška 146/2024 Sb. Výklad vychází ze zkušebního podkladu; zvláštní podmínky ověř v aktuálním předpisu.",
+    "source": "ČKAIT, vydání V1 ze 4. 12. 2026, str. 47; zákony č. 13/1997 Sb., č. 49/1997 Sb., č. 283/2021 Sb. a č. 215/2026 Sb. Ověřeno k 11. 12. 2026, u L21 doplněn přechod k 1. 1. 2028.",
     "blocks": [
       {
         "title": "Přístup z komunikace a dopravní souvislosti",
         "intro": "Povolení stavby a oprávnění připojit nemovitost k dopravní síti jsou různé otázky.",
         "paragraphs": [
-          "Pro vyjádření k bezpečnosti a plynulosti provozu při povolení komunikace je podle podkladu u dálnice příslušné MV, jinde Policie ČR. Stavebním úřadem pro místní a veřejně přístupné účelové komunikace je v podkladu obecní stavební úřad ORP. Ochranná hluková pásma letišť zřizuje stavební úřad.",
-          "Samostatný sjezd či nájezd podle L42 nevyžaduje stavební povolení v uvedeném režimu. To ale neznamená, že se neřeší povolení připojení podle silničního zákona ani technické podmínky, rozhled a bezpečnost. Připojení přes odpočívku je u vymezených komunikací omezeno na stavby výlučně sloužící jejich uživatelům.",
-          "V novém nebo celkově upravovaném uličním prostoru se vymezují výsadbové pásy, je-li to technicky možné a neodporuje-li to charakteru území. Koordinují se s chodníky a sítěmi."
+          "Při povolování stavby pozemní komunikace posuzuje stavební úřad také bezpečnost a plynulost provozu. Vyjádření k tomu vydává pro stavbu dálnice Ministerstvo vnitra, v ostatních případech Policie ČR. Ochranné hlukové pásmo letiště zřizuje stavební úřad opatřením obecné povahy po zákonem stanoveném projednání.",
+          "V dosavadním uspořádání vykonává pro místní a veřejně přístupné účelové komunikace obecnou působnost obecní stavební úřad obce s rozšířenou působností. Od 1. 1. 2028 tuto působnost podle nového § 34 písm. a) vykonává územní pracoviště úřadu rozvoje území kraje, pokud ji zákon nesvěřuje jinému úřadu. Zkušební klíč ČKAIT už uvádí nové uspořádání.",
+          "Sjezd nebo nájezd k sousední nemovité věci je drobná stavba a sám nevyžaduje povolení záměru podle stavebního zákona. Zvlášť se posuzuje povolení připojení podle zákona o pozemních komunikacích. Souvisí-li připojení se záměrem povolovaným stavebním úřadem a jsou splněny zákonné podmínky, rozhodne o připojení stavební úřad v povolení tohoto záměru.",
+          "U místní komunikace označené jako silnice pro motorová vozidla se přímé připojení podle § 10 odst. 3 řeší z odpočívky a jen pro stavbu sloužící výlučně uživatelům komunikace. U nové ulice a při celkové stavební úpravě stávající ulice se vymezují výsadbové pásy, dovoluje-li to technické řešení a charakter území."
         ],
-        "example": "Investor plánuje nový vjezd k domu. I když sjezd sám nevyžaduje povolení stavebního úřadu v režimu uvedeném v otázce, musí ověřit silniční správní postup a podmínky bezpečného připojení.",
-        "key": "Sjezd bez stavebního povolení neznamená automaticky připojení bez dalších aktů.",
+        "example": "U nového rodinného domu se sjezdem na místní komunikaci se rozlišuje samostatná klasifikace sjezdu jako drobné stavby a rozhodnutí o připojení. Pokud připojení vyžaduje povolení a souvisí s povolovaným domem, může být rozhodnutí o připojení součástí povolení domu.",
+        "key": "Odděluj povolení stavby, povolení připojení a vyjádření k bezpečnosti provozu. U příslušnosti úřadu hlídej datum.",
         "ids": [
           "L14",
           "L21",
@@ -11793,98 +11794,98 @@ const lectureData = [
           "L44"
         ],
         "check": {
-          "q": "Může absence povolení stavebního úřadu u sjezdu znamenat, že už není potřeba ověřit silniční zákon?",
+          "q": "Znamená zařazení samostatného sjezdu mezi drobné stavby, že je automaticky povoleno i připojení k silnici?",
           "a": [
-            "Ne.",
-            "Ano, vždy.",
-            "Ano, při vlastnictví sousední parcely."
+            "Ne. Povolení připojení se posuzuje podle zákona o pozemních komunikacích.",
+            "Ano, kategorie drobné stavby nahrazuje povolení připojení."
           ],
           "correct": 0,
-          "why": "Povolovací režimy jsou samostatné."
+          "why": "Osvobození od povolení záměru není totéž co povolení připojení podle silničního zákona. To se posuzuje zvlášť, případně je součástí povolení souvisejícího záměru podle § 10 odst. 4 silničního zákona."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 13/1997 Sb., § 6 odst. 3, § 10 odst. 3–5 a § 16 odst. 1; zákon č. 49/1997 Sb., § 37 odst. 1; stavební zákon § 34a odst. 2, § 142 odst. 3, § 171 a příloha č. 1; zákon č. 215/2026 Sb., čl. I (nový § 34) a čl. II body 9–10 a 35."
+        ]
       }
     ],
     "exam": [
       {
         "id": "L14",
-        "q": "Kdo je v řízení o povolení záměru stavby pozemní komunikace orgánem příslušným k uplatnění vyjádření z hlediska zajištění bezpečnosti a plynulosti provozu na pozemních komunikacích?",
+        "q": "Kdo vydává vyjádření k bezpečnosti a plynulosti provozu při povolování stavby pozemní komunikace?",
         "a": [
-          "Ministerstvo vnitra, jde-li o stavbu dálnice, v ostatních případech Policie České republiky",
-          "výhradně obecní živnostenský úřad",
-          "Policie ČR u dálnic, Ministerstvo vnitra u všech ostatních komunikací",
-          "výhradně katastrální úřad"
+          "U stavby dálnice Ministerstvo vnitra, v ostatních případech Policie ČR.",
+          "Ve všech případech Ministerstvo dopravy.",
+          "U stavby dálnice Policie ČR, v ostatních případech Ministerstvo vnitra.",
+          "Výhradně vlastník dotčené pozemní komunikace."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Sjezd bez stavebního povolení neznamená automaticky připojení bez dalších aktů. Právní opora: § 16 odst. 1 zákona o pozemních komunikacích."
+        "why": "Jde o vyjádření podle § 16 odst. 1. Požadavky na bezpečnost a plynulost provozu posuzuje v řízení o povolení záměru stavební úřad."
       },
       {
         "id": "L21",
-        "q": "Stavebním úřadem pro místní komunikace a veřejně přístupné účelové komunikace je…",
+        "q": "Kdo podle nového uspořádání od 1. 1. 2028 obecně vykonává působnost stavebního úřadu pro stavby místních a veřejně přístupných účelových komunikací, pokud není příslušný jiný stavební úřad?",
         "a": [
-          "obecní stavební úřad obce s rozšířenou působností",
-          "výhradně Dopravní a energetický stavební úřad",
-          "katastrální úřad",
-          "živnostenský úřad"
+          "Územní pracoviště úřadu rozvoje území kraje.",
+          "Obecní stavební úřad obce s rozšířenou působností jako dosud.",
+          "Policie České republiky.",
+          "Ministerstvo vnitra."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Sjezd bez stavebního povolení neznamená automaticky připojení bez dalších aktů. Právní opora: § 34a odst. 2 stavebního zákona."
+        "why": "Do konce roku 2027 vykonává obecnou působnost v tomto okruhu obecní stavební úřad obce s rozšířenou působností. Podle přechodných pravidel územní pracoviště zahájí výkon působnosti 1. 1. 2028. V novém režimu je § 34 písm. a) obecným pravidlem, nejsou-li příslušné jiné úřady."
       },
       {
         "id": "L40",
-        "q": "Kdo zřizuje ochranná hluková pásma letišť?",
+        "q": "Kdo podle zákona o civilním letectví zřizuje ochranné hlukové pásmo letiště?",
         "a": [
-          "Stavební úřad",
-          "provozovatel letiště vlastním rozhodnutím",
-          "katastrální úřad",
-          "vlastník každého dotčeného pozemku"
+          "Stavební úřad opatřením obecné povahy.",
+          "Provozovatel letiště provozním řádem.",
+          "Krajská hygienická stanice individuálním rozhodnutím.",
+          "Úřad pro civilní letectví bez účasti stavebního úřadu."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Sjezd bez stavebního povolení neznamená automaticky připojení bez dalších aktů. Právní opora: § 37 odst. 1 zákona č. 49/1997 Sb.."
+        "why": "Hlukové pásmo zřizuje stavební úřad po projednání s úřadem územního plánování a s Úřadem pro civilní letectví. Pro ostatní ochranná pásma leteckých staveb platí v § 37 odst. 1 odlišné pravidlo."
       },
       {
         "id": "L42",
-        "q": "Připojení sousední nemovitosti ke stavbě pozemní komunikace sjezdem nebo nájezdem povolení stavebního úřadu…",
+        "q": "Vyžaduje samotný sjezd nebo nájezd k připojení sousední nemovité věci povolení záměru jako samostatná stavba podle stavebního zákona?",
         "a": [
-          "nevyžaduje",
-          "vyžaduje vždy jako samostatnou stavbu",
-          "vyžaduje vždy bez ohledu na způsob připojení",
-          "vyžaduje výhradně v případě připojení rodinného domu"
+          "Ne, tento sjezd nebo nájezd je v příloze uveden mezi drobnými stavbami.",
+          "Ano, stavba každého sjezdu nebo nájezdu vyžaduje povolení záměru."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Sjezd bez stavebního povolení neznamená automaticky připojení bez dalších aktů. Právní opora: § 159 odst. 2 písm. a) stavebního zákona a příloha 1, bod 1 písm. a) bod 16."
+        "why": "Osvobození od povolení záměru není totéž co povolení připojení podle silničního zákona. To se posuzuje zvlášť, případně je součástí povolení souvisejícího záměru podle § 10 odst. 4 silničního zákona."
       },
       {
         "id": "L43",
-        "q": "K dálnici, silnici podle § 5 odst. 3 zákona o pozemních komunikacích nebo místní komunikaci podle § 6 odst. 3 zákona o pozemních komunikacích lze připojit přes odpočívku…",
+        "q": "Jak lze podle § 10 odst. 3 připojit stavbu k místní komunikaci označené jako silnice pro motorová vozidla?",
         "a": [
-          "jen stavbu, která svým účelem slouží výlučně uživatelům těchto pozemních komunikací",
-          "libovolnou stavbu bez ohledu na její účel",
-          "každou soukromou stavbu, která má zájem o zkratku",
-          "výhradně stavbu nesouvisející s potřebami uživatelů komunikace"
+          "Pouze z odpočívky a jen pokud stavba slouží výlučně uživatelům této komunikace.",
+          "Přímo z hlavního jízdního pásu, pokud je stavba na sousedním pozemku.",
+          "Z odpočívky lze připojit každou stavbu bez ohledu na její účel.",
+          "Pouze sjezdem z připojovacího pruhu bez použití odpočívky."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Sjezd bez stavebního povolení neznamená automaticky připojení bez dalších aktů. Právní opora: § 10 odst. 3 zákona o pozemních komunikacích."
+        "why": "Spojení přes odpočívku je jen jedna podmínka. Zákon omezuje i účel připojované stavby. Pravidlo se v § 10 odst. 3 vztahuje také na dálnice a silnice podle § 5 odst. 3."
       },
       {
         "id": "L44",
-        "q": "V nově zakládaných uličních prostranstvích a při celkových stavebních úpravách stávajících uličních prostranství se vymezují pozemky tvořící výsadbový pás pro stromy nebo jinou veřejnou zeleň…",
+        "q": "Kdy se podle § 142 odst. 3 vymezuje výsadbový pás při zakládání ulice nebo při celkové stavební úpravě stávajícího uličního prostranství?",
         "a": [
-          "vždy, je-li to technicky možné a není-li to v rozporu s charakterem území",
-          "nikdy, výsadbové pásy jsou vyloučeny",
-          "vždy bez ohledu na technické možnosti a charakter území",
-          "pouze na žádost jednotlivého vlastníka sousední parcely"
+          "Je-li to technicky možné a současně to není v rozporu s charakterem území.",
+          "Při každé dílčí opravě povrchu bez ohledu na podmínky.",
+          "Pouze při stavbě nové dálnice.",
+          "Pouze na základě žádosti vlastníka sousedního pozemku."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Sjezd bez stavebního povolení neznamená automaticky připojení bez dalších aktů. Právní opora: § 142 odst. 3 stavebního zákona."
+        "why": "Obě zákonné podmínky platí společně. U stávající ulice se ustanovení týká celkové stavební úpravy."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "M1",

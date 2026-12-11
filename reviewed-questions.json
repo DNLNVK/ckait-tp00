@@ -5810,13 +5810,16 @@
     "src": "§ 12 odst. 1 písm. b) – zákon č. 13/1997 Sb."
   },
   "L14": {
+    "q": "Kdo vydává vyjádření k bezpečnosti a plynulosti provozu při povolování stavby pozemní komunikace?",
     "options": [
-      "Ministerstvo vnitra, jde-li o stavbu dálnice, v ostatních případech Policie České republiky",
-      "výhradně obecní živnostenský úřad",
-      "Policie ČR u dálnic, Ministerstvo vnitra u všech ostatních komunikací",
-      "výhradně katastrální úřad"
+      "U stavby dálnice Ministerstvo vnitra, v ostatních případech Policie ČR.",
+      "Ve všech případech Ministerstvo dopravy.",
+      "U stavby dálnice Policie ČR, v ostatních případech Ministerstvo vnitra.",
+      "Výhradně vlastník dotčené pozemní komunikace."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 16 odst. 1 – zákon č. 13/1997 Sb."
   },
   "L16": {
     "q": "Které příklady uvádí vyhláška pro místní komunikace IV. třídy?",
@@ -5841,49 +5844,62 @@
     "src": "§ 9 odst. 1 – zákon č. 13/1997 Sb."
   },
   "L21": {
+    "q": "Kdo podle nového uspořádání od 1. 1. 2028 obecně vykonává působnost stavebního úřadu pro stavby místních a veřejně přístupných účelových komunikací, pokud není příslušný jiný stavební úřad?",
     "options": [
-      "obecní stavební úřad obce s rozšířenou působností",
-      "výhradně Dopravní a energetický stavební úřad",
-      "katastrální úřad",
-      "živnostenský úřad"
+      "Územní pracoviště úřadu rozvoje území kraje.",
+      "Obecní stavební úřad obce s rozšířenou působností jako dosud.",
+      "Policie České republiky.",
+      "Ministerstvo vnitra."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 34a odst. 2 ve znění před novelou; nové § 34 písm. a) a čl. II body 9–10 a 35 zákona č. 215/2026 Sb. – zákon č. 283/2021 Sb."
   },
   "L40": {
+    "q": "Kdo podle zákona o civilním letectví zřizuje ochranné hlukové pásmo letiště?",
     "options": [
-      "Stavební úřad",
-      "provozovatel letiště vlastním rozhodnutím",
-      "katastrální úřad",
-      "vlastník každého dotčeného pozemku"
+      "Stavební úřad opatřením obecné povahy.",
+      "Provozovatel letiště provozním řádem.",
+      "Krajská hygienická stanice individuálním rozhodnutím.",
+      "Úřad pro civilní letectví bez účasti stavebního úřadu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 37 odst. 1 – zákon č. 49/1997 Sb."
   },
   "L42": {
+    "q": "Vyžaduje samotný sjezd nebo nájezd k připojení sousední nemovité věci povolení záměru jako samostatná stavba podle stavebního zákona?",
     "options": [
-      "nevyžaduje",
-      "vyžaduje vždy jako samostatnou stavbu",
-      "vyžaduje vždy bez ohledu na způsob připojení",
-      "vyžaduje výhradně v případě připojení rodinného domu"
+      "Ne, tento sjezd nebo nájezd je v příloze uveden mezi drobnými stavbami.",
+      "Ano, stavba každého sjezdu nebo nájezdu vyžaduje povolení záměru."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 171 a příloha č. 1 odst. 1 písm. a) bod 17; § 10 zákona č. 13/1997 Sb. – zákon č. 283/2021 Sb."
   },
   "L43": {
+    "q": "Jak lze podle § 10 odst. 3 připojit stavbu k místní komunikaci označené jako silnice pro motorová vozidla?",
     "options": [
-      "jen stavbu, která svým účelem slouží výlučně uživatelům těchto pozemních komunikací",
-      "libovolnou stavbu bez ohledu na její účel",
-      "každou soukromou stavbu, která má zájem o zkratku",
-      "výhradně stavbu nesouvisející s potřebami uživatelů komunikace"
+      "Pouze z odpočívky a jen pokud stavba slouží výlučně uživatelům této komunikace.",
+      "Přímo z hlavního jízdního pásu, pokud je stavba na sousedním pozemku.",
+      "Z odpočívky lze připojit každou stavbu bez ohledu na její účel.",
+      "Pouze sjezdem z připojovacího pruhu bez použití odpočívky."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 10 odst. 3 a § 6 odst. 3 – zákon č. 13/1997 Sb."
   },
   "L44": {
+    "q": "Kdy se podle § 142 odst. 3 vymezuje výsadbový pás při zakládání ulice nebo při celkové stavební úpravě stávajícího uličního prostranství?",
     "options": [
-      "vždy, je-li to technicky možné a není-li to v rozporu s charakterem území",
-      "nikdy, výsadbové pásy jsou vyloučeny",
-      "vždy bez ohledu na technické možnosti a charakter území",
-      "pouze na žádost jednotlivého vlastníka sousední parcely"
+      "Je-li to technicky možné a současně to není v rozporu s charakterem území.",
+      "Při každé dílčí opravě povrchu bez ohledu na podmínky.",
+      "Pouze při stavbě nové dálnice.",
+      "Pouze na základě žádosti vlastníka sousedního pozemku."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 142 odst. 3 – zákon č. 283/2021 Sb."
   },
   "L45": {
     "q": "Jak zákon vymezuje veřejné parkoviště?",

@@ -1786,6 +1786,36 @@ const legalReviewNotes = {
     "exam": "není součástí pozemku",
     "law": "Zákon zde výslovně jmenuje dálnici, silnici a místní komunikaci. Toto ustanovení nelze automaticky rozšířit na účelové komunikace.",
     "note": "Klíč je správný pro tři uvedené kategorie. Účelová komunikace ve výčtu § 9 odst. 1 věty poslední není."
+  },
+  "L21": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 34a odst. 2 ve znění před novelou; nové § 34 písm. a) a čl. II body 9–10 a 35 zákona č. 215/2026 Sb., zákon č. 283/2021 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2026-215#cl2",
+    "exam": "Územní pracoviště",
+    "law": "Do konce roku 2027 vykonává obecnou působnost v tomto okruhu obecní stavební úřad obce s rozšířenou působností. Podle přechodných pravidel územní pracoviště zahájí výkon působnosti 1. 1. 2028. V novém režimu je § 34 písm. a) obecným pravidlem, nejsou-li příslušné jiné úřady.",
+    "note": "Klíč ČKAIT vychází z nového uspořádání. Cvičná otázka výslovně uvádí datum, od kterého územní pracoviště podle přechodných ustanovení začínají vykonávat působnost."
+  },
+  "L42": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 171 a příloha č. 1 odst. 1 písm. a) bod 17; § 10 zákona č. 13/1997 Sb., zákon č. 283/2021 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283",
+    "exam": "nevyžaduje",
+    "law": "Osvobození od povolení záměru není totéž co povolení připojení podle silničního zákona. To se posuzuje zvlášť, případně je součástí povolení souvisejícího záměru podle § 10 odst. 4 silničního zákona.",
+    "note": "ČKAIT u této položky uvádí i § 159 odst. 2 písm. a), který se týká provádění svépomocí. Výjimku z povolení záměru stanoví § 171 ve spojení s přílohou č. 1."
+  },
+  "L43": {
+    "status": "qualification",
+    "checked": "2026-12-11",
+    "reference": "§ 10 odst. 3 a § 6 odst. 3, zákon č. 13/1997 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/1997/13",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/1997-13",
+    "exam": "pouze přes odpočívku",
+    "law": "Spojení přes odpočívku je jen jedna podmínka. Zákon omezuje i účel připojované stavby. Pravidlo se v § 10 odst. 3 vztahuje také na dálnice a silnice podle § 5 odst. 3.",
+    "note": "Odpověď ČKAIT zdůrazňuje odpočívku. Připojovaná stavba musí zároveň výlučně sloužit uživatelům dané komunikace."
   }
 };
 const legalEdition='2026-11-25';

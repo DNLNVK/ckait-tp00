@@ -10053,8 +10053,25 @@
       "contentSha256": "775e7d31394cf67116dbc932c37a5290554cc5f58673fe964e36147cef348b51"
     },
     "L14": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 13/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 47, L14; § 16 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1997/13"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 13/1997 Sb.",
+        "locator": "§ 16 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-13",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Jde o vyjádření podle § 16 odst. 1. Požadavky na bezpečnost a plynulost provozu posuzuje v řízení o povolení záměru stavební úřad."
+      },
+      "contentSha256": "bd73850cd4b9e887e811d9d1107de3361b1066b27772e1f78e4edfa586f96d3c"
     },
     "L16": {
       "pass1": {
@@ -10099,24 +10116,109 @@
       "contentSha256": "3dd4552a80a3725a0968277c32d1a4f155b7859094b5ae348afd78c76ca1f479"
     },
     "L21": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 283/2021 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 47, L21; § 34a odst. 2 ve znění před novelou; nové § 34 písm. a) a čl. II body 9–10 a 35 zákona č. 215/2026 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2021/283"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 283/2021 Sb.",
+        "locator": "§ 34a odst. 2 ve znění před novelou; nové § 34 písm. a) a čl. II body 9–10 a 35 zákona č. 215/2026 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Do konce roku 2027 vykonává obecnou působnost v tomto okruhu obecní stavební úřad obce s rozšířenou působností. Podle přechodných pravidel územní pracoviště zahájí výkon působnosti 1. 1. 2028. V novém režimu je § 34 písm. a) obecným pravidlem, nejsou-li příslušné jiné úřady."
+      },
+      "contentSha256": "01ac42ba5feb75a81ef70ff8f7ee71fc2d95325b518d4b7df218367d6b299202"
     },
     "L40": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 49/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 47, L40; § 37 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1997/49"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 49/1997 Sb.",
+        "locator": "§ 37 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-49",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Hlukové pásmo zřizuje stavební úřad po projednání s úřadem územního plánování a s Úřadem pro civilní letectví. Pro ostatní ochranná pásma leteckých staveb platí v § 37 odst. 1 odlišné pravidlo."
+      },
+      "contentSha256": "d126f9f25c1a2800155d18023411b6bdc9071a4a94234abcf90cf53b3eac6a9c"
     },
     "L42": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 283/2021 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 47, L42; § 171 a příloha č. 1 odst. 1 písm. a) bod 17; § 10 zákona č. 13/1997 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2021/283"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 283/2021 Sb.",
+        "locator": "§ 171 a příloha č. 1 odst. 1 písm. a) bod 17; § 10 zákona č. 13/1997 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Osvobození od povolení záměru není totéž co povolení připojení podle silničního zákona. To se posuzuje zvlášť, případně je součástí povolení souvisejícího záměru podle § 10 odst. 4 silničního zákona."
+      },
+      "contentSha256": "6b0fd96af35779d94dbf20e923c00fed9f23a55164bf39b98f4f0bf8e636bc43"
     },
     "L43": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 13/1997 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 47, L43; § 10 odst. 3 a § 6 odst. 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/1997/13"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 13/1997 Sb.",
+        "locator": "§ 10 odst. 3 a § 6 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/1997-13",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Spojení přes odpočívku je jen jedna podmínka. Zákon omezuje i účel připojované stavby. Pravidlo se v § 10 odst. 3 vztahuje také na dálnice a silnice podle § 5 odst. 3."
+      },
+      "contentSha256": "91ca2b994b6b7284594b4e49f6f73bcedc568eb9b3ec90eb77cc859af9f685e6"
     },
     "L44": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 283/2021 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 47, L44; § 142 odst. 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2021/283"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 283/2021 Sb.",
+        "locator": "§ 142 odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Obě zákonné podmínky platí společně. U stávající ulice se ustanovení týká celkové stavební úpravy."
+      },
+      "contentSha256": "96405f01f44179a444001dc13ddd198d9a5d5b4ce81bc6aef64e8acc663af730"
     },
     "L45": {
       "pass1": {
@@ -11663,8 +11765,25 @@
       "contentSha256": "89f7e51bd531236f4992c00aab9c4742fb64172df851543fd2c4b09bf5fa91a6"
     },
     "L2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Připojování staveb, příslušnost a veřejný prostor",
+        "locator": "Zákony č. 13/1997 Sb., 49/1997 Sb., 283/2021 Sb. a 215/2026 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-11",
+        "findings": "Zkontrolováno šest zkušebních klíčů a výukový blok; L21, L42, L43 a L44 uvedeny v soulad s oficiální databází."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Připojování staveb, příslušnost a veřejný prostor",
+        "locator": "§ 10 a 16 zákona o pozemních komunikacích; § 37 zákona o civilním letectví; § 34a, 142, 171 a příloha č. 1 stavebního zákona; čl. II body 9–10 a 35 zákona č. 215/2026 Sb.",
+        "source": "https://e-sbirka.gov.cz/sb/2021/283",
+        "version": "Druhý průchod, právní stav k 11. 12. 2026 a vyhlášený přechod k 1. 1. 2028",
+        "checked": "2026-12-11",
+        "findings": "Ověřeno šest otázek a výklad. Rozlišena příslušnost orgánů, druh povolení a podmínky pro sjezd a odpočívku."
+      },
+      "contentSha256": "8c0d732a10e280f673f32d396f1aca1283994ee33a45902ee5acc0d242e12ad9"
     },
     "M1": {
       "pass1": null,
