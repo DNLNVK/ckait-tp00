@@ -11334,52 +11334,256 @@
       "contentSha256": "b1b12589bf643cf5a2c4242ef9ba87fd232a0e728c2fcf8aa9d7f394560b9ccb"
     },
     "P1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 127/2005 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 52, P1; § 2 odst. 1 písm. e)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2005/127"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 127/2005 Sb.",
+        "locator": "§ 2 odst. 1 písm. e)",
+        "source": "https://www.zakonyprolidi.cz/cs/2005-127",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Zajišťování sítě popisuje činnosti související se samotnou sítí, podle zákona včetně dohledu a zpřístupnění."
+      },
+      "contentSha256": "de843d4a640559ff5d481f7cdcb504e22d6c3422e419fd527d7a9a6546c08e6a"
     },
     "P4": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 127/2005 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 52, P4; § 2 odst. 2 písm. d)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2005/127"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 127/2005 Sb.",
+        "locator": "§ 2 odst. 2 písm. d)",
+        "source": "https://www.zakonyprolidi.cz/cs/2005-127",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Klíč uvádí hlavní účel běžné veřejné sítě. Zákon doplňuje přenos mezi koncovými body a samostatnou větev pro šíření vysílání."
+      },
+      "contentSha256": "98168b96980ecb4f345b2fe3d97015210f9e846f2b37faece080fce00b15f205"
     },
     "P5": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 127/2005 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 52, P5; § 7 odst. 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2005/127"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 127/2005 Sb.",
+        "locator": "§ 7 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2005-127",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Prosincový klíč ještě mluví o vysokorychlostních sítích. Aktuální výčet zohledňuje nařízení o gigabitové infrastruktuře a zákon č. 218/2026 Sb."
+      },
+      "contentSha256": "2e54b44f60d2946ae9e4dfca873d10d3931353f6f0d1d39cccfe0dfa99f03701"
     },
     "P6": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 127/2005 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 52, P6; § 101 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2005/127"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 127/2005 Sb.",
+        "locator": "§ 101 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2005-127",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Zákon obdobně zahrnuje terénní úpravy a hlubokou orbu. Opatření proti poškození jsou samostatná povinnost; nenahrazují potřebné souhlasy či rozhodnutí v ochranném pásmu."
+      },
+      "contentSha256": "77a4f56e8c16a67469bf00b6f0dc3568772c96d4b20208a22427f9590cf116fb"
     },
     "P7": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 127/2005 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 52, P7; § 102 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2005/127"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 127/2005 Sb.",
+        "locator": "§ 102 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2005-127",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Rozhodující je režim záměru podle stavebního zákona. Uvedení do užívání je náhradní okamžik jen tehdy, když povolení není vyžadováno."
+      },
+      "contentSha256": "eca9a79a4bbbcb90110b195b62ef5616321d2cfef55591395ed5a94f5165a82d"
     },
     "P8": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 127/2005 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 52, P8; § 102 odst. 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2005/127"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 127/2005 Sb.",
+        "locator": "§ 102 odst. 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2005-127",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Půl metru se bere na každé straně od příslušného krajního vedení. Údaj není celková šířka pásma pro skupinu vedení."
+      },
+      "contentSha256": "a66abe691c3f2489ca773b57c436e56fa897abb31e76ef77d700bd3cb72fb1fc"
     },
     "P9": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 127/2005 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 52, P9; § 102 odst. 3 a 4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2005/127"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 127/2005 Sb.",
+        "locator": "§ 102 odst. 3 a 4",
+        "source": "https://www.zakonyprolidi.cz/cs/2005-127",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Týká se i znemožnění přístupu nebo možného ohrožení bezpečnosti a spolehlivosti provozu. Odstavec 3 upravuje samostatně vyjmenované práce a porosty."
+      },
+      "contentSha256": "b8a6c591bb771e86d7c256d76ffc13a01d21fa829b48fd13652d997298bbd185"
     },
     "P10": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 127/2005 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 53, P10; § 104 odst. 3 až 5",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2005/127"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 127/2005 Sb.",
+        "locator": "§ 104 odst. 3 až 5",
+        "source": "https://www.zakonyprolidi.cz/cs/2005-127",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "V běžném režimu zákon předpokládá jednorázovou náhradu. Pro nedohodu nebo zvláštní situace stanoví § 104 další postupy."
+      },
+      "contentSha256": "428227d31daa8f3c721f160b745552f4e648a7d60ab0e2380550bb881f222c59"
     },
     "P11": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 127/2005 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 53, P11; § 104 odst. 9",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2005/127"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 127/2005 Sb.",
+        "locator": "§ 104 odst. 9",
+        "source": "https://www.zakonyprolidi.cz/cs/2005-127",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Vymezení zahrnuje nadzemní vedení uvnitř i vně budov a navazující elektronická komunikační zařízení."
+      },
+      "contentSha256": "ac85a6afa69bad57919d2f9076119676d44f2ac9a1d03d00e0a0b3983b3b35c2"
     },
     "P12": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 127/2005 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 53, P12; § 104 odst. 12",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2005/127"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 127/2005 Sb.",
+        "locator": "§ 104 odst. 12",
+        "source": "https://www.zakonyprolidi.cz/cs/2005-127",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Součástí podzemního vedení jsou i kabelové soubory a zařízení pod povrchem a kabelové rozvaděče nad terénem."
+      },
+      "contentSha256": "73040b5de642091a861cbb8f777a9a4187aa2e628399ecd2f89b4d09f32f6ab3"
     },
     "P13": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 127/2005 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 53, P13; § 104 odst. 18",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2005/127"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 127/2005 Sb.",
+        "locator": "§ 104 odst. 18",
+        "source": "https://www.zakonyprolidi.cz/cs/2005-127",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Zákonná hranice je nezbytná úprava dotčeného úseku na úrovni stávajícího technického řešení."
+      },
+      "contentSha256": "4e7e56b1b41f4d22bd77520c4ed9bf0aa97fc1ba61c57b3495d81ee97e87c6f3"
     },
     "P17": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 218/2026 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 53, P17; § 20 bod 1 a § 21 zákona č. 218/2026 Sb.; dřívější § 2 písm. i) zákona č. 194/2017 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2026/218"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 218/2026 Sb.",
+        "locator": "§ 20 bod 1 a § 21 zákona č. 218/2026 Sb.; dřívější § 2 písm. i) zákona č. 194/2017 Sb.",
+        "source": "https://www.zakonyprolidi.cz/cs/2026-218#p20",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Původní klíč popisuje přípojku jako část sítě umožňující propojení vstupu vedení do budovy nebo na pozemek s koncovým bodem. Je veden jako zkušební podklad; citované ustanovení již není účinné. Pro zavádění sítí s velmi vysokou kapacitou nyní platí zákon č. 218/2026 Sb. spolu s nařízením (EU) 2024/1309."
+      },
+      "contentSha256": "3a2d9dcc409d6e67c5683c7e246d56a10a3df696f06b71e207e6fdc88497725d"
     },
     "P18": {
       "pass1": null,
@@ -12834,8 +13038,25 @@
       "contentSha256": "0008b142ada00c60407ebc2a33f57cc6770e9bd65c098d0bc2751e66f1b38b1d"
     },
     "P1": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Sítě elektronických komunikací a ochrana vedení",
+        "locator": "ČKAIT, Pozemní stavby, str. 52–53",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno dvanáct otázek příslušných k P1."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Sítě elektronických komunikací a ochrana vedení",
+        "locator": "§ 2, § 7, § 101, § 102 a § 104 zákona č. 127/2005 Sb.; § 1, § 20 a § 21 zákona č. 218/2026 Sb.",
+        "source": "https://e-sbirka.gov.cz/sb/2005/127",
+        "version": "Právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Ověřeno vymezení sítí, vznik a rozsah ochranných pásem, služebnost, překládka a zrušený odkaz u P17."
+      },
+      "contentSha256": "1e94f7d4bb1bae8783a755f82f68b2811c51f312bf422dd5becd56c50a41c09b"
     },
     "P2": {
       "pass1": null,

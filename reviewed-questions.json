@@ -6523,113 +6523,148 @@
     "src": "§ 2 odst. 1 písm. c) a d) – zákon o kritické infrastruktuře č. 266/2025 Sb."
   },
   "P1": {
+    "q": "Co zákon rozumí zajišťováním sítě elektronických komunikací?",
     "options": [
-      "zřízení této sítě, její provozování a dohled nad ní nebo její zpřístupnění",
-      "pouze prodej koncových telefonů",
-      "výhradně jednorázová instalace aplikace do mobilu",
-      "pouze využívání sítě koncovým uživatelem"
-    ],
-    "kind": "curated"
-  },
-  "P4": {
-    "options": [
-      "jedná se o síť elektronických komunikací, která slouží zcela nebo převážně k poskytování veřejně dostupných služeb elektronických komunikací",
-      "výhradně síť přístupná jedinému soukromému uživateli",
-      "pouze počítačová síť bez poskytování komunikačních služeb",
-      "jakékoli samostatné koncové zařízení bez sítě"
-    ],
-    "kind": "curated"
-  },
-  "P5": {
-    "options": [
-      "zajišťování veřejné komunikační sítě, poskytování veřejně dostupné služby elektronických komunikací a zavádění vysokorychlostních sítí elektronických komunikací",
-      "výhradně prodej mobilních telefonů",
-      "pouze výroba soukromých počítačů",
-      "výhradně provoz interní sítě bez veřejných služeb"
-    ],
-    "kind": "curated"
-  },
-  "P6": {
-    "options": [
-      "provést opatření, aby nedošlo k poškození vedení komunikační sítě. To se týká i provádění hluboké orby na zemědělských pozemcích, zemních prací a terénních úprav",
-      "provádět práce bez zajištění ochrany vedení",
-      "zajistit ochranu pouze při nadzemních pracích",
-      "provést opatření až po poškození vedení"
-    ],
-    "kind": "curated"
-  },
-  "P7": {
-    "options": [
-      "dnem nabytí právní moci rozhodnutí o povolení záměru, nebo uvedením sítě nebo zařízení elektronických komunikací do užívání",
-      "výhradně dnem první fakturace služby",
-      "až po pěti letech od uvedení do užívání",
-      "pouze dnem prodeje pozemku"
-    ],
-    "kind": "curated"
-  },
-  "P8": {
-    "options": [
-      "0,5 m po stranách krajního vedení.",
-      "0,25 m na každou stranu",
-      "1,0 m na každou stranu",
-      "2,5 m na každou stranu"
+      "Zřízení sítě, její provozování, dohled nad ní nebo její zpřístupnění.",
+      "Pouze výstavbu kabelové trasy bez dalších činností.",
+      "Výhradně dodávání obsahu, který síť přenáší.",
+      "Pouze uzavírání smluv s koncovými zákazníky."
     ],
     "kind": "curated",
-    "q": "Jak široké je ochranné pásmo podzemního vedení elektronických komunikací?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 1 písm. e) – zákon č. 127/2005 Sb."
+  },
+  "P4": {
+    "q": "Jak zákon vymezuje veřejnou komunikační síť?",
+    "options": [
+      "Síť pro zcela nebo převážně veřejně dostupné služby s přenosem mezi koncovými body, nebo síť poskytující službu šíření rozhlasového a televizního vysílání.",
+      "Každá síť zřízená na veřejném pozemku bez ohledu na její využití.",
+      "Každá vnitřní síť podniku, i když slouží jen jeho zaměstnancům.",
+      "Pouze bezdrátová síť, bez ohledu na druh služby."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. d) – zákon č. 127/2005 Sb."
+  },
+  "P5": {
+    "q": "Které činnosti podle § 7 odst. 2 zákona o elektronických komunikacích probíhají ve veřejném zájmu?",
+    "options": [
+      "Zajišťování veřejné sítě, poskytování veřejně dostupných služeb, budování gigabitových sítí v příslušném právním režimu a zajišťování sítí pro bezpečnost státu.",
+      "Výhradně poskytování služeb v sítích vlastněných státem.",
+      "Pouze budování gigabitových sítí, bez provozu veřejných sítí a služeb.",
+      "Pouze zajišťování jakékoli vnitřní podnikové sítě."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 7 odst. 2 – zákon č. 127/2005 Sb."
+  },
+  "P6": {
+    "q": "Jakou povinnost mají osoby provádějící stavební nebo zemní práce v blízkosti komunikačního vedení?",
+    "options": [
+      "Přijmout opatření proti jeho poškození.",
+      "Pouze oznámit škodu po skončení prací.",
+      "Spoléhat na to, že vedení vždy chrání samotná hloubka uložení.",
+      "Přijmout opatření pouze při pracích na veřejném pozemku."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 101 odst. 1 – zákon č. 127/2005 Sb."
+  },
+  "P7": {
+    "q": "Kdy vznikne ochranné pásmo podzemního komunikačního vedení?",
+    "options": [
+      "Právní mocí povolení záměru; není-li povolení nutné, uvedením sítě nebo zařízení do užívání.",
+      "Již podáním žádosti o povolení.",
+      "Vždy až prvním servisem vedení.",
+      "Až podpisem smlouvy o služebnosti bez ohledu na povolení."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 102 odst. 1 – zákon č. 127/2005 Sb."
+  },
+  "P8": {
+    "q": "Jaká je vzdálenost ochranného pásma po stranách krajního podzemního komunikačního vedení podle § 102 odst. 2?",
+    "options": [
+      "0,5 m na každou stranu od krajního vedení.",
+      "0,5 m celkem, tedy 0,25 m na každou stranu.",
+      "Vždy 0,5 m od osy celé trasy bez ohledu na polohu krajních vedení.",
+      "Vždy 1,5 m po stranách podle současného znění § 102 odst. 2."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 102 odst. 2 – zákon č. 127/2005 Sb."
   },
   "P9": {
+    "q": "Čí předchozí souhlas vyžaduje § 102 odst. 4, pokud činnost v pásmu podstatně znesnadní přístup k vedení?",
     "options": [
-      "po předchozím souhlasu vlastníka vedení",
-      "na základě souhlasu libovolného souseda",
-      "bez souhlasu vlastníka vedení",
-      "pouze na základě zápisu do stavebního deníku"
+      "Souhlas vlastníka vedení.",
+      "Souhlas vlastníka pozemku bez ohledu na vlastnictví vedení.",
+      "Pouze souhlas stavebníka, který práce objednal.",
+      "Stačí oznámit činnost obci, bez souhlasu vlastníka vedení."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 102 odst. 3 a 4 – zákon č. 127/2005 Sb."
   },
   "P10": {
+    "q": "Jak se v běžném smluvním režimu podle § 104 odst. 3 sjedná služebnost při výstavbě veřejné komunikační sítě na cizí nemovitosti?",
     "options": [
-      "uzavřít s vlastníkem dotčené nemovité věci písemnou smlouvu o smlouvě budoucí o zřízení služebnosti",
-      "uzavřít výhradně ústní dohodu bez služebnosti",
-      "automaticky převzít vlastnictví dotčené nemovité věci",
-      "uzavřít smlouvu pouze s dodavatelem materiálu bez vztahu k vlastníkovi"
+      "Nejprve písemná smlouva o budoucí služebnosti, po výstavbě a zaměření smlouva ke skutečně dotčené části.",
+      "Stačí ústní dohoda se zhotovitelem.",
+      "Služebnost vznikne zakreslením trasy bez dalšího.",
+      "Zřizuje se vždy k celé nemovitosti bez zaměření."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 104 odst. 3 až 5 – zákon č. 127/2005 Sb."
   },
   "P11": {
+    "q": "Co může podle zákona tvořit nadzemní komunikační vedení?",
     "options": [
-      "drátové, kabelové nebo bezdrátové vedení, včetně souvisejícího elektronického komunikačního zařízení, postavené nad zemí, vně nebo uvnitř budov",
-      "výhradně kabely uložené pod zemí",
-      "pouze vodovodní potrubí",
-      "výhradně koncová zařízení uživatelů bez vedení"
+      "Drátové, kabelové či bezdrátové vedení nad zemí uvnitř nebo vně budov, včetně souvisejícího zařízení.",
+      "Jen volně zavěšený kabel mimo budovy.",
+      "Jen bezdrátové vedení uvnitř budovy.",
+      "Výhradně hlubinné kabelové vedení s podzemními spojkami."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 104 odst. 9 – zákon č. 127/2005 Sb."
   },
   "P12": {
+    "q": "Může být nadzemní kabelový rozvaděč součástí podzemního komunikačního vedení?",
     "options": [
-      "kabelové vedení, včetně kabelových souborů a zařízení uložených pod povrchem země a kabelových rozvaděčů uložených nad úrovní terénu",
-      "výhradně bezdrátové vedení nad zemí",
-      "výhradně nadzemní vodiče bez kabelových souborů",
-      "pouze kanalizační potrubí"
+      "Ano, zákonná definice zahrnuje také kabelové rozvaděče nad terénem.",
+      "Ne, každý nadzemní rozvaděč sám mění celé vedení na nadzemní.",
+      "Ne, k podzemnímu vedení patří pouze samotný kabel.",
+      "Ano, ale jen pokud se rozvaděč dodatečně uloží pod zem."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 104 odst. 12 – zákon č. 127/2005 Sb."
   },
   "P13": {
+    "q": "Jak se při vyvolané překládce veřejné komunikační sítě dělí náklady na nezbytnou úpravu a na modernizaci?",
     "options": [
-      "stavebník, který překládku vyvolal",
-      "vždy vlastník vedení bez ohledu na příčinu překládky",
-      "vždy obec",
-      "vždy stát"
+      "Stavebník, který překládku vyvolal, hradí nezbytnou úpravu na stávající technické úrovni. Modernizaci nebo zvýšení kapacity hradí vlastník vedení.",
+      "Stavebník vždy hradí i každé zvýšení kapacity.",
+      "Vlastník vždy hradí celou překládku i modernizaci.",
+      "Nezbytnou úpravu hradí vždy obec; modernizaci stavebník."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 104 odst. 18 – zákon č. 127/2005 Sb."
   },
   "P17": {
+    "q": "Platí ještě ustanovení § 2 písm. i) zákona č. 194/2017 Sb., na které ČKAIT u přípojky odkazuje?",
     "options": [
-      "jedná se o část sítě elektronických komunikací, která umožňuje připojení koncového bodu vstupu komunikačního vedení do budovy nebo na pozemek s koncovým bodem",
-      "výhradně část vodovodní sítě",
-      "výhradně kabel uvnitř koncového spotřebiče bez připojení k síti",
-      "výhradně zařízení k výrobě elektřiny"
+      "Ne. Od 3. 12. 2026 je část první zákona č. 194/2017 Sb., do níž patřilo, zrušená.",
+      "Ano, zákon č. 218/2026 Sb. ji výslovně zachoval.",
+      "Ano, části první se žádná změna nedotkla.",
+      "Ne, zrušena byla jen ustanovení o ochranných pásmech zákona č. 127/2005 Sb."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 20 bod 1 a § 21 zákona č. 218/2026 Sb.; dřívější § 2 písm. i) zákona č. 194/2017 Sb. – zákon č. 218/2026 Sb."
   },
   "P18": {
     "options": [

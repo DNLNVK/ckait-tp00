@@ -12985,18 +12985,19 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "P",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákony 127/2005 Sb., 194/2017 Sb. a 416/2009 Sb.; nařízení EU 2024/1309, https://ctu.gov.cz/gia-prehled. Výklad vychází ze zkušebního podkladu; před konkrétní aplikací ověř aktuální předpis.",
+    "source": "ČKAIT, V1 ze 4. 12. 2026, str. 52–53 (Pozemní stavby); zákony č. 127/2005 Sb. a č. 218/2026 Sb. Právní stav ověřen k 14. 12. 2026.",
     "blocks": [
       {
         "title": "Veřejné sítě, vedení a přípojky",
         "intro": "Elektronická komunikační síť není jen kabel. Zahrnuje zařízení a funkční propojení pro poskytování služeb.",
         "paragraphs": [
-          "Zajišťování sítě zahrnuje zřízení, provozování a dohled nebo zpřístupnění. Veřejná komunikační síť slouží zcela nebo převážně veřejně dostupným službám. Zajišťování veřejné sítě, veřejně dostupných služeb a zavádění vysokorychlostních sítí se podle podkladu uskutečňuje ve veřejném zájmu.",
-          "Nadzemní vedení zahrnuje vymezené drátové, kabelové či bezdrátové vedení a související zařízení nad zemí uvnitř i vně budov. Podzemní vedení zahrnuje kabely a soubory pod povrchem a také související kabelové rozvaděče nad terénem.",
-          "Přípojka podle zákona 194/2017 Sb. umožňuje připojení koncového bodu vstupu do budovy nebo na pozemek s koncovým bodem. Fyzickou trasu je třeba koordinovat s konstrukcemi a ostatními sítěmi."
+          "Zajišťovat síť může znamenat ji zřídit, provozovat, dohlížet na ni nebo ji zpřístupňovat. Veřejná komunikační síť slouží úplně nebo převážně veřejně dostupným službám a podporuje přenos mezi koncovými body, případně poskytuje službu šíření rozhlasového a televizního vysílání.",
+          "Mezi činnosti ve veřejném zájmu patří zajišťování veřejné sítě, poskytování veřejně dostupných služeb, budování gigabitových sítí podle příslušných předpisů a zajišťování sítí pro bezpečnost státu. Prosincový klíč ČKAIT ještě u P5 používá starší termín vysokorychlostní sítě.",
+          "Nadzemní vedení zahrnuje drátové, kabelové nebo bezdrátové vedení a související zařízení nad zemí vně nebo uvnitř budov. Podzemní vedení může zahrnovat i kabelové rozvaděče nad terénem.",
+          "U otázky P17 klíč stále cituje § 2 písm. i) zákona č. 194/2017 Sb. Část první tohoto zákona byla od 3. prosince 2026 zrušena. Pro zavádění sítí s velmi vysokou kapacitou se nyní používá zákon č. 218/2026 Sb. spolu s nařízením (EU) 2024/1309."
         ],
-        "example": "U nové budovy se připraví vstup komunikačního vedení a návaznost na vnitřní infrastrukturu. Nestačí zakreslit neurčité místo pro internet bez řešení skutečného připojení.",
-        "key": "Veřejná síť slouží veřejným službám; nadzemní a podzemní vedení mají zákonné definice; přípojka propojuje koncové body.",
+        "example": "Kabel uložený v zemi ústí do rozvaděče nad terénem. Podle definice může být rozvaděč součástí podzemního komunikačního vedení.",
+        "key": "Rozhoduje funkce a zákonná definice sítě. Nadzemní rozvaděč může patřit k podzemnímu vedení.",
         "ids": [
           "P1",
           "P4",
@@ -13015,18 +13016,20 @@ const lectureData = [
           "correct": 0,
           "why": "Podzemní vedení zahrnuje také vymezené rozvaděče nad terénem."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 127/2005 Sb., § 2 odst. 1 písm. e), § 2 odst. 2 písm. d), § 7 odst. 2 a § 104 odst. 9 a 12; zákon č. 218/2026 Sb., § 1, § 20 bod 1 a § 21."
+        ]
       },
       {
         "title": "Ochranná pásma a právní vztahy k pozemku",
         "intro": "Kabel bývá skrytý v terénu, jeho ochranné pásmo však omezuje některé práce a musí být zohledněno.",
         "paragraphs": [
-          "Ochranné pásmo podzemního vedení podle podkladu vzniká právní mocí povolení záměru nebo uvedením sítě či zařízení do užívání v příslušném režimu. Je široké 0,5 m po stranách krajního vedení. Při stavebních a zemních pracích v pásmu se provádějí opatření proti poškození.",
-          "Činnosti znemožňující přístup k vedení vyžadují předchozí souhlas vlastníka. Pro umístění sítě na cizí nemovitosti se podle § 104 řeší písemná smlouva o smlouvě budoucí o služebnosti, s dalšími zákonnými možnostmi. Vynucenou překládku hradí stavebník, který ji vyvolal, v zákonném rozsahu.",
-          "Ochranné pásmo není náhradou za vytyčení sítě. Před zemními pracemi se ověřuje aktuální poloha, podmínky správce a další bezpečnostní požadavky."
+          "Ochranné pásmo podzemního vedení vzniká právní mocí povolení záměru, nebo uvedením do užívání, pokud povolení není potřeba. Podle § 102 odst. 2 se vymezuje 0,5 m po stranách krajního vedení.",
+          "Zemní práce, úpravy terénu a některé stavby v pásmu mají podmínky podle § 102 odst. 3. Pokud činnost znemožní nebo podstatně znesnadní přístup k vedení, případně může ohrozit bezpečnost a spolehlivost provozu, odstavec 4 vyžaduje předchozí souhlas vlastníka vedení. Povinnost provést opatření proti poškození podle § 101 platí samostatně.",
+          "V běžném smluvním postupu se nejprve uzavírá písemná smlouva o smlouvě budoucí. Po výstavbě a zaměření se sjedná služebnost ke skutečně dotčené části nemovitosti. U překládky hradí stavebník, který ji vyvolal, nezbytnou úpravu dotčeného úseku na stávající technické úrovni. Modernizaci nebo zvýšení kapacity hradí vlastník vedení."
         ],
-        "example": "Trasa plánované stavby koliduje s podzemním komunikačním vedením. Nestačí předpokládat, že překládku zaplatí vlastník sítě. Řeší se vyvolaná překládka a právní podmínky s provozovatelem.",
-        "key": "0,5 m po stranách krajního vedení; souhlas při omezení přístupu; vyvolaná překládka na náklady stavebníka v zákonném rozsahu.",
+        "example": "Přeložku potřebuje stavebník kvůli kolizi s novou stavbou. Zaplatí nezbytný přesun ve stávající technické úrovni. Pokud chce vlastník vedení při překládce navýšit kapacitu, nese náklady spojené s tímto navýšením.",
+        "key": "Pásmo se odvozuje od krajních vedení. Přístup chrání souhlas vlastníka. Nezbytnou překládku a modernizaci plať podle rozdílných pravidel.",
         "ids": [
           "P6",
           "P7",
@@ -13036,176 +13039,179 @@ const lectureData = [
           "P13"
         ],
         "check": {
-          "q": "Je možné bez předchozího souhlasu zablokovat přístup k podzemnímu vedení v jeho ochranném pásmu?",
+          "q": "Kdo podle § 104 odst. 18 hradí zvýšení kapacity vedení při vyvolané překládce?",
           "a": [
-            "Ne.",
-            "Ano, pokud je vedení hluboko.",
-            "Ano, pokud vlastním pozemek."
+            "Vlastník vedení.",
+            "Vždy stavebník, který překládku vyvolal.",
+            "Vždy obec, v jejímž území vedení leží."
           ],
           "correct": 0,
-          "why": "§ 102 odst. 4 vyžaduje předchozí souhlas vlastníka."
+          "why": "Stavebník nese náklady nezbytné úpravy na stávající technické úrovni. Zvýšení kapacity hradí vlastník vedení."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 127/2005 Sb., § 101 odst. 1, § 102 odst. 1–4 a § 104 odst. 3–5 a 18."
+        ]
       }
     ],
     "exam": [
       {
         "id": "P1",
-        "q": "Zajišťováním sítě elektronických komunikací se rozumí…",
+        "q": "Co zákon rozumí zajišťováním sítě elektronických komunikací?",
         "a": [
-          "zřízení této sítě, její provozování a dohled nad ní nebo její zpřístupnění",
-          "pouze prodej koncových telefonů",
-          "výhradně jednorázová instalace aplikace do mobilu",
-          "pouze využívání sítě koncovým uživatelem"
+          "Zřízení sítě, její provozování, dohled nad ní nebo její zpřístupnění.",
+          "Pouze výstavbu kabelové trasy bez dalších činností.",
+          "Výhradně dodávání obsahu, který síť přenáší.",
+          "Pouze uzavírání smluv s koncovými zákazníky."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Veřejná síť slouží veřejným službám; nadzemní a podzemní vedení mají zákonné definice; přípojka propojuje koncové body. Právní opora: § 2 odst. 1 písm. e) zákona č. 127/2005 Sb.."
+        "why": "Zajišťování sítě popisuje činnosti související se samotnou sítí, podle zákona včetně dohledu a zpřístupnění."
       },
       {
         "id": "P4",
-        "q": "Co se rozumí veřejnou komunikační sítí?",
+        "q": "Jak zákon vymezuje veřejnou komunikační síť?",
         "a": [
-          "jedná se o síť elektronických komunikací, která slouží zcela nebo převážně k poskytování veřejně dostupných služeb elektronických komunikací",
-          "výhradně síť přístupná jedinému soukromému uživateli",
-          "pouze počítačová síť bez poskytování komunikačních služeb",
-          "jakékoli samostatné koncové zařízení bez sítě"
+          "Síť pro zcela nebo převážně veřejně dostupné služby s přenosem mezi koncovými body, nebo síť poskytující službu šíření rozhlasového a televizního vysílání.",
+          "Každá síť zřízená na veřejném pozemku bez ohledu na její využití.",
+          "Každá vnitřní síť podniku, i když slouží jen jeho zaměstnancům.",
+          "Pouze bezdrátová síť, bez ohledu na druh služby."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Veřejná síť slouží veřejným službám; nadzemní a podzemní vedení mají zákonné definice; přípojka propojuje koncové body. Právní opora: § 2 odst. 2 písm. d) zákona č. 127/2005 Sb.."
+        "why": "Klíč uvádí hlavní účel běžné veřejné sítě. Zákon doplňuje přenos mezi koncovými body a samostatnou větev pro šíření vysílání."
       },
       {
         "id": "P5",
-        "q": "Které činnosti elektronických komunikací se mj. uskutečňují ve veřejném zájmu?",
+        "q": "Které činnosti podle § 7 odst. 2 zákona o elektronických komunikacích probíhají ve veřejném zájmu?",
         "a": [
-          "zajišťování veřejné komunikační sítě, poskytování veřejně dostupné služby elektronických komunikací a zavádění vysokorychlostních sítí elektronických komunikací",
-          "výhradně prodej mobilních telefonů",
-          "pouze výroba soukromých počítačů",
-          "výhradně provoz interní sítě bez veřejných služeb"
+          "Zajišťování veřejné sítě, poskytování veřejně dostupných služeb, budování gigabitových sítí v příslušném právním režimu a zajišťování sítí pro bezpečnost státu.",
+          "Výhradně poskytování služeb v sítích vlastněných státem.",
+          "Pouze budování gigabitových sítí, bez provozu veřejných sítí a služeb.",
+          "Pouze zajišťování jakékoli vnitřní podnikové sítě."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Veřejná síť slouží veřejným službám; nadzemní a podzemní vedení mají zákonné definice; přípojka propojuje koncové body. Právní opora: § 7 odst. 2 zákona č. 127/2005 Sb.."
+        "why": "Prosincový klíč ještě mluví o vysokorychlostních sítích. Aktuální výčet zohledňuje nařízení o gigabitové infrastruktuře a zákon č. 218/2026 Sb."
       },
       {
         "id": "P11",
-        "q": "Nadzemním komunikačním vedením se rozumí…",
+        "q": "Co může podle zákona tvořit nadzemní komunikační vedení?",
         "a": [
-          "drátové, kabelové nebo bezdrátové vedení, včetně souvisejícího elektronického komunikačního zařízení, postavené nad zemí, vně nebo uvnitř budov",
-          "výhradně kabely uložené pod zemí",
-          "pouze vodovodní potrubí",
-          "výhradně koncová zařízení uživatelů bez vedení"
+          "Drátové, kabelové či bezdrátové vedení nad zemí uvnitř nebo vně budov, včetně souvisejícího zařízení.",
+          "Jen volně zavěšený kabel mimo budovy.",
+          "Jen bezdrátové vedení uvnitř budovy.",
+          "Výhradně hlubinné kabelové vedení s podzemními spojkami."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Veřejná síť slouží veřejným službám; nadzemní a podzemní vedení mají zákonné definice; přípojka propojuje koncové body. Právní opora: § 104 odst. 9 zákona č. 127/2005 Sb.."
+        "why": "Vymezení zahrnuje nadzemní vedení uvnitř i vně budov a navazující elektronická komunikační zařízení."
       },
       {
         "id": "P12",
-        "q": "Podzemním komunikačním vedením se rozumí…",
+        "q": "Může být nadzemní kabelový rozvaděč součástí podzemního komunikačního vedení?",
         "a": [
-          "kabelové vedení, včetně kabelových souborů a zařízení uložených pod povrchem země a kabelových rozvaděčů uložených nad úrovní terénu",
-          "výhradně bezdrátové vedení nad zemí",
-          "výhradně nadzemní vodiče bez kabelových souborů",
-          "pouze kanalizační potrubí"
+          "Ano, zákonná definice zahrnuje také kabelové rozvaděče nad terénem.",
+          "Ne, každý nadzemní rozvaděč sám mění celé vedení na nadzemní.",
+          "Ne, k podzemnímu vedení patří pouze samotný kabel.",
+          "Ano, ale jen pokud se rozvaděč dodatečně uloží pod zem."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Veřejná síť slouží veřejným službám; nadzemní a podzemní vedení mají zákonné definice; přípojka propojuje koncové body. Právní opora: § 104 odst. 12 zákona č. 127/2005 Sb.."
+        "why": "Součástí podzemního vedení jsou i kabelové soubory a zařízení pod povrchem a kabelové rozvaděče nad terénem."
       },
       {
         "id": "P17",
-        "q": "Co rozumíme přípojkou elektronických komunikací?",
+        "q": "Platí ještě ustanovení § 2 písm. i) zákona č. 194/2017 Sb., na které ČKAIT u přípojky odkazuje?",
         "a": [
-          "jedná se o část sítě elektronických komunikací, která umožňuje připojení koncového bodu vstupu komunikačního vedení do budovy nebo na pozemek s koncovým bodem",
-          "výhradně část vodovodní sítě",
-          "výhradně kabel uvnitř koncového spotřebiče bez připojení k síti",
-          "výhradně zařízení k výrobě elektřiny"
+          "Ne. Od 3. 12. 2026 je část první zákona č. 194/2017 Sb., do níž patřilo, zrušená.",
+          "Ano, zákon č. 218/2026 Sb. ji výslovně zachoval.",
+          "Ano, části první se žádná změna nedotkla.",
+          "Ne, zrušena byla jen ustanovení o ochranných pásmech zákona č. 127/2005 Sb."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: Veřejná síť slouží veřejným službám; nadzemní a podzemní vedení mají zákonné definice; přípojka propojuje koncové body. Právní opora: § 2 písm. i) zákona č. 194/2017 Sb.."
+        "why": "Původní klíč popisuje přípojku jako část sítě umožňující propojení vstupu vedení do budovy nebo na pozemek s koncovým bodem. Je veden jako zkušební podklad; citované ustanovení již není účinné. Pro zavádění sítí s velmi vysokou kapacitou nyní platí zákon č. 218/2026 Sb. spolu s nařízením (EU) 2024/1309."
       },
       {
         "id": "P6",
-        "q": "Jaké jsou povinnosti osob, které budou provádět stavební práce v ochranném pásmu veřejné komunikační sítě?",
+        "q": "Jakou povinnost mají osoby provádějící stavební nebo zemní práce v blízkosti komunikačního vedení?",
         "a": [
-          "provést opatření, aby nedošlo k poškození vedení komunikační sítě. To se týká i provádění hluboké orby na zemědělských pozemcích, zemních prací a terénních úprav",
-          "provádět práce bez zajištění ochrany vedení",
-          "zajistit ochranu pouze při nadzemních pracích",
-          "provést opatření až po poškození vedení"
+          "Přijmout opatření proti jeho poškození.",
+          "Pouze oznámit škodu po skončení prací.",
+          "Spoléhat na to, že vedení vždy chrání samotná hloubka uložení.",
+          "Přijmout opatření pouze při pracích na veřejném pozemku."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: 0,5 m po stranách krajního vedení; souhlas při omezení přístupu; vyvolaná překládka na náklady stavebníka v zákonném rozsahu. Právní opora: § 101 odst. 1 zákona č. 127/2005 Sb.."
+        "why": "Zákon obdobně zahrnuje terénní úpravy a hlubokou orbu. Opatření proti poškození jsou samostatná povinnost; nenahrazují potřebné souhlasy či rozhodnutí v ochranném pásmu."
       },
       {
         "id": "P7",
-        "q": "Kdy vzniká ochranné pásmo podzemního komunikačního vedení?",
+        "q": "Kdy vznikne ochranné pásmo podzemního komunikačního vedení?",
         "a": [
-          "dnem nabytí právní moci rozhodnutí o povolení záměru, nebo uvedením sítě nebo zařízení elektronických komunikací do užívání",
-          "výhradně dnem první fakturace služby",
-          "až po pěti letech od uvedení do užívání",
-          "pouze dnem prodeje pozemku"
+          "Právní mocí povolení záměru; není-li povolení nutné, uvedením sítě nebo zařízení do užívání.",
+          "Již podáním žádosti o povolení.",
+          "Vždy až prvním servisem vedení.",
+          "Až podpisem smlouvy o služebnosti bez ohledu na povolení."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: 0,5 m po stranách krajního vedení; souhlas při omezení přístupu; vyvolaná překládka na náklady stavebníka v zákonném rozsahu. Právní opora: § 102 odst. 1 zákona č. 127/2005 Sb.."
+        "why": "Rozhodující je režim záměru podle stavebního zákona. Uvedení do užívání je náhradní okamžik jen tehdy, když povolení není vyžadováno."
       },
       {
         "id": "P8",
-        "q": "Jak široké je ochranné pásmo podzemního vedení elektronických komunikací?",
+        "q": "Jaká je vzdálenost ochranného pásma po stranách krajního podzemního komunikačního vedení podle § 102 odst. 2?",
         "a": [
-          "0,5 m po stranách krajního vedení.",
-          "0,25 m na každou stranu",
-          "1,0 m na každou stranu",
-          "2,5 m na každou stranu"
+          "0,5 m na každou stranu od krajního vedení.",
+          "0,5 m celkem, tedy 0,25 m na každou stranu.",
+          "Vždy 0,5 m od osy celé trasy bez ohledu na polohu krajních vedení.",
+          "Vždy 1,5 m po stranách podle současného znění § 102 odst. 2."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: 0,5 m po stranách krajního vedení; souhlas při omezení přístupu; vyvolaná překládka na náklady stavebníka v zákonném rozsahu. Právní opora: § 102 odst. 2 zákona č. 127/2005 Sb.."
+        "why": "Půl metru se bere na každé straně od příslušného krajního vedení. Údaj není celková šířka pásma pro skupinu vedení."
       },
       {
         "id": "P9",
-        "q": "Činnosti prováděné v ochranném pásmu podzemního komunikačního vedení, které by znemožňovaly přístup k tomuto vedení, je možné vykonat jen…",
+        "q": "Čí předchozí souhlas vyžaduje § 102 odst. 4, pokud činnost v pásmu podstatně znesnadní přístup k vedení?",
         "a": [
-          "po předchozím souhlasu vlastníka vedení",
-          "na základě souhlasu libovolného souseda",
-          "bez souhlasu vlastníka vedení",
-          "pouze na základě zápisu do stavebního deníku"
+          "Souhlas vlastníka vedení.",
+          "Souhlas vlastníka pozemku bez ohledu na vlastnictví vedení.",
+          "Pouze souhlas stavebníka, který práce objednal.",
+          "Stačí oznámit činnost obci, bez souhlasu vlastníka vedení."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: 0,5 m po stranách krajního vedení; souhlas při omezení přístupu; vyvolaná překládka na náklady stavebníka v zákonném rozsahu. Právní opora: § 102 odst. 4 zákona č. 127/2005 Sb.."
+        "why": "Týká se i znemožnění přístupu nebo možného ohrožení bezpečnosti a spolehlivosti provozu. Odstavec 3 upravuje samostatně vyjmenované práce a porosty."
       },
       {
         "id": "P10",
-        "q": "Podnikatel zajišťující výstavbu a provoz podzemního komunikačního vedení sítě elektronických komunikací je povinen…",
+        "q": "Jak se v běžném smluvním režimu podle § 104 odst. 3 sjedná služebnost při výstavbě veřejné komunikační sítě na cizí nemovitosti?",
         "a": [
-          "uzavřít s vlastníkem dotčené nemovité věci písemnou smlouvu o smlouvě budoucí o zřízení služebnosti",
-          "uzavřít výhradně ústní dohodu bez služebnosti",
-          "automaticky převzít vlastnictví dotčené nemovité věci",
-          "uzavřít smlouvu pouze s dodavatelem materiálu bez vztahu k vlastníkovi"
+          "Nejprve písemná smlouva o budoucí služebnosti, po výstavbě a zaměření smlouva ke skutečně dotčené části.",
+          "Stačí ústní dohoda se zhotovitelem.",
+          "Služebnost vznikne zakreslením trasy bez dalšího.",
+          "Zřizuje se vždy k celé nemovitosti bez zaměření."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: 0,5 m po stranách krajního vedení; souhlas při omezení přístupu; vyvolaná překládka na náklady stavebníka v zákonném rozsahu. Právní opora: § 104 odst. 3 zákona č. 127/2005 Sb.."
+        "why": "V běžném režimu zákon předpokládá jednorázovou náhradu. Pro nedohodu nebo zvláštní situace stanoví § 104 další postupy."
       },
       {
         "id": "P13",
-        "q": "Náklady na vynucenou překládku vedení veřejné komunikační sítě elektronických komunikací hradí…",
+        "q": "Jak se při vyvolané překládce veřejné komunikační sítě dělí náklady na nezbytnou úpravu a na modernizaci?",
         "a": [
-          "stavebník, který překládku vyvolal",
-          "vždy vlastník vedení bez ohledu na příčinu překládky",
-          "vždy obec",
-          "vždy stát"
+          "Stavebník, který překládku vyvolal, hradí nezbytnou úpravu na stávající technické úrovni. Modernizaci nebo zvýšení kapacity hradí vlastník vedení.",
+          "Stavebník vždy hradí i každé zvýšení kapacity.",
+          "Vlastník vždy hradí celou překládku i modernizaci.",
+          "Nezbytnou úpravu hradí vždy obec; modernizaci stavebník."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: 0,5 m po stranách krajního vedení; souhlas při omezení přístupu; vyvolaná překládka na náklady stavebníka v zákonném rozsahu. Právní opora: § 104 odst. 18 zákona č. 127/2005 Sb.."
+        "why": "Zákonná hranice je nezbytná úprava dotčeného úseku na úrovni stávajícího technického řešení."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "P2",

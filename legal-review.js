@@ -2036,6 +2036,76 @@ const legalReviewNotes = {
     "exam": "stavba v areálu jaderného zařízení s jaderným reaktorem pro energetické účely nebo související stavba, výrobna elektřiny z plynu o celkovém instalovaném výkonu 100 MW a více nebo výrobna elektřiny z obnovitelných zdrojů o celkovém instalovaném výkonu 15 MW a více, včetně zákonem stanovených souvisejících staveb a připojení.",
     "law": "U výrobny z plynu alespoň 100 MW, u výrobny z obnovitelných zdrojů alespoň 15 MW.",
     "note": "Výkonové prahy nejsou jedinou cestou do této kategorie. Zákon zahrnuje i vymezené jaderné a související stavby a uvádí zvláštní pravidlo pro soubor větrných staveb. Od 1. 1. 2027 se výčet rozšiřuje o další dvě skupiny staveb; výkonové prahy se tím nemění."
+  },
+  "P4": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 2 odst. 2 písm. d), zákon č. 127/2005 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2005/127",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2005-127",
+    "exam": "jedná se o síť elektronických komunikací, která slouží zcela nebo převážně k poskytování veřejně dostupných služeb elektronických komunikací",
+    "law": "Síť pro zcela nebo převážně veřejně dostupné služby s přenosem mezi koncovými body, nebo síť poskytující službu šíření rozhlasového a televizního vysílání.",
+    "note": "Klíč uvádí hlavní účel běžné veřejné sítě. Zákon doplňuje přenos mezi koncovými body a samostatnou větev pro šíření vysílání."
+  },
+  "P5": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 7 odst. 2, zákon č. 127/2005 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2005/127",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2005-127",
+    "exam": "zajišťování veřejné komunikační sítě, poskytování veřejně dostupné služby elektronických komunikací a zavádění vysokorychlostních sítí elektronických komunikací",
+    "law": "Zajišťování veřejné sítě, poskytování veřejně dostupných služeb, budování gigabitových sítí v příslušném právním režimu a zajišťování sítí pro bezpečnost státu.",
+    "note": "Prosincový klíč ještě mluví o vysokorychlostních sítích. Aktuální výčet zohledňuje nařízení o gigabitové infrastruktuře a zákon č. 218/2026 Sb."
+  },
+  "P7": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 102 odst. 1, zákon č. 127/2005 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2005/127",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2005-127",
+    "exam": "dnem nabytí právní moci rozhodnutí o povolení záměru, nebo uvedením sítě nebo zařízení elektronických komunikací do užívání",
+    "law": "Právní mocí povolení záměru; není-li povolení nutné, uvedením sítě nebo zařízení do užívání.",
+    "note": "Rozhodující je režim záměru podle stavebního zákona. Uvedení do užívání je náhradní okamžik jen tehdy, když povolení není vyžadováno."
+  },
+  "P9": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 102 odst. 3 a 4, zákon č. 127/2005 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2005/127",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2005-127",
+    "exam": "po předchozím souhlasu vlastníka vedení",
+    "law": "Souhlas vlastníka vedení.",
+    "note": "Týká se i znemožnění přístupu nebo možného ohrožení bezpečnosti a spolehlivosti provozu. Odstavec 3 upravuje samostatně vyjmenované práce a porosty."
+  },
+  "P10": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 104 odst. 3 až 5, zákon č. 127/2005 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2005/127",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2005-127",
+    "exam": "uzavřít s vlastníkem dotčené nemovité věci písemnou smlouvu o smlouvě budoucí o zřízení služebnosti",
+    "law": "Nejprve písemná smlouva o budoucí služebnosti, po výstavbě a zaměření smlouva ke skutečně dotčené části.",
+    "note": "V běžném režimu zákon předpokládá jednorázovou náhradu. Pro nedohodu nebo zvláštní situace stanoví § 104 další postupy."
+  },
+  "P13": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 104 odst. 18, zákon č. 127/2005 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2005/127",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2005-127",
+    "exam": "stavebník, který překládku vyvolal",
+    "law": "Stavebník, který překládku vyvolal, hradí nezbytnou úpravu na stávající technické úrovni. Modernizaci nebo zvýšení kapacity hradí vlastník vedení.",
+    "note": "Zákonná hranice je nezbytná úprava dotčeného úseku na úrovni stávajícího technického řešení."
+  },
+  "P17": {
+    "status": "difference",
+    "checked": "2026-12-14",
+    "reference": "§ 20 bod 1 a § 21 zákona č. 218/2026 Sb.; dřívější § 2 písm. i) zákona č. 194/2017 Sb., zákon č. 218/2026 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2026/218",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2026-218#p20",
+    "exam": "jedná se o část sítě elektronických komunikací, která umožňuje připojení koncového bodu vstupu komunikačního vedení do budovy nebo na pozemek s koncovým bodem",
+    "law": "Ne. Od 3. 12. 2026 je část první zákona č. 194/2017 Sb., do níž patřilo, zrušená.",
+    "note": "Původní klíč popisuje přípojku jako část sítě umožňující propojení vstupu vedení do budovy nebo na pozemek s koncovým bodem. Je veden jako zkušební podklad; citované ustanovení již není účinné. Pro zavádění sítí s velmi vysokou kapacitou nyní platí zákon č. 218/2026 Sb. spolu s nařízením (EU) 2024/1309."
   }
 };
 const legalEdition='2026-11-25';

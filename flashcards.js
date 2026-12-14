@@ -232,30 +232,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "P1": [
-    "Co je zajišťování sítě elektronických komunikací?",
-    null
-  ],
-  "P9": [
-    "Za jakých podmínek lze v ochranném pásmu podzemního komunikačního vedení vykonávat činnosti znemožňující přístup k vedení?",
-    null
-  ],
-  "P10": [
-    "Jakou povinnost má podnikatel zajišťující výstavbu a provoz podzemního komunikačního vedení?",
-    null
-  ],
-  "P11": [
-    "Co je nadzemní komunikační vedení?",
-    null
-  ],
-  "P12": [
-    "Co je podzemní komunikační vedení?",
-    null
-  ],
-  "P13": [
-    "Kdo hradí náklady na vynucenou překládku veřejné komunikační sítě?",
-    null
-  ],
   "P23": [
     "Co je přípolož podle zákona č. 416/2009 Sb.?",
     null
