@@ -13219,18 +13219,19 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "P",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákony 127/2005 Sb., 194/2017 Sb. a 416/2009 Sb.; nařízení EU 2024/1309, https://ctu.gov.cz/gia-prehled. Výklad vychází ze zkušebního podkladu; před konkrétní aplikací ověř aktuální předpis.",
+    "source": "ČKAIT, V1 ze 4. 12. 2026, str. 53 (Pozemní stavby); zákony č. 218/2026 Sb., č. 416/2009 Sb., č. 283/2021 Sb. a nařízení (EU) 2024/1309. Právní stav ověřen k 14. 12. 2026.",
     "blocks": [
       {
         "title": "Přístup k fyzické infrastruktuře a budově",
         "intro": "Sdílení vhodných tras může omezit opakované výkopy a náklady na budování sítí.",
         "paragraphs": [
-          "Jednotné informační místo podle zákona 194/2017 Sb. zabezpečuje ČTÚ. Přístup k fyzické infrastruktuře se poskytuje na základě žádosti za spravedlivých, přiměřených a nediskriminačních podmínek, s náklady na straně žadatele a s možností zákonných důvodů odmítnutí.",
-          "Přístupový bod budovy je fyzický bod pro napojení více operátorů na infrastrukturu uvnitř budovy. P21 používá definici s rychlostí alespoň 30 Mb/s z uvedeného národního předpisu; nelze z ní odvodit současný univerzální standard pro všechny nové budovy.",
-          "Nařízení EU 2024/1309 (GIA) přináší vlastní pravidla gigabitové infrastruktury a požadavky na optickou připravenost budov. Příslušné části se použijí od různých dat v letech 2025–2026. Aktuální výklad a výjimky pro konkrétní stavbu ověř podle GIA a ČTÚ."
+          "Původní klíče P18, P19 a P21 citují zrušenou část první zákona č. 194/2017 Sb. Od 3. 12. 2026 vychází česká úprava ze zákona č. 218/2026 Sb. spolu s přímo použitelným nařízením EU o gigabitové infrastruktuře.",
+          "ČTÚ je jednotné vnitrostátní digitální kontaktní místo. Zákon agendy jednotných informačních míst dělí: ČTÚ řeší přístup a koordinaci prací, MMR informace o povolování a výjimkách a ČÚZK informace o stávající infrastruktuře a evidenci plánovaných prací.",
+          "U existující fyzické infrastruktury se podle čl. 3 nařízení posuzuje přiměřená písemná žádost operátora. Podmínky včetně ceny mají být spravedlivé a přiměřené; u subjektů veřejného sektoru také nediskriminační. Český zákon upřesňuje obsah žádosti. Přístup k infrastruktuře uvnitř budovy řeší samostatně čl. 11.",
+          "Přístupový bod může být uvnitř i vně budovy. Umožňuje poskytovatelům veřejné sítě nebo oprávněným podnikům napojení na vnitřní infrastrukturu připravenou pro optická vlákna. Starší hranice 30 Mb/s v klíči proto není současnou definicí přístupového bodu."
         ],
-        "example": "Při návrhu bytového domu se řeší přístupový bod a vhodná vnitřní fyzická infrastruktura. Pro reálný návrh nestačí převzít samotnou hranici 30 Mb/s ze zkouškové otázky.",
-        "key": "ČTÚ = jednotné informační místo podle podkladu; přístup je nediskriminační; GIA mění požadavky na optickou připravenost.",
+        "example": "Pokud operátor řeší přístup ke stávající fyzické infrastruktuře, jeho kontaktem pro tuto agendu je ČTÚ. Potřebuje-li informace o existující infrastruktuře podle čl. 4, jednotným informačním místem je v této agendě ČÚZK.",
+        "key": "ČTÚ je kontaktní místo; konkrétní agendy se dělí. Přístupový bod slouží napojení na infrastrukturu připravenou pro optická vlákna.",
         "ids": [
           "P18",
           "P19",
@@ -13246,18 +13247,20 @@ const lectureData = [
           "correct": 0,
           "why": "Zkušební podklad a aktuální evropská úprava se musí rozlišit."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 218/2026 Sb., § 2, § 3, § 20 a § 21; nařízení (EU) 2024/1309, čl. 2 bod 11 a čl. 3, 10 a 11."
+        ]
       },
       {
         "title": "Přípolož a výjimky z povolování",
         "intro": "Přípolož je způsob koordinace komunikační infrastruktury s jinou liniovou stavbou, nikoli libovolné přidání kabelu.",
         "paragraphs": [
-          "Přípolož podle zákona 416/2009 Sb. je podzemní infrastruktura elektronických komunikací přikládaná k vymezené komunikaci, dráze či podzemní infrastruktuře, např. kanalizaci nebo energetickému vedení. Přípojka elektronických komunikací do 100 m podle otázky P24 nevyžaduje povolení záměru, pokud není vyžadováno závazné stanovisko EIA.",
-          "U přípolože je výjimka podle P25 podmíněna tím, že její ochranné pásmo nepřesáhne pásmo stavby, ke které se přikládá, a stavebníci mají dohodu o přípoloži určující práva, povinnosti a vzájemnou polohu. Obě podmínky je třeba splnit.",
-          "Výjimka z konkrétního povolení neznamená neexistenci vlastnických, bezpečnostních nebo jiných povinností. U skutečného záměru se ověří přesné aktuální znění § 2i."
+          "Přípolož je samostatná podzemní stavba infrastruktury elektronických komunikací přikládaná například ke komunikaci, dráze nebo k podzemní kanalizaci či energetickému vedení. Zůstává technicky oddělená od stavby, ke které se přikládá.",
+          "U přípojky elektronických komunikací je hranice pro zařazení mezi drobné stavby 100 m včetně. Od 1. 12. 2026 je pravidlo přímo v příloze č. 1 stavebního zákona. Ta současně vymezuje přípojku jako část sítě umožňující napojení místa vstupu do budovy nebo na pozemek, kde je koncový bod sítě, na nejbližší rozhraní veřejné komunikační sítě.",
+          "Přípolož nepotřebuje povolení stavebního úřadu ani závazné stanovisko či rozhodnutí památkové péče, jen když její ochranné pásmo nepřekročí hranici pásma druhé stavby a stavebníci uzavřeli dohodu o poloze, právech a povinnostech při provádění a provozu. Od 1. 12. 2026 je toto pravidlo v § 2i odst. 2 liniového zákona."
         ],
-        "example": "Dva investoři plánují společně koordinovat novou podzemní trasu. Ochranné pásmo přípolože zůstane uvnitř pásma hlavní stavby, ale chybí dohoda. Samotná poloha nepostačí pro uvedenou výjimku.",
-        "key": "Přípojka do 100 m s uvedenou výjimkou EIA; přípolož vyžaduje nepřesahující pásmo a dohodu.",
+        "example": "Pásmo plánované přípolože je uvnitř pásma jiné stavby, ale stavebníci se na vzájemné poloze a povinnostech nedohodli. Podmínky výjimky podle § 2i odst. 2 proto splněné nejsou.",
+        "key": "Přípojka: hranice 100 m pro drobnou stavbu. Přípolož: nepřesahující pásmo a dohoda stavebníků.",
         "ids": [
           "P23",
           "P24",
@@ -13271,91 +13274,94 @@ const lectureData = [
             "Ano, pokud je kabel optický."
           ],
           "correct": 0,
-          "why": "§ 2i odst. 3 stanoví souběžné podmínky."
+          "why": "§ 2i odst. 2 vyžaduje obě podmínky současně."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 416/2009 Sb., § 1 odst. 12 a § 2i odst. 2 a 3; zákon č. 283/2021 Sb., § 171 a příloha č. 1 odst. 1 písm. a) bod 37; zákon č. 215/2026 Sb., čl. I bod 661, čl. LXIV bod 19 a čl. LXXXV."
+        ]
       }
     ],
     "exam": [
       {
         "id": "P18",
-        "q": "Který orgán zabezpečuje činnost Jednotného informačního místa?",
+        "q": "Který úřad je podle zákona č. 218/2026 Sb. jednotným vnitrostátním digitálním kontaktním místem pro gigabitovou infrastrukturu?",
         "a": [
-          "Český telekomunikační úřad",
-          "Český statistický úřad",
-          "katastrální úřad",
-          "Česká obchodní inspekce"
+          "Český telekomunikační úřad.",
+          "Ministerstvo pro místní rozvoj.",
+          "Český úřad zeměměřický a katastrální.",
+          "Ministerstvo průmyslu a obchodu."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: ČTÚ = jednotné informační místo podle podkladu; přístup je nediskriminační; GIA mění požadavky na optickou připravenost. Právní opora: § 3 odst. 1 zákona č. 194/2017 Sb.."
+        "why": "ČTÚ je digitální kontaktní místo. Agendy jednotných informačních míst jsou rozdělené: ČTÚ řeší např. přístup a koordinaci prací, MMR postupy a výjimky z povolování a ČÚZK údaje o existující infrastruktuře a evidenci plánovaných prací."
       },
       {
         "id": "P19",
-        "q": "Za jakých podmínek umožní povinná osoba oprávněné osobě přístup k fyzické infrastruktuře podle zákona č. 194/2017 Sb., o opatřeních ke snížení nákladů na zavádění vysokorychlostních sítí elektronických komunikací?",
+        "q": "Za jakých základních podmínek se podle čl. 3 odst. 1 nařízení o gigabitové infrastruktuře umožňuje přístup k existující fyzické infrastruktuře?",
         "a": [
-          "za spravedlivých, přiměřených a nediskriminačních podmínek na základě žádosti a na její náklady",
-          "za libovolných diskriminačních podmínek",
-          "výhradně bez žádosti a zdarma",
-          "pouze na základě příbuzenského vztahu mezi osobami"
+          "Na základě přiměřené písemné žádosti operátora za spravedlivých a přiměřených podmínek včetně ceny; u subjektu veřejného sektoru také nediskriminačně.",
+          "Automaticky bez žádosti a vždy bezplatně.",
+          "Na základě ústní žádosti bez bližšího vymezení infrastruktury.",
+          "Jen pokud jde o stavbu ve vlastnictví obce, bez ohledu na podmínky."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: ČTÚ = jednotné informační místo podle podkladu; přístup je nediskriminační; GIA mění požadavky na optickou připravenost. Právní opora: § 4 odst. 1 zákona č. 194/2017 Sb.."
+        "why": "Žádost musí určit infrastrukturu, podmínky a časový rámec; český zákon doplňuje návrh práv a povinností. Nařízení připouští odmítnutí ze stanovených důvodů. Klíč popisuje dřívější úpravu, nikoli celý aktuální režim."
       },
       {
         "id": "P21",
-        "q": "Jak je přístupový bod budovy vymezen v otázce P21 podle zákona č. 194/2017 Sb. (nikoli podle nového GIA)?",
+        "q": "Co je přístupový bod budovy podle nařízení o gigabitové infrastruktuře?",
         "a": [
-          "fyzický bod, jehož prostřednictvím je více operátorům současně umožněno připojení k fyzické infrastruktuře uvnitř budovy připravené pro připojení o rychlosti nejméně 30 Mb/s",
-          "výhradně bod určený pro jediného operátora bez sdílení",
-          "pouze elektrická zásuvka bez komunikační infrastruktury",
-          "bod určený výhradně pro připojení o rychlosti nižší než 1 Mb/s"
+          "Fyzický bod uvnitř nebo vně budovy dostupný poskytovatelům veřejných sítí nebo oprávněným podnikům pro napojení na vnitřní infrastrukturu připravenou pro optická vlákna.",
+          "Pouze společná rozvodna uvnitř budovy s linkou o rychlosti nejméně 30 Mb/s.",
+          "Výhradně koncová zásuvka určená jednomu účastníkovi.",
+          "Každý bod na veřejném vedení bez možnosti napojení na infrastrukturu budovy."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: ČTÚ = jednotné informační místo podle podkladu; přístup je nediskriminační; GIA mění požadavky na optickou připravenost. Právní opora: § 2 písm. f) zákona č. 194/2017 Sb.."
+        "why": "Hranice 30 Mb/s patřila ke staré definici v klíči ČKAIT. Evropská definice je navázána na fyzickou infrastrukturu připravenou pro optická vlákna."
       },
       {
         "id": "P23",
-        "q": "Přípoloží se pro účely zákona č. 416/2009 Sb., o urychlení strategicky významné infrastruktury, rozumí…",
+        "q": "Co je přípolož podle liniového zákona?",
         "a": [
-          "podzemní stavba infrastruktury elektronických komunikací, která se přikládá stavbě pozemní komunikace, nebo dráhy, nebo k podzemní stavbě kanalizace, energetického vedení, veřejného osvětlení, produktovodu nebo vedení sítě elektronických komunikací",
-          "samostatná stavba rodinného domu vedle komunikace",
-          "výhradně nadzemní reklamní zařízení",
-          "pouze nová vodovodní přípojka bez infrastruktury elektronických komunikací"
+          "Podzemní stavba infrastruktury elektronických komunikací přikládaná ke komunikaci či dráze nebo k zákonem vyjmenované podzemní stavbě technické infrastruktury.",
+          "Každé nadzemní vedení souběžné se silnicí.",
+          "Výhradně kabel vložený jako součást stavby komunikace bez technického oddělení.",
+          "Každé nové potrubí vedené podél komunikace bez ohledu na účel."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Přípojka do 100 m s uvedenou výjimkou EIA; přípolož vyžaduje nepřesahující pásmo a dohodu. Právní opora: § 1 odst. 12 zákona č. 416/2009 Sb.."
+        "why": "Patří sem například přípolož k podzemní kanalizaci nebo energetickému vedení. Přípolož je samostatná stavba technicky oddělená od stavby, ke které se přikládá."
       },
       {
         "id": "P24",
-        "q": "Do jaké délky přípojky elektronických komunikací není podle studijního podkladu třeba povolení záměru, pokud není vyžadováno závazné stanovisko EIA?",
+        "q": "Do jaké délky řadí stavební zákon přípojku elektronických komunikací mezi drobné stavby?",
         "a": [
-          "Do 100 m.",
-          "do 25 m",
-          "do 50 m",
-          "do 250 m"
+          "Do 100 metrů včetně.",
+          "Do 50 metrů včetně.",
+          "Jen do 99 metrů; přesně 100 metrů už do limitu nespadá.",
+          "Bez délkového omezení pro každou přípojku."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Přípojka do 100 m s uvedenou výjimkou EIA; přípolož vyžaduje nepřesahující pásmo a dohodu. Právní opora: § 2i odst. 1 zákona č. 416/2009 Sb.."
+        "why": "Od 1. 12. 2026 upravuje tuto drobnou stavbu přímo příloha č. 1 stavebního zákona. Předchozí § 2i odst. 1 liniového zákona byl zrušen. Zařazení mezi drobné stavby samo neřeší ostatní povinnosti podle jiných předpisů."
       },
       {
         "id": "P25",
-        "q": "Kdy stavba přípolože nevyžaduje povolení stavebního úřadu, ani závazné stanovisko nebo rozhodnutí orgánu státní památkové péče?",
+        "q": "Kdy se podle § 2i odst. 2 u přípolože nevyžaduje povolení stavebního úřadu ani závazné stanovisko nebo rozhodnutí památkové péče?",
         "a": [
-          "pokud ochranné pásmo přípolože nepřekročí hranici ochranného pásma stavby, v jehož prostoru se přípolož přikládá, a stavebník přípolože a stavebník stavby, ke které se přípolož přikládá, uzavřeli dohodu o přípoloži, v níž sjednali svá práva a povinnosti při provádění stavby a následném provozování obou staveb a určili jejich vzájemnou polohu",
-          "vždy bez ohledu na ochranná pásma a dohodu",
-          "pouze na základě ústního souhlasu souseda",
-          "pokud ochranné pásmo přípolože překročí stávající ochranné pásmo bez jakékoli dohody"
+          "Když její ochranné pásmo nepřesáhne pásmo druhé stavby a stavebníci uzavřou dohodu o vzájemné poloze, právech a povinnostech při provádění i provozu staveb.",
+          "Stačí, aby ochranné pásmo nepřesáhlo druhé pásmo, i bez dohody.",
+          "Stačí dohoda stavebníků, i když ochranné pásmo přípolože přesahuje.",
+          "Stačí, že přípolož bude kratší než 100 metrů."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: Přípojka do 100 m s uvedenou výjimkou EIA; přípolož vyžaduje nepřesahující pásmo a dohodu. Právní opora: § 2i odst. 3 zákona č. 416/2009 Sb.."
+        "why": "Podmínky platí současně. Od 1. 12. 2026 jsou po přečíslování v odstavci 2. Limit 100 metrů z otázky P24 se týká přípojek elektronických komunikací, ne této výjimky pro přípolože."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "R1",

@@ -11586,28 +11586,130 @@
       "contentSha256": "3a2d9dcc409d6e67c5683c7e246d56a10a3df696f06b71e207e6fdc88497725d"
     },
     "P18": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 218/2026 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 53, P18; § 2 odst. 1 a 2",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2026/218"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 218/2026 Sb.",
+        "locator": "§ 2 odst. 1 a 2",
+        "source": "https://www.zakonyprolidi.cz/cs/2026-218",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "ČTÚ je digitální kontaktní místo. Agendy jednotných informačních míst jsou rozdělené: ČTÚ řeší např. přístup a koordinaci prací, MMR postupy a výjimky z povolování a ČÚZK údaje o existující infrastruktuře a evidenci plánovaných prací."
+      },
+      "contentSha256": "9c9a66349cbf811d6dfb40d5728d13309850cb6e8007a52e8a4490c96cbfaec6"
     },
     "P19": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "nařízení (EU) 2024/1309",
+        "locator": "ČKAIT, Pozemní stavby, str. 53, P19; čl. 3 odst. 1 a 5 nařízení (EU) 2024/1309; § 3 odst. 1 zákona č. 218/2026 Sb.",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://eur-lex.europa.eu/eli/reg/2024/1309/oj?locale=cs"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "nařízení (EU) 2024/1309",
+        "locator": "čl. 3 odst. 1 a 5 nařízení (EU) 2024/1309; § 3 odst. 1 zákona č. 218/2026 Sb.",
+        "source": "https://eur-lex.europa.eu/eli/reg/2024/1309/oj?locale=cs",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Žádost musí určit infrastrukturu, podmínky a časový rámec; český zákon doplňuje návrh práv a povinností. Nařízení připouští odmítnutí ze stanovených důvodů. Klíč popisuje dřívější úpravu, nikoli celý aktuální režim."
+      },
+      "contentSha256": "8f2aa0e0612b7e22ca33783aecb5a6a72a190c19325bb0f2a648211202f4ac1e"
     },
     "P21": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "nařízení (EU) 2024/1309",
+        "locator": "ČKAIT, Pozemní stavby, str. 53, P21; čl. 2 bod 11 a čl. 10 nařízení (EU) 2024/1309",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://eur-lex.europa.eu/eli/reg/2024/1309/oj?locale=cs"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "nařízení (EU) 2024/1309",
+        "locator": "čl. 2 bod 11 a čl. 10 nařízení (EU) 2024/1309",
+        "source": "https://eur-lex.europa.eu/eli/reg/2024/1309/oj?locale=cs",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Hranice 30 Mb/s patřila ke staré definici v klíči ČKAIT. Evropská definice je navázána na fyzickou infrastrukturu připravenou pro optická vlákna."
+      },
+      "contentSha256": "677ba944c1d1bd0e906b5288e7b94529c33751454064e1a4e0779cb78455b93e"
     },
     "P23": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 416/2009 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 53, P23; § 1 odst. 12; § 2i odst. 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2009/416"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 416/2009 Sb.",
+        "locator": "§ 1 odst. 12; § 2i odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2009-416",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Patří sem například přípolož k podzemní kanalizaci nebo energetickému vedení. Přípolož je samostatná stavba technicky oddělená od stavby, ke které se přikládá."
+      },
+      "contentSha256": "f339d7c5bbb40018934a50be218bb67a25d7101b8e9944609c500b632e92cc10"
     },
     "P24": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 283/2021 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 53, P24; § 171 a příloha č. 1 odst. 1 písm. a) bod 37",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2021/283"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 283/2021 Sb.",
+        "locator": "§ 171 a příloha č. 1 odst. 1 písm. a) bod 37",
+        "source": "https://www.zakonyprolidi.cz/cs/2021-283",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Od 1. 12. 2026 upravuje tuto drobnou stavbu přímo příloha č. 1 stavebního zákona. Předchozí § 2i odst. 1 liniového zákona byl zrušen. Zařazení mezi drobné stavby samo neřeší ostatní povinnosti podle jiných předpisů."
+      },
+      "contentSha256": "408d33b2f748afd35f63d1af50a2e07e4324740f140a2d8e25e789c2395f812b"
     },
     "P25": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 416/2009 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 53, P25; § 2i odst. 2 písm. a) a b)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2009/416"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 416/2009 Sb.",
+        "locator": "§ 2i odst. 2 písm. a) a b)",
+        "source": "https://www.zakonyprolidi.cz/cs/2009-416",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Podmínky platí současně. Od 1. 12. 2026 jsou po přečíslování v odstavci 2. Limit 100 metrů z otázky P24 se týká přípojek elektronických komunikací, ne této výjimky pro přípolože."
+      },
+      "contentSha256": "dbbaab03b11b5daac66bcbd400846bd973e52aaa3a29c81a8bf466b85c9fbbf0"
     },
     "R1": {
       "pass1": null,
@@ -13059,8 +13161,25 @@
       "contentSha256": "1e94f7d4bb1bae8783a755f82f68b2811c51f312bf422dd5becd56c50a41c09b"
     },
     "P2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Sdílení infrastruktury a přípolože",
+        "locator": "ČKAIT, Pozemní stavby, str. 53",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno šest otázek příslušných k P2."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Sdílení infrastruktury a přípolože",
+        "locator": "§ 2 a 3 zákona č. 218/2026 Sb.; čl. 2, 3, 10 a 11 nařízení (EU) 2024/1309; § 171 a příloha č. 1 stavebního zákona; § 1 a § 2i liniového zákona",
+        "source": "https://e-sbirka.gov.cz/sb/2026/218",
+        "version": "Právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Ověřeno rozdělení informačních míst, pravidla přístupu, aktuální definice, limit přípojky a souběžné podmínky přípolože."
+      },
+      "contentSha256": "04e24639f72b87b1f217ad1e39a532820bc8b0f7f14708c3d9978e751567050c"
     },
     "R1": {
       "pass1": null,

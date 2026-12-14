@@ -4019,7 +4019,7 @@
   },
   {
     "id": "P19",
-    "q": "Za jakých podmínek umožní povinná osoba oprávněné osobě přístup k fyzické infrastruktuře podle zákona č. 194/2017 Sb., o opatřeních ke snížení nákladů na zavádění vysokorychlostních sítí elektronických komunikací?",
+    "q": "Za jakých podmínek umožní povinná osoba oprávněné osobě přístup k fyzické infrastruktuře podle zákona č. 194/2017 Sb., o koordinaci staveb a opatřeních ke snížení nákladů na zavádění vysokorychlostních sítí elektronických komunikací?",
     "a": "za spravedlivých, přiměřených a nediskriminačních podmínek na základě žádosti a na její náklady",
     "src": "§ 4 odst. 1 zákona č. 194/2017 Sb.",
     "topic": "P"
@@ -4041,15 +4041,15 @@
   {
     "id": "P24",
     "q": "Do jaké délky přípojky elektronických komunikací není třeba rozhodnutí o povolení záměru podle stavebního zákona?",
-    "a": "do délky 100 m; to neplatí v případech, kdy je vyžadováno závazné stanovisko k posouzení vlivů provedení v záměru na životní prostředí podle zákona o posuzování vlivů na životní prostředí",
-    "src": "§ 2i odst. 1 zákona č. 416/2009 Sb.",
+    "a": "do délky 100 m",
+    "src": "§171 a příl. č. 1 odst. a bod 37 zákona č. 283/2021 Sb.",
     "topic": "P"
   },
   {
     "id": "P25",
     "q": "Kdy stavba přípolože nevyžaduje povolení stavebního úřadu, ani závazné stanovisko nebo rozhodnutí orgánu státní památkové péče?",
     "a": "pokud ochranné pásmo přípolože nepřekročí hranici ochranného pásma stavby, v jehož prostoru se přípolož přikládá, a stavebník přípolože a stavebník stavby, ke které se přípolož přikládá, uzavřeli dohodu o přípoloži, v níž sjednali svá práva a povinnosti při provádění stavby a následném provozování obou staveb a určili jejich vzájemnou polohu",
-    "src": "§ 2i odst. 3 zákona č. 416/2009 Sb.",
+    "src": "§ 2i odst. 2 zákona č. 416/2009 Sb.",
     "topic": "P"
   },
   {

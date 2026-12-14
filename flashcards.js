@@ -232,10 +232,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "P23": [
-    "Co je přípolož podle zákona č. 416/2009 Sb.?",
-    null
-  ],
   "R1": [
     "Co je energetická náročnost budovy?",
     null

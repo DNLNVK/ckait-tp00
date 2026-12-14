@@ -2106,6 +2106,46 @@ const legalReviewNotes = {
     "exam": "jedná se o část sítě elektronických komunikací, která umožňuje připojení koncového bodu vstupu komunikačního vedení do budovy nebo na pozemek s koncovým bodem",
     "law": "Ne. Od 3. 12. 2026 je část první zákona č. 194/2017 Sb., do níž patřilo, zrušená.",
     "note": "Původní klíč popisuje přípojku jako část sítě umožňující propojení vstupu vedení do budovy nebo na pozemek s koncovým bodem. Je veden jako zkušební podklad; citované ustanovení již není účinné. Pro zavádění sítí s velmi vysokou kapacitou nyní platí zákon č. 218/2026 Sb. spolu s nařízením (EU) 2024/1309."
+  },
+  "P18": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 2 odst. 1 a 2, zákon č. 218/2026 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2026/218",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2026-218",
+    "exam": "Český telekomunikační úřad",
+    "law": "Český telekomunikační úřad.",
+    "note": "ČTÚ je digitální kontaktní místo. Agendy jednotných informačních míst jsou rozdělené: ČTÚ řeší např. přístup a koordinaci prací, MMR postupy a výjimky z povolování a ČÚZK údaje o existující infrastruktuře a evidenci plánovaných prací."
+  },
+  "P19": {
+    "status": "difference",
+    "checked": "2026-12-14",
+    "reference": "čl. 3 odst. 1 a 5 nařízení (EU) 2024/1309; § 3 odst. 1 zákona č. 218/2026 Sb., nařízení (EU) 2024/1309",
+    "source": "https://eur-lex.europa.eu/eli/reg/2024/1309/oj?locale=cs",
+    "supportingSource": "https://eur-lex.europa.eu/eli/reg/2024/1309/oj?locale=cs",
+    "exam": "za spravedlivých, přiměřených a nediskriminačních podmínek na základě žádosti a na její náklady",
+    "law": "Na základě přiměřené písemné žádosti operátora za spravedlivých a přiměřených podmínek včetně ceny; u subjektu veřejného sektoru také nediskriminačně.",
+    "note": "Žádost musí určit infrastrukturu, podmínky a časový rámec; český zákon doplňuje návrh práv a povinností. Nařízení připouští odmítnutí ze stanovených důvodů. Klíč popisuje dřívější úpravu, nikoli celý aktuální režim."
+  },
+  "P21": {
+    "status": "difference",
+    "checked": "2026-12-14",
+    "reference": "čl. 2 bod 11 a čl. 10 nařízení (EU) 2024/1309, nařízení (EU) 2024/1309",
+    "source": "https://eur-lex.europa.eu/eli/reg/2024/1309/oj?locale=cs",
+    "supportingSource": "https://eur-lex.europa.eu/eli/reg/2024/1309/oj?locale=cs",
+    "exam": "fyzický bod, jehož prostřednictvím je více operátorům současně umožněno připojení k fyzické infrastruktuře uvnitř budovy připravené pro připojení o rychlosti nejméně 30 Mb/s",
+    "law": "Fyzický bod uvnitř nebo vně budovy dostupný poskytovatelům veřejných sítí nebo oprávněným podnikům pro napojení na vnitřní infrastrukturu připravenou pro optická vlákna.",
+    "note": "Hranice 30 Mb/s patřila ke staré definici v klíči ČKAIT. Evropská definice je navázána na fyzickou infrastrukturu připravenou pro optická vlákna."
+  },
+  "P24": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 171 a příloha č. 1 odst. 1 písm. a) bod 37, zákon č. 283/2021 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2021/283",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2021-283",
+    "exam": "do délky 100 m",
+    "law": "Do 100 metrů včetně.",
+    "note": "Od 1. 12. 2026 upravuje tuto drobnou stavbu přímo příloha č. 1 stavebního zákona. Předchozí § 2i odst. 1 liniového zákona byl zrušen. Zařazení mezi drobné stavby samo neřeší ostatní povinnosti podle jiných předpisů."
   }
 };
 const legalEdition='2026-11-25';

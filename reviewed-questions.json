@@ -6667,60 +6667,76 @@
     "src": "§ 20 bod 1 a § 21 zákona č. 218/2026 Sb.; dřívější § 2 písm. i) zákona č. 194/2017 Sb. – zákon č. 218/2026 Sb."
   },
   "P18": {
+    "q": "Který úřad je podle zákona č. 218/2026 Sb. jednotným vnitrostátním digitálním kontaktním místem pro gigabitovou infrastrukturu?",
     "options": [
-      "Český telekomunikační úřad",
-      "Český statistický úřad",
-      "katastrální úřad",
-      "Česká obchodní inspekce"
+      "Český telekomunikační úřad.",
+      "Ministerstvo pro místní rozvoj.",
+      "Český úřad zeměměřický a katastrální.",
+      "Ministerstvo průmyslu a obchodu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 1 a 2 – zákon č. 218/2026 Sb."
   },
   "P19": {
+    "q": "Za jakých základních podmínek se podle čl. 3 odst. 1 nařízení o gigabitové infrastruktuře umožňuje přístup k existující fyzické infrastruktuře?",
     "options": [
-      "za spravedlivých, přiměřených a nediskriminačních podmínek na základě žádosti a na její náklady",
-      "za libovolných diskriminačních podmínek",
-      "výhradně bez žádosti a zdarma",
-      "pouze na základě příbuzenského vztahu mezi osobami"
+      "Na základě přiměřené písemné žádosti operátora za spravedlivých a přiměřených podmínek včetně ceny; u subjektu veřejného sektoru také nediskriminačně.",
+      "Automaticky bez žádosti a vždy bezplatně.",
+      "Na základě ústní žádosti bez bližšího vymezení infrastruktury.",
+      "Jen pokud jde o stavbu ve vlastnictví obce, bez ohledu na podmínky."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "čl. 3 odst. 1 a 5 nařízení (EU) 2024/1309; § 3 odst. 1 zákona č. 218/2026 Sb. – nařízení (EU) 2024/1309"
   },
   "P21": {
+    "q": "Co je přístupový bod budovy podle nařízení o gigabitové infrastruktuře?",
     "options": [
-      "fyzický bod, jehož prostřednictvím je více operátorům současně umožněno připojení k fyzické infrastruktuře uvnitř budovy připravené pro připojení o rychlosti nejméně 30 Mb/s",
-      "výhradně bod určený pro jediného operátora bez sdílení",
-      "pouze elektrická zásuvka bez komunikační infrastruktury",
-      "bod určený výhradně pro připojení o rychlosti nižší než 1 Mb/s"
+      "Fyzický bod uvnitř nebo vně budovy dostupný poskytovatelům veřejných sítí nebo oprávněným podnikům pro napojení na vnitřní infrastrukturu připravenou pro optická vlákna.",
+      "Pouze společná rozvodna uvnitř budovy s linkou o rychlosti nejméně 30 Mb/s.",
+      "Výhradně koncová zásuvka určená jednomu účastníkovi.",
+      "Každý bod na veřejném vedení bez možnosti napojení na infrastrukturu budovy."
     ],
     "kind": "curated",
-    "q": "Jak je přístupový bod budovy vymezen v otázce P21 podle zákona č. 194/2017 Sb. (nikoli podle nového GIA)?"
+    "sourceCompared": "2026-11-25",
+    "src": "čl. 2 bod 11 a čl. 10 nařízení (EU) 2024/1309 – nařízení (EU) 2024/1309"
   },
   "P23": {
+    "q": "Co je přípolož podle liniového zákona?",
     "options": [
-      "podzemní stavba infrastruktury elektronických komunikací, která se přikládá stavbě pozemní komunikace, nebo dráhy, nebo k podzemní stavbě kanalizace, energetického vedení, veřejného osvětlení, produktovodu nebo vedení sítě elektronických komunikací",
-      "samostatná stavba rodinného domu vedle komunikace",
-      "výhradně nadzemní reklamní zařízení",
-      "pouze nová vodovodní přípojka bez infrastruktury elektronických komunikací"
-    ],
-    "kind": "curated"
-  },
-  "P24": {
-    "options": [
-      "Do 100 m.",
-      "do 25 m",
-      "do 50 m",
-      "do 250 m"
+      "Podzemní stavba infrastruktury elektronických komunikací přikládaná ke komunikaci či dráze nebo k zákonem vyjmenované podzemní stavbě technické infrastruktury.",
+      "Každé nadzemní vedení souběžné se silnicí.",
+      "Výhradně kabel vložený jako součást stavby komunikace bez technického oddělení.",
+      "Každé nové potrubí vedené podél komunikace bez ohledu na účel."
     ],
     "kind": "curated",
-    "q": "Do jaké délky přípojky elektronických komunikací není podle studijního podkladu třeba povolení záměru, pokud není vyžadováno závazné stanovisko EIA?"
+    "sourceCompared": "2026-11-25",
+    "src": "§ 1 odst. 12; § 2i odst. 3 – zákon č. 416/2009 Sb."
+  },
+  "P24": {
+    "q": "Do jaké délky řadí stavební zákon přípojku elektronických komunikací mezi drobné stavby?",
+    "options": [
+      "Do 100 metrů včetně.",
+      "Do 50 metrů včetně.",
+      "Jen do 99 metrů; přesně 100 metrů už do limitu nespadá.",
+      "Bez délkového omezení pro každou přípojku."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 171 a příloha č. 1 odst. 1 písm. a) bod 37 – zákon č. 283/2021 Sb."
   },
   "P25": {
+    "q": "Kdy se podle § 2i odst. 2 u přípolože nevyžaduje povolení stavebního úřadu ani závazné stanovisko nebo rozhodnutí památkové péče?",
     "options": [
-      "pokud ochranné pásmo přípolože nepřekročí hranici ochranného pásma stavby, v jehož prostoru se přípolož přikládá, a stavebník přípolože a stavebník stavby, ke které se přípolož přikládá, uzavřeli dohodu o přípoloži, v níž sjednali svá práva a povinnosti při provádění stavby a následném provozování obou staveb a určili jejich vzájemnou polohu",
-      "vždy bez ohledu na ochranná pásma a dohodu",
-      "pouze na základě ústního souhlasu souseda",
-      "pokud ochranné pásmo přípolože překročí stávající ochranné pásmo bez jakékoli dohody"
+      "Když její ochranné pásmo nepřesáhne pásmo druhé stavby a stavebníci uzavřou dohodu o vzájemné poloze, právech a povinnostech při provádění i provozu staveb.",
+      "Stačí, aby ochranné pásmo nepřesáhlo druhé pásmo, i bez dohody.",
+      "Stačí dohoda stavebníků, i když ochranné pásmo přípolože přesahuje.",
+      "Stačí, že přípolož bude kratší než 100 metrů."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2i odst. 2 písm. a) a b) – zákon č. 416/2009 Sb."
   },
   "R1": {
     "options": [
