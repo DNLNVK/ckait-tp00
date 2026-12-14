@@ -2926,6 +2926,13 @@
     "topic": "J"
   },
   {
+    "id": "J2",
+    "q": "Konstrukční části (dílce, prvky) se podle ČSN 73 0810 - Požární bezpečnost staveb - společná ustanovení třídí v závislosti na teple uvolňovaném z těchto částí při požáru, vlivu na stabilitu a únosnost konstrukčních částí na druhy",
+    "a": "DP1, DP2 a DP3",
+    "src": "čl. 3.2.1 ČSN 73 0810 Požární bezpečnost staveb - společná ustanovení",
+    "topic": "J"
+  },
+  {
     "id": "J3",
     "q": "Požární bezpečnost stavebního objektu je podle ČSN 73 0802 - Požární bezpečnost staveb – nevýrobní objekty charakterizována",
     "a": "stupněm požární bezpečnosti jednotlivých požárních úseků, na které je stavební objekt rozdělen",

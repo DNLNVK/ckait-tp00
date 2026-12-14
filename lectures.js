@@ -10125,7 +10125,7 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "J",
-    "source": "ČKAIT, vydání V1 ze 4. 12. 2026, str. 39–43; vyhlášky č. 23/2008 Sb. a č. 246/2001 Sb.; nařízení (EU) 2024/3110. Předpisy ověřeny k 11. 12. 2026. U J1 a J3 je doložen klíč ČKAIT; přímé ověření článků ČSN 73 0802 zatím chybí.",
+    "source": "ČKAIT, vydání V1 ze 4. 12. 2026, str. 39–43; vyhlášky č. 23/2008 Sb. a č. 246/2001 Sb.; nařízení (EU) 2024/3110. Předpisy ověřeny k 11. 12. 2026. U J1, J2 a J3 je doložen klíč ČKAIT; přímé ověření citovaných článků ČSN 73 0802 a ČSN 73 0810 zatím chybí.",
     "blocks": [
       {
         "title": "Požární riziko, úseky a ochrana okolí",
@@ -10163,6 +10163,7 @@ const lectureData = [
         "title": "Požární odolnost, reakce na oheň a odstupy",
         "intro": "Požární odolnost konstrukce není totéž co reakce materiálu na oheň. Rozlišuj také požární odstup od běžného stavebního odstupu.",
         "paragraphs": [
+          "Podle klíče ČKAIT se pro druhy konstrukčních částí používá označení DP1, DP2 a DP3. Ani jedno z těchto označení nevyjadřuje počet minut požární odolnosti nebo třídu reakce výrobku na oheň.",
           "Pro požárně dělicí a nosné konstrukce stavby se třemi a více nadzemními podlažími vychází § 5 odst. 2 obecně z nejméně 30 minut, pokud norma nevyžaduje více. U požárně dělicí a nosné konstrukce posledního nadzemního podlaží a požárního úseku bez požárního rizika odkazuje druhá věta přímo na normy z přílohy č. 1 části 2. U staveb zdravotnických zařízení a zařízení sociální péče řeší hodnotu 30 minut samostatně § 18 odst. 3.",
           "Cfl-s1 je minimální třída reakce na oheň pro nášlapnou vrstvu podlahy chráněné únikové cesty; pro výrobky systému ochrany před bleskem předpis uvádí nejméně A2. Střešní plášť v požárně nebezpečném prostoru má podle § 7 klasifikaci BROOF(t3) pro požadovaný sklon.",
           "Pro vymezení požárně nebezpečného prostoru se použije vyšší z odstupové a bezpečnostní vzdálenosti. Vyhláška řeší i vybrané sklady a technologie. Pokud požární úsek rodinného domu nebo stavby pro rodinnou rekreaci nepřesáhne 600 m², § 15 odst. 2 do něj zahrnuje vymezenou jednotlivou garáž nebo přístřešek.",
@@ -10171,6 +10172,7 @@ const lectureData = [
         "example": "Při předpokládané době evakuace 12 minut vychází dvojnásobek na 24 minut. Při kapacitě přes 2 500 osob se ale podle § 19 odst. 8 uplatní nejméně 30 minut.",
         "key": "Odolnost = čas/funkce, reakce = chování výrobku, odstup = větší rozhodná vzdálenost.",
         "ids": [
+          "J2",
           "J10",
           "J11",
           "J13",
@@ -10192,7 +10194,8 @@ const lectureData = [
           "why": "Reakce na oheň a požární odolnost jsou různé klasifikace."
         },
         "sourceNotes": [
-          "Vyhláška č. 23/2008 Sb., § 5 odst. 2, § 7, § 9 odst. 2, § 10 odst. 3, § 11 odst. 1, 3 a 4, § 15 odst. 2, § 18 odst. 3, § 19 odst. 8."
+          "Vyhláška č. 23/2008 Sb., § 5 odst. 2, § 7, § 9 odst. 2, § 10 odst. 3, § 11 odst. 1, 3 a 4, § 15 odst. 2, § 18 odst. 3, § 19 odst. 8.",
+          "J2: ČKAIT V1, str. 39; označení dokládá také sborník ČVUT Zapálení (2022). Článek 3.2.1 ČSN 73 0810 uvedený v klíči zatím nebyl přímo ověřen."
         ]
       }
     ],
@@ -10209,6 +10212,19 @@ const lectureData = [
         "correct": 0,
         "block": 0,
         "why": "Studijní pomůcka vychází z klíče ČKAIT. Související cíle ochrany osob, zvířat a majetku uvádí i § 1 písm. a) vyhlášky č. 246/2001 Sb."
+      },
+      {
+        "id": "J2",
+        "q": "Jak se označují tři druhy konstrukčních částí v klíči ČKAIT k ČSN 73 0810?",
+        "a": [
+          "DP1, DP2 a DP3.",
+          "R, E a I.",
+          "A1, A2 a B.",
+          "15, 30 a 60 minut."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "DP1, DP2 a DP3 označují druhy konstrukčních částí. Minuty vyjadřují dobu požární odolnosti a A1, A2 či B označují třídy reakce na oheň. Odpověď je doložena klíčem ČKAIT; citovaný článek normy čeká na přímou kontrolu."
       },
       {
         "id": "J3",
@@ -10391,7 +10407,7 @@ const lectureData = [
         "why": "Pokud prostor slouží více než 2 500 osobám, zůstává dvojnásobek doby evakuace, ale dolní hranice se zvyšuje na 30 minut."
       }
     ],
-    "masteryRevision": 1
+    "masteryRevision": 2
   },
   {
     "code": "J2",

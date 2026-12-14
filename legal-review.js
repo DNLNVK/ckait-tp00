@@ -1599,7 +1599,7 @@ const legalReviewNotes = {
   },
   "J1": {
     "status": "blocked",
-    "checked": "2026-12-11",
+    "checked": "2026-12-14",
     "reference": "ČKAIT odkazuje na čl. 3.1, ČSN 73 0802 ed. 2",
     "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
     "supportingSource": "https://e-sbirka.gov.cz/sb/2001/246",
@@ -1607,9 +1607,19 @@ const legalReviewNotes = {
     "law": "Studijní pomůcka vychází z klíče ČKAIT. Související cíle ochrany osob, zvířat a majetku uvádí i § 1 písm. a) vyhlášky č. 246/2001 Sb.",
     "note": "Ověřen je klíč ČKAIT. Přesné znění a umístění citované definice v platné ČSN vyžaduje přístup k normě. Otázka se nyní nepoužívá v bodované simulaci."
   },
+  "J2": {
+    "status": "blocked",
+    "checked": "2026-12-14",
+    "reference": "ČKAIT odkazuje na čl. 3.2.1, ČSN 73 0810",
+    "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=500067",
+    "supportingSource": "https://pozar.fsv.cvut.cz/wp-content/uploads/2023/11/Zapaleni_sbornik_2022_WEB_FINAL.pdf#page=16",
+    "exam": "Druhy DP1, DP2 a DP3.",
+    "law": "DP1, DP2 a DP3 označují druhy konstrukčních částí. Minuty vyjadřují dobu požární odolnosti a A1, A2 či B označují třídy reakce na oheň. Odpověď je doložena klíčem ČKAIT; citovaný článek normy čeká na přímou kontrolu.",
+    "note": "Ověřen je klíč ČKAIT a veřejný odborný podklad ČVUT. Znění citovaného článku čeká na přímou kontrolu. Otázka se nyní nepoužívá v bodované simulaci."
+  },
   "J3": {
     "status": "blocked",
-    "checked": "2026-12-11",
+    "checked": "2026-12-14",
     "reference": "ČKAIT odkazuje na čl. 7.1, ČSN 73 0802 ed. 2",
     "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
     "supportingSource": "https://e-sbirka.gov.cz/sb/2008/23",
@@ -1639,7 +1649,7 @@ const legalReviewNotes = {
   },
   "J4": {
     "status": "blocked",
-    "checked": "2026-12-11",
+    "checked": "2026-12-14",
     "reference": "ČKAIT odkazuje na čl. 9.11.2, ČSN 73 0802 ed. 2",
     "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
     "supportingSource": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
@@ -1649,7 +1659,7 @@ const legalReviewNotes = {
   },
   "J6": {
     "status": "blocked",
-    "checked": "2026-12-11",
+    "checked": "2026-12-14",
     "reference": "ČKAIT odkazuje na čl. 3.1, ČSN 73 0831",
     "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=88381",
     "supportingSource": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=88381",
@@ -1659,7 +1669,7 @@ const legalReviewNotes = {
   },
   "J8": {
     "status": "blocked",
-    "checked": "2026-12-11",
+    "checked": "2026-12-14",
     "reference": "ČKAIT odkazuje na čl. 3.22, ČSN 73 0802 ed. 2",
     "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
     "supportingSource": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
@@ -1669,7 +1679,7 @@ const legalReviewNotes = {
   },
   "J37": {
     "status": "blocked",
-    "checked": "2026-12-11",
+    "checked": "2026-12-14",
     "reference": "ČKAIT odkazuje na čl. 9.1.1, ČSN 73 0802 ed. 2",
     "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
     "supportingSource": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
@@ -1679,7 +1689,7 @@ const legalReviewNotes = {
   },
   "J38": {
     "status": "blocked",
-    "checked": "2026-12-11",
+    "checked": "2026-12-14",
     "reference": "ČKAIT odkazuje na čl. 3.24, ČSN 73 0802 ed. 2",
     "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
     "supportingSource": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
@@ -1689,7 +1699,7 @@ const legalReviewNotes = {
   },
   "J39": {
     "status": "blocked",
-    "checked": "2026-12-11",
+    "checked": "2026-12-14",
     "reference": "ČKAIT odkazuje na čl. 9.4.1, ČSN 73 0802 ed. 2",
     "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
     "supportingSource": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",

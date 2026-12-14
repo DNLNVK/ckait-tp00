@@ -5,6 +5,7 @@ const bank=JSON.parse(read('questions.json')),review=JSON.parse(read('reviewed-q
 const ids=new Set(bank.map(x=>x.id));assert.equal(ids.size,bank.length);assert.equal(Object.keys(review).length,bank.length);
 const officialPsIds=new Set(JSON.parse(read('reviews/official-ps-2026-11-25.json')).map(x=>x.id));
 assert.deepEqual(bank.filter(q=>!officialPsIds.has(q.id)).map(q=>q.id),[],'Study bank must stay within the official Pozemní stavby set');
+assert.deepEqual([...officialPsIds].filter(id=>!ids.has(id)),[],'Every official Pozemní stavby question must be in the study bank');
 const answer=(a,i,label)=>{assert.ok(Array.isArray(a)&&a.length>=2,label);assert.ok(a.every(x=>typeof x==='string'&&x.trim()),label);assert.ok(Number.isInteger(i)&&i>=0&&i<a.length,label);assert.equal(new Set(a.map(x=>x.trim().toLowerCase())).size,a.length,label)};
 for(const c of bank){assert.ok(c.q.trim()&&c.a.trim(),c.id);const r=review[c.id];assert.ok(r,c.id);if(r.kind==='reference'){assert.equal(r.options.length,0,c.id);assert.ok(r.reason,c.id)}else{assert.ok([2,4].includes(r.options.length),c.id);answer(r.options,0,c.id)}}
 const covered=new Set();let blocks=0,exams=0;
@@ -37,6 +38,12 @@ const ledger=JSON.parse(read('content-review.json'));assert.equal(ledger.schema,
 let pending=0,total=0;
 for(const [group,keys] of [[ledger.questions,bank.map(c=>c.id)],[ledger.chapters,lectures.map(c=>c.code)]]){
  assert.equal(Object.keys(group).length,keys.length);for(const id of keys){total++;const row=group[id];assert.ok(row,id);for(const k of ['pass1','pass2']){const p=row[k];if(p===null)continue;assert.ok(['accepted','blocked'].includes(p.status),id);for(const field of ['document','locator','source','version','checked','findings'])assert.ok(typeof p[field]==='string'&&p[field].trim(),id+' '+field);assert.match(p.checked,/^\d{4}-\d{2}-\d{2}$/)}if(row.pass1?.status!=='accepted'||row.pass2?.status!=='accepted')pending++;if(row.pass2?.status==='accepted')assert.equal(row.pass1?.status,'accepted',id)}
+}
+const eligible=vm.runInNewContext(read('exam.js')+';exEligible',{reviewedQuestions:review,legalReviewNotes:notes});
+for(const [id,row] of Object.entries(ledger.questions)){
+ if(row.pass2?.status!=='blocked')continue;
+ assert.equal(notes[id]?.status,'blocked',id+' missing unresolved-source notice');
+ assert.equal(eligible(id),false,id+' must stay out of the scored simulation');
 }
 console.log('Content review documentation: '+(total-pending)+' / '+total+' two-pass accepted');
 if(process.env.ACADEMY_RELEASE==='1')assert.equal(pending,0,'Academy 1.0 blocked: unfinished two-pass content review');

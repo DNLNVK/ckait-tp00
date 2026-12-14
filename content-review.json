@@ -8333,12 +8333,12 @@
     "J1": {
       "pass1": {
         "status": "accepted",
-        "document": "ČSN 73 0802 ed. 2",
+        "document": "ČKAIT – Pozemní stavby",
         "locator": "ČKAIT, Pozemní stavby, str. 39, J1; ČKAIT odkazuje na čl. 3.1",
         "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
         "version": "V1, 4. 12. 2026",
-        "checked": "2026-12-11",
-        "findings": "Porovnáno se zkušebním klíčem. Znění normy nebylo součástí veřejného podkladu."
+        "checked": "2026-12-14",
+        "findings": "Odpověď a odkaz znovu porovnány s vydáním V1. Studijní výklad a karta rozlišují zkušební klíč a dosud neověřený článek normy."
       },
       "pass2": {
         "status": "blocked",
@@ -8346,20 +8346,41 @@
         "locator": "ČKAIT odkazuje na čl. 3.1",
         "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
         "version": "Platná edice v katalogu ČAS; úplné normové znění neověřeno",
-        "checked": "2026-12-11",
+        "checked": "2026-12-14",
         "findings": "Potřebné přímé ověření příslušného článku normy. Studijní pomůcka vychází z klíče ČKAIT. Související cíle ochrany osob, zvířat a majetku uvádí i § 1 písm. a) vyhlášky č. 246/2001 Sb."
       },
-      "contentSha256": "fce299b85a2c1808ab331ea34735de01360c9f09b020c515fef007aca23531a1"
+      "contentSha256": "57fc9cfccd1879dc746ebe68b23cf03046ee44a1b4529a9e905a1cb0768b5dbd"
+    },
+    "J2": {
+      "pass1": {
+        "status": "accepted",
+        "document": "ČKAIT – Pozemní stavby",
+        "locator": "str. 39, J2; odkaz na ČSN 73 0810, čl. 3.2.1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Klíč uvádí druhy DP1, DP2 a DP3. Výuková otázka, karta a ověření kapitoly používají stejný klíč."
+      },
+      "pass2": {
+        "status": "blocked",
+        "document": "ČSN 73 0810",
+        "locator": "ČKAIT odkazuje na čl. 3.2.1",
+        "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=500067",
+        "version": "Vydání 2016, Z1 a Opr. 1 podle katalogu ČAS; úplné normové znění neověřeno",
+        "checked": "2026-12-14",
+        "findings": "Veřejný odborný sborník ČVUT z roku 2022 potvrzuje užívání označení DP1 až DP3. Katalog ČAS potvrzuje vydání a změny. Ani jeden zdroj nenahrazuje přímou kontrolu citovaného článku."
+      },
+      "contentSha256": "38e70cd79815e30c0dc0feb50d9fa9f3811a1ea272352320710db56896119784"
     },
     "J3": {
       "pass1": {
         "status": "accepted",
-        "document": "ČSN 73 0802 ed. 2",
+        "document": "ČKAIT – Pozemní stavby",
         "locator": "ČKAIT, Pozemní stavby, str. 40, J3; ČKAIT odkazuje na čl. 7.1",
         "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
         "version": "V1, 4. 12. 2026",
-        "checked": "2026-12-11",
-        "findings": "Porovnáno se zkušebním klíčem. Znění normy nebylo součástí veřejného podkladu."
+        "checked": "2026-12-14",
+        "findings": "Odpověď a odkaz znovu porovnány s vydáním V1. Studijní výklad a karta rozlišují zkušební klíč a dosud neověřený článek normy."
       },
       "pass2": {
         "status": "blocked",
@@ -8367,20 +8388,20 @@
         "locator": "ČKAIT odkazuje na čl. 7.1",
         "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
         "version": "Platná edice v katalogu ČAS; úplné normové znění neověřeno",
-        "checked": "2026-12-11",
+        "checked": "2026-12-14",
         "findings": "Potřebné přímé ověření příslušného článku normy. Základ a podmínky pro stanovení stupně požární bezpečnosti obsahuje i § 4 vyhlášky č. 23/2008 Sb.; znění článku normy nebylo přímo ověřeno."
       },
-      "contentSha256": "3c6f863625cd04fbaa48d73b9b918b1fdcecce51cf40d7a9a6d2216cf5faa648"
+      "contentSha256": "cbac119920c4128dedbd7f58547154a832255427c6229eebf862d6e86a86c551"
     },
     "J4": {
       "pass1": {
         "status": "accepted",
-        "document": "ČSN 73 0802 ed. 2",
+        "document": "ČKAIT – Pozemní stavby",
         "locator": "ČKAIT, Pozemní stavby, str. 40, J4; ČKAIT odkazuje na čl. 9.11.2",
         "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
         "version": "V1, 4. 12. 2026",
-        "checked": "2026-12-11",
-        "findings": "Porovnáno se zkušebním klíčem. Znění normy nebylo součástí veřejného podkladu."
+        "checked": "2026-12-14",
+        "findings": "Odpověď a odkaz znovu porovnány s vydáním V1. Studijní výklad a karta rozlišují zkušební klíč a dosud neověřený článek normy."
       },
       "pass2": {
         "status": "blocked",
@@ -8388,10 +8409,10 @@
         "locator": "ČKAIT odkazuje na čl. 9.11.2",
         "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
         "version": "Platná edice v katalogu ČAS; úplné normové znění neověřeno",
-        "checked": "2026-12-11",
+        "checked": "2026-12-14",
         "findings": "Potřebné přímé ověření příslušného článku normy. ČKAIT uvádí 550 mm jako jednotku, nikoli obecné minimum celé únikové cesty. Klíč dále odkazuje na ČSN 73 4130 pro měření."
       },
-      "contentSha256": "f30ae06b34d663bae43a647eb60261de344cde1b19ef65f66d1f239161125e5a"
+      "contentSha256": "8f6d1f805d335457577819aee05d74047a0fef7dd8f0058e8619d433b9198ae8"
     },
     "J5": {
       "pass1": {
@@ -8417,12 +8438,12 @@
     "J6": {
       "pass1": {
         "status": "accepted",
-        "document": "ČSN 73 0831",
+        "document": "ČKAIT – Pozemní stavby",
         "locator": "ČKAIT, Pozemní stavby, str. 40, J6; ČKAIT odkazuje na čl. 3.1",
         "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
         "version": "V1, 4. 12. 2026",
-        "checked": "2026-12-11",
-        "findings": "Porovnáno se zkušebním klíčem. Znění normy nebylo součástí veřejného podkladu."
+        "checked": "2026-12-14",
+        "findings": "Odpověď a odkaz znovu porovnány s vydáním V1. Studijní výklad a karta rozlišují zkušební klíč a dosud neověřený článek normy."
       },
       "pass2": {
         "status": "blocked",
@@ -8430,10 +8451,10 @@
         "locator": "ČKAIT odkazuje na čl. 3.1",
         "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=88381",
         "version": "Platná edice v katalogu ČAS; úplné normové znění neověřeno",
-        "checked": "2026-12-11",
+        "checked": "2026-12-14",
         "findings": "Potřebné přímé ověření příslušného článku normy. Klíč uvádí společně počet a hustotu osob. Konkrétní hranice zde neodvozujeme."
       },
-      "contentSha256": "fee279ff5ac114964dcce11090539197baeb3012b2ab0078521584497f11d6fb"
+      "contentSha256": "3c67ff0acb842c36d51d7c2bc3ae36d5023f552204d71df90487db6447c89bc8"
     },
     "J7": {
       "pass1": {
@@ -8459,12 +8480,12 @@
     "J8": {
       "pass1": {
         "status": "accepted",
-        "document": "ČSN 73 0802 ed. 2",
+        "document": "ČKAIT – Pozemní stavby",
         "locator": "ČKAIT, Pozemní stavby, str. 40, J8; ČKAIT odkazuje na čl. 3.22",
         "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
         "version": "V1, 4. 12. 2026",
-        "checked": "2026-12-11",
-        "findings": "Porovnáno se zkušebním klíčem. Znění normy nebylo součástí veřejného podkladu."
+        "checked": "2026-12-14",
+        "findings": "Odpověď a odkaz znovu porovnány s vydáním V1. Studijní výklad a karta rozlišují zkušební klíč a dosud neověřený článek normy."
       },
       "pass2": {
         "status": "blocked",
@@ -8472,10 +8493,10 @@
         "locator": "ČKAIT odkazuje na čl. 3.22",
         "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
         "version": "Platná edice v katalogu ČAS; úplné normové znění neověřeno",
-        "checked": "2026-12-11",
+        "checked": "2026-12-14",
         "findings": "Potřebné přímé ověření příslušného článku normy. Funkci evakuace potvrzuje § 10 odst. 1. Přesná definice a její rozsah v odkazovaném článku ČSN zatím nejsou přímo ověřeny."
       },
-      "contentSha256": "b55b76057503e69a7e15ada55eae002d0d23e870521cc04d9676a28e2f4cd17d"
+      "contentSha256": "239f6689320208217d99d192225210d68387fd368e475f70a13ffa4099eee5ee"
     },
     "J9": {
       "pass1": {
@@ -8517,7 +8538,7 @@
         "checked": "2026-12-11",
         "findings": "U požárně dělicí a nosné konstrukce posledního nadzemního podlaží a požárního úseku bez požárního rizika odkazuje druhá věta přímo na normy z přílohy č. 1 části 2."
       },
-      "contentSha256": "106adc8674693c25f243d4ef9d161299ff5e63f31449c8a3ebdce8a9a3e1edb3"
+      "contentSha256": "19c529506806fcc2f98860a3b5a0f9f40735b83a63466d83a8cfe4559778640b"
     },
     "J11": {
       "pass1": {
@@ -8538,7 +8559,7 @@
         "checked": "2026-12-11",
         "findings": "Třída se týká nášlapné vrstvy podlahy v chráněné únikové cestě. Nevypovídá o době požární odolnosti celé konstrukce."
       },
-      "contentSha256": "812bdd0c0a04c2ae3ca2d4d185837c1232daad529573c4eb8a5505e425e858bd"
+      "contentSha256": "e29deeb525753e051aee673922d238e580350c66a6ae2d34e63cfefdc96f01e2"
     },
     "J12": {
       "pass1": {
@@ -8580,7 +8601,7 @@
         "checked": "2026-12-11",
         "findings": "Při hypotetických hodnotách 4 m a 6 m se pro vymezení uplatní hodnota 6 m."
       },
-      "contentSha256": "6a96339fa41bd16d792c8b386e68ee45160c8ff7317c0b226bd98f33297ff2fd"
+      "contentSha256": "932a2b1aeb59f718ee0228d3cde3fce2bf8449a8ba1c5b4937b5246040e3609b"
     },
     "J14": {
       "pass1": {
@@ -8601,7 +8622,7 @@
         "checked": "2026-12-11",
         "findings": "Hranice 600 m² se vztahuje k ploše požárního úseku a zahrnuje i přesně 600 m². Vyhláška mluví o jednotlivé garáži nebo přístřešku pro osobní, dodávková nebo jednostopá vozidla."
       },
-      "contentSha256": "8019ce422fffe4cc767aeab3522e072f3c1ab5276c3bf9669db707043dec929a"
+      "contentSha256": "9a4cc7406a20fec8a82244f2f4ce13c5392872ccd14bd6757a5608f7648cf6cb"
     },
     "J15": {
       "pass1": {
@@ -8643,7 +8664,7 @@
         "checked": "2026-12-11",
         "findings": "Ustanovení zahrnuje také technologická zařízení, klece pro skladování tlakových lahví a výrobky či zařízení považované za stavbu."
       },
-      "contentSha256": "5e68e28e0bc12207d3bddd71747d3ca9179153686fdb45527c30a9c5d4a0be9e"
+      "contentSha256": "bce4daed55b131a49c0b6874a3ac9845bb7cfc93e27f2b9b038175fa1e6ed6ae"
     },
     "J17": {
       "pass1": {
@@ -8748,7 +8769,7 @@
         "checked": "2026-12-11",
         "findings": "Mimo požárně nebezpečný prostor předpis uvádí BROOF(t1). Návrh střešního pláště vychází z požadovaného sklonu podle odkazované normy."
       },
-      "contentSha256": "c1ad49cc3aaeff2792bf02bbd72697b3e596307051ac9614e23b05670f6c12a3"
+      "contentSha256": "e91308edf65be1c6844271bcabbd5ac95a28042230bd14996591c12846a94c30"
     },
     "J22": {
       "pass1": {
@@ -8853,7 +8874,7 @@
         "checked": "2026-12-11",
         "findings": "Jde o reakci na oheň výrobků pro tento systém, nikoli o třídu požární odolnosti celé konstrukce."
       },
-      "contentSha256": "3088a49c9c7d2bb8dcfd1eadd5ed9fd0b32f16c51ce4316442880fb684fff937"
+      "contentSha256": "3a76760ae7e33ecbdcc0f249c41cd453890c8735ceac8c36eeb643950fa2e4a6"
     },
     "J27": {
       "pass1": {
@@ -8958,7 +8979,7 @@
         "checked": "2026-12-11",
         "findings": "Ustanovení se vztahuje na uvedený druh staveb; vyšší normový požadavek má přednost."
       },
-      "contentSha256": "a5ac0375be8f053b2724354d46664888424cc10c32033449b1025a663467d076"
+      "contentSha256": "f6624092288a9c9b06292bdda4fbb1532f4ffd1d096026d55dbd612d2e6c5c3b"
     },
     "J32": {
       "pass1": {
@@ -9000,7 +9021,7 @@
         "checked": "2026-12-11",
         "findings": "Pokud prostor slouží více než 2 500 osobám, zůstává dvojnásobek doby evakuace, ale dolní hranice se zvyšuje na 30 minut."
       },
-      "contentSha256": "1e4d972f7a5b90365721bdea532c0b0b4c465e98f8daf0dda04296e08b796ca3"
+      "contentSha256": "8fc36eeb77faa38639e549ccd07dedf831a4b49f9350847164faf03c14bd821f"
     },
     "J34": {
       "pass1": {
@@ -9068,12 +9089,12 @@
     "J37": {
       "pass1": {
         "status": "accepted",
-        "document": "ČSN 73 0802 ed. 2",
+        "document": "ČKAIT – Pozemní stavby",
         "locator": "ČKAIT, Pozemní stavby, str. 43, J37; ČKAIT odkazuje na čl. 9.1.1",
         "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
         "version": "V1, 4. 12. 2026",
-        "checked": "2026-12-11",
-        "findings": "Porovnáno se zkušebním klíčem. Znění normy nebylo součástí veřejného podkladu."
+        "checked": "2026-12-14",
+        "findings": "Odpověď a odkaz znovu porovnány s vydáním V1. Studijní výklad a karta rozlišují zkušební klíč a dosud neověřený článek normy."
       },
       "pass2": {
         "status": "blocked",
@@ -9081,20 +9102,20 @@
         "locator": "ČKAIT odkazuje na čl. 9.1.1",
         "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
         "version": "Platná edice v katalogu ČAS; úplné normové znění neověřeno",
-        "checked": "2026-12-11",
+        "checked": "2026-12-14",
         "findings": "Potřebné přímé ověření příslušného článku normy. Otázka se ptá na klíč ke konkrétnímu článku ČSN. Vyhláška v § 10 odst. 1 zároveň používá i pojem částečně chráněná cesta v podmínce pro nouzové osvětlení."
       },
-      "contentSha256": "b2783afa232e1d76b6f2660699e80c470a2671c3f8a9daf5862cfdfa53691518"
+      "contentSha256": "75f8942f573d37e52c4cfdb3fb5e7c69670896eb850b47f6832632f873504ff6"
     },
     "J38": {
       "pass1": {
         "status": "accepted",
-        "document": "ČSN 73 0802 ed. 2",
+        "document": "ČKAIT – Pozemní stavby",
         "locator": "ČKAIT, Pozemní stavby, str. 43, J38; ČKAIT odkazuje na čl. 3.24",
         "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
         "version": "V1, 4. 12. 2026",
-        "checked": "2026-12-11",
-        "findings": "Porovnáno se zkušebním klíčem. Znění normy nebylo součástí veřejného podkladu."
+        "checked": "2026-12-14",
+        "findings": "Odpověď a odkaz znovu porovnány s vydáním V1. Studijní výklad a karta rozlišují zkušební klíč a dosud neověřený článek normy."
       },
       "pass2": {
         "status": "blocked",
@@ -9102,20 +9123,20 @@
         "locator": "ČKAIT odkazuje na čl. 3.24",
         "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
         "version": "Platná edice v katalogu ČAS; úplné normové znění neověřeno",
-        "checked": "2026-12-11",
+        "checked": "2026-12-14",
         "findings": "Potřebné přímé ověření příslušného článku normy. Klíč spojuje trvalou průchodnost, vedení k východu a ochranu proti účinkům požáru. Přesný normový článek nebyl přímo ověřen."
       },
-      "contentSha256": "e7c682a436b748970b51579f3367bc416fe718c8dbba22df783d8ea16f023150"
+      "contentSha256": "fc3689227eaae7688201c7b0c38358cc36a84f88920c47874ebd18e2260a5265"
     },
     "J39": {
       "pass1": {
         "status": "accepted",
-        "document": "ČSN 73 0802 ed. 2",
+        "document": "ČKAIT – Pozemní stavby",
         "locator": "ČKAIT, Pozemní stavby, str. 43, J39; ČKAIT odkazuje na čl. 9.4.1",
         "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
         "version": "V1, 4. 12. 2026",
-        "checked": "2026-12-11",
-        "findings": "Porovnáno se zkušebním klíčem. Znění normy nebylo součástí veřejného podkladu."
+        "checked": "2026-12-14",
+        "findings": "Odpověď a odkaz znovu porovnány s vydáním V1. Studijní výklad a karta rozlišují zkušební klíč a dosud neověřený článek normy."
       },
       "pass2": {
         "status": "blocked",
@@ -9123,10 +9144,10 @@
         "locator": "ČKAIT odkazuje na čl. 9.4.1",
         "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
         "version": "Platná edice v katalogu ČAS; úplné normové znění neověřeno",
-        "checked": "2026-12-11",
+        "checked": "2026-12-14",
         "findings": "Potřebné přímé ověření příslušného článku normy. Označení A, B a C slouží zde jako studijní pomůcka z klíče ČKAIT. Konkrétní podmínky pro návrh jednotlivých typů jsou v ČSN."
       },
-      "contentSha256": "e1752bf8a36a5e3723ef21009c6dba218ffec49eb86d8576c249adc8adfd35c7"
+      "contentSha256": "1149e061b0ac165d1583e330f9fb8ae607da43714929ab0ebeba0b4a14230193"
     },
     "J40": {
       "pass1": {
@@ -13375,7 +13396,7 @@
         "locator": "Vyhlášky č. 23/2008 Sb. a č. 246/2001 Sb.; nařízení (EU) 2024/3110; ČSN 73 0802",
         "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
         "version": "V1, 4. 12. 2026",
-        "checked": "2026-12-11",
+        "checked": "2026-12-14",
         "findings": "Zkontrolováno 15 zkušebních klíčů a oba bloky."
       },
       "pass2": {
@@ -13384,10 +13405,10 @@
         "locator": "J1 a J3 – články 3.1 a 7.1 dle ČKAIT",
         "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
         "version": "Platná edice v katalogu ČAS; úplné normové znění neověřeno",
-        "checked": "2026-12-11",
-        "findings": "Výklad a 13 položek ověřeny v předpisech. Přímé ověření dvou normových otázek je podmínkou plného přijetí kapitoly."
+        "checked": "2026-12-14",
+        "findings": "Druhá revize kapitoly čeká na přímou kontrolu citovaných článků u otázek J1, J2, J3. Klíče ČKAIT jsou doloženy."
       },
-      "contentSha256": "eff10c3c50beb6c8e9c0b33f2a1465a4515dc8d4268bcc3953eab4f480c39ed4"
+      "contentSha256": "8f171c019f4265b917fe21e21620745ec216f72ea46d1393c454967e42ab8a02"
     },
     "J2": {
       "pass1": {
@@ -13396,7 +13417,7 @@
         "locator": "Vyhláška č. 23/2008 Sb.; ČSN 73 0802 a 73 0831",
         "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
         "version": "V1, 4. 12. 2026",
-        "checked": "2026-12-11",
+        "checked": "2026-12-14",
         "findings": "Zkontrolováno 11 zkušebních klíčů a oba bloky."
       },
       "pass2": {
@@ -13405,8 +13426,8 @@
         "locator": "J4, J6, J8, J37 až J39 – odkazy na ČSN ve zkušebním klíči",
         "source": "https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=517952",
         "version": "Platné normy v katalogu ČAS; úplné normové znění neověřeno",
-        "checked": "2026-12-11",
-        "findings": "Pět položek ověřeno ve vyhlášce. Přímé ověření šesti normových otázek je podmínkou plného přijetí kapitoly."
+        "checked": "2026-12-14",
+        "findings": "Druhá revize kapitoly čeká na přímou kontrolu citovaných článků u otázek J4, J6, J8, J37, J38, J39. Klíče ČKAIT jsou doloženy."
       },
       "contentSha256": "781db3a5e492c9f4eae317520d75bfd458f01100e14c685722ff01bb793bd26f"
     },

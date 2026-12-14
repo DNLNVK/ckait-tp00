@@ -15,6 +15,12 @@ Dokončit **celý modul Academy** podle schválené osnovy, nikoli skončit po d
 
 Každá kapitola: úvod, souvislý odborný výklad, hypotetické praktické situace, souvislosti, otázky ČKAIT, zapamatování a procvičení. Dokončení vyžaduje doložení a dva obsahové průchody každého tvrzení i všech možností, kartiček, příkladů a mini testů, funkční návaznosti všech režimů, spolehlivé ukládání/zálohy, mobil/desktop/offline, jednotné UI a finální akceptační testy. Neověřený obsah zůstává blokovaný; nesmí se administrativně přeznačit jako přijatý kvůli dosažení procenta.
 
+## Stav po v0.96.0
+
+Aplikace má 609 z 609 otázek TP00. Dvojí revize je dokončena u 600 otázek a 58 z 60 kapitol. U zbývajících devíti otázek z okruhu J čekáme na přímou kontrolu článků ČSN; příslušné dvě kapitoly zůstávají částečně ověřené. [Seznam chybějících ověření](reviews/j-normative-review-v0.96.0.md).
+
+Další etapa: zavést jednu kanonickou databázi otázek a podkladů s vazbami na výklad, karty, kvízy, simulaci a evidenci revizí. Porovnání vydání ČKAIT musí rozlišit přidání, vyřazení, přečíslování a věcnou změnu. Změny předpisů mají sestavit seznam dotčených položek podle předpisu, ustanovení a účinnosti. Věcné změny znovu projdou odbornou kontrolou; nezměněné položky si ponechají evidenci a pokrok uživatelů. První kontrola migrace: všech 609 ID a shoda dosavadního chování aplikace.
+
 ## Zdrojová inventura 3. 12. 2026
 
 Původní inventura přepisu PS napočítala **608 otázek**: A119, B55, C30, D44, E18, F20, G40, H49, I42, J50, K27, L15, M14, N12, O31, P18, R24. Viz `reviews/official-ps-2026-11-25.json` a metadata `reviews/official-edition-2026-11-25.json`.

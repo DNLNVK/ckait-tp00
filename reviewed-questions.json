@@ -5178,6 +5178,18 @@
     "sourceCompared": "2026-11-25",
     "src": "ČKAIT odkazuje na čl. 3.1 – ČSN 73 0802 ed. 2"
   },
+  "J2": {
+    "q": "Jak se označují tři druhy konstrukčních částí v klíči ČKAIT k ČSN 73 0810?",
+    "options": [
+      "DP1, DP2 a DP3.",
+      "R, E a I.",
+      "A1, A2 a B.",
+      "15, 30 a 60 minut."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "ČKAIT odkazuje na čl. 3.2.1 – ČSN 73 0810"
+  },
   "J3": {
     "q": "Jakým ukazatelem se podle zkušebního podkladu charakterizují jednotlivé požární úseky nevýrobního objektu?",
     "options": [
