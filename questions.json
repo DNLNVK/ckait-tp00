@@ -4083,14 +4083,14 @@
   {
     "id": "R9",
     "q": "Musí být požadavky na energetickou náročnost budovy splněny vždy a u všech budov?",
-    "a": "Ne, pokud patří do vybraných budov podle zákona č. 406/2000 Sb., o hospodaření energií",
+    "a": "ne, pokud patří do vybraných budov podle zákona č. 406/2000 Sb., o hospodaření energií",
     "src": "§ 7 odst. 5 zákona o hospodaření energií",
     "topic": "R"
   },
   {
     "id": "R10",
     "q": "Musí požadavky na energetickou náročnost budov splňovat budovy, které jsou kulturní památkou, anebo nejsou kulturní památkou, ale nacházejí se v památkové rezervaci nebo památkové zóně?",
-    "a": "Ne, pokud by to výrazně změnilo jejich charakter nebo vzhled; tuto skutečnost stavebník, vlastník budovy, společenství vlastníků jednotek nebo v případě, že společenství vlastníků jednotek nevzniklo, správce doloží závazným stanoviskem orgánu státní památkové péče",
+    "a": "ne, pokud by to výrazně změnilo jejich charakter nebo vzhled; tuto skutečnost stavebník, vlastník budovy, společenství vlastníků jednotek nebo v případě, že společenství vlastníků jednotek nevzniklo, správce doloží závazným stanoviskem orgánu státní památkové péče",
     "src": "§ 7 odst. 5, bod b) zákona o hospodaření energií",
     "topic": "R"
   },

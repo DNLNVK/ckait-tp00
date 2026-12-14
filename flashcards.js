@@ -232,18 +232,6 @@ const flashcardOverrides = {
     "Může při splnění zákonných podmínek vedle odpovědných fyzických osob za stavební havárii trestně odpovídat i právnická osoba?",
     null
   ],
-  "R1": [
-    "Co je energetická náročnost budovy?",
-    null
-  ],
-  "R2": [
-    "Co je průkaz energetické náročnosti budovy?",
-    null
-  ],
-  "R3": [
-    "Co je energetický audit?",
-    null
-  ],
   "A2": [
     "Jak stavební zákon vymezuje stavbu?",
     "Stavební nebo montážní dílo ze stavebních výrobků, materiálů nebo konstrukcí určené k užívání na určitém místě. Za stavbu se považuje také výrobek plnící její funkci."

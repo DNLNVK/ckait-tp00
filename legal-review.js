@@ -2146,6 +2146,46 @@ const legalReviewNotes = {
     "exam": "do délky 100 m",
     "law": "Do 100 metrů včetně.",
     "note": "Od 1. 12. 2026 upravuje tuto drobnou stavbu přímo příloha č. 1 stavebního zákona. Předchozí § 2i odst. 1 liniového zákona byl zrušen. Zařazení mezi drobné stavby samo neřeší ostatní povinnosti podle jiných předpisů."
+  },
+  "R3": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 2 odst. 1 písm. n); vyhláška č. 183/2026 Sb., zákon č. 406/2000 Sb., o hospodaření energií",
+    "source": "https://e-sbirka.gov.cz/sb/2000/406",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2000-406",
+    "exam": "systematická kontrola a analýza spotřeby energie za účelem získání dostatečných znalostí o stávajícím nakládání s energií v energetickém hospodářství, která identifikuje a kvantifikuje možnosti nákladově efektivních úspor energie a podává zprávy o zjištěních",
+    "law": "Rozborem spotřeby popíše nakládání s energií, vyčíslí možnosti nákladově efektivních úspor, určí potenciál nákladově efektivního využití nebo výroby energie z obnovitelných zdrojů a uvede zjištění ve zprávě.",
+    "note": "Klíč ČKAIT uvádí zejména analýzu spotřeby a úspory. Platné znění výslovně doplňuje potenciál obnovitelných zdrojů. Prováděcí vyhláška č. 183/2026 Sb. je účinná od 1. listopadu 2026."
+  },
+  "R7": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 7 odst. 1, zákon č. 406/2000 Sb., o hospodaření energií",
+    "source": "https://e-sbirka.gov.cz/sb/2000/406",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2000-406",
+    "exam": "při podání žádosti o vydání kolaudačního rozhodnutí průkazem energetické náročnosti budovy zpracovaným podle skutečného provedení stavby",
+    "law": "PENB zpracovaným podle skutečného provedení stavby.",
+    "note": "Požadavky se řídí právním stavem prováděcího předpisu ke dni právní moci povolení záměru. Při provádění stavby se na vyžádání dokládá PENB podle dokumentace pro provádění stavby; ke kolaudaci podle skutečného provedení."
+  },
+  "R10": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 7 odst. 5 písm. b) a § 7a odst. 5, zákon č. 406/2000 Sb., o hospodaření energií",
+    "source": "https://e-sbirka.gov.cz/sb/2000/406",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2000-406",
+    "exam": "ne, pokud by to výrazně změnilo jejich charakter nebo vzhled; tuto skutečnost stavebník, vlastník budovy, společenství vlastníků jednotek nebo v případě, že společenství vlastníků jednotek nevzniklo, správce doloží závazným stanoviskem orgánu státní památkové péče",
+    "law": "Pokud by splnění dotčených požadavků s ohledem na památkovou ochranu výrazně změnilo charakter nebo vzhled budovy a je to doloženo závazným stanoviskem orgánu státní památkové péče.",
+    "note": "Stejná podmíněná výjimka zahrnuje i kulturní památky a budovy v památkových rezervacích. Výjimky z povinností k PENB se posuzují zvlášť podle § 7a odst. 5; samotná památková zóna tam uvedena není."
+  },
+  "R11": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 7a odst. 1, 2 a 5, zákon č. 406/2000 Sb., o hospodaření energií",
+    "source": "https://e-sbirka.gov.cz/sb/2000/406",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2000-406",
+    "exam": "stavebník, vlastník budovy nebo společenství vlastníků jednotek nebo v případě, že společenství vlastníků jednotek nevzniklo, správce",
+    "law": "Stavebníkovi, vlastníkovi budovy, SVJ nebo správci, pokud SVJ nevzniklo.",
+    "note": "Odstavec 1 stanoví povinnost například pro novostavbu nebo větší změnu dokončené budovy. Další situace upravuje odstavec 2 a výjimky odstavec 5. Zpracovatel průkazu a osoba povinná ho opatřit jsou odlišné role."
   }
 };
 const legalEdition='2026-11-25';

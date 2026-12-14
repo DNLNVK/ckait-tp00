@@ -13369,18 +13369,18 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 16,
     "topic": "R",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákon 406/2000 Sb., vyhláška 264/2020 Sb.; https://e-sbirka.gov.cz/sb/2000/406. Výklad vychází ze zkušebního podkladu; před konkrétní aplikací ověř aktuální předpis.",
+    "source": "ČKAIT, V1 ze 4. 12. 2026, str. 54 (Pozemní stavby); zákon č. 406/2000 Sb. a vyhlášky č. 264/2020 Sb. a č. 183/2026 Sb. Právní stav ověřen k 14. 12. 2026.",
     "blocks": [
       {
         "title": "Co vyjadřuje PENB a energetický audit",
         "intro": "Energetická náročnost je vypočtený parametr užívání budovy. Není totožná s fakturou za energie.",
         "paragraphs": [
-          "Energetická náročnost zahrnuje vypočtenou potřebu energie spojenou s vytápěním, chlazením, větráním, úpravou vlhkosti, přípravou teplé vody a osvětlením. Posouzení pracuje s předepsanými vstupy a standardizovanými podmínkami; skutečná spotřeba závisí také na chování uživatelů a počasí.",
-          "PENB obsahuje stanovené údaje o energetické náročnosti budovy nebo její ucelené části. Rozlišuj ukazatele dodané energie a neobnovitelné primární energie; jeden údaj o zateplení sám neurčuje výslednou třídu.",
-          "Energetický audit systematicky zkoumá energetické hospodářství, analyzuje spotřeby a identifikuje a kvantifikuje možnosti nákladově efektivních úspor. Nejde pouze o klasifikační štítek budovy."
+          "Energetická náročnost budovy je vypočtené množství energie spojené s jejím užíváním. PENB uvádí stanovené informace o budově nebo její ucelené části. Mezi ukazatele patří celková dodaná energie i primární energie z neobnovitelných zdrojů. Faktura vychází ze skutečného provozu a výpočet podle metodiky nenahrazuje.",
+          "Energetický audit analyzuje stávající nakládání s energií, vyčísluje možnosti nákladově efektivních úspor a zkoumá potenciál nákladově efektivního využití nebo výroby energie z obnovitelných zdrojů. Zjištění uvádí ve zprávě. Aktuální prováděcí úprava je ve vyhlášce č. 183/2026 Sb.",
+          "Energetický posudek je písemná zpráva, která vyhodnotí splnění předem stanovených technických, ekologických a ekonomických parametrů určených zadavatelem. Jeho účel se tedy liší od průkazu budovy a od širší analýzy energetického hospodářství v auditu."
         ],
-        "example": "Dvě stavebně shodné budovy mohou mít rozdílné faktury, protože se jinak vytápějí. PENB hodnotí podle stanovené metodiky, zatímco audit může analyzovat skutečné provozní spotřeby a možnosti úspor.",
-        "key": "PENB = výpočtové hodnocení budovy; audit = analýza hospodářství a úspor; faktura není PENB.",
+        "example": "Když má investor jen faktury, může je využít jako podklad pro analýzu skutečného provozu. Pro doložení energetické náročnosti nové budovy k žádosti o kolaudační rozhodnutí ale potřebuje PENB podle skutečného provedení.",
+        "key": "PENB hodnotí budovu výpočtem. Audit zkoumá hospodaření a úspory. Posudek hodnotí předem stanovené parametry.",
         "ids": [
           "R1",
           "R2",
@@ -13396,18 +13396,20 @@ const lectureData = [
           "correct": 0,
           "why": "PENB má vlastní zákonný obsah a metodiku."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 406/2000 Sb., § 2 odst. 1 písm. f), m), n) a o), § 7 odst. 1, § 9 a § 9a; vyhlášky č. 264/2020 Sb. a č. 183/2026 Sb."
+        ]
       },
       {
         "title": "Povinnosti při výstavbě a výjimky",
         "intro": "Energetické požadavky se řeší už při návrhu a doloží se v příslušné fázi povolování či užívání.",
         "paragraphs": [
-          "U nové budovy se plní požadavky na energetickou náročnost podle rozhodného znění prováděcího předpisu ke dni právní moci povolení. K žádosti o kolaudační rozhodnutí se podle § 7 odst. 1 dokládá PENB zpracovaný podle skutečného provedení stavby.",
-          "Povinnost opatřit průkaz má v zákonných situacích stavebník, vlastník, SVJ nebo správce, pokud SVJ nevzniklo. Neplatí však bezvýjimečně pro všechny budovy a situace. § 7 odst. 5 stanoví vymezené výjimky z požadavků.",
-          "U kulturních památek a budov v památkových rezervacích nebo zónách lze použít uvedenou výjimku, pokud by splnění požadavků výrazně změnilo jejich charakter či vzhled a tato skutečnost je doložena závazným stanoviskem památkové péče. Samotná poloha v zóně nestačí."
+          "Pro novou budovu platí požadavky podle právního stavu prováděcího předpisu účinného ke dni právní moci povolení záměru. Na vyžádání v průběhu stavby se předkládá PENB podle dokumentace pro provádění stavby. K žádosti o kolaudační rozhodnutí stavebník doloží PENB podle skutečného provedení.",
+          "§ 7 odst. 5 stanoví výjimky z požadavků. Jednou je celková energeticky vztažná plocha menší než 50 m². U kulturní památky nebo budovy v památkové rezervaci či zóně se řeší, zda by splnění některých požadavků výrazně změnilo její charakter či vzhled. To se dokládá závazným stanoviskem orgánu státní památkové péče.",
+          "Povinnost opatřit PENB a výjimky z ní se posuzují zvlášť podle § 7a. Například samotné umístění nepamátkové budovy v památkové zóně není v § 7a odst. 5 uvedeno jako důvod výjimky; památková rezervace je v něm uvedena."
         ],
-        "example": "Při realizaci novostavby se změní skladba obvodové konstrukce. Pro doložení skutečného provedení musí energetický specialista vyhodnotit relevantní skutečné parametry, ne mechanicky použít původní průkaz s neaktuálními vstupy.",
-        "key": "PENB ke kolaudaci podle skutečného provedení; památková výjimka vyžaduje zákonné podmínky a stanovisko.",
+        "example": "Při stavbě se změní skladba obvodové stěny. K žádosti o kolaudační rozhodnutí stavebník předloží průkaz založený na skutečně provedené skladbě a dalších rozhodných vstupech.",
+        "key": "Při kontrole během stavby: dokumentace pro provádění. Ke kolaudaci: skutečné provedení. Výjimky z požadavků a z povinnosti k PENB posuzuj samostatně.",
         "ids": [
           "R7",
           "R9",
@@ -13422,104 +13424,107 @@ const lectureData = [
             "Ano, stačí prohlášení vlastníka."
           ],
           "correct": 0,
-          "why": "§ 7 odst. 5 vyžaduje konkrétní důvod a doložení."
+          "why": "§ 7 odst. 5 písm. b) vyžaduje doloženou výraznou změnu charakteru nebo vzhledu. Povinnosti k průkazu mají samostatný režim podle § 7a."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 406/2000 Sb., § 7 odst. 1 a 5 a § 7a odst. 1, 2 a 5."
+        ]
       }
     ],
     "exam": [
       {
         "id": "R1",
-        "q": "Energetickou náročností budovy je:",
+        "q": "Co znamená energetická náročnost budovy podle zákona o hospodaření energií?",
         "a": [
-          "vypočtené množství energie nutné pro pokrytí potřeby energie spojené s užíváním budovy, zejména na vytápění, chlazení, větrání, úpravu vlhkosti vzduchu, přípravu teplé vody a osvětlení",
-          "výhradně celková cena energií za poslední měsíc",
-          "pouze množství spotřebované vody",
-          "pouze instalovaný příkon jednoho elektrického spotřebiče"
+          "Vypočtené množství energie potřebné při užívání budovy, například na vytápění, chlazení, větrání, osvětlení, úpravu vlhkosti a přípravu teplé vody.",
+          "Součet skutečných plateb za všechny energie za poslední rok.",
+          "Pouze jmenovitý výkon zdroje tepla v kilowattech.",
+          "Pouze energie na vytápění bez ohledu na ostatní posuzované systémy."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: PENB = výpočtové hodnocení budovy; audit = analýza hospodářství a úspor; faktura není PENB. Právní opora: § 2 odst. 1 písm. f) zákona o hospodaření energií."
+        "why": "Jde o výpočet. Účty zachycují skutečný provoz a samotný údaj z nich tuto zákonnou veličinu nenahrazuje."
       },
       {
         "id": "R2",
-        "q": "Průkazem energetické náročnosti je:",
+        "q": "Co je průkaz energetické náročnosti budovy (PENB)?",
         "a": [
-          "dokument, který obsahuje stanovené informace o energetické náročnosti budovy nebo ucelené části budovy",
-          "výhradně faktura dodavatele energie",
-          "pouze dokument o vlastnictví budovy",
-          "výhradně protokol o revizi plynového spotřebiče"
+          "Dokument se stanovenými údaji o energetické náročnosti budovy nebo její ucelené části.",
+          "Doklad s vyúčtováním dodavatele za konkrétní zúčtovací období.",
+          "Pouze tabulka hodnot tepelné izolace jedné konstrukce.",
+          "Zpráva hodnotící předem stanovené technické, ekologické a ekonomické parametry určitého záměru."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: PENB = výpočtové hodnocení budovy; audit = analýza hospodářství a úspor; faktura není PENB. Právní opora: § 2 odst. 1 písm. m) zákona o hospodaření energií."
+        "why": "Obsah a způsob zpracování stanoví vyhláška č. 264/2020 Sb. Průkaz pracuje s ukazateli, mezi které patří celková dodaná energie i primární energie z neobnovitelných zdrojů."
       },
       {
         "id": "R3",
-        "q": "Energetickým auditem je:",
+        "q": "Co zjišťuje energetický audit podle aktuální definice?",
         "a": [
-          "systematická kontrola a analýza spotřeby energie za účelem získání dostatečných znalostí o stávajícím nakládání s energií v energetickém hospodářství, která identifikuje a kvantifikuje možnosti nákladově efektivních úspor energie a podává zprávy o zjištěních",
-          "výhradně kontrola stavební dokumentace bez analýzy energie",
-          "pouze odečet elektroměru bez návrhu úspor",
-          "výhradně stanovení ceny nemovitosti"
+          "Rozborem spotřeby popíše nakládání s energií, vyčíslí možnosti nákladově efektivních úspor, určí potenciál nákladově efektivního využití nebo výroby energie z obnovitelných zdrojů a uvede zjištění ve zprávě.",
+          "Pouze vypočte a uvede energetickou třídu posuzované budovy.",
+          "Jen ověří účty bez posouzení úspor a obnovitelných zdrojů.",
+          "Posoudí jen předem zadaný parametr zvoleného opatření bez analýzy nakládání s energií."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: PENB = výpočtové hodnocení budovy; audit = analýza hospodářství a úspor; faktura není PENB. Právní opora: § 2 odst. 1 písm. n) zákona o hospodaření energií."
+        "why": "Klíč ČKAIT uvádí zejména analýzu spotřeby a úspory. Platné znění výslovně doplňuje potenciál obnovitelných zdrojů. Prováděcí vyhláška č. 183/2026 Sb. je účinná od 1. listopadu 2026."
       },
       {
         "id": "R7",
-        "q": "Jak stavebník dokládá v případě výstavby nové budovy povinnost splnění požadavků na energetickou náročnost budovy?",
+        "q": "Jakým průkazem stavebník dokládá splnění energetických požadavků u nové budovy k žádosti o kolaudační rozhodnutí?",
         "a": [
-          "při podání žádosti o vydání kolaudačního rozhodnutí průkazem energetické náročnosti budovy zpracovaným podle skutečného provedení stavby",
-          "pouze ústním prohlášením stavebníka",
-          "výhradně fakturou za elektřinu bez průkazu",
-          "pouze původním průkazem bez zohlednění skutečného provedení stavby"
+          "PENB zpracovaným podle skutečného provedení stavby.",
+          "Vždy původním PENB z projektu bez ohledu na změny při stavbě.",
+          "Pouze fakturami za dodanou energii ze zkušebního provozu.",
+          "Energetickým posudkem z projektové fáze namísto PENB."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: PENB ke kolaudaci podle skutečného provedení; památková výjimka vyžaduje zákonné podmínky a stanovisko. Právní opora: § 7 odst.1 zákona o hospodaření energií."
+        "why": "Požadavky se řídí právním stavem prováděcího předpisu ke dni právní moci povolení záměru. Při provádění stavby se na vyžádání dokládá PENB podle dokumentace pro provádění stavby; ke kolaudaci podle skutečného provedení."
       },
       {
         "id": "R9",
-        "q": "Musí být požadavky na energetickou náročnost budovy splněny vždy a u všech budov?",
+        "q": "Jaký plošný limit stanoví § 7 odst. 5 písm. a) pro výjimku z energetických požadavků na budovu?",
         "a": [
-          "Ne, pokud patří do vybraných budov podle zákona č. 406/2000 Sb., o hospodaření energií",
-          "Ano, u všech budov bez jakékoli výjimky.",
-          "Ne, požadavky nejsou závazné u žádné budovy.",
-          "Ano, pokud je budova v soukromém vlastnictví, bez výjimky."
+          "Celková energeticky vztažná plocha menší než 50 m².",
+          "Celková energeticky vztažná plocha nejvýše 50 m² včetně.",
+          "Podlahová plocha libovolné místnosti menší než 50 m².",
+          "Zastavěná plocha každé budovy menší než 50 m², bez ohledu na energeticky vztažnou plochu."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: PENB ke kolaudaci podle skutečného provedení; památková výjimka vyžaduje zákonné podmínky a stanovisko. Právní opora: § 7 odst. 5 zákona o hospodaření energií."
+        "why": "Jde o jeden z případů podle § 7 odst. 5 a rozhoduje celková energeticky vztažná plocha. Přesně 50 m² tuto konkrétní výjimku nezakládá."
       },
       {
         "id": "R10",
-        "q": "Musí požadavky na energetickou náročnost budov splňovat budovy, které jsou kulturní památkou, anebo nejsou kulturní památkou, ale nacházejí se v památkové rezervaci nebo památkové zóně?",
+        "q": "Kdy se u budovy v památkové zóně použije výjimka z dotčených energetických požadavků podle § 7 odst. 5 písm. b)?",
         "a": [
-          "Ne, pokud by to výrazně změnilo jejich charakter nebo vzhled; tuto skutečnost stavebník, vlastník budovy, společenství vlastníků jednotek nebo v případě, že společenství vlastníků jednotek nevzniklo, správce doloží závazným stanoviskem orgánu státní památkové péče",
-          "Ano, vždy bez ohledu na dopad na vzhled nebo charakter.",
-          "Ne, všechny takové budovy jsou automaticky osvobozeny bez doložení.",
-          "Ne, stačí pouze ústní prohlášení vlastníka bez stanoviska."
+          "Pokud by splnění dotčených požadavků s ohledem na památkovou ochranu výrazně změnilo charakter nebo vzhled budovy a je to doloženo závazným stanoviskem orgánu státní památkové péče.",
+          "Automaticky při každém umístění v památkové zóně.",
+          "Pokud výjimku písemně schválí pouze vlastník budovy.",
+          "Jen pokud jde o kulturní památku; pro jinou budovu v zóně se ustanovení nikdy nepoužije."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: PENB ke kolaudaci podle skutečného provedení; památková výjimka vyžaduje zákonné podmínky a stanovisko. Právní opora: § 7 odst. 5, bod b) zákona o hospodaření energií."
+        "why": "Stejná podmíněná výjimka zahrnuje i kulturní památky a budovy v památkových rezervacích. Výjimky z povinností k PENB se posuzují zvlášť podle § 7a odst. 5; samotná památková zóna tam uvedena není."
       },
       {
         "id": "R11",
-        "q": "Kdo je povinen opatřit průkaz energetické náročnosti budovy?",
+        "q": "Komu § 7a odst. 1 ukládá v příslušných případech opatřit PENB?",
         "a": [
-          "stavebník, vlastník budovy nebo společenství vlastníků jednotek nebo v případě, že společenství vlastníků jednotek nevzniklo, správce",
-          "výhradně dodavatel elektrické energie",
-          "výhradně stavební úřad",
-          "výhradně vlastník sousední stavby"
+          "Stavebníkovi, vlastníkovi budovy, SVJ nebo správci, pokud SVJ nevzniklo.",
+          "Pouze energetickému specialistovi bez ohledu na jeho zadavatele.",
+          "Pouze stavebnímu úřadu při každém řízení.",
+          "Vždy nájemci budovy bez ohledu na okolnosti."
         ],
         "correct": 0,
         "block": 1,
-        "why": "Princip: PENB ke kolaudaci podle skutečného provedení; památková výjimka vyžaduje zákonné podmínky a stanovisko. Právní opora: § 7a odst. 1 zákona o hospodaření energií."
+        "why": "Odstavec 1 stanoví povinnost například pro novostavbu nebo větší změnu dokončené budovy. Další situace upravuje odstavec 2 a výjimky odstavec 5. Zpracovatel průkazu a osoba povinná ho opatřit jsou odlišné role."
       }
-    ]
+    ],
+    "masteryRevision": 1
   },
   {
     "code": "R2",
