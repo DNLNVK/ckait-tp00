@@ -1,0 +1,41 @@
+# BuildIQ Development Master Plan
+Revize 1 — 2026-12-14. Centrální koncepce pro hlavní i testovací repozitář.
+Hlavní: DNLNVK/ckait-tp00; testovací: DNLNVK/buildiq-testing. Dokumentace není vydání aplikace.
+
+## Roadmapa
+00 Infrastruktura, koordinace a testy (průběžně).
+01 Academy: dokončit ověřenou databázi TP00, výuku, testy, Nauč mě to a závěrečnou zkoušku. Centrální data se stabilními ID, zdroji, účinností a historií změn; při aktualizaci analyzovat rozdíly a všechny závislé výklady.
+02 Stavební zákon: vyhledávání, paragrafy, zdroje, účinnost a změny.
+03 Kalkulačky: plochy, objemy, zemní práce, převody, materiály, PDF.
+04 Integrace schváleného vizuálu a společných komponent.
+05 Stabilizace, kompletní testy a výslovně schválené vydání v1.00.00.
+06 Encyklopedie, technologické postupy a volně použitelné detaily.
+07 Účty, ukládání a případně nativní aplikace.
+Priority 01–03 určují pořadí dokončování, nikoli zákaz paralelního vývoje. 06–07 jsou náměty, nikoli autorizace implementace. Stav dokončení vždy ověřit v kódu a Issues; zde se nepředpokládá.
+
+## Povinný postup každého chatu
+1. Načti tento dokument a AGENTS.md cílového repozitáře, aktuální HEAD, verzi, otevřené Issues a PR v obou repozitářích. Pokud nelze ověřit, nezapisuj.
+2. Vymez úkol, soubory, závislosti a akceptační kritéria. Založ Issue [IN PROGRESS] v cílovém repozitáři s vlastníkem (chat/modul), výchozím SHA a rozsahem. Odkazuj na související Issues druhého repozitáře. Issues jsou jediný živý registr, nikoli duplicitní tabulka.
+3. Znovu prověř překryvy. Při kolizi koordinuj, nepřepisuj cizí práci. Registr je kooperativní, ne automatický zámek.
+4. Pracuj z aktuálního základu, ideálně v samostatné větvi. Zachovej nesouvisející změny. Koncepční chat bez výslovného zadání neimplementuje.
+5. Ověř funkčnost, obsah, mobilní i desktopové UX a regresní testy. Nové funkce mají nové testy. Nezaměňuj neprovedený test za úspěch.
+6. Před zápisem znovu načti HEAD a Issues; při změně základu integruj rozdíl a opakuj testy. Žádný force push; používej ochranu proti souběžnému přepsání (expected SHA nebo PR s kontrolou aktuálního základu). Při nemožnosti bezpečného zápisu zastav.
+7. Zvyš aplikační verzi pouze při vydání změny aplikace: testing v0.0.XXXtst, hlavní vývoj v0.XX.XX, ostrá v1.XX.XX až po schválení. Odvoď číslo z aktuální verze; sjednoť zobrazení a existující changelog/archiv.
+8. Ověř zápis a nasazení, pokud je součástí úkolu. Do Issue zapiš SHA, verzi, testy, neověřené části a další krok. Uzavři až po splnění kritérií.
+9. Změny koncepce a schválená rozhodnutí zaznamenej zde nebo v navazujícím dokumentu s datem a odkazem na schválení. Náměty odděluj od závazných rozhodnutí.
+
+## Přenos testing → hlavní / ostrá
+A. Založ integrační Issue s přesným rozsahem, zdrojovým SHA, seznamem souborů, závislostmi, akceptačními kritérii a odkazem na testy.
+B. Vyžádej výslovné schválení konkrétního přenosu uživatelem. Schválení prototypu není automatické schválení nasazení.
+C. Vytvoř integrační větev z aktuálního hlavního HEAD. Přenes pouze schválené změny a potřebné závislosti (selektivní patch, cherry-pick pokud kompatibilní historie, nebo adaptace). Nikdy nepřepisuj celý hlavní repozitář testingem.
+D. Prověř konflikty, společné komponenty, data, navigaci, verze, cache/PWA, mobilní a desktopové UX. Proveď jednotkové, integrační a regresní testy včetně ostatních modulů. Zaznamenej skutečné výsledky; při neúspěchu nepřenášej do main.
+E. Otevři PR s rozdílem, výsledky a plánem návratu (revert integračního commitu/PR, případně obnovit kompatibilní data). Před sloučením znovu ověř HEAD a schválený rozsah. Změny mimo rozsah vyžadují nové schválení.
+F. Po schválení a úspěšných kontrolách začleň, aktualizuj verzi/changelog, ověř nasazení a uzavři Issue. Uveď zdrojový i cílový SHA. Testing zachovej; zpětně synchronizuj jen potřebné změny samostatným úkolem.
+
+## Kvalita a design
+Ověřené zdroje, dvojí kontrola odborného obsahu a výpočtů; žádné domýšlení, nepublikovat ČSN. U právních informací uvádět účinnost a zdroj. Bez ověření neoznačovat za správné. Nezavádět simulace ani poradce bez změny koncepce.
+Mobile-first, čisté světlé UI, antracitový text, IQ zelený akcent, jemná technická skica s plynulým fade, jednotná navigace a komponenty. Respektuj detailní standardy UI-GEO, UI-PDF, CALC-NUM a UI-INT v AGENTS.md testovacího repozitáře; neztrácej je při integraci. Desetinná čárka, plná vnitřní přesnost, testy krajních hodnot, export odpovídá výpočtu.
+## Registr
+GitHub Issues v obou repozitářích: PLANNED, IN PROGRESS, BLOCKED, TESTING, READY FOR INTEGRATION, DONE. ID je repo#číslo. Nezveřejňuj citlivá data. Neuzavírej cizí úkoly. Neuloženou práci jiných chatů nelze automaticky zjistit.
+## Rozhodnutí
+2026-12-14: centrální plán v hlavním repozitáři; existující Issues jako živý registr; selektivní integrace se schválením. Detailní členění dokumentace lze později rozšířit bez duplikace pravidel.
