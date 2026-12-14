@@ -11,3 +11,4 @@ jobs:
       - run: node tests/academy-audit.mjs
       - run: node tests/academy-d.mjs
 
+      - run: node tests/academy-changes.mjs

@@ -15,6 +15,10 @@ Dokončit **celý modul Academy** podle schválené osnovy, nikoli skončit po d
 
 Každá kapitola: úvod, souvislý odborný výklad, hypotetické praktické situace, souvislosti, otázky ČKAIT, zapamatování a procvičení. Dokončení vyžaduje doložení a dva obsahové průchody každého tvrzení i všech možností, kartiček, příkladů a mini testů, funkční návaznosti všech režimů, spolehlivé ukládání/zálohy, mobil/desktop/offline, jednotné UI a finální akceptační testy. Neověřený obsah zůstává blokovaný; nesmí se administrativně přeznačit jako přijatý kvůli dosažení procenta.
 
+## Stav po v0.98.0
+
+Nástroj pro údržbu porovnává dva přepisy vydání ČKAIT a podle odkazů na český předpis sestavuje seznam otázek a kapitol k revizi. Postup a vstupní soubory popisuje [databáze Academy](ACADEMY-DATABASE.md). Obsah ani stav dosavadních revizí se tímto vydáním nemění.
+
 ## Stav po v0.97.0
 
 Academy načítá celý obsah z [jedné databáze](academy.json). Převod zachoval ID a pořadí všech 609 otázek, všech 60 kapitol, formulace karet, výklad, právní poznámky i evidenci revizí. Zdroj a postup úprav popisuje [dokumentace databáze](ACADEMY-DATABASE.md). Následuje porovnávání vydání ČKAIT a dohledání dopadů změny předpisu. Doložení zbývajících článků ČSN se převodem nemění.

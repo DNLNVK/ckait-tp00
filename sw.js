@@ -1,4 +1,4 @@
-const VERSION='0.97.0', C='tp00-v'+VERSION;
+const VERSION='0.98.0', C='tp00-v'+VERSION;
 const ASSETS=['./index.html','./style.css','./app.js','./legal-review.js','./flashcards.js','./academy-data.js','./learning.js','./adaptive.js','./exam.js','./manifest.json','./icon.svg','./academy.json','./legislativa/index.html','./legislativa/data.js','./legislativa/app.js','./legislativa/style.css','./legislativa/snapshot.js','./legislativa/snapshot-schema.json','./legislativa/courses.js','./legislativa/training.js'];
 const root=new URL(self.registration.scope);
 const canonical=p=>new URL(p,root).href;

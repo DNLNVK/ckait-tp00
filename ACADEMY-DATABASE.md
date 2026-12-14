@@ -14,4 +14,15 @@ node tests/academy-d.mjs
 node tests/adaptive-edition.mjs
 ```
 
-Další etapa: nástroj pro porovnání dvou vydání ČKAIT a výpis položek dotčených změnou předpisu. Automatická detekce změny je podklad pro kontrolu odborného obsahu.
+Od v0.98.0 lze z kořene repozitáře spustit dvě kontroly:
+
+```sh
+node tools/academy-changes.mjs vydani --predchozi reviews/official-ps-2026-11-25.json --nove nove-vydani.json
+node tools/academy-changes.mjs predpis --cislo 283/2021 --paragraf 171 --alias "stavebního zákona"
+```
+
+- **Nové vydání ČKAIT:** vstupem jsou dva přepisy stejného oboru v JSON (pole záznamů `id`, `q`, `a`, `src`). Nástroj hlásí přidání, vyřazení, změnu otázky, klíče nebo zdroje a jednoznačné přečíslování. Nepřiřazené položky a duplicity jsou k ruční kontrole. Přečíslování se určí jen z unikátní shody znění, klíče i zdroje v obou vydáních; při přesunu s úpravou se zobrazí možné protějšky, mají-li stejné znění otázky. U nalezených ID vypíše kapitoly z aktuální databáze.
+- **Změna českého předpisu:** zadej číslo a rok novelizovaného předpisu. Volitelné paragrafy zvýrazní položky, kde se paragraf a předpis našly ve stejném textovém poli. Další odkazy na předpis ve výpisu zůstávají. Volitelný alias pomůže dohledat užívaný název bez čísla; u historických podkladů ověř, k jakému předpisu označení skutečně patří. Výpis zahrnuje otázky i kapitoly, které odkazují na otázku nebo mají svůj vlastní odkaz. Strojový výstup s poli a ukázkami zdrojových odkazů získáš přidáním `--json`.
+- Výsledek je seznam ke kontrole, nikoli výklad účinného znění. Nástroj sám nestahuje nové vydání, nesleduje změny zákonů, nevyhodnocuje účinnost ani neupravuje databázi, revize či pokrok. Odborná kontrola se pak provede nad označenými položkami a prohledají se případné nepřímé vazby.
+
+Ověřeno na skutečné opravě přepisu: porovnání původních 608 položek s aktuálními 609 ukázalo změněný klíč a odkaz u O19, doplněnou O20 a společnou kapitolu O3. Zbývajících 607 položek zůstalo beze změny.
