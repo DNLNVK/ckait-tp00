@@ -6823,40 +6823,52 @@
     "src": "§ 7a odst. 1, 2 a 5 – zákon č. 406/2000 Sb., o hospodaření energií"
   },
   "R12": {
+    "q": "Kdo smí podle § 7a odst. 4 písm. a) zpracovat průkaz energetické náročnosti budovy?",
     "options": [
-      "energetický specialista",
-      "každá osoba bez odborného oprávnění",
-      "výhradně realitní makléř",
-      "výhradně provozovatel distribuční soustavy"
+      "Energetický specialista s oprávněním ke zpracování průkazů nebo osoba usazená v jiném členském státě EU a oprávněná tam k této činnosti za podmínek zákona.",
+      "Každý autorizovaný technik ČKAIT bez ohledu na další oprávnění.",
+      "Každý energetický specialista bez ohledu na druh jeho oprávnění.",
+      "Vlastník budovy, pokud shromáždí faktury za energie."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 7a odst. 4 písm. a) a § 10 odst. 1 písm. b) – zákon č. 406/2000 Sb., o hospodaření energií"
   },
   "R13": {
+    "q": "Kdy může certifikovaný systém hospodaření s energií nahradit splnění povinnosti zajistit energetický audit podle § 9 odst. 5?",
     "options": [
-      "ano, mají-li pro své energetické hospodářství zavedený a akreditovanou osobou certifikovaný systém hospodaření s energií podle harmonizované technické normy upravující systém managementu hospodaření s energií, jehož rozsah odpovídá rozsahu energetického auditu",
-      "Ne, osvobození není možné za žádných okolností.",
-      "Ano, každá osoba s běžným energetickým průkazem bez dalších podmínek.",
-      "Ano, pouze na základě vlastního necertifikovaného prohlášení."
+      "Systém je zaveden podle příslušné harmonizované normy, certifikuje jej akreditovaná osoba a rozsahem odpovídá energetickému auditu.",
+      "Stačí interní přehled faktur odsouhlasený vedením organizace.",
+      "Stačí objednat certifikaci; systém nemusí být zavedený.",
+      "Stačí certifikovaný systém pro libovolně malou část hospodářství bez ohledu na rozsah auditu."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 9 odst. 5 ve spojení s odst. 2 a odst. 3 písm. b) a c) – zákon č. 406/2000 Sb., o hospodaření energií"
   },
   "R15": {
+    "q": "Který orgán uděluje oprávnění k výkonu činnosti energetického specialisty?",
     "options": [
-      "na základě udělení oprávnění k výkonu činnosti energetického specialisty Ministerstvem průmyslu a obchodu",
-      "automaticky získáním stavební živnosti",
-      "pouze zápisem do katastru nemovitostí",
-      "na základě ústního souhlasu zákazníka"
+      "Ministerstvo průmyslu a obchodu na žádost při splnění zákonných podmínek.",
+      "Česká komora autorizovaných inženýrů a techniků činných ve výstavbě automaticky s autorizací.",
+      "Státní energetická inspekce samotným potvrzením výsledku zkoušky.",
+      "Živnostenský úřad automaticky vznikem živnostenského oprávnění."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 10 odst. 1 a 2; § 10b odst. 1 – zákon č. 406/2000 Sb., o hospodaření energií"
   },
   "R18": {
+    "q": "Kdo vede veřejný seznam energetických specialistů?",
     "options": [
-      "Ministerstvo průmyslu a obchodu",
-      "Česká obchodní inspekce",
-      "Ministerstvo financí",
-      "katastrální úřad"
+      "Ministerstvo průmyslu a obchodu.",
+      "Státní energetická inspekce.",
+      "Energetický regulační úřad.",
+      "ČKAIT jako součást seznamu autorizovaných osob."
     ],
-    "kind": "curated"
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 10c odst. 1 až 3; § 11 odst. 1 písm. i) – zákon č. 406/2000 Sb., o hospodaření energií"
   },
   "D44": {
     "kind": "curated",

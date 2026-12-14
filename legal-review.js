@@ -2186,6 +2186,26 @@ const legalReviewNotes = {
     "exam": "stavebník, vlastník budovy nebo společenství vlastníků jednotek nebo v případě, že společenství vlastníků jednotek nevzniklo, správce",
     "law": "Stavebníkovi, vlastníkovi budovy, SVJ nebo správci, pokud SVJ nevzniklo.",
     "note": "Odstavec 1 stanoví povinnost například pro novostavbu nebo větší změnu dokončené budovy. Další situace upravuje odstavec 2 a výjimky odstavec 5. Zpracovatel průkazu a osoba povinná ho opatřit jsou odlišné role."
+  },
+  "R12": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 7a odst. 4 písm. a) a § 10 odst. 1 písm. b), zákon č. 406/2000 Sb., o hospodaření energií",
+    "source": "https://e-sbirka.gov.cz/sb/2000/406",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2000-406",
+    "exam": "energetický specialista",
+    "law": "Energetický specialista s oprávněním ke zpracování průkazů nebo osoba usazená v jiném členském státě EU a oprávněná tam k této činnosti za podmínek zákona.",
+    "note": "Oprávnění pro audit nebo kontrolu vytápění samo ke zpracování průkazu nestačí. Klíč ČKAIT uvádí tuzemského energetického specialistu; § 7a výslovně řeší i osobu usazenou v jiném členském státě EU."
+  },
+  "R13": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 9 odst. 5 ve spojení s odst. 2 a odst. 3 písm. b) a c), zákon č. 406/2000 Sb., o hospodaření energií",
+    "source": "https://e-sbirka.gov.cz/sb/2000/406",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2000-406",
+    "exam": "ano, mají-li pro své energetické hospodářství zavedený a akreditovanou osobou certifikovaný systém hospodaření s energií podle harmonizované technické normy upravující systém managementu hospodaření s energií, jehož rozsah odpovídá rozsahu energetického auditu",
+    "law": "Systém je zaveden podle příslušné harmonizované normy, certifikuje jej akreditovaná osoba a rozsahem odpovídá energetickému auditu.",
+    "note": "Rozhoduje certifikace i rozsah. Výjimka se týká povinnosti zajistit audit podle § 9 odst. 2 a odst. 3 písm. b) a c); sama neřeší ostatní povinnosti podle zákona."
   }
 };
 const legalEdition='2026-11-25';

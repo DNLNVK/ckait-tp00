@@ -11859,20 +11859,88 @@
       "contentSha256": "13a9a84a5d059ebe31f5b4e5abd23cbe0642662a311e85cf61ecb481f1004987"
     },
     "R12": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "ČKAIT, Pozemní stavby, str. 54, R12; § 7a odst. 4 písm. a) a § 10 odst. 1 písm. b)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/406"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "§ 7a odst. 4 písm. a) a § 10 odst. 1 písm. b)",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-406",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Oprávnění pro audit nebo kontrolu vytápění samo ke zpracování průkazu nestačí. Klíč ČKAIT uvádí tuzemského energetického specialistu; § 7a výslovně řeší i osobu usazenou v jiném členském státě EU."
+      },
+      "contentSha256": "7c55b943228584c0a1bd2cbedc4129756e74636e522c1e7be0d99fbc20f18f2d"
     },
     "R13": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "ČKAIT, Pozemní stavby, str. 54, R13; § 9 odst. 5 ve spojení s odst. 2 a odst. 3 písm. b) a c)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/406"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "§ 9 odst. 5 ve spojení s odst. 2 a odst. 3 písm. b) a c)",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-406",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Rozhoduje certifikace i rozsah. Výjimka se týká povinnosti zajistit audit podle § 9 odst. 2 a odst. 3 písm. b) a c); sama neřeší ostatní povinnosti podle zákona."
+      },
+      "contentSha256": "3a750881be533127d26e504ea69a5e3432a271ea1d3be6fca38e6f58a180cd75"
     },
     "R15": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "ČKAIT, Pozemní stavby, str. 54, R15; § 10 odst. 1 a 2; § 10b odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/406"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "§ 10 odst. 1 a 2; § 10b odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-406",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Úspěšná odborná zkouška je jednou z podmínek pro fyzickou osobu. Oprávnění uděluje ministerstvo; zákon umožňuje za stanovených podmínek oprávnění i pro právnickou osobu."
+      },
+      "contentSha256": "c3177568f3061b2008938461e4d0a068fd0c1d5b1cf8f1af9127c724f1d46bf5"
     },
     "R18": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "ČKAIT, Pozemní stavby, str. 54, R18; § 10c odst. 1 až 3; § 11 odst. 1 písm. i)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/406"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "§ 10c odst. 1 až 3; § 11 odst. 1 písm. i)",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-406",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "V seznamu ministerstva lze ověřit platnost a konkrétní druh oprávnění, například zda specialista smí zpracovat průkaz, nebo má oprávnění pro jinou činnost."
+      },
+      "contentSha256": "b109c36ad4d564828daa3f67c57a3c9030d1059acaa16dc57f746271254dada6"
     },
     "D44": {
       "pass1": {
@@ -13322,8 +13390,25 @@
       "contentSha256": "eab33cb96fddfdd4f6ef816039494818b66b4ae339cfe7e52e581ceea173a38c"
     },
     "R2": {
-      "pass1": null,
-      "pass2": null
+      "pass1": {
+        "status": "accepted",
+        "document": "Energetický specialista a řízení spotřeby",
+        "locator": "ČKAIT, Pozemní stavby, str. 54, R12, R13, R15 a R18",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnány čtyři otázky příslušné k R2."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Energetický specialista a řízení spotřeby",
+        "locator": "§ 7a odst. 4 písm. a), § 9 odst. 5, § 10, § 10b, § 10c a § 11 zákona č. 406/2000 Sb.; vyhláška č. 183/2026 Sb.",
+        "source": "https://e-sbirka.gov.cz/sb/2000/406",
+        "version": "Právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Ověřeno oprávnění ke zpracování průkazu, výjimka z auditu, udílení oprávnění a veřejný seznam MPO."
+      },
+      "contentSha256": "d6695d72fadca9d861e3efe9b760489d8b4ace9e467241ca0c208345070becdb"
     },
     "A1": {
       "pass1": {

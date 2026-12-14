@@ -13532,18 +13532,18 @@ const lectureData = [
     "subtitle": "Výklad, souvislosti a ověření znalostí",
     "minutes": 8,
     "topic": "R",
-    "source": "ČKAIT V4, 30. 7. 2026; Zákon 406/2000 Sb., vyhláška 264/2020 Sb.; https://e-sbirka.gov.cz/sb/2000/406. Výklad vychází ze zkušebního podkladu; před konkrétní aplikací ověř aktuální předpis.",
+    "source": "ČKAIT, V1 ze 4. 12. 2026, str. 54 (Pozemní stavby); zákon č. 406/2000 Sb. a vyhláška č. 183/2026 Sb. Právní stav ověřen k 14. 12. 2026.",
     "blocks": [
       {
         "title": "Oprávnění specialisty a výjimka z auditu",
-        "intro": "Autorizace ve výstavbě a oprávnění energetického specialisty jsou různá osobní odborná oprávnění.",
+        "intro": "Před objednáním průkazu, auditu nebo kontroly systému ověř, zda má specialista platné oprávnění právě pro danou činnost.",
         "paragraphs": [
-          "PENB zpracovává energetický specialista s odpovídajícím oprávněním podle zákona 406/2000 Sb. Oprávnění k vybraným činnostem uděluje Ministerstvo průmyslu a obchodu, které také vede seznam energetických specialistů. Ověřuje se rozsah konkrétního oprávnění.",
-          "Zákon stanoví podmínky osvobození od povinného energetického auditu u osob s certifikovaným systémem hospodaření s energií podle harmonizované normy, pokud rozsah systému odpovídá rozsahu auditu a certifikaci provedla akreditovaná osoba. Pouhé používání tabulky spotřeb nepostačuje.",
-          "Systém hospodaření s energií je průběžný proces sledování, vyhodnocování a zlepšování. Audit je systematické posouzení stavu a možností úspor; oba nástroje mají odlišný účel a zákonnou návaznost."
+          "PENB smí zpracovat energetický specialista s příslušným druhem oprávnění, případně osoba usazená v jiném členském státě EU, která je tam pro tuto činnost oprávněná a splňuje zákonný režim. Oprávnění k auditu nebo autorizace ČKAIT samy o sobě ke zpracování průkazu nestačí.",
+          "Oprávnění k výkonu činnosti energetického specialisty uděluje na žádost Ministerstvo průmyslu a obchodu při splnění zákonných podmínek. V jeho veřejném seznamu lze ověřit platnost i druh oprávnění. Zákon rozlišuje oprávnění pro audit a posudek, průkaz a jednotlivé druhy kontroly technických systémů.",
+          "V režimu § 9 odst. 5 není nutné provádět povinný audit podle § 9 odst. 2 nebo odst. 3 písm. b) či c), pokud má osoba zavedený systém hospodaření s energií podle harmonizované normy, certifikovaný akreditovanou osobou, a rozsah systému odpovídá rozsahu auditu. Interní evidence spotřeb je užitečný podklad, sama podmínky výjimky ale nesplňuje."
         ],
-        "example": "Organizace má interní přehled měsíčních spotřeb. To samo nezakládá výjimku z povinného auditu. Pokud má odpovídající certifikovaný systém řízení energie, posoudí se splnění všech podmínek § 9 odst. 5.",
-        "key": "MPO uděluje oprávnění a vede seznam; výjimka z auditu vyžaduje odpovídající certifikovaný systém.",
+        "example": "Organizace, na kterou jinak dopadá povinnost auditu, má certifikovaný systém pouze pro jednu provozovnu. Než se dovolá výjimky, musí ověřit, že certifikovaný rozsah odpovídá celému požadovanému rozsahu auditu. Samotný certifikát bez kontroly rozsahu nestačí.",
+        "key": "V seznamu MPO ověř platnost i druh oprávnění. U výjimky z auditu ověř certifikaci i rozsah systému.",
         "ids": [
           "R12",
           "R13",
@@ -13551,71 +13551,74 @@ const lectureData = [
           "R18"
         ],
         "check": {
-          "q": "Může libovolný autorizovaný technik ČKAIT bez oprávnění energetického specialisty zpracovat PENB?",
+          "q": "Může specialista s platným oprávněním pouze pro energetický audit a posudek zpracovat PENB na základě tohoto oprávnění?",
           "a": [
-            "Ne, musí mít příslušné oprávnění energetického specialisty.",
-            "Ano, každá autorizace ČKAIT postačuje.",
-            "Ano, pokud použije software."
+            "Ne. Pro zpracování PENB je nutné příslušné oprávnění pro průkaz.",
+            "Ano. Každé oprávnění energetického specialisty zahrnuje PENB.",
+            "Ano, pokud si průkaz objedná sám vlastník budovy."
           ],
           "correct": 0,
-          "why": "Oprávnění energetického specialisty upravuje samostatný zákon."
+          "why": "§ 10 odst. 1 zákona rozlišuje činnost auditu a posudku podle písm. a) a zpracování průkazu podle písm. b)."
         },
-        "sourceNotes": []
+        "sourceNotes": [
+          "Zákon č. 406/2000 Sb., § 7a odst. 4 písm. a), § 9 odst. 5, § 10, § 10b a § 10c; vyhláška č. 183/2026 Sb.; veřejný seznam MPO: https://enex.mpo.gov.cz/experti/."
+        ]
       }
     ],
     "exam": [
       {
         "id": "R12",
-        "q": "Kdo smí vypracovat průkaz energetické náročnosti budovy?",
+        "q": "Kdo smí podle § 7a odst. 4 písm. a) zpracovat průkaz energetické náročnosti budovy?",
         "a": [
-          "energetický specialista",
-          "každá osoba bez odborného oprávnění",
-          "výhradně realitní makléř",
-          "výhradně provozovatel distribuční soustavy"
+          "Energetický specialista s oprávněním ke zpracování průkazů nebo osoba usazená v jiném členském státě EU a oprávněná tam k této činnosti za podmínek zákona.",
+          "Každý autorizovaný technik ČKAIT bez ohledu na další oprávnění.",
+          "Každý energetický specialista bez ohledu na druh jeho oprávnění.",
+          "Vlastník budovy, pokud shromáždí faktury za energie."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: MPO uděluje oprávnění a vede seznam; výjimka z auditu vyžaduje odpovídající certifikovaný systém. Právní opora: § 10 odst. 1 zákona o hospodaření energií."
+        "why": "Oprávnění pro audit nebo kontrolu vytápění samo ke zpracování průkazu nestačí. Klíč ČKAIT uvádí tuzemského energetického specialistu; § 7a výslovně řeší i osobu usazenou v jiném členském státě EU."
       },
       {
         "id": "R13",
-        "q": "Jsou některé osoby osvobozeny od provedení energetického auditu?",
+        "q": "Kdy může certifikovaný systém hospodaření s energií nahradit splnění povinnosti zajistit energetický audit podle § 9 odst. 5?",
         "a": [
-          "ano, mají-li pro své energetické hospodářství zavedený a akreditovanou osobou certifikovaný systém hospodaření s energií podle harmonizované technické normy upravující systém managementu hospodaření s energií, jehož rozsah odpovídá rozsahu energetického auditu",
-          "Ne, osvobození není možné za žádných okolností.",
-          "Ano, každá osoba s běžným energetickým průkazem bez dalších podmínek.",
-          "Ano, pouze na základě vlastního necertifikovaného prohlášení."
+          "Systém je zaveden podle příslušné harmonizované normy, certifikuje jej akreditovaná osoba a rozsahem odpovídá energetickému auditu.",
+          "Stačí interní přehled faktur odsouhlasený vedením organizace.",
+          "Stačí objednat certifikaci; systém nemusí být zavedený.",
+          "Stačí certifikovaný systém pro libovolně malou část hospodářství bez ohledu na rozsah auditu."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: MPO uděluje oprávnění a vede seznam; výjimka z auditu vyžaduje odpovídající certifikovaný systém. Právní opora: § 9 odst. 5 zákona o hospodaření energií."
+        "why": "Rozhoduje certifikace i rozsah. Výjimka se týká povinnosti zajistit audit podle § 9 odst. 2 a odst. 3 písm. b) a c); sama neřeší ostatní povinnosti podle zákona."
       },
       {
         "id": "R15",
-        "q": "Jak vznikne oprávnění energetického specialisty k vybraným činnostem podle zákona č. 406/2000 Sb., o hospodaření energií?",
+        "q": "Který orgán uděluje oprávnění k výkonu činnosti energetického specialisty?",
         "a": [
-          "na základě udělení oprávnění k výkonu činnosti energetického specialisty Ministerstvem průmyslu a obchodu",
-          "automaticky získáním stavební živnosti",
-          "pouze zápisem do katastru nemovitostí",
-          "na základě ústního souhlasu zákazníka"
+          "Ministerstvo průmyslu a obchodu na žádost při splnění zákonných podmínek.",
+          "Česká komora autorizovaných inženýrů a techniků činných ve výstavbě automaticky s autorizací.",
+          "Státní energetická inspekce samotným potvrzením výsledku zkoušky.",
+          "Živnostenský úřad automaticky vznikem živnostenského oprávnění."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: MPO uděluje oprávnění a vede seznam; výjimka z auditu vyžaduje odpovídající certifikovaný systém. Právní opora: § 10 odst. 1 zákona o hospodaření energií."
+        "why": "Úspěšná odborná zkouška je jednou z podmínek pro fyzickou osobu. Oprávnění uděluje ministerstvo; zákon umožňuje za stanovených podmínek oprávnění i pro právnickou osobu."
       },
       {
         "id": "R18",
-        "q": "Kdo vede seznam energetických specialistů v souladu se zákonem č. 406/2000 Sb., o hospodaření energií?",
+        "q": "Kdo vede veřejný seznam energetických specialistů?",
         "a": [
-          "Ministerstvo průmyslu a obchodu",
-          "Česká obchodní inspekce",
-          "Ministerstvo financí",
-          "katastrální úřad"
+          "Ministerstvo průmyslu a obchodu.",
+          "Státní energetická inspekce.",
+          "Energetický regulační úřad.",
+          "ČKAIT jako součást seznamu autorizovaných osob."
         ],
         "correct": 0,
         "block": 0,
-        "why": "Princip: MPO uděluje oprávnění a vede seznam; výjimka z auditu vyžaduje odpovídající certifikovaný systém. Právní opora: § 10c odst. 1 zákona o hospodaření energií."
+        "why": "V seznamu ministerstva lze ověřit platnost a konkrétní druh oprávnění, například zda specialista smí zpracovat průkaz, nebo má oprávnění pro jinou činnost."
       }
-    ]
+    ],
+    "masteryRevision": 1
   }
 ];
