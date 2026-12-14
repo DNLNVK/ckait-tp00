@@ -1,7 +1,7 @@
-import fs from 'node:fs';import assert from 'node:assert/strict';import vm from 'node:vm';
+import assert from 'node:assert/strict';import vm from 'node:vm';
 import {questionFingerprint,chapterFingerprint} from './content-fingerprint.mjs';
-const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
-const bank=JSON.parse(read('questions.json')),review=JSON.parse(read('reviewed-questions.json')),lectures=vm.runInNewContext(read('lectures.js')+';lectureData');
+import {read,data} from './academy-fixture.mjs';
+const {bank,reviewedQuestions:review,lectureData:lectures,legalReviewNotes:notes,contentReview:ledger,flashcardOverrides}=data;
 const ids=new Set(bank.map(x=>x.id));assert.equal(ids.size,bank.length);assert.equal(Object.keys(review).length,bank.length);
 const officialPsIds=new Set(JSON.parse(read('reviews/official-ps-2026-11-25.json')).map(x=>x.id));
 assert.deepEqual(bank.filter(q=>!officialPsIds.has(q.id)).map(q=>q.id),[],'Study bank must stay within the official Pozemní stavby set');
@@ -11,10 +11,9 @@ for(const c of bank){assert.ok(c.q.trim()&&c.a.trim(),c.id);const r=review[c.id]
 const covered=new Set();let blocks=0,exams=0;
 for(const l of lectures){assert.ok(l.blocks.length&&l.exam.length,l.code);for(const b of l.blocks){blocks++;for(const id of b.ids){assert.ok(ids.has(id),id);covered.add(id)}answer(b.check.a,b.check.correct,l.code+' / '+b.title)}for(const e of l.exam){exams++;answer(e.a,e.correct,l.code+' / '+e.q);assert.ok(Number.isInteger(e.block)&&l.blocks[e.block],l.code+' missing block: '+e.q);if(e.id){assert.ok(ids.has(e.id),e.id);assert.notEqual(review[e.id].kind,'reference',e.id)}}}
 assert.equal(covered.size,ids.size);
-for(const p of ['app.js','learning.js','adaptive.js','exam.js','sw.js','lectures.js'])new vm.Script(read(p),{filename:p});
+for(const p of ['app.js','learning.js','adaptive.js','exam.js','sw.js','academy-data.js','flashcards.js','legal-review.js'])new vm.Script(read(p),{filename:p});
 console.log('PASS: '+bank.length+' questions, '+lectures.length+' chapters, '+blocks+' blocks, '+exams+' exam items; full ID coverage and JS syntax');
 
-const notes = vm.runInNewContext(read('legal-review.js') + ';legalReviewNotes');
 const iso = '\\d{4}-\\d{2}-\\d{2}';
 const checkedOn = new RegExp('^' + iso + '$');
 const period = new RegExp('^(?:' + iso + '(?: až ' + iso + ')?|aktuální znění verze \\d+ k ' + iso + ')$');
@@ -31,10 +30,10 @@ for (const [id, note] of Object.entries(notes)) {
 }
 console.log('PASS: legal review notes with checked date and optional documented legal period');
 
-const fc=vm.runInNewContext(read('flashcards.js')+';({flashcardOverrides,flashcardContent})');for(const [id,v] of Object.entries(fc.flashcardOverrides)){assert.ok(ids.has(id),id);assert.ok(Array.isArray(v)&&v.length===2&&v.some(x=>typeof x==='string'&&x.trim()));assert.ok(v.every(x=>x===null||typeof x==='string'&&x.trim()))}for(const c of bank){const v=fc.flashcardContent(c,review[c.id]);assert.ok(v.front.trim()&&v.back.trim(),c.id)}assert.equal(fc.flashcardContent(bank.find(c=>c.id==='K5'),review.K5).front,'Jsou cenové údaje součástí obsahu katastru nemovitostí?');console.log('PASS: '+Object.keys(fc.flashcardOverrides).length+' independent flashcard overrides; all cards renderable');
+const fc=vm.runInNewContext(read('flashcards.js')+';({flashcardOverrides,flashcardContent})',{flashcardOverrides});for(const [id,v] of Object.entries(fc.flashcardOverrides)){assert.ok(ids.has(id),id);assert.ok(Array.isArray(v)&&v.length===2&&v.some(x=>typeof x==='string'&&x.trim()));assert.ok(v.every(x=>x===null||typeof x==='string'&&x.trim()))}for(const c of bank){const v=fc.flashcardContent(c,review[c.id]);assert.ok(v.front.trim()&&v.back.trim(),c.id)}assert.equal(fc.flashcardContent(bank.find(c=>c.id==='K5'),review.K5).front,'Jsou cenové údaje součástí obsahu katastru nemovitostí?');console.log('PASS: '+Object.keys(fc.flashcardOverrides).length+' independent flashcard overrides; all cards renderable');
 
 for(const c of bank){if(review[c.id].kind==='reference')continue;const v=fc.flashcardContent(c,review[c.id]);assert.ok(v.front.trim().endsWith('?'),c.id+' incomplete prompt');assert.ok(!/kter[ýáéou].*z (?:uveden|následuj)/i.test(v.front),c.id+' depends on options')}
-const ledger=JSON.parse(read('content-review.json'));assert.equal(ledger.schema,1);
+assert.equal(ledger.schema,1);
 let pending=0,total=0;
 for(const [group,keys] of [[ledger.questions,bank.map(c=>c.id)],[ledger.chapters,lectures.map(c=>c.code)]]){
  assert.equal(Object.keys(group).length,keys.length);for(const id of keys){total++;const row=group[id];assert.ok(row,id);for(const k of ['pass1','pass2']){const p=row[k];if(p===null)continue;assert.ok(['accepted','blocked'].includes(p.status),id);for(const field of ['document','locator','source','version','checked','findings'])assert.ok(typeof p[field]==='string'&&p[field].trim(),id+' '+field);assert.match(p.checked,/^\d{4}-\d{2}-\d{2}$/)}if(row.pass1?.status!=='accepted'||row.pass2?.status!=='accepted')pending++;if(row.pass2?.status==='accepted')assert.equal(row.pass1?.status,'accepted',id)}

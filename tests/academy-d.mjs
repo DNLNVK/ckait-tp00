@@ -1,13 +1,10 @@
-import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import {questionFingerprint,chapterFingerprint} from './content-fingerprint.mjs';
-const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
-const bank=JSON.parse(read('questions.json'));
-const reviewedQuestions=JSON.parse(read('reviewed-questions.json'));
-const lectures=vm.runInNewContext(read('lectures.js')+';lectureData').filter(x=>x.topic==='D');
-const {flashcardContent}=vm.runInNewContext(read('flashcards.js')+';({flashcardContent})');
-const notes=vm.runInNewContext(read('legal-review.js')+';legalReviewNotes');
+import {read,data} from './academy-fixture.mjs';
+const {bank,reviewedQuestions,lectureData:allLectures,legalReviewNotes:notes,flashcardOverrides}=data;
+const lectures=allLectures.filter(x=>x.topic==='D');
+const flashcardContent=vm.runInNewContext(read('flashcards.js')+';flashcardContent',{flashcardOverrides});
 const byId=id=>bank.find(x=>x.id===id);
 const cards=bank.filter(x=>x.topic==='D');
 assert.equal(cards.length,44);
@@ -42,7 +39,6 @@ assert.equal(notes.D44.status,'qualification');
 assert.match(lectures.flatMap(x=>x.exam).find(x=>x.id==='D34').why,/1262/);
 console.log('PASS: all 44 D assessment keys and adapted prompts; standalone flashcards and legal qualifications');
 
-const allLectures=vm.runInNewContext(read('lectures.js')+';lectureData');
 const d5Index=allLectures.findIndex(x=>x.code==='D5');
 const followingChapter=allLectures[d5Index+1];
 const followingRevision={[followingChapter.code]:followingChapter.masteryRevision||0};

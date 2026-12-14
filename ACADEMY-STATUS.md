@@ -15,11 +15,15 @@ Dokončit **celý modul Academy** podle schválené osnovy, nikoli skončit po d
 
 Každá kapitola: úvod, souvislý odborný výklad, hypotetické praktické situace, souvislosti, otázky ČKAIT, zapamatování a procvičení. Dokončení vyžaduje doložení a dva obsahové průchody každého tvrzení i všech možností, kartiček, příkladů a mini testů, funkční návaznosti všech režimů, spolehlivé ukládání/zálohy, mobil/desktop/offline, jednotné UI a finální akceptační testy. Neověřený obsah zůstává blokovaný; nesmí se administrativně přeznačit jako přijatý kvůli dosažení procenta.
 
+## Stav po v0.97.0
+
+Academy načítá celý obsah z [jedné databáze](academy.json). Převod zachoval ID a pořadí všech 609 otázek, všech 60 kapitol, formulace karet, výklad, právní poznámky i evidenci revizí. Zdroj a postup úprav popisuje [dokumentace databáze](ACADEMY-DATABASE.md). Následuje porovnávání vydání ČKAIT a dohledání dopadů změny předpisu. Doložení zbývajících článků ČSN se převodem nemění.
+
 ## Stav po v0.96.0
 
 Aplikace má 609 z 609 otázek TP00. Dvojí revize je dokončena u 600 otázek a 58 z 60 kapitol. U zbývajících devíti otázek z okruhu J čekáme na přímou kontrolu článků ČSN; příslušné dvě kapitoly zůstávají částečně ověřené. [Seznam chybějících ověření](reviews/j-normative-review-v0.96.0.md).
 
-Další etapa: zavést jednu kanonickou databázi otázek a podkladů s vazbami na výklad, karty, kvízy, simulaci a evidenci revizí. Porovnání vydání ČKAIT musí rozlišit přidání, vyřazení, přečíslování a věcnou změnu. Změny předpisů mají sestavit seznam dotčených položek podle předpisu, ustanovení a účinnosti. Věcné změny znovu projdou odbornou kontrolou; nezměněné položky si ponechají evidenci a pokrok uživatelů. První kontrola migrace: všech 609 ID a shoda dosavadního chování aplikace.
+Plán po v0.96.0: zavést jednu kanonickou databázi otázek a podkladů s vazbami na výklad, karty, kvízy, simulaci a evidenci revizí. Porovnání vydání ČKAIT musí rozlišit přidání, vyřazení, přečíslování a věcnou změnu. Změny předpisů mají sestavit seznam dotčených položek podle předpisu, ustanovení a účinnosti. Věcné změny znovu projdou odbornou kontrolou; nezměněné položky si ponechají evidenci a pokrok uživatelů. První kontrola migrace: všech 609 ID a shoda dosavadního chování aplikace.
 
 ## Zdrojová inventura 3. 12. 2026
 

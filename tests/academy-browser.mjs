@@ -1,11 +1,29 @@
 import { chromium } from 'playwright';
 import assert from 'node:assert/strict';
-const browser=await chromium.launch({headless:true});
+const browser=await chromium.launch({headless:true,...(process.env.ACADEMY_CHROMIUM?{executablePath:process.env.ACADEMY_CHROMIUM}:{})});
 const base=process.env.ACADEMY_URL||'http://127.0.0.1:8765/';
 const errors=[];
 const ready=page=>page.waitForFunction(()=>dataStatus==='ready'&&bank.length>0);
 const route=(page,name)=>page.locator('#nav button').filter({hasText:name}).click();
 try{
+ // A failed load during an upgrade must leave a valid pre-existing profile untouched.
+ const upgrade=await browser.newContext({serviceWorkers:'block'}), upgradePage=await upgrade.newPage();
+ upgradePage.on('pageerror',e=>errors.push(e.message));
+ const oldProfile={passed:[],history:[],masteredLectures:[0],lectureVersions:{A1:99},lecturePages:{0:0}};
+ await upgradePage.addInitScript(saved=>{
+  localStorage.setItem('tp00-profile',JSON.stringify(saved));
+  localStorage.setItem('tp00-bank',JSON.stringify([{id:'Z1',topic:'Z',q:'Vlastní otázka?',a:'Vlastní odpověď.'}]));
+ },oldProfile);
+ await upgradePage.route('**/academy.json?*',route=>route.fulfill({status:503,body:'Unavailable'}));
+ await upgradePage.goto(base);
+ await upgradePage.locator('#retryData:enabled').waitFor();
+ assert.deepEqual(await upgradePage.evaluate(()=>JSON.parse(localStorage.getItem('tp00-profile'))),oldProfile);
+ assert.equal(await upgradePage.evaluate(()=>localStorage.getItem('tp00-profile-recovery')),null);
+ await upgradePage.unroute('**/academy.json?*');
+ await upgradePage.locator('#retryData').click();await ready(upgradePage);
+ assert.deepEqual(await upgradePage.evaluate(()=>mastered()),[0]);
+ assert.equal(await upgradePage.evaluate(()=>customBank[0]?.id),'Z1');
+ await upgrade.close();
  for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
   const ctx=await browser.newContext({viewport});const page=await ctx.newPage();page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>d.accept());
   await page.goto(base);await ready(page);await page.locator('#updateApp').waitFor();assert.match(await page.locator('#appVersion').innerText(),/^v\d+\.\d+\.\d+$/);
