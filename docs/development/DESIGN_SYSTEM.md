@@ -3,8 +3,6 @@
 **Stav:** Schváleno uživatelem 14. 12. 2026.
 **Platnost:** všechny současné i budoucí moduly, testing a ostré prostředí, exportované dokumenty a případné mobilní aplikace.
 
-[Vizuální brožura BuildIQ Brand & Design Manual (PDF)](ui-ux/BuildIQ_Editorial_vizualni_identita.pdf) ukazuje použití standardu na příkladech. Závazná pravidla jsou uvedena níže.
-
 ## 1. Filozofie
 Moderní odborná publikace, architektonické studio a profesionální technický nástroj. Odborné, důvěryhodné, moderní, minimalistické, technicky přesné, přehledné, intuitivní, prémiové bez okázalosti, jednotné. Prémiovost typografií, kompozicí, přesnou grafikou a konzistencí, nikoli dekoracemi. Vyvarovat se generického AI designu, nadměrného zaoblování, výrazných gradientů, přehnaných animací a barevných ploch.
 
