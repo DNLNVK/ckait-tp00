@@ -5,7 +5,7 @@ Hlavní: DNLNVK/ckait-tp00; testovací: DNLNVK/buildiq-testing. Dokumentace nen�
 ## Závazná dokumentace
 Centrální zdroj pro oba repozitáře je větev main hlavního repozitáře. Před každým vývojovým krokem načti aktuální dokumentaci, nikoli starou kopii; platí i při „OK“ či „pokračuj“.
 - [PROJECT_VISION.md](PROJECT_VISION.md) – identita, cíle, hranice, priority.
-- [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) – schválený BuildIQ Editorial, obě prostředí a exporty.
+- [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) – schválený BuildIQ Editorial, obě prostředí a exporty. [Vizuální brožura (PDF)](ui-ux/BuildIQ_Editorial_vizualni_identita.pdf).
 - [CONTENT_STANDARD.md](CONTENT_STANDARD.md) – odborné zdroje, revize, licence, články.
 - [TASK_REGISTRY.md](TASK_REGISTRY.md) – odkazy na jediný živý registr Issues a PR.
 - [INTEGRATION_PROTOCOL.md](INTEGRATION_PROTOCOL.md) – závazný přenos změn.
