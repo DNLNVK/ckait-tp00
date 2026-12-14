@@ -12361,6 +12361,279 @@
         "findings": "Předávací stanice nebo přípojka patří do rozvodného tepelného zařízení, pokud k nim má distributor vlastnické nebo užívací právo."
       },
       "contentSha256": "263003ed85efc189b9ee5169326302e76c95585f4157e58c6dde8f4f94003ff4"
+    },
+    "R20": {
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "ČKAIT, Pozemní stavby, str. 55, R20; § 2 odst. 1 písm. p)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/406"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "§ 2 odst. 1 písm. p)",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-406",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Zákon vyžaduje převážné uzavření a použití energie pro vytápění nebo chlazení vnitřního prostředí."
+      },
+      "contentSha256": "4337068d9329a57e1842ddebfa3fac4ef9c185c2fc1d7bcbbd86585f6647b0ba"
+    },
+    "R21": {
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "ČKAIT, Pozemní stavby, str. 55, R21; § 2 odst. 1 písm. w) a § 7 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/406"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "§ 2 odst. 1 písm. w) a § 7 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-406",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Název neznamená nulovou fakturu nebo nulovou dodávku energie. Konkrétní požadavky stanoví prováděcí předpis."
+      },
+      "contentSha256": "41948e3f4e2c61d1b8d6b19aeda70bce5e0f0818cbf2329b27f0a7b625ae313f"
+    },
+    "R22": {
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "ČKAIT, Pozemní stavby, str. 55, R22; § 2 odst. 1 písm. s) a t)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/406"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "§ 2 odst. 1 písm. s) a t)",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-406",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Přesně 25 % hranici nesplňuje. Základem je celková plocha obálky, nikoli jen řešená fasáda."
+      },
+      "contentSha256": "8f01a391e665db0e692f5ba48629032ffcd61eebd0603314b39d9efdda6f87c9"
+    },
+    "R23": {
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "ČKAIT, Pozemní stavby, str. 55, R23; § 2 odst. 1 písm. q); § 7a odst. 8 a 9",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/406"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "§ 2 odst. 1 písm. q); § 7a odst. 8 a 9",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-406",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Samostatná využitelnost je otázka definice. Zda lze vystavit samostatný PENB, se rozhoduje zvlášť podle § 7a odst. 9."
+      },
+      "contentSha256": "2ce6fadcc0439ef9629bbf7e973d30b6dd2db470ea614bb037ad181f56356b9e"
+    },
+    "R24": {
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "ČKAIT, Pozemní stavby, str. 55, R24; § 2 odst. 1 písm. t)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/406"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "§ 2 odst. 1 písm. t)",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-406",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Součástí obálky může být například strop vůči nevytápěnému prostoru, pokud je na systémové hranici."
+      },
+      "contentSha256": "74e71f1f5d2334506bbc82880e1b6b11d64d38722c8060bc0f26cf57fad646ad"
+    },
+    "R25": {
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "ČKAIT, Pozemní stavby, str. 55, R25; § 7 odst. 1",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/406"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "§ 7 odst. 1",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-406",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Za provádění stavby může úřad nebo kontrolní orgán vyžádat průkaz podle dokumentace pro provádění; pro kolaudační žádost je podstatné skutečné provedení."
+      },
+      "contentSha256": "3a6178a0f670b6f74a9476b5bfa946e51a14f5aa2f30195b65c99173cfd0d7fb"
+    },
+    "R26": {
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "ČKAIT, Pozemní stavby, str. 55, R26; § 7 odst. 1 a 5",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/406"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "§ 7 odst. 1 a 5",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-406",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Rozhodné znění prováděcího předpisu se u nové stavby určuje ke dni právní moci povolení záměru. Výjimky upravuje odstavec 5."
+      },
+      "contentSha256": "9e75840e3c5b86e26b5ad2301d44b77fa2b52076c340077219715d3d0866b843"
+    },
+    "R27": {
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "ČKAIT, Pozemní stavby, str. 55, R27; § 7a odst. 8 a 9",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/406"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "§ 7a odst. 8 a 9",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-406",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Zákon připouští dvě samostatné alternativy, u obou požaduje nezávislost na zbývající části budovy. Průkaz celé budovy platí i pro její ucelenou část."
+      },
+      "contentSha256": "cb3babe1aaa1a0f6508493e7beb16ee7c7ff1ca19d2077315d95579b10e6e638"
+    },
+    "R28": {
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "ČKAIT, Pozemní stavby, str. 55, R28; § 7a odst. 4",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/406"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "§ 7a odst. 4",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-406",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Lhůta běží od vyhotovení. Zákon vedle ní uvádí události, které mohou platnost ukončit dříve."
+      },
+      "contentSha256": "466d83054c6d3f249193ef1d2154909e26b70cf749f7119f4c23e1d9721aec4e"
+    },
+    "R29": {
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "ČKAIT, Pozemní stavby, str. 55, R29; § 2 odst. 1 písm. r) a § 7 odst. 5 písm. a)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/406"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "§ 2 odst. 1 písm. r) a § 7 odst. 5 písm. a)",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-406",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Jde o jednu z výjimek. Překročení nebo dosažení hranice nevylučuje uplatnění jiného důvodu podle § 7 odst. 5."
+      },
+      "contentSha256": "685d3371197fe54fc9a239772ad9e71356b811f2f7a4dc83431dd74e08e00694"
+    },
+    "R30": {
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "ČKAIT, Pozemní stavby, str. 55, R30; § 7 odst. 5 písm. d)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/406"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "§ 7 odst. 5 písm. d)",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-406",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Podmínky platí současně. Spotřeba musí být nižší než 25 %, takže přesně 25 % podmínku nesplní."
+      },
+      "contentSha256": "49b3aacef0000a75094af11a3af902e10c5246e9df1eddfbdd5ffff3b2cc5b51"
+    },
+    "R31": {
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "ČKAIT, Pozemní stavby, str. 55, R31; § 7 odst. 9",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/406"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "§ 7 odst. 9",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-406",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Zákon obsahuje výjimku pro případ, kdy stávající vytápění není možné dále využívat. V budově s více bytovými jednotkami připojené na soustavu lze změnu povolit pouze pro celou budovu."
+      },
+      "contentSha256": "d2604f2e81d5c39c83fed07e2bc42b843443aa7b72e5cf6ef2a30fedd8aa18dd"
+    },
+    "R32": {
+      "pass1": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "ČKAIT, Pozemní stavby, str. 56, R32; § 6a odst. 1, 4 písm. a) a d) a odst. 5; § 10 odst. 1 písm. c)",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/406"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "zákon č. 406/2000 Sb., o hospodaření energií",
+        "locator": "§ 6a odst. 1, 4 písm. a) a d) a odst. 5; § 10 odst. 1 písm. c)",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-406",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Zákon požaduje jmenovitý výkon nad 70 kW a rozlišuje objednatele a kvalifikovaného zpracovatele. Odstavec 5 stanoví výjimky z pravidelných kontrol."
+      },
+      "contentSha256": "10ce18c86c93ab53acbb7c5df1ef8d0912884d2a587d1afaa936e5993bec1323"
     }
   },
   "chapters": {
@@ -13577,6 +13850,27 @@
         "findings": "Rozlišeno dokončení, kolaudace, změna užívání, odstranění a dodatečné povolení. Prověřena omezení působnosti autorizovaného inspektora."
       },
       "contentSha256": "3b35f8ce878595ba25878a77d5286fca18c4f479e11b90c4a6baa3a3e577e88a"
+    },
+    "R3": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Obálka budovy, platnost průkazu a kontroly vytápění",
+        "locator": "ČKAIT, Pozemní stavby, str. 55–56, R20–R32",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Všech třináct otázek doplněno podle oficiálního podkladu PS."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Obálka budovy, platnost průkazu a kontroly vytápění",
+        "locator": "§ 2, § 6a, § 7 a § 7a zákona č. 406/2000 Sb.; vyhláška č. 264/2020 Sb.",
+        "source": "https://e-sbirka.gov.cz/sb/2000/406",
+        "version": "Právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Ověřeny definice, hranice, platnost průkazu, vytápění ze SZTE a kontroly systémů."
+      },
+      "contentSha256": "6b865320eb02a44baf962d19bb74398e10ebc9d6b3d7cacc2c75ef0f6764a83b"
     }
   }
 }

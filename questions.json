@@ -4128,5 +4128,96 @@
     "a": "Ministerstvo průmyslu a obchodu",
     "src": "§ 10c odst. 1 zákona o hospodaření energií",
     "topic": "R"
+  },
+  {
+    "id": "R20",
+    "q": "Co se považuje za budovu podle zákona o hospodaření energií?",
+    "a": "nadzemní stavba a její podzemní části uzavřené obvodovými stěnami a střechou, kde se používá energie k úpravě vnitřního prostředí",
+    "src": "§ 2 odst. 1 písm. p) zákona o hospodaření energií",
+    "topic": "R"
+  },
+  {
+    "id": "R21",
+    "q": "Co je budova s téměř nulovou spotřebou energie?",
+    "a": "budova s velmi nízkou energetickou náročností, jejíž spotřeba je ve značném rozsahu pokryta z obnovitelných zdrojů",
+    "src": "§ 2 odst. 1 písm. w) zákona o hospodaření energií",
+    "topic": "R"
+  },
+  {
+    "id": "R22",
+    "q": "Co je větší změna dokončené budovy?",
+    "a": "změna více než 25 % plochy obálky budovy.",
+    "src": "§ 2 odst. 1 písm. s) zákona o hospodaření energií",
+    "topic": "R"
+  },
+  {
+    "id": "R23",
+    "q": "Co je ucelená část budovy?",
+    "a": "podlaží, byt nebo jiná část budovy, která je určena k samostatnému používání nebo byla za tímto účelem upravena",
+    "src": "§ 2 odst. 1 písm. q) zákona o hospodaření energií",
+    "topic": "R"
+  },
+  {
+    "id": "R24",
+    "q": "Co je obálka budovy",
+    "a": "soubor všech teplosměnných konstrukcí na systémové hranici celé budovy, které jsou vystaveny přilehlému prostředí, jež tvoří venkovní vzduch, přilehlá zemina, vnitřní vzduch v přilehlém nevytápěném prostoru nebo sousední budově",
+    "src": "§ 2 odst. 1 písm. t) zákona o hospodaření energií",
+    "topic": "R"
+  },
+  {
+    "id": "R25",
+    "q": "Čím a kdy se prokazuje splnění požadavků na energetickou náročnost při výstavbě nové budovy?",
+    "a": "splnění požadavků na energetickou náročnost při výstavbě nové budovy se prokazuje průkazem energetické náročnosti budovy zpracovaným podle skutečného provedení stavby, který dokládá stavebník k žádosti o vydání kolaudačního rozhodnutí.",
+    "src": "§ 7 odst. 1 zákona o hospodaření energií",
+    "topic": "R"
+  },
+  {
+    "id": "R26",
+    "q": "Kdy je stavebník povinen plnit požadavky na budovu s téměř nulovou spotřebou energie?",
+    "a": "při výstavbě nové budovy",
+    "src": "§ 7 odst. 1 zákona o hospodaření energií",
+    "topic": "R"
+  },
+  {
+    "id": "R27",
+    "q": "Kdy lze zpracovat průkaz pro ucelenou část budovy?",
+    "a": "pokud má vlastní zdroj tepla/chladu nebo samostatně měřenou a centrálně regulovanou dodávku energie.",
+    "src": "§ 7a odst. 9 zákona o hospodaření energií",
+    "topic": "R"
+  },
+  {
+    "id": "R28",
+    "q": "Jak dlouho platí průkaz energetické náročnosti?",
+    "a": "průkaz platí 10 let ode dne jeho vyhotovení nebo do provedení větší změny dokončené budovy, pro kterou byl zpracován, anebo do provedení změny způsobu vytápění, chlazení nebo přípravy teplé vody v této budově.",
+    "src": "§ 7a odst. 4 zákona o hospodaření energií",
+    "topic": "R"
+  },
+  {
+    "id": "R29",
+    "q": "Od jaké velikosti energeticky vztažné plochy budovy se musí plnit požadavky na energetickou náročnost?",
+    "a": "u budov s celkovou energeticky vztažnou plochou rovno nebo větší než 50 m2",
+    "src": "7 odst. 5 písm. a) zákona o hospodaření energií",
+    "topic": "R"
+  },
+  {
+    "id": "R30",
+    "q": "U jakých rekreačních objektů se požadavky na snižování energetické náročnosti nevyžadují?",
+    "a": "u staveb pro rodinnou rekreaci užívaných jen část roku s odhadovanou spotřebou pod 25 % celoroční",
+    "src": "§ 7 odst. 5 písm. d) zákona o hospodaření energií",
+    "topic": "R"
+  },
+  {
+    "id": "R31",
+    "q": "Za jakých podmínek lze změnit způsob vytápění budovy připojené na soustavu zásobování tepelnou energií (SZTE)?",
+    "a": "změna způsobu vytápění budovy připojené na SZTE je možná pouze na základě povolení podle stavebního zákona a jen tehdy, pokud nedojde ke zvýšení ukazatele energetické náročnosti budovy, tedy celkové dodané energie nebo primární energie z neobnovitelných zdrojů.",
+    "src": "§ 7 odst. 9 zákona o hospodaření energií",
+    "topic": "R"
+  },
+  {
+    "id": "R32",
+    "q": "Kdo má povinnost zajistit kontrolu systému vytápění a kombinovaného systému vytápění a větrání a kdo může kontrolu provést?",
+    "a": "povinnost zajistit tuto kontrolu má vlastník budovy, společenství vlastníků jednotek, nebo – pokud SVJ nevzniklo – správce budovy. Kontrolu může provést pouze energetický specialista s příslušným oprávněním pro tuto kontrolu.",
+    "src": "§ 6a odst. 1 a § 6a odst. 4 písm. a) zákona o hospodaření energií",
+    "topic": "R"
   }
 ]

@@ -2206,6 +2206,66 @@ const legalReviewNotes = {
     "exam": "ano, mají-li pro své energetické hospodářství zavedený a akreditovanou osobou certifikovaný systém hospodaření s energií podle harmonizované technické normy upravující systém managementu hospodaření s energií, jehož rozsah odpovídá rozsahu energetického auditu",
     "law": "Systém je zaveden podle příslušné harmonizované normy, certifikuje jej akreditovaná osoba a rozsahem odpovídá energetickému auditu.",
     "note": "Rozhoduje certifikace i rozsah. Výjimka se týká povinnosti zajistit audit podle § 9 odst. 2 a odst. 3 písm. b) a c); sama neřeší ostatní povinnosti podle zákona."
+  },
+  "R20": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 2 odst. 1 písm. p), zákon č. 406/2000 Sb., o hospodaření energií",
+    "source": "https://e-sbirka.gov.cz/sb/2000/406",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2000-406",
+    "exam": "nadzemní stavba a její podzemní části uzavřené obvodovými stěnami a střechou, kde se používá energie k úpravě vnitřního prostředí",
+    "law": "Prostorově soustředěná nadzemní stavba s případnými podzemními částmi, navenek převážně uzavřená stěnami a střechou, v níž se používá energie k vytápění nebo chlazení vnitřního prostředí.",
+    "note": "Zákon vyžaduje převážné uzavření a použití energie pro vytápění nebo chlazení vnitřního prostředí."
+  },
+  "R26": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 7 odst. 1 a 5, zákon č. 406/2000 Sb., o hospodaření energií",
+    "source": "https://e-sbirka.gov.cz/sb/2000/406",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2000-406",
+    "exam": "při výstavbě nové budovy",
+    "law": "Při výstavbě nové budovy, pokud se neuplatní zákonná výjimka.",
+    "note": "Rozhodné znění prováděcího předpisu se u nové stavby určuje ke dni právní moci povolení záměru. Výjimky upravuje odstavec 5."
+  },
+  "R27": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 7a odst. 8 a 9, zákon č. 406/2000 Sb., o hospodaření energií",
+    "source": "https://e-sbirka.gov.cz/sb/2000/406",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2000-406",
+    "exam": "pokud má vlastní zdroj tepla/chladu nebo samostatně měřenou a centrálně regulovanou dodávku energie.",
+    "law": "Pokud má vlastní zdroj tepla nebo chladu nezávislý na zbytku budovy, nebo samostatně měřenou a centrálně regulovanou dodávku energie nezávislou na zbytku budovy.",
+    "note": "Zákon připouští dvě samostatné alternativy, u obou požaduje nezávislost na zbývající části budovy. Průkaz celé budovy platí i pro její ucelenou část."
+  },
+  "R29": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 2 odst. 1 písm. r) a § 7 odst. 5 písm. a), zákon č. 406/2000 Sb., o hospodaření energií",
+    "source": "https://e-sbirka.gov.cz/sb/2000/406",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2000-406",
+    "exam": "u budov s celkovou energeticky vztažnou plochou rovno nebo větší než 50 m2",
+    "law": "Ne. Tato výjimka je jen pro celkovou energeticky vztažnou plochu menší než 50 m².",
+    "note": "Jde o jednu z výjimek. Překročení nebo dosažení hranice nevylučuje uplatnění jiného důvodu podle § 7 odst. 5."
+  },
+  "R31": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 7 odst. 9, zákon č. 406/2000 Sb., o hospodaření energií",
+    "source": "https://e-sbirka.gov.cz/sb/2000/406",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2000-406",
+    "exam": "změna způsobu vytápění budovy připojené na SZTE je možná pouze na základě povolení podle stavebního zákona a jen tehdy, pokud nedojde ke zvýšení ukazatele energetické náročnosti budovy, tedy celkové dodané energie nebo primární energie z neobnovitelných zdrojů.",
+    "law": "Vyžaduje povolení podle stavebního zákona a průkazem je třeba doložit, že se nezvýší celková dodaná energie ani primární energie z neobnovitelných zdrojů.",
+    "note": "Zákon obsahuje výjimku pro případ, kdy stávající vytápění není možné dále využívat. V budově s více bytovými jednotkami připojené na soustavu lze změnu povolit pouze pro celou budovu."
+  },
+  "R32": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 6a odst. 1, 4 písm. a) a d) a odst. 5; § 10 odst. 1 písm. c), zákon č. 406/2000 Sb., o hospodaření energií",
+    "source": "https://e-sbirka.gov.cz/sb/2000/406",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2000-406",
+    "exam": "povinnost zajistit tuto kontrolu má vlastník budovy, společenství vlastníků jednotek, nebo – pokud SVJ nevzniklo – správce budovy. Kontrolu může provést pouze energetický specialista s příslušným oprávněním pro tuto kontrolu.",
+    "law": "Zajistí ji vlastník budovy, SVJ nebo správce, pokud SVJ nevzniklo. Provede ji specialista s příslušným oprávněním nebo oprávněná osoba usazená v jiném členském státě EU v zákonném režimu.",
+    "note": "Zákon požaduje jmenovitý výkon nad 70 kW a rozlišuje objednatele a kvalifikovaného zpracovatele. Odstavec 5 stanoví výjimky z pravidelných kontrol."
   }
 };
 const legalEdition='2026-11-25';

@@ -13620,5 +13620,277 @@ const lectureData = [
       }
     ],
     "masteryRevision": 1
+  },
+  {
+    "code": "R3",
+    "title": "Obálka budovy, platnost průkazu a kontroly vytápění",
+    "subtitle": "Jak posoudit rozsah změny a co doložit",
+    "minutes": 18,
+    "topic": "R",
+    "source": "ČKAIT, V1 ze 4. 12. 2026, str. 55–56 (Pozemní stavby); zákon č. 406/2000 Sb. Právní stav ověřen k 14. 12. 2026.",
+    "blocks": [
+      {
+        "title": "Budova a její obálka",
+        "intro": "Než začneš posuzovat změnu, vymez budovu, její ucelené části a systémovou hranici.",
+        "paragraphs": [
+          "Budova pro účely hospodaření energií je prostorově soustředěná nadzemní stavba s případnými podzemními částmi, navenek převážně uzavřená, ve které se používá energie k vytápění nebo chlazení. Ucelenou částí může být byt, podlaží nebo jiná část určená či upravená k samostatnému používání.",
+          "Obálku tvoří teplosměnné konstrukce na systémové hranici vůči venkovnímu vzduchu, zemině nebo vnitřnímu vzduchu sousedního nevytápěného prostoru či sousední budovy. Větší změna se počítá z celkové plochy obálky; musí zasáhnout více než 25 %.",
+          "Budova s téměř nulovou spotřebou má velmi nízkou energetickou náročnost a její spotřeba by měla být ve značném rozsahu pokryta z obnovitelných zdrojů. Konkrétní požadavky u nových budov stanoví prováděcí předpis."
+        ],
+        "example": "Obálka má 400 m². Změna 100 m² představuje přesně 25 %; z hlediska této definice nejde o větší změnu. Změna 101 m² představuje 25,25 % a hranici překročí.",
+        "key": "Plocha obálky není podlahová plocha. Hranice pro větší změnu je více než 25 %.",
+        "ids": [
+          "R20",
+          "R21",
+          "R22",
+          "R23",
+          "R24"
+        ],
+        "check": {
+          "q": "Je změna přesně 25 % celkové plochy obálky větší změnou podle § 2 odst. 1 písm. s)?",
+          "a": [
+            "Ne. Musí jít o více než 25 %.",
+            "Ano, přesně 25 % stačí.",
+            "Ano, pokud jde jen o jednu fasádu."
+          ],
+          "correct": 0,
+          "why": "Zákonná hranice je striktně vyšší než 25 % celkové plochy obálky."
+        },
+        "sourceNotes": [
+          "Zákon č. 406/2000 Sb., § 2 odst. 1 písm. p) až t) a písm. w); vyhláška č. 264/2020 Sb."
+        ]
+      },
+      {
+        "title": "Průkaz pro novostavbu nebo ucelenou část",
+        "intro": "Rozliš, zda řešíš požadavky na stavbu, samostatný průkaz pro její část, nebo platnost již vydaného průkazu.",
+        "paragraphs": [
+          "U novostavby se plní požadavky na budovu s téměř nulovou spotřebou energie podle stavu prováděcího předpisu při právní moci povolení, pokud neplatí výjimka. K žádosti o kolaudační rozhodnutí se předkládá PENB podle skutečného provedení.",
+          "Průkaz celé budovy platí i pro její ucelenou část. Samostatný průkaz části lze zpracovat, má-li nezávislý vlastní zdroj tepla či chladu nebo nezávislou, samostatně měřenou a centrálně regulovanou dodávku. Samotné měření nezávislou dodávku nenahrazuje.",
+          "Průkaz platí nejvýše deset let od vyhotovení. Dříve skončí jeho platnost větší změnou dokončené budovy nebo změnou způsobu vytápění, chlazení či přípravy teplé vody.",
+          "Výjimka pro malou budovu je při celkové energeticky vztažné ploše menší než 50 m². Stavba pro rodinnou rekreaci má samostatnou výjimku, pokud se užívá jen část roku a odhadovaná spotřeba je pod 25 % celoročního užívání."
+        ],
+        "example": "Byt má samostatný měřič spotřeby, ale dodávka je závislá na zbytku budovy. Měřič sám podmínky samostatného PENB nesplní; použít lze průkaz celé budovy.",
+        "key": "Ke kolaudaci skutečné provedení. Pro samostatný PENB části ověř nezávislost. Deset let je nejdelší doba platnosti.",
+        "ids": [
+          "R25",
+          "R26",
+          "R27",
+          "R28",
+          "R29",
+          "R30"
+        ],
+        "check": {
+          "q": "Stačí vlastní měřič pro samostatný průkaz části budovy, pokud dodávka energie není nezávislá na zbytku budovy?",
+          "a": [
+            "Ne. Zákon vyžaduje nezávislost.",
+            "Ano. Měřič sám stačí.",
+            "Ano, pokud se část používá pouze v zimě."
+          ],
+          "correct": 0,
+          "why": "§ 7a odst. 9 vyžaduje u měřené dodávky také centrální regulaci a nezávislost na zbývající části."
+        },
+        "sourceNotes": [
+          "Zákon č. 406/2000 Sb., § 7 odst. 1 a 5, § 7a odst. 4, 8 a 9."
+        ]
+      },
+      {
+        "title": "Změna a kontrola vytápění",
+        "intro": "Povolení změny vytápění a pravidelná kontrola systému jsou dvě různá řízení a povinnosti.",
+        "paragraphs": [
+          "Pokud lze dál využívat stávající vytápění budovy napojené na soustavu zásobování tepelnou energií, změna vyžaduje povolení podle stavebního zákona a stavebník průkazem dokládá, že se nezvýší celková dodaná energie ani primární energie z neobnovitelných zdrojů. § 7 odst. 9 uvádí výjimku, pokud stávající vytápění dál využívat nelze. U bytového domu s více jednotkami připojeného na soustavu lze změnu povolit pouze pro celou budovu.",
+          "Pravidelnou kontrolu provozovaného vytápění nebo kombinovaného vytápění a větrání se jmenovitým výkonem nad 70 kW podle § 6a obstará vlastník, SVJ nebo správce, pokud SVJ nevzniklo. Provádí ji specialista s odpovídajícím oprávněním nebo oprávněná osoba usazená v jiném členském státě EU v zákonném režimu. Před posouzením povinnosti se ověří výjimky v odstavci 5."
+        ],
+        "example": "U provozovaného systému s jmenovitým výkonem 80 kW je při absenci výjimky nutné zajistit kontrolu. U výkonu přesně 70 kW se povinnost podle této hranice samotné neuplatní.",
+        "key": "SZTE: povolení a energetické ukazatele v obecném režimu. Kontrola: nad 70 kW, zvlášť objednatel a oprávněný zpracovatel.",
+        "ids": [
+          "R31",
+          "R32"
+        ],
+        "check": {
+          "q": "Zakládá jmenovitý výkon přesně 70 kW sám o sobě povinnost pravidelné kontroly podle § 6a odst. 1?",
+          "a": [
+            "Ne. Hranice je nad 70 kW.",
+            "Ano. Hranice je 70 kW včetně.",
+            "Ano, ale pouze u domu, kde nevzniklo SVJ."
+          ],
+          "correct": 0,
+          "why": "Zákon používá spojení nad 70 kW."
+        },
+        "sourceNotes": [
+          "Zákon č. 406/2000 Sb., § 6a odst. 1, 4 a 5, § 7 odst. 9 a § 10 odst. 1 písm. c)."
+        ]
+      }
+    ],
+    "exam": [
+      {
+        "id": "R20",
+        "q": "Co je budova pro účely zákona o hospodaření energií?",
+        "a": [
+          "Prostorově soustředěná nadzemní stavba s případnými podzemními částmi, navenek převážně uzavřená stěnami a střechou, v níž se používá energie k vytápění nebo chlazení vnitřního prostředí.",
+          "Každá zastřešená stavba i bez vytápění nebo chlazení.",
+          "Pouze její vytápěná nadzemní část; podzemní části se z definice vylučují.",
+          "Každá stavba, v níž je spotřebovávána elektřina, i kdyby sloužila pouze k osvětlení."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Zákon vyžaduje převážné uzavření a použití energie pro vytápění nebo chlazení vnitřního prostředí."
+      },
+      {
+        "id": "R21",
+        "q": "Jak zákon vymezuje budovu s téměř nulovou spotřebou energie?",
+        "a": [
+          "Budova má velmi nízkou energetickou náročnost a její spotřeba by měla být ve značném rozsahu kryta obnovitelnými zdroji.",
+          "Budova nesmí za žádných okolností nakupovat energii ze sítě.",
+          "Budova nemusí mít nízkou energetickou náročnost, pokud má alespoň jeden obnovitelný zdroj.",
+          "Budova musí mít výpočtovou spotřebu přesně nula."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Název neznamená nulovou fakturu nebo nulovou dodávku energie. Konkrétní požadavky stanoví prováděcí předpis."
+      },
+      {
+        "id": "R22",
+        "q": "Jaký rozsah zásahu do obálky představuje větší změnu dokončené budovy?",
+        "a": [
+          "Změna na více než 25 % celkové plochy obálky budovy.",
+          "Změna na 25 % nebo více celkové plochy obálky.",
+          "Změna na více než 25 % podlahové plochy budovy.",
+          "Změna na více než 25 % plochy kterékoliv jednotlivé fasády."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Přesně 25 % hranici nesplňuje. Základem je celková plocha obálky, nikoli jen řešená fasáda."
+      },
+      {
+        "id": "R23",
+        "q": "Co je ucelená část budovy podle zákona o hospodaření energií?",
+        "a": [
+          "Podlaží, byt nebo jiná část, která je určená nebo upravená k samostatnému používání.",
+          "Pouze část vedená jako samostatná budova v katastru.",
+          "Každá místnost, i když ji nelze používat samostatně.",
+          "Pouze část s vlastním zdrojem tepla, bez ohledu na způsob používání."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Samostatná využitelnost je otázka definice. Zda lze vystavit samostatný PENB, se rozhoduje zvlášť podle § 7a odst. 9."
+      },
+      {
+        "id": "R24",
+        "q": "Co patří do obálky budovy podle zákona o hospodaření energií?",
+        "a": [
+          "Teplosměnné konstrukce na systémové hranici budovy vůči venkovnímu vzduchu, zemině nebo vnitřnímu vzduchu v přilehlém nevytápěném prostoru či sousední budově.",
+          "Pouze fasády v kontaktu s venkovním vzduchem.",
+          "Všechny vnitřní příčky bez ohledu na systémovou hranici.",
+          "Pouze nosné konstrukce bez oken a dalších výplní."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Součástí obálky může být například strop vůči nevytápěnému prostoru, pokud je na systémové hranici."
+      },
+      {
+        "id": "R25",
+        "q": "Čím prokazuje stavebník splnění energetických požadavků k žádosti o kolaudační rozhodnutí u nové budovy?",
+        "a": [
+          "Průkazem energetické náročnosti zpracovaným podle skutečného provedení stavby.",
+          "Vždy původním průkazem podle prováděcí dokumentace bez zohlednění změn.",
+          "Pouze fakturami z prvního provozního roku.",
+          "Obecným energetickým auditem namísto průkazu."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Za provádění stavby může úřad nebo kontrolní orgán vyžádat průkaz podle dokumentace pro provádění; pro kolaudační žádost je podstatné skutečné provedení."
+      },
+      {
+        "id": "R26",
+        "q": "Kdy se podle § 7 odst. 1 plní požadavky na budovu s téměř nulovou spotřebou energie?",
+        "a": [
+          "Při výstavbě nové budovy, pokud se neuplatní zákonná výjimka.",
+          "Jen při prvním prodeji nebo pronájmu hotové budovy.",
+          "Pouze při výměně zdroje tepla v dokončené budově.",
+          "Při každé drobné opravě stávající budovy bez ohledu na rozsah."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Rozhodné znění prováděcího předpisu se u nové stavby určuje ke dni právní moci povolení záměru. Výjimky upravuje odstavec 5."
+      },
+      {
+        "id": "R27",
+        "q": "Kdy lze zpracovat samostatný PENB pro ucelenou část budovy?",
+        "a": [
+          "Pokud má vlastní zdroj tepla nebo chladu nezávislý na zbytku budovy, nebo samostatně měřenou a centrálně regulovanou dodávku energie nezávislou na zbytku budovy.",
+          "Vždy, pokud jde o samostatně evidovaný byt.",
+          "Stačí měřit spotřebu odděleně, i když chybí centrální regulace a dodávka není nezávislá.",
+          "Pouze pokud má současně vlastní zdroj a samostatně měřenou dodávku z rozvodu."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Zákon připouští dvě samostatné alternativy, u obou požaduje nezávislost na zbývající části budovy. Průkaz celé budovy platí i pro její ucelenou část."
+      },
+      {
+        "id": "R28",
+        "q": "Jak dlouho platí PENB a kdy může jeho platnost skončit dříve?",
+        "a": [
+          "Deset let od vyhotovení; dříve skončí větší změnou dokončené budovy nebo změnou způsobu vytápění, chlazení či přípravy teplé vody.",
+          "Vždy deset let bez ohledu na provedené změny.",
+          "Vždy pět let od prvního použití.",
+          "Platí až do prvního prodeje, bez ohledu na datum a technické změny."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Lhůta běží od vyhotovení. Zákon vedle ní uvádí události, které mohou platnost ukončit dříve."
+      },
+      {
+        "id": "R29",
+        "q": "Spadá budova o celkové energeticky vztažné ploše přesně 50 m² do výjimky pro malé budovy?",
+        "a": [
+          "Ne. Tato výjimka je jen pro celkovou energeticky vztažnou plochu menší než 50 m².",
+          "Ano, výjimka zahrnuje i přesně 50 m².",
+          "Ano, pokud je podlahová plocha každé místnosti menší než 50 m².",
+          "Ano, vždy stačí zastavěná plocha menší než 50 m²."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Jde o jednu z výjimek. Překročení nebo dosažení hranice nevylučuje uplatnění jiného důvodu podle § 7 odst. 5."
+      },
+      {
+        "id": "R30",
+        "q": "Za jakých podmínek má stavba pro rodinnou rekreaci výjimku podle § 7 odst. 5 písm. d)?",
+        "a": [
+          "Užívá se jen část roku a odhadovaná spotřeba je pod 25 % spotřeby při celoročním užívání.",
+          "Stačí, že je stavba evidovaná jako rekreační, bez ohledu na užívání a spotřebu.",
+          "Stačí přesně 25 % odhadované celoroční spotřeby bez omezení doby užívání.",
+          "Stačí, že je stavba užívána jen část roku, bez posouzení spotřeby."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Podmínky platí současně. Spotřeba musí být nižší než 25 %, takže přesně 25 % podmínku nesplní."
+      },
+      {
+        "id": "R31",
+        "q": "Jaké je obecné pravidlo pro změnu způsobu vytápění budovy napojené na soustavu zásobování tepelnou energií, lze-li stávající vytápění nadále využívat?",
+        "a": [
+          "Vyžaduje povolení podle stavebního zákona a průkazem je třeba doložit, že se nezvýší celková dodaná energie ani primární energie z neobnovitelných zdrojů.",
+          "Stačí souhlas dodavatele tepla bez povolení a bez energetického posouzení.",
+          "Stačí prokázat nižší cenu tepla i při zvýšení energetických ukazatelů.",
+          "Povolení je třeba jen tehdy, když se zvyšuje výkon zdroje tepla."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Zákon obsahuje výjimku pro případ, kdy stávající vytápění není možné dále využívat. V budově s více bytovými jednotkami připojené na soustavu lze změnu povolit pouze pro celou budovu."
+      },
+      {
+        "id": "R32",
+        "q": "Kdo zajistí a kdo provede povinnou kontrolu provozovaného systému vytápění nebo kombinovaného systému vytápění a větrání nad 70 kW, neuplatní-li se výjimka?",
+        "a": [
+          "Zajistí ji vlastník budovy, SVJ nebo správce, pokud SVJ nevzniklo. Provede ji specialista s příslušným oprávněním nebo oprávněná osoba usazená v jiném členském státě EU v zákonném režimu.",
+          "Zajišťuje i provádí ji vždy dodavatel paliva.",
+          "Zajišťuje ji stavební úřad a může ji provést každý autorizovaný projektant.",
+          "Zajišťuje ji správce jen tehdy, když existuje SVJ, a provádí ji libovolný servisní technik."
+        ],
+        "correct": 0,
+        "block": 2,
+        "why": "Zákon požaduje jmenovitý výkon nad 70 kW a rozlišuje objednatele a kvalifikovaného zpracovatele. Odstavec 5 stanoví výjimky z pravidelných kontrol."
+      }
+    ]
   }
 ];

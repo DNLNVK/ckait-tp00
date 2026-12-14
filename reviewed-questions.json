@@ -7122,5 +7122,161 @@
     "kind": "curated",
     "sourceCompared": "2026-11-25",
     "src": "§ 2 odst. 2 písm. c) bod 11 – energetický zákon č. 458/2000 Sb."
+  },
+  "R20": {
+    "q": "Co je budova pro účely zákona o hospodaření energií?",
+    "options": [
+      "Prostorově soustředěná nadzemní stavba s případnými podzemními částmi, navenek převážně uzavřená stěnami a střechou, v níž se používá energie k vytápění nebo chlazení vnitřního prostředí.",
+      "Každá zastřešená stavba i bez vytápění nebo chlazení.",
+      "Pouze její vytápěná nadzemní část; podzemní části se z definice vylučují.",
+      "Každá stavba, v níž je spotřebovávána elektřina, i kdyby sloužila pouze k osvětlení."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 1 písm. p) – zákon č. 406/2000 Sb., o hospodaření energií"
+  },
+  "R21": {
+    "q": "Jak zákon vymezuje budovu s téměř nulovou spotřebou energie?",
+    "options": [
+      "Budova má velmi nízkou energetickou náročnost a její spotřeba by měla být ve značném rozsahu kryta obnovitelnými zdroji.",
+      "Budova nesmí za žádných okolností nakupovat energii ze sítě.",
+      "Budova nemusí mít nízkou energetickou náročnost, pokud má alespoň jeden obnovitelný zdroj.",
+      "Budova musí mít výpočtovou spotřebu přesně nula."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 1 písm. w) a § 7 odst. 1 – zákon č. 406/2000 Sb., o hospodaření energií"
+  },
+  "R22": {
+    "q": "Jaký rozsah zásahu do obálky představuje větší změnu dokončené budovy?",
+    "options": [
+      "Změna na více než 25 % celkové plochy obálky budovy.",
+      "Změna na 25 % nebo více celkové plochy obálky.",
+      "Změna na více než 25 % podlahové plochy budovy.",
+      "Změna na více než 25 % plochy kterékoliv jednotlivé fasády."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 1 písm. s) a t) – zákon č. 406/2000 Sb., o hospodaření energií"
+  },
+  "R23": {
+    "q": "Co je ucelená část budovy podle zákona o hospodaření energií?",
+    "options": [
+      "Podlaží, byt nebo jiná část, která je určená nebo upravená k samostatnému používání.",
+      "Pouze část vedená jako samostatná budova v katastru.",
+      "Každá místnost, i když ji nelze používat samostatně.",
+      "Pouze část s vlastním zdrojem tepla, bez ohledu na způsob používání."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 1 písm. q); § 7a odst. 8 a 9 – zákon č. 406/2000 Sb., o hospodaření energií"
+  },
+  "R24": {
+    "q": "Co patří do obálky budovy podle zákona o hospodaření energií?",
+    "options": [
+      "Teplosměnné konstrukce na systémové hranici budovy vůči venkovnímu vzduchu, zemině nebo vnitřnímu vzduchu v přilehlém nevytápěném prostoru či sousední budově.",
+      "Pouze fasády v kontaktu s venkovním vzduchem.",
+      "Všechny vnitřní příčky bez ohledu na systémovou hranici.",
+      "Pouze nosné konstrukce bez oken a dalších výplní."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 1 písm. t) – zákon č. 406/2000 Sb., o hospodaření energií"
+  },
+  "R25": {
+    "q": "Čím prokazuje stavebník splnění energetických požadavků k žádosti o kolaudační rozhodnutí u nové budovy?",
+    "options": [
+      "Průkazem energetické náročnosti zpracovaným podle skutečného provedení stavby.",
+      "Vždy původním průkazem podle prováděcí dokumentace bez zohlednění změn.",
+      "Pouze fakturami z prvního provozního roku.",
+      "Obecným energetickým auditem namísto průkazu."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 7 odst. 1 – zákon č. 406/2000 Sb., o hospodaření energií"
+  },
+  "R26": {
+    "q": "Kdy se podle § 7 odst. 1 plní požadavky na budovu s téměř nulovou spotřebou energie?",
+    "options": [
+      "Při výstavbě nové budovy, pokud se neuplatní zákonná výjimka.",
+      "Jen při prvním prodeji nebo pronájmu hotové budovy.",
+      "Pouze při výměně zdroje tepla v dokončené budově.",
+      "Při každé drobné opravě stávající budovy bez ohledu na rozsah."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 7 odst. 1 a 5 – zákon č. 406/2000 Sb., o hospodaření energií"
+  },
+  "R27": {
+    "q": "Kdy lze zpracovat samostatný PENB pro ucelenou část budovy?",
+    "options": [
+      "Pokud má vlastní zdroj tepla nebo chladu nezávislý na zbytku budovy, nebo samostatně měřenou a centrálně regulovanou dodávku energie nezávislou na zbytku budovy.",
+      "Vždy, pokud jde o samostatně evidovaný byt.",
+      "Stačí měřit spotřebu odděleně, i když chybí centrální regulace a dodávka není nezávislá.",
+      "Pouze pokud má současně vlastní zdroj a samostatně měřenou dodávku z rozvodu."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 7a odst. 8 a 9 – zákon č. 406/2000 Sb., o hospodaření energií"
+  },
+  "R28": {
+    "q": "Jak dlouho platí PENB a kdy může jeho platnost skončit dříve?",
+    "options": [
+      "Deset let od vyhotovení; dříve skončí větší změnou dokončené budovy nebo změnou způsobu vytápění, chlazení či přípravy teplé vody.",
+      "Vždy deset let bez ohledu na provedené změny.",
+      "Vždy pět let od prvního použití.",
+      "Platí až do prvního prodeje, bez ohledu na datum a technické změny."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 7a odst. 4 – zákon č. 406/2000 Sb., o hospodaření energií"
+  },
+  "R29": {
+    "q": "Spadá budova o celkové energeticky vztažné ploše přesně 50 m² do výjimky pro malé budovy?",
+    "options": [
+      "Ne. Tato výjimka je jen pro celkovou energeticky vztažnou plochu menší než 50 m².",
+      "Ano, výjimka zahrnuje i přesně 50 m².",
+      "Ano, pokud je podlahová plocha každé místnosti menší než 50 m².",
+      "Ano, vždy stačí zastavěná plocha menší než 50 m²."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 1 písm. r) a § 7 odst. 5 písm. a) – zákon č. 406/2000 Sb., o hospodaření energií"
+  },
+  "R30": {
+    "q": "Za jakých podmínek má stavba pro rodinnou rekreaci výjimku podle § 7 odst. 5 písm. d)?",
+    "options": [
+      "Užívá se jen část roku a odhadovaná spotřeba je pod 25 % spotřeby při celoročním užívání.",
+      "Stačí, že je stavba evidovaná jako rekreační, bez ohledu na užívání a spotřebu.",
+      "Stačí přesně 25 % odhadované celoroční spotřeby bez omezení doby užívání.",
+      "Stačí, že je stavba užívána jen část roku, bez posouzení spotřeby."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 7 odst. 5 písm. d) – zákon č. 406/2000 Sb., o hospodaření energií"
+  },
+  "R31": {
+    "q": "Jaké je obecné pravidlo pro změnu způsobu vytápění budovy napojené na soustavu zásobování tepelnou energií, lze-li stávající vytápění nadále využívat?",
+    "options": [
+      "Vyžaduje povolení podle stavebního zákona a průkazem je třeba doložit, že se nezvýší celková dodaná energie ani primární energie z neobnovitelných zdrojů.",
+      "Stačí souhlas dodavatele tepla bez povolení a bez energetického posouzení.",
+      "Stačí prokázat nižší cenu tepla i při zvýšení energetických ukazatelů.",
+      "Povolení je třeba jen tehdy, když se zvyšuje výkon zdroje tepla."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 7 odst. 9 – zákon č. 406/2000 Sb., o hospodaření energií"
+  },
+  "R32": {
+    "q": "Kdo zajistí a kdo provede povinnou kontrolu provozovaného systému vytápění nebo kombinovaného systému vytápění a větrání nad 70 kW, neuplatní-li se výjimka?",
+    "options": [
+      "Zajistí ji vlastník budovy, SVJ nebo správce, pokud SVJ nevzniklo. Provede ji specialista s příslušným oprávněním nebo oprávněná osoba usazená v jiném členském státě EU v zákonném režimu.",
+      "Zajišťuje i provádí ji vždy dodavatel paliva.",
+      "Zajišťuje ji stavební úřad a může ji provést každý autorizovaný projektant.",
+      "Zajišťuje ji správce jen tehdy, když existuje SVJ, a provádí ji libovolný servisní technik."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 6a odst. 1, 4 písm. a) a d) a odst. 5; § 10 odst. 1 písm. c) – zákon č. 406/2000 Sb., o hospodaření energií"
   }
 }
