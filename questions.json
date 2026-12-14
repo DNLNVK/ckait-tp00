@@ -4219,5 +4219,40 @@
     "a": "povinnost zajistit tuto kontrolu má vlastník budovy, společenství vlastníků jednotek, nebo – pokud SVJ nevzniklo – správce budovy. Kontrolu může provést pouze energetický specialista s příslušným oprávněním pro tuto kontrolu.",
     "src": "§ 6a odst. 1 a § 6a odst. 4 písm. a) zákona o hospodaření energií",
     "topic": "R"
+  },
+  {
+    "id": "O32",
+    "q": "Co se v elektroenergetice rozumí flexibilitou?",
+    "a": "schopnost řízené změny dodávky elektřiny do nebo z přenosové nebo distribuční soustavy v určitém časovém úseku oproti sjednanému nebo předpokládanému průběhu dodávky, v reakci na změny cen elektřiny nebo poptávku po takové změně",
+    "src": "§ 2 odst. 2 písm. a) bod 26 zákona č. 458/2000 Sb.",
+    "topic": "O"
+  },
+  {
+    "id": "O34",
+    "q": "Co je zařízení pro ukládání elektřiny?",
+    "a": "zařízení pro ukládání energie, které umožňuje odložení konečného užití elektřiny nebo její přeměnu do uložitelné formy a následnou zpětnou přeměnu na elektřinu; přečerpávací vodní elektrárna se za zařízení pro ukládání elektřiny nepovažuje",
+    "src": "§ 2 odst. 2 písm. a) bod 30 zákona č. 458/2000 Sb.",
+    "topic": "O"
+  },
+  {
+    "id": "O35",
+    "q": "Co je podružné měřicí zařízení podle energetického zákona?",
+    "a": "měřicí zařízení umístěné za měřicím zařízením provozovatele přenosové nebo distribuční soustavy, kterým se měří výroba, dodávka nebo odběr elektřiny jedné či více výroben, zařízení pro ukládání elektřiny nebo jiných elektrických zařízení",
+    "src": "§ 2 odst. 2 písm. a) bod 31 zákona č. 458/2000 Sb.",
+    "topic": "O"
+  },
+  {
+    "id": "O37",
+    "q": "Na jaké měření má právo osoba, pro jejíž předávací místo byla podána žádost o registraci přiřazení do skupiny sdílení u datového centra?",
+    "a": "na instalaci průběhového měření provozovatelem distribuční soustavy ve lhůtě 3 měsíců ode dne podání žádosti",
+    "src": "§ 49 odst. 8 zákona č. 458/2000 Sb.",
+    "topic": "O"
+  },
+  {
+    "id": "O38",
+    "q": "Jaké měření se standardně požaduje u odběrného místa, jehož předávací místo je přiřazeno do skupiny sdílení?",
+    "a": "alespoň měření typu C kategorie C1 nebo C2; není-li technicky možné nebo ekonomicky únosné, lze použít C3 nebo měření typu B",
+    "src": "§ 5 odst. 2 písm. d) a odst. 3 vyhlášky č. 359/2020 Sb.",
+    "topic": "O"
   }
 ]

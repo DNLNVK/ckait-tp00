@@ -12634,6 +12634,111 @@
         "findings": "Zákon požaduje jmenovitý výkon nad 70 kW a rozlišuje objednatele a kvalifikovaného zpracovatele. Odstavec 5 stanoví výjimky z pravidelných kontrol."
       },
       "contentSha256": "10ce18c86c93ab53acbb7c5df1ef8d0912884d2a587d1afaa936e5993bec1323"
+    },
+    "O32": {
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 52, O32; § 2 odst. 2 písm. a) bod 25",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 2 odst. 2 písm. a) bod 25",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Podstatná je řízená změna oproti předpokládanému či sjednanému průběhu. Klíč správně popisuje princip, ale odkazuje na bod 26, který v účinném znění definuje agregaci."
+      },
+      "contentSha256": "128c1baee1826a1e4613e2ddf9ed698e95d1a1ce5c505d2a4271459744f1c3fd"
+    },
+    "O34": {
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 52, O34; § 2 odst. 2 písm. a) bod 29",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 2 odst. 2 písm. a) bod 29",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Zákon vymezuje také vazbu na jedno předávací místo nebo více předávacích míst jednoho odběrného místa, výrobny či zařízení pro ukládání. Správný odkaz je bod 29, v klíči je bod 30."
+      },
+      "contentSha256": "f73c7316f4f36eb670541d65ed648bdf1c3aa47111fe4ee70e17671a6cf7f534"
+    },
+    "O35": {
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 52, O35; § 2 odst. 2 písm. a) bod 30",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 2 odst. 2 písm. a) bod 30",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Podružné měření rozlišuje toky jednotlivých zařízení za měřením provozovatele soustavy. Klíč odkazuje na bod 31, účinná definice je v bodě 30."
+      },
+      "contentSha256": "7b5de16eeac9f724ef81ef7759a07976ab6a9770a055fb72074ef7c1bdfa4392"
+    },
+    "O37": {
+      "pass1": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "ČKAIT, Pozemní stavby, str. 52, O37; § 49 odst. 8",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2000/458"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "energetický zákon č. 458/2000 Sb.",
+        "locator": "§ 49 odst. 8",
+        "source": "https://www.zakonyprolidi.cz/cs/2000-458",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Lhůta běží od podání žádosti. U odběrného místa bez výrobny nebo s výrobnou do 50 kW nese distributor náklady na instalaci, údržbu a pravidelné ověřování."
+      },
+      "contentSha256": "f296adece7d8d9785b9df3287650671fb04fac850671ecd68d9ec2fa94c50f8f"
+    },
+    "O38": {
+      "pass1": {
+        "status": "accepted",
+        "document": "vyhláška č. 359/2020 Sb., o měření elektřiny",
+        "locator": "ČKAIT, Pozemní stavby, str. 52, O38; § 5 odst. 2 písm. d) a odst. 3",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Porovnáno se zkušebním klíčem. Primární zdroj: https://e-sbirka.gov.cz/sb/2020/359"
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "vyhláška č. 359/2020 Sb., o měření elektřiny",
+        "locator": "§ 5 odst. 2 písm. d) a odst. 3",
+        "source": "https://www.zakonyprolidi.cz/cs/2020-359",
+        "version": "Druhý průchod, právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Vyhláška určuje standard i podmínky náhrady. U náhradního režimu podle odstavce 3 nemusí být zaznamenáván průběh jalového výkonu nebo jalové energie za měřicí interval."
+      },
+      "contentSha256": "8e286a86e284646a8209fa752fc963af3f16ae223955ee576e7b42bc8f783fae"
     }
   },
   "chapters": {
@@ -13871,6 +13976,27 @@
         "findings": "Ověřeny definice, hranice, platnost průkazu, vytápění ze SZTE a kontroly systémů."
       },
       "contentSha256": "6b865320eb02a44baf962d19bb74398e10ebc9d6b3d7cacc2c75ef0f6764a83b"
+    },
+    "O4": {
+      "pass1": {
+        "status": "accepted",
+        "document": "Flexibilita, ukládání a měření při sdílení elektřiny",
+        "locator": "ČKAIT, Pozemní stavby, str. 52, O32, O34, O35, O37 a O38",
+        "source": "https://www.ckait.cz/sites/default/files/2026-12/OTAZKY-ke-zkouskam-vyd%C3%A1n%C3%AD_3_12-2026.pdf",
+        "version": "V1, 4. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Všech pět otázek doplněno podle oficiálního podkladu PS."
+      },
+      "pass2": {
+        "status": "accepted",
+        "document": "Flexibilita, ukládání a měření při sdílení elektřiny",
+        "locator": "§ 2 a § 49 energetického zákona; § 5 vyhlášky č. 359/2020 Sb.",
+        "source": "https://e-sbirka.gov.cz/sb/2000/458",
+        "version": "Právní stav k 14. 12. 2026",
+        "checked": "2026-12-14",
+        "findings": "Ověřeno vymezení flexibility a akumulace, umístění měřidla, lhůta a provozovatel měření i standard a náhradní kategorie."
+      },
+      "contentSha256": "fb1535509318f04fe25ff43dca6756136ae0dcf8d91a6b7b9a65c41749c89f87"
     }
   }
 }

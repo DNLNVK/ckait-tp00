@@ -2266,6 +2266,56 @@ const legalReviewNotes = {
     "exam": "povinnost zajistit tuto kontrolu má vlastník budovy, společenství vlastníků jednotek, nebo – pokud SVJ nevzniklo – správce budovy. Kontrolu může provést pouze energetický specialista s příslušným oprávněním pro tuto kontrolu.",
     "law": "Zajistí ji vlastník budovy, SVJ nebo správce, pokud SVJ nevzniklo. Provede ji specialista s příslušným oprávněním nebo oprávněná osoba usazená v jiném členském státě EU v zákonném režimu.",
     "note": "Zákon požaduje jmenovitý výkon nad 70 kW a rozlišuje objednatele a kvalifikovaného zpracovatele. Odstavec 5 stanoví výjimky z pravidelných kontrol."
+  },
+  "O32": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 2 odst. 2 písm. a) bod 25, energetický zákon č. 458/2000 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2000/458",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2000-458",
+    "exam": "schopnost řízené změny dodávky elektřiny do nebo z přenosové nebo distribuční soustavy v určitém časovém úseku oproti sjednanému nebo předpokládanému průběhu dodávky, v reakci na změny cen elektřiny nebo poptávku po takové změně",
+    "law": "Schopnost řízeně změnit dodávku elektřiny do přenosové či distribuční soustavy nebo z ní v určitém čase oproti sjednanému či předpokládanému průběhu, podle ceny nebo poptávky po změně.",
+    "note": "Podstatná je řízená změna oproti předpokládanému či sjednanému průběhu. Klíč správně popisuje princip, ale odkazuje na bod 26, který v účinném znění definuje agregaci."
+  },
+  "O34": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 2 odst. 2 písm. a) bod 29, energetický zákon č. 458/2000 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2000/458",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2000-458",
+    "exam": "zařízení pro ukládání energie, které umožňuje odložení konečného užití elektřiny nebo její přeměnu do uložitelné formy a následnou zpětnou přeměnu na elektřinu; přečerpávací vodní elektrárna se za zařízení pro ukládání elektřiny nepovažuje",
+    "law": "Umožní odložit využití elektřiny nebo ji přeměnit do uložitelné formy, uložit ji a později ji znovu převést na elektřinu. Zákonná definice nezahrnuje přečerpávací vodní elektrárnu.",
+    "note": "Zákon vymezuje také vazbu na jedno předávací místo nebo více předávacích míst jednoho odběrného místa, výrobny či zařízení pro ukládání. Správný odkaz je bod 29, v klíči je bod 30."
+  },
+  "O35": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 2 odst. 2 písm. a) bod 30, energetický zákon č. 458/2000 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2000/458",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2000-458",
+    "exam": "měřicí zařízení umístěné za měřicím zařízením provozovatele přenosové nebo distribuční soustavy, kterým se měří výroba, dodávka nebo odběr elektřiny jedné či více výroben, zařízení pro ukládání elektřiny nebo jiných elektrických zařízení",
+    "law": "Za měřidlem provozovatele přenosové nebo distribuční soustavy. Měří výrobu, dodávku nebo odběr jedné či více výroben, úložišť nebo jiných elektrických zařízení.",
+    "note": "Podružné měření rozlišuje toky jednotlivých zařízení za měřením provozovatele soustavy. Klíč odkazuje na bod 31, účinná definice je v bodě 30."
+  },
+  "O37": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 49 odst. 8, energetický zákon č. 458/2000 Sb.",
+    "source": "https://e-sbirka.gov.cz/sb/2000/458",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2000-458",
+    "exam": "na instalaci průběhového měření provozovatelem distribuční soustavy ve lhůtě 3 měsíců ode dne podání žádosti",
+    "law": "Provozovatel distribuční soustavy ho má instalovat do tří měsíců od podání žádosti.",
+    "note": "Lhůta běží od podání žádosti. U odběrného místa bez výrobny nebo s výrobnou do 50 kW nese distributor náklady na instalaci, údržbu a pravidelné ověřování."
+  },
+  "O38": {
+    "status": "qualification",
+    "checked": "2026-12-14",
+    "reference": "§ 5 odst. 2 písm. d) a odst. 3, vyhláška č. 359/2020 Sb., o měření elektřiny",
+    "source": "https://e-sbirka.gov.cz/sb/2020/359",
+    "supportingSource": "https://www.zakonyprolidi.cz/cs/2020-359",
+    "exam": "alespoň měření typu C kategorie C1 nebo C2; není-li technicky možné nebo ekonomicky únosné, lze použít C3 nebo měření typu B",
+    "law": "Alespoň typ C kategorie C1 nebo C2. Pokud to není technicky možné nebo ekonomicky únosné, použije se C3 nebo typ B.",
+    "note": "Vyhláška určuje standard i podmínky náhrady. U náhradního režimu podle odstavce 3 nemusí být zaznamenáván průběh jalového výkonu nebo jalové energie za měřicí interval."
   }
 };
 const legalEdition='2026-11-25';

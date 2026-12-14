@@ -7278,5 +7278,65 @@
     "kind": "curated",
     "sourceCompared": "2026-11-25",
     "src": "§ 6a odst. 1, 4 písm. a) a d) a odst. 5; § 10 odst. 1 písm. c) – zákon č. 406/2000 Sb., o hospodaření energií"
+  },
+  "O32": {
+    "q": "Co znamená flexibilita v elektroenergetice?",
+    "options": [
+      "Schopnost řízeně změnit dodávku elektřiny do přenosové či distribuční soustavy nebo z ní v určitém čase oproti sjednanému či předpokládanému průběhu, podle ceny nebo poptávky po změně.",
+      "Samotná změna ceny bez možnosti upravit průběh dodávky či odběru.",
+      "Každá neplánovaná změna odběru bez řízení.",
+      "Výhradně fyzické uložení elektřiny do baterie."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. a) bod 25 – energetický zákon č. 458/2000 Sb."
+  },
+  "O34": {
+    "q": "Jaký účel má zařízení pro ukládání elektřiny podle energetického zákona?",
+    "options": [
+      "Umožní odložit využití elektřiny nebo ji přeměnit do uložitelné formy, uložit ji a později ji znovu převést na elektřinu. Zákonná definice nezahrnuje přečerpávací vodní elektrárnu.",
+      "Elektrickou energii jen měří, aniž by umožnilo pozdější využití.",
+      "Pouze změní napětí a předá elektřinu ihned dál.",
+      "Jde výhradně o přečerpávací vodní elektrárnu."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. a) bod 29 – energetický zákon č. 458/2000 Sb."
+  },
+  "O35": {
+    "q": "Kde se umisťuje podružné měřicí zařízení a co měří?",
+    "options": [
+      "Za měřidlem provozovatele přenosové nebo distribuční soustavy. Měří výrobu, dodávku nebo odběr jedné či více výroben, úložišť nebo jiných elektrických zařízení.",
+      "Před měřidlo provozovatele soustavy; měří jen celkový odběr celé distribuční soustavy.",
+      "Místo měřidla provozovatele soustavy; vždy měří jen spotřebu odběrného místa.",
+      "Kamkoli v přenosové soustavě; slouží výhradně k měření ceny elektřiny."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 2 odst. 2 písm. a) bod 30 – energetický zákon č. 458/2000 Sb."
+  },
+  "O37": {
+    "q": "Do kdy má být instalováno průběhové měření po podání žádosti o registraci přiřazení předávacího místa do skupiny sdílení u datového centra?",
+    "options": [
+      "Provozovatel distribuční soustavy ho má instalovat do tří měsíců od podání žádosti.",
+      "Datové centrum ho instaluje do tří měsíců od schválení registrace.",
+      "Dodavatel elektřiny ho instaluje do jednoho měsíce od první dodávky.",
+      "Provozovatel distribuční soustavy ho instaluje až po prvním vyúčtování bez lhůty."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 49 odst. 8 – energetický zákon č. 458/2000 Sb."
+  },
+  "O38": {
+    "q": "Jaké měření se podle § 5 požaduje u odběrného místa, jehož předávací místo patří do skupiny sdílení?",
+    "options": [
+      "Alespoň typ C kategorie C1 nebo C2. Pokud to není technicky možné nebo ekonomicky únosné, použije se C3 nebo typ B.",
+      "Vždy výhradně kategorie C4.",
+      "C3 nebo typ B vždy, i když je použití C1 nebo C2 možné a únosné.",
+      "Pouze roční odečet bez průběhového měření."
+    ],
+    "kind": "curated",
+    "sourceCompared": "2026-11-25",
+    "src": "§ 5 odst. 2 písm. d) a odst. 3 – vyhláška č. 359/2020 Sb., o měření elektřiny"
   }
 }

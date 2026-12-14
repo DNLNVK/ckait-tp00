@@ -13892,5 +13892,139 @@ const lectureData = [
         "why": "Zákon požaduje jmenovitý výkon nad 70 kW a rozlišuje objednatele a kvalifikovaného zpracovatele. Odstavec 5 stanoví výjimky z pravidelných kontrol."
       }
     ]
+  },
+  {
+    "code": "O4",
+    "title": "Flexibilita, ukládání a měření při sdílení elektřiny",
+    "subtitle": "Jak rozlišit řízenou změnu, úložiště a druh měření",
+    "minutes": 12,
+    "topic": "O",
+    "source": "ČKAIT, V1 ze 4. 12. 2026, str. 52 (Pozemní stavby); zákon č. 458/2000 Sb. a vyhláška č. 359/2020 Sb. Právní stav ověřen k 14. 12. 2026.",
+    "blocks": [
+      {
+        "title": "Flexibilita a ukládání elektřiny",
+        "intro": "Úložiště může umožnit řízenou změnu toku elektřiny. Zákon ale oba pojmy vymezuje samostatně.",
+        "paragraphs": [
+          "Flexibilita je schopnost řízeně změnit dodávku elektřiny do soustavy nebo z ní v určitém čase proti sjednanému či očekávanému průběhu. Změna reaguje na cenu elektřiny nebo poptávku po takové změně. Agregace naproti tomu sdružuje flexibilitu více účastníků či předávacích míst za účelem jejího nabízení nebo pro řízení odchylky.",
+          "Zařízení pro ukládání elektřiny umožňuje odložit její využití nebo ji převést do uložitelné formy a pak zpět na elektřinu. Přečerpávací vodní elektrárna v této zákonné kategorii výslovně není.",
+          "Původní klíč ČKAIT u O32 a O34 uvádí posunuté odkazy. V účinném znění je flexibilita v bodě 25 a zařízení pro ukládání v bodě 29."
+        ],
+        "example": "Podnik řízeně přesune část plánovaného odběru do jiného času v reakci na cenu. Příklad ukazuje flexibilitu i bez použití baterie.",
+        "key": "Flexibilita mění časový průběh. Úložiště umožňuje odložit užití energie. Agregace flexibilitu sdružuje.",
+        "ids": [
+          "O32",
+          "O34"
+        ],
+        "check": {
+          "q": "Může řízený přesun odběru do jiného času v reakci na cenu představovat flexibilitu i bez baterie?",
+          "a": [
+            "Ano, pokud jde o řízenou změnu oproti sjednanému či očekávanému průběhu.",
+            "Ne, bez baterie nelze flexibilitu poskytovat.",
+            "Ne, jde vždy o agregaci."
+          ],
+          "correct": 0,
+          "why": "Definice flexibility je založena na řízené změně toku elektřiny, ne na jediném konkrétním zařízení."
+        },
+        "sourceNotes": [
+          "Energetický zákon, § 2 odst. 2 písm. a) body 25, 26 a 29."
+        ]
+      },
+      {
+        "title": "Podružné a průběhové měření",
+        "intro": "Rozliš, kde měřidlo leží, kdo ho instaluje a jaký typ průběhového měření se vyžaduje.",
+        "paragraphs": [
+          "Podružné měřidlo je za měřidlem provozovatele soustavy. Může samostatně měřit výrobu, dodávku nebo odběr výrobny, úložiště či jiného elektrického zařízení. Definice je v bodě 30, zatímco klíč ČKAIT odkazuje na bod 31.",
+          "Po podání žádosti o registraci přiřazení předávacího místa do skupiny sdílení u datového centra má dotčená osoba právo na instalaci průběhového měření distributorem do tří měsíců. Pravidlo o nákladech distributora se vztahuje na odběrné místo bez výrobny nebo s výrobnou do 50 kW.",
+          "U odběrného místa přiřazeného do skupiny sdílení se podle vyhlášky použije alespoň typ C kategorie C1 nebo C2. Pokud takové měření není technicky možné nebo ekonomicky únosné, použije se C3 nebo typ B podle § 5 odst. 3."
+        ],
+        "example": "Je podaná žádost o zařazení předávacího místa do skupiny sdílení. Tříměsíční lhůta se počítá od podání žádosti; volba kategorie se posuzuje samostatně podle vyhlášky.",
+        "key": "Podružné měření je za měřidlem provozovatele. Při sdílení rozliš lhůtu ze zákona a typ měření z vyhlášky.",
+        "ids": [
+          "O35",
+          "O37",
+          "O38"
+        ],
+        "check": {
+          "q": "Stačí u odběrného místa přiřazeného do skupiny sdílení bez dalšího kategorie C4?",
+          "a": [
+            "Ne. Standardem je alespoň C1 nebo C2, pro vymezené situace připadá v úvahu C3 nebo B.",
+            "Ano, jakékoli měření typu C splní podmínku.",
+            "Ano, pokud zákazník použije vlastní podružné měřidlo."
+          ],
+          "correct": 0,
+          "why": "§ 5 odst. 2 písm. d) a odst. 3 vyhlášky stanoví konkrétní kategorie a podmínky alternativy."
+        },
+        "sourceNotes": [
+          "Energetický zákon, § 2 odst. 2 písm. a) bod 30 a § 49 odst. 8; vyhláška č. 359/2020 Sb., § 5 odst. 2 písm. d) a odst. 3."
+        ]
+      }
+    ],
+    "exam": [
+      {
+        "id": "O32",
+        "q": "Co znamená flexibilita v elektroenergetice?",
+        "a": [
+          "Schopnost řízeně změnit dodávku elektřiny do přenosové či distribuční soustavy nebo z ní v určitém čase oproti sjednanému či předpokládanému průběhu, podle ceny nebo poptávky po změně.",
+          "Samotná změna ceny bez možnosti upravit průběh dodávky či odběru.",
+          "Každá neplánovaná změna odběru bez řízení.",
+          "Výhradně fyzické uložení elektřiny do baterie."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Podstatná je řízená změna oproti předpokládanému či sjednanému průběhu. Klíč správně popisuje princip, ale odkazuje na bod 26, který v účinném znění definuje agregaci."
+      },
+      {
+        "id": "O34",
+        "q": "Jaký účel má zařízení pro ukládání elektřiny podle energetického zákona?",
+        "a": [
+          "Umožní odložit využití elektřiny nebo ji přeměnit do uložitelné formy, uložit ji a později ji znovu převést na elektřinu. Zákonná definice nezahrnuje přečerpávací vodní elektrárnu.",
+          "Elektrickou energii jen měří, aniž by umožnilo pozdější využití.",
+          "Pouze změní napětí a předá elektřinu ihned dál.",
+          "Jde výhradně o přečerpávací vodní elektrárnu."
+        ],
+        "correct": 0,
+        "block": 0,
+        "why": "Zákon vymezuje také vazbu na jedno předávací místo nebo více předávacích míst jednoho odběrného místa, výrobny či zařízení pro ukládání. Správný odkaz je bod 29, v klíči je bod 30."
+      },
+      {
+        "id": "O35",
+        "q": "Kde se umisťuje podružné měřicí zařízení a co měří?",
+        "a": [
+          "Za měřidlem provozovatele přenosové nebo distribuční soustavy. Měří výrobu, dodávku nebo odběr jedné či více výroben, úložišť nebo jiných elektrických zařízení.",
+          "Před měřidlo provozovatele soustavy; měří jen celkový odběr celé distribuční soustavy.",
+          "Místo měřidla provozovatele soustavy; vždy měří jen spotřebu odběrného místa.",
+          "Kamkoli v přenosové soustavě; slouží výhradně k měření ceny elektřiny."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Podružné měření rozlišuje toky jednotlivých zařízení za měřením provozovatele soustavy. Klíč odkazuje na bod 31, účinná definice je v bodě 30."
+      },
+      {
+        "id": "O37",
+        "q": "Do kdy má být instalováno průběhové měření po podání žádosti o registraci přiřazení předávacího místa do skupiny sdílení u datového centra?",
+        "a": [
+          "Provozovatel distribuční soustavy ho má instalovat do tří měsíců od podání žádosti.",
+          "Datové centrum ho instaluje do tří měsíců od schválení registrace.",
+          "Dodavatel elektřiny ho instaluje do jednoho měsíce od první dodávky.",
+          "Provozovatel distribuční soustavy ho instaluje až po prvním vyúčtování bez lhůty."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Lhůta běží od podání žádosti. U odběrného místa bez výrobny nebo s výrobnou do 50 kW nese distributor náklady na instalaci, údržbu a pravidelné ověřování."
+      },
+      {
+        "id": "O38",
+        "q": "Jaké měření se podle § 5 požaduje u odběrného místa, jehož předávací místo patří do skupiny sdílení?",
+        "a": [
+          "Alespoň typ C kategorie C1 nebo C2. Pokud to není technicky možné nebo ekonomicky únosné, použije se C3 nebo typ B.",
+          "Vždy výhradně kategorie C4.",
+          "C3 nebo typ B vždy, i když je použití C1 nebo C2 možné a únosné.",
+          "Pouze roční odečet bez průběhového měření."
+        ],
+        "correct": 0,
+        "block": 1,
+        "why": "Vyhláška určuje standard i podmínky náhrady. U náhradního režimu podle odstavce 3 nemusí být zaznamenáván průběh jalového výkonu nebo jalové energie za měřicí interval."
+      }
+    ]
   }
 ];
