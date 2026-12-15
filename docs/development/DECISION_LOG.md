@@ -11,3 +11,6 @@ Referenční historie. Závazné znění v MASTER_PLAN a odkazovaných standarde
 
 ## 15. 12. 2026 – BRAND-00
 - Uživatel v chatu Vizuální identita schválil zahájení práce a navrženou koordinaci (GitHub #10). Vnější identita a marketing jsou nadstavbou BuildIQ Editorial; nové dokumenty BRAND_IDENTITY a MARKETING_STRATEGY odkazovány z MASTER_PLAN. Kompetence UI/UX a vývoje, priority, slogan a aplikační verze beze změny. Kreativní návrhy vyžadují samostatné schválení.
+
+## 15. 12. 2026 – BRAND-01
+- Uživatel schválil návrh DNA značky odpovědí „ok“ v chatu Vizuální identita po předložení návrhu (#11). Poslání, vize, hodnoty, osobnost, cílové skupiny, positioning a jednotná architektura značky doplněny do BRAND_IDENTITY.md. Bez změny sloganu, vizuálu, vývojových priorit či aplikace.
