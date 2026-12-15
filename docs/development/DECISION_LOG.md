@@ -20,3 +20,6 @@ Referenční historie. Závazné znění v MASTER_PLAN a odkazovaných standarde
 
 ## 15. 12. 2026 – BRAND-03
 - Uživatel schválil pět principů grafického jazyka odpovědí „ok“ v chatu Vizuální identita (#13); požádal o návrh PowerPoint prezentace pro stavební školy s hladkými přechody a animovaným nástupem loga. Základní principy v BRAND_IDENTITY.md, detailní manuál a veřejné použití prezentace zatím neuzavřeny. Žádné změny aplikace nebo vydání.
+
+## 15. 12. 2026 – centrální knihovna grafiky
+- Uživatel výslovně zadal společné místo pro stahování prvků identity a ikon (#14). Rozšířeno assets/brand, zdroje a statusy v katalogu, bez změny aplikace či designu; binární podklady z chatu dosud nearchivovány.

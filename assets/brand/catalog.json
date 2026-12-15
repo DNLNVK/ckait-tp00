@@ -1,0 +1,430 @@
+{
+  "date": "2026-12-15",
+  "main": {
+    "repo": "DNLNVK/ckait-tp00",
+    "ref": "8bab293269083ca689496269ec54833d0819feef",
+    "version": "0.98.0"
+  },
+  "testing": {
+    "repo": "DNLNVK/buildiq-testing",
+    "ref": "ada4fc481b2266a0ec10af824f4de108af4704e5",
+    "version": "0.0.034tst"
+  },
+  "assets": [
+    {
+      "path": "logos/buildiq-logo-primary.svg",
+      "status": "approved-master",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/assets/brand/logos/buildiq-logo-primary.svg",
+      "sourceBlob": "74e7d275b2e488f787048d71d37eaa0060edd8c6",
+      "note": "Schválený SVG master rev. 02"
+    },
+    {
+      "path": "logos/buildiq-logo-dark.svg",
+      "status": "approved-master",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/assets/brand/logos/buildiq-logo-dark.svg",
+      "sourceBlob": "2c1fd19693c24be777313569570205f8db31cc88",
+      "note": "Schválený SVG master rev. 02"
+    },
+    {
+      "path": "logos/buildiq-logo-graphite.svg",
+      "status": "approved-master",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/assets/brand/logos/buildiq-logo-graphite.svg",
+      "sourceBlob": "8235805ca692b5415c2c572cbc500a49af0d77f2",
+      "note": "Schválený SVG master rev. 02"
+    },
+    {
+      "path": "logos/buildiq-logo-black.svg",
+      "status": "approved-master",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/assets/brand/logos/buildiq-logo-black.svg",
+      "sourceBlob": "ddd59b430dd6167fddcf1c4dffaa0133401d7e26",
+      "note": "Schválený SVG master rev. 02"
+    },
+    {
+      "path": "logos/buildiq-logo-white.svg",
+      "status": "approved-master",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/assets/brand/logos/buildiq-logo-white.svg",
+      "sourceBlob": "bccaac19201d56c2ffde07cc78e61def172d4fad",
+      "note": "Schválený SVG master rev. 02"
+    },
+    {
+      "path": "logos/buildiq-symbol-primary.svg",
+      "status": "approved-master",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/assets/brand/logos/buildiq-symbol-primary.svg",
+      "sourceBlob": "3e89b35c9e1b3d614548233b63027266fd3bca07",
+      "note": "Schválený SVG master rev. 02"
+    },
+    {
+      "path": "logos/buildiq-symbol-dark.svg",
+      "status": "approved-master",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/assets/brand/logos/buildiq-symbol-dark.svg",
+      "sourceBlob": "4a2632410af8d25f24467aace883ccf04c837dc1",
+      "note": "Schválený SVG master rev. 02"
+    },
+    {
+      "path": "logos/buildiq-symbol-graphite.svg",
+      "status": "approved-master",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/assets/brand/logos/buildiq-symbol-graphite.svg",
+      "sourceBlob": "08dc43c4424fc9d51d91ff39134c07ea9ed7aada",
+      "note": "Schválený SVG master rev. 02"
+    },
+    {
+      "path": "logos/buildiq-symbol-black.svg",
+      "status": "approved-master",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/assets/brand/logos/buildiq-symbol-black.svg",
+      "sourceBlob": "5ef8eed28b6f4e555043acbab63a1a795d1d0718",
+      "note": "Schválený SVG master rev. 02"
+    },
+    {
+      "path": "logos/buildiq-symbol-white.svg",
+      "status": "approved-master",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/assets/brand/logos/buildiq-symbol-white.svg",
+      "sourceBlob": "dc671b41e14da7ccd42a850164e0059f15182c08",
+      "note": "Schválený SVG master rev. 02"
+    },
+    {
+      "path": "illustrations/buildiq-sketch.webp",
+      "source": "https://github.com/DNLNVK/buildiq-testing/blob/ada4fc481b2266a0ec10af824f4de108af4704e5/assets/buildiq-sketch.webp",
+      "status": "testing-original",
+      "note": "Grafitová skica portálu",
+      "sourceBlob": "4fb29f5aa20388639a869baf1d32556ea9db0755"
+    },
+    {
+      "path": "icons/modules/icon-academy.png",
+      "source": "https://github.com/DNLNVK/buildiq-testing/blob/ada4fc481b2266a0ec10af824f4de108af4704e5/assets/icon-academy.png",
+      "status": "testing-original",
+      "note": "Academy",
+      "sourceBlob": "6735f873b8c5982be6acff1fe1fadc39892d20eb"
+    },
+    {
+      "path": "icons/modules/icon-calculator.png",
+      "source": "https://github.com/DNLNVK/buildiq-testing/blob/ada4fc481b2266a0ec10af824f4de108af4704e5/assets/icon-calculator.png",
+      "status": "testing-original",
+      "note": "Kalkulačky",
+      "sourceBlob": "28e5f35771ade87d7c88405e1886ff7b650715a1"
+    },
+    {
+      "path": "icons/modules/icon-law.png",
+      "source": "https://github.com/DNLNVK/buildiq-testing/blob/ada4fc481b2266a0ec10af824f4de108af4704e5/assets/icon-law.png",
+      "status": "testing-original",
+      "note": "Stavební zákon",
+      "sourceBlob": "7ac5a8229bae3bc5e040255f60a8d0ef3944829c"
+    },
+    {
+      "path": "icons/modules/icon-library.png",
+      "source": "https://github.com/DNLNVK/buildiq-testing/blob/ada4fc481b2266a0ec10af824f4de108af4704e5/assets/icon-library.png",
+      "status": "testing-original",
+      "note": "Knihovna – ikona plánovaného modulu",
+      "sourceBlob": "1b6b1107779a976df8ef0c853fdca5d52faac3f3"
+    },
+    {
+      "path": "icons/calculators/mode-area.svg",
+      "source": "https://github.com/DNLNVK/buildiq-testing/blob/ada4fc481b2266a0ec10af824f4de108af4704e5/assets/mode-area.svg",
+      "status": "testing-original",
+      "note": "Plocha",
+      "sourceBlob": "9a4616fb5385b6f813587b2d603cb1dd14c6359c"
+    },
+    {
+      "path": "icons/calculators/mode-earth.svg",
+      "source": "https://github.com/DNLNVK/buildiq-testing/blob/ada4fc481b2266a0ec10af824f4de108af4704e5/assets/mode-earth.svg",
+      "status": "testing-original",
+      "note": "Zemní práce",
+      "sourceBlob": "71422d2b9e5a59a831c96ce72c9fd44fad45e896"
+    },
+    {
+      "path": "icons/calculators/mode-volume.svg",
+      "source": "https://github.com/DNLNVK/buildiq-testing/blob/ada4fc481b2266a0ec10af824f4de108af4704e5/assets/mode-volume.svg",
+      "status": "testing-original",
+      "note": "Objem",
+      "sourceBlob": "707b29b6e1409049126278c25766bc334855c333"
+    },
+    {
+      "path": "archive/legacy/app-icon.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/icon.svg",
+      "status": "main-legacy-original",
+      "note": "Starší modrá PWA ikona; není master",
+      "sourceBlob": "0c206800356670e407ceca5310d1015c6a36397c"
+    },
+    {
+      "path": "archive/app-variants/testing-header-symbol.svg",
+      "source": "https://github.com/DNLNVK/buildiq-testing/blob/ada4fc481b2266a0ec10af824f4de108af4704e5/index.html",
+      "status": "testing-extracted",
+      "note": "Původní inline znak hlavičky; stejný i Academy a kalkulačky, není master"
+    },
+    {
+      "path": "archive/app-variants/testing-print-symbol.svg",
+      "source": "https://github.com/DNLNVK/buildiq-testing/blob/ada4fc481b2266a0ec10af824f4de108af4704e5/kalkulacky/print-signature.mjs",
+      "status": "testing-extracted",
+      "note": "Znak v exportu Signature; není master"
+    },
+    {
+      "path": "icons/ui/theme-moon.svg",
+      "source": "https://github.com/DNLNVK/buildiq-testing/blob/ada4fc481b2266a0ec10af824f4de108af4704e5/index.html",
+      "status": "testing-extracted",
+      "note": "Inline ikona; currentColor převedeno na Graphite pro samostatné použití"
+    },
+    {
+      "path": "icons/ui/search-field.svg",
+      "source": "https://github.com/DNLNVK/buildiq-testing/blob/ada4fc481b2266a0ec10af824f4de108af4704e5/index.html",
+      "status": "testing-extracted",
+      "note": "Inline ikona; currentColor převedeno na Graphite pro samostatné použití"
+    },
+    {
+      "path": "icons/ui/search-button.svg",
+      "source": "https://github.com/DNLNVK/buildiq-testing/blob/ada4fc481b2266a0ec10af824f4de108af4704e5/index.html",
+      "status": "testing-extracted",
+      "note": "Inline ikona; currentColor převedeno na Graphite pro samostatné použití"
+    },
+    {
+      "path": "archive/legacy/blueprint-sidebar.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "main-legacy-extracted",
+      "note": "Stejný v legislativě"
+    },
+    {
+      "path": "archive/legacy/blueprint-law-hero.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/legislativa/index.html",
+      "status": "main-legacy-extracted",
+      "note": "Starší dekorativní ilustrace"
+    },
+    {
+      "path": "illustrations/academy/balcony-setback.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/learning.js",
+      "status": "main-extracted",
+      "note": "Výukové schéma převzaté beze změny odborného obsahu; před dalším publikováním ověřit kontext"
+    },
+    {
+      "path": "illustrations/academy/room-section.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/learning.js",
+      "status": "main-extracted",
+      "note": "Výukové schéma převzaté beze změny odborného obsahu; před dalším publikováním ověřit kontext"
+    },
+    {
+      "path": "illustrations/academy/capacity-rounding.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/learning.js",
+      "status": "main-extracted",
+      "note": "Výukové schéma převzaté beze změny odborného obsahu; před dalším publikováním ověřit kontext"
+    },
+    {
+      "path": "illustrations/academy/sewer-backflow.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/learning.js",
+      "status": "main-extracted",
+      "note": "Výukové schéma převzaté beze změny odborného obsahu; před dalším publikováním ověřit kontext"
+    },
+    {
+      "path": "icons/academy/book.svg",
+      "source": "https://github.com/DNLNVK/buildiq-testing/blob/ada4fc481b2266a0ec10af824f4de108af4704e5/academy/progress-panel.js",
+      "status": "testing-extracted",
+      "note": "Ikona studijního panelu"
+    },
+    {
+      "path": "icons/academy/layers.svg",
+      "source": "https://github.com/DNLNVK/buildiq-testing/blob/ada4fc481b2266a0ec10af824f4de108af4704e5/academy/progress-panel.js",
+      "status": "testing-extracted",
+      "note": "Ikona studijního panelu"
+    },
+    {
+      "path": "icons/academy/flame.svg",
+      "source": "https://github.com/DNLNVK/buildiq-testing/blob/ada4fc481b2266a0ec10af824f4de108af4704e5/academy/progress-panel.js",
+      "status": "testing-extracted",
+      "note": "Ikona studijního panelu"
+    },
+    {
+      "path": "icons/academy/target.svg",
+      "source": "https://github.com/DNLNVK/buildiq-testing/blob/ada4fc481b2266a0ec10af824f4de108af4704e5/academy/progress-panel.js",
+      "status": "testing-extracted",
+      "note": "Ikona studijního panelu"
+    },
+    {
+      "path": "icons/academy/chart.svg",
+      "source": "https://github.com/DNLNVK/buildiq-testing/blob/ada4fc481b2266a0ec10af824f4de108af4704e5/academy/progress-panel.js",
+      "status": "testing-extracted",
+      "note": "Ikona studijního panelu"
+    },
+    {
+      "path": "icons/academy/cards.svg",
+      "source": "https://github.com/DNLNVK/buildiq-testing/blob/ada4fc481b2266a0ec10af824f4de108af4704e5/academy/progress-panel.js",
+      "status": "testing-extracted",
+      "note": "Ikona studijního panelu"
+    },
+    {
+      "path": "icons/ui/chevron-right.svg",
+      "source": "https://github.com/DNLNVK/buildiq-testing/blob/ada4fc481b2266a0ec10af824f4de108af4704e5/design.css",
+      "status": "derived-css",
+      "note": "Odvozená vektorová reprezentace CSS šipky, nikoli nový UI standard"
+    },
+    {
+      "path": "icons/ui/chevron-down.svg",
+      "source": "https://github.com/DNLNVK/buildiq-testing/blob/ada4fc481b2266a0ec10af824f4de108af4704e5/design.css",
+      "status": "derived-css",
+      "note": "Odvozená vektorová reprezentace CSS šipky, nikoli nový UI standard"
+    },
+    {
+      "path": "icons/ui/study-chevron.svg",
+      "source": "https://github.com/DNLNVK/buildiq-testing/blob/ada4fc481b2266a0ec10af824f4de108af4704e5/academy/editorial.css",
+      "status": "derived-css",
+      "note": "Odvozená vektorová reprezentace CSS šipky, nikoli nový UI standard"
+    },
+    {
+      "path": "icons/glyphs/home.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/law.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/list.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/training.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/check.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/clock.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/external-link.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/sparkle.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/arrow-left.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/arrow-right.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/settings.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/target.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/theme.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/refresh.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/info.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/favorite.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/search.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/updates.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/play.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/flag.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/cross.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/square.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/hatched-square.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/plus.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/minus.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "icons/glyphs/mmr.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/index.html",
+      "status": "derived-glyph",
+      "note": "Textový znak z aplikace; vzhled závisí na písmu. Není originální vektorová kresba."
+    },
+    {
+      "path": "palette/buildiq-palette.svg",
+      "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/docs/development/DESIGN_SYSTEM.md",
+      "status": "approved-derived",
+      "note": "Paleta dle schválených HEX hodnot"
+    }
+  ]
+}
