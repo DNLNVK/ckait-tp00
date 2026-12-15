@@ -14,3 +14,6 @@ Referenční historie. Závazné znění v MASTER_PLAN a odkazovaných standarde
 
 ## 15. 12. 2026 – BRAND-01
 - Uživatel schválil návrh DNA značky odpovědí „ok“ v chatu Vizuální identita po předložení návrhu (#11). Poslání, vize, hodnoty, osobnost, cílové skupiny, positioning a jednotná architektura značky doplněny do BRAND_IDENTITY.md. Bez změny sloganu, vizuálu, vývojových priorit či aplikace.
+
+## 15. 12. 2026 – BRAND-02
+- Uživatel schválil upravený logomanuál rev. 02 odpovědí „ok“ po doplnění konstrukčních výkresů a názorných kót ochranné zóny (#12). Schválené parametry v BRAND_IDENTITY.md; deset přesných SVG v assets/brand/logos. Bez změny původní geometrie, barevného standardu či aplikace. PDF/PNG/CSV archivace zbývá.
