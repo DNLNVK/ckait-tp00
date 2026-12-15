@@ -17,3 +17,6 @@ Referenční historie. Závazné znění v MASTER_PLAN a odkazovaných standarde
 
 ## 15. 12. 2026 – BRAND-02
 - Uživatel schválil upravený logomanuál rev. 02 odpovědí „ok“ po doplnění konstrukčních výkresů a názorných kót ochranné zóny (#12). Schválené parametry v BRAND_IDENTITY.md; deset přesných SVG v assets/brand/logos. Bez změny původní geometrie, barevného standardu či aplikace. PDF/PNG/CSV archivace zbývá.
+
+## 15. 12. 2026 – BRAND-03
+- Uživatel schválil pět principů grafického jazyka odpovědí „ok“ v chatu Vizuální identita (#13); požádal o návrh PowerPoint prezentace pro stavební školy s hladkými přechody a animovaným nástupem loga. Základní principy v BRAND_IDENTITY.md, detailní manuál a veřejné použití prezentace zatím neuzavřeny. Žádné změny aplikace nebo vydání.
