@@ -8,3 +8,6 @@ Referenční historie. Závazné znění v MASTER_PLAN a odkazovaných standarde
 - Vzdělávací výklad technologií místo předepisování technologických postupů; vrstvené články, ověřené zdroje, ABC a hantýrka, bez individuálních rad a simulací. Dřívější námět technologických postupů tím nahrazen.
 - Budoucí funkce a financování nejsou automaticky schváleny k implementaci.
 - UI-INT-04 v testing AGENTS.md: přehled přípočtů/odečtů, viz [DESIGN_SYSTEM](DESIGN_SYSTEM.md).
+
+## 15. 12. 2026 – BRAND-00
+- Uživatel v chatu Vizuální identita schválil zahájení práce a navrženou koordinaci (GitHub #10). Vnější identita a marketing jsou nadstavbou BuildIQ Editorial; nové dokumenty BRAND_IDENTITY a MARKETING_STRATEGY odkazovány z MASTER_PLAN. Kompetence UI/UX a vývoje, priority, slogan a aplikační verze beze změny. Kreativní návrhy vyžadují samostatné schválení.

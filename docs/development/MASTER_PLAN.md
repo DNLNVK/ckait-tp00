@@ -1,11 +1,13 @@
 # BuildIQ Development Master Plan
-Revize 2 — 2026-12-14. Centrální koncepce pro hlavní i testovací repozitář.
+Revize 3 — 2026-12-15. Centrální koncepce pro hlavní i testovací repozitář.
 Hlavní: DNLNVK/ckait-tp00; testovací: DNLNVK/buildiq-testing. Dokumentace není vydání aplikace.
 
 ## Závazná dokumentace
 Centrální zdroj pro oba repozitáře je větev main hlavního repozitáře. Před každým vývojovým krokem načti aktuální dokumentaci, nikoli starou kopii; platí i při „OK“ či „pokračuj“.
 - [PROJECT_VISION.md](PROJECT_VISION.md) – identita, cíle, hranice, priority.
 - [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) – schválený BuildIQ Editorial, obě prostředí a exporty.
+- [BRAND_IDENTITY.md](BRAND_IDENTITY.md) – vnější identita a koordinace společných značkových aktiv.
+- [MARKETING_STRATEGY.md](MARKETING_STRATEGY.md) – rámec marketingu a komunikace; návrhy kampaní nejsou automaticky schváleny.
 - [CONTENT_STANDARD.md](CONTENT_STANDARD.md) – odborné zdroje, revize, licence, články.
 - [TASK_REGISTRY.md](TASK_REGISTRY.md) – odkazy na jediný živý registr Issues a PR.
 - [INTEGRATION_PROTOCOL.md](INTEGRATION_PROTOCOL.md) – závazný přenos změn.
@@ -14,6 +16,9 @@ Centrální zdroj pro oba repozitáře je větev main hlavního repozitáře. P�
 - [FUTURE_IDEAS.md](FUTURE_IDEAS.md) – nezávazné náměty, nikoli autorizace implementace.
 
 Při rozporu závazných dokumentů zastav a vyžádej rozhodnutí uživatele; bez načtení nezapisuj. Změny koncepce pouze po schválení uživatelem a evidenci rozhodnutí. BuildIQ nemá oficiální slogan; „Mezi školou a stavbou“ je interní filozofie. Tento dokument řídí vývoj a priority, nikoli automatické nasazení.
+
+## Vnější identita a marketing
+Odpovídá chat Vizuální identita – BuildIQ. Práce je dokumentační a kreativní nadstavbou stávající koncepce, nemění vývojové priority ani UI/UX kompetence. Využívá společný registr Issues; závazné výsledky schvaluje uživatel a zaznamenávají se v DECISION_LOG. Všechny chaty načítají relevantní nové dokumenty při práci se značkou, veřejnými texty či společnými aktivy. Bez samovolného nasazení nebo zveřejnění.
 
 ## Roadmapa
 00 Infrastruktura, koordinace a testy (průběžně).
