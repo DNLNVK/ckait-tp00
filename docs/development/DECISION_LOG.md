@@ -8,4 +8,22 @@ Referenční historie. Závazné znění v MASTER_PLAN a odkazovaných standarde
 - Vzdělávací výklad technologií místo předepisování technologických postupů; vrstvené články, ověřené zdroje, ABC a hantýrka, bez individuálních rad a simulací. Dřívější námět technologických postupů tím nahrazen.
 - Budoucí funkce a financování nejsou automaticky schváleny k implementaci.
 - UI-INT-04 v testing AGENTS.md: přehled přípočtů/odečtů, viz [DESIGN_SYSTEM](DESIGN_SYSTEM.md).
+
+## 15. 12. 2026 – BRAND-00
+- Uživatel v chatu Vizuální identita schválil zahájení práce a navrženou koordinaci (GitHub #10). Vnější identita a marketing jsou nadstavbou BuildIQ Editorial; nové dokumenty BRAND_IDENTITY a MARKETING_STRATEGY odkazovány z MASTER_PLAN. Kompetence UI/UX a vývoje, priority, slogan a aplikační verze beze změny. Kreativní návrhy vyžadují samostatné schválení.
+
+## 15. 12. 2026 – BRAND-01
+- Uživatel schválil návrh DNA značky odpovědí „ok“ v chatu Vizuální identita po předložení návrhu (#11). Poslání, vize, hodnoty, osobnost, cílové skupiny, positioning a jednotná architektura značky doplněny do BRAND_IDENTITY.md. Bez změny sloganu, vizuálu, vývojových priorit či aplikace.
+
+## 15. 12. 2026 – BRAND-02
+- Uživatel schválil upravený logomanuál rev. 02 odpovědí „ok“ po doplnění konstrukčních výkresů a názorných kót ochranné zóny (#12). Schválené parametry v BRAND_IDENTITY.md; deset přesných SVG v assets/brand/logos. Bez změny původní geometrie, barevného standardu či aplikace. PDF/PNG/CSV archivace zbývá.
+
+## 15. 12. 2026 – BRAND-03
+- Uživatel schválil pět principů grafického jazyka odpovědí „ok“ v chatu Vizuální identita (#13); požádal o návrh PowerPoint prezentace pro stavební školy s hladkými přechody a animovaným nástupem loga. Základní principy v BRAND_IDENTITY.md, detailní manuál a veřejné použití prezentace zatím neuzavřeny. Žádné změny aplikace nebo vydání.
+
+## 15. 12. 2026 – centrální knihovna grafiky
+- Uživatel výslovně zadal společné místo pro stahování prvků identity a ikon (#14). Rozšířeno assets/brand, zdroje a statusy v katalogu, bez změny aplikace či designu; binární podklady z chatu dosud nearchivovány.
+
+## Academy 1.0
 - Uživatel v chatu technického vývoje schválil výjimku pro vydání Academy 1.0 s viditelným upozorněním u devíti otázek a dvou kapitol požární bezpečnosti. Rozsah uvádí [CONTENT_STANDARD](CONTENT_STANDARD.md), zápis schválení je v [#4](https://github.com/DNLNVK/ckait-tp00/issues/4).
+- Uživatel potvrdil Academy jako rozsah prvního vydání a zadal zahájení dokončovacích prací.

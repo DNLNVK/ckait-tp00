@@ -1,0 +1,29 @@
+{
+  "light": {
+    "IQ Green": "#83B833",
+    "IQ Forest": "#426617",
+    "IQ Soft": "#EDF3DF",
+    "IQ Hover": "#F1F3EB",
+    "Graphite": "#252925",
+    "Muted Graphite": "#5E665D",
+    "Paper": "#F7F7F4",
+    "Pure White": "#FFFFFF",
+    "Technical Line": "#D6DCD2"
+  },
+  "dark": {
+    "Background": "#191E1A",
+    "Surface": "#242B24",
+    "Text": "#F0F3EB",
+    "Secondary Text": "#B7C1AF",
+    "IQ Green Dark": "#A6D25C",
+    "Primary": "#B5DB76",
+    "Soft Highlight": "#36452A",
+    "Hover": "#303A2C",
+    "Border": "#465245"
+  },
+  "functional": {
+    "Success": "#146C48",
+    "Error": "#A83138",
+    "Warning": "#A67C32"
+  }
+}
