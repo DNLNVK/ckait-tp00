@@ -36,6 +36,21 @@ try{
   assert.ok(await notice.evaluate(element=>Boolean(
    element.compareDocumentPosition(document.getElementById('options'))&Node.DOCUMENT_POSITION_FOLLOWING
   )));
+  const warning=page.locator('.academy-review-warning');
+  await warning.waitFor({state:'visible'});
+  assert.equal(await warning.locator('.academy-review-warning-icon').getAttribute('aria-hidden'),'true');
+  const colors=()=>warning.evaluate(element=>{
+   const style=getComputedStyle(element);
+   return [style.backgroundColor,style.borderTopColor,style.color];
+  });
+  const light=await colors();
+  assert.equal(light[0],'rgba(244, 202, 92, 0.18)');
+  await page.evaluate(()=>document.documentElement.classList.add('dark'));
+  const dark=await colors();
+  assert.equal(dark[0],'rgba(244, 202, 92, 0.12)');
+  assert.notEqual(dark[1],light[1]);
+  assert.notEqual(dark[2],light[2]);
+  await page.evaluate(()=>document.documentElement.classList.remove('dark'));
   for(const code of ['J1','J2']){
    await page.evaluate(code=>{
     const index=lectureData.findIndex(chapter=>chapter.code===code);
