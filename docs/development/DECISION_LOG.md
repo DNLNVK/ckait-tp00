@@ -23,3 +23,7 @@ Referenční historie. Závazné znění v MASTER_PLAN a odkazovaných standarde
 
 ## 15. 12. 2026 – centrální knihovna grafiky
 - Uživatel výslovně zadal společné místo pro stahování prvků identity a ikon (#14). Rozšířeno assets/brand, zdroje a statusy v katalogu, bez změny aplikace či designu; binární podklady z chatu dosud nearchivovány.
+
+## Academy 1.0
+- Uživatel v chatu technického vývoje schválil výjimku pro vydání Academy 1.0 s viditelným upozorněním u devíti otázek a dvou kapitol požární bezpečnosti. Rozsah uvádí [CONTENT_STANDARD](CONTENT_STANDARD.md), zápis schválení je v [#4](https://github.com/DNLNVK/ckait-tp00/issues/4).
+- Uživatel potvrdil Academy jako rozsah prvního vydání a zadal zahájení dokončovacích prací.

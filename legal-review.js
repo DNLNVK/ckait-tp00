@@ -1,3 +1,11 @@
+function academyReviewWarning(id, chapter=false){
+ const review=contentReview?.[chapter?'chapters':'questions']?.[id];
+ if(review?.pass1?.status!=='accepted'||review.pass2?.status!=='blocked')return '';
+ const scope=chapter?'Část kapitoly vychází':'Studijní odpověď vychází';
+ return '<aside class="legal-note academy-review-warning"><span class="academy-review-warning-icon" aria-hidden="true">!</span><strong>Aktuální znění ČSN zatím neověřeno</strong>'+
+  '<p>'+scope+' z klíče ČKAIT ('+esc(review.pass1.version)+'). Shoda s aktuálním zněním odkazovaných ČSN čeká na odborné ověření.</p></aside>';
+}
+
 function legalNote(id){
  const n=legalReviewNotes[id];
  if(!n)return '';

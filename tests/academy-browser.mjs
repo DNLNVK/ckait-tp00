@@ -27,6 +27,46 @@ try{
  for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
   const ctx=await browser.newContext({viewport});const page=await ctx.newPage();page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>d.accept());
   await page.goto(base);await ready(page);await page.locator('#updateApp').waitFor();assert.match(await page.locator('#appVersion').innerText(),/^v\d+\.\d+\.\d+$/);
+  // Open the affected study views deterministically without changing the saved profile.
+  await page.evaluate(()=>quiz([bank.find(question=>question.id==='J1')],false));
+  const notice=page.locator('main .legal-note').first();
+  await notice.waitFor({state:'visible'});
+  assert.match(await notice.innerText(),/Aktuální znění ČSN zatím neověřeno/);
+  assert.match(await notice.innerText(),/4\. 12\. 2026/);
+  assert.ok(await notice.evaluate(element=>Boolean(
+   element.compareDocumentPosition(document.getElementById('options'))&Node.DOCUMENT_POSITION_FOLLOWING
+  )));
+  const warning=page.locator('.academy-review-warning');
+  await warning.waitFor({state:'visible'});
+  assert.equal(await warning.locator('.academy-review-warning-icon').getAttribute('aria-hidden'),'true');
+  const colors=()=>warning.evaluate(element=>{
+   const style=getComputedStyle(element);
+   return [style.backgroundColor,style.borderTopColor,style.color];
+  });
+  const light=await colors();
+  assert.equal(light[0],'rgba(244, 202, 92, 0.18)');
+  await page.evaluate(()=>document.documentElement.classList.add('dark'));
+  const dark=await colors();
+  assert.equal(dark[0],'rgba(244, 202, 92, 0.12)');
+  assert.notEqual(dark[1],light[1]);
+  assert.notEqual(dark[2],light[2]);
+  await page.evaluate(()=>document.documentElement.classList.remove('dark'));
+  for(const code of ['J1','J2']){
+   await page.evaluate(code=>{
+    const index=lectureData.findIndex(chapter=>chapter.code===code);
+    const {masteredLectures,lecturePages}=profile;
+    try{
+     profile.masteredLectures=[index-1];
+     lectureOpen(index);
+    }finally{
+     profile.masteredLectures=masteredLectures;
+     profile.lecturePages=lecturePages;
+     save();
+    }
+   },code);
+   await page.locator('.lecture .legal-note').waitFor({state:'visible'});
+  }
+  await page.evaluate(()=>go('Domů'));
   if(viewport.width<=700){
    // Test both endpoints and middle routes without relying on Playwright auto-scrolling the nav.
    for(const name of ['Nastavení','Kartičky','Zkouška','Domů','Můj pokrok','Domů']){

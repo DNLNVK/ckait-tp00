@@ -45,7 +45,31 @@ for(const [id,row] of Object.entries(ledger.questions)){
  assert.equal(eligible(id),false,id+' must stay out of the scored simulation');
 }
 console.log('Content review documentation: '+(total-pending)+' / '+total+' two-pass accepted');
-if(process.env.ACADEMY_RELEASE==='1')assert.equal(pending,0,'Academy 1.0 blocked: unfinished two-pass content review');
+// Release exception approved on 2026-12-14 (issue #4).
+const exceptions={
+ questions:new Set(['J1','J2','J3','J4','J6','J8','J37','J38','J39']),
+ chapters:new Set(['J1','J2'])
+};
+const warning=vm.runInNewContext(read('legal-review.js')+';academyReviewWarning',{contentReview:ledger,esc:String});
+const unapproved=[];
+for(const [group,allowed] of Object.entries(exceptions)){
+ for(const id of allowed)assert.ok(ledger[group][id],id+' missing release exception entry');
+ for(const [id,row] of Object.entries(ledger[group])){
+  if(row.pass1?.status==='accepted'&&row.pass2?.status==='accepted')continue;
+  if(!allowed.has(id)||row.pass1?.status!=='accepted'||row.pass2?.status!=='blocked'){
+   unapproved.push(group+'/'+id);
+   continue;
+  }
+  const notice=warning(id,group==='chapters');
+  assert.match(notice,/Aktuální znění ČSN zatím neověřeno/);
+  assert.ok(notice.includes(row.pass1.version),id+' missing ČKAIT edition');
+ }
+}
+assert.equal(warning('A1'),'');
+if(process.env.ACADEMY_RELEASE==='1'){
+ assert.deepEqual(unapproved,[],'Academy 1.0 blocked: unfinished review outside the approved exception');
+ console.log('PASS: Academy 1.0 content review gate with the approved exception');
+}
 
 const grade=vm.runInNewContext(read('exam.js')+';exGrade');for(let g=0;g<=20;g++)for(let s=0;s<=10;s++){const expected=g<=10||s<=5?0:g>=16&&s>=8?2:1;assert.equal(grade(g,s).overall,expected)}console.log('PASS: all 231 exam score combinations');
 
