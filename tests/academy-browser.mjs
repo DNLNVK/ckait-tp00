@@ -39,9 +39,15 @@ try{
   for(const code of ['J1','J2']){
    await page.evaluate(code=>{
     const index=lectureData.findIndex(chapter=>chapter.code===code);
-    const original=chapterUnlocked;
-    try{chapterUnlocked=()=>true;lectureOpen(index);}
-    finally{chapterUnlocked=original;}
+    const {masteredLectures,lecturePages}=profile;
+    try{
+     profile.masteredLectures=[index-1];
+     lectureOpen(index);
+    }finally{
+     profile.masteredLectures=masteredLectures;
+     profile.lecturePages=lecturePages;
+     save();
+    }
    },code);
    await page.locator('.lecture .legal-note').waitFor({state:'visible'});
   }
