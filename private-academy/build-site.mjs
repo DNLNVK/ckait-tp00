@@ -1,0 +1,77 @@
+import { cp, mkdir, readFile, writeFile } from "node:fs/promises";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const here = dirname(fileURLToPath(import.meta.url));
+const root = resolve(process.argv[2] || join(here, ".."));
+const site = join(here, "site");
+const source = root;
+const target = join(site, "academy");
+
+function replaceOnce(sourceText, before, after) {
+  const parts = sourceText.split(before);
+  if (parts.length !== 2) throw new Error("Academy changed. Check integration point: " + before);
+  return parts.join(after);
+}
+
+let app = await readFile(join(source, "app.js"), "utf8");
+app = replaceOnce(app, "const $=id", "let privateProgressBridge;\nconst $=id");
+app = replaceOnce(app, "profile=loadProfile();", `profile=loadProfile();
+ try {
+  privateProgressBridge = (await import("./academy-bridge.mjs")).startAcademyBridge();
+  profile = await privateProgressBridge.restore(profile, validateProfile);
+ } catch (error) {
+  console.warn("Synchronizaci pokroku nelze spustit", error);
+ }`);
+app = replaceOnce(app, "const save=()=>safeWrite('tp00-profile',JSON.stringify(profile));", `const save=()=>{
+ const saved = safeWrite('tp00-profile', JSON.stringify(profile));
+ privateProgressBridge?.queue(profile);
+ return saved;
+};`);
+app = replaceOnce(app, "profile=next;settings(true)", "profile=next;privateProgressBridge?.queue(profile);settings(true)");
+app = replaceOnce(app, "lectureOpen(i,readProgress()[i]||0)};for(let [id,name]", `const resume = profile.resumeLesson;
+ const savedIndex = resume ? lectureData.findIndex(chapter => chapter.code===resume.code) : -1;
+ if(savedIndex>=0 && chapterUnlocked(savedIndex)) lectureOpen(savedIndex,resume.block);
+ else lectureOpen(i,readProgress()[i]||0)
+ };for(let [id,name]`);
+let learning = await readFile(join(source, "learning.js"), "utf8");
+learning = replaceOnce(learning, "profile.lecturePages={...readProgress(),[i]:p};save();",
+  "profile.lecturePages={...readProgress(),[i]:p};profile.resumeLesson={code:l.code,block:p};save();");
+const files = [
+  "academy.json", "academy-data.js", "adaptive.js", "exam.js", "flashcards.js",
+  "icon.svg", "legal-review.js", "style.css",
+];
+let html = await readFile(join(source, "index.html"), "utf8");
+const serviceWorkerScript = /\(\(\)=>\{const button=document\.getElementById\('updateApp'\)[\s\S]*?(?=<\/script>)/;
+const updateControl = /<div class="update-control">[\s\S]*?<\/div>/;
+for (const part of [serviceWorkerScript, updateControl]) {
+  if (!part.test(html)) throw new Error("Academy changed. Check private HTML integration.");
+  html = html.replace(part, "");
+}
+html = html.replace(/<link rel="manifest"[^>]*>/, "");
+html = replaceOnce(html, "<title>BuildIQ Academy · TP00</title>",
+  '<title>staWEBsity Academy · TP00</title><link rel="icon" href="stawebsity-symbol-primary.svg" type="image/svg+xml">');
+const legacyBrand = /<a class="build-brand"[^>]*>[\s\S]*?<\/a>/;
+const brand = html.match(legacyBrand)?.[0];
+if (!brand) throw new Error("Academy changed. Check private brand link.");
+html = replaceOnce(html, brand, `<a class="build-brand" href="./index.html" aria-label="staWEBsity Academy">
+  <img class="brand-logo-light" src="stawebsity-logo-primary.svg" alt="" width="180" height="35">
+  <img class="brand-logo-dark" src="stawebsity-logo-dark.svg" alt="" width="180" height="35">
+</a>`);
+
+html = html.replaceAll('href="legislativa/', 'href="https://dnlnvk.github.io/ckait-tp00/legislativa/');
+html = replaceOnce(html, "</head>", '<link rel="stylesheet" href="account.css"></head>');
+
+await mkdir(target, { recursive: true });
+for (const name of files) await cp(join(source, name), join(target, name));
+const brandDirectory = join(root, "assets", "brand", "logos", "stawebsity", "svg");
+for (const name of ["stawebsity-logo-primary.svg", "stawebsity-logo-dark.svg", "stawebsity-symbol-primary.svg"]) {
+  await cp(join(brandDirectory, name), join(target, name));
+}
+
+for (const name of ["academy-bridge.mjs", "progress-sync.mjs", "account.css"]) {
+  await cp(join(here, name), join(target, name));
+}
+await writeFile(join(target, "index.html"), html);
+await writeFile(join(target, "app.js"), app);
+await writeFile(join(target, "learning.js"), learning);
