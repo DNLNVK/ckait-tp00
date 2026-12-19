@@ -63,3 +63,44 @@
   outline: 2px solid var(--academy-brand-focus);
   outline-offset: 3px;
 }
+
+/* Study navigation uses the same Editorial palette as the Academy header. */
+.shell .sidebar {
+  background: var(--academy-brand-paper);
+  color: var(--academy-brand-ink);
+  border-color: var(--academy-brand-line);
+}
+.shell .sidebar footer,
+.shell .sidebar .academy-label { color: var(--academy-brand-ink); }
+.shell .sidebar .module-link {
+  min-height: 44px;
+  color: var(--academy-brand-focus);
+  border-color: var(--academy-brand-line);
+}
+.shell .sidebar #nav button {
+  min-height: 44px;
+  border-radius: 5px;
+  color: var(--academy-brand-ink);
+}
+.shell .sidebar #nav button:hover {
+  background: var(--academy-brand-hover);
+}
+.shell .sidebar #nav button[aria-current="page"] {
+  color: var(--academy-brand-focus);
+  background: var(--academy-brand-hover);
+  box-shadow: inset 3px 0 var(--academy-brand-focus);
+}
+.shell .sidebar #nav button:focus-visible,
+.shell .sidebar .module-link:focus-visible {
+  outline: 2px solid var(--academy-brand-focus);
+  outline-offset: -2px;
+}
+@media (max-width: 700px) {
+  .shell .sidebar #nav button[aria-current="page"] {
+    box-shadow: inset 0 -3px var(--academy-brand-focus);
+  }
+}
+
+/* A native file input must fit the settings card on narrow screens. */
+#main label:has(input[type="file"]) { display: grid; min-width: 0; }
+#main input[type="file"] { width: 100%; min-width: 0; }
