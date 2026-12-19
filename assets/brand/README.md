@@ -1,10 +1,10 @@
-# BuildIQ / centrální knihovna vizuální identity
+# staWEBsity / centrální knihovna vizuální identity
 
-Jediné společné místo ke stažení grafických podkladů pro BuildIQ. Stav 15. 12. 2026; hlavní v0.98.0, testing v0.0.034tst. Klikni na název souboru a na GitHubu vyber Download raw file nebo Raw. Soubory jsou rozdělené podle použití; **schválené logo je pouze v logos/**. Prvky označené testing jsou archivem testovacího prostředí, nikoli schválením nasazení; legacy jsou starší prvky.
+Jediné společné místo ke stažení grafických podkladů pro staWEBsity. Stav 19. 12. 2026; hlavní v0.98.0, testing v0.0.034tst. Klikni na název souboru a na GitHubu vyber Download raw file nebo Raw. Soubory jsou rozdělené podle použití; **aktuální schválené logo je pouze v logos/stawebsity/**. Prvky označené testing jsou archivem testovacího prostředí, nikoli schválením nasazení; legacy jsou starší prvky.
 
 | Složka | Obsah |
 |---|---|
-| [logos](logos/) | 10 schválených vektorových variant loga a symbolu |
+| [logos/stawebsity](logos/stawebsity/) | aktuální master, logomanuál rev. 02, 10 vektorových variant |
 | [icons](icons/) | Moduly, kalkulačky, Academy, UI, textové znaky |
 | [illustrations](illustrations/) | Grafitová skica a výuková schémata |
 | [palette](palette/) | Barevné vzorníky SVG a JSON |
@@ -12,8 +12,8 @@ Jediné společné místo ke stažení grafických podkladů pro BuildIQ. Stav 1
 | [archive](archive/) | Starší ikony a odlišné znaky z aplikací |
 
 
-## Nová značka staWEBsity (19. 12. 2026)
-Závazný podklad pro budoucí migraci: [staWEBsity rev. 01](logos/stawebsity/README.md). [Logomanuál PDF](logos/stawebsity/staWEBsity_Logomanual_rev01.pdf) · [Kompletní ZIP (SVG / PDF / PNG / data)](logos/stawebsity/staWEBsity_Logo_Pack_rev01.zip). Původní BuildIQ logo rev. 02 zůstává historickým masterem stávajícího nasazení do schválené migrace.
+## Jediná aktuální značka staWEBsity (19. 12. 2026)
+Závazný podklad pro budoucí migraci: [staWEBsity rev. 01](logos/stawebsity/README.md). [Logomanuál PDF](logos/stawebsity/staWEBsity_Logomanual_rev02.pdf) · [Kompletní ZIP (SVG / PDF / PNG / data)](logos/stawebsity/staWEBsity_Logo_Pack_rev02.zip). Původní BuildIQ logo rev. 02 zůstává historickým masterem stávajícího nasazení do schválené migrace.
 
 | Náhled | Varianty nového loga |
 |---|---|
@@ -32,16 +32,16 @@ Závazný podklad pro budoucí migraci: [staWEBsity rev. 01](logos/stawebsity/RE
 
 | Náhled | Soubor | Stav |
 |---|---|---|
-| <img src="logos/buildiq-logo-primary.svg" width="160"> | [buildiq-logo-primary.svg](logos/buildiq-logo-primary.svg) | approved-master |
-| <img src="logos/buildiq-logo-dark.svg" width="160"> | [buildiq-logo-dark.svg](logos/buildiq-logo-dark.svg) | approved-master |
-| <img src="logos/buildiq-logo-graphite.svg" width="160"> | [buildiq-logo-graphite.svg](logos/buildiq-logo-graphite.svg) | approved-master |
-| <img src="logos/buildiq-logo-black.svg" width="160"> | [buildiq-logo-black.svg](logos/buildiq-logo-black.svg) | approved-master |
-| — | [buildiq-logo-white.svg](logos/buildiq-logo-white.svg) | approved-master |
-| <img src="logos/buildiq-symbol-primary.svg" width="65"> | [buildiq-symbol-primary.svg](logos/buildiq-symbol-primary.svg) | approved-master |
-| <img src="logos/buildiq-symbol-dark.svg" width="65"> | [buildiq-symbol-dark.svg](logos/buildiq-symbol-dark.svg) | approved-master |
-| <img src="logos/buildiq-symbol-graphite.svg" width="65"> | [buildiq-symbol-graphite.svg](logos/buildiq-symbol-graphite.svg) | approved-master |
-| <img src="logos/buildiq-symbol-black.svg" width="65"> | [buildiq-symbol-black.svg](logos/buildiq-symbol-black.svg) | approved-master |
-| — | [buildiq-symbol-white.svg](logos/buildiq-symbol-white.svg) | approved-master |
+| <img src="logos/buildiq-logo-primary.svg" width="160"> | [buildiq-logo-primary.svg](logos/buildiq-logo-primary.svg) | legacy-approved-master |
+| <img src="logos/buildiq-logo-dark.svg" width="160"> | [buildiq-logo-dark.svg](logos/buildiq-logo-dark.svg) | legacy-approved-master |
+| <img src="logos/buildiq-logo-graphite.svg" width="160"> | [buildiq-logo-graphite.svg](logos/buildiq-logo-graphite.svg) | legacy-approved-master |
+| <img src="logos/buildiq-logo-black.svg" width="160"> | [buildiq-logo-black.svg](logos/buildiq-logo-black.svg) | legacy-approved-master |
+| — | [buildiq-logo-white.svg](logos/buildiq-logo-white.svg) | legacy-approved-master |
+| <img src="logos/buildiq-symbol-primary.svg" width="65"> | [buildiq-symbol-primary.svg](logos/buildiq-symbol-primary.svg) | legacy-approved-master |
+| <img src="logos/buildiq-symbol-dark.svg" width="65"> | [buildiq-symbol-dark.svg](logos/buildiq-symbol-dark.svg) | legacy-approved-master |
+| <img src="logos/buildiq-symbol-graphite.svg" width="65"> | [buildiq-symbol-graphite.svg](logos/buildiq-symbol-graphite.svg) | legacy-approved-master |
+| <img src="logos/buildiq-symbol-black.svg" width="65"> | [buildiq-symbol-black.svg](logos/buildiq-symbol-black.svg) | legacy-approved-master |
+| — | [buildiq-symbol-white.svg](logos/buildiq-symbol-white.svg) | legacy-approved-master |
 | <img src="illustrations/buildiq-sketch.webp" width="65"> | [buildiq-sketch.webp](illustrations/buildiq-sketch.webp) | testing-original |
 | <img src="icons/modules/icon-academy.png" width="65"> | [icon-academy.png](icons/modules/icon-academy.png) | testing-original |
 | <img src="icons/modules/icon-calculator.png" width="65"> | [icon-calculator.png](icons/modules/icon-calculator.png) | testing-original |
@@ -100,7 +100,7 @@ Závazný podklad pro budoucí migraci: [staWEBsity rev. 01](logos/stawebsity/RE
 | <img src="palette/buildiq-palette.svg" width="65"> | [buildiq-palette.svg](palette/buildiq-palette.svg) | approved-derived |
 
 ## Zdroj a údržba
-Strojově čitelný [catalog.json](catalog.json) obsahuje zdrojové odkazy a u přesných kopií blob SHA. Originály v aplikacích zůstávají na svých místech. Novou nebo změněnou ikonu přidat do katalogu se zdrojem, stavem a verzí; nahradit závazný master jen po schválení. Při integraci zachovat příslušný status. Vlastníkem knihovny je chat Vizuální identita – BuildIQ, změny aplikace koordinují UI/UX a vývojové chaty. Registr: #14.
+Strojově čitelný [catalog.json](catalog.json) obsahuje zdrojové odkazy a u přesných kopií blob SHA. Originály v aplikacích zůstávají na svých místech. Novou nebo změněnou ikonu přidat do katalogu se zdrojem, stavem a verzí; nahradit závazný master jen po schválení. Při integraci zachovat příslušný status. Vlastníkem knihovny je chat Vizuální identita – staWEBsity, změny aplikace koordinují UI/UX a vývojové chaty. Registr: #14.
 
 ## Co zde zatím není
 - Binární originály PDF logomanuálu rev. 02, PDF/PNG logo exporty, CSV z původního ZIP, brožura Editorial, školní PPTX a konceptové reklamní mockupy: předány v chatu, dosud nearchivovány v GitHubu (#12/#13/#14). SVG master je k dispozici.

@@ -1,4 +1,4 @@
-# BuildIQ – závazný integrační protokol
+# staWEBsity – závazný integrační protokol
 Převzato beze změny procesu z MASTER_PLAN rev. 1. Platí současně s aktuálním [MASTER_PLAN](MASTER_PLAN.md) a AGENTS.md.
 
 A. Založ integrační Issue s přesným rozsahem, zdrojovým SHA, seznamem souborů, závislostmi, akceptačními kritérii a odkazem na testy.

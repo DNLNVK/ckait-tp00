@@ -1,4 +1,4 @@
-# BuildIQ – evidence rozhodnutí
+# staWEBsity – evidence rozhodnutí
 Referenční historie. Závazné znění v MASTER_PLAN a odkazovaných standardech. Změny schvaluje uživatel; uvádět datum, rozhodnutí, zdroj schválení a dotčené dokumenty.
 
 ## 14. 12. 2026
@@ -30,3 +30,7 @@ Referenční historie. Závazné znění v MASTER_PLAN a odkazovaných standarde
 
 ## 19. 12. 2026 – staWEBsity (BRAND, #18)
 - Uživatel schválil nový název staWEBsity, variantu B (vlastní W a diagonálně přeříznuté E), barevnost Green/Graphite a architektonický symbol s otevřeným záložkovým výřezem. Požádal o provedení stejného technického zpracování jako u předchozího BuildIQ loga. Nový master rev. 01, 5 variant symbolu i úplného loga, logomanuál a konstrukční data jsou v assets/brand/logos/stawebsity. Stará značka BuildIQ je zachována pro stávající aplikaci a archiv. Geometrie vychází z ruční rekonstrukce schváleného rastrového náhledu; přesný vektor je referencí pro následnou cílenou migraci. Barvy, typografie rozhraní, aplikační verze, odborné standardy a priority se nemění. Žádné nasazení.
+
+## 19. 12. 2026 – jednotný název a logomanuál rev. 02 (#19)
+- Uživatel výslovně potvrdil, že odteď pracujeme výhradně pod názvem staWEBsity, a zadal přehledné uspořádání složek. Historické podklady jsou archiv, nikoli další značka. Výhradní název zapsán do MASTER_PLAN rev. 4, projektových dokumentů a katalogu. Technické názvy repozitářů, URL a kompatibilní identifikátory se nemění do koordinované migrace; žádné vydání.
+- Na žádost uživatele logomanuál rozšířen o přesnou konstrukci symbolu, výřezu a samostatných W/E/B včetně souřadnic, kót a pravidel reprodukce. W/E/B jsou vlastní geometrie, nikoli font. Master a všechny exporty z rev. 01 beze změny; nový dokument a ZIP jsou rev. 02.

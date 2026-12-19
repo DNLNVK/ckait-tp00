@@ -1,13 +1,13 @@
-# BuildIQ – závazná vizuální identita a UX/UI standard
-**Designový systém:** BuildIQ Editorial
-**Stav:** Schváleno uživatelem 14. 12. 2026.
+# staWEBsity – závazná vizuální identita a UX/UI standard
+**Designový systém:** staWEBsity Editorial
+**Stav:** Schváleno uživatelem 14. 12. 2026; přejmenování 19. 12. 2026.
 **Platnost:** všechny současné i budoucí moduly, testing a ostré prostředí, exportované dokumenty a případné mobilní aplikace.
 
 ## 1. Filozofie
 Moderní odborná publikace, architektonické studio a profesionální technický nástroj. Odborné, důvěryhodné, moderní, minimalistické, technicky přesné, přehledné, intuitivní, prémiové bez okázalosti, jednotné. Prémiovost typografií, kompozicí, přesnou grafikou a konzistencí, nikoli dekoracemi. Vyvarovat se generického AI designu, nadměrného zaoblování, výrazných gradientů, přehnaných animací a barevných ploch.
 
 ## 2. Značka
-Dosavadní BuildIQ logo (rev. 02) zůstává ve stávající aplikaci do výslovně schválené migrace. Nová schválená značka **staWEBsity** (19. 12. 2026, #18): závazný podklad pro budoucí použití [staWEBsity rev. 01](../../assets/brand/logos/stawebsity/README.md). sta/sity antracitové, WEB IQ zelené a vlastní geometrické W/E/B; zachovat přesné křivky, otevřený záložkový výřez a proporce. Bez deformací, stínů a efektů. Barvy zůstávají. Favicon a mobilní ikona samostatný symbol; odpovídající varianty pro světlý/tmavý režim a jednobarevný tisk. Žádné oficiální motto ani slogan. Aplikační typografie Inter a ostatní standardy se nemění; migrace se schvaluje a koordinuje samostatně.
+Dosavadní BuildIQ logo (rev. 02) zůstává ve stávající aplikaci do výslovně schválené migrace. Nová schválená značka **staWEBsity** (19. 12. 2026, #18): závazný podklad pro budoucí použití [staWEBsity – master rev. 01, logomanuál rev. 02](../../assets/brand/logos/stawebsity/README.md). sta/sity antracitové, WEB IQ zelené a vlastní geometrické W/E/B; zachovat přesné křivky, otevřený záložkový výřez a proporce. Bez deformací, stínů a efektů. Barvy zůstávají. Favicon a mobilní ikona samostatný symbol; odpovídající varianty pro světlý/tmavý režim a jednobarevný tisk. Žádné oficiální motto ani slogan. Aplikační typografie Inter a ostatní standardy se nemění; migrace se schvaluje a koordinuje samostatně.
 
 ## 3. Závazné barvy
 | Světlý režim | HEX | Použití |
@@ -83,4 +83,4 @@ Vizuální odečty procentuálně pouze výkopy, kruh, mezikruží, válec, kuž
 Moderní odborná učebnice, nikoli dětská hra. Přehledná studijní navigace, souvislý odborný výklad, čitelné definice, příklady, důležité poznatky, jednotné testové a výukové komponenty, osnova a vyhledávání. Skutečné statistiky pokroku, kruhový ukazatel zvládnutých kapitol, série, rychlé odkazy, denní cíle. Studijní panel vpravo na desktopu, pod obsahem na mobilu; při zkoušce odstranit rušivé prvky. Bez fiktivních statistik, nefunkčních tlačítek a zdánlivě hotových funkcí. Grafická modernizace nesmí narušit odborný obsah ani hodnocení.
 
 ## 12. Navazující platné technické standardy
-Povinně načíst [AGENTS.md testovacího repozitáře](https://github.com/DNLNVK/buildiq-testing/blob/main/AGENTS.md): UI-GEO-01 až 03, UI-PDF-01 (BuildIQ Signature), CALC-NUM-01, UI-INT-01 až 04, UI-NAV-01, UI-ACA-01 až 02 a jejich aktuální schválené změny. Tyto detailní standardy zachovat i při integraci. Při rozporu zastavit a vyžádat rozhodnutí. Schválení designu není automatické schválení jeho přenosu do hlavní aplikace.
+Povinně načíst [AGENTS.md testovacího repozitáře](https://github.com/DNLNVK/buildiq-testing/blob/main/AGENTS.md): UI-GEO-01 až 03, UI-PDF-01 (staWEBsity Signature; v původním technickém AGENTS.md ještě historický název), CALC-NUM-01, UI-INT-01 až 04, UI-NAV-01, UI-ACA-01 až 02 a jejich aktuální schválené změny. Tyto detailní standardy zachovat i při integraci. Při rozporu zastavit a vyžádat rozhodnutí. Schválení designu není automatické schválení jeho přenosu do hlavní aplikace.

@@ -498,17 +498,31 @@
     },
     {
       "path": "logos/stawebsity/staWEBsity_Logo_Pack_rev01.zip",
-      "status": "approved-derived",
+      "status": "legacy-approved-derived",
       "source": "Schválený koncept B, 19. 12. 2026, #18",
       "sourceBlob": "8d8336decee18f6c450da53feafc5b8c22c66448",
-      "note": "staWEBsity rev. 01; bez automatického nasazení."
+      "note": "Nahrazeno detailní dokumentační revizí 02, geometrie beze změny."
     },
     {
       "path": "logos/stawebsity/staWEBsity_Logomanual_rev01.pdf",
-      "status": "approved-derived",
+      "status": "legacy-approved-derived",
       "source": "Schválený koncept B, 19. 12. 2026, #18",
       "sourceBlob": "fdbbc4ceffca519a23312c5cc78cd4b41cdf93a1",
-      "note": "staWEBsity rev. 01; bez automatického nasazení."
+      "note": "Nahrazeno detailní dokumentační revizí 02, geometrie beze změny."
+    },
+    {
+      "path": "logos/stawebsity/staWEBsity_Logomanual_rev02.pdf",
+      "status": "approved-derived",
+      "source": "Detailní reprodukční dokumentace, 19. 12. 2026, #19",
+      "sourceBlob": "9fe807c6c2159f06e24a6cd886b873e5be1fa9b9",
+      "note": "Aktuální revize manuálu / balíčku; master a grafické exporty identické s rev. 01."
+    },
+    {
+      "path": "logos/stawebsity/staWEBsity_Logo_Pack_rev02.zip",
+      "status": "approved-derived",
+      "source": "Detailní reprodukční dokumentace, 19. 12. 2026, #19",
+      "sourceBlob": "246633bf4605f205ca07822796a464748a239490",
+      "note": "Aktuální revize manuálu / balíčku; master a grafické exporty identické s rev. 01."
     }
   ]
 }

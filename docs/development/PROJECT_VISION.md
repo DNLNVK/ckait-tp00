@@ -1,8 +1,8 @@
-# BuildIQ – společná koncepce
-Schválené zásady; 14. 12. 2026. Detailní pravidla: [CONTENT_STANDARD](CONTENT_STANDARD.md), [DESIGN_SYSTEM](DESIGN_SYSTEM.md). Aktuální vývoj: [MASTER_PLAN](MASTER_PLAN.md).
+# staWEBsity – společná koncepce
+Schválené zásady; 14. 12. 2026, název aktualizován 19. 12. 2026. Detailní pravidla: [CONTENT_STANDARD](CONTENT_STANDARD.md), [DESIGN_SYSTEM](DESIGN_SYSTEM.md). Aktuální vývoj: [MASTER_PLAN](MASTER_PLAN.md).
 
 ## Identita
-BuildIQ je vzdělávací, znalostní a výpočtová platforma pro stavebnictví. Interní filozofie: most mezi školou a stavbou; nezjednodušovat stavebnictví, ale zjednodušovat jeho pochopení. Nejde o oficiální motto ani slogan; žádný slogan nyní nepoužívat.
+staWEBsity je vzdělávací, znalostní a výpočtová platforma pro stavebnictví. Interní filozofie: most mezi školou a stavbou; nezjednodušovat stavebnictví, ale zjednodušovat jeho pochopení. Nejde o oficiální motto ani slogan; žádný slogan nyní nepoužívat.
 Cíl: jedno důvěryhodné místo pro získávání znalostí, vyhledávání a výpočty; nikoli náhrada projektanta, statika, technologa nebo stavbyvedoucího. Rozhodnutí zůstává na uživateli.
 Cílové skupiny: studenti SŠ/VŠ, absolventi, uchazeči o ČKAIT, mistři, stavbyvedoucí, technici, projektanti, řemeslníci a další zájemci. I zkušený odborník narazí na neznámou problematiku.
 

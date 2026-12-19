@@ -1,4 +1,4 @@
-# BuildIQ – rozcestník živého registru úkolů
+# staWEBsity – rozcestník živého registru úkolů
 Jediný živý registr jsou GitHub Issues, nikoli tento soubor ani duplicitní tabulka.
 - [Hlavní repozitář – otevřené Issues](https://github.com/DNLNVK/ckait-tp00/issues?q=is%3Aissue+is%3Aopen)
 - [Testovací repozitář – otevřené Issues](https://github.com/DNLNVK/buildiq-testing/issues?q=is%3Aissue+is%3Aopen)

@@ -1,4 +1,4 @@
-# BuildIQ – závazný odborný standard
+# staWEBsity – závazný odborný standard
 14. 12. 2026. Platí pro všechny moduly a prostředí.
 
 ## Zdroje a revize

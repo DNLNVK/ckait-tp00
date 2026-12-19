@@ -1,11 +1,14 @@
-# BuildIQ Development Master Plan
-Revize 3 — 2026-12-15. Centrální koncepce pro hlavní i testovací repozitář.
+# staWEBsity – Development Master Plan
+Revize 4 — 2026-12-19. Centrální koncepce pro hlavní i testovací repozitář.
 Hlavní: DNLNVK/ckait-tp00; testovací: DNLNVK/buildiq-testing. Dokumentace není vydání aplikace.
+
+## Závazný název a identita (19. 12. 2026)
+Jediný platný název projektu a značky je **staWEBsity** (přesně tento zápis). Pro všechny nové návrhy, dokumenty, uživatelské texty a komunikaci používej staWEBsity; názvy BuildIQ a BIQ patří výhradně do historie nebo do dosud nemigrovaných technických identifikátorů. Závazný master: [staWEBsity – logo rev. 01, logomanuál rev. 02](../../assets/brand/logos/stawebsity/README.md). Designový systém se nově nazývá staWEBsity Editorial, standard exportů staWEBsity Signature; principy, barvy a typografie rozhraní se nemění. Technické adresy repozitářů, cesty, klíče, názvy interních tokenů, nasazení a existující odkazy zůstávají kompatibilní do samostatně schválené migrace. Původní grafika je archiv, nikoli souběžná značka. Přejmenování a revize manuálu nejsou vydáním nové aplikace (#19).
 
 ## Závazná dokumentace
 Centrální zdroj pro oba repozitáře je větev main hlavního repozitáře. Před každým vývojovým krokem načti aktuální dokumentaci, nikoli starou kopii; platí i při „OK“ či „pokračuj“.
 - [PROJECT_VISION.md](PROJECT_VISION.md) – identita, cíle, hranice, priority.
-- [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) – schválený BuildIQ Editorial, obě prostředí a exporty.
+- [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) – schválený staWEBsity Editorial, obě prostředí a exporty.
 - [BRAND_IDENTITY.md](BRAND_IDENTITY.md) – vnější identita a koordinace společných značkových aktiv.
 - [MARKETING_STRATEGY.md](MARKETING_STRATEGY.md) – rámec marketingu a komunikace; návrhy kampaní nejsou automaticky schváleny.
 - [CONTENT_STANDARD.md](CONTENT_STANDARD.md) – odborné zdroje, revize, licence, články.
@@ -15,10 +18,10 @@ Centrální zdroj pro oba repozitáře je větev main hlavního repozitáře. P�
 - [DECISION_LOG.md](DECISION_LOG.md) – referenční historie schválení.
 - [FUTURE_IDEAS.md](FUTURE_IDEAS.md) – nezávazné náměty, nikoli autorizace implementace.
 
-Při rozporu závazných dokumentů zastav a vyžádej rozhodnutí uživatele; bez načtení nezapisuj. Změny koncepce pouze po schválení uživatelem a evidenci rozhodnutí. BuildIQ nemá oficiální slogan; „Mezi školou a stavbou“ je interní filozofie. Tento dokument řídí vývoj a priority, nikoli automatické nasazení.
+Při rozporu závazných dokumentů zastav a vyžádej rozhodnutí uživatele; bez načtení nezapisuj. Změny koncepce pouze po schválení uživatelem a evidenci rozhodnutí. staWEBsity nemá oficiální slogan; „Mezi školou a stavbou“ je interní filozofie. Tento dokument řídí vývoj a priority, nikoli automatické nasazení.
 
 ## Vnější identita a marketing
-Odpovídá chat Vizuální identita – BuildIQ. Práce je dokumentační a kreativní nadstavbou stávající koncepce, nemění vývojové priority ani UI/UX kompetence. Využívá společný registr Issues; závazné výsledky schvaluje uživatel a zaznamenávají se v DECISION_LOG. Všechny chaty načítají relevantní nové dokumenty při práci se značkou, veřejnými texty či společnými aktivy. Bez samovolného nasazení nebo zveřejnění.
+Odpovídá chat Vizuální identita – staWEBsity. Práce je dokumentační a kreativní nadstavbou stávající koncepce, nemění vývojové priority ani UI/UX kompetence. Využívá společný registr Issues; závazné výsledky schvaluje uživatel a zaznamenávají se v DECISION_LOG. Všechny chaty načítají relevantní nové dokumenty při práci se značkou, veřejnými texty či společnými aktivy. Bez samovolného nasazení nebo zveřejnění.
 
 ## Roadmapa
 00 Infrastruktura, koordinace a testy (průběžně).
