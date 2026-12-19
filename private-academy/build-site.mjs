@@ -49,11 +49,26 @@ for (const part of [serviceWorkerScript, updateControl]) {
   html = html.replace(part, "");
 }
 html = html.replace(/<link rel="manifest"[^>]*>/, "");
+html = replaceOnce(html, "<title>BuildIQ Academy · TP00</title>",
+  '<title>staWEBsity Academy · TP00</title><link rel="icon" href="stawebsity-symbol-primary.svg" type="image/svg+xml">');
+const legacyBrand = /<a class="build-brand"[^>]*>[\s\S]*?<\/a>/;
+const brand = html.match(legacyBrand)?.[0];
+if (!brand) throw new Error("Academy changed. Check private brand link.");
+html = replaceOnce(html, brand, `<a class="build-brand" href="./index.html" aria-label="staWEBsity Academy">
+  <img class="brand-logo-light" src="stawebsity-logo-primary.svg" alt="" width="180" height="35">
+  <img class="brand-logo-dark" src="stawebsity-logo-dark.svg" alt="" width="180" height="35">
+</a>`);
+
 html = html.replaceAll('href="legislativa/', 'href="https://dnlnvk.github.io/ckait-tp00/legislativa/');
 html = replaceOnce(html, "</head>", '<link rel="stylesheet" href="account.css"></head>');
 
 await mkdir(target, { recursive: true });
 for (const name of files) await cp(join(source, name), join(target, name));
+const brandDirectory = join(root, "assets", "brand", "logos", "stawebsity", "svg");
+for (const name of ["stawebsity-logo-primary.svg", "stawebsity-logo-dark.svg", "stawebsity-symbol-primary.svg"]) {
+  await cp(join(brandDirectory, name), join(target, name));
+}
+
 for (const name of ["academy-bridge.mjs", "progress-sync.mjs", "account.css"]) {
   await cp(join(here, name), join(target, name));
 }
