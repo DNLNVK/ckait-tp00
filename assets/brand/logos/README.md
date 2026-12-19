@@ -15,3 +15,6 @@ Celé logo má poměr šířky k výšce 4,589:1; H = celková výška od horní
 SVG jsou závazný master. Schválený šestistránkový PDF logomanuál rev. 02, CSV (104 geometrických záznamů, H=100, Y dolů) a odvozené PDF RGB a transparentní PNG (logo 1600 px, symbol 512 px na šířku) byly předány v chatu; jejich binární archivace v GitHubu zatím nedokončena. Nepředstírat, že jsou v této složce. Přesná geometrie je v SVG, nikoli v zaokrouhlených kótách. Tiskový profil řešit s dodavatelem.
 
 Tento adresář je pro vnější identitu. Nejde o automatickou migraci existujícího UI, faviconu nebo aplikace; související #2 a integrační protokol zůstávají platné.
+
+## Přechod na staWEBsity (19. 12. 2026)
+Tento master BuildIQ rev. 02 zůstává historickým podkladem pro stávající nasazení. Nová schválená značka a její master jsou v [stawebsity/](stawebsity/README.md). Bez automatického přejmenování nebo migrace aplikace.

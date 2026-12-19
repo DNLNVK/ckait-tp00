@@ -1,0 +1,104 @@
+{
+  "revision": "01",
+  "date": "2026-12-19",
+  "source": "Schválená varianta B, poslední náhled s otevřeným výřezem; ruční vektorová rekonstrukce",
+  "logo": {
+    "width": 514.23411,
+    "height": 100,
+    "ratio": 5.14234105677595,
+    "clear_space": 50
+  },
+  "symbol": {
+    "width": 107.99997,
+    "height": 96,
+    "ratio": 1.1249997119193929,
+    "clear_space": 48,
+    "bookmark": {
+      "left": 82.0453569472367,
+      "right": 96.61071245022927,
+      "width": 14.56535550299258,
+      "bottom": 47.383498281887256,
+      "notch_tip": 40.10082053039097,
+      "left_roof": 5.85980316500958,
+      "right_roof": 14.356261785013778
+    }
+  },
+  "wordmark": {
+    "baseline": 85.2178,
+    "web_top": 31.717799999999997,
+    "WEB_height": 53.5,
+    "positions": {
+      "sta-s": [
+        119.9999723442617,
+        153.0690723442617
+      ],
+      "sta-t": [
+        155.46907234426172,
+        178.56770567759506
+      ],
+      "sta-a": [
+        180.96770567759506,
+        214.3722390109284
+      ],
+      "WEB-W": [
+        215.7222390109284,
+        296.72223901092843
+      ],
+      "WEB-E": [
+        298.9222390109284,
+        347.9222390109284
+      ],
+      "WEB-B": [
+        350.1222390109284,
+        399.1222390109284
+      ],
+      "sity-s": [
+        402.22223901092843,
+        435.2913390109284
+      ],
+      "sity-i": [
+        437.6913390109284,
+        448.2054390109284
+      ],
+      "sity-t": [
+        450.4054390109284,
+        473.5040723442617
+      ],
+      "sity-y": [
+        475.10407234426174,
+        514.234105677595
+      ]
+    },
+    "font": "Inter outlines interpolated 600, fixed paths",
+    "custom": "W E B hand-constructed"
+  },
+  "variants": {
+    "primary": {
+      "dark": "#252925",
+      "accent": "#83B833"
+    },
+    "dark": {
+      "dark": "#F0F3EB",
+      "accent": "#A6D25C"
+    },
+    "graphite": {
+      "dark": "#252925",
+      "accent": "#252925"
+    },
+    "black": {
+      "dark": "#000000",
+      "accent": "#000000"
+    },
+    "white": {
+      "dark": "#FFFFFF",
+      "accent": "#FFFFFF"
+    }
+  },
+  "minimum": {
+    "logo_px": 180,
+    "logo_mm": 40,
+    "symbol_px": 24,
+    "symbol_mm": 8,
+    "favicon_px_conditional": 16
+  }
+}

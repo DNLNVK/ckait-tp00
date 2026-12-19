@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-19",
   "main": {
     "repo": "DNLNVK/ckait-tp00",
     "ref": "8bab293269083ca689496269ec54833d0819feef",
@@ -13,73 +13,73 @@
   "assets": [
     {
       "path": "logos/buildiq-logo-primary.svg",
-      "status": "approved-master",
+      "status": "legacy-approved-master",
       "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/assets/brand/logos/buildiq-logo-primary.svg",
       "sourceBlob": "74e7d275b2e488f787048d71d37eaa0060edd8c6",
-      "note": "Schválený SVG master rev. 02"
+      "note": "Původní schválený SVG master rev. 02; stávající nasazení do schválené migrace."
     },
     {
       "path": "logos/buildiq-logo-dark.svg",
-      "status": "approved-master",
+      "status": "legacy-approved-master",
       "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/assets/brand/logos/buildiq-logo-dark.svg",
       "sourceBlob": "2c1fd19693c24be777313569570205f8db31cc88",
-      "note": "Schválený SVG master rev. 02"
+      "note": "Původní schválený SVG master rev. 02; stávající nasazení do schválené migrace."
     },
     {
       "path": "logos/buildiq-logo-graphite.svg",
-      "status": "approved-master",
+      "status": "legacy-approved-master",
       "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/assets/brand/logos/buildiq-logo-graphite.svg",
       "sourceBlob": "8235805ca692b5415c2c572cbc500a49af0d77f2",
-      "note": "Schválený SVG master rev. 02"
+      "note": "Původní schválený SVG master rev. 02; stávající nasazení do schválené migrace."
     },
     {
       "path": "logos/buildiq-logo-black.svg",
-      "status": "approved-master",
+      "status": "legacy-approved-master",
       "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/assets/brand/logos/buildiq-logo-black.svg",
       "sourceBlob": "ddd59b430dd6167fddcf1c4dffaa0133401d7e26",
-      "note": "Schválený SVG master rev. 02"
+      "note": "Původní schválený SVG master rev. 02; stávající nasazení do schválené migrace."
     },
     {
       "path": "logos/buildiq-logo-white.svg",
-      "status": "approved-master",
+      "status": "legacy-approved-master",
       "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/assets/brand/logos/buildiq-logo-white.svg",
       "sourceBlob": "bccaac19201d56c2ffde07cc78e61def172d4fad",
-      "note": "Schválený SVG master rev. 02"
+      "note": "Původní schválený SVG master rev. 02; stávající nasazení do schválené migrace."
     },
     {
       "path": "logos/buildiq-symbol-primary.svg",
-      "status": "approved-master",
+      "status": "legacy-approved-master",
       "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/assets/brand/logos/buildiq-symbol-primary.svg",
       "sourceBlob": "3e89b35c9e1b3d614548233b63027266fd3bca07",
-      "note": "Schválený SVG master rev. 02"
+      "note": "Původní schválený SVG master rev. 02; stávající nasazení do schválené migrace."
     },
     {
       "path": "logos/buildiq-symbol-dark.svg",
-      "status": "approved-master",
+      "status": "legacy-approved-master",
       "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/assets/brand/logos/buildiq-symbol-dark.svg",
       "sourceBlob": "4a2632410af8d25f24467aace883ccf04c837dc1",
-      "note": "Schválený SVG master rev. 02"
+      "note": "Původní schválený SVG master rev. 02; stávající nasazení do schválené migrace."
     },
     {
       "path": "logos/buildiq-symbol-graphite.svg",
-      "status": "approved-master",
+      "status": "legacy-approved-master",
       "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/assets/brand/logos/buildiq-symbol-graphite.svg",
       "sourceBlob": "08dc43c4424fc9d51d91ff39134c07ea9ed7aada",
-      "note": "Schválený SVG master rev. 02"
+      "note": "Původní schválený SVG master rev. 02; stávající nasazení do schválené migrace."
     },
     {
       "path": "logos/buildiq-symbol-black.svg",
-      "status": "approved-master",
+      "status": "legacy-approved-master",
       "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/assets/brand/logos/buildiq-symbol-black.svg",
       "sourceBlob": "5ef8eed28b6f4e555043acbab63a1a795d1d0718",
-      "note": "Schválený SVG master rev. 02"
+      "note": "Původní schválený SVG master rev. 02; stávající nasazení do schválené migrace."
     },
     {
       "path": "logos/buildiq-symbol-white.svg",
-      "status": "approved-master",
+      "status": "legacy-approved-master",
       "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/assets/brand/logos/buildiq-symbol-white.svg",
       "sourceBlob": "dc671b41e14da7ccd42a850164e0059f15182c08",
-      "note": "Schválený SVG master rev. 02"
+      "note": "Původní schválený SVG master rev. 02; stávající nasazení do schválené migrace."
     },
     {
       "path": "illustrations/buildiq-sketch.webp",
@@ -425,6 +425,90 @@
       "source": "https://github.com/DNLNVK/ckait-tp00/blob/8bab293269083ca689496269ec54833d0819feef/docs/development/DESIGN_SYSTEM.md",
       "status": "approved-derived",
       "note": "Paleta dle schválených HEX hodnot"
+    },
+    {
+      "path": "logos/stawebsity/svg/stawebsity-logo-primary.svg",
+      "status": "approved-master",
+      "source": "Schválený koncept B, 19. 12. 2026, #18",
+      "sourceBlob": "2e623f3f325005a354ca0b8e5893b9c158926808",
+      "note": "staWEBsity rev. 01; bez automatického nasazení."
+    },
+    {
+      "path": "logos/stawebsity/svg/stawebsity-logo-dark.svg",
+      "status": "approved-master",
+      "source": "Schválený koncept B, 19. 12. 2026, #18",
+      "sourceBlob": "26f33a89ed1ee8a9a0927406a6628f74cc0ec844",
+      "note": "staWEBsity rev. 01; bez automatického nasazení."
+    },
+    {
+      "path": "logos/stawebsity/svg/stawebsity-logo-graphite.svg",
+      "status": "approved-master",
+      "source": "Schválený koncept B, 19. 12. 2026, #18",
+      "sourceBlob": "2eb1d16e39321e2f5bc2de7418ee3e01a1335da4",
+      "note": "staWEBsity rev. 01; bez automatického nasazení."
+    },
+    {
+      "path": "logos/stawebsity/svg/stawebsity-logo-black.svg",
+      "status": "approved-master",
+      "source": "Schválený koncept B, 19. 12. 2026, #18",
+      "sourceBlob": "66d3c740681551f65bf12b83a5d87496e674a84b",
+      "note": "staWEBsity rev. 01; bez automatického nasazení."
+    },
+    {
+      "path": "logos/stawebsity/svg/stawebsity-logo-white.svg",
+      "status": "approved-master",
+      "source": "Schválený koncept B, 19. 12. 2026, #18",
+      "sourceBlob": "8a83f041e053c0496400ab16aac3cd76c99f7e5e",
+      "note": "staWEBsity rev. 01; bez automatického nasazení."
+    },
+    {
+      "path": "logos/stawebsity/svg/stawebsity-symbol-primary.svg",
+      "status": "approved-master",
+      "source": "Schválený koncept B, 19. 12. 2026, #18",
+      "sourceBlob": "4df2e20df6265a652830786fadbe0c8f05976997",
+      "note": "staWEBsity rev. 01; bez automatického nasazení."
+    },
+    {
+      "path": "logos/stawebsity/svg/stawebsity-symbol-dark.svg",
+      "status": "approved-master",
+      "source": "Schválený koncept B, 19. 12. 2026, #18",
+      "sourceBlob": "794f602b2e1adf38a30ce134619185b059a810cb",
+      "note": "staWEBsity rev. 01; bez automatického nasazení."
+    },
+    {
+      "path": "logos/stawebsity/svg/stawebsity-symbol-graphite.svg",
+      "status": "approved-master",
+      "source": "Schválený koncept B, 19. 12. 2026, #18",
+      "sourceBlob": "068cc5a365b17a7f0f0f7f85e83391e23281412d",
+      "note": "staWEBsity rev. 01; bez automatického nasazení."
+    },
+    {
+      "path": "logos/stawebsity/svg/stawebsity-symbol-black.svg",
+      "status": "approved-master",
+      "source": "Schválený koncept B, 19. 12. 2026, #18",
+      "sourceBlob": "749f4f013cfc63ea1d06a687b3eb14c5f868feba",
+      "note": "staWEBsity rev. 01; bez automatického nasazení."
+    },
+    {
+      "path": "logos/stawebsity/svg/stawebsity-symbol-white.svg",
+      "status": "approved-master",
+      "source": "Schválený koncept B, 19. 12. 2026, #18",
+      "sourceBlob": "3af0b789b17b46add80061aabe02cbd0bfde348a",
+      "note": "staWEBsity rev. 01; bez automatického nasazení."
+    },
+    {
+      "path": "logos/stawebsity/staWEBsity_Logo_Pack_rev01.zip",
+      "status": "approved-derived",
+      "source": "Schválený koncept B, 19. 12. 2026, #18",
+      "sourceBlob": "8d8336decee18f6c450da53feafc5b8c22c66448",
+      "note": "staWEBsity rev. 01; bez automatického nasazení."
+    },
+    {
+      "path": "logos/stawebsity/staWEBsity_Logomanual_rev01.pdf",
+      "status": "approved-derived",
+      "source": "Schválený koncept B, 19. 12. 2026, #18",
+      "sourceBlob": "fdbbc4ceffca519a23312c5cc78cd4b41cdf93a1",
+      "note": "staWEBsity rev. 01; bez automatického nasazení."
     }
   ]
 }

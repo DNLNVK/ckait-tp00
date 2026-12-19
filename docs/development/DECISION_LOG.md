@@ -27,3 +27,6 @@ Referenční historie. Závazné znění v MASTER_PLAN a odkazovaných standarde
 ## Academy 1.0
 - Uživatel v chatu technického vývoje schválil výjimku pro vydání Academy 1.0 s viditelným upozorněním u devíti otázek a dvou kapitol požární bezpečnosti. Rozsah uvádí [CONTENT_STANDARD](CONTENT_STANDARD.md), zápis schválení je v [#4](https://github.com/DNLNVK/ckait-tp00/issues/4).
 - Uživatel potvrdil Academy jako rozsah prvního vydání a zadal zahájení dokončovacích prací.
+
+## 19. 12. 2026 – staWEBsity (BRAND, #18)
+- Uživatel schválil nový název staWEBsity, variantu B (vlastní W a diagonálně přeříznuté E), barevnost Green/Graphite a architektonický symbol s otevřeným záložkovým výřezem. Požádal o provedení stejného technického zpracování jako u předchozího BuildIQ loga. Nový master rev. 01, 5 variant symbolu i úplného loga, logomanuál a konstrukční data jsou v assets/brand/logos/stawebsity. Stará značka BuildIQ je zachována pro stávající aplikaci a archiv. Geometrie vychází z ruční rekonstrukce schváleného rastrového náhledu; přesný vektor je referencí pro následnou cílenou migraci. Barvy, typografie rozhraní, aplikační verze, odborné standardy a priority se nemění. Žádné nasazení.

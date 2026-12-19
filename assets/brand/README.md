@@ -11,7 +11,24 @@ Jediné společné místo ke stažení grafických podkladů pro BuildIQ. Stav 1
 | [guidelines](guidelines/) | Odkazy na pravidla a manuály |
 | [archive](archive/) | Starší ikony a odlišné znaky z aplikací |
 
-## Galerie souborů (66)
+
+## Nová značka staWEBsity (19. 12. 2026)
+Závazný podklad pro budoucí migraci: [staWEBsity rev. 01](logos/stawebsity/README.md). [Logomanuál PDF](logos/stawebsity/staWEBsity_Logomanual_rev01.pdf) · [Kompletní ZIP (SVG / PDF / PNG / data)](logos/stawebsity/staWEBsity_Logo_Pack_rev01.zip). Původní BuildIQ logo rev. 02 zůstává historickým masterem stávajícího nasazení do schválené migrace.
+
+| Náhled | Varianty nového loga |
+|---|---|
+| <img src="logos/stawebsity/svg/stawebsity-logo-primary.svg" width="160"> | [stawebsity-logo-primary.svg](logos/stawebsity/svg/stawebsity-logo-primary.svg) |
+| <img src="logos/stawebsity/svg/stawebsity-logo-dark.svg" width="160"> | [stawebsity-logo-dark.svg](logos/stawebsity/svg/stawebsity-logo-dark.svg) |
+| <img src="logos/stawebsity/svg/stawebsity-logo-graphite.svg" width="160"> | [stawebsity-logo-graphite.svg](logos/stawebsity/svg/stawebsity-logo-graphite.svg) |
+| <img src="logos/stawebsity/svg/stawebsity-logo-black.svg" width="160"> | [stawebsity-logo-black.svg](logos/stawebsity/svg/stawebsity-logo-black.svg) |
+| — | [stawebsity-logo-white.svg](logos/stawebsity/svg/stawebsity-logo-white.svg) |
+| <img src="logos/stawebsity/svg/stawebsity-symbol-primary.svg" width="65"> | [stawebsity-symbol-primary.svg](logos/stawebsity/svg/stawebsity-symbol-primary.svg) |
+| <img src="logos/stawebsity/svg/stawebsity-symbol-dark.svg" width="65"> | [stawebsity-symbol-dark.svg](logos/stawebsity/svg/stawebsity-symbol-dark.svg) |
+| <img src="logos/stawebsity/svg/stawebsity-symbol-graphite.svg" width="65"> | [stawebsity-symbol-graphite.svg](logos/stawebsity/svg/stawebsity-symbol-graphite.svg) |
+| <img src="logos/stawebsity/svg/stawebsity-symbol-black.svg" width="65"> | [stawebsity-symbol-black.svg](logos/stawebsity/svg/stawebsity-symbol-black.svg) |
+| — | [stawebsity-symbol-white.svg](logos/stawebsity/svg/stawebsity-symbol-white.svg) |
+
+## Galerie původních souborů (66)
 
 | Náhled | Soubor | Stav |
 |---|---|---|

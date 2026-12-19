@@ -7,7 +7,7 @@
 Moderní odborná publikace, architektonické studio a profesionální technický nástroj. Odborné, důvěryhodné, moderní, minimalistické, technicky přesné, přehledné, intuitivní, prémiové bez okázalosti, jednotné. Prémiovost typografií, kompozicí, přesnou grafikou a konzistencí, nikoli dekoracemi. Vyvarovat se generického AI designu, nadměrného zaoblování, výrazných gradientů, přehnaných animací a barevných ploch.
 
 ## 2. Značka
-BuildIQ: Build antracitový, IQ hlavní IQ zelená; zachovat schválený symbol, proporce; bez deformací, stínů a efektů. Favicon a mobilní ikona samostatný symbol. Odpovídající varianty pro tmavý režim a černobílý tisk. Žádné oficiální motto ani slogan.
+Dosavadní BuildIQ logo (rev. 02) zůstává ve stávající aplikaci do výslovně schválené migrace. Nová schválená značka **staWEBsity** (19. 12. 2026, #18): závazný podklad pro budoucí použití [staWEBsity rev. 01](../../assets/brand/logos/stawebsity/README.md). sta/sity antracitové, WEB IQ zelené a vlastní geometrické W/E/B; zachovat přesné křivky, otevřený záložkový výřez a proporce. Bez deformací, stínů a efektů. Barvy zůstávají. Favicon a mobilní ikona samostatný symbol; odpovídající varianty pro světlý/tmavý režim a jednobarevný tisk. Žádné oficiální motto ani slogan. Aplikační typografie Inter a ostatní standardy se nemění; migrace se schvaluje a koordinuje samostatně.
 
 ## 3. Závazné barvy
 | Světlý režim | HEX | Použití |
