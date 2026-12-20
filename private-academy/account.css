@@ -162,3 +162,74 @@
 #studyRail[hidden], .academy-search [hidden], #main [hidden] { display: none !important; }
 .academy-search { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-block: 0 1rem; }
 .academy-search input { min-width: 0; width: min(100%, 22rem); }
+
+/* Apply Editorial tokens to the study workspace in the protected build. */
+:root {
+  --bg: var(--academy-brand-paper);
+  --text: var(--academy-brand-ink);
+  --line: var(--academy-brand-line);
+  --accent: var(--academy-brand-focus);
+  --pale: var(--academy-brand-hover);
+  --surface: #fff;
+  --muted: #5e665d;
+  --academy-primary-ink: #fff;
+  --academy-action-hover: #f1f3eb;
+}
+:root.dark {
+  --surface: #242b24;
+  --muted: #b7c1af;
+  --academy-primary-ink: #202a16;
+  --academy-action-hover: #303a2c;
+}
+.academy-account {
+  background: var(--bg);
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+}
+.academy-account button {
+  min-height: 44px;
+  padding: 4px 8px;
+  color: var(--accent);
+  background: transparent;
+  border-color: transparent;
+}
+.academy-account-choices button { border-color: var(--line); }
+:is(#main, .academy-account) :is(button,input,select,textarea),
+#main :is(section,.panel,.lecture,.hero,.example,.takeaway,.explain,.source,.outline p) {
+  border-radius: 5px;
+}
+#main .hero {
+  background: var(--pale);
+  color: var(--text);
+  border: 1px solid var(--line);
+}
+#main .hero :is(.eyebrow,p) { color: var(--muted); }
+#main :is(.example,.takeaway,.explain) {
+  background: var(--pale);
+  border-left-color: var(--accent);
+}
+#main :is(button.primary,.hero button) {
+  color: var(--academy-primary-ink);
+  background: var(--accent);
+  border: 1px solid var(--accent);
+}
+#main :is(button.primary,.hero button):hover:not(:disabled),
+.academy-account button:hover:not(:disabled) {
+  color: var(--accent);
+  background: var(--academy-action-hover);
+}
+#main select { min-width: 0; max-width: 100%; }
+#main .lecture-layout { min-width: 0; }
+#main .lecture-layout > * { min-width: 0; }
+#main .lecture { overflow-wrap: anywhere; }
+#main .exam-nav button {
+  min-height: 44px;
+  min-width: 44px;
+}
+@media (max-width: 700px) {
+  #main .lecture-layout { grid-template-columns: minmax(0, 1fr); }
+  #main label:has(> select) { display: grid; min-width: 0; }
+}
+@media (max-width: 380px) {
+  #main .exam-nav { grid-template-columns: repeat(5, minmax(44px, 1fr)); }
+}
