@@ -1,5 +1,11 @@
 import { readFile, writeFile } from "node:fs/promises";
 
+const args = process.argv.slice(2);
+const production = args.length === 1 && args[0] === "--production";
+if (args.length && !production) {
+  throw new Error("Usage: node private-academy/prepare-deploy.mjs [--production]");
+}
+
 const databaseId = process.env.BUILD_IQ_D1_DATABASE_ID?.trim();
 if (!/^[a-f\d]{8}(?:-[a-f\d]{4}){3}-[a-f\d]{12}$/i.test(databaseId || "")) {
   throw new Error("Set BUILD_IQ_D1_DATABASE_ID to the private Academy D1 database ID.");
@@ -12,5 +18,10 @@ if (config.assets?.run_worker_first !== true || config.preview_urls !== false) {
 
 await import("./build-site.mjs");
 config.d1_databases[0].database_id = databaseId;
+if (production) {
+  config.name = "stawebsity-academy";
+  config.workers_dev = false;
+  config.d1_databases[0].database_name = "buildiq-academy-production";
+}
 config.keep_vars = true;
 await writeFile(new URL("./wrangler.jsonc", import.meta.url), JSON.stringify(config, null, 2) + "\n");

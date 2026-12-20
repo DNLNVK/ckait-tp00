@@ -10,3 +10,10 @@ Sestavení bere Academy z kořene hlavního repozitáře. Worker zveřejňuje p�
 6. Zkontroluj veřejné kopie Academy včetně GitHub Pages a zdrojových souborů. Zpřístupnění soukromého Workeru a stažení veřejných kopií koordinuj s vydáním.
 
 Návrat proveď obnovením předchozího chráněného nasazení Workeru a revertem integračního PR. Databázi ponech ve verzi se sloupci `slot`, `revision` a `profile`. Veřejnou verzi nepoužívej jako náhradní cestu k soukromému obsahu.
+
+
+## Příprava ostré sestavy staWEBsity
+
+Spusť `node private-academy/prepare-deploy.mjs --production` s identifikátorem produkční databáze v `BUILD_IQ_D1_DATABASE_ID`. Vygenerovaný soubor `wrangler.jsonc` cílí na `stawebsity-academy` a databázi `buildiq-academy-production`. Produkční režim nemá veřejnou adresu workers.dev ani náhledové adresy.
+
+Před prvním nasazením ověř shodu revize s úkolem vydání #15. Na samostatném Workeru nastav produkční přihlášení podle README. Pro ověření před vydáním použij schválenou chráněnou adresu. Veřejnou doménu připoj až po schválení vydání. Pro ostré nasazení používej vygenerovaný soubor a nepřepisuj cílové jméno parametrem `--name`.
