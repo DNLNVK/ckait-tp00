@@ -1,4 +1,4 @@
-# Soukromá BuildIQ Academy
+# Chráněná staWEBsity Academy
 
 Tato větev připravuje přihlášení jediného vlastníka a úložiště pokroku.
 Testy používají simulovaného poskytovatele přihlášení a simulovanou databázi.
@@ -16,7 +16,7 @@ Nastav konfiguraci podle `wrangler.example.jsonc` a ulož hodnoty
 `AUTH_URL`, `AUTH_PUBLIC_KEY`, `OWNER_ID`, `OWNER_USERNAME` a `OWNER_EMAIL` ve Workeru.
 `OWNER_ID` je identifikátor uživatele Supabase. `AUTH_PUBLIC_KEY` je publishable klíč.
 
-Spusť `node private-academy/build-site.mjs` z kořene testovacího repozitáře.
+Spusť `node private-academy/build-site.mjs` z kořene hlavního repozitáře.
 Vytvoří distribuci `private-academy/site` a doplní synchronizaci pouze do
 soukromého sestavení Academy. Ověř kompatibilitu při každé změně zdrojové verze.
 Pokrok se načítá při otevření aplikace. Neodeslané změny zůstávají v prohlížeči

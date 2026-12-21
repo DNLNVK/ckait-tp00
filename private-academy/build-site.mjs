@@ -44,7 +44,7 @@ learning = replaceOnce(learning, "scrollY:restoreScroll?lectureLibraryScroll:0",
   "scrollY:restoreScroll===true?lectureLibraryScroll:0,restoreOutlineSearch:restoreScroll===true");
 const files = [
   "academy.json", "academy-data.js", "adaptive.js", "exam.js", "flashcards.js",
-  "icon.svg", "legal-review.js", "style.css",
+  "legal-review.js", "style.css",
 ];
 let html = await readFile(join(source, "index.html"), "utf8");
 const serviceWorkerScript = /\(\(\)=>\{const button=document\.getElementById\('updateApp'\)[\s\S]*?(?=<\/script>)/;
@@ -64,7 +64,12 @@ html = replaceOnce(html, brand, `<a class="build-brand" href="./index.html" aria
   <img class="brand-logo-dark" src="stawebsity-logo-dark.svg" alt="" width="180" height="35">
 </a>`);
 
-html = html.replaceAll('href="legislativa/', 'href="https://dnlnvk.github.io/ckait-tp00/legislativa/');
+// Academy is the only module in this distribution.
+for (const className of ["build-switch", "module-link"]) {
+  const link = html.match(new RegExp('<a class="' + className + '" href="legislativa/[^"]*">[^<]*</a>'))?.[0];
+  if (!link) throw new Error("Academy changed. Check the legislation link in " + className);
+  html = replaceOnce(html, link, "");
+}
 html = replaceOnce(html, "</head>", '<link rel="stylesheet" href="account.css"></head>');
 
 html = replaceOnce(html, '<main id="main"></main>',
@@ -73,7 +78,6 @@ const appScript = html.match(/<script src="app\.js[^"]*"><\/script>/)?.[0];
 if (!appScript) throw new Error("Academy changed. Check private study scripts.");
 html = replaceOnce(html, appScript,
   '<script src="progress-panel.js"></script><script src="academy-view.js"></script>' + appScript);
-html = html.replaceAll("BuildIQ", "staWEBsity");
 
 await mkdir(target, { recursive: true });
 for (const name of files) await cp(join(source, name), join(target, name));
@@ -81,6 +85,9 @@ const brandDirectory = join(root, "assets", "brand", "logos", "stawebsity", "svg
 for (const name of ["stawebsity-logo-primary.svg", "stawebsity-logo-dark.svg", "stawebsity-symbol-primary.svg"]) {
   await cp(join(brandDirectory, name), join(target, name));
 }
+
+// Preserve the existing asset path for previously used bookmarks.
+await cp(join(brandDirectory, "stawebsity-symbol-primary.svg"), join(target, "icon.svg"));
 
 for (const name of ["academy-bridge.mjs", "progress-sync.mjs", "account.css", "progress-panel.js", "academy-view.js"]) {
   await cp(join(here, name), join(target, name));

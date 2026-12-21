@@ -1,6 +1,6 @@
-# Nasazení soukromé Academy
+# Nasazení chráněné staWEBsity Academy
 
-Sestavení bere Academy z kořene hlavního repozitáře. Worker zveřejňuje přihlašovací formulář a vyžaduje ověřenou relaci pro studijní soubory a API. Soukromá distribuce vynechává service worker a manifest, aby offline cache neposkytovala chráněné soubory po odhlášení. Tlačítko aktualizace zůstává součástí dosavadní veřejné distribuce.
+Sestavení bere Academy z kořene hlavního repozitáře. Worker zveřejňuje přihlašovací formulář a vyžaduje ověřenou relaci pro studijní soubory a API. Soukromá distribuce vynechává service worker a manifest, aby offline cache neposkytovala chráněné soubory po odhlášení. Studijní rozhraní v této distribuci obsahuje pouze Academy a její přihlášení.
 
 1. Pro test integračního kandidáta použij oddělený Worker a testovací D1. Nastav proměnné přihlášení podle README v provozním nastavení Workeru.
 2. Z kořene repozitáře spusť `node private-academy/prepare-deploy.mjs` s proměnnou `BUILD_IQ_D1_DATABASE_ID` nastavenou na příslušnou databázi.
