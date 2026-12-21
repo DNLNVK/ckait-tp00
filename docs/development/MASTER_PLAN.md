@@ -1,12 +1,13 @@
 # staWEBsity – Development Master Plan
-Revize 4 — 2026-12-19. Centrální koncepce pro hlavní i testovací repozitář.
-Hlavní: DNLNVK/ckait-tp00; testovací: DNLNVK/buildiq-testing. Dokumentace není vydání aplikace.
+Revize 5 — 2026-12-21. Centrální koncepce pro hlavní i testovací repozitář.
+Hlavní: DNLNVK/stawebsity; testovací: DNLNVK/stawebsity_testing. Dokumentace není vydání aplikace.
 
 ## Závazný název a identita (19. 12. 2026)
-Jediný platný název projektu a značky je **staWEBsity** (přesně tento zápis). Pro všechny nové návrhy, dokumenty, uživatelské texty a komunikaci používej staWEBsity; názvy BuildIQ a BIQ patří výhradně do historie nebo do dosud nemigrovaných technických identifikátorů. Závazný master: [staWEBsity – logo rev. 01, logomanuál rev. 02](../../assets/brand/logos/stawebsity/README.md). Designový systém se nově nazývá staWEBsity Editorial, standard exportů staWEBsity Signature; principy, barvy a typografie rozhraní se nemění. Technické adresy repozitářů, cesty, klíče, názvy interních tokenů, nasazení a existující odkazy zůstávají kompatibilní do samostatně schválené migrace. Původní grafika je archiv, nikoli souběžná značka. Přejmenování a revize manuálu nejsou vydáním nové aplikace (#19).
+Jediný platný název projektu a značky je **staWEBsity** (přesně tento zápis). Pro všechny nové návrhy, dokumenty, uživatelské texty a komunikaci používej staWEBsity; názvy BuildIQ a BIQ patří výhradně do historie nebo do dosud nemigrovaných technických identifikátorů. Závazný master: [staWEBsity – logo rev. 01, logomanuál rev. 02](../../assets/brand/logos/stawebsity/README.md). Designový systém se nově nazývá staWEBsity Editorial, standard exportů staWEBsity Signature; principy, barvy a typografie rozhraní se nemění. Repozitáře byly na pokyn vlastníka přejmenovány na DNLNVK/stawebsity a DNLNVK/stawebsity_testing. Ostatní technické cesty, klíče, názvy interních tokenů, nasazení a existující odkazy zůstávají kompatibilní do samostatně schválené migrace. Původní grafika je archiv, nikoli souběžná značka. Přejmenování a revize manuálu nejsou vydáním nové aplikace (#19).
 
 ## Závazná dokumentace
-Centrální zdroj pro oba repozitáře je větev main hlavního repozitáře. Před každým vývojovým krokem načti aktuální dokumentaci, nikoli starou kopii; platí i při „OK“ či „pokračuj“.
+Centrální zdroj pro oba repozitáře je větev main hlavního repozitáře. Před každým projektovým zadáním načti aktuální MASTER_PLAN a kompetenční řád, urči vlastní roli a rozsah; před vývojovým krokem načti všechny relevantní závazné dokumenty, nikoli starou kopii. Platí i při „OK“ či „pokračuj“.
+- [CHAT_RESPONSIBILITIES.md](CHAT_RESPONSIBILITIES.md) – závazné role, kompetenční brána, přesměrování a předávání úkolů; Overview je projektový manažer.
 - [PROJECT_VISION.md](PROJECT_VISION.md) – identita, cíle, hranice, priority.
 - [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) – schválený staWEBsity Editorial, obě prostředí a exporty.
 - [BRAND_IDENTITY.md](BRAND_IDENTITY.md) – vnější identita a koordinace společných značkových aktiv.
@@ -14,7 +15,7 @@ Centrální zdroj pro oba repozitáře je větev main hlavního repozitáře. P�
 - [CONTENT_STANDARD.md](CONTENT_STANDARD.md) – odborné zdroje, revize, licence, články.
 - [TASK_REGISTRY.md](TASK_REGISTRY.md) – odkazy na jediný živý registr Issues a PR.
 - [INTEGRATION_PROTOCOL.md](INTEGRATION_PROTOCOL.md) – závazný přenos změn.
-- [AGENTS.md hlavní](../../AGENTS.md) a [AGENTS.md testing](https://github.com/DNLNVK/buildiq-testing/blob/main/AGENTS.md) – lokální technická pravidla; neztratit je při přenosu.
+- [AGENTS.md hlavní](../../AGENTS.md) a [AGENTS.md testing](https://github.com/DNLNVK/stawebsity_testing/blob/main/AGENTS.md) – lokální technická pravidla; neztratit je při přenosu.
 - [DECISION_LOG.md](DECISION_LOG.md) – referenční historie schválení.
 - [FUTURE_IDEAS.md](FUTURE_IDEAS.md) – nezávazné náměty, nikoli autorizace implementace.
 
@@ -35,6 +36,7 @@ Odpovídá chat Vizuální identita – staWEBsity. Práce je dokumentační a k
 Priority 01–03 určují pořadí dokončování, nikoli zákaz paralelního vývoje. 06–07 jsou náměty, nikoli autorizace implementace. Stav dokončení vždy ověřit v kódu a Issues; zde se nepředpokládá.
 
 ## Povinný postup každého chatu
+0. Použij kompetenční bránu [CHAT_RESPONSIBILITIES](CHAT_RESPONSIBILITIES.md). Požadavek mimo vlastní roli neprováděj; uveď přesný odpovědný chat a konkrétní předání. Při nejasnosti koordinuj s Overview. Žádná role nemění potřebná schválení ani integrační pravidla.
 1. Načti tento dokument, AGENTS.md cílového repozitáře, všechny relevantní závazné dokumenty níže, aktuální HEAD, verzi, otevřené Issues a PR v obou repozitářích. Pokud nelze ověřit, nezapisuj.
 2. Vymez úkol, soubory, závislosti a akceptační kritéria. Založ Issue [IN PROGRESS] v cílovém repozitáři s vlastníkem (chat/modul), výchozím SHA a rozsahem. Odkazuj na související Issues druhého repozitáře. Issues jsou jediný živý registr, nikoli duplicitní tabulka. TASK_REGISTRY.md je pouze rozcestník.
 3. Znovu prověř překryvy. Při kolizi koordinuj, nepřepisuj cizí práci. Registr je kooperativní, ne automatický zámek.
@@ -54,4 +56,5 @@ Mobile-first, čisté světlé UI, antracitový text, IQ zelený akcent, jemná 
 ## Registr
 GitHub Issues v obou repozitářích: PLANNED, IN PROGRESS, BLOCKED, TESTING, READY FOR INTEGRATION, DONE. ID je repo#číslo. Nezveřejňuj citlivá data. Neuzavírej cizí úkoly. Neuloženou práci jiných chatů nelze automaticky zjistit.
 ## Rozhodnutí
+2026-12-21: na výslovné zadání vlastníka je Overview generálním chatem a projektovým manažerem; kompetence, hranice, povinné přesměrování a předávání upravuje CHAT_RESPONSIBILITIES (GOV-01, #30). Identifikátory repozitářů aktualizovány dle potvrzeného přejmenování. Bez změny aplikace, architektury či priorit.
 2026-12-14: centrální plán v hlavním repozitáři; existující Issues jako živý registr; selektivní integrace se schválením. Detailní členění bylo schváleno a zavedeno v rev. 2; viz DECISION_LOG. Technologické postupy jako realizační návody jsou zamítnuty, vysvětlení technologií zůstává.
