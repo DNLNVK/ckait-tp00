@@ -37,3 +37,6 @@ Referenční historie. Závazné znění v MASTER_PLAN a odkazovaných standarde
 
 ## 21. 12. 2026 – GOV-01 (#30)
 - Vlastník projektu v chatu Overview výslovně zadal centrální řízení rolí: Overview jako generální chat a projektový manažer, jasné pracovní náplně, povinné odmítnutí práce mimo náplň a přesměrování na odpovědný chat. Kompetenční řád je uložen v CHAT_RESPONSIBILITIES.md a závazně odkazován z MASTER_PLAN rev. 5 a AGENTS.md obou repozitářů. Dosavadní schválená předání, obsahové a vizuální standardy, architektura, priority, verze a vydání zůstávají beze změny. Aktuální názvy repozitářů jsou DNLNVK/stawebsity a DNLNVK/stawebsity_testing. Související testing #40. Detailní rozhraní rolí vymezeno Overview na základě existující práce a zadání vlastníka; případné spory eskalovat vlastníkovi.
+
+## 21. 12. 2026 – GOV-02 (#31)
+- Vlastník v Overview potvrdil pracovní cyklus po konkrétních rozpracovaných nebo nových bodech: Overview rozloží cíl na dílčí úkoly, vymezí návaznosti a připraví kopírovatelné zadání pro každý potřebný chat; následně kontroluje výsledky v živém registru a pokračuje podle doloženého stavu. Zapsáno do CHAT_RESPONSIBILITIES rev. 2, oddíl 5. Zachována schválená paralelní práce, existující priority, kompetence, schvalovací a integrační pravidla; žádná změna aplikace, verze ani vydání.

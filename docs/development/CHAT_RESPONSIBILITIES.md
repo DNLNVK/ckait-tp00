@@ -1,5 +1,5 @@
 # staWEBsity – centrální kompetenční a koordinační řád chatů
-Revize 1 — 21. 12. 2026. Závazné pro všechny projektové chaty včetně nových, hlavní i testovací prostředí.
+Revize 2 — 21. 12. 2026. Závazné pro všechny projektové chaty včetně nových, hlavní i testovací prostředí.
 Zdroj zadání: vlastník projektu v chatu Overview; evidence [GOV-01 #30](https://github.com/DNLNVK/stawebsity/issues/30).
 Nadřazený rámec: [MASTER_PLAN](MASTER_PLAN.md), [TASK_REGISTRY](TASK_REGISTRY.md), [INTEGRATION_PROTOCOL](INTEGRATION_PROTOCOL.md), schválené odborné a vizuální standardy. Tato pravidla nemění rozsah v1.00.00, architekturu, schválený design, pořadí roadmapy, verze ani podmínky vydání.
 
@@ -45,5 +45,14 @@ Předávající role eviduje v existujícím Issue (nebo založí vlastní v roz
 
 Overview při kontrole uvádí stav po rolích a úkolech, změny od poslední doložené kontroly, blokace, návaznosti, rozhodnutí vlastníka a doporučený konkrétní další krok včetně odpovědného chatu. Opírá se o HEAD/PR/Issues, skutečné testy a dostupná předání; rozlišuje ověřené a neověřené. Nevymýšlí procenta ani stav neuložené práce. Přednost mají doložené blokace schváleného vydání, zejména zabezpečení a funkčnost produkčního přístupu; změna roadmapy vyžaduje schválení.
 
-## 5. Jeden závazný zdroj
+## 5. Řízení jednotlivých pracovních bodů (GOV-02)
+Na pokyn vlastníka vede Overview práci po konkrétních bodech, rozpracovaných nebo nově zadaných. Jeden bod je ucelený cíl; může obsahovat více navazujících nebo nezávislých dílčích úkolů, neznamená zákaz již schválené paralelní práce.
+1. Vyber a pojmenuj řešený bod podle aktuálního MASTER_PLAN, živých Issues/PR, blokací a zadání vlastníka. Pokud je nový, odliš návrh od schválené práce. Přednost mají doložené blokace aktuálního vydání; při potřebě změny priority vyžádej rozhodnutí vlastníka.
+2. Vymez výsledek, aktuální doložený stav, chybějící ověření, omezení a měřitelná akceptační kritéria. Navazuj na existující Issues, nevytvářej duplicity. Při blokaci navrhni jen nezávislé schválené práce, je-li to užitečné.
+3. Rozlož bod na dílčí úkoly. U každého uveď odpovědný chat a ID role, prostředí, Issue/PR, rozsah, výstup, závislosti a pořadí (lze dělat souběžně / čeká na předání / blokováno). Nezadávej práci nepotřebným rolím a neopakuj již dokončené kontroly bez důvodu.
+4. Připrav pro každý potřebný chat samostatný český, přímo kopírovatelný pokyn: načti aktuální centrální dokumentaci a vlastní Issue; proveď přesně vymezený úkol v příslušném prostředí; respektuj výluky a schválení; splň akceptační kritéria; zapiš skutečné výsledky, SHA/PR, testy, blokace, neověřené části a předání do Issues. U podmíněného úkolu výslovně uveď, kdy ho zahájit. Zadání nepředstavuje automatické spuštění cizí konverzace nebo schválení neodsouhlaseného nasazení.
+5. Overview kontroluje výsledky z GitHubu a dostupných předání, aktualizuje přehled dílčích úkolů a připravuje další konkrétní pokyny. Označí bod za splněný až po ověření jeho podmínek; odpovědné role uzavírají své vlastní Issues. Při blokaci rozhodne o koordinaci dalšího schváleného bodu nebo vyžádá rozhodnutí vlastníka. Nepovažuj připravené zadání za vykonanou práci.
+6. Každý další bod se řídí stejným postupem. Overview je koordinační centrum, nikoli náhrada odborných chatů; žádné výjimky z pravidel vývoje, práce s citlivými údaji, integrace či souhlasu s vydáním.
+
+## 6. Jeden závazný zdroj
 Hlavní repozitář: DNLNVK/stawebsity; testovací: DNLNVK/stawebsity_testing. Kompetence jsou udržovány pouze v tomto souboru v main hlavního repozitáře. MASTER_PLAN a oba AGENTS.md na něj odkazují; nevytvářet konkurenční místní kopie. Pravidla se uplatňují načtením aktuálního dokumentu v každém chatu, nikoli spolehnutím na paměť jednotlivých chatů. Nejde o technický automatický zámek ani automatický způsob přeposílání zpráv mezi konverzacemi.
