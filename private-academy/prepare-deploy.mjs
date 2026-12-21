@@ -16,6 +16,8 @@ if (config.assets?.run_worker_first !== true || config.preview_urls !== false) {
   throw new Error("The private deployment requires Worker-first routing and disabled previews.");
 }
 
+// The site builder has its own CLI argument for the source directory.
+process.argv.splice(2);
 await import("./build-site.mjs");
 config.d1_databases[0].database_id = databaseId;
 if (production) {
