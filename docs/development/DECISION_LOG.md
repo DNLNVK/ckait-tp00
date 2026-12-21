@@ -40,3 +40,6 @@ Referenční historie. Závazné znění v MASTER_PLAN a odkazovaných standarde
 
 ## 21. 12. 2026 – GOV-02 (#31)
 - Vlastník v Overview potvrdil pracovní cyklus po konkrétních rozpracovaných nebo nových bodech: Overview rozloží cíl na dílčí úkoly, vymezí návaznosti a připraví kopírovatelné zadání pro každý potřebný chat; následně kontroluje výsledky v živém registru a pokračuje podle doloženého stavu. Zapsáno do CHAT_RESPONSIBILITIES rev. 2, oddíl 5. Zachována schválená paralelní práce, existující priority, kompetence, schvalovací a integrační pravidla; žádná změna aplikace, verze ani vydání.
+
+## 21. 12. 2026 – NAME-01 (#32)
+- Vlastník v Overview výslovně požádal o sjednocení zbývajících výskytů starého názvu BuildIQ na staWEBsity všude, kde je to proveditelné bez vážných následků, prostřednictvím jednoho centrálního příkazu načítaného při další práci každého chatu. MASTER_PLAN rev. 6 odkazuje na závazný NAME_MIGRATION.md. Bezpečné aktivní změny má provést příslušná role, rizikové identifikátory vyžadují zvláštní koordinovaný migrační plán a výslovné schválení, historické názvy zachovat. Dříve schválená identita, priority, rozsah v1.00.00, kompatibilita a integrační pravidla beze změny. Zapisuje se pokyn a evidence, ne dokončení přejmenování ani vydání.
