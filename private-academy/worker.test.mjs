@@ -81,3 +81,32 @@ test("redirects HTTP reads and rejects HTTP credential submissions", async () =>
   assert.equal((html.match(/<input /g) || []).length, 2);
   assert.equal((html.match(/<button>/g) || []).length, 1);
 });
+
+test("public shortcut metadata and icons leave Academy behind login", async () => {
+  const served = [];
+  const env = { ASSETS: { fetch(request) {
+    served.push(new URL(request.url).pathname);
+    return new Response("brand asset");
+  } } };
+  const request = (path, method = "GET") => worker.fetch(new Request("https://academy.example" + path, { method }), env);
+  const login = await (await request("/login")).text();
+  assert.match(login, /rel="apple-touch-icon" href="\/brand\/icon-180\.png"/);
+  assert.match(login, /rel="manifest" href="\/brand\/academy\.webmanifest"/);
+  for (const [path, type] of [
+    ["/brand/icon.svg", "image/svg+xml"],
+    ["/brand/icon-180.png", "image/png"],
+    ["/brand/icon-192.png", "image/png"],
+    ["/brand/icon-512.png", "image/png"],
+    ["/brand/academy.webmanifest", "application/manifest+json"],
+  ]) {
+    const asset = await request(path);
+    assert.equal(asset.status, 200);
+    assert.equal(asset.headers.get("content-type"), type);
+    assert.equal(await asset.text(), "brand asset");
+  }
+  assert.equal(await (await request("/brand/icon-180.png", "HEAD")).text(), "");
+  assert.equal((await request("/brand/academy.json")).status, 303);
+  assert.equal((await request("/academy/academy.json")).status, 303);
+  assert.equal((await request("/api/progress")).status, 401);
+  assert.equal(served.length, 6);
+});

@@ -1,3 +1,5 @@
+import { shortcutFiles, shortcutHead } from "./shortcut.mjs";
+
 const sessionCookie = "__Host-biq-session";
 const maxProfileBytes = 2 * 1024 * 1024;
 
@@ -23,6 +25,7 @@ function loginPage(error = "", status = 200) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Přihlášení do staWEBsity Academy</title>
+${shortcutHead}
 <style>
   :root {
     color-scheme: light;
@@ -195,6 +198,13 @@ async function handle(request, env) {
   if (pathname === "/login" && method === "POST") return signIn(request, env);
   if (pathname === "/logout" && method === "POST") {
     return response(null, 303, { Location: "/login", "Set-Cookie": cookie("", 0) });
+  }
+  if ((method === "GET" || method === "HEAD") && Object.hasOwn(shortcutFiles, pathname)) {
+    const asset = await env.ASSETS.fetch(request);
+    if (!asset.ok) return response(null, asset.status);
+    return response(method === "HEAD" ? null : asset.body, 200, {
+      "Content-Type": shortcutFiles[pathname],
+    });
   }
   if (!(await isOwner(request, env))) {
     return pathname.startsWith("/api/") ? json({ error: "sign_in_required" }, 401) :

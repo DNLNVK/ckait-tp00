@@ -1,6 +1,7 @@
 import { cp, mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { shortcutHead } from "./shortcut.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = resolve(process.argv[2] || join(here, ".."));
@@ -55,7 +56,7 @@ for (const part of [serviceWorkerScript, updateControl]) {
 }
 html = html.replace(/<link rel="manifest"[^>]*>/, "");
 html = replaceOnce(html, "<title>BuildIQ Academy · TP00</title>",
-  '<title>staWEBsity Academy · TP00</title><link rel="icon" href="stawebsity-symbol-primary.svg" type="image/svg+xml">');
+  "<title>staWEBsity Academy · TP00</title>" + shortcutHead);
 const legacyBrand = /<a class="build-brand"[^>]*>[\s\S]*?<\/a>/;
 const brand = html.match(legacyBrand)?.[0];
 if (!brand) throw new Error("Academy changed. Check private brand link.");
@@ -88,6 +89,13 @@ for (const name of ["stawebsity-logo-primary.svg", "stawebsity-logo-dark.svg", "
 
 // Preserve the existing asset path for previously used bookmarks.
 await cp(join(brandDirectory, "stawebsity-symbol-primary.svg"), join(target, "icon.svg"));
+
+const shortcutDirectory = join(site, "brand");
+await mkdir(shortcutDirectory, { recursive: true });
+await cp(join(brandDirectory, "stawebsity-symbol-primary.svg"), join(shortcutDirectory, "icon.svg"));
+for (const name of ["icon-180.png", "icon-192.png", "icon-512.png", "academy.webmanifest"]) {
+  await cp(join(here, "shortcut", name), join(shortcutDirectory, name));
+}
 
 for (const name of ["academy-bridge.mjs", "progress-sync.mjs", "account.css", "progress-panel.js", "academy-view.js"]) {
   await cp(join(here, name), join(target, name));
