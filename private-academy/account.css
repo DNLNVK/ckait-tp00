@@ -1,0 +1,65 @@
+.academy-account {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem 1rem;
+  padding: .5rem max(1rem, 3vw);
+  font-size: .875rem;
+}
+.academy-account form { margin: 0; }
+.academy-account-status:empty { display: none; }
+.academy-account-choices:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  width: 100%;
+}
+
+/* staWEBsity Editorial chrome for the protected Academy build. */
+:root {
+  --academy-brand-paper: #f7f7f4;
+  --academy-brand-ink: #252925;
+  --academy-brand-line: #d6dcd2;
+  --academy-brand-focus: #426617;
+  --academy-brand-hover: #edf3df;
+}
+:root.dark {
+  --academy-brand-paper: #191e1a;
+  --academy-brand-ink: #f0f3eb;
+  --academy-brand-line: #465245;
+  --academy-brand-focus: #b5db76;
+  --academy-brand-hover: #36452a;
+}
+.build-top {
+  background: var(--academy-brand-paper);
+  color: var(--academy-brand-ink);
+  border-bottom: 1px solid var(--academy-brand-line);
+}
+.build-top .build-brand {
+  padding: 17.5px 17.5px 17.5px 0;
+  border-color: var(--academy-brand-line);
+}
+.build-top .build-brand img {
+  display: block;
+  width: 180px;
+  height: auto;
+}
+.build-top .build-brand .brand-logo-dark,
+.dark .build-top .build-brand .brand-logo-light { display: none; }
+.dark .build-top .build-brand .brand-logo-dark { display: block; }
+.build-top .build-heading small,
+.build-top .build-switch,
+.build-top button {
+  color: var(--academy-brand-ink);
+}
+.build-top .build-switch,
+.build-top button {
+  border-color: var(--academy-brand-line);
+  min-height: 44px;
+}
+.build-top .build-switch:hover,
+.build-top button:hover { background: var(--academy-brand-hover); }
+.build-top :is(a, button):focus-visible {
+  outline: 2px solid var(--academy-brand-focus);
+  outline-offset: 3px;
+}
