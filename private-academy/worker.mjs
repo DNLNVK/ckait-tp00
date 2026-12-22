@@ -207,6 +207,7 @@ async function handle(request, env) {
     return json({ revision: row.revision, progress: JSON.parse(row.profile) });
   }
   if (pathname === "/") return response(null, 303, { Location: "/academy/" });
+  if (!pathname.startsWith("/academy/")) return response(null, 404);
   const asset = await env.ASSETS.fetch(request);
   const headers = new Headers(asset.headers);
   headers.set("Cache-Control", "private, no-store");

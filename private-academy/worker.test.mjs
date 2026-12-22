@@ -54,6 +54,10 @@ test("private Academy gates assets and progress, and refuses stale writes", asyn
   assert.match(session, /Secure; HttpOnly; SameSite=Strict/);
   const headers = { Cookie: session.split(";")[0] };
   assert.equal(await (await request("/academy/academy.json", { headers })).text(), "private asset");
+  for (const path of ["/kalkulacky/", "/legislativa/index.html", "/test/", "/index.html", "/api/other"]) {
+    assert.equal((await request(path, { headers })).status, 404, path);
+  }
+  assert.equal(assetCalls, 1);
   const save = (number, source = origin) => request("/api/progress", {
     method: "PUT", headers: { ...headers, Origin: source, "Content-Type": "application/json" },
     body: JSON.stringify({ revision: number, progress: { passed: [], history: [] } }),
