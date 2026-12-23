@@ -34,18 +34,10 @@ ${shortcutHead}
     --error:#a83138;
     font:16px/1.55 Inter, Arial, system-ui, sans-serif;
   }
-  @media (prefers-color-scheme:dark) {
-    :root {
-      color-scheme:dark;
-      --paper:#191e1a; --surface:#242b24; --ink:#f0f3eb; --border:#465245;
-      --iq:#a6d25c; --primary:#b5db76; --primary-ink:#202a16; --hover:#36452a;
-      --error:#ffc3c3;
-    }
-  }
   * { box-sizing:border-box; }
   body {
     min-height:100vh; min-height:100svh; margin:0; padding:24px;
-    display:grid; place-items:center; background:var(--paper); color:var(--ink);
+    display:grid; place-items:center; background:var(--surface); color:var(--ink);
   }
   main {
     width:min(100%, 400px); padding:clamp(20px, 6vw, 36px);
