@@ -137,7 +137,14 @@ export function startAcademyBridge() {
   const choices = document.createElement("div");
   choices.className = "academy-account-choices";
   choices.hidden = true;
-  panel.append(status, form, choices);
+  const helpButton = document.createElement("button");
+  helpButton.type = "button";
+  helpButton.className = "academy-help-button";
+  helpButton.textContent = "Nápověda";
+  helpButton.setAttribute("aria-haspopup", "dialog");
+  helpButton.setAttribute("aria-controls", "academyHelp");
+  helpButton.onclick = () => document.getElementById("academyHelp").showModal();
+  panel.append(status, helpButton, form, choices);
   document.querySelector(".build-top").before(panel);
   const bridge = createAcademyBridge({
     status: message => { status.textContent = message; },

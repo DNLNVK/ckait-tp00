@@ -38,11 +38,32 @@ app = replaceOnce(app, "lectureOpen(i,readProgress()[i]||0)};for(let [id,name]",
  };for(let [id,name]`);
 app = replaceOnce(app, "scrollY=null}={})", "scrollY=null,restoreOutlineSearch=false}={})");
 app = replaceOnce(app, "+html;if(focused)", "+html;academyEnhance(main,restoreOutlineSearch);if(focused)");
+// Omit the local tutor from the protected distribution while keeping profile compatibility.
+const tutor = app.match(/function ai\(context=''\)\{[\s\S]*?(?=function settings\()/)?.[0];
+const tutorCard = app.match(/<button class="dashcard" id="dai">[^]*?<\/button>/)?.[0];
+const tutorSettings = app.match(/<p><label><input type="checkbox" id="enabled" [\s\S]*?<input id="model"[^]*?<\/p><button id="save">Uložit<\/button>/)?.[0];
+if (!tutor || !tutorCard || !tutorSettings) throw new Error("Academy changed. Check private tutor exclusions.");
+app = replaceOnce(app, tutor, "");
+app = replaceOnce(app, tutorCard, "");
+app = replaceOnce(app, ",['dai','AI lektor']", "");
+app = replaceOnce(app, "['AI lektor','✦',()=>ai()],", "");
+app = replaceOnce(app, tutorSettings, "");
+app = replaceOnce(app, "$('save').onclick=()=>{profile.ai=$('enabled').checked;profile.url=$('url').value;profile.model=$('model').value;if(save())alert('Uloženo');else settings(true)};", "");
+app = replaceOnce(app, '<strong>Nauč mě to</strong>', '<strong>Výuka</strong>');
+app = replaceOnce(app, "+icon+'</span>'+name", "+icon+'</span>'+(name==='Nauč mě to'?'Výuka':name)");
+
 let learning = await readFile(join(source, "learning.js"), "utf8");
 learning = replaceOnce(learning, "profile.lecturePages={...readProgress(),[i]:p};save();",
   "profile.lecturePages={...readProgress(),[i]:p};profile.resumeLesson={code:l.code,block:p};save();");
 learning = replaceOnce(learning, "scrollY:restoreScroll?lectureLibraryScroll:0",
   "scrollY:restoreScroll===true?lectureLibraryScroll:0,restoreOutlineSearch:restoreScroll===true");
+const tutorAction = learning.match(/\+\(profile\.ai\?'<button[^>]*id="tutorBlock"[^]*?<\/button>':''\)/)?.[0];
+const tutorHandler = learning.match(/if\(\$\('tutorBlock'\)\)\$\('tutorBlock'\)\.onclick=.+?;/)?.[0];
+if (!tutorAction || !tutorHandler) throw new Error("Academy changed. Check private lesson tutor exclusions.");
+learning = replaceOnce(learning, tutorAction, "");
+learning = replaceOnce(learning, tutorHandler, "");
+learning = replaceOnce(learning, '<h2>Nauč mě to</h2>', '<h2>Výuka</h2>');
+
 const files = [
   "academy.json", "academy-data.js", "adaptive.js", "exam.js", "flashcards.js",
   "legal-review.js", "style.css",
@@ -77,6 +98,8 @@ html = replaceOnce(html, "</head>", '<link rel="stylesheet" href="account.css"><
 
 html = replaceOnce(html, '<main id="main"></main>',
   '<div class="academy-content-grid"><main id="main"></main><aside id="studyRail" aria-label="Můj studijní postup" hidden></aside></div>');
+const help = await readFile(join(here, "help.html"), "utf8");
+html = replaceOnce(html, "</body>", help + "</body>");
 const appScript = html.match(/<script src="app\.js[^"]*"><\/script>/)?.[0];
 if (!appScript) throw new Error("Academy changed. Check private study scripts.");
 html = replaceOnce(html, appScript,

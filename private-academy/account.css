@@ -235,3 +235,34 @@
 @media (max-width: 380px) {
   #main .exam-nav { grid-template-columns: repeat(5, minmax(44px, 1fr)); }
 }
+
+body:has(#exClock) .academy-help-button { display: none; }
+.academy-help {
+  width: min(42rem, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  box-sizing: border-box;
+  overflow: auto;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  color: var(--text);
+  background: var(--surface);
+}
+.academy-help::backdrop { background: rgb(0 0 0 / 55%); }
+.academy-help header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+}
+.academy-help header :is(h2, form) { margin: 0; }
+.academy-help details { border-top: 1px solid var(--line); }
+.academy-help summary {
+  display: list-item;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding-block: .625rem;
+  cursor: pointer;
+}
+.academy-help button { min-height: 44px; }
