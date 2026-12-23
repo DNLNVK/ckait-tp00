@@ -57,6 +57,8 @@ for (const part of [serviceWorkerScript, updateControl]) {
 html = html.replace(/<link rel="manifest"[^>]*>/, "");
 html = replaceOnce(html, "<title>BuildIQ Academy · TP00</title>",
   "<title>staWEBsity Academy · TP00</title>" + shortcutHead);
+html = replaceOnce(html, '<div class="build-heading"><strong>Školicí centrum</strong>',
+  '<div class="build-heading"><strong>Academy</strong>');
 const legacyBrand = /<a class="build-brand"[^>]*>[\s\S]*?<\/a>/;
 const brand = html.match(legacyBrand)?.[0];
 if (!brand) throw new Error("Academy changed. Check private brand link.");

@@ -2,11 +2,13 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: flex-end;
   gap: .5rem 1rem;
   padding: .5rem max(1rem, 3vw);
   font-size: .875rem;
 }
 .academy-account form { margin: 0; }
+.academy-account-status { min-width: 0; overflow-wrap: anywhere; }
 .academy-account-status:empty { display: none; }
 .academy-account-choices:not([hidden]) {
   display: flex;
