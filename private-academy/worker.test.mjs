@@ -92,7 +92,10 @@ test("public shortcut metadata and icons leave Academy behind login", async () =
   const login = await (await request("/login")).text();
   assert.match(login, /rel="apple-touch-icon" href="\/brand\/icon-180\.png"/);
   assert.match(login, /rel="manifest" href="\/brand\/academy\.webmanifest"/);
+  assert.match(login, /href="\/favicon\.ico"/);
+  assert.match(login, /href="\/brand\/icon\.svg\?v=2"/);
   for (const [path, type] of [
+    ["/favicon.ico", "image/x-icon"],
     ["/brand/icon.svg", "image/svg+xml"],
     ["/brand/icon-180.png", "image/png"],
     ["/brand/icon-192.png", "image/png"],
@@ -108,5 +111,5 @@ test("public shortcut metadata and icons leave Academy behind login", async () =
   assert.equal((await request("/brand/academy.json")).status, 303);
   assert.equal((await request("/academy/academy.json")).status, 303);
   assert.equal((await request("/api/progress")).status, 401);
-  assert.equal(served.length, 6);
+  assert.equal(served.length, 7);
 });

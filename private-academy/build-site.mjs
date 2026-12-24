@@ -117,7 +117,16 @@ await cp(join(brandDirectory, "stawebsity-symbol-primary.svg"), join(target, "ic
 
 const shortcutDirectory = join(site, "brand");
 await mkdir(shortcutDirectory, { recursive: true });
-await cp(join(brandDirectory, "stawebsity-symbol-primary.svg"), join(shortcutDirectory, "icon.svg"));
+const symbol = await readFile(join(brandDirectory, "stawebsity-symbol-primary.svg"), "utf8");
+const favicon = replaceOnce(symbol, "</svg>", `<style>
+@media (prefers-color-scheme: dark) {
+  #symbol-left, #symbol-middle { fill: #F0F3EB; }
+  #symbol-right { fill: #A6D25C; }
+}
+</style>
+</svg>`);
+await writeFile(join(shortcutDirectory, "icon.svg"), favicon);
+await cp(join(here, "shortcut", "favicon.ico"), join(site, "favicon.ico"));
 for (const name of ["icon-180.png", "icon-192.png", "icon-512.png", "academy.webmanifest"]) {
   await cp(join(here, "shortcut", name), join(shortcutDirectory, name));
 }
