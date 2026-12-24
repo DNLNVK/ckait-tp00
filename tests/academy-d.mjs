@@ -72,7 +72,8 @@ const context={bank,reviewedQuestions,legalReviewNotes:notes,reviewedPool:()=>ba
  clearInterval:()=>{},timer:null,view:()=>{},esc:x=>x,legalNote:()=>'',adExplanation:()=>'',
  $:()=>({}),Date};
 vm.createContext(context);
-vm.runInContext(read('exam.js')+';globalThis.api={exPools,exCurrent,exFinish,activate:d=>exActive=d}',context);
+const scoreFormatter = read('app.js').match(/const academyScoreFormat=[^\n]+\nfunction formatAcademyScore[^\n]+/)[0];
+vm.runInContext(scoreFormatter+'\n'+read('exam.js')+';globalThis.api={exPools,exCurrent,exFinish,activate:d=>exActive=d}',context);
 const {api}=context;
 const current=id=>({id,q:reviewedQuestions[id].q||byId(id).q,choices:reviewedQuestions[id].options.slice(0,3),right:0,src:byId(id).src});
 assert.ok(api.exCurrent(current('D11')));
