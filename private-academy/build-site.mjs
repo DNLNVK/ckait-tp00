@@ -88,6 +88,9 @@ html = replaceOnce(html, brand, `<a class="build-brand" href="./index.html" aria
   <img class="brand-logo-dark" src="stawebsity-logo-dark.svg" alt="" width="180" height="35">
 </a>`);
 
+html = replaceOnce(html, '<div class="build-heading"><strong>Školicí centrum</strong>',
+  '<div class="build-heading"><strong>Academy</strong>');
+
 // Academy is the only module in this distribution.
 for (const className of ["build-switch", "module-link"]) {
   const link = html.match(new RegExp('<a class="' + className + '" href="legislativa/[^"]*">[^<]*</a>'))?.[0];
